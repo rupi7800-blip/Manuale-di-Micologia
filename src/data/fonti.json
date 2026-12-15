@@ -3914,5 +3914,45 @@
     "pmid": "38318096",
     "verifica": "pubmed",
     "id": "gebreyohannes2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Smânia A, Marques CJS, Smânia EFA, Zanetti CR, Carobrez SG, Tramonte R, et al. Toxicity and antiviral activity of cinnabarin obtained from Pycnoporus sanguineus (Fr.) Murr. Phytother Res. 2003;17(9):1069-72.",
+    "anno": "2003",
+    "doi": "10.1002/ptr.1304",
+    "pmid": "14595589",
+    "verifica": "pubmed",
+    "id": "smania2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jouda JB, Mfotie Njoya E, Mbazoa CD, Zhou Z, Meli Lannang A, Wandji J, et al. Lambertellin from Pycnoporus sanguineus MUCL 51321 and its anti-inflammatory effect via modulation of MAPK and NF-κB signaling pathways. Bioorg Chem. 2018;80:216-22.",
+    "anno": "2018",
+    "doi": "10.1016/j.bioorg.2018.06.021",
+    "pmid": "29957490",
+    "verifica": "pubmed",
+    "id": "jouda2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pięt M, Zając A, Paduch R, Jaszek M, Frant M, Stefaniuk D, et al. Chemopreventive activity of bioactive fungal fractions isolated from milk-supplemented cultures of Cerrena unicolor and Pycnoporus sanguineus on colon cancer cells. 3 Biotech. 2021;11(1):5.",
+    "anno": "2021",
+    "doi": "10.1007/s13205-020-02591-w",
+    "pmid": "33442504",
+    "verifica": "pubmed",
+    "id": "piet2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "González-Solís R, Mendoza G, Ramos A, Bandala VM, Montoya L, González-Bakker A, et al. Antiproliferative and Antibacterial Activity of Polyporoid Fungi from Veracruz, Mexico. Int J Med Mushrooms. 2024;26(5):73-86.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024052840",
+    "pmid": "38780424",
+    "verifica": "pubmed",
+    "id": "gonzalez2024"
   }
 ]

@@ -243,5 +243,11 @@
     "termine": "Metaboliti del microbiota",
     "categoria": "composto",
     "definizione": "Molecole prodotte dai batteri intestinali a partire da ciò che si assume, come l'equolo o gli acidi biliari secondari. Negli studi sul topo mediano in parte l'effetto di alcuni estratti di funghi; sull'uomo non sono dimostrati."
+  },
+  {
+    "slug": "pigmenti-fungini",
+    "termine": "Pigmenti fungini",
+    "categoria": "composto",
+    "definizione": "Molecole colorate prodotte dai funghi, come la cinnabarina del rosso-arancio di Pycnoporus. In laboratorio alcune hanno mostrato attività antimicrobica o antivirale; dati sull'uomo mancano."
   }
 ]
