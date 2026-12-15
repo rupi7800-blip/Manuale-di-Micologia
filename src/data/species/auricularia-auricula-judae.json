@@ -1,0 +1,229 @@
+{
+  "nomeScientifico": "Auricularia auricula-judae",
+  "autoreTassonomico": "(Bull.) Quél.",
+  "famiglia": "Auriculariaceae",
+  "sinonimi": [
+    {
+      "nome": "Auricularia auricula",
+      "nota": "Nome usato in molti titoli e abstract; la relazione con A. auricula-judae non è chiarita nelle fonti consultate."
+    },
+    {
+      "nome": "Auricularia heimuer",
+      "nota": "Una rassegna la considera specie distinta (F. Wu, B.K. Cui, Y.C. Dai), coltivata in Cina e distinta da A. auricula-judae (Bull.) Quél."
+    },
+    {
+      "nome": "Auricularia cornea / A. polytricha",
+      "nota": "Compaiono nella letteratura asiatica come specie distinte o come nomi alternativi; la sinonimia non è risolta nelle fonti consultate."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Orecchio di Giuda"
+    ],
+    "en": [
+      "Wood ear",
+      "Jelly ear"
+    ],
+    "zh": [
+      {
+        "hanzi": "木耳",
+        "pinyin": "mù'ěr"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "キクラゲ",
+        "romaji": "kikurage"
+      }
+    ]
+  },
+  "notaTassonomica": "Nella letteratura il «wood ear» cinese (heimuer, 黑木耳) è attribuito ora ad A. auricula-judae, ora ad A. heimuer o ad A. cornea. I risultati vanno riferiti alla specie dichiarata dagli autori e non trasferiti ad altre.",
+  "fontiNota": [
+    "sun2022",
+    "liuM2025"
+  ],
+  "sintesi": "Fungo gelatinoso a forma d'orecchio, alimento comune in Cina e in Asia, coltivato su legno. Le prove sull'uomo sono minime: un solo piccolo studio randomizzato non in cieco su adulti coreani (circonferenza vita e trigliceridi). Il resto è su polisaccaridi in cellule e animali. Il rischio più documentato è l'avvelenamento da acido bongkrekico, prodotto da un batterio in esemplari secchi ammollati troppo a lungo o deteriorati: i focolai cinesi hanno causato decine di morti.",
+  "ecologia": {
+    "habitat": "Non documentato nelle fonti consultate.",
+    "substrato": "Legno duro: in coltivazione si usano trucioli di legno duro.",
+    "distribuzione": "Zone temperate e subtropicali secondo una rassegna sulla coltivazione; in Cina è coltivato da oltre mille anni (nome cinese heimuer).",
+    "coltivazione": "Coltivazione industriale su trucioli di legno duro; il ceppo e le pratiche variano con il clima."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fresco o essiccato; da ammollare e cuocere."
+    },
+    {
+      "parte": "Polisaccaridi estratti",
+      "nota": "Oggetto della maggior parte degli studi di laboratorio."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "In Cina è fungo alimentare e medicinale da secoli: le rassegne dicono «da migliaia di anni» e coltivato da oltre mille. Le fonti consultate non riportano indicazioni tradizionali specifiche, né il passo di un testo classico: non si possono quindi elencare usi precisi.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessuna indicazione specifica verificata (né nella medicina cinese né in quella giapponese o coreana); i nomi 木耳 e キクラゲ sono forme standard, da confermare su una fonte primaria.",
+    "Oncologia: nessuno studio clinico su pazienti oncologici con Auricularia. Una meta-analisi su tumori gastrointestinali riguarda i polisaccaridi «Huaier», presentati nell'abstract come Auricularia ma attribuiti dalla rassegna di Narayanan a Trametes robiniophila: non è stata usata per questa specie.",
+    "Tassonomia: rapporti tra A. auricula-judae, A. heimuer e A. cornea non risolti; famiglia da confermare in una banca dati di nomenclatura.",
+    "Allergia, Listeria e consumo di funghi secchi: nessuna fonte specifica trovata.",
+    "Una ricerca dedicata sull'attività antiossidante non è stata completata (limite del servizio PubMed)."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (AAP)",
+        "classe": "Polisaccaridi",
+        "note": "Classe più studiata; le rassegne elencano attività antitumorali, ipoglicemizzanti, antiossidanti, immunomodulanti, ipolipemizzanti, anticoagulanti ed epatoprotettive, in gran parte su cellule e animali. La composizione dipende dal metodo di estrazione.",
+        "fonti": [
+          "tang2024",
+          "miao2020",
+          "liu2021-33543932"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Un galattano purificato (AAP-III, con mannosio, ramnosio, glucosio, galattosio, arabinosio e fucosio) attiva i macrofagi RAW264.7 in vitro. Un'attività anticoagulante dei polisaccaridi è elencata dalle rassegne; ne è stato descritto in vitro uno acido mediato dall'antitrombina.",
+        "fonti": [
+          "bao2020",
+          "miao2020"
+        ]
+      },
+      {
+        "testo": "Nel topo con dieta ricca di grassi e fruttosio i polisaccaridi riducono deficit di memoria, perdita neuronale, infiammazione e stress ossidativo e modificano il microbiota intestinale.",
+        "fonti": [
+          "fei2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato, non in cieco, su 50 adulti coreani di mezza età (24 trattati, 26 controlli): 8 settimane di alimenti con polvere di A. auricula-judae due volte al giorno. Nel gruppo trattato calo di circonferenza vita, obesità addominale e trigliceridi; nessuna differenza nei parametri intestinali. Dose non riportata nell'abstract.",
+        "fonti": [
+          "son2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta ricca di grassi: l'estratto etanolico allo 0,1-1% riduce i lipidi plasmatici e la steatosi epatica; in cellule 3T3-L1 sono stati studiati i meccanismi. Un polisaccaride idrosolubile irraggiato mostra attività anti-ipercolesterolemica nel topo.",
+        "fonti": [
+          "reza2015",
+          "li2022-35164371"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Proteomica su cellule HepG2 trattate con polisaccaridi fungini: identificate proteine coinvolte nella risposta cellulare (studio meccanicistico, non clinico).",
+        "fonti": [
+          "chai2016"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegne su polisaccaridi, coltivazione e composizione: attività antiossidante, antitumorale, immunomodulante, ipolipemizzante e ipoglicemizzante, descritte soprattutto in vitro e nell'animale; nessun dato clinico significativo.",
+        "fonti": [
+          "liu2021-33543932",
+          "tang2024",
+          "miao2020"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo piccolo studio randomizzato non in cieco (n=50, 8 settimane) con calo di circonferenza vita e trigliceridi; per i lipidi il resto sono dati su topi.",
+        "fonti": [
+          "son2025",
+          "reza2015",
+          "li2022-35164371"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attività immunomodulante dei polisaccaridi su macrofagi in vitro e nelle rassegne; nessuno studio sull'uomo.",
+        "fonti": [
+          "bao2020",
+          "tang2024"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Le rassegne descrivono attività antitumorale dei polisaccaridi in cellule e animali; nessuno studio clinico su pazienti oncologici con Auricularia.",
+        "fonti": [
+          "tang2024",
+          "miao2020"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio randomizzato sull'uomo, piccolo e non in cieco.",
+      "Quasi tutte le attività descritte vengono da polisaccaridi purificati in cellule e animali, non dal fungo mangiato.",
+      "Specie dichiarata non uniforme: A. auricula-judae, A. heimuer e A. cornea sono usate in modo intercambiabile in parte della letteratura.",
+      "Tutte le sintesi si basano su abstract e metadati di PubMed, non sui testi completi."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Alimento comune; il rischio più grave è microbiologico, non del fungo: esemplari secchi ammollati troppo a lungo, o deteriorati, possono contenere acido bongkrekico, prodotto dal batterio Burkholderia gladioli. In Cina, 2010-2020, sono stati descritti 19 focolai con 43 decessi. Non esiste un antidoto specifico.",
+    "controindicazioni": [
+      {
+        "testo": "Non consumare Auricularia deteriorata, viscida o ammollata a lungo. Gli autori delle rassegne forensi e di sicurezza alimentare sconsigliano l'ammollo prolungato (24 ore o più) e la conservazione scorretta dei funghi secchi.",
+        "fonti": [
+          "zhang2023",
+          "shiMD2024",
+          "chen2025-bongkrekico",
+          "gao2025"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini e insufficienza renale o epatica: nessun dato trovato; per precauzione se ne sconsiglia l'uso terapeutico.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Anticoagulanti e antiaggreganti: le rassegne elencano un'attività anticoagulante dei polisaccaridi (in vitro); in teoria un effetto additivo, ma nessuna interazione nell'uomo è stata documentata nelle fonti consultate. Chiedere al medico, soprattutto per integratori concentrati.",
+        "fonti": [
+          "miao2020"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Avvelenamento da acido bongkrekico: 19 focolai in Cina nel 2010-2020, 146 malati, 139 ricoveri, 43 decessi (letalità 29,5%); A. auricula è tra i veicoli associati ai focolai più recenti.",
+        "fonti": [
+          "zhang2023"
+        ]
+      },
+      {
+        "testo": "Caso letale in una donna di 77 anni dopo consumo di Auricularia deteriorata: sudorazione, perdita di coscienza, nausea, vomito e insufficienza epatica acuta, decesso nonostante la plasmaferesi.",
+        "fonti": [
+          "shiMD2024"
+        ]
+      }
+    ],
+    "note": "Il pericolo non è la tossicità del fungo ma la contaminazione batterica del prodotto deteriorato: vale anche per la tremella. Fonti lette solo come abstract."
+  },
+  "termini": [
+    "polisaccaridi",
+    "acido-bongkrekico"
+  ],
+  "slug": "auricularia-auricula-judae"
+}

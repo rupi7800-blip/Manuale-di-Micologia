@@ -1,0 +1,267 @@
+{
+  "nomeScientifico": "Schizophyllum commune",
+  "autoreTassonomico": "Fr.",
+  "famiglia": "Schizophyllaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Schizofillo comune"
+    ],
+    "en": [
+      "Split-gill mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "裂褶菌",
+        "pinyin": "lièzhéjūn"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "スエヒロタケ",
+        "romaji": "suehirotake"
+      }
+    ]
+  },
+  "fontiNota": [
+    "kumar2025"
+  ],
+  "sintesi": "Fungo piccolo, coriaceo, a forma di ventaglio, diffusissimo sul legno morto. La sua importanza medica è moderna e riguarda un prodotto purificato, il sizofiran (schizofillano), un beta-glucano iniettabile usato in Giappone con la radioterapia nel carcinoma della cervice e studiato in altri tumori. Gli studi clinici sono giapponesi, degli anni Ottanta e Novanta, letti solo come abstract: il beneficio sulla sopravvivenza è documentato nel carcinoma della cervice (stadio II), ma è in gran parte negativo nel tumore dello stomaco. Il fungo vivo può causare infezioni in persone immunodepresse e allergia.",
+  "ecologia": {
+    "habitat": "Non descritto nelle fonti incluse; altre fonti lo descrivono su legno marcescente.",
+    "substrato": "Legno (dato non verificato nelle fonti incluse).",
+    "distribuzione": "Specie diffusa; dati geografici non nelle fonti incluse.",
+    "coltivazione": "Il sizofiran si ottiene per fermentazione sommersa del micelio e si estrae dal brodo di coltura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Fonte industriale del sizofiran (schizofillano), purificato dal brodo."
+    },
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento in alcune regioni, secondo una rassegna; la sicurezza alimentare non è verificata."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Nessun uso tradizionale medicinale verificato nelle fonti consultate (né cinese né giapponese). L'uso medico più documentato è moderno: il sizofiran iniettabile in Giappone dagli anni Ottanta.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale (cinese 裂褶菌, giapponese スエヒロタケ, alimentare locale in India, Africa o America Latina): nessuna fonte verificabile trovata; nomi da confermare su fonti primarie.",
+    "Oncologia: nessuno studio clinico recente (dopo il 2000) né con sizofiran da solo; gli studi giapponesi sono combinazioni con radioterapia o chemioterapia, letti solo come abstract, con qualità metodologica non verificabile.",
+    "Famiglia, habitat e distribuzione non confermati; commestibilità in Europa non verificata.",
+    "Nome commerciale del prodotto (Sonifilan) non verificato in fonti incluse.",
+    "Altri studi clinici trovati ma non inclusi (ad esempio su doxifluridina con radioterapia, RCT gastrici del 1983 e 1989): da integrare."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "sizofiran",
+        "nome": "Sizofiran (schizofillano)",
+        "classe": "Beta-glucano (1→3) con rami 1→6",
+        "note": "Catena principale di beta-(1→3)-D-glucosio con un ramo beta-(1→6) ogni tre residui; estratto dal brodo di coltura, usato negli studi giapponesi per via intramuscolare (20-40 mg); per bocca ha scarsa attività secondo una rassegna.",
+        "fonti": [
+          "tabata1981",
+          "noda1992",
+          "kidd2000"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli studi su modelli sperimentali indicano un'attività antitumorale mediata soprattutto da linfociti T e macrofagi, di efficacia variabile secondo il tumore; il sizofiran ha ridotto negli animali gli scambi fra cromatidi fratelli indotti da chemioterapici e radiazioni.",
+        "fonti": [
+          "borchers1999",
+          "yang1993"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In macrofagi murini il sizofiran aumenta in vitro la produzione di interleuchina-10 tramite dectin-1 e Syk; gli autori propongono un uso nella parodontite (nessun dato in vivo).",
+        "fonti": [
+          "thongsiri2021"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 220 pazienti con carcinoma della cervice (stadi FIGO II-III), radioterapia con o senza sizofiran: riduzione tumorale maggiore con sizofiran; sopravvivenza a 48 mesi più lunga nello stadio II, nessuna differenza nello stadio III. Il seguito a 5 anni conferma recidiva più tardiva e sopravvivenza più lunga nel complesso, con tendenza favorevole nello stadio II e nessuna differenza nel III.",
+        "fonti": [
+          "okamura1986",
+          "okamura1989"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato multicentrico (52 istituti; 292 pazienti analizzati su 315, stadi II-III): risposta completa 91,0% contro 79,1% nello stadio II e 77,9% contro 61,2% nello stadio III con sizofiran più radioterapia contro sola radioterapia. Effetti avversi probabilmente da sizofiran in 11 casi (5,2%). L'abstract non riporta la sopravvivenza.",
+        "fonti": [
+          "noda1992"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio prospettico randomizzato su 312 pazienti con carcinoma cervicale localmente avanzato (FIGO IB-IV): sopravvivenza a 5 anni più alta con radioterapia più sizofiran rispetto alla sola radioterapia (p=0,045).",
+        "fonti": [
+          "miyazaki1995"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Tumore dello stomaco resecabile (326 pazienti): sopravvivenza a 3 anni senza differenza nel complesso, anche nello stadio III (p=0,0811). Nello studio su 386 pazienti, sopravvivenza a 5 anni senza differenza nel complesso; nei 264 con resezione curativa vantaggio con sizofiran (analisi multivariata, p=0,011), senza indicazione che fosse prevista in anticipo.",
+        "fonti": [
+          "fujimoto1984",
+          "fujimoto1991"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio controllato su 15 pazienti con carcinoma testa-collo: sopravvivenza a 5 anni 86,7% con sizofiran contro 73,4% nel controllo; recupero dell'immunità cellulare dopo radioterapia e chemioterapia. Campione molto piccolo.",
+        "fonti": [
+          "kimura1994"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegne sull'attività antitumorale dei funghi e dei beta-glucani nel carcinoma della cervice e altrove: i dati clinici su sizofiran sono limitati; i funghi interi e i glucani purificati non sono equivalenti.",
+        "fonti": [
+          "chaichian2020",
+          "borchers1999",
+          "kidd2000"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con sarcoma 180 ascitico: attività antitumorale del sizofiran nativo e di quello degradato con ultrasuoni, sostanzialmente uguale. Dosi e numero di animali non riportati nell'abstract.",
+        "fonti": [
+          "tabata1981"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con asma da ovalbumina: l'esposizione intratracheale al fungo intero (non al sizofiran) aumenta l'infiammazione neutrofila dipendente da IL-17, suggerendo un ruolo nelle riacutizzazioni dell'asma.",
+        "fonti": [
+          "hanashiro2019"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Studi randomizzati giapponesi di decenni fa su sizofiran con radioterapia: benefici su risposta e sopravvivenza nel carcinoma della cervice (soprattutto stadio II), esiti per lo più negativi nel tumore dello stomaco, un piccolo studio nel testa-collo. Valgono per il prodotto purificato iniettato, non per il fungo; abstract non riletti, qualità metodologica non verificabile.",
+        "fonti": [
+          "okamura1986",
+          "miyazaki1995",
+          "noda1992",
+          "fujimoto1984",
+          "fujimoto1991",
+          "kimura1994"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Recupero più rapido dei linfociti e dell'immunità cellulare dopo radioterapia in pazienti con tumore (studi giapponesi con sizofiran); fuori dall'oncologia solo dati su modelli sperimentali.",
+        "fonti": [
+          "noda1992",
+          "kimura1994",
+          "borchers1999"
+        ]
+      }
+    ],
+    "limiti": [
+      "Gli studi clinici sono giapponesi, degli anni 1980-1990, letti solo come abstract: cecità, randomizzazione e ritiri non verificabili.",
+      "Quasi tutti combinano il sizofiran con radioterapia o chemioterapia: l'effetto del solo sizofiran non è isolabile.",
+      "I benefici di sopravvivenza sono limitati a sottogruppi (stadio II cervicale, resezione curativa gastrica); nel complesso gli studi gastrici sono negativi.",
+      "Il sizofiran è un farmaco purificato: le conclusioni non si applicano al fungo né a integratori.",
+      "I nomi sizofiran, schizofillano, SPG e Sonifilan non sono chiariti come lo stesso prodotto in tutte le fonti."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il fungo vivo può causare infezioni (sinusite fungina, micosi polmonare allergica, polmoniti in pazienti immunodepressi, anche dopo CAR-T) e allergia. Il sizofiran, usato per iniezione, ha dato effetti avversi in circa il 5% dei casi in uno studio cervicale; nessuna ipersensibilità documentata nelle fonti lette. Dopo sizofiran il beta-D-glucano nel sangue può risultare molto alto e falsare un esame.",
+    "controindicazioni": [
+      {
+        "testo": "Persone immunodepresse (dopo CAR-T o trapianto, ematologici): descritte infezioni polmonari e sinusali da S. commune; evitare l'esposizione e parlarne con il medico.",
+        "fonti": [
+          "nishiyama2025",
+          "hoenigl2021",
+          "fernandezcaso2020"
+        ]
+      },
+      {
+        "testo": "Asma e allergie: S. commune è tra i funghi associati a micosi polmonare allergica; nel topo l'esposizione aumenta l'infiammazione delle vie aeree.",
+        "fonti": [
+          "kamei1999",
+          "xue2025",
+          "hanashiro2019"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: il sizofiran è un trattamento specialistico, sempre abbinato alle terapie e prescritto da un oncologo; non è un integratore e non sostituisce le cure.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "documentata",
+        "testo": "Interferenza con gli esami: dopo sizofiran il (1→3)-beta-D-glucano nel sangue può risultare molto elevato (descritto in una donna 18 anni dopo la somministrazione); avvisare il laboratorio e il medico.",
+        "fonti": [
+          "tokuyasu2010"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Il sizofiran è stato dato in studi insieme a radioterapia, 5-fluorouracile, tegafur, mitomicina C e doxifluridina; interazioni farmacocinetiche non valutate nelle fonti lette.",
+        "fonti": [
+          "okamura1986",
+          "miyazaki1995",
+          "fujimoto1984"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Negli studi sul carcinoma della cervice effetti avversi probabilmente correlati al sizofiran in 11 casi (5,2%).",
+        "fonti": [
+          "noda1992"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Infezioni da S. commune nell'uomo: sinusite cronica e sfenoidite, micosi polmonare allergica, polmoniti in pazienti immunodepressi (anche dopo terapia CAR-T) e polmonite recidivante.",
+        "fonti": [
+          "kamei1999",
+          "nishiyama2025",
+          "ren2025-40620747",
+          "xue2025",
+          "fernandezcaso2020"
+        ]
+      }
+    ],
+    "note": "Una rassegna definisce il fungo «edibile», ma senza dati di sicurezza: non è stato verificato un uso alimentare sicuro. Fonti lette solo come abstract."
+  },
+  "termini": [
+    "sizofiran",
+    "beta-glucani"
+  ],
+  "slug": "schizophyllum-commune"
+}

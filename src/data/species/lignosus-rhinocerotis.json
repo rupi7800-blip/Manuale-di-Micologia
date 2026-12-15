@@ -1,0 +1,309 @@
+{
+  "nomeScientifico": "Lignosus rhinocerotis",
+  "autoreTassonomico": "(Cooke) Ryvarden",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Polyporus rhinocerus",
+      "nota": "Sinonimo indicato in una rassegna etnomicologica."
+    },
+    {
+      "nome": "Lignosus rhinocerus",
+      "nota": "Grafia alternativa molto diffusa negli abstract; non è un nome distinto."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Fungo latte di tigre (traduzione dell'inglese, non un nome tradizionale)"
+    ],
+    "en": [
+      "Tiger milk mushroom",
+      "Tiger's milk fungus"
+    ],
+    "zh": [
+      {
+        "hanzi": "虎乳灵芝",
+        "pinyin": "hǔrǔ língzhī"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Il Lignosus più comune in Malesia è stato autenticato come L. rhinocerotis. L. cameronensis e L. tigris compaiono come specie distinte; L. sacer non è trattato nelle fonti consultate e non va considerato sinonimo senza verifica.",
+  "fontiNota": [
+    "lau2015",
+    "fung2019"
+  ],
+  "sintesi": "Fungo del sud-est asiatico di cui si usa lo sclerozio (la massa dura sotterranea), noto in Malesia come «latte di tigre» e adoperato dalle comunità indigene contro tosse, asma, febbre e altro. La ricerca è quasi tutta di laboratorio, su una sola cultivar coltivata (TM02) con autori legati all'azienda produttrice. Sull'uomo c'è un solo studio randomizzato, su 52 donne con tumore al seno in remissione, e gli autori riportano solo una tendenza a favore di TM02 rispetto al placebo.",
+  "ecologia": {
+    "habitat": "Non documentato negli abstract consultati; descritto come raro in natura.",
+    "substrato": "Sclerozio; il substrato naturale non è documentato nelle fonti consultate.",
+    "distribuzione": "Sud-est asiatico e Cina meridionale: Cina del sud, Thailandia, Malesia, Indonesia, Filippine e Papua Nuova Guinea.",
+    "coltivazione": "Coltivato con successo su substrato solido e in coltura liquida. La cultivar TM02 ha mostrato composizione stabile in 11 lotti in 9 anni, comparabile al selvatico."
+  },
+  "partiUsate": [
+    {
+      "parte": "Sclerozio",
+      "nota": "Parte medicinale: in tradizione se ne fa un decotto; in studio si usano polvere ed estratti."
+    },
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Usato solo in uno studio di tossicità."
+    }
+  ],
+  "forme": [
+    "polvere",
+    "estratto-acquoso",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Le comunità indigene della Malesia lo usano da secoli, secondo le rassegne. Le fonti consultate sono rassegne moderne, non testi tradizionali: la certezza è media o bassa.",
+      "usi": [
+        {
+          "uso": "Febbre, tosse, asma, intossicazione alimentare e tonico generale, e anche cancro, presso le comunità indigene della Malesia; tradizione riportata come documentata da oltre quattro secoli.",
+          "aree": [
+            "respiratorio",
+            "vitalita",
+            "oncologico"
+          ],
+          "fonti": [
+            "lau2015",
+            "kong2021"
+          ]
+        },
+        {
+          "uso": "Decotto dello sclerozio per aumentare l'attenzione durante la caccia (comunità indigene malesi).",
+          "aree": [
+            "neurocognitivo"
+          ],
+          "fonti": [
+            "seow2015"
+          ]
+        },
+        {
+          "uso": "Sclerozio sminuzzato e mescolato con acqua applicato sul seno contro il cancro al seno (popolo Kensiu, Kedah, Malesia): certezza bassa, riportato in un articolo sperimentale.",
+          "aree": [
+            "oncologico"
+          ],
+          "fonti": [
+            "ng2023"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "mtc",
+      "sintesi": "In Cina lo sclerozio compare con il nome «hurulingzhi» secondo una rassegna; senza citazioni di testi classici verificati.",
+      "usi": [
+        {
+          "uso": "Cancro del fegato, epatite cronica e ulcera gastrica secondo una rassegna sull'uso etnomedico (certezza media).",
+          "aree": [
+            "epatico",
+            "digestivo",
+            "oncologico"
+          ],
+          "fonti": [
+            "lau2015"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Nome cinese 虎乳灵芝: non confermato su fonti verificate (nelle fonti compare solo «hurulingzhi»); nome italiano e giapponese non trovati.",
+    "Famiglia da confermare in una banca dati di nomenclatura; L. sacer e L. tigris non risolti.",
+    "Uso tradizionale in medicina cinese, in Kampo o coreana: nessuna fonte primaria; uso presso gli Orang Asli: nessuna fonte etnografica primaria letta.",
+    "Oncologia: nessuno studio clinico su pazienti con tumore attivo; l'unico studio sull'uomo riguarda donne in remissione e valuta la qualità di vita.",
+    "Habitat e substrato naturali non documentati; contaminanti (metalli pesanti, micotossine) nei prodotti commerciali non trovati; interazioni e gravidanza non valutate.",
+    "Cognizione: nessuno studio umano; il dato sull'asma nell'uomo, citato da una rassegna, non è stato rintracciato in PubMed."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (beta-1,3 e beta-1,6)",
+        "classe": "Polisaccaridi",
+        "note": "Classe più studiata, con struttura ramificata e attività descritte (antiossidante, immunomodulante, antinfiammatoria, antitumorale) soprattutto in vitro e nell'animale. La composizione cambia con il metodo di estrazione.",
+        "fonti": [
+          "cai2023",
+          "cai2024"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nello sclerozio sono state identificate 16 proteine maggiori, tra cui lectine putative; un peptide di 1532 Da ha protetto cellule PC12 dalla neurotossicità da 6-OHDA in vitro.",
+        "fonti": [
+          "yap2015prot",
+          "xiong2023"
+        ]
+      },
+      {
+        "testo": "L'estratto acquoso rilassa trachea e bronchi isolati di ratto bloccando l'ingresso di calcio, non attraverso il recettore beta-2; nel topo con asma allergica riduce eosinofili, interleuchine Th2 e IgE.",
+        "fonti": [
+          "lee2018bronch",
+          "johnathan2021",
+          "muhamad2023"
+        ]
+      },
+      {
+        "testo": "Lo sclerozio imita in cellule PC12 l'attività del fattore di crescita nervoso nella crescita dei neuriti (studio in vitro).",
+        "fonti": [
+          "seow2015"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato di fase II, in doppio cieco e controllato con placebo, su 52 pazienti (26 e 26) con tumore al seno localizzato che avevano completato chirurgia e chemioterapia: TM02 1040 mg al giorno per 6 mesi. Esiti: qualità di vita e fatica. Lo stato di salute globale è cambiato in modo significativo nel tempo (effetto entro i pazienti); nel confronto con il placebo gli autori riportano solo una tendenza a miglior funzione fisica e minor fatica, e nessuna differenza significativa negli effetti collaterali. Analisi per protocollo.",
+        "fonti": [
+          "eng2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica 2026 su asma: animali con meno eosinofili, citochine Th2, IgE e rimodellamento delle vie aeree; broncorilassamento in vitro. Segnala un solo studio umano, che non è stato rintracciato in PubMed. Gli autori concludono che l'evidenza è soprattutto preclinica.",
+        "fonti": [
+          "paneerselvam2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con xenotrapianto di cellule di tumore al seno MCF7 (5 animali per gruppo): attività antitumorale di TM02. Un polisaccaride degradato ha mostrato effetti su cellule di epatocarcinoma HepG2; su cellule di carcinoma nasofaringeo i risultati sono inconcludenti.",
+        "fonti": [
+          "ng2023",
+          "cai2024",
+          "keong2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi e ratti con asma allergica trattati con l'estratto (125-500 mg/kg): meno iperreattività bronchiale, eosinofili, IgE e citochine Th2.",
+        "fonti": [
+          "johnathan2021",
+          "muhamad2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti: nessun effetto avverso con 250, 500 e 1000 mg/kg al giorno di sclerozio per 180 giorni (livello senza effetto avverso oltre 1000 mg/kg); test di Ames negativo. Con micelio fino a 3400 mg/kg al giorno per 13 settimane nessun effetto avverso.",
+        "fonti": [
+          "lee2013tox",
+          "li2021"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegne etnomicologiche e farmacologiche: solo le attività antitumorale e immunomodulante dell'estratto acquoso sono state studiate in modo esteso; antitosse e antipiretica non sono validate.",
+        "fonti": [
+          "lau2015",
+          "nallathamby2017"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Effetti antiasmatici in topi e ratti e broncorilassamento in vitro; un solo studio umano citato da una rassegna non è stato rintracciato.",
+        "fonti": [
+          "paneerselvam2026",
+          "johnathan2021",
+          "muhamad2023",
+          "lee2018bronch"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali in cellule e in un modello di xenotrapianto (5 animali per gruppo). L'unico studio sull'uomo, in donne in remissione, valuta la qualità di vita e non l'efficacia antitumorale: solo una tendenza a favore del prodotto rispetto al placebo.",
+        "fonti": [
+          "ng2023",
+          "cai2024",
+          "eng2025"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Crescita dei neuriti e protezione di cellule PC12 in vitro; nessuno studio sull'uomo.",
+        "fonti": [
+          "seow2015",
+          "xiong2023"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "tradizionale",
+        "sintesi": "Uso come tonico presso le comunità indigene malesi, riportato dalle rassegne; nessuno studio clinico.",
+        "fonti": [
+          "lau2015",
+          "kong2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Quasi tutti i dati riguardano una sola cultivar (TM02) di una azienda; diversi autori sono affiliati all'azienda: possibile conflitto di interessi, non verificato.",
+      "L'unico studio sull'uomo ha come esito principale qualità di vita e fatica, non l'efficacia antitumorale, e coinvolge donne in remissione; il confronto con il placebo mostra solo una tendenza.",
+      "Gli studi animali sono piccoli e spesso non riportano numero e dosi nell'abstract.",
+      "Tutte le sintesi si basano su abstract e metadati di PubMed."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei ratti non sono stati osservati effetti avversi con dosi molto alte e il test di mutagenesi è negativo; nel solo studio sull'uomo gli effetti collaterali non differiscono dal placebo. I dati riguardano però una cultivar specifica, in poche persone: l'assenza di segnalazioni non equivale a sicurezza. Nessun dato su gravidanza, interazioni e contaminanti.",
+    "controindicazioni": [
+      {
+        "testo": "Pazienti oncologici in trattamento attivo: non studiati. L'unico studio riguarda donne in remissione; l'uso va concordato con l'oncologo e non sostituisce le terapie.",
+        "fonti": [
+          "eng2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gravidanza e allattamento: nessun dato sull'uomo; nel ratto nessun effetto su fertilità e malformazioni a 100 mg/kg al giorno, che non basta a dimostrare la sicurezza.",
+        "fonti": [
+          "lee2013tox"
+        ]
+      },
+      {
+        "testo": "Asma: l'evidenza è preclinica e non sostituisce le terapie dell'asma.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione farmacologica documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare per terapie oncologiche.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nei ratti nessun effetto avverso dopo 180 giorni con sclerozio fino a 1000 mg/kg al giorno e dopo 13 settimane con micelio fino a 3400 mg/kg al giorno; test di Ames negativo.",
+        "fonti": [
+          "lee2013tox",
+          "li2021"
+        ]
+      },
+      {
+        "testo": "Nello studio randomizzato su donne in remissione dal tumore al seno nessuna differenza significativa negli effetti collaterali rispetto al placebo.",
+        "fonti": [
+          "eng2025"
+        ],
+        "onco": true
+      }
+    ],
+    "note": "Il fungo selvatico è descritto come raro: la coltivazione è l'alternativa al prelievo, ma la sostenibilità della raccolta non è valutata nelle fonti consultate."
+  },
+  "termini": [
+    "polisaccaridi"
+  ],
+  "slug": "lignosus-rhinocerotis"
+}

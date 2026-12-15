@@ -2217,5 +2217,733 @@
     "pmid": "21185843",
     "verifica": "pubmed",
     "id": "kumar2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sun X, Yang C, Ma Y, Zhang J, Wang L. Research progress of Auricularia heimuer on cultivation physiology and molecular biology. Front Microbiol. 2022;13:1048249.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.1048249",
+    "pmid": "36439811",
+    "verifica": "pubmed",
+    "id": "sun2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Liu M, Jiang W, Huang K, Li L, Meng Q, You X, et al. Sustainable Cultivation and Functional Bioactive Compounds of Auricularia Mushrooms: Advances, Challenges, and Future Prospects. Biology. 2025;14(11):1555.",
+    "anno": "2025",
+    "doi": "10.3390/biology14111555",
+    "pmid": "41300345",
+    "verifica": "pubmed",
+    "id": "liuM2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Tang J, He Z, Zhang B, Cheng J, Qiu W, Chen X. Structural properties, bioactivities, structure-activity relationships and bio-applications of polysaccharides from Auricularia auricula: A review. Int J Biol Macromol. 2024;280(Pt 3):135941.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.135941",
+    "pmid": "39326616",
+    "verifica": "pubmed",
+    "id": "tang2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Miao J, Regenstein JM, Qiu J, Zhang J, Zhang X, Li H. Isolation, structural characterization and bioactivities of polysaccharides and its derivatives from Auricularia: A review. Int J Biol Macromol. 2020;150:102-113.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2020.02.054",
+    "pmid": "32044370",
+    "verifica": "pubmed",
+    "id": "miao2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Liu E, Ji Y, Zhang F, Liu B, Meng X. Review on Auricularia auricula-judae as a Functional Food: Growth, Chemical Composition, and Biological Activities. J Agric Food Chem. 2021;69(6):1739-1750.",
+    "anno": "2021",
+    "doi": "10.1021/acs.jafc.0c05934",
+    "pmid": "33543932",
+    "verifica": "pubmed",
+    "id": "liu2021-33543932"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bao Z, Yao L, Zhang X, Lin S. Isolation, purification, characterization, and immunomodulatory effects of polysaccharide from Auricularia auricula on RAW264.7 macrophages. J Food Biochem. 2020;44(12):e13516.",
+    "anno": "2020",
+    "doi": "10.1111/jfbc.13516",
+    "pmid": "33051900",
+    "verifica": "pubmed",
+    "id": "bao2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fei Y, Zhang J, Yuan S, Liu Y, Wang X, Wang M. Ameliorating potential of Auricularia auricula-judae polysaccharides in mitigating hypercaloric diet-induced behavioral disorders through gut microbiota regulation. Front Nutr. 2025;12:1585778.",
+    "anno": "2025",
+    "doi": "10.3389/fnut.2025.1585778",
+    "pmid": "40510494",
+    "verifica": "pubmed",
+    "id": "fei2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Son EH, Jung DH, Shin H, Lee S, Kim Y, Lim HS. Effects of the Intestinal Status and Clinical Factors of Korean Middle-Aged People Through the Consumption of Functional Foods Containing Auricularia auricula-judae Powder: Prospective, Randomized, Open-Label, and Control Comparative Trial. Clin Nutr Res. 2025;14(1):7-16.",
+    "anno": "2025",
+    "doi": "10.7762/cnr.2025.14.1.7",
+    "pmid": "39968271",
+    "verifica": "pubmed",
+    "id": "son2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Reza MA, Hossain MA, Damte D, Jo WS, Hsu WH, Park SC. Hypolipidemic and Hepatic Steatosis Preventing Activities of the Wood Ear Medicinal Mushroom Auricularia auricula-judae (Higher Basidiomycetes) Ethanol Extract In Vivo and In Vitro. Int J Med Mushrooms. 2015;17(8):723-734.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i8.30",
+    "pmid": "26559859",
+    "verifica": "pubmed",
+    "id": "reza2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li P, Xiong C, Huang W. Gamma-Irradiation-Induced Degradation of the Water-Soluble Polysaccharide from Auricularia polytricha and Its Anti-Hypercholesterolemic Activity. Molecules. 2022;27(3):1110.",
+    "anno": "2022",
+    "doi": "10.3390/molecules27031110",
+    "pmid": "35164371",
+    "verifica": "pubmed",
+    "id": "li2022-35164371"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chai Y, Wang G, Fan L, Zhao M. A proteomic analysis of mushroom polysaccharide-treated HepG2 cells. Sci Rep. 2016;6:23565.",
+    "anno": "2016",
+    "doi": "10.1038/srep23565",
+    "pmid": "27020667",
+    "verifica": "pubmed",
+    "id": "chai2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Zhang H, Guo Y, Chen L, Liu Z, Liang J, Shi M, Gao F, Song Y, Chen J, Fu P. Epidemiology of foodborne bongkrekic acid poisoning outbreaks in China, 2010 to 2020. PLoS One. 2023;18(1):e0279957.",
+    "anno": "2023",
+    "doi": "10.1371/journal.pone.0279957",
+    "pmid": "36630445",
+    "verifica": "pubmed",
+    "id": "zhang2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Shi M, Zeng M, Genjiafu A, Zhang X, Guo L, Shang R, Zhou Z, Jian X, Yu L. Severe bongkrekic acid poisoning caused by eating spoiled Auricularia auricula: a case report. BMC Complement Med Ther. 2024;24(1):419.",
+    "anno": "2024",
+    "doi": "10.1186/s12906-024-04726-5",
+    "pmid": "39707296",
+    "verifica": "pubmed",
+    "id": "shiMD2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Gao B, Deng H, Wang Y, Zhang C, Zhu J. Detection methods and control measures of Burkholderia gladioli and its toxins: A review. J Food Sci. 2025;90(2):e17668.",
+    "anno": "2025",
+    "doi": "10.1111/1750-3841.17668",
+    "pmid": "39902981",
+    "verifica": "pubmed",
+    "id": "gao2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lau BF, Abdullah N, Aminudin N, Lee HB, et al. Ethnomedicinal uses, pharmacological activities, and cultivation of Lignosus spp. (tiger's milk mushrooms) in Malaysia - A review. J Ethnopharmacol. 2015;169:441-58.",
+    "anno": "2015",
+    "doi": "10.1016/j.jep.2015.04.042",
+    "pmid": "25937256",
+    "verifica": "pubmed",
+    "id": "lau2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Fung SY, Cheong PCH, Tan NH, Ng ST, et al. Nutritional evaluation on Lignosus cameronensis C. S. Tan, a medicinal Polyporaceae. IUBMB Life. 2019;71(7):821-826.",
+    "anno": "2019",
+    "doi": "10.1002/iub.2006",
+    "pmid": "30629799",
+    "verifica": "pubmed",
+    "id": "fung2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kong BH, Fung SY. Longitudinal Assessment of the Tiger Milk Medicinal Mushroom, Lignosus rhinocerus (Agaricomycetes), Sclerotium Cultivar: Uniformity of Bioactive Components. Int J Med Mushrooms. 2021;23(10):61-68.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021040120",
+    "pmid": "34595892",
+    "verifica": "pubmed",
+    "id": "kong2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Seow SL, Eik LF, Naidu M, David P, et al. Lignosus rhinocerotis (Cooke) Ryvarden mimics the neuritogenic activity of nerve growth factor via MEK/ERK1/2 signaling pathway in PC-12 cells. Sci Rep. 2015;5:16349.",
+    "anno": "2015",
+    "doi": "10.1038/srep16349",
+    "pmid": "26542212",
+    "verifica": "pubmed",
+    "id": "seow2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ng MJ, Kong BH, Teoh KH, Yap YH, et al. In vivo anti-tumor activity of Lignosus rhinocerus TM02 using a MCF7-xenograft NCr nude mice model. J Ethnopharmacol. 2023;304:115957.",
+    "anno": "2023",
+    "doi": "10.1016/j.jep.2022.115957",
+    "pmid": "36509254",
+    "verifica": "pubmed",
+    "id": "ng2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Cai W, Wong K, Huang Q. Isolation, structural features, rheological properties and bioactivities of polysaccharides from Lignosus rhinocerotis: A review. Int J Biol Macromol. 2023;242(Pt 1):124818.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.124818",
+    "pmid": "37178885",
+    "verifica": "pubmed",
+    "id": "cai2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cai W, Luo Y, Xue J, Guo R, et al. Effect of ultrasound assisted H2O2/Vc treatment on the hyperbranched Lignosus rhinocerotis polysaccharide: Structures, hydrophobic microdomains, and antitumor activity. Food Chem. 2024;450:139338.",
+    "anno": "2024",
+    "doi": "10.1016/j.foodchem.2024.139338",
+    "pmid": "38631210",
+    "verifica": "pubmed",
+    "id": "cai2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yap HY, Fung SY, Ng ST, Tan CS, et al. Genome-based proteomic analysis of Lignosus rhinocerotis (Cooke) Ryvarden sclerotium. Int J Med Sci. 2015;12(1):23-31.",
+    "anno": "2015",
+    "doi": "10.7150/ijms.10019",
+    "pmid": "25552915",
+    "verifica": "pubmed",
+    "id": "yap2015prot"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xiong C, Zhu Y, Luo Q, Phan CW, et al. Neuroprotective effects of a novel peptide from Lignosus rhinocerotis against 6-hydroxydopamine-induced apoptosis in PC12 cells by inhibiting NF-κB activation. Food Sci Nutr. 2023;11(5):2152-2165.",
+    "anno": "2023",
+    "doi": "10.1002/fsn3.3050",
+    "pmid": "37181320",
+    "verifica": "pubmed",
+    "id": "xiong2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee MK, Lim KH, Millns P, Mohankumar SK, et al. Bronchodilator effects of Lignosus rhinocerotis extract on rat isolated airways is linked to the blockage of calcium entry. Phytomedicine. 2018;42:172-179.",
+    "anno": "2018",
+    "doi": "10.1016/j.phymed.2018.03.025",
+    "pmid": "29655683",
+    "verifica": "pubmed",
+    "id": "lee2018bronch"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Johnathan M, Muhamad SA, Gan SH, Stanslas J, et al. Lignosus rhinocerotis Cooke Ryvarden ameliorates airway inflammation, mucus hypersecretion and airway hyperresponsiveness in a murine model of asthma. PLoS One. 2021;16(3):e0249091.",
+    "anno": "2021",
+    "doi": "10.1371/journal.pone.0249091",
+    "pmid": "33784348",
+    "verifica": "pubmed",
+    "id": "johnathan2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Muhamad SA, Safuan S, Stanslas J, Wan Ahmad WAN, et al. Lignosus rhinocerotis extract ameliorates airway inflammation and remodelling via attenuation of TGF-β1 and Activin A in a prolonged induced allergic asthma model. Sci Rep. 2023;13(1):18442.",
+    "anno": "2023",
+    "doi": "10.1038/s41598-023-45640-z",
+    "pmid": "37891170",
+    "verifica": "pubmed",
+    "id": "muhamad2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Eng JY, Ooi PL, Zafirah M, Danaee M, et al. Efficacy and safety of Lignosus rhinocerus (Cooke) Ryvarden TM02 supplementation for immune-challenged patients with localised breast cancer in remission: a randomised controlled trial. BMC Complement Med Ther. 2025;25(1):194.",
+    "anno": "2025",
+    "doi": "10.1186/s12906-025-04919-6",
+    "pmid": "40450240",
+    "verifica": "pubmed",
+    "id": "eng2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Paneerselvam GS, Al Ani S, Kalusalingam A, Lee KS, et al. Effectiveness of tiger milk mushroom (Lignosus rhinocerus) on asthma: a systematic review. BMC Pulm Med. 2026;26(1).",
+    "anno": "2026",
+    "doi": "10.1186/s12890-026-04190-6",
+    "pmid": "41877083",
+    "verifica": "pubmed",
+    "id": "paneerselvam2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Keong CY, et al. Fractionation and Biological Activities of Water-Soluble Polysaccharides from Sclerotium of Tiger Milk Medicinal Mushroom, Lignosus rhinocerotis (Agaricomycetes). Int J Med Mushrooms. 2016;18(2):141-54.",
+    "anno": "2016",
+    "doi": "10.1615/IntJMedMushrooms.v18.i2.50",
+    "pmid": "27279536",
+    "verifica": "pubmed",
+    "id": "keong2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee SS, Enchang FK, Tan NH, Fung SY, et al. Preclinical toxicological evaluations of the sclerotium of Lignosus rhinocerus (Cooke), the Tiger Milk mushroom. J Ethnopharmacol. 2013;147(1):157-63.",
+    "anno": "2013",
+    "doi": "10.1016/j.jep.2013.02.027",
+    "pmid": "23458920",
+    "verifica": "pubmed",
+    "id": "lee2013tox"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li IC, Yang BH, Lin JY, Lin S, et al. Nutritional and 13-Week Subchronic Toxicological Evaluation of Lignosus rhinocerotis Mycelium in Sprague-Dawley Rats. Int J Environ Res Public Health. 2021;18(3):1271.",
+    "anno": "2021",
+    "doi": "10.3390/ijerph18031271",
+    "pmid": "33572641",
+    "verifica": "pubmed",
+    "id": "li2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Nallathamby N, Phan CW, Seow SL, Baskaran A, et al. A Status Review of the Bioactive Activities of Tiger Milk Mushroom Lignosus rhinocerotis (Cooke) Ryvarden. Front Pharmacol. 2017;8:998.",
+    "anno": "2017",
+    "doi": "10.3389/fphar.2017.00998",
+    "pmid": "29379443",
+    "verifica": "pubmed",
+    "id": "nallathamby2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Carris LM, Peever TL, McCotter SW. Mitospore stages of Disciotis, Gyromitra and Morchella in the inland Pacific Northwest USA. Mycologia. 2015;107(4):729-744.",
+    "anno": "2015",
+    "doi": "10.3852/14-207",
+    "pmid": "25911699",
+    "verifica": "pubmed",
+    "id": "carris2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sunil C, Xu B. Mycochemical profile and health-promoting effects of morel mushroom Morchella esculenta (L.) - A review. Food Res Int. 2022;159:111571.",
+    "anno": "2022",
+    "doi": "10.1016/j.foodres.2022.111571",
+    "pmid": "35940783",
+    "verifica": "pubmed",
+    "id": "sunil2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Paul N, Slathia PS, Vaid A, Kumar R. Traditional Knowledge of Gucchi, Morchella esculenta (Ascomycetes), in Doda District, Jammu and Kashmir, India. Int J Med Mushrooms. 2018;20(5):445-450.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018025995",
+    "pmid": "29953359",
+    "verifica": "pubmed",
+    "id": "paul2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kewlani P, Tiwari D, Singh L, Balodi S, Bhatt ID. Food and Antioxidant Supplements with Therapeutic Properties of Morchella esculenta (Ascomycetes): A Review. Int J Med Mushrooms. 2023;25(9):11-29.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023049147",
+    "pmid": "37824403",
+    "verifica": "pubmed",
+    "id": "kewlani2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ajith TA, Das S, Janardhanan KK. Morchella esculenta polysaccharides: a functional food with potential immunomodulatory properties. Nat Prod Res. 2026;40(23):7571-7582 (epub 2025).",
+    "anno": "2026",
+    "doi": "10.1080/14786419.2025.2511160",
+    "pmid": "40425301",
+    "verifica": "pubmed",
+    "id": "ajith2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Teng S, Zhang Y, Jin X, Zhu Y, Li L, Huang X, Wang D, Lin Z. Structure and hepatoprotective activity of Usp10/NF-κB/Nrf2 pathway-related Morchella esculenta polysaccharide. Carbohydr Polym. 2023;303:120453.",
+    "anno": "2023",
+    "doi": "10.1016/j.carbpol.2022.120453",
+    "pmid": "36657860",
+    "verifica": "pubmed",
+    "id": "teng2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma X, Tang J, Zhang F, Song X, Chen W. Antioxidant and immunomodulatory effects of acetylated Morchella esculenta polysaccharide in DSS-induced ulcerative colitis mice. Bioorg Chem. 2025;163:108669.",
+    "anno": "2025",
+    "doi": "10.1016/j.bioorg.2025.108669",
+    "pmid": "40505321",
+    "verifica": "pubmed",
+    "id": "ma2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meng B, Zhang Y, Wang Z, Ding Q, Song J, Wang D. Hepatoprotective Effects of Morchella esculenta against Alcohol-Induced Acute Liver Injury in the C57BL/6 Mouse Related to Nrf-2 and NF-κB Signaling. Oxid Med Cell Longev. 2019;2019:6029876.",
+    "anno": "2019",
+    "doi": "10.1155/2019/6029876",
+    "pmid": "31396303",
+    "verifica": "pubmed",
+    "id": "meng2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Choudhary A, Choudhary M, Bhardwaj N, Dey S. Exploring Morchella mushrooms: a natural approach to cancer therapy. Arch Microbiol. 2026;208(7) (epub 2026 apr 20).",
+    "anno": "2026",
+    "doi": "10.1007/s00203-026-04876-9",
+    "pmid": "42007978",
+    "verifica": "pubmed",
+    "id": "choudhary2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ul Haq F, Imran M, Ullah S, Aftab U, Akhtar T, Khan AH, Ullah R, Ejaz H, Gaffar F, Khan I. Morchella conica, Morchella esculenta and Morchella delicosa Induce Apoptosis in Breast and Colon Cancer Cell Lines via Pro-apoptotic and Anti-apoptotic Regulation. Chin J Integr Med. 2025;31(10):918-927.",
+    "anno": "2025",
+    "doi": "10.1007/s11655-024-3819-0",
+    "pmid": "39225882",
+    "verifica": "pubmed",
+    "id": "ulhaq2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chouhan M, Kumar S, Ahmad SS, Aataya FS, Garg C, Kaur S. Medicinal potential of Morchella esculenta oil inhibits cancer cell proliferation, metabolite characterization through GCMS, GC×GC-TOF-MS and UHPLC-QTOF-MS. Sci Rep. 2025;15(1):33311.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-07736-6",
+    "pmid": "41006362",
+    "verifica": "pubmed",
+    "id": "chouhan2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Saviuc P, Harry P, Pulce C, Garnier R, Cochet A. Can morels (Morchella sp.) induce a toxic neurological syndrome? Clin Toxicol (Phila). 2010;48(4):365-72.",
+    "anno": "2010",
+    "doi": "10.3109/15563651003698034",
+    "pmid": "20507248",
+    "verifica": "pubmed",
+    "id": "saviuc2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Vodovar D, Le Visage L, Caré W, Langrand J, Laborde-Casterot H, French Poison Centres Research group. Severe morel mushroom poisonings in France - a nationwide French poison centres study 2010-2020. Clin Toxicol (Phila). 2024;62(6):391-395.",
+    "anno": "2024",
+    "doi": "10.1080/15563650.2024.2367657",
+    "pmid": "38912890",
+    "verifica": "pubmed",
+    "id": "vodovar2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Pfab R, Haberl B, Kleber J, Zilker T. Cerebellar effects after consumption of edible morels (Morchella conica, Morchella esculenta). Clin Toxicol (Phila). 2008;46(3):259-60.",
+    "anno": "2008",
+    "doi": "10.1080/15563650701206715",
+    "pmid": "18344109",
+    "verifica": "pubmed",
+    "id": "pfab2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lagrange E, Vernoux JP. Warning on False or True Morels and Button Mushrooms with Potential Toxicity Linked to Hydrazinic Toxins: An Update. Toxins (Basel). 2020;12(8).",
+    "anno": "2020",
+    "doi": "10.3390/toxins12080482",
+    "pmid": "32751277",
+    "verifica": "pubmed",
+    "id": "lagrange2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Simon MW, Kuai D, Yeh M, Yip L. A narrative review of toxicity after exposure to true morel (Morchella genus) and false morel (Gyromitra genus) mushroom ingestions. Clin Toxicol (Phila). 2025;63(9):609-618.",
+    "anno": "2025",
+    "doi": "10.1080/15563650.2025.2524618",
+    "pmid": "40905838",
+    "verifica": "pubmed",
+    "id": "simon2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Vohra V, Dirks A, Bonito G, James T, Carroll DK. A 19-year longitudinal assessment of gyromitrin-containing (Gyromitra spp.) mushroom poisonings in Michigan. Toxicon. 2024;247:107825.",
+    "anno": "2024",
+    "doi": "10.1016/j.toxicon.2024.107825",
+    "pmid": "38908526",
+    "verifica": "pubmed",
+    "id": "vohra2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Badshah H, Khan MU, Mumtaz AS. Elucidating Heavy Metals Concentration and Distribution in Wild Edible Morels and the Associated Soil at Different Altitudinal Zones of Pakistan: a Health Risk Implications Study. Biol Trace Elem Res. 2023;201(8):4177-4190.",
+    "anno": "2023",
+    "doi": "10.1007/s12011-022-03496-w",
+    "pmid": "36434421",
+    "verifica": "pubmed",
+    "id": "badshah2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Qin G, Liu J, Zou K, He F, Li Y, Liu R, Zhang P, Zhao G, Wang T, Chen B. Analysis of heavy metal characteristics and health risks of edible mushrooms in the mid-western region of China. Sci Rep. 2024;14(1):26960.",
+    "anno": "2024",
+    "doi": "10.1038/s41598-024-78091-1",
+    "pmid": "39506043",
+    "verifica": "pubmed",
+    "id": "qin2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kumar Y, Xu B. Bioactive compounds, health benefits, and practical applications of edible mushroom Schizophyllum commune Fr.: A decade-long critical review. Food Chem. 2025;492(Pt 3):145583.",
+    "anno": "2025",
+    "doi": "10.1016/j.foodchem.2025.145583",
+    "pmid": "40701086",
+    "verifica": "pubmed",
+    "id": "kumar2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tabata K, Ito W, Kojima T, Kawabata S, Misaki A. Ultrasonic degradation of schizophyllan, an antitumor polysaccharide produced by Schizophyllum commune Fries. Carbohydr Res. 1981;89(1):121-35.",
+    "anno": "1981",
+    "doi": "10.1016/s0008-6215(00)85234-9",
+    "pmid": "6452202",
+    "verifica": "pubmed",
+    "id": "tabata1981"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Noda K, Takeuchi S, Yajima A, et al. Clinical effect of sizofiran combined with irradiation in cervical cancer patients: a randomized controlled study. Cooperative Study Group on SPG for Gynecological Cancer. Jpn J Clin Oncol. 1992;22(1):17-25.",
+    "anno": "1992",
+    "pmid": "1573785",
+    "verifica": "pubmed",
+    "id": "noda1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kidd PM. The use of mushroom glucans and proteoglycans in cancer treatment. Altern Med Rev. 2000;5(1):4-27.",
+    "anno": "2000",
+    "pmid": "10696116",
+    "verifica": "pubmed",
+    "id": "kidd2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Borchers AT, Stern JS, Hackman RM, Keen CL, Gershwin ME. Mushrooms, tumors, and immunity. Proc Soc Exp Biol Med. 1999;221(4):281-93.",
+    "anno": "1999",
+    "doi": "10.1046/j.1525-1373.1999.d01-86.x",
+    "pmid": "10460691",
+    "verifica": "pubmed",
+    "id": "borchers1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang ZB, Tsuchiya Y, Arika T, Hosokawa M. Inhibitory effects of sizofiran on anticancer agent- or X-ray-induced sister chromatid exchanges and mitotic block in murine bone marrow cells. Jpn J Cancer Res. 1993;84(5):538-43.",
+    "anno": "1993",
+    "doi": "10.1111/j.1349-7006.1993.tb00173.x",
+    "pmid": "8320171",
+    "verifica": "pubmed",
+    "id": "yang1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Thongsiri C, Nagai-Yoshioka Y, Yamasaki R, et al. Schizophyllum commune β-glucan: Effect on interleukin-10 expression induced by lipopolysaccharide from periodontopathic bacteria. Carbohydr Polym. 2021;253:117285.",
+    "anno": "2021",
+    "doi": "10.1016/j.carbpol.2020.117285",
+    "pmid": "33278951",
+    "verifica": "pubmed",
+    "id": "thongsiri2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Okamura K, Suzuki M, Chihara T, et al. Clinical evaluation of schizophyllan combined with irradiation in patients with cervical cancer. A randomized controlled study. Cancer. 1986;58(4):865-72.",
+    "anno": "1986",
+    "doi": "10.1002/1097-0142(19860815)58:4<865::aid-cncr2820580411>3.0.co;2-s",
+    "pmid": "2941141",
+    "verifica": "pubmed",
+    "id": "okamura1986"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Okamura K, Suzuki M, Chihara T, et al. Clinical evaluation of sizofiran combined with irradiation in patients with cervical cancer. A randomized controlled study; a five-year survival rate. Biotherapy. 1989;1(2):103-7.",
+    "anno": "1989",
+    "doi": "10.1007/BF02170141",
+    "pmid": "2534912",
+    "verifica": "pubmed",
+    "id": "okamura1989"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Miyazaki K, Mizutani H, Katabuchi H, et al. Activated (HLA-DR+) T-lymphocyte subsets in cervical carcinoma and effects of radiotherapy and immunotherapy with sizofiran on cell-mediated immunity and survival. Gynecol Oncol. 1995;56(3):412-20.",
+    "anno": "1995",
+    "doi": "10.1006/gyno.1995.1073",
+    "pmid": "7705677",
+    "verifica": "pubmed",
+    "id": "miyazaki1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Fujimoto S, Furue H, Kimura T, et al. Clinical evaluation of schizophyllan adjuvant immunochemotherapy for patients with resectable gastric cancer--a randomized controlled trial. Jpn J Surg. 1984;14(4):286-92.",
+    "anno": "1984",
+    "doi": "10.1007/BF02469643",
+    "pmid": "6238190",
+    "verifica": "pubmed",
+    "id": "fujimoto1984"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Fujimoto S, Furue H, Kimura T, et al. Clinical outcome of postoperative adjuvant immunochemotherapy with sizofiran for patients with resectable gastric cancer. Eur J Cancer. 1991;27(9):1114-8.",
+    "anno": "1991",
+    "doi": "10.1016/0277-5379(91)90306-x",
+    "pmid": "1835619",
+    "verifica": "pubmed",
+    "id": "fujimoto1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Kimura Y, Tojima H, Fukase S, Takeda K. Clinical evaluation of sizofilan as assistant immunotherapy in treatment of head and neck cancer. Acta Otolaryngol Suppl. 1994;511:192-5.",
+    "anno": "1994",
+    "doi": "10.3109/00016489409128330",
+    "pmid": "7911266",
+    "verifica": "pubmed",
+    "id": "kimura1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Chaichian S, Moazzami B, Sadoughi F, et al. Functional activities of beta-glucans in the prevention or treatment of cervical cancer. J Ovarian Res. 2020;13(1):24.",
+    "anno": "2020",
+    "doi": "10.1186/s13048-020-00626-7",
+    "pmid": "32138756",
+    "verifica": "pubmed",
+    "id": "chaichian2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hanashiro J, Muraosa Y, Toyotome T, Hirose K, Watanabe A, Kamei K. Schizophyllum commune induces IL-17-mediated neutrophilic airway inflammation in OVA-induced asthma model mice. Sci Rep. 2019;9(1):19321.",
+    "anno": "2019",
+    "doi": "10.1038/s41598-019-55836-x",
+    "pmid": "31852931",
+    "verifica": "pubmed",
+    "id": "hanashiro2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Nishiyama R, Makita S, Shiotsuka M, et al. Schizophyllum commune infection following chimeric antigen receptor T-cell therapy in a patient with lymphoma. J Clin Exp Hematop. 2025;65(3):210-217.",
+    "anno": "2025",
+    "doi": "10.3960/jslrt.25043",
+    "pmid": "41016810",
+    "verifica": "pubmed",
+    "id": "nishiyama2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Hoenigl M, Salmanton-García J, Walsh TJ, et al. Global guideline for the diagnosis and management of rare mould infections: an initiative of the European Confederation of Medical Mycology in cooperation with the International Society for Human and Animal Mycology and the American Society for Microbiology. Lancet Infect Dis. 2021;21(8):e246-e257.",
+    "anno": "2021",
+    "doi": "10.1016/S1473-3099(20)30784-2",
+    "pmid": "33606997",
+    "verifica": "pubmed",
+    "id": "hoenigl2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Fernández-Caso B, Fraile AM, Rodríguez MS, Fernández I, Buendía B. [Fungal sinus infection by Schizophyllum commune: report of two clinical cases.] Rev Iberoam Micol. 2020;37(2):65-67.",
+    "anno": "2020",
+    "doi": "10.1016/j.riam.2020.02.004",
+    "pmid": "32376274",
+    "verifica": "pubmed",
+    "id": "fernandezcaso2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Kamei K, Unno H, Ito J, Nishimura K, Miyaji M. [Analysis of the cases in which Schizophyllum commune was isolated.] Nihon Ishinkin Gakkai Zasshi. 1999;40(3):175-81.",
+    "anno": "1999",
+    "doi": "10.3314/jjmm.40.175",
+    "pmid": "10423513",
+    "verifica": "pubmed",
+    "id": "kamei1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Xue C, Shen J, Song J, Yang J, Zhang S, Wang J. Pulmonary infection caused by Schizophyllum commune: a case study. Front Med (Lausanne). 2025;12:1475896.",
+    "anno": "2025",
+    "doi": "10.3389/fmed.2025.1475896",
+    "pmid": "40589965",
+    "verifica": "pubmed",
+    "id": "xue2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Tokuyasu H, Takeda K, Kawasaki Y, Sakaguchi Y, Isowa N, Shimizu E, Ueda Y. High plasma concentration of beta-D-glucan after administration of sizofiran for cervical cancer. Int J Gen Med. 2010;3:273-7.",
+    "anno": "2010",
+    "doi": "10.2147/IJGM.S12319",
+    "pmid": "21042427",
+    "verifica": "pubmed",
+    "id": "tokuyasu2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Ren S, Xu P, Dai M, Chen R, Tang H. Recurrent Pulmonary Infection Caused by Schizophyllum commune: A Case Report and Management of Inflammation. Respirol Case Rep. 2025;13(7):e70239.",
+    "anno": "2025",
+    "doi": "10.1002/rcr2.70239",
+    "pmid": "40620747",
+    "verifica": "pubmed",
+    "id": "ren2025-40620747"
   }
 ]

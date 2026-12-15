@@ -56,10 +56,10 @@ Richiede Node 22 o superiore.
 
 ## Stato dei contenuti
 
-Catalogo attuale: 17 specie (*Ganoderma lucidum*, *Hericium erinaceus*, *Ophiocordyceps sinensis*, *Cordyceps militaris*, *Trametes versicolor*, *Inonotus obliquus*, *Sanghuangporus sanghuang*, *Antrodia cinnamomea*, *Grifola frondosa*, *Lentinula edodes*, *Agaricus subrufescens*, *Wolfiporia cocos*, *Polyporus umbellatus*, *Tremella fuciformis*, *Pleurotus ostreatus*, *Sparassis crispa*, *Flammulina velutipes*).
+Catalogo attuale: 21 specie (*Ganoderma lucidum*, *Hericium erinaceus*, *Ophiocordyceps sinensis*, *Cordyceps militaris*, *Trametes versicolor*, *Inonotus obliquus*, *Sanghuangporus sanghuang*, *Antrodia cinnamomea*, *Grifola frondosa*, *Lentinula edodes*, *Agaricus subrufescens*, *Wolfiporia cocos*, *Polyporus umbellatus*, *Tremella fuciformis*, *Pleurotus ostreatus*, *Sparassis crispa*, *Flammulina velutipes*, *Auricularia auricula-judae*, *Lignosus rhinocerotis*, *Morchella esculenta*, *Schizophyllum commune*).
 
 Le citazioni moderne con PMID sono state controllate su PubMed (le schede aggiunte per ultime con verifica a campione); i testi classici e i compendi sono marcati «da verificare» finché non si confrontano con un'edizione di riferimento. Le lacune note sono elencate in ciascuna scheda.
 
 **Oncologia.** La pagina `/oncologia/` raccoglie in modo automatico le voci contrassegnate `onco: true` (studi, composti, meccanismi, cautele di sicurezza) e l'evidenza di area «oncologico» di ogni specie. Il validatore richiede che ogni specie abbia una voce di evidenza oncologica oppure una lacuna dichiarata che inizi con «Oncologia:».
 
-**Da aggiungere** (in ordine di priorità, sempre con fonti verificate): *Auricularia*, *Lignosus rhinocerotis*, *Morchella*, *Schizophyllum commune*, *Fomitopsis officinalis*, *Fomes fomentarius*, *Piptoporus betulinus*, *Armillaria mellea*, *Laetiporus*. *Psilocybe* e *Amanita muscaria* andrebbero trattati solo come note di sicurezza e di normativa, non come funghi da assumere.
+**Da aggiungere** (in ordine di priorità, sempre con fonti verificate): *Fomitopsis officinalis*, *Fomes fomentarius*, *Piptoporus betulinus*, *Armillaria mellea*, *Laetiporus*. *Psilocybe* e *Amanita muscaria* andrebbero trattati solo come note di sicurezza e di normativa, non come funghi da assumere.

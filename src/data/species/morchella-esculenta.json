@@ -1,0 +1,287 @@
+{
+  "nomeScientifico": "Morchella esculenta",
+  "autoreTassonomico": "(L.) Pers.",
+  "famiglia": "Morchellaceae",
+  "sinonimi": [
+    {
+      "nome": "Morchella conica, M. importuna, M. sextelata, M. deliciosa",
+      "nota": "Citate come specie distinte nelle fonti (cultivar coltivate e specie vicine); la relazione con M. esculenta non è risolta. Il genere è stato rivisto con la filogenesi molecolare."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Spugnola",
+      "Spugnola gialla"
+    ],
+    "en": [
+      "Morel",
+      "True morel",
+      "Yellow morel"
+    ],
+    "zh": [
+      {
+        "hanzi": "羊肚菌",
+        "pinyin": "yángdǔjūn"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "アミガサタケ",
+        "romaji": "amigasatake"
+      }
+    ]
+  },
+  "notaTassonomica": "Nella letteratura il nome «M. esculenta» è usato in senso largo per più specie di vere spugnole; molti studi non verificano la specie con metodi molecolari. Le conclusioni vanno riferite al materiale descritto dagli autori.",
+  "fontiNota": [
+    "carris2015",
+    "sunil2022"
+  ],
+  "sintesi": "Ottimo commestibile, la spugnola ha dati medicinali scarsi: nessuno studio sull'uomo, e gli effetti descritti (antiossidante, epatoprotettivo, immunomodulante, antitumorale) vengono da cellule e animali. Il punto centrale è la sicurezza: da cruda o poco cotta provoca disturbi gastrointestinali e neurologici (vertigini, instabilità), con segnalazioni gravi e due decessi in Francia nel 2010-2020. Esiste inoltre il rischio di scambio con la falsa spugnola (Gyromitra esculenta).",
+  "ecologia": {
+    "habitat": "Non documentato negli abstract consultati.",
+    "substrato": "Non documentato direttamente per questa specie nelle fonti consultate.",
+    "distribuzione": "Raccolta selvatica documentata in Pakistan e nel Jammu e Kashmir indiano; in Francia la vendita di spugnole coltivate supera quella delle selvatiche dal 2006.",
+    "coltivazione": "Coltivazione commerciale in Cina; spugnole coltivate sono importate in Francia e negli Stati Uniti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; per gli studi si ricavano polisaccaridi, olio ed estratti. Va cotto bene."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Nel Kashmir indiano si chiama «gucchi» ed è usato come alimento e rimedio popolare. Le indicazioni cinesi (羊肚菌) non sono state verificate su fonti; lo studio è etnobotanico, non su testi classici.",
+      "usi": [
+        {
+          "uso": "Disturbi gastrici e indigestione, tonico, guarigione di ferite e dolori articolari (raccolta e uso locale nel distretto di Doda, Jammu e Kashmir).",
+          "aree": [
+            "digestivo",
+            "vitalita"
+          ],
+          "fonti": [
+            "paul2018"
+          ]
+        },
+        {
+          "uso": "Infertilità, affaticamento, cancro, dolori muscolari, tosse e raffreddore, secondo una rassegna che li attribuisce a un sistema medico tradizionale non specificato (certezza bassa).",
+          "aree": [
+            "oncologico",
+            "vitalita"
+          ],
+          "fonti": [
+            "kewlani2023"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale cinese (羊肚菌), giapponese e italiano: nessuna fonte verificata; nomi cinese, giapponese e italiano da confermare su fonti primarie.",
+    "Oncologia: nessuno studio clinico su pazienti oncologici; solo cellule, animali e rassegne che dichiarano un potenziale senza dati clinici.",
+    "Cottura sicura (temperatura e tempi) non quantificata negli abstract letti.",
+    "Alcol e spugnole: nessuna fonte sull'uomo; i soli dati sono su topi con danno epatico da alcol, dove l'estratto protegge, e non provano sicurezza.",
+    "Metalli pesanti: dato specifico per M. esculenta non separato negli studi letti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi",
+        "classe": "Polisaccaridi",
+        "note": "Con massa molecolare tra 4,7 e 1391,5 kDa, fatti di xilosio, glucosio, mannosio, ramnosio e galattosio; un polisaccaride acetilato ha mostrato maggiore attività antiossidante in vitro.",
+        "fonti": [
+          "ajith2026",
+          "teng2023",
+          "ma2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Le rassegne attribuiscono ai polisaccaridi un'azione sui macrofagi attraverso le vie NF-kB e TLR-4; i dati sono sperimentali.",
+        "fonti": [
+          "ajith2026"
+        ]
+      },
+      {
+        "testo": "Un polisaccaride (MEP2) migliora nel topo il danno epatico da alcol regolando infiammazione e stress ossidativo (via Usp10/NF-kB/Nrf2).",
+        "fonti": [
+          "teng2023",
+          "meng2019"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegne su composizione e attività di M. esculenta: attività antiossidanti, antitumorali, immunomodulanti ed epatoprotettive nelle fonti citate; gli autori dichiarano che tossicità e studi clinici di sicurezza ed efficacia non sono stati valutati.",
+        "fonti": [
+          "sunil2022",
+          "kewlani2023",
+          "ajith2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegna 2026 sull'attività antitumorale di diverse Morchella: valori LC50 fino a 0,02 mg/mL in studi su cellule; nessuno studio clinico su pazienti oncologici nell'abstract.",
+        "fonti": [
+          "choudhary2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di tre specie di Morchella su cellule di tumore al seno (MCF-7) e del colon (SW-480): IC50 da 0,02 a 0,68 mg/mL con aumento di Bax e caspasi e calo di Bcl-2; l'olio di M. esculenta su cellule HeLa, HCT-116 e MCF-7 ha mostrato GI50 di 19,5-31,3 microgrammi/mL.",
+        "fonti": [
+          "ulhaq2025",
+          "chouhan2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno epatico da alcol: il corpo fruttifero riduce ALT e AST; un polisaccaride migliora il danno epatico. Un polisaccaride acetilato riduce l'infiammazione nel topo con colite da DSS. Dosi e numero di animali non riportati negli abstract.",
+        "fonti": [
+          "meng2019",
+          "teng2023",
+          "ma2025"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie di casi di intossicazione: in Francia (1976-2006) 129 casi di sindrome neurologica e 146 gastrointestinali; nel 2010-2020 446 casi per sole Morchella (83,6% disturbi gastrointestinali, 53,3% neurologici), con 8 casi di shock e 2 decessi, attribuiti a spugnole coltivate importate.",
+        "fonti": [
+          "saviuc2010",
+          "vodovar2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Sei persone con effetti cerebellari transitori (vertigini, instabilità), risolti in un giorno, dopo consumo di M. conica e M. esculenta.",
+        "fonti": [
+          "pfab2008"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione del fegato in topi con danno da alcol; nessuno studio sull'uomo.",
+        "fonti": [
+          "meng2019",
+          "teng2023"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali in cellule (mammella, colon, utero); nessuno studio clinico su pazienti oncologici.",
+        "fonti": [
+          "ulhaq2025",
+          "chouhan2025",
+          "choudhary2026"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attività immunomodulante dei polisaccaridi in modelli sperimentali (macrofagi, colite del topo).",
+        "fonti": [
+          "ajith2026",
+          "ma2025"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "tradizionale",
+        "sintesi": "Uso popolare per disturbi gastrici e indigestione nel Kashmir indiano; nessuno studio clinico.",
+        "fonti": [
+          "paul2018"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sull'uomo trovato su PubMed.",
+      "Molti studi usano estratti non standardizzati o micelio, non il fungo mangiato.",
+      "Il genere ha diversità criptica: i nomi nelle fonti sono spesso incerti.",
+      "Tossicità: dose tossica e tempo di cottura sicuro non sono quantificati negli abstract.",
+      "Tutte le sintesi si basano su abstract e metadati di PubMed."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non vanno mai mangiate crude o poco cotte, né fresche né secche: le fonti le indicano come causa di intossicazioni con vertigini, atassia e disturbi gastrointestinali, talvolta gravi (shock, due decessi in Francia 2010-2020). Non vanno raccolte senza una identificazione sicura, per il rischio di scambio con la falsa spugnola (Gyromitra), tossica. Raccolte selvatiche possono accumulare cadmio e piombo.",
+    "controindicazioni": [
+      {
+        "testo": "Consumo di spugnole crude o poco cotte, fresche o secche: evitarlo. È il principale fattore di rischio descritto da tutte le rassegne di tossicologia.",
+        "fonti": [
+          "lagrange2020",
+          "vodovar2024",
+          "simon2025"
+        ]
+      },
+      {
+        "testo": "Raccolta spontanea senza identificazione certa: rischio di scambio con la falsa spugnola (Gyromitra esculenta), che contiene gyromitrina e dà sintomi gastrointestinali spesso ritardati, poi epatici e neurologici; nella rassegna la mortalità dei casi di Gyromitra è del 28,9%.",
+        "fonti": [
+          "vohra2024",
+          "simon2025"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento e bambini: nessun dato sull'uomo; per precauzione se ne sconsiglia l'uso terapeutico.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Alcol: nessuna interazione documentata nell'uomo; i soli dati riguardano topi con danno epatico da alcol e non dimostrano sicurezza. Nessuna interazione farmacologica trovata nelle fonti consultate.",
+        "fonti": [
+          "meng2019",
+          "teng2023"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Sindrome neurologica (vertigini, instabilità o atassia, tremore, disturbi visivi, parestesie) con esordio mediano intorno a 12 ore; sintomi gastrointestinali precoci (mediana 2,3 ore) in circa la metà dei casi della rassegna di Simon 2025. Nessun decesso da Morchella era riportato fino al 2024; tre articoli del 2024 descrivono casi critici e mortali (mortalità 7,7% nei 52 casi della rassegna, contro 28,9% nei 201 casi di Gyromitra).",
+        "fonti": [
+          "simon2025"
+        ]
+      },
+      {
+        "testo": "Francia 2010-2020: 446 casi per sole Morchella, 8 con shock e 2 decessi, collegati a spugnole coltivate importate. Nei casi recenti sono descritti vomito e diarrea precoci, shock, emorragia gastrointestinale e insufficienza multiorgano.",
+        "fonti": [
+          "vodovar2024",
+          "simon2025"
+        ]
+      },
+      {
+        "testo": "Sindrome emolitica gastrointestinale descritta con spugnole crude o poco cotte.",
+        "fonti": [
+          "lagrange2020"
+        ]
+      },
+      {
+        "testo": "Metalli pesanti: in spugnole selvatiche pakistane cadmio, piombo e zinco superano in alcuni campioni i limiti, con indice di rischio sanitario inferiore a 1; in un'analisi cinese M. esculenta è tra le fonti principali di rischio da cadmio e arsenico.",
+        "fonti": [
+          "badshah2023",
+          "qin2024"
+        ]
+      }
+    ],
+    "note": "Fonti lette solo come abstract; la quota di casi dovuti a scambio con specie tossiche non è quantificata."
+  },
+  "termini": [
+    "polisaccaridi",
+    "gyromitrina"
+  ],
+  "slug": "morchella-esculenta"
+}

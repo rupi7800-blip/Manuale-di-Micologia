@@ -189,5 +189,23 @@
     "termine": "FIP-fve",
     "categoria": "composto",
     "definizione": "Proteina immunomodulante fungina (Fungal Immunomodulatory Protein) isolata da Flammulina velutipes. Gli studi sono in vitro e su animali; nessun dato clinico umano è stato trovato."
+  },
+  {
+    "slug": "sizofiran",
+    "termine": "Sizofiran (schizofillano, SPG)",
+    "categoria": "composto",
+    "definizione": "Beta-glucano purificato dal brodo di coltura di Schizophyllum commune, usato in Giappone per iniezione come adiuvante di radioterapia e chemioterapia. È un prodotto farmaceutico: non coincide con il fungo intero e non si assume per bocca come integratore."
+  },
+  {
+    "slug": "gyromitrina",
+    "termine": "Gyromitrina",
+    "categoria": "composto",
+    "definizione": "Tossina dei falsi spugnoli del genere Gyromitra (Gyromitra esculenta), associata a sintomi gastrointestinali ritardati, epatici e neurologici. Le fonti del manuale la attribuiscono ai falsi spugnoli, non alle vere spugnole (Morchella); il rischio è lo scambio fra i due."
+  },
+  {
+    "slug": "acido-bongkrekico",
+    "termine": "Acido bongkrekico",
+    "categoria": "composto",
+    "definizione": "Tossina prodotta dal batterio Burkholderia gladioli in alimenti ricchi di amidi o in funghi secchi ammollati troppo a lungo o conservati male. Non è un componente del fungo. Non esiste un antidoto specifico e la letalità riportata è alta."
   }
 ]
