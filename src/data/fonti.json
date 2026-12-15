@@ -1568,5 +1568,75 @@
     "anno": "2025",
     "verifica": "pubmed",
     "nota": null
+  },
+  {
+    "id": "msk-reishi",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Memorial Sloan Kettering Cancer Center, Integrative Medicine. About Herbs, Botanicals & Other Products: Reishi Mushroom. Scheda online.",
+    "anno": "2026",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom",
+    "verifica": "da-verificare",
+    "nota": "Scheda letta direttamente sul sito il 15 dicembre 2026; i riferimenti interni alla scheda non sono stati verificati uno per uno su PubMed e la data di aggiornamento della scheda non è indicata nella pagina letta."
+  },
+  {
+    "id": "msk-maitake",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Memorial Sloan Kettering Cancer Center, Integrative Medicine. About Herbs, Botanicals & Other Products: Maitake. Scheda online.",
+    "anno": "2026",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/maitake",
+    "verifica": "da-verificare",
+    "nota": "Scheda letta direttamente sul sito il 15 dicembre 2026; i riferimenti interni alla scheda non sono stati verificati uno per uno su PubMed e la data di aggiornamento della scheda non è indicata nella pagina letta."
+  },
+  {
+    "id": "msk-cordyceps",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Memorial Sloan Kettering Cancer Center, Integrative Medicine. About Herbs, Botanicals & Other Products: Cordyceps. Scheda online.",
+    "anno": "2026",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/cordyceps",
+    "verifica": "da-verificare",
+    "nota": "Scheda letta direttamente sul sito il 15 dicembre 2026; i riferimenti interni alla scheda non sono stati verificati uno per uno su PubMed e la data di aggiornamento della scheda non è indicata nella pagina letta."
+  },
+  {
+    "id": "msk-coriolus",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Memorial Sloan Kettering Cancer Center, Integrative Medicine. About Herbs, Botanicals & Other Products: Coriolus versicolor. Scheda online.",
+    "anno": "2026",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/coriolus-versicolor",
+    "verifica": "da-verificare",
+    "nota": "Scheda letta direttamente sul sito il 15 dicembre 2026; i riferimenti interni alla scheda non sono stati verificati uno per uno su PubMed e la data di aggiornamento della scheda non è indicata nella pagina letta."
+  },
+  {
+    "id": "msk-phellinus",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Memorial Sloan Kettering Cancer Center, Integrative Medicine. About Herbs, Botanicals & Other Products: Phellinus linteus. Scheda online.",
+    "anno": "2026",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/phellinus-linteus",
+    "verifica": "da-verificare",
+    "nota": "Scheda letta direttamente sul sito il 15 dicembre 2026; i riferimenti interni alla scheda non sono stati verificati uno per uno su PubMed e la data di aggiornamento della scheda non è indicata nella pagina letta."
+  },
+  {
+    "id": "hkcmms-lingzhi",
+    "tipo": "moderna",
+    "categoria": "farmacopea",
+    "citazione": "Department of Health, Hong Kong. Hong Kong Chinese Materia Medica Standards, vol. 9: Ganoderma (Lingzhi, 靈芝). Monografia online (PDF).",
+    "anno": "s.d.",
+    "url": "https://www.cmro.gov.hk/hkcmms/vol9/pdf_e/Ganoderma_v9_e.pdf",
+    "verifica": "da-verificare",
+    "nota": "Questa è la monografia degli standard di Hong Kong (Hong Kong Chinese Materia Medica Standards), non il testo della Farmacopea della Repubblica Popolare Cinese, che non è stato consultato. Letta direttamente il 15 dicembre 2026; l'anno dell'edizione non è stato verificato."
+  },
+  {
+    "id": "hkcmms-zhuling",
+    "tipo": "moderna",
+    "categoria": "farmacopea",
+    "citazione": "Department of Health, Hong Kong. Hong Kong Chinese Materia Medica Standards, vol. 7: Polyporus (Zhuling, 豬苓). Monografia online (PDF).",
+    "anno": "s.d.",
+    "url": "https://cmro.gov.hk/hkcmms/vol7/pdf_e/Polyporus_v7_e.pdf",
+    "verifica": "da-verificare",
+    "nota": "Questa è la monografia degli standard di Hong Kong (Hong Kong Chinese Materia Medica Standards), non il testo della Farmacopea della Repubblica Popolare Cinese, che non è stato consultato. Letta direttamente il 15 dicembre 2026; l'anno dell'edizione non è stato verificato."
   }
 ]

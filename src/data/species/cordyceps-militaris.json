@@ -194,13 +194,28 @@
       {
         "testo": "Gravidanza e allattamento: non esistono dati; per precauzione se ne sconsiglia l'uso.",
         "fonti": []
+      },
+      {
+        "testo": "La scheda MSK riguarda Cordyceps sinensis; per C. militaris il dato non è stato verificato. Tumori del sangue di tipo mieloide: MSK sconsiglia l'uso perché negli animali ha stimolato la proliferazione dei progenitori dei globuli rossi (dato animale).",
+        "fonti": [
+          "msk-cordyceps"
+        ]
       }
     ],
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di segnalazioni non equivale a sicurezza: chiedere al medico, soprattutto con antidepressivi, anticoagulanti e antidiabetici (per il Cordyceps sinensis è stata segnalata un'interazione con la sertralina).",
-        "fonti": []
+        "testo": "La scheda MSK riguarda Cordyceps sinensis; per C. militaris il dato non è stato verificato. Ipoglicemizzanti e insulina: in laboratorio effetto ipoglicemizzante additivo; rilevanza clinica da accertare (MSK).",
+        "fonti": [
+          "msk-cordyceps"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "La scheda MSK riguarda Cordyceps sinensis; per C. militaris il dato non è stato verificato. Anticoagulanti e antiaggreganti: in laboratorio inibisce l'aggregazione piastrinica; un caso di sanguinamento eccessivo dopo estrazione dentaria in chi lo usava ogni giorno come tonico (MSK).",
+        "fonti": [
+          "msk-cordyceps"
+        ]
       }
     ],
     "effettiAvversi": [

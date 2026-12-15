@@ -74,7 +74,8 @@
   ],
   "lacune": [
     "Voce Zhuling nel Shennong Bencao Jing, Kampo (Chorei) e famiglia: da verificare su fonti primarie.",
-    "Distribuzione geografica e nome italiano non verificati."
+    "Distribuzione geografica e nome italiano non verificati.",
+    "Il testo della Farmacopea della Repubblica Popolare Cinese non è stato consultato: la definizione di 豬苓 viene dagli standard di Hong Kong."
   ],
   "ricerca": {
     "composti": [
@@ -197,5 +198,9 @@
     "polisaccaridi",
     "beta-glucani"
   ],
-  "slug": "polyporus-umbellatus"
+  "slug": "polyporus-umbellatus",
+  "notaTassonomica": " Gli standard di Hong Kong definiscono Zhuling (豬苓) come lo sclerozio di Polyporus umbellatus e richiedono controlli su metalli pesanti, pesticidi e micotossine e un contenuto minimo di ergosterolo dello 0,070%.",
+  "fontiNota": [
+    "hkcmms-zhuling"
+  ]
 }

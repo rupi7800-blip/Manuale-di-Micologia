@@ -200,6 +200,12 @@
       {
         "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso.",
         "fonti": []
+      },
+      {
+        "testo": "Malattie autoimmuni (per esempio pemfigo): cautela, per un caso segnalato di peggioramento; causalità non accertata.",
+        "fonti": [
+          "msk-phellinus"
+        ]
       }
     ],
     "interazioni": [
@@ -214,6 +220,12 @@
         "testo": "Studi di tossicità sull'animale riportati in una rassegna (1 g/kg nei topi): non è un dato di sicurezza umana.",
         "fonti": [
           "lu2024"
+        ]
+      },
+      {
+        "testo": "Un caso di peggioramento della malattia autoimmune pemfigo dopo l'uso di Phellinus linteus (MSK).",
+        "fonti": [
+          "msk-phellinus"
         ]
       }
     ],

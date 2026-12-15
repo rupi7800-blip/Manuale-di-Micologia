@@ -16,6 +16,7 @@ const daVerificare = tutteLeFonti.filter((f) => f.verifica === 'da-verificare').
           <li>
             {f.citazione}
             {f.doi && <> <a href={`https://doi.org/${f.doi}`} rel="noopener">DOI</a></>}
+            {f.url && <> <a href={f.url} rel="noopener">Pagina web</a></>}
             {f.pmid && <> <a href={`https://pubmed.ncbi.nlm.nih.gov/${f.pmid}/`} rel="noopener">PMID {f.pmid}</a></>}
             {' '}<span class={`badge-verifica ${f.verifica === 'pubmed' ? '' : 'dv'}`}>{f.verifica === 'pubmed' ? 'verificata su PubMed' : 'da verificare'}</span>
             {f.nota && <div class="sottotitolo" style="font-size:.88rem">{f.nota}</div>}

@@ -144,6 +144,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
               <li id={`fonte-${f.id}`}>
                 <strong>[{numeri.get(f.id)}]</strong> {biblio(f).citazione}
                 {f.doi && <> <a href={`https://doi.org/${f.doi}`} rel="noopener">DOI</a></>}
+                {f.url && <> <a href={f.url} rel="noopener">Pagina web</a></>}
                 {f.pmid && <> <a href={`https://pubmed.ncbi.nlm.nih.gov/${f.pmid}/`} rel="noopener">PMID {f.pmid}</a></>}
                 {' '}<span class={`badge-verifica ${f.verifica === 'pubmed' ? '' : 'dv'}`}>{f.verifica === 'pubmed' ? 'verificata su PubMed' : 'da verificare'}</span>
                 {f.nota && <div class="sottotitolo" style="font-size:.88rem">{f.nota}</div>}

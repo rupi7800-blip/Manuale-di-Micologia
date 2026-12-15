@@ -199,6 +199,13 @@
         "fonti": [
           "hanselin2010"
         ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Ipoglicemizzanti: nei diabetici di tipo 2 il maitake può aumentarne l'effetto; può abbassare la glicemia (MSK). Chiedere al medico.",
+        "fonti": [
+          "msk-maitake"
+        ]
       }
     ],
     "effettiAvversi": [
@@ -212,6 +219,12 @@
         "testo": "Nessun ritiro per effetti avversi nello studio cognitivo sugli anziani.",
         "fonti": [
           "jogi2026"
+        ]
+      },
+      {
+        "testo": "Eosinofilia asintomatica segnalata (MSK).",
+        "fonti": [
+          "msk-maitake"
         ]
       }
     ],

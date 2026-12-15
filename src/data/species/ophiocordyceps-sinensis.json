@@ -262,6 +262,12 @@
       {
         "testo": "Gravidanza e allattamento: non esistono dati sufficienti; per precauzione se ne sconsiglia l'uso.",
         "fonti": []
+      },
+      {
+        "testo": "Tumori del sangue di tipo mieloide: MSK sconsiglia l'uso perché negli animali ha stimolato la proliferazione dei progenitori dei globuli rossi (dato animale).",
+        "fonti": [
+          "msk-cordyceps"
+        ]
       }
     ],
     "interazioni": [
@@ -270,6 +276,20 @@
         "testo": "Segnalazione da farmacovigilanza (revisione retrospettiva di cartelle cliniche): segnalazioni di sanguinamento gastrointestinale superiore con sertralina e Cordyceps sinensis in una revisione di segnalazioni su adattogeni e antidepressivi (1816 segnalazioni, 30 casi causali).",
         "fonti": [
           "siwek2023"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Ipoglicemizzanti e insulina: in laboratorio effetto ipoglicemizzante additivo; rilevanza clinica da accertare (MSK).",
+        "fonti": [
+          "msk-cordyceps"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Anticoagulanti e antiaggreganti: in laboratorio inibisce l'aggregazione piastrinica; un caso di sanguinamento eccessivo dopo estrazione dentaria in chi lo usava ogni giorno come tonico (MSK).",
+        "fonti": [
+          "msk-cordyceps"
         ]
       }
     ],
