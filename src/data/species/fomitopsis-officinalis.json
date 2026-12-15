@@ -1,0 +1,323 @@
+{
+  "nomeScientifico": "Fomitopsis officinalis",
+  "autoreTassonomico": "(Vill.) Bondartsev & Singer",
+  "famiglia": "Polyporaceae (da confermare: alcune fonti indicano Coriolaceae)",
+  "sinonimi": [
+    {
+      "nome": "Laricifomes officinalis",
+      "nota": "Citato come sinonimo e nome attuale in rassegne recenti."
+    },
+    {
+      "nome": "Fomes officinalis",
+      "nota": "Nome usato in uno studio sull'uso cinese della specie; l'identità con F. officinalis va confermata con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Agarico del larice"
+    ],
+    "en": [
+      "Agarikon",
+      "Quinine conk"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "La posizione del genere Fomitopsis è discussa; la famiglia indicata nelle fonti oscilla tra Polyporaceae e Coriolaceae e va confermata. I sinonimi storici Polyporus officinalis, Agaricum officinale e Boletus laricis non sono stati verificati nelle fonti consultate. Non confondere con Fomitopsis pinicola, specie diversa.",
+  "fontiNota": [
+    "kim2005",
+    "muszynska2020",
+    "bennett2026"
+  ],
+  "sintesi": "Grande fungo perenne legnoso, a forma di zoccolo, che cresce soprattutto sul larice nelle foreste vecchie. Nella farmacia europea dei secoli passati era una droga molto raccolta; oggi è una specie minacciata. Non esiste alcuno studio sull'uomo: tutto ciò che si sa viene da laboratorio, da topi e ratti e dal pesce zebra, con risultati preliminari su tumori, infezioni e infiammazione. Le tossicità storiche (purga violenta) attribuite all'acido agarico non sono confermate dalle fonti consultate.",
+  "ecologia": {
+    "habitat": "Fungo arboricolo che forma grandi corpi fruttiferi su alberi vivi o morti, tronchi caduti e ceppi; legato a foreste vecchie e ad alberi secolari.",
+    "substrato": "Associato soprattutto al larice (Larix); fungo della carie bruna del legno.",
+    "distribuzione": "Olartica (emisfero nord).",
+    "coltivazione": "Il corpo fruttifero cresce molto lentamente; il micelio si coltiva in laboratorio e viene usato in alcuni studi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Droga storica e oggetto della maggior parte degli studi chimici."
+    },
+    {
+      "parte": "Micelio coltivato",
+      "nota": "Usato in studi recenti e in integratori; composizione diversa dal corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Droga della farmacia e della medicina popolare europea del Settecento e dell'Ottocento, raccolta in grandi quantità. Le fonti consultate sono rassegne moderne: gli impieghi precisi (purgante, contro i sudori notturni, contro la tubercolosi, citazioni di Dioscoride) non sono stati confermati da fonti verificabili.",
+      "usi": [
+        {
+          "uso": "Uso nella farmacia e nella medicina popolare europea, con raccolta di massa (impiego per malattie polmonari in generale secondo una rassegna).",
+          "aree": [
+            "respiratorio"
+          ],
+          "fonti": [
+            "muszynska2020",
+            "girometta2019"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "locale",
+      "sintesi": "Presso la popolazione mongola è usato per tosse e asma, e secondo un altro studio anche per reumatismi. Riportato in introduzioni di studi di laboratorio, non in testi tradizionali.",
+      "usi": [
+        {
+          "uso": "Tosse, asma e reumatismi (Mongolia).",
+          "aree": [
+            "respiratorio"
+          ],
+          "fonti": [
+            "altannavch2022",
+            "naranmandakh2018"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "mtc",
+      "sintesi": "Uno studio riferisce l'uso come droga cinese (nome trascritto «A LI HONG») per tosse e asma e per «disperdere vento e umidità, ridurre gonfiore e dolore». La formula «pillola di agarikon» per la broncopneumopatia cronica ostruttiva è multicomponente: non si può attribuire alla sola specie.",
+      "usi": [
+        {
+          "uso": "Tosse, asma, gonfiore e dolore (droga cinese, nome trascritto).",
+          "aree": [
+            "respiratorio"
+          ],
+          "fonti": [
+            "guan2025"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso purgativo, abortivo, contro la tubercolosi e i sudori notturni, e citazioni di Dioscoride e della farmacopea antica: non confermati da fonti verificabili. L'unico riscontro è il titolo di un breve articolo del 1889 senza riassunto, non usato.",
+    "Acido agarico (agaricina): non risulta confermata come presente in questa specie nelle fonti lette; non sono state trovate fonti con dosi purgative o casi di avvelenamento. Non si possono quindi dare indicazioni di dose né di tossicità.",
+    "Oncologia: nessuno studio clinico; i dati sono su cellule, topo e pesce zebra, spesso con formulazioni composte (nanoparticelle).",
+    "Nomi: il nome italiano «agarico del larice» non è confermato da fonti; nome cinese e giapponese non confermati (nelle fonti compare solo la trascrizione «A LI HONG»).",
+    "Sinonimi storici (Polyporus officinalis, Agaricum officinale, Boletus laricis): non verificati. Famiglia da confermare.",
+    "Attività contro virus (SARS-CoV-2, influenza): una rassegna dice che la specie è stata «testata contro COVID-19», senza dati; nessuno studio specifico trovato.",
+    "Sicurezza: nessuno studio di tossicità acuta o cronica; nessun dato su gravidanza, bambini, interazioni."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpeni lanostanici",
+        "classe": "Triterpeni",
+        "note": "Isolati dai corpi fruttiferi; quattro nuovi lanostani hanno mostrato attività contro il parassita Trypanosoma congolense in vitro (IC50 7,0-27,1 µM). Triterpeni acidi sono stati studiati su cellule di tumore gastrico.",
+        "fonti": [
+          "muszynska2020",
+          "naranmandakh2018",
+          "guan2025"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (mannofucogalattano, FOBP90-1, FOBP50-1)",
+        "classe": "Polisaccaridi",
+        "note": "Un mannofucogalattano è stato caratterizzato con la risonanza magnetica nucleare; due frazioni polisaccaridiche hanno mostrato attività antitumorale nel pesce zebra, legata a immunoattivazione e inibizione dell'angiogenesi.",
+        "fonti": [
+          "golovchenko2018",
+          "liu2024-38788870",
+          "shen2024"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Steroli e composti fenolici",
+        "classe": "Steroli, fenoli",
+        "note": "Nel corpo fruttifero e nel micelio sono presenti ergosterolo, acido gallico, catechina, melatonina e altri; i fenoli sono più abbondanti nella parte apicale del cappello.",
+        "fonti": [
+          "fijalkowska2020",
+          "flores2023"
+        ]
+      },
+      {
+        "slug": "cumarine",
+        "nome": "Cumarine clorurate",
+        "classe": "Cumarine",
+        "note": "Isolate dall'estratto etanolico, hanno mostrato in vitro i valori più bassi di concentrazione minima inibente contro il complesso Mycobacterium tuberculosis. Dati solo di laboratorio.",
+        "fonti": [
+          "hwang2013",
+          "girometta2019"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I polisaccaridi FOBP90-1 e FOBP50-1 attivano il sistema immunitario e riducono l'angiogenesi in pesci zebra con tumore; nel modello cellulare di tumore gastrico MKN-45 estratti di polisaccaridi e acidi triterpenici bloccano il ciclo cellulare in fase G1 e attivano l'apoptosi (caspasi 3).",
+        "fonti": [
+          "liu2024-38788870",
+          "shen2024",
+          "guan2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il micelio modula in vitro le risposte immunitarie di cellule mononucleate del sangue umano, in condizioni basali e dopo stimolo con lipopolisaccaride; è stata descritta anche attività antiossidante e chelante del ferro. Lo studio è di autori legati a un'azienda produttrice.",
+        "fonti": [
+          "doar2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Nessuno studio sull'uomo con questa specie da sola è stato trovato nelle fonti consultate.",
+        "fonti": [
+          "muszynska2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar: dieta con 0, 100, 250 o 500 mg/kg di liofilizzato per 3 settimane. Alla dose di 250 mg/kg minore immobilità nel test del nuoto forzato e effetto ansiolitico e di tipo antidepressivo, confrontato con la fluoxetina. Numero di animali non riportato.",
+        "fonti": [
+          "trofimiuk2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Pesce zebra transgenico con tumore: due frazioni polisaccaridiche (FOBP90-1 e FOBP50-1) con effetto antitumorale legato a immunoattivazione e inibizione dell'angiogenesi. Studio su pesce, non su mammiferi.",
+        "fonti": [
+          "liu2024-38788870",
+          "shen2024"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con broncopneumopatia indotta da fumo di sigaretta: la formula multicomponente «pillola di agarikon» migliora la funzione polmonare e riduce l'infiammazione. Non è uno studio sulla sola specie.",
+        "fonti": [
+          "keremu2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule di tumore gastrico MKN-45: polisaccaridi e acidi triterpenici con IC50 41,26 µg/mL a 24 ore e 16,21 µg/mL a 48 ore. Cellule HepG2 (fegato): la frazione cloroformica induce apoptosi. Cellule A549, DU145 e A375: estratti di corpo fruttifero e micelio con effetto antiproliferativo e antiossidante.",
+        "fonti": [
+          "guan2025",
+          "altannavch2022",
+          "fijalkowska2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antibatterica e antifungina di estratti di cappello e imenoforo (concentrazione minima inibente inferiore a 100 µg/mL per la maggior parte delle specie testate); sul micobatterio della tubercolosi le cumarine clorurate hanno mostrato attività, senza dati clinici.",
+        "fonti": [
+          "flores2023",
+          "hwang2013"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegna sulle proprietà antimicrobiche e sui metaboliti: attività antibatterica, antifungina e antivirale soprattutto in vitro; nessun dato clinico.",
+        "fonti": [
+          "girometta2019"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegna su composizione, attività biologiche e stato di conservazione della specie, considerata minacciata.",
+        "fonti": [
+          "muszynska2020"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali in cellule (stomaco, fegato, polmone, prostata, melanoma) e nel pesce zebra; nessuno studio sull'uomo.",
+        "fonti": [
+          "guan2025",
+          "altannavch2022",
+          "liu2024-38788870",
+          "shen2024"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Modulazione delle risposte immunitarie in cellule umane in vitro e immunoattivazione nel pesce zebra; studio di autori legati a un'azienda.",
+        "fonti": [
+          "doar2026",
+          "shen2024"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "tradizionale",
+        "sintesi": "Uso tradizionale per tosse e asma (Mongolia, Cina). L'unico studio animale riguarda una formula multicomponente.",
+        "fonti": [
+          "altannavch2022",
+          "keremu2024"
+        ]
+      },
+      {
+        "area": "sonno-stress",
+        "livello": "preclinica",
+        "sintesi": "Un solo studio sul ratto, effetto ansiolitico e di tipo antidepressivo a 250 mg/kg.",
+        "fonti": [
+          "trofimiuk2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo, nemmeno un caso clinico.",
+      "La maggior parte dei dati è su cellule o pesce zebra; alcuni studi usano nanoparticelle o formulazioni composte, i cui effetti non si possono attribuire al solo fungo.",
+      "Autori di uno studio sul micelio legati a un'azienda produttrice.",
+      "Quasi tutte le fonti sono state lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non ci sono dati di sicurezza sull'uomo né studi di tossicità sull'animale. Gli effetti purganti attribuiti in passato all'acido agarico non sono confermati dalle fonti consultate. La specie è minacciata: non va raccolta in natura.",
+    "controindicazioni": [
+      {
+        "testo": "Nessun dato su gravidanza, allattamento, bambini, malattie del fegato o del rene: evitare l'uso in assenza di indicazioni mediche.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: non esistono dati sull'uomo. Non va usato al posto delle terapie né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare per terapie oncologiche.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso riportato nelle fonti lette; non sono stati trovati studi di tossicità acuta o cronica.",
+        "fonti": []
+      }
+    ],
+    "note": "Specie minacciata, legata a foreste vecchie: non raccoglierla in natura. Prodotti commerciali a base di micelio hanno composizione diversa dal corpo fruttifero."
+  },
+  "termini": [
+    "polisaccaridi",
+    "triterpenoidi",
+    "ergosterolo"
+  ],
+  "slug": "fomitopsis-officinalis"
+}

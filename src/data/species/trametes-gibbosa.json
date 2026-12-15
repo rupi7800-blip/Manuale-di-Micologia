@@ -1,0 +1,165 @@
+{
+  "nomeScientifico": "Trametes gibbosa",
+  "autoreTassonomico": "(Pers.) Fr.",
+  "famiglia": "Polyporaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Lenzites gibbosa",
+      "nota": "Nome usato in alcuni articoli, indicato come sinonimo; non confermato da una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo del legno a carie bianca, citato soprattutto per enzimi. Non confondere con Trametes versicolor.",
+  "fontiNota": [
+    "doskocil2016",
+    "bakhshi2023"
+  ],
+  "sintesi": "Fungo del legno a carie bianca. Dati medici solo di laboratorio: un estratto ha stimolato i globuli bianchi umani in provetta, un polisaccaride attiva il recettore TLR4, un polisaccaride extracellulare ha ridotto glicemia e lipidi in topi diabetici. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Principale fungo a carie bianca nel nord-est della Cina secondo una fonte.",
+    "substrato": "Legno.",
+    "distribuzione": "Nord-est della Cina (una fonte).",
+    "coltivazione": "Fermentazione sommersa per polisaccaridi; fermentazione solida su bucce d'uva."
+  },
+  "partiUsate": [
+    {
+      "parte": "Estratti etanolici e metanolici",
+      "nota": "Studi su cellule."
+    },
+    {
+      "parte": "Polisaccaride extracellulare (da coltura)",
+      "nota": "Studiato nel topo diabetico e su cellule."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso tradizionale documentato nelle fonti consultate.",
+    "Nomi comuni non trovati; autorità e famiglia da confermare.",
+    "Oncologia: nessuno studio clinico; solo dati di laboratorio.",
+    "Dose e numero di animali dello studio sul topo diabetico non riportati nel riassunto.",
+    "Il dato sulle cellule del colon riguarda lo scarto d'uva biotrasformato con il fungo, non il fungo puro.",
+    "Studi sull'uomo: nessuno trovato nelle fonti consultate."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi extracellulari (TGP, Fr-I)",
+        "classe": "Polisaccaridi",
+        "note": "La frazione TGP, ricca di glucosio, attiva il recettore TLR4 in vitro; la frazione di alto peso molecolare Fr-I ha mostrato effetto ipoglicemizzante nel topo.",
+        "fonti": [
+          "bakhshi2023",
+          "ma2013"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride TGP attiva in modo dose-dipendente il recettore TLR4 e aumenta l'interleuchina-8 in cellule HEK-Blue.",
+        "fonti": [
+          "bakhshi2023"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con diabete da streptozotocina: il polisaccaride extracellulare riduce glicemia del 17,4%, colesterolo totale del 14,0% e trigliceridi del 12,6%. Numero di animali e dose non riportati.",
+        "fonti": [
+          "ma2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico: aumento del 181% della fagocitosi dei granulociti umani. Scarto d'uva biotrasformato con il fungo a 2,5 mg/mL: crescita di cellule di tumore del colon ridotta di oltre il 60%. Estratto metanolico: citotossicità debole su HeLa e SMMC-7721; attività antibatterica e antifungina (concentrazione minima inibente 4,0-20 mg/mL); inibizione della sporulazione di Eimeria con picco del 34%.",
+        "fonti": [
+          "doskocil2016",
+          "miskovic2023",
+          "ren2006",
+          "appiah2017",
+          "buba2026"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Stimolazione di globuli bianchi umani e attivazione di TLR4 in provetta.",
+        "fonti": [
+          "doskocil2016",
+          "bakhshi2023"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Un solo studio sul topo diabetico, con riduzione di glicemia e lipidi.",
+        "fonti": [
+          "ma2013"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti deboli o indiretti su linee tumorali; nessun dato sull'uomo.",
+        "fonti": [
+          "miskovic2023",
+          "ren2006"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Effetti in cellule non dimostrano effetti sull'uomo.",
+      "Un risultato riguarda un estratto di scarto d'uva biotrasformato, non il fungo."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono dati di sicurezza sull'uomo né studi di tossicità sull'animale. Nei dati di laboratorio la citotossicità è debole.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie del fegato o del rene: nessun dato; evitare senza indicazione medica.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato sull'uomo. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare per terapie oncologiche.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso clinico riportato nelle fonti lette.",
+        "fonti": [
+          "ren2006"
+        ]
+      }
+    ],
+    "note": "Specie studiata soprattutto per enzimi e usi industriali: la letteratura medica è scarsa e solo di laboratorio."
+  },
+  "termini": [
+    "polisaccaridi"
+  ],
+  "slug": "trametes-gibbosa"
+}

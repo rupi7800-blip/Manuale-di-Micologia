@@ -1,0 +1,370 @@
+{
+  "nomeScientifico": "Trametes robiniophila",
+  "autoreTassonomico": "Murr. (da confermare con una fonte tassonomica)",
+  "famiglia": "Polyporaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Vanderbylia robiniophila",
+      "nota": "Compare solo tra le parole chiave di un articolo; sinonimia non confermata."
+    },
+    {
+      "nome": "Trametes robinophila",
+      "nota": "Grafia con refuso presente in alcuni riassunti, non un nome diverso."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Huaier",
+      "Huaier granule"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome comune Huaier (trascrizione cinese) indica questo fungo. Non va confuso con Trametes versicolor (coda di tacchino) né con Auricularia: una meta-analisi sul Huaier nei tumori gastrointestinali ne parla nel titolo come «Auricularia auricula (Huaier)», ma gli indici bibliografici la collocano sotto Trametes; è un'incongruenza dei titoli, non una prova che sia un'altra specie. I prodotti studiati sono estratti acquosi industriali (il «granulato di Huaier»), non il fungo come alimento.",
+  "fontiNota": [
+    "ma2018",
+    "li2022-35991644"
+  ],
+  "sintesi": "Fungo della medicina tradizionale cinese, usato in oncologia come adiuvante sotto forma di granulato di estratto acquoso. È la specie con più prove cliniche di tutto il manuale per un'indicazione oncologica: un grande studio randomizzato (1044 pazienti) su carcinoma epatico dopo intervento, con meno recidive rispetto a nessun trattamento, e molti studi osservazionali e meta-analisi cinesi. Le prove restano limitate: gli studi sono quasi tutti cinesi, in aperto o retrospettivi, la qualità delle meta-analisi è bassa, e una meta-analisi di rete degli studi randomizzati non ha mostrato un beneficio significativo. Per tumori del colon-retto, del polmone e del seno triplo negativo non esistono studi randomizzati nelle fonti consultate.",
+  "ecologia": {
+    "habitat": "Non documentato nei riassunti consultati.",
+    "substrato": "Non documentato; la parte usata è il corpo fruttifero essiccato.",
+    "distribuzione": "Non documentata nelle fonti consultate.",
+    "coltivazione": "Da verificare: i prodotti in commercio sono estratti industriali."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero essiccato",
+      "nota": "Materia prima per l'estratto acquoso."
+    },
+    {
+      "parte": "Granulato di Huaier (estratto acquoso)",
+      "nota": "Il prodotto usato negli studi clinici, con altre sostanze di supporto."
+    },
+    {
+      "parte": "Polisaccaridi e proteoglicani purificati (TPG-1, PS-T)",
+      "nota": "Usati in studi di laboratorio, non come prodotto clinico."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Descritto in una mini-rassegna come medicamento cinese «usato da più di 1600 anni»; il dato è di una rassegna moderna, non di un testo tradizionale verificato. Oggi si usa soprattutto come adiuvante nelle terapie oncologiche integrate.",
+      "usi": [
+        {
+          "uso": "Adiuvante nelle terapie oncologiche (granulato di estratto), uso moderno nella medicina cinese integrata.",
+          "aree": [
+            "oncologico"
+          ],
+          "fonti": [
+            "li2022-35991644",
+            "wang2026-42064805"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Nome cinese: nelle fonti compare solo la trascrizione «Huaier»; i caratteri cinesi e il nome giapponese non sono verificati.",
+    "Identità: il titolo della meta-analisi ma2018 parla di Auricularia; qui è usata come studio sul Huaier perché gli indici bibliografici la collocano sotto Trametes e il termine è «Huaier», ma l'identità del materiale studiato va confermata con il testo completo.",
+    "Oncologia: nessuno studio randomizzato trovato per tumori del colon-retto, del polmone, del seno triplo negativo e del rene; per il colon-retto e il polmone ci sono solo dati di laboratorio e rassegne; per il rene nessun risultato. Alcuni studi clinici citati da fonti non sono stati letti.",
+    "Conflitti di interesse e finanziamenti degli studi clinici: non verificati (i riassunti non li riportano). Il granulato è un prodotto commerciale cinese.",
+    "Dosi cliniche, durata e composizione standardizzata del granulato: non riportate nei riassunti letti; le dosi disponibili sono di topi e ratti.",
+    "Stato regolatorio: una fonte lo definisce farmaco antitumorale «di classe I» in Cina; non è una fonte regolatoria e non è verificato.",
+    "Numeri non confermati nei riassunti: gli intervalli di fiducia di alcune coorti, la direzione di un rapporto di rischio in uno studio sul seno (zhang2019) e il confronto di sopravvivenza a un anno di una meta-analisi (zhou2025) non sono riportati con chiarezza e non sono riportati qui.",
+    "Interazioni farmacocinetiche: nessuno studio trovato; si conoscono solo associazioni testate negli studi.",
+    "Una correzione è stata pubblicata per lo studio di tossicità sui polisaccaridi (shi2026): il contenuto della correzione non è stato letto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "proteoglicani",
+        "nome": "Proteoglicano TPG-1",
+        "classe": "Proteoglicano",
+        "note": "Isolato dall'estratto acquoso: carboidrati circa 44%, proteine circa 41%, massa circa 56 kDa. Attiva i macrofagi tramite TLR4 con NF-κB e MAPK; ha mostrato effetto antitumorale in cellule HepG2 e nel topo con tumore H22. Dati di laboratorio.",
+        "fonti": [
+          "yang2019"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (PS-T, HP)",
+        "classe": "Polisaccaridi",
+        "note": "PS-T è indicato come componente attivo principale del granulato in studi di laboratorio; i polisaccaridi sensibilizzano le cellule a oxaliplatino e agli inibitori dei checkpoint immunitari in cellule e topi. Dati non clinici.",
+        "fonti": [
+          "gou2022",
+          "li2025b",
+          "wang2026-42064805"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Equolo e acido chenodesossicolico (metaboliti del microbiota)",
+        "classe": "Metaboliti microbici",
+        "note": "Nel topo l'equolo, prodotto da batteri intestinali del genere Adlercreutzia, risulta mediatore dell'effetto del granulato contro il carcinoma epatico; un altro metabolita, l'acido chenodesossicolico, è indicato come possibile mediatore per i polisaccaridi. Solo dati preclinici.",
+        "fonti": [
+          "wei2026",
+          "li2025b"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "In modelli di laboratorio l'estratto o i polisaccaridi riducono la proliferazione e la migrazione di cellule tumorali, modulano il microbiota intestinale e l'immunità del tumore e rendono più sensibili le cellule a chemioterapici (oxaliplatino, cisplatino con rapamicina) e a farmaci anti-PD-1 e anti-PD-L1 in topi e organoidi. Sono dati preclinici: non dimostrano gli stessi effetti sull'uomo.",
+        "fonti": [
+          "chen2025",
+          "zhou2026",
+          "huo2025",
+          "wang2026b",
+          "hu2016",
+          "chen2018b",
+          "li2024-39299097"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato multicentrico di fase IV (39 centri): 1044 pazienti dopo asportazione di carcinoma epatocellulare, assegnati 2 a 1 al granulato di Huaier (686) o a nessun ulteriore trattamento (316) per massimo 96 settimane. Sopravvivenza libera da recidiva media 75,5 contro 68,5 settimane (rapporto di rischio 0,67; intervallo di confidenza al 95% 0,55-0,81); sopravvivenza globale 95,19% contro 91,46% (p=0,0207); recidiva extraepatica 8,60% contro 13,61%. Il confronto è con nessun trattamento (nessun placebo); registro NCT01770431.",
+        "fonti": [
+          "chen2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato piccolo su 62 pazienti con carcinoma epatico primario trattati con chemioembolizzazione: Huaier (31) contro lobaplatino (31). Sopravvivenza a 12 mesi 93,5% contro 80,6% (differenza significativa), sopravvivenza mediana 20,6 contro 17,1 mesi (non significativa), risposta obiettiva a 6 e 12 mesi superiore nel gruppo Huaier; nessuna differenza significativa negli eventi avversi correlati.",
+        "fonti": [
+          "zhao2017"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco in 4 settimane, con granulato di Huaier (nome Huaiqihuang nel riassunto) o placebo in aggiunta a un rimedio cinese per la psoriasi lieve-moderata: miglioramento significativo di PASI 50, 75 e 90, della superficie interessata, del giudizio medico e della qualità di vita dermatologica; il riassunto parla di effetto preliminare. Numero di partecipanti non riportato nel riassunto.",
+        "fonti": [
+          "su2018"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Coorte prospettica su pazienti con carcinoma epatocellulare non operabile in terapia mirata più immunoterapia, con o senza Huaier: sopravvivenza libera da progressione mediana 8,9 contro 5 mesi (rapporto di rischio 0,50). Eventi avversi senza differenze significative (ipertensione, proteinuria, alterazioni del fegato, diarrea).",
+        "fonti": [
+          "li2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Coorti retrospettive o con appaiamento dei pazienti (punteggio di propensione) su carcinoma epatocellulare dopo resezione o ablazione: benefici di sopravvivenza o di recidiva nei gruppi con Huaier in più studi (per esempio sopravvivenza a 5 anni 72,2% contro 53,7% dopo ablazione con microonde; recidive meno frequenti con chemioembolizzazione), ma anche un'ablazione precoce in cui la sopravvivenza globale a 3 anni non differiva (54,5% contro 51,4%). Esposti a distorsioni di selezione.",
+        "fonti": [
+          "luo2023",
+          "shi2023",
+          "wang2021",
+          "wu2024",
+          "xie2024",
+          "liu2025",
+          "liu2026-42769404"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studi retrospettivi su tumori della mammella (sopravvivenza libera da malattia mediana 112,61 contro 91,43 mesi in uno studio con 284 pazienti; un'altra coorte con appaiamento riporta rapporti di rischio favorevoli) e dello stomaco (stadio IIb con Huaier più chemioterapia a base di S-1: sopravvivenza migliore). Il rapporto di rischio del primo studio nel riassunto è scritto in modo ambiguo e non è riportato qui.",
+        "fonti": [
+          "zhang2019",
+          "guo2025-38269479",
+          "qi2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Due casi clinici: un carcinoma epatocellulare con invasione della vena cava e metastasi polmonari con risposta completa dopo chemioembolizzazione e Huaier (nessuna recidiva a 36 mesi dalla sospensione); un carcinoma colorettale di stadio III vivo oltre 8 anni dopo chirurgia, oxaliplatino e Huaier. Singoli casi, non attribuibili al solo Huaier.",
+        "fonti": [
+          "zhou2021",
+          "ajayi2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 33 studi con 2884 pazienti con tumori gastrointestinali: aumento della risposta al trattamento e della sopravvivenza a 0,5, 1 e 2 anni, funzione immunitaria migliore, senza più eventi avversi. Nel titolo il prodotto è indicato come «Auricularia auricula (Huaier)», vedi lacune.",
+        "fonti": [
+          "ma2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi su tumori della mammella (27 studi, 2562 pazienti): migliorati risposta, qualità di vita, sopravvivenza globale a 2, 3 e 5 anni e sopravvivenza libera da malattia; minore mielosoppressione ed epatotossicità. Meta-analisi su carcinoma epatico (24 studi, 2664 casi): recidive ridotte (rischio relativo 0,76), eventi avversi ridotti, ma qualità delle prove bassa o molto bassa. Un'altra meta-analisi su 4577 pazienti con carcinoma epatico: recidive ridotte (odds ratio 0,65).",
+        "fonti": [
+          "yao2020",
+          "zhang2021",
+          "zhou2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di rete di 32 studi randomizzati su carcinoma epatocellulare dopo resezione: il Huaier non ha mostrato beneficio significativo su recidiva e sopravvivenza rispetto a nessun trattamento, a differenza di chemioembolizzazione e radioterapia interna. Una seconda meta-analisi di rete su pazienti in chemioembolizzazione indica una risposta obiettiva maggiore (odds ratio 1,47) ma senza differenza nel controllo di malattia.",
+        "fonti": [
+          "ye2023",
+          "jiang2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 29 studi randomizzati (2206 pazienti oncologici): aumento di linfociti CD3+ e CD4+, rapporto CD4+/CD8+, immunoglobuline e cellule NK; effetto sui CD8+ non significativo; gli autori segnalano difetti metodologici. Revisione sistematica di 56 studi (4832 pazienti): in carcinoma epatico con chemioembolizzazione sopravvivenza globale con rapporto di rischio 0,68 (due studi randomizzati, certezza moderata); studi per lo più di un solo centro e in aperto.",
+        "fonti": [
+          "zang2024",
+          "wang2026-42064805"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica dei funghi medicinali in oncologia che include anche studi sul Huaier.",
+        "fonti": [
+          "narayanan2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi e modelli sperimentali: il granulato e i suoi polisaccaridi riducono la crescita di tumori epatici, del colon e del polmone, modulano il microbiota intestinale e aumentano l'effetto di oxaliplatino e dell'immunoterapia; un estratto riduce la colite associata a tumore. Numero di animali e dosi spesso non riportati nei riassunti.",
+        "fonti": [
+          "wei2026",
+          "li2025b",
+          "chen2025",
+          "zhou2026",
+          "li2024-39299097",
+          "sun2017",
+          "zou2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Tossicità del polisaccaride purificato nel ratto: dose letale per bocca stimata oltre 10 000 mg/kg; in 90 giorni a 250-1000 mg/kg nessuna lesione d'organo e variazioni biochimiche minime giudicate fisiologiche. Una correzione dell'articolo è stata pubblicata (non letta).",
+        "fonti": [
+          "shi2026"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Mini-rassegna sul colon-retto: l'estratto agisce su apoptosi, migrazione cellulare, cellule staminali del tumore e angiogenesi; dati di laboratorio.",
+        "fonti": [
+          "li2022-35991644"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un grande studio randomizzato (1044 pazienti) mostra meno recidive con Huaier dopo asportazione di carcinoma epatocellulare, ma il confronto è con nessun trattamento e l'indagine resta cinese; uno studio piccolo e molti studi osservazionali sono favorevoli; una meta-analisi di rete degli studi randomizzati non vede beneficio significativo e le meta-analisi hanno qualità bassa. Per altri tumori mancano studi randomizzati.",
+        "fonti": [
+          "chen2018",
+          "zhao2017",
+          "ye2023",
+          "wang2026-42064805",
+          "zhang2021",
+          "ma2018"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "In pazienti oncologici una meta-analisi di studi randomizzati riporta aumento di cellule T helper, NK e immunoglobuline; sono indicatori di laboratorio, non esiti clinici, e gli studi hanno difetti metodologici.",
+        "fonti": [
+          "zang2024",
+          "wang2026-42064805"
+        ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio randomizzato in doppio cieco di 4 settimane nella psoriasi lieve-moderata, descritto come preliminare; il prodotto è un granulato di Huaier in associazione a un rimedio cinese.",
+        "fonti": [
+          "su2018"
+        ]
+      }
+    ],
+    "limiti": [
+      "Quasi tutti gli studi clinici sono cinesi, in aperto o retrospettivi, con rischio di distorsioni.",
+      "Un solo studio randomizzato grande (carcinoma epatocellulare dopo resezione), con confronto contro nessun trattamento e non contro placebo.",
+      "Le meta-analisi includono studi eterogenei, spesso in cinese, con qualità delle prove bassa o molto bassa; una meta-analisi di rete non conferma il beneficio.",
+      "Il prodotto è un granulato commerciale: composizione e dosi non descritte nei riassunti.",
+      "Conflitti di interesse non verificati.",
+      "Quasi tutte le fonti sono state lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Negli studi clinici letti gli eventi avversi del granulato non differiscono in modo significativo dai gruppi di controllo, e alcune meta-analisi riportano meno mielosoppressione ed epatotossicità; nel ratto il polisaccaride purificato non mostra tossicità d'organo fino a 1000 mg/kg per 90 giorni. Mancano dati su gravidanza, bambini e malattie del fegato o del rene, e nessuno studio di interazione farmacocinetica.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, insufficienza epatica o renale: nessun dato nelle fonti lette; evitare senza indicazione medica.",
+        "fonti": []
+      },
+      {
+        "testo": "Non sostituisce chirurgia, chemioterapia, terapie mirate o immunoterapia: negli studi è sempre stato usato in aggiunta alle cure, decise dall'oncologo. Non sospendere né rimandare le cure.",
+        "fonti": [
+          "chen2018",
+          "wang2026-42064805"
+        ],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Negli studi è stato associato a chemioembolizzazione, lenvatinib, terapia mirata con immunoterapia, oxaliplatino e S-1 senza segnali di tossicità aggiuntiva nei riassunti letti; in laboratorio potenzia oxaliplatino, cisplatino e farmaci anti-PD-1 e anti-PD-L1. Non esistono studi di interazione farmacocinetica né dati su anticoagulanti: ogni associazione va concordata con l'oncologo.",
+        "fonti": [
+          "liu2025",
+          "jiang2026",
+          "huo2025",
+          "zhou2026",
+          "li2025"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nella coorte con terapia mirata e immunoterapia gli eventi più comuni (ipertensione, proteinuria, alterazioni epatiche, diarrea) non differivano tra i gruppi; in una coorte dopo ablazione nausea e vomito più frequenti nel gruppo con Huaier, senza significatività; una meta-analisi sul seno riporta meno mielosoppressione ed epatotossicità e un'altra sul fegato meno eventi avversi.",
+        "fonti": [
+          "li2025",
+          "wang2021",
+          "yao2020",
+          "zhang2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Ratto: dose letale stimata per bocca oltre 10 000 mg/kg per il polisaccaride purificato; in 90 giorni a 250-1000 mg/kg nessuna lesione degli organi.",
+        "fonti": [
+          "shi2026"
+        ]
+      }
+    ],
+    "note": "I dati di sicurezza riguardano il granulato commerciale negli studi clinici; i dati sul ratto riguardano il solo polisaccaride purificato. Non vale per estratti non standardizzati."
+  },
+  "termini": [
+    "polisaccaridi",
+    "proteoglicani"
+  ],
+  "slug": "trametes-robiniophila"
+}

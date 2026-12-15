@@ -68,7 +68,9 @@ for (const { file, dati: s } of specie) {
     for (const a of aree ?? []) if (!(a in vocab.aree)) err(d, `${dove}: area sconosciuta "${a}"`);
   };
 
-  if (!s.tradizioni?.length) err(d, 'nessuna tradizione');
+  // Una specie senza uso tradizionale documentato è ammessa solo se la lacuna è dichiarata («Uso tradizionale: …»).
+  if (!s.tradizioni?.length && !(s.lacune ?? []).some((l) => l.startsWith('Uso tradizionale:')))
+    err(d, 'nessuna tradizione e nessuna lacuna «Uso tradizionale:»');
   for (const t of s.tradizioni ?? []) {
     if (!(t.tradizione in vocab.tradizioni)) err(d, `tradizione sconosciuta: ${t.tradizione}`);
     if (!t.usi?.length && !stringa(t.sintesi)) err(d, `tradizione ${t.tradizione}: nessun uso e nessuna sintesi`);

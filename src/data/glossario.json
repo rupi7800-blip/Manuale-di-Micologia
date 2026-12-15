@@ -207,5 +207,29 @@
     "termine": "Acido bongkrekico",
     "categoria": "composto",
     "definizione": "Tossina prodotta dal batterio Burkholderia gladioli in alimenti ricchi di amidi o in funghi secchi ammollati troppo a lungo o conservati male. Non è un componente del fungo. Non esiste un antidoto specifico e la letalità riportata è alta."
+  },
+  {
+    "slug": "melanine",
+    "termine": "Melanine",
+    "categoria": "composto",
+    "definizione": "Pigmenti scuri di alto peso molecolare presenti nei funghi (per esempio nel corpo fruttifero legnoso di Fomes fomentarius), spesso legati ai glucani in complessi melanina-glucano. In laboratorio hanno mostrato attività antiossidante e antibatterica; non esistono dati sull'uomo."
+  },
+  {
+    "slug": "proteoglicani",
+    "termine": "Proteoglicani",
+    "categoria": "composto",
+    "definizione": "Molecole formate da una parte zuccherina (polisaccaride) legata a una parte proteica. Nel Huaier (Trametes robiniophila) è stato descritto il proteoglicano TPG-1, studiato in cellule e nel topo."
+  },
+  {
+    "slug": "cumarine",
+    "termine": "Cumarine",
+    "categoria": "composto",
+    "definizione": "Piccole molecole di origine vegetale o fungina con un anello benzopironico. Nelle ricerche di laboratorio su alcuni funghi (per esempio Fomitopsis officinalis) le cumarine clorurate hanno mostrato attività contro batteri, tra cui il micobatterio della tubercolosi; non esistono dati sull'uomo."
+  },
+  {
+    "slug": "fenoli",
+    "termine": "Composti fenolici",
+    "categoria": "composto",
+    "definizione": "Ampia famiglia di molecole con anelli aromatici (acido gallico, flavonoidi, acidi fenolici) presenti in piante e funghi. In laboratorio hanno attività antiossidante; l'effetto di un estratto sull'uomo non si deduce dal contenuto di fenoli."
   }
 ]

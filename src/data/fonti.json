@@ -2945,5 +2945,972 @@
     "pmid": "40620747",
     "verifica": "pubmed",
     "id": "ren2025-40620747"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Kim KM, Yoon YG, Jung HS. Evaluation of the monophyly of Fomitopsis using parsimony and MCMC methods. Mycologia. 2005;97(4):812-822.",
+    "anno": "2005",
+    "doi": "10.3852/mycologia.97.4.812",
+    "pmid": "16457351",
+    "verifica": "pubmed",
+    "id": "kim2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Muszyńska B, Fijałkowska A, Sułkowska-Ziaja K, Włodarczyk A, Kaczmarczyk P, Nogaj E, et al. Fomitopsis officinalis: a Species of Arboreal Mushroom with Promising Biological and Medicinal Properties. Chem Biodivers. 2020;17(6):e2000213.",
+    "anno": "2020",
+    "doi": "10.1002/cbdv.202000213",
+    "pmid": "32271491",
+    "verifica": "pubmed",
+    "id": "muszynska2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bennett PI, Bair ZJ, Bradshaw AJ, Stamets P. Genomic characterization of the endangered medicinal polypore agarikon (Laricifomes officinalis syn. Fomitopsis officinalis). G3 (Bethesda). 2026;16(11).",
+    "anno": "2026",
+    "doi": "10.1093/g3journal/jkag237",
+    "pmid": "42641138",
+    "verifica": "pubmed",
+    "id": "bennett2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Girometta C. Antimicrobial properties of Fomitopsis officinalis in the light of its bioactive metabolites: a review. Mycology. 2019;10(1):32-39.",
+    "anno": "2019",
+    "doi": "10.1080/21501203.2018.1536680",
+    "pmid": "30834150",
+    "verifica": "pubmed",
+    "id": "girometta2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Altannavch N, Zhou X, Khan MA, Ahmed A, Naranmandakh S, Fu JJ, et al. Anti-oxidant and Anticancerous Effect of Fomitopsis officinalis (Vill. ex Fr. Bond. et Sing) Mushroom on Hepatocellular Carcinoma Cells In Vitro through NF-kB Pathway. Anticancer Agents Med Chem. 2022;22(8):1561-1570.",
+    "anno": "2022",
+    "doi": "10.2174/1871520621666210608101152",
+    "pmid": "34102992",
+    "verifica": "pubmed",
+    "id": "altannavch2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Naranmandakh S, Murata T, Odonbayar B, Suganuma K, Batkhuu J, Sasaki K. Lanostane triterpenoids from Fomitopsis officinalis and their trypanocidal activity. J Nat Med. 2018;72(2):523-529.",
+    "anno": "2018",
+    "doi": "10.1007/s11418-018-1182-1",
+    "pmid": "29417466",
+    "verifica": "pubmed",
+    "id": "naranmandakh2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guan X, Chen D. Exploration of the role of Fomitopsis officinalis Ames in the treatment of gastric cancer using network pharmacology, molecular docking, and in vitro experiments. Front Pharmacol. 2025;16:1656365.",
+    "anno": "2025",
+    "doi": "10.3389/fphar.2025.1656365",
+    "pmid": "41050420",
+    "verifica": "pubmed",
+    "id": "guan2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Golovchenko VV, Khramova DS, Shinen N, Jamsranjav G, Chizhov AO, Shashkov AS. Structure characterization of the mannofucogalactan isolated from fruit bodies of Quinine conk Fomitopsis officinalis. Carbohydr Polym. 2018;199:161-169.",
+    "anno": "2018",
+    "doi": "10.1016/j.carbpol.2018.06.103",
+    "pmid": "30143116",
+    "verifica": "pubmed",
+    "id": "golovchenko2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu W, Shen Y, Hou J, Jiang H, Wang Q, Zhang L, et al. A fungal polysaccharide from Fomitopsis officinalis as a multi-target molecule to combat cancer. Int J Biol Macromol. 2024;272(Pt 1):132543.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.132543",
+    "pmid": "38788870",
+    "verifica": "pubmed",
+    "id": "liu2024-38788870"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shen Y, Hou J, Liu W, Lin Z, Ma L, Xu J, Guo Y. An antitumor fungal polysaccharide from Fomitopsis officinalis by activating immunity and inhibiting angiogenesis. Int J Biol Macromol. 2024;267(Pt 2):131320.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.131320",
+    "pmid": "38569989",
+    "verifica": "pubmed",
+    "id": "shen2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fijałkowska A, Muszyńska B, Sułkowska-Ziaja K, Kała K, Pawlik A, Stefaniuk D, et al. Medicinal potential of mycelium and fruiting bodies of an arboreal mushroom Fomitopsis officinalis in therapy of lifestyle diseases. Sci Rep. 2020;10(1):20081.",
+    "anno": "2020",
+    "doi": "10.1038/s41598-020-76899-1",
+    "pmid": "33208786",
+    "verifica": "pubmed",
+    "id": "fijalkowska2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Flores GA, Cusumano G, Ianni F, Blasi F, Angelini P, Cossignani L, et al. Fomitopsis officinalis: Spatial (Pileus and Hymenophore) Metabolomic Variations Affect Functional Components and Biological Activities. Antibiotics (Basel). 2023;12(4):766.",
+    "anno": "2023",
+    "doi": "10.3390/antibiotics12040766",
+    "pmid": "37107128",
+    "verifica": "pubmed",
+    "id": "flores2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hwang CH, Jaki BU, Klein LL, Lankin DC, McAlpine JB, Napolitano JG, et al. Chlorinated coumarins from the polypore mushroom Fomitopsis officinalis and their activity against Mycobacterium tuberculosis. J Nat Prod. 2013;76(10):1916-1922.",
+    "anno": "2013",
+    "doi": "10.1021/np400497f",
+    "pmid": "24087924",
+    "verifica": "pubmed",
+    "id": "hwang2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Doar E, Kishiyama J, Bair ZJ, Stamets P, Beathard C. Adaptive resilience: agarikon mycelium modulates immune responses and provides oxidative stress buffering in human immune cells. Front Immunol. 2026;17:1946950.",
+    "anno": "2026",
+    "doi": "10.3389/fimmu.2026.1946950",
+    "pmid": "42780590",
+    "verifica": "pubmed",
+    "id": "doar2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Autori da verificare (metadati con campi autore incoerenti: Emil, Agata, Hubert, Halina, Bożena). Effects of dietary supplementation with arboreal medicinal mushrooms on stress coping strategies, depressive and anxiety-like behavior of rats. J Pharm Pharmacol. 2025;77(12):1787-1796.",
+    "anno": "2025",
+    "doi": "10.1093/jpp/rgaf082",
+    "pmid": "40974039",
+    "verifica": "pubmed",
+    "id": "trofimiuk2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Keremu A, Talat Z, Lu X, Abdulla R, Habasi M, Aisa HA. Chemical profiling and mechanisms of Agarikon pill in a rat model of cigarette smoke-induced chronic obstructive pulmonary disease. J Tradit Complement Med. 2024;14(5):477-493.",
+    "anno": "2024",
+    "doi": "10.1016/j.jtcme.2024.03.006",
+    "pmid": "39262658",
+    "verifica": "pubmed",
+    "id": "keremu2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Gáper J, Gáperová S, Pristaš P, Naplavová K. Medicinal Value and Taxonomy of the Tinder Polypore, Fomes fomentarius (Agaricomycetes): A Review. Int J Med Mushrooms. 2016;18(10):851-859.",
+    "anno": "2016",
+    "doi": "10.1615/intjmedmushrooms.v18.i10.10",
+    "pmid": "27910753",
+    "verifica": "pubmed",
+    "id": "gaper2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rašeta M, Kebert M, Pintać Šarac D, Mišković J, Berežni S, Kulmány ÁE, et al. Bioactive Potential of Balkan Fomes fomentarius Strains: Novel Insights into Comparative Mycochemical Composition and Antioxidant, Anti-Acetylcholinesterase, and Antiproliferative Activities. Microorganisms. 2025;13(6). Pagine: da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/microorganisms13061210",
+    "pmid": "40572099",
+    "verifica": "pubmed",
+    "id": "raseta2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kalitukha L, Galiano A, Harrison F. Medicinal Potential of the Insoluble Extracted Fibers Isolated from the Fomes fomentarius (Agaricomycetes) Fruiting Bodies: A Review. Int J Med Mushrooms. 2023;25(3):21-35.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2022047222",
+    "pmid": "37017659",
+    "verifica": "pubmed",
+    "id": "kalitukha2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Keshavarz-Rezaei M, Hatamian-Zarmi A, Alvandi H, Ebrahimi-Hosseinzadeh B, Mokhtari-Hosseini ZB. The HbA1c and blood glucose response to selenium-rich polysaccharide from Fomes fomentarius loaded solid lipid nanoparticles as a potential antidiabetic agent in rats. Biomater Adv. 2022;140:213084.",
+    "anno": "2022",
+    "doi": "10.1016/j.bioadv.2022.213084",
+    "pmid": "36027667",
+    "verifica": "pubmed",
+    "id": "keshavarz2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen W, Zhao Z, Chen SF, Li YQ. Optimization for the production of exopolysaccharide from Fomes fomentarius in submerged culture and its antitumor effect in vitro. Bioresour Technol. 2008;99(8):3187-94.",
+    "anno": "2008",
+    "doi": "10.1016/j.biortech.2007.05.049",
+    "pmid": "17624770",
+    "verifica": "pubmed",
+    "id": "chen2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kalitukha L, Sari M. Chemical Composition and Ultraviolet Absorption Activity of an Aqueous Alkali Extract from the Fruiting Bodies of the Tinder Conk Mushroom, Fomes fomentarius (Agaricomycetes). Int J Med Mushrooms. 2021;23(4):23-37.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021038160",
+    "pmid": "33822505",
+    "verifica": "pubmed",
+    "id": "kalitukha2021a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Seniuk OF, Gorovoj LF, Beketova GV, Savichuk HO, Rytik PG, Kucherov II, et al. Anti-infective properties of the melanin-glucan complex obtained from medicinal tinder bracket mushroom, Fomes fomentarius (L.: Fr.) Fr. Int J Med Mushrooms. 2011;13(1):7-18.",
+    "anno": "2011",
+    "doi": "10.1615/intjmedmushr.v13.i1.20",
+    "pmid": "22135899",
+    "verifica": "pubmed",
+    "id": "seniuk2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nguyen HAT, Ho TP, Mangelings D, Van Eeckhaut A, Vander Heyden Y, Tran HTM. Antioxidant, neuroprotective, and neuroblastoma cells (SH-SY5Y) differentiation effects of melanins and arginine-modified melanins from Daedaleopsis tricolor and Fomes fomentarius. BMC Biotechnol. 2024;24(1):89.",
+    "anno": "2024",
+    "doi": "10.1186/s12896-024-00918-6",
+    "pmid": "39529092",
+    "verifica": "pubmed",
+    "id": "nguyen2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Le TN, Tran NTH, Pham VNT, Van-Thi ND, Tran HTM. Anti-ultraviolet, antibacterial, and biofilm eradication activities against Cutibacterium acnes of melanins and melanin derivatives from Daedaleopsis tricolor and Fomes fomentarius. Front Microbiol. 2023;14:1305778.",
+    "anno": "2023",
+    "doi": "10.3389/fmicb.2023.1305778",
+    "pmid": "38260905",
+    "verifica": "pubmed",
+    "id": "le2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim SH, Jakhar R, Kang SC. Apoptotic properties of polysaccharide isolated from fruiting bodies of medicinal mushroom Fomes fomentarius in human lung carcinoma cell line. Saudi J Biol Sci. 2015;22(4):484-90.",
+    "anno": "2015",
+    "doi": "10.1016/j.sjbs.2014.11.022",
+    "pmid": "26150756",
+    "verifica": "pubmed",
+    "id": "kim2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zang Y, Xiong J, Zhai WZ, Cao L, Zhang SP, Tang Y, et al. Fomentarols A-D, sterols from the polypore macrofungus Fomes fomentarius. Phytochemistry. 2013;92:137-45.",
+    "anno": "2013",
+    "doi": "10.1016/j.phytochem.2013.05.003",
+    "pmid": "23747096",
+    "verifica": "pubmed",
+    "id": "zang2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Erbiai EH, Maouni S, Pinto da Silva L, Saidi R, Lamrani Z, Esteves da Silva JCG, et al. Bioactive Compounds and Pharmacological Properties of the Polypore Fomes fomentarius, a Medicinal Wild Mushroom Collected from Morocco. Int J Mol Sci. 2025;26(18). Pagine: da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/ijms26189215",
+    "pmid": "41009777",
+    "verifica": "pubmed",
+    "id": "erbiai2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee SO, Lee MH, Lee KR, Lee EO, Lee HJ. Fomes fomentarius Ethanol Extract Exerts Inhibition of Cell Growth and Motility Induction of Apoptosis via Targeting AKT in Human Breast Cancer MDA-MB-231 Cells. Int J Mol Sci. 2019;20(5):1147.",
+    "anno": "2019",
+    "doi": "10.3390/ijms20051147",
+    "pmid": "30845749",
+    "verifica": "pubmed",
+    "id": "lee2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Doğan HH, Kars MD, Özdemir Ö, Gündüz U. Fomes fomentarius and Tricholoma anatolicum (Agaricomycetes) Extracts Exhibit Significant Multiple Drug-Resistant Modulation Activity in Drug-Resistant Breast Cancer Cells. Int J Med Mushrooms. 2020;22(2):105-114.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020033174",
+    "pmid": "32478999",
+    "verifica": "pubmed",
+    "id": "dogan2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Storsberg J, Krüger-Genge A, Kalitukha L. In Vitro Cytotoxic Activity of an Aqueous Alkali Extract of the Tinder Conk Mushroom, Fomes fomentarius (Agaricomycetes), on Murine Fibroblasts, Human Colorectal Adenocarcinoma, and Cutaneous Melanoma Cells. Int J Med Mushrooms. 2022;24(9):1-13.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022044657",
+    "pmid": "36004705",
+    "verifica": "pubmed",
+    "id": "storsberg2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Doğan HH, Karagöz S, Duman R. In Vitro Evaluation of the Antiviral Activity of Some Mushrooms from Turkey. Int J Med Mushrooms. 2018;20(3):201-212.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018025468",
+    "pmid": "29717666",
+    "verifica": "pubmed",
+    "id": "dogan2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Eraslan EC. Maximization of bioactive potential of Fomes fomentarius via artificial Intelligence-Assisted optimization. Sci Rep. 2025;16(1):702.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-30320-x",
+    "pmid": "41318632",
+    "verifica": "pubmed",
+    "id": "eraslan2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Darkal AK, Zuraik MM, Ney Y, Nasim MJ, Jacob C. Unleashing the Biological Potential of Fomes fomentarius via Dry and Wet Milling. Antioxidants (Basel). 2021;10(2):303.",
+    "anno": "2021",
+    "doi": "10.3390/antiox10020303",
+    "pmid": "33669445",
+    "verifica": "pubmed",
+    "id": "darkal2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dresch P, D'Aguanno MN, Rosam K, Grienke U, Rollinger JM, Peintner U. Fungal strain matters: colony growth and bioactivity of the European medicinal polypores Fomes fomentarius, Fomitopsis pinicola and Piptoporus betulinus. AMB Express. 2015;5:4.",
+    "anno": "2015",
+    "doi": "10.1186/s13568-014-0093-0",
+    "pmid": "25642401",
+    "verifica": "pubmed",
+    "id": "dresch2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Ma Y, Wang C, Zhang Q, Peng X, Feng Y, Meng X. The effects of polysaccharides from Auricularia auricula (Huaier) in adjuvant anti-gastrointestinal cancer therapy: A systematic review and network meta-analysis. Pharmacol Res. 2018;132:80-89.",
+    "anno": "2018",
+    "doi": "10.1016/j.phrs.2018.04.010",
+    "pmid": "29673791",
+    "verifica": "pubmed",
+    "id": "ma2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Li B, Cao Q, Liu Z. The treatment effects of Trametes Robiniophila Murr against colorectal cancer: A mini-review. Front Med (Lausanne). 2022;9:981516.",
+    "anno": "2022",
+    "doi": "10.3389/fmed.2022.981516",
+    "pmid": "35991644",
+    "verifica": "pubmed",
+    "id": "li2022-35991644"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Wang N, Li G, Yan C, Zhou H, Xu J, Xu J, et al. Progress in clinical applications and mechanistic studies of the antitumor effects of Huaier granules. Front Pharmacol. 2026;17:1767429.",
+    "anno": "2026",
+    "doi": "10.3389/fphar.2026.1767429",
+    "pmid": "42064805",
+    "verifica": "pubmed",
+    "id": "wang2026-42064805"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang A, Fan H, Zhao Y, Chen X, Zhu Z, Zha X, et al. An immune-stimulating proteoglycan from the medicinal mushroom Huaier up-regulates NF-κB and MAPK signaling via Toll-like receptor 4. J Biol Chem. 2019;294(8):2628-2641.",
+    "anno": "2019",
+    "doi": "10.1074/jbc.RA118.005477",
+    "pmid": "30602571",
+    "verifica": "pubmed",
+    "id": "yang2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gou Y, Zheng X, Li W, Deng H, Qin S. Polysaccharides Produced by the Mushroom Trametes robiniophila Murr Boosts the Sensitivity of Hepatoma Cells to Oxaliplatin via the miR-224-5p/ABCB1/P-gp Axis. Integr Cancer Ther. 2022;21:15347354221090221.",
+    "anno": "2022",
+    "doi": "10.1177/15347354221090221",
+    "pmid": "35426328",
+    "verifica": "pubmed",
+    "id": "gou2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Zhang H, Deng Y, Fang Q, Zhang X, Ding S, et al. Huaier polysaccharides inhibits hepatocellular carcinoma via gut microbiota mediated M2 macrophage polarization. Int J Biol Macromol. 2025;293:139357.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2024.139357",
+    "pmid": "39743053",
+    "verifica": "pubmed",
+    "id": "li2025b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wei X, Huang H, Wang F, Tan P, Wang Z, Qiu X, et al. Modulation of gut microbiota and its metabolite Equol by Huaier granule suppresses hepatocellular carcinoma via the gut-liver axis. NPJ Biofilms Microbiomes. 2026;12(1).",
+    "anno": "2026",
+    "doi": "10.1038/s41522-026-00919-7",
+    "pmid": "41588026",
+    "verifica": "pubmed",
+    "id": "wei2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen J, Li Y, Sun Q, Wang Y, Qiu Z, He X, et al. Huaier overcomes tumor-induced immunosuppression in colorectal cancer by activating MHC I and CD8+ T cells. Phytomedicine. 2025;147:157157.",
+    "anno": "2025",
+    "doi": "10.1016/j.phymed.2025.157157",
+    "pmid": "40876126",
+    "verifica": "pubmed",
+    "id": "chen2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou LX, Wu ZW, Tian Y, Luo KF, Pan QW, Xi YY, et al. Huaier Polysaccharides Sensitize Anti-PD-L1 Therapy via Promoting Antitumor Immune Response in Triple-Negative Breast Cancer. Int J Biol Sci. 2026;22(10):5509-5524.",
+    "anno": "2026",
+    "doi": "10.7150/ijbs.133068",
+    "pmid": "42212311",
+    "verifica": "pubmed",
+    "id": "zhou2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huo M, Gao Z, Wang G, Hou Z, Zheng J. Huaier promotes sensitivity of colorectal cancer to oxaliplatin by inhibiting METTL3 to regulate the Wnt/β-catenin signaling pathway. Oncol Rep. 2025;53(1).",
+    "anno": "2025",
+    "doi": "10.3892/or.2024.8840",
+    "pmid": "39513580",
+    "verifica": "pubmed",
+    "id": "huo2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang G, Yuan Y, Ji H, Liu X, Hou Z, Zheng J. Huaier Sensitizes Oxaliplatin-Resistant Colorectal Cancer to Oxaliplatin by Reducing P-Glycoprotein and Inducing Nrf2/SLC7A11/GPX4-Dependent Ferroptosis. Front Biosci (Landmark Ed). 2026;31(6):47735.",
+    "anno": "2026",
+    "doi": "10.31083/FBL47735",
+    "pmid": "42411497",
+    "verifica": "pubmed",
+    "id": "wang2026b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu Z, Yang A, Fan H, Wang Y, Zhao Y, Zha X, et al. Huaier aqueous extract sensitizes cells to rapamycin and cisplatin through activating mTOR signaling. J Ethnopharmacol. 2016;186:143-150.",
+    "anno": "2016",
+    "doi": "10.1016/j.jep.2016.03.069",
+    "pmid": "27045863",
+    "verifica": "pubmed",
+    "id": "hu2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen Y, Wu H, Wang X, Wang C, Gan L, Zhu J, et al. Huaier Granule extract inhibit the proliferation and metastasis of lung cancer cells through down-regulation of MTDH, JAK2/STAT3 and MAPK signaling pathways. Biomed Pharmacother. 2018;101:311-321.",
+    "anno": "2018",
+    "doi": "10.1016/j.biopha.2018.02.028",
+    "pmid": "29499405",
+    "verifica": "pubmed",
+    "id": "chen2018b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li C, Wang X, Xing L, Chen T, Li W, Li X, et al. Huaier-induced suppression of cancer-associated fibroblasts confers immunotherapeutic sensitivity in triple-negative breast cancer. Phytomedicine. 2024;135:156051.",
+    "anno": "2024",
+    "doi": "10.1016/j.phymed.2024.156051",
+    "pmid": "39299097",
+    "verifica": "pubmed",
+    "id": "li2024-39299097"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Chen Q, Shu C, Laurence AD, Chen Y, Peng BG, Zhen ZJ, et al. Effect of Huaier granule on recurrence after curative resection of HCC: a multicentre, randomised clinical trial. Gut. 2018;67(11):2006-2016.",
+    "anno": "2018",
+    "doi": "10.1136/gutjnl-2018-315983",
+    "pmid": "29802174",
+    "verifica": "pubmed",
+    "id": "chen2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Zhao GS, Liu Y, Zhang Q, Li C, Zhang YW, Ren ZZ, et al. Transarterial chemoembolization combined with Huaier granule for the treatment of primary hepatic carcinoma: Safety and efficacy. Medicine (Baltimore). 2017;96(29):e7589.",
+    "anno": "2017",
+    "doi": "10.1097/MD.0000000000007589",
+    "pmid": "28723799",
+    "verifica": "pubmed",
+    "id": "zhao2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Su D, Zhang X, Zhang L, Zhou J, Zhang F. A Randomized, Double-Blind, Controlled Clinical Study on the Curative Effect of Huaier on Mild-to-Moderate Psoriasis and an Experimental Study on the Proliferation of Hacat Cells. Biomed Res Int. 2018;2018:2372895.",
+    "anno": "2018",
+    "doi": "10.1155/2018/2372895",
+    "pmid": "30246016",
+    "verifica": "pubmed",
+    "id": "su2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Li H, Zhang H, He W. Enhancing survival outcomes in unresectable hepatocellular carcinoma: a prospective cohort study on the effects of Huaier granules with targeted therapy plus immunotherapy. Front Pharmacol. 2025;16:1529010.",
+    "anno": "2025",
+    "doi": "10.3389/fphar.2025.1529010",
+    "pmid": "40213688",
+    "verifica": "pubmed",
+    "id": "li2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Luo S, Hu H. Huaier granule prolongs overall survival after curative resection of hepatocarcinoma carcinoma: A propensity score analysis. J Ethnopharmacol. 2023;301:115774.",
+    "anno": "2023",
+    "doi": "10.1016/j.jep.2022.115774",
+    "pmid": "36206867",
+    "verifica": "pubmed",
+    "id": "luo2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Shi K, Bi Y, Zeng X, Wang X. Effects of adjuvant huaier granule therapy on survival rate of patients with hepatocellular carcinoma. Front Pharmacol. 2023;14:1163304.",
+    "anno": "2023",
+    "doi": "10.3389/fphar.2023.1163304",
+    "pmid": "37251326",
+    "verifica": "pubmed",
+    "id": "shi2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Wang Z, Yu XL, Zhang J, Cheng ZG, Han ZY, Liu FY, et al. Huaier granule prevents the recurrence of early-stage hepatocellular carcinoma after thermal ablation: A cohort study. J Ethnopharmacol. 2021;281:114539.",
+    "anno": "2021",
+    "doi": "10.1016/j.jep.2021.114539",
+    "pmid": "34428522",
+    "verifica": "pubmed",
+    "id": "wang2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Wu Q, Zeng J, Zeng J, Huang Y. Huaier granule improves liver inflammation and fibrosis and prevents recurrence in hepatitis B virus related hepatocellular carcinoma. Transl Cancer Res. 2024;13(2):569-578.",
+    "anno": "2024",
+    "doi": "10.21037/tcr-23-1347",
+    "pmid": "38482403",
+    "verifica": "pubmed",
+    "id": "wu2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Xie K, Ma M, Xu F. Long-term oral administration of Huaier granules improves survival outcomes in hepatocellular carcinoma patients within Milan criteria following microwave ablation: a propensity score matching and stabilized inverse probability weighting analysis. Front Pharmacol. 2024;15:1336347.",
+    "anno": "2024",
+    "doi": "10.3389/fphar.2024.1336347",
+    "pmid": "38774215",
+    "verifica": "pubmed",
+    "id": "xie2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Liu C, Bai Y, Bai Q, Parra MA, Zhao L, Zou J, et al. Survival Benefit of Adjuvant Treatment with Huaier Granules Plus Lenvatinib in Hepatocellular Carcinoma Patients with Tumors Greater Than 5 cm After Radical Hepatectomy. J Hepatocell Carcinoma. 2025;12:1495-1507.",
+    "anno": "2025",
+    "doi": "10.2147/JHC.S515730",
+    "pmid": "40718074",
+    "verifica": "pubmed",
+    "id": "liu2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Liu X, Li Y, Liang F, Gou L, Liang Y, Li H. Effect of Huaier Granules combined with transarterial chemoembolization on recurrence and survival in postoperative hepatocellular carcinoma patients with microvascular invasion. Am J Transl Res. 2026;18(8):6875-6888.",
+    "anno": "2026",
+    "doi": "10.62347/FUOU7602",
+    "pmid": "42769404",
+    "verifica": "pubmed",
+    "id": "liu2026-42769404"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Zhang Y, Wang X, Chen T. Efficacy of Huaier granule in patients with breast cancer. Clin Transl Oncol. 2019;21(5):588-595.",
+    "anno": "2019",
+    "doi": "10.1007/s12094-018-1959-4",
+    "pmid": "30276759",
+    "verifica": "pubmed",
+    "id": "zhang2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Guo Q, Peng Y, Zhang G, Lin H, Chen Q. Effect of Huaier granule on prognosis of breast cancer: A single-center propensity score matching retrospective study. Chin Med J (Engl). 2025;138(1):93-98.",
+    "anno": "2025",
+    "doi": "10.1097/CM9.0000000000002966",
+    "pmid": "38269479",
+    "verifica": "pubmed",
+    "id": "guo2025-38269479"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Qi J, Xie FJ, Liu S, Yao CY, Liu WH, Cai GQ, et al. Huaier Granule Combined with Tegafur Gimeracil Oteracil Potassium Promotes Stage IIb Gastric Cancer Prognosis and Induces Gastric Cancer Cell Apoptosis by Regulating Livin. Biomed Res Int. 2020;2020:2403595.",
+    "anno": "2020",
+    "doi": "10.1155/2020/2403595",
+    "pmid": "32724797",
+    "verifica": "pubmed",
+    "id": "qi2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Zhou TY, Tao GF, Chen SQ, Wang HL, Zhang YL, Zhou GH, et al. Complete Response of Hepatocellular Carcinoma with Macroscopic Vascular Invasion and Pulmonary Metastasis to the Combination of Drug-Eluting Beads Transarterial Chemoembolization and Huaier Granule: A Case Report. Onco Targets Ther. 2021;14:3873-3880.",
+    "anno": "2021",
+    "doi": "10.2147/OTT.S309660",
+    "pmid": "34188493",
+    "verifica": "pubmed",
+    "id": "zhou2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Ajayi OE, Yu W, Rong Q, Li L, Wu QF, Hu K. Exploration of the genomic landscape of a long-term surviving stage III colorectal cancer patient identifies recurrent and rare mutations: a case report. Transl Cancer Res. 2020;9(4):2992-2998.",
+    "anno": "2020",
+    "doi": "10.21037/tcr.2020.03.55",
+    "pmid": "35117655",
+    "verifica": "pubmed",
+    "id": "ajayi2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Yao X, Wu W, Qu K, Xi W. Traditional Chinese biomedical preparation (Huaier Granule) for breast cancer: a PRISMA-compliant meta-analysis. Biosci Rep. 2020;40(8):pagine da-verificare.",
+    "anno": "2020",
+    "doi": "10.1042/BSR20202509",
+    "pmid": "32789470",
+    "verifica": "pubmed",
+    "id": "yao2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Zhang RR, Shao MY, Fu Y, Zhao RX, Wang JW, Li M, et al. [Systematic evaluation of Huaier Granules adjuvant treatment of primary liver cancer] (testo in cinese). Zhongguo Zhong Yao Za Zhi. 2021;46(2):478-487.",
+    "anno": "2021",
+    "doi": "10.19540/j.cnki.cjcmm.20200716.502",
+    "pmid": "33645137",
+    "verifica": "pubmed",
+    "id": "zhang2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Zhou T, Zhang Y, Lu Y, Sun Z, Wang D, Zhang X, et al. The Efficacy of Combined Use of Huaier Granules in the Treatment of Primary Liver Cancer: An Updated Systematic Review and Meta-Analysis. Pharmaceuticals (Basel). 2025;18(6):pagine da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/ph18060884",
+    "pmid": "40573279",
+    "verifica": "pubmed",
+    "id": "zhou2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Ye Y, Wang Y, Xu H, Yi F. Network meta-analysis of adjuvant treatments for patients with hepatocellular carcinoma after curative resection. BMC Gastroenterol. 2023;23(1):320.",
+    "anno": "2023",
+    "doi": "10.1186/s12876-023-02955-5",
+    "pmid": "37730533",
+    "verifica": "pubmed",
+    "id": "ye2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Jiang W, Luo J, Wu C, An Y, Dai Y, Shi J, et al. Three traditional Chinese patent medicines combined with transarterial chemoembolization for primary liver cancer: A systematic review and Bayesian network meta-analysis. Medicine (Baltimore). 2026;105(42):e51136.",
+    "anno": "2026",
+    "doi": "10.1097/MD.0000000000051136",
+    "pmid": "42888555",
+    "verifica": "pubmed",
+    "id": "jiang2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Zang Y, Qiu Y, Sun Y, Fan Y. Immunomodulatory effects of Huaier granule in cancer therapy: a meta-analysis of randomized controlled trials. Eur J Med Res. 2024;29(1):467.",
+    "anno": "2024",
+    "doi": "10.1186/s40001-024-02060-7",
+    "pmid": "39342351",
+    "verifica": "pubmed",
+    "id": "zang2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun WW, Dou JX, Zhang L, Qiao LK, Shen N, Gao WY. Killing effects of Huaier Granule combined with DC-CIK on nude mice transplanted with colon carcinoma cell line. Oncotarget. 2017;8(28):46081-46089.",
+    "anno": "2017",
+    "doi": "10.18632/oncotarget.17687",
+    "pmid": "28537906",
+    "verifica": "pubmed",
+    "id": "sun2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zou YF, Rong YM, Chen ZX, Shen ZH, Chen X, Tan YX, et al. Effects of Huaier Extract on Ameliorating Colitis-Associated Colorectal Tumorigenesis in Mice. Onco Targets Ther. 2020;13:8691-8704.",
+    "anno": "2020",
+    "doi": "10.2147/OTT.S253598",
+    "pmid": "32904640",
+    "verifica": "pubmed",
+    "id": "zou2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shi M, Lu Q, Gao Y, Wu D, Zhao T, Zhao Y, et al. Acute and subchronic toxicity studies of polysaccharide components from Trametes robiniophila Murr (Huaier) in Sprague-Dawley rats. J Ethnopharmacol. 2026;369:121877.",
+    "anno": "2026",
+    "doi": "10.1016/j.jep.2026.121877",
+    "pmid": "42142550",
+    "verifica": "pubmed",
+    "id": "shi2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma R, Yang R, Liu X, Chen Z, Yang C, Wang S. Chemical Composition and Immunomodulatory Activity of Mycelia of the Hairy Bracket Mushroom, Trametes hirsuta (Higher Basidiomycetes). Int J Med Mushrooms. 2015;17(3):267-76.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i3.60",
+    "pmid": "25954910",
+    "verifica": "pubmed",
+    "id": "ma2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ramalingam S, Ramalingam E, Azeez S, Thiyagarajan D, Sudarson J. Anti-proliferative potential of extracellular beta-glucans isolated from Trametes hirsuta in carcinoma and leukemic cell lines. Int J Biol Macromol. 2025;304(Pt 1):140644.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.140644",
+    "pmid": "39909278",
+    "verifica": "pubmed",
+    "id": "ramalingam2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shenbhagaraman (autori completi da verificare; primo autore riportato nei metadati come 'R' con nome 'Shenbhagaraman'). Immunopotentiating properties of extracellular polysaccharide from Trametes hirsuta strain VKESR. Carbohydr Polym. 2014;106:299-304.",
+    "anno": "2014",
+    "doi": "10.1016/j.carbpol.2014.02.003",
+    "pmid": "24721082",
+    "verifica": "pubmed",
+    "id": "shenbhagaraman2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Puri SC, Nazir A, Chawla R, Arora R, Riyaz-Ul-Hasan S, Amna T, et al. The endophytic fungus Trametes hirsuta as a novel alternative source of podophyllotoxin and related aryl tetralin lignans. J Biotechnol. 2006;122(4):494-510.",
+    "anno": "2006",
+    "doi": "10.1016/j.jbiotec.2005.10.015",
+    "pmid": "16375985",
+    "verifica": "pubmed",
+    "id": "puri2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antioxidant Potential of Several Polypores Mushrooms from the South of France. Int J Med Mushrooms. 2023; volume e pagine da verificare (autori non letti in questa sessione).",
+    "anno": "2023",
+    "pmid": "37831508",
+    "verifica": "pubmed",
+    "id": "polyporiFrancia2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Aflatoxin B1 (AFB1) biodegradation by a lignolytic phenoloxidase of Trametes hirsuta. Sci Rep. 2025 (autori, volume, pagine e DOI da verificare: non letti in questa sessione).",
+    "anno": "2025",
+    "pmid": "39984639",
+    "verifica": "pubmed",
+    "id": "afb1_2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Doskocil I, Havlik J, Verlotta R, Tauchen J, Vesela L, Macakova K, et al. In vitro immunomodulatory activity, cytotoxicity and chemistry of some central European polypores. Pharm Biol. 2016;54(11):2369-76.",
+    "anno": "2016",
+    "doi": "10.3109/13880209.2016.1156708",
+    "pmid": "26984176",
+    "verifica": "pubmed",
+    "id": "doskocil2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bakhshi Jouybari H, Valadan R, Mirzaee F, Bargi Karizno F, Habibi E. Immunomodulatory Activity of Polysaccharide from Trametes gibbosa (Pers.) Fr (Basidiomycota, Fungi) Mediated by TLR4 Signaling Pathway. Adv Biomed Res. 2023;12:127.",
+    "anno": "2023",
+    "doi": "10.4103/abr.abr_50_22",
+    "pmid": "37434932",
+    "verifica": "pubmed",
+    "id": "bakhshi2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma Y, Mao D, Geng L, Wang Z, Xu C. Production, fractionation, characterization of extracellular polysaccharide from a newly isolated Trametes gibbosa and its hypoglycemic activity. Carbohydr Polym. 2013;96(2):460-5.",
+    "anno": "2013",
+    "doi": "10.1016/j.carbpol.2013.04.019",
+    "pmid": "23768587",
+    "verifica": "pubmed",
+    "id": "ma2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mišković Špoljarić K, Šelo G, Pešut E, Martinović J, Planinić M, Tišma M, et al. Antioxidant and antiproliferative potentials of phenolic-rich extracts from biotransformed grape pomace in colorectal Cancer. BMC Complement Med Ther. 2023;23(1):29.",
+    "anno": "2023",
+    "doi": "10.1186/s12906-023-03852-w",
+    "pmid": "36726100",
+    "verifica": "pubmed",
+    "id": "miskovic2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ren G, Liu XY, Zhu HK, Yang SZ, Fu CX. Evaluation of cytotoxic activities of some medicinal polypore fungi from China. Fitoterapia. 2006;77(5):408-10.",
+    "anno": "2006",
+    "doi": "10.1016/j.fitote.2006.05.004",
+    "pmid": "16797143",
+    "verifica": "pubmed",
+    "id": "ren2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Appiah T, Boakye YD, Agyare C. Antimicrobial Activities and Time-Kill Kinetics of Extracts of Selected Ghanaian Mushrooms. Evid Based Complement Altern Med. 2017;2017:4534350.",
+    "anno": "2017",
+    "doi": "10.1155/2017/4534350",
+    "pmid": "29234399",
+    "verifica": "pubmed",
+    "id": "appiah2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Buba T, Abdullahi A, Agbo V. Evaluation of mycochemical composition and in vitro sporulation inhibition activities of selected Nigerian indigenous mushrooms against Eimeria oocysts. Vet Parasitol. 2026;342:110682.",
+    "anno": "2026",
+    "doi": "10.1016/j.vetpar.2025.110682",
+    "pmid": "41483554",
+    "verifica": "pubmed",
+    "id": "buba2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Q, Huang N, Wang J, Luo H, He H, Ding M, et al. The H+/K+-ATPase inhibitory activities of Trametenolic acid B from Trametes lactinea (Berk.) Pat, and its effects on gastric cancer cells. Fitoterapia. 2013;89:210-7.",
+    "anno": "2013",
+    "doi": "10.1016/j.fitote.2013.05.021",
+    "pmid": "23742858",
+    "verifica": "pubmed",
+    "id": "zhang2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Q, Wang J, He H, Liu H, Yan X, Zou K. Trametenolic acid B reverses multidrug resistance in breast cancer cells through regulating the expression level of P-glycoprotein. Phytother Res. 2014;28(7):1037-44.",
+    "anno": "2014",
+    "doi": "10.1002/ptr.5089",
+    "pmid": "25289403",
+    "verifica": "pubmed",
+    "id": "zhang2014-25289403"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Wang A, He H, She X, He Y, Li S, et al. Trametenolic acid B protects against cerebral ischemia and reperfusion injury through modulation of microRNA-10a and PI3K/Akt/mTOR signaling pathways. Biomed Pharmacother. 2019;112:108692.",
+    "anno": "2019",
+    "doi": "10.1016/j.biopha.2019.108692",
+    "pmid": "30798122",
+    "verifica": "pubmed",
+    "id": "wang2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "He N, Tian L, Zhai X, Zhang X, Zhao Y. Composition characterization, antioxidant capacities and anti-proliferative effects of the polysaccharides isolated from Trametes lactinea (Berk.) Pat. Int J Biol Macromol. 2018;115:114-23.",
+    "anno": "2018",
+    "doi": "10.1016/j.ijbiomac.2018.04.049",
+    "pmid": "29655889",
+    "verifica": "pubmed",
+    "id": "he2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong B, Shen L, Yang M, Yang K, Cheng F. Structure and Bioactivity of Intracellular and Extracellular Polysaccharides of Trametes lactinea Mycelium. Microorganisms. 2024;12(7):1431.",
+    "anno": "2024",
+    "doi": "10.3390/microorganisms12071431",
+    "pmid": "39065199",
+    "verifica": "pubmed",
+    "id": "dong2024-39065199"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Moazzem Hossen S, Hossain MS, Akbar S, Tahmida U, Mawa J, Uddin Emon N. Wild mushrooms showed analgesic and cytotoxic properties along with phytoconstituent's binding affinity to COX-1, COX-2 and cytochrome P450 2C9. Heliyon. 2021;7(9):e07997.",
+    "anno": "2021",
+    "doi": "10.1016/j.heliyon.2021.e07997",
+    "pmid": "34585013",
+    "verifica": "pubmed",
+    "id": "hossen2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Al-Fatimi M, Schröder G, Kreisel H, Lindequist U. Biological activities of selected basidiomycetes from Yemen. Pharmazie. 2013;68(3):221-6.",
+    "anno": "2013",
+    "pmid": "23556343",
+    "verifica": "pubmed",
+    "id": "alfatimi2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gebreyohannes G, Sbhatu DB, Nyerere A, Bii C, Gebrehiwot AG. Wild Mushrooms: Potential Natural Sources of Antioxidant and Anti-Quorum Sensing Bioactive Compounds for Medical Applications. Evid Based Complement Altern Med. 2023;2023:6141646.",
+    "anno": "2023",
+    "doi": "10.1155/2023/6141646",
+    "pmid": "37899907",
+    "verifica": "pubmed",
+    "id": "gebreyohannes2023b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gebreyohannes G, Sbhatu DB. Wild Mushrooms: A Hidden Treasure of Novel Bioactive Compounds. Int J Anal Chem. 2023;2023:6694961.",
+    "anno": "2023",
+    "doi": "10.1155/2023/6694961",
+    "pmid": "37781342",
+    "verifica": "pubmed",
+    "id": "gebreyohannes2023a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gebreyohannes G, Sbhatu DB, Nyerere AK, Gebrehiwot AG. Biofilm-Inhibitory Activity of Wild Mushroom Extracts against Pathogenic Bacteria. Evid Based Complement Altern Med. 2024;2024:7011982.",
+    "anno": "2024",
+    "doi": "10.1155/2024/7011982",
+    "pmid": "38318096",
+    "verifica": "pubmed",
+    "id": "gebreyohannes2024"
   }
 ]

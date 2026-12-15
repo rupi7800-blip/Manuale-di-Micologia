@@ -1,0 +1,315 @@
+{
+  "nomeScientifico": "Fomes fomentarius",
+  "autoreTassonomico": "(L.) Fr.",
+  "famiglia": "Polyporaceae (da confermare: alcune fonti indicano Coriolaceae)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Tinder conk",
+      "Tinder polypore"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Le analisi genetiche (regione ITS) distinguono più linee: una solo nordamericana, una solo europea e una presente in Europa e Asia. I risultati di un ceppo non valgono automaticamente per gli altri. I sinonimi storici (Polyporus fomentarius, Ungulina fomentaria) e il nome italiano «fungo dell'esca» non sono stati confermati dalle fonti consultate. Non confondere con Fomitopsis pinicola e Piptoporus betulinus.",
+  "fontiNota": [
+    "gaper2016"
+  ],
+  "sintesi": "Fungo perenne legnoso a forma di zoccolo, che cresce su latifoglie; il suo interno spugnoso si usava come esca per accendere il fuoco. In Europa è citato come rimedio per ferite ed emorragie. Le ricerche moderne sono di laboratorio: estratti e polisaccaridi hanno mostrato attività antiossidante, antibatterica e antiproliferativa in cellule, ed effetti sulla glicemia in ratti diabetici. Non esiste alcuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Boschi temperati di latifoglie; decompone il legno.",
+    "substrato": "Legno; i corpi fruttiferi naturali sono perenni e crescono per più anni.",
+    "distribuzione": "Europa, Asia e Nord America, con linee genetiche diverse nelle tre aree.",
+    "coltivazione": "Il micelio si coltiva in laboratorio, anche in coltura sommersa, per ottenere polisaccaridi extracellulari."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da cui si ottengono estratti etanolici, estratti acquosi alcalini, polisaccaridi e melanine."
+    },
+    {
+      "parte": "Parete cellulare insolubile (fibre)",
+      "nota": "Ricca di glucani; oggetto di una rassegna di autori legati a un'azienda."
+    },
+    {
+      "parte": "Micelio e polisaccaridi extracellulari",
+      "nota": "Da coltura sommersa."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Esca per accendere il fuoco, usata in tutto il mondo secondo una rassegna; in Europa, secondo uno studio sui ceppi balcanici, dal XV secolo anche per cura delle ferite ed emostasi e per pratiche spirituali. Sono riferimenti di rassegne moderne, non fonti storiche verificate.",
+      "usi": [
+        {
+          "uso": "Esca per il fuoco; cura delle ferite ed emostasi (Balcani, dal XV secolo).",
+          "aree": [
+            "cutaneo"
+          ],
+          "fonti": [
+            "raseta2025",
+            "kalitukha2023"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una sola frase in un'introduzione di studio di laboratorio lo descrive come fungo della medicina tradizionale cinese usato per varie malattie, senza dettagli: certezza bassa.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: l'uso come emostatico e cauterizzante, quello nei Carpazi, in Siberia, in Corea, in Giappone e il ritrovamento con l'uomo del Similaun non sono confermati da fonti verificabili. Una rassegna cita genericamente uso contro ferite, disturbi gastrointestinali, malattie del fegato, infiammazioni e tumori, senza fonti primarie.",
+    "Nomi italiano, cinese e giapponese e sinonimi: non confermati.",
+    "Famiglia da confermare con una fonte tassonomica (Polyporaceae o Coriolaceae).",
+    "Oncologia: solo studi su cellule; nessun dato clinico. Rilevanti per i pazienti in chemioterapia sono due dati in vitro (potenziamento della doxorubicina e inversione della resistenza ai farmaci), non verificati sull'uomo.",
+    "Studi sull'uomo: una rassegna cita studi clinici sulle fibre del fungo, ma non risulta quali: non utilizzabili.",
+    "Sicurezza: manca una ricerca completa su tossicità cronica, genotossicità e allergie; alcune fonti sulla sicurezza non sono state lette.",
+    "Dati su una linea o un ceppo non si estendono automaticamente agli altri."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Glucani (parete cellulare e polisaccaridi)",
+        "classe": "Polisaccaridi",
+        "note": "Nelle fibre insolubili i glucani sono il 25-38%, in gran parte beta-glucani; in coltura sommersa si ottengono polisaccaridi extracellulari. Dati di laboratorio.",
+        "fonti": [
+          "kalitukha2023",
+          "chen2008",
+          "kalitukha2021a"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "melanine",
+        "nome": "Melanine e complessi melanina-glucano",
+        "classe": "Pigmenti",
+        "note": "Il complesso melanina-glucano idrosolubile contiene circa l'80% di melanine. Le melanine hanno mostrato attività antiossidante blanda, effetto protettivo su cellule nervose in vitro e attività antibatterica su Cutibacterium acnes.",
+        "fonti": [
+          "seniuk2011",
+          "nguyen2024",
+          "le2023"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi extracellulari e derivati",
+        "classe": "Polisaccaridi",
+        "note": "Un polisaccaride idrosolubile da coltura è stato descritto strutturalmente; polisaccaridi estratti dal corpo fruttifero hanno mostrato effetti sull'apoptosi di cellule di tumore del polmone.",
+        "fonti": [
+          "chen2008",
+          "kim2015"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Steroli (fomentaroli A-D)",
+        "classe": "Steroli",
+        "note": "Quattro steroli nuovi, i fomentaroli, hanno mostrato citotossicità moderata su alcune linee di tumore umano (senza valori di concentrazione nel riassunto).",
+        "fonti": [
+          "zang2013"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici e poliammine",
+        "classe": "Fenoli",
+        "note": "Fenoli totali circa 75,8 mg di equivalenti dell'acido gallico per grammo; isoramnetina, kaempferolo e acido p-idrossibenzoico tra i principali. Nei ceppi balcanici sono state misurate anche poliammine (spermidina).",
+        "fonti": [
+          "erbiai2025",
+          "raseta2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "In cellule di tumore della mammella MDA-MB-231, un estratto etanolico riduce vitalità, migrazione e MMP-9 e induce apoptosi inibendo la via PI3K/AKT. Un polisaccaride estratto dal corpo fruttifero (12 kDa) induce apoptosi in cellule di polmone A549 a 25-100 µg/mL, con rotture a singolo filamento del DNA.",
+        "fonti": [
+          "lee2019",
+          "kim2015"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto metanolico mostra capacità di invertire in vitro la resistenza a vincristina e paclitaxel in cellule MCF-7 (IC50 1,08-2,83 mg/mL secondo il farmaco e l'estratto); un polisaccaride extracellulare potenzia l'inibizione indotta dalla doxorubicina in cellule di tumore gastrico. Dati solo di laboratorio.",
+        "fonti": [
+          "dogan2020",
+          "chen2008"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Nessuno studio clinico sull'uomo con questo fungo è stato trovato. Una rassegna cita «studi clinici» sulle fibre insolubili senza identificarli; gli autori sono affiliati ad aziende che commercializzano il prodotto.",
+        "fonti": [
+          "kalitukha2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti diabetici (streptozotocina), 28 giorni per bocca: il polisaccaride riduce la glicemia del 48,24%; con selenio 49,96%; in nanoparticelle lipidiche solide 55,50% e 60,47% con selenio. Numero di animali e dosi non riportati nel riassunto; le formulazioni con selenio e nanoparticelle non sono il fungo tradizionale.",
+        "fonti": [
+          "keshavarz2022"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar con infezioni sperimentali (Helicobacter pylori, Candida albicans, herpes): il complesso chitina-glucano-melanina risulta 1,35-1,43 volte più efficace della terapia standard in un modello. Numero di animali e dosi non riportati.",
+        "fonti": [
+          "seniuk2011"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali: estratto etanolico su MDA-MB-231 (mammella), apoptosi via PI3K/AKT; estratti su MCF-7 resistenti a vincristina e paclitaxel; estratto alcalino acquoso con effetto sul melanoma COLO-818 a 0,01-0,05 mg/mL e citotossicità sui fibroblasti L929 a 0,44 mg/mL.",
+        "fonti": [
+          "lee2019",
+          "dogan2020",
+          "storsberg2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antivirale dell'estratto acquoso su HSV-1 in cellule Vero (EC50 11,22 mg/mL). Estratti con attività antiossidante e antiproliferativa su cellule A549, MCF-7 e DU-145.",
+        "fonti": [
+          "dogan2018",
+          "eraslan2025",
+          "darkal2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Confronto di 22 ceppi di tre specie di polipori: l'attività antibatterica è attribuita soprattutto a Fomitopsis pinicola e Piptoporus betulinus (concentrazione minima inibente 31-125 µg/mL); le attività antifungine dipendono dal ceppo (125-1000 µg/mL).",
+        "fonti": [
+          "dresch2015"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegna sul valore medicinale e sulla tassonomia: linee genetiche nordamericana, europea ed euro-asiatica, con attività diverse.",
+        "fonti": [
+          "gaper2016"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegna sulle fibre insolubili: modulazione immunitaria, benefici intestinali, guarigione di ferite e altre attività, descritte come dati in vitro, in vivo, ex vivo e clinici non identificati. Gli autori sono affiliati ad aziende.",
+        "fonti": [
+          "kalitukha2023"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e apoptosi in cellule di mammella, polmone, stomaco e melanoma; inversione della resistenza ai farmaci in cellule MCF-7. Nessuno studio sugli animali con tumore né sull'uomo.",
+        "fonti": [
+          "lee2019",
+          "kim2015",
+          "dogan2020",
+          "chen2008"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Un solo studio sul ratto diabetico con riduzione della glicemia; formulazioni con selenio e nanoparticelle.",
+        "fonti": [
+          "keshavarz2022"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Complesso chitina-glucano-melanina in ratti con infezioni sperimentali; attività antivirale in cellule su HSV-1. Rassegne di autori legati ad aziende parlano di modulazione immunitaria.",
+        "fonti": [
+          "seniuk2011",
+          "dogan2018",
+          "kalitukha2023"
+        ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "tradizionale",
+        "sintesi": "Uso come emostatico e per le ferite secondo rassegne; in laboratorio filtro per l'ultravioletto e attività antibatterica sulla cute, senza studi sull'uomo.",
+        "fonti": [
+          "raseta2025",
+          "le2023",
+          "kalitukha2021a"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati sono su cellule o ratti, spesso senza numero di animali e dosi nel riassunto.",
+      "Forte variabilità tra ceppi e linee genetiche.",
+      "Molti lavori usano estratti particolari, nanoparticelle o derivati chimici: non sono trasferibili al fungo come rimedio tradizionale.",
+      "Diversi lavori sull'estratto alcalino acquoso sono di autori affiliati a un'azienda: possibile conflitto di interessi.",
+      "Quasi tutte le fonti sono state lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei riassunti letti non risultano effetti avversi clinici né controindicazioni specifiche, ma mancano studi di tossicità cronica, genotossicità e allergie e non ci sono dati sull'uomo. I prodotti studiati sono estratti, non il fungo come alimento.",
+    "controindicazioni": [
+      {
+        "testo": "Nessun dato su gravidanza, allattamento, bambini, malattie del fegato o del rene, allergie: evitare l'uso senza indicazione medica.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici in chemioterapia: due dati di laboratorio (potenziamento della doxorubicina; inversione della resistenza ai farmaci) fanno temere che l'estratto possa modificare l'effetto dei farmaci. Non è verificato sull'uomo: va discusso con l'oncologo e non sostituisce le cure.",
+        "fonti": [
+          "chen2008",
+          "dogan2020"
+        ],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Doxorubicina: in vitro il polisaccaride potenzia l'inibizione della crescita su cellule di tumore gastrico. Farmaci espulsi dalla glicoproteina P: in vitro l'estratto metanolico mostra capacità di invertire la resistenza. Nessuna interazione è stata documentata sull'uomo.",
+        "fonti": [
+          "chen2008",
+          "dogan2020"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso clinico riportato. Citotossicità di un estratto alcalino su fibroblasti L929 a 0,44 mg/mL (IC50); le melanine non sono risultate tossiche per fibroblasti umani; nel diabete sperimentale del ratto nessun effetto avverso segnalato in 28 giorni.",
+        "fonti": [
+          "storsberg2022",
+          "le2023",
+          "keshavarz2022"
+        ]
+      }
+    ],
+    "note": "Si può confondere con altri polipori legnosi (Fomitopsis pinicola, Piptoporus betulinus), che hanno attività diverse."
+  },
+  "termini": [
+    "beta-glucani",
+    "melanine",
+    "polisaccaridi",
+    "ergosterolo",
+    "fenoli"
+  ],
+  "slug": "fomes-fomentarius"
+}

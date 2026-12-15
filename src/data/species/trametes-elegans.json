@@ -1,0 +1,124 @@
+{
+  "nomeScientifico": "Trametes elegans",
+  "autoreTassonomico": "(Spreng.) Fr.",
+  "famiglia": "Polyporaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Lenzites elegans",
+      "nota": "Nome equivalente indicato in alcune fonti, da confermare con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo del legno a carie bianca, citato in Africa e in studi su enzimi. Non confondere con Trametes versicolor.",
+  "fontiNota": [
+    "gebreyohannes2023b"
+  ],
+  "sintesi": "Fungo del legno a carie bianca, studiato in laboratorio per attività antibatterica, antibiofilm, antiossidante e antiparassitaria. Nessuno studio sull'uomo e nessun uso tradizionale documentato.",
+  "ecologia": {
+    "habitat": "Legno in decomposizione.",
+    "substrato": "Legno (carie bianca).",
+    "distribuzione": "Sudafrica, Africa orientale e Nigeria secondo le fonti lette.",
+    "coltivazione": "Fermentazione sommersa per laccasi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Estratti del corpo fruttifero (cloroformio, etanolo, metanolo)",
+      "nota": "Usati negli studi su batteri, parassiti e cellule."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso tradizionale documentato nelle fonti consultate.",
+    "Nomi comuni non trovati; autorità e famiglia da confermare; il nome Lenzites elegans richiede verifica.",
+    "Oncologia: nessuno studio clinico; solo dati di laboratorio.",
+    "Poche fonti utili (4), una solo di chimica.",
+    "Studi sull'uomo: nessuno trovato nelle fonti consultate."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli, flavonoidi e saponine",
+        "classe": "Fenoli",
+        "note": "Più abbondanti nei dosaggi; l'estratto in cloroformio è ricco di acidi grassi.",
+        "fonti": [
+          "gebreyohannes2023b",
+          "gebreyohannes2023a"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto in cloroformio a 250 µg/mL: attività antibiofilm del 69,75% su Staphylococcus aureus. Attività antiossidante (DPPH 62,40% con estratto etanolico al 70%) e assenza di citotossicità su cellule Vero fino a 1000 µg/mL. Estratto metanolico: zone di inibizione di 10,0-22,0 mm e concentrazione minima inibente di 6,0-30,0 mg/mL; inibizione della sporulazione di oociste di Eimeria fino all'84% con estratto etanolico a 75 mg/mL su E. tenella.",
+        "fonti": [
+          "gebreyohannes2024",
+          "gebreyohannes2023b",
+          "appiah2017",
+          "buba2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attività antibatterica, antibiofilm e antiparassitaria in provetta, senza dati sull'uomo.",
+        "fonti": [
+          "gebreyohannes2024",
+          "buba2026"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Pochi dati, solo in provetta."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono dati di sicurezza sull'uomo né studi di tossicità sull'animale. Non citotossico su cellule Vero fino a 1000 µg/mL, studio di laboratorio.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie del fegato o del rene: nessun dato; evitare senza indicazione medica.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato sull'uomo. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare per terapie oncologiche.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso clinico riportato nelle fonti lette.",
+        "fonti": [
+          "gebreyohannes2023b"
+        ]
+      }
+    ],
+    "note": "Specie studiata soprattutto per enzimi e usi industriali: la letteratura medica è scarsa e solo di laboratorio."
+  },
+  "termini": [
+    "fenoli"
+  ],
+  "slug": "trametes-elegans"
+}

@@ -1,0 +1,175 @@
+{
+  "nomeScientifico": "Trametes lactinea",
+  "autoreTassonomico": "(Berk.) Pat.",
+  "famiglia": "Polyporaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo del legno a carie bianca; non confondere con Trametes versicolor. Autorità e famiglia da confermare.",
+  "fontiNota": [
+    "zhang2013"
+  ],
+  "sintesi": "Fungo del legno a carie bianca. Il composto più studiato è l'acido trametenolico B, un triterpene: nel topo e nel ratto riduce l'ulcera gastrica e i danni di un'ischemia cerebrale, e in cellule di tumore della mammella riduce la resistenza al paclitaxel. Polisaccaridi del micelio mostrano attività antiossidante e immunomodulante in cellule. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Non descritto.",
+    "substrato": "Legno (carie bianca).",
+    "distribuzione": "Non riportata.",
+    "coltivazione": "Fermentazione liquida del micelio; coltura su segatura e vermiculite."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio",
+      "nota": "Fonte dei polisaccaridi studiati."
+    },
+    {
+      "parte": "Corpo fruttifero (estratto metanolico)",
+      "nota": "Usato in studi di attività analgesica e antibatterica."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: «alto valore medicinale» è un'affermazione generica di una fonte.",
+    "Nomi comuni non trovati; autorità e famiglia da confermare.",
+    "Oncologia: nessuno studio clinico; solo dati di laboratorio.",
+    "Molti studi riguardano l'acido trametenolico B isolato, non il fungo intero.",
+    "Citotossicità su Artemia per estratti di funghi selvatici: valore per questa specie non riportato nel riassunto.",
+    "Studi sull'uomo: nessuno trovato nelle fonti consultate."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Acido trametenolico B (TAB)",
+        "classe": "Triterpeni lanostanici",
+        "note": "Composto attivo principale negli studi di laboratorio: riduce la resistenza al paclitaxel in cellule MDA-MB-231/Taxol inibendo la glicoproteina P; riduce l'ulcera gastrica da alcol nel topo (5-40 mg/kg); riduce deficit neurologico, edema e infarto nel ratto con ischemia cerebrale (20-80 mg/kg).",
+        "fonti": [
+          "zhang2014-25289403",
+          "zhang2013",
+          "wang2019"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (TLP-1, TLP-2, IP-3)",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare 388-443 kDa, glucosio prevalente; attività antiossidante, antiproliferativa su HepG2 con effetto minore sulle cellule normali, e immunomodulante su macrofagi RAW264.7 (fagocitosi, NO, TNF-alfa, IL-6).",
+        "fonti": [
+          "he2018",
+          "dong2024-39065199"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'acido trametenolico B inibisce in vitro la H+/K+-ATPasi e la pompa P-glicoproteina, spiegando in cellule la riduzione della resistenza al paclitaxel e l'effetto sull'ulcera gastrica; protegge in vitro cellule SH-SY5Y dalla privazione di ossigeno e glucosio. Dati preclinici.",
+        "fonti": [
+          "zhang2013",
+          "zhang2014-25289403",
+          "wang2019"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi: acido trametenolico B a 5, 20 e 40 mg/kg riduce l'ulcera gastrica da alcol; ratti: a 20, 40 e 80 mg/kg riduce deficit neurologico, edema e infarto cerebrale; topi: l'estratto metanolico riduce le contorsioni da acido acetico (almeno 50% di inibizione).",
+        "fonti": [
+          "zhang2013",
+          "wang2019",
+          "hossen2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi con attività antiossidante e antiproliferativa su HepG2, non tossici su RAW264.7; estratti metanolici con attività antibatterica e antiossidante.",
+        "fonti": [
+          "dong2024-39065199",
+          "he2018",
+          "alfatimi2013"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Riduzione dell'ulcera gastrica da alcol nel topo con l'acido trametenolico B isolato.",
+        "fonti": [
+          "zhang2013"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Protezione dall'ischemia cerebrale nel ratto con il composto isolato.",
+        "fonti": [
+          "wang2019"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della resistenza al paclitaxel in cellule di mammella e attività antiproliferativa su HepG2; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2014-25289403",
+          "he2018"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "I dati riguardano soprattutto un composto isolato, non il fungo.",
+      "Dosi tutte animali."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono dati di sicurezza sull'uomo né studi di tossicità sull'animale. Citotossicità su Artemia per estratti di funghi selvatici, non quantificata per questa specie.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie del fegato o del rene: nessun dato; evitare senza indicazione medica.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato sull'uomo. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare per terapie oncologiche.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso clinico riportato nelle fonti lette.",
+        "fonti": [
+          "dong2024-39065199"
+        ]
+      }
+    ],
+    "note": "Specie studiata soprattutto per enzimi e usi industriali: la letteratura medica è scarsa e solo di laboratorio."
+  },
+  "termini": [
+    "polisaccaridi",
+    "triterpenoidi"
+  ],
+  "slug": "trametes-lactinea"
+}
