@@ -2,12 +2,7 @@
   "nomeScientifico": "Coprinus comatus",
   "autoreTassonomico": "(O.F. Müll.) Pers.",
   "famiglia": "Agaricaceae",
-  "sinonimi": [
-    {
-      "nome": "Coprinellus truncorum",
-      "nota": "Non è un sinonimo: gli studi lo trattano come specie distinta e lo confrontano con C. comatus."
-    }
-  ],
+  "sinonimi": [],
   "nomiComuni": {
     "it": [],
     "en": [
@@ -18,7 +13,7 @@
     "zh": [
       {
         "hanzi": "da verificare",
-        "pinyin": "Jītuǐgū"
+        "pinyin": "Jituigu"
       }
     ],
     "ja": []
@@ -32,7 +27,7 @@
   "ecologia": {
     "habitat": "Non descritto nelle fonti lette.",
     "substrato": "Non documentato nelle fonti lette (coltivato in micelio o fermentazione).",
-    "distribuzione": "Coltivato e consumato in Asia; una revisione indica che in molti altri paesi non è riconosciuto né usato; cresce anche su suoli salino-alcalini della Cina (Qinghai).",
+    "distribuzione": "Coltivato e consumato in Asia; una revisione indica che in molti altri paesi non è riconosciuto né usato.",
     "coltivazione": "Coltivato in Cina; coltura sommersa del micelio per polisaccaridi e arricchimento in vanadio."
   },
   "partiUsate": [
@@ -210,12 +205,11 @@
       {
         "area": "metabolico",
         "livello": "preclinica",
-        "sintesi": "Riduzione della glicemia in ratti e topi diabetici con estratti, polisaccaridi e micelio arricchito in vanadio; nessuno studio clinico sull'uomo.",
+        "sintesi": "Riduzione della glicemia in ratti diabetici con estratti del fungo; nessuno studio clinico sull'uomo. I dati sul micelio arricchito in vanadio sono trattati a parte.",
         "fonti": [
           "ratnaningtyas2022",
           "husen2021",
-          "stilinovic2025",
-          "wangG2012"
+          "stilinovic2025"
         ]
       },
       {
@@ -244,7 +238,7 @@
     "limiti": [
       "Nessuno studio clinico di efficacia.",
       "Dosi nei ratti di 250-750 mg/kg di estratto, non convertibili per l'uomo.",
-      "Estratti non standardizzati e gruppi di ricerca concentrati (Cina e Serbia).",
+      "Estratti non standardizzati e gruppi di ricerca concentrati (Cina, Serbia e Indonesia).",
       "Gli studi sul vanadio riguardano micelio arricchito, non il fungo naturale.",
       "Fonti lette solo come riassunto."
     ]
@@ -276,8 +270,8 @@
     ],
     "interazioni": [
       {
-        "tipo": "documentata",
-        "testo": "Alcol: l'effetto simile al disulfiram (coprina) è documentato per Coprinopsis atramentaria (già Coprinus atramentarius), per cui un ratto e una revisione clinica descrivono l'inibizione dell'aldeide deidrogenasi e una sindrome da coprino. Per C. comatus nessuna fonte letta documenta un effetto simile; gli studi con alcol su C. comatus sono modelli animali di protezione del fegato, non di interazione. Poiché le specie sono vicine e spesso confuse, per prudenza si evita l'alcol con funghi non identificati con certezza.",
+        "tipo": "teorica",
+        "testo": "Alcol: per C. comatus nessuna fonte letta documenta un effetto con l'alcol; gli studi con alcol su C. comatus sono modelli animali di protezione del fegato, non di interazione. L'effetto simile al disulfiram (coprina, inibizione dell'aldeide deidrogenasi) è descritto per Coprinopsis atramentaria (già Coprinus atramentarius) in uno studio sul ratto e in una revisione clinica: non va attribuito a C. comatus.",
         "fonti": [
           "carlsson1978",
           "michelot1992"
@@ -313,7 +307,7 @@
         ]
       }
     ],
-    "note": "Deliquescenza: dopo la raccolta il cappello si apre e si trasforma in liquido nero (descritto dopo 10 giorni a 4 °C); è una perdita di qualità, non un dato di tossicità. Le fonti lette non riportano un limite di età per il consumo."
+    "note": "Deliquescenza: dopo la raccolta il cappello si apre e si trasforma in liquido nero (descritto nelle fonti lette dopo conservazione a freddo); è una perdita di qualità, non un dato di tossicità. Le fonti lette non riportano un limite di età per il consumo."
   },
   "termini": [
     "polisaccaridi",

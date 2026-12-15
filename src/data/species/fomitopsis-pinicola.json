@@ -17,7 +17,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il complesso è stato rivisto con la genetica: F. pinicola in senso stretto è limitata all'Eurasia e non si trova in Nord America, dove le raccolte appartengono ad altre specie. Gli studi su raccolte nordamericane non sono attribuiti con certezza a questa specie. Non va confusa con Fomitopsis betulina e F. officinalis, che hanno schede proprie.",
+  "notaTassonomica": "Il complesso è stato rivisto con la genetica: F. pinicola in senso stretto è limitata all'Eurasia e non si trova in Nord America, dove le raccolte appartengono ad altre specie. Gli studi su raccolte nordamericane non sono attribuiti con certezza a questa specie. Non va confusa con Fomitopsis betulina e F. officinalis, che hanno schede proprie. Anche le raccolte dell'Asia orientale possono appartenere a specie del complesso descritte di recente: l'identità genetica del materiale degli studi non è riportata, e la provenienza dei campioni di alcuni lavori è ignota.",
   "fontiNota": [
     "haight2019",
     "haight2016",
@@ -144,7 +144,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi con sarcoma S180: l'estratto ha inibito la crescita del tumore solido e prolungato la sopravvivenza con poco danno ai tessuti normali; topi con epatoma H22: tre lanostani hanno inibito il tumore del 56,7-65,3% a 20 mg/L (controllo positivo con ciclofosfamide: 69,2%). In topi xenotrapiantati un estratto alcolico non ha mostrato differenze nella crescita del tumore (dosi e numero di animali non riportati).",
+        "sintesi": "Topi con sarcoma S180: l'estratto ha inibito la crescita del tumore solido e prolungato la sopravvivenza con poco danno ai tessuti normali; topi con epatoma H22: tre lanostani (lavoro su F. pinicola e F. officinalis; origine dei composti attivi non specificata) hanno inibito il tumore del 56,7-65,3% a 20 mg/L secondo il riassunto, unità da verificare (controllo con ciclofosfamide: 69,2%). In topi xenotrapiantati un estratto alcolico non ha mostrato differenze nella crescita del tumore (dosi e numero di animali non riportati).",
         "fonti": [
           "gao2017-29241162",
           "shi2017",
@@ -173,7 +173,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti antimicrobici di ceppi europei e russi: attività contro batteri e dermatofiti; cellule PC12: effetto antiossidante e citoprotettivo (studio su F. pinicola e G. applanatum).",
+        "sintesi": "Estratti antimicrobici di raccolte di diversa provenienza: attività contro batteri e dermatofiti; cellule PC12: effetto antiossidante e citoprotettivo (studio su F. pinicola e G. applanatum).",
         "fonti": [
           "badalyan2024",
           "li2022-36374827"
@@ -201,7 +201,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Citotossicità e apoptosi su linee tumorali; due modelli murini con inibizione del tumore e uno senza effetto; nessun dato clinico.",
+        "sintesi": "Citotossicità e apoptosi su linee tumorali; due modelli murini con inibizione del tumore (uno con composti di F. pinicola e F. officinalis) e uno senza effetto; nessun dato clinico.",
         "fonti": [
           "gao2017-29241162",
           "shi2017",
@@ -237,7 +237,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Non esistono dati di sicurezza sull'uomo né casi di intossicazione trovati. Gli studi di laboratorio mostrano poco danno alle cellule normali, ma in un test su Drosophila gli estratti di quattro specie, compreso F. pinicola, hanno aumentato il danno al DNA. Il fungo è legnoso e non è un alimento.",
+    "sintesi": "Non esistono dati di sicurezza sull'uomo né casi di intossicazione trovati. Gli studi di laboratorio mostrano poco danno alle cellule normali, ma in un test su Drosophila gli estratti di quattro specie, compreso F. pinicola, hanno aumentato il danno al DNA. Il fungo è legnoso; nessun dato di sicurezza come alimento.",
     "controindicazioni": [
       {
         "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato.",
