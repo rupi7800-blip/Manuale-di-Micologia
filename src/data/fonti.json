@@ -343,7 +343,7 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "caso-clinico",
+    "categoria": "farmacovigilanza",
     "citazione": "Siwek M, et al. Harder, better, faster, stronger? Retrospective chart review of adverse events of interactions between adaptogens and antidepressant drugs. Front Pharmacol. 2023;14:1271776.",
     "anno": "2023",
     "doi": "10.3389/fphar.2023.1271776",
@@ -502,7 +502,7 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "caso-clinico",
+    "categoria": "osservazionale",
     "citazione": "Criscuolo AA, et al. Therapeutic Efficacy of a Coriolus versicolor-Based Vaginal Gel in Women with Cervical Uterine High-Risk HPV Infection: A Retrospective Observational Study. Adv Ther. 2021;38(2):1202-1211.",
     "anno": "2021",
     "doi": "10.1007/s12325-020-01594-6",
@@ -512,7 +512,7 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "caso-clinico",
+    "categoria": "osservazionale",
     "citazione": "Tuncer H, et al. High-Risk Human Papillomavirus Clearance with a Coriolus versicolor-Based Vaginal Gel. Diseases. 2026;14(5):156.",
     "anno": "2026",
     "doi": "10.3390/diseases14050156",
@@ -742,7 +742,7 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "rct",
+    "categoria": "protocollo",
     "citazione": "Jung GH, Kang JH. Efficacy of Phellinus linteus (sanghuang) extract for improving immune functions: Study protocol for a randomized, double-blinded, placebo-controlled pilot trial. Medicine (Baltimore). 2020;99(3):e18829.",
     "anno": "2020",
     "doi": "10.1097/MD.0000000000018829",
@@ -752,7 +752,7 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "rct",
+    "categoria": "protocollo",
     "citazione": "Ku YH, Lee H, Ryu HY, Park HJ, Shin MR, Kang JH. A clinical pilot study to evaluate the efficacy of oral intake of Phellinus linteus (sanghuang) extract on knee joint and articular cartilage: Study protocol clinical trial. Medicine (Baltimore). 2020;99(8):e18912.",
     "anno": "2020",
     "doi": "10.1097/MD.0000000000018912",
@@ -762,7 +762,7 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "rct",
+    "categoria": "protocollo",
     "citazione": "Ku YH, Lee H, Ryu HY, Kang JH. Clinical trial to analyze the effects of oral intake of Phellinus linteus (sanghuang) extract on immune function: a study protocol for a randomized, double-blind controlled trial. Trials. 2021;22:849.",
     "anno": "2021",
     "doi": "10.1186/s13063-021-05740-5",
@@ -903,7 +903,7 @@
   {
     "tipo": "moderna",
     "categoria": "revisione-sistematica",
-    "citazione": "Zhao F, et al. Antitumor activities of Grifola frondosa (Maitake) polysaccharide: a meta-analysis based on preclinical evidence [titolo completo da verificare sul DOI]. J Ethnopharmacol. 2021;280:114395.",
+    "citazione": "Zhao F, Guo Z, Ma ZR, Ma LL, Zhao J. Antitumor activities of Grifola frondosa (Maitake) polysaccharide: A meta-analysis based on preclinical evidence and quality assessment. J Ethnopharmacol. 2021;280:114395.",
     "anno": "2021",
     "doi": "10.1016/j.jep.2021.114395",
     "pmid": "34271115",
@@ -943,12 +943,13 @@
   {
     "tipo": "moderna",
     "categoria": "rct",
-    "citazione": "Chen JT, et al. Maitake mushroom (Grifola frondosa) extract induces ovulation in patients with polycystic ovary syndrome: a po [titolo troncato nel metadato: verificare sul DOI]. J Altern Complement Med. 2010;16(12):1295-9.",
+    "citazione": "Chen JT, Tominaga K, Sato Y, Anzai H, Matsuoka R. Maitake mushroom (Grifola frondosa) extract induces ovulation in patients with polycystic ovary syndrome: a possible monotherapy and a combination therapy after failure with first-line clomiphene citrate. J Altern Complement Med. 2010;16(12):1295-9.",
     "anno": "2010",
     "doi": "10.1089/acm.2009.0696",
     "pmid": "21034160",
     "verifica": "pubmed",
-    "id": "chen2010"
+    "id": "chen2010",
+    "nota": "Studio in aperto (open trial) con assegnazione casuale, non in cieco; 80 pazienti, tre cliniche in Giappone."
   },
   {
     "tipo": "moderna",
@@ -1070,7 +1071,7 @@
   {
     "tipo": "moderna",
     "categoria": "revisione",
-    "citazione": "Hetland G, et al. Antitumor, Anti-Inflammatory and Antiallergic Effects of Agaricus blazei Mushroom Extract and the Related Medicinal Basi [titolo troncato nel metadato: verificare sul DOI]. Nutrients. 2020;12(5):1339.",
+    "citazione": "Hetland G, Tangen JM, Mahmood F, et al. Antitumor, Anti-Inflammatory and Antiallergic Effects of Agaricus blazei Mushroom Extract and the Related Medicinal Basidiomycetes Mushrooms, Hericium erinaceus and Grifola frondosa: A Review of Preclinical and Clinical Studies. Nutrients. 2020;12(5):1339.",
     "anno": "2020",
     "doi": "10.3390/nu12051339",
     "pmid": "32397163",
@@ -1397,8 +1398,8 @@
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Gao W, Shi J, Xie L, et al. Polyporus umbellatus beta-glucan ameliorates metabolic dysfunction-associated steatohepatitis by remodeling the gut microbiota-bile acid-FXR signaling axis. J Ethnopharmacol. 2027;373:122328 (epub 2026-08-27).",
-    "anno": "2027",
+    "citazione": "Gao W, Shi J, Xie L, et al. Polyporus umbellatus beta-glucan ameliorates metabolic dysfunction-associated steatohepatitis by remodeling the gut microbiota-bile acid-FXR signaling axis. J Ethnopharmacol. 2027;373:122328 (pubblicazione online 27 agosto 2026).",
+    "anno": "2026",
     "doi": "10.1016/j.jep.2026.122328",
     "pmid": "42660302",
     "verifica": "pubmed",
@@ -1426,7 +1427,7 @@
   {
     "tipo": "moderna",
     "categoria": "revisione-sistematica",
-    "citazione": "Liu JP, McIntosh H, Lin H. Chinese medicinal herbs for chronic hepatitis B. Cochrane Database Syst Rev. (metadati PubMed: vol. 2000, num. 1; anno 2001).",
+    "citazione": "Liu JP, McIntosh H, Lin H. Chinese medicinal herbs for chronic hepatitis B. Cochrane Database Syst Rev. 2001;(1):CD001940 (stessa rassegna di liu2001b, in versione Cochrane).",
     "anno": "2001",
     "doi": "10.1002/14651858.CD001940",
     "pmid": "11279742",

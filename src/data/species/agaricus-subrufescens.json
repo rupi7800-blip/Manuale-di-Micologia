@@ -31,7 +31,7 @@
     ]
   },
   "notaTassonomica": "Il nome A. blazei è stato applicato a organismi diversi. Nelle fonti consultate i nomi A. blazei, A. brasiliensis e A. subrufescens si sovrappongono: il materiale studiato va verificato volta per volta.",
-  "sintesi": "Fungo di origine brasiliana, commercializzato soprattutto in Giappone, Brasile e Norvegia. Gli studi clinici (7 studi randomizzati piccoli) usano formulazioni commerciali come l'AndoSan e hanno risultati contrastanti. Non esiste una meta-analisi e una revisione clinica segnala il rischio di epatotossicità.",
+  "sintesi": "Fungo di origine brasiliana, commercializzato soprattutto in Giappone, Brasile e Norvegia. Gli studi clinici (6 studi randomizzati piccoli) usano formulazioni commerciali come l'AndoSan e hanno risultati contrastanti. Non esiste una meta-analisi e una revisione clinica segnala il rischio di epatotossicità.",
   "ecologia": {
     "habitat": "Origine brasiliana (verificata solo da fonti web).",
     "substrato": "Terriccio ricco di materia organica; coltivato su compost.",
@@ -195,7 +195,7 @@
     "sintesi": "Una revisione clinica sulla medicina tradizionale cinese lo cita tra i prodotti noti o potenzialmente epatotossici: per le sostanze di quella rassegna sono descritti casi gravi, ma nulla di specifico su A. blazei è stato letto nel dettaglio. I dati sono misti per adulterazioni e identificazioni errate; gli studi animali mostrano invece protezione del fegato.",
     "controindicazioni": [
       {
-        "testo": "Malattie del fegato o uso di farmaci epatotossici: cautela e parere medico.",
+        "testo": "Per prudenza (dati incerti): malattie del fegato o uso di farmaci epatotossici, cautela e parere medico. La fonte è una rassegna generale; nulla di specifico su A. blazei è stato letto nel dettaglio.",
         "fonti": [
           "teschke2014"
         ]

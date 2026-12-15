@@ -100,7 +100,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaridi",
         "classe": "Polisaccaridi",
-        "note": "Nel ratto un polisaccaride riduce il danno ovarico in un modello di sindrome dell'ovaio policistico."
+        "note": "Polisaccaridi descritti come componenti bioattivi in rassegne; le attività sono state studiate soprattutto in modelli sperimentali."
       }
     ],
     "meccanismi": [
@@ -112,7 +112,7 @@
         ]
       },
       {
-        "testo": "Il 4-acetilantroquinonolo B riduce la crescita del tumore del colon nel topo con efficacia simile a FOLFOX e ne potenzia l'effetto.",
+        "testo": "Il 4-acetilantroquinonolo B riduce la crescita del tumore del colon nel topo in un modello sperimentale (dettagli degli esiti non letti).",
         "fonti": [
           "chang2015"
         ]
@@ -121,21 +121,21 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato su 80 persone con gamma-GT elevate per alcol: 300 mg/die per 12 settimane, riduzione di AST, ALT e trigliceridi rispetto al placebo. Autori affiliati all'azienda produttrice.",
+        "sintesi": "Studio randomizzato su 80 persone con gamma-GT elevate per alcol: 300 mg/die per 12 settimane, riduzione di AST, ALT e trigliceridi rispetto al placebo. Possibili legami degli autori con il produttore (da verificare).",
         "fonti": [
           "yen2022"
         ]
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato in doppio cieco su 44 adulti giapponesi con ALT lievemente alta: 250 mg/die per 12 settimane; nessuna differenza nella popolazione per protocollo, miglioramento di ALT solo in un sottogruppo esplorativo di bevitori. Autori affiliati all'azienda produttrice.",
+        "sintesi": "Studio randomizzato in doppio cieco su 44 adulti giapponesi con ALT lievemente alta: 250 mg/die per 12 settimane; nessuna differenza nella popolazione per protocollo, miglioramento di ALT solo in un sottogruppo esplorativo di bevitori. Possibili legami degli autori con il produttore (da verificare).",
         "fonti": [
           "ho2023"
         ]
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato su 28 pazienti con steatoepatite: 420 mg/die di micelio per 6 mesi, miglioramento di steatosi e riduzione del TNF-alfa. Autori affiliati all'azienda produttrice.",
+        "sintesi": "Studio randomizzato su 28 pazienti con steatoepatite: 420 mg/die di micelio per 6 mesi, miglioramento di steatosi e riduzione del TNF-alfa. Possibili legami degli autori con il produttore (da verificare).",
         "fonti": [
           "chiou2021"
         ]
@@ -168,7 +168,7 @@
       },
       {
         "area": "oncologico",
-        "livello": "preclinica",
+        "livello": "clinica-preliminare",
         "sintesi": "Effetti antitumorali in cellule e topi; l'unico studio umano usa un prodotto combinato e non mostra benefici significativi.",
         "fonti": [
           "chang2015",
@@ -193,7 +193,7 @@
       }
     ],
     "limiti": [
-      "Studi umani piccoli e brevi; tre su quattro con autori affiliati ai produttori.",
+      "Studi umani piccoli e brevi; possibili legami con i produttori (da verificare).",
       "Gli studi di laboratorio sull'antroquinonolo sono su roditori o cellule; nessuna dose umana stabilita.",
       "I prodotti commerciali (micelio, Golden-Antrodia, MB-6) non coincidono con il fungo selvatico.",
       "Una ricerca in PubMed su epatotossicità non ha trovato segnalazioni umane."
@@ -223,7 +223,7 @@
         ]
       }
     ],
-    "note": "Autori affiliati ad aziende produttrici in tre studi su quattro."
+    "note": "Possibili legami degli autori con i produttori (da verificare)."
   },
   "termini": [
     "antroquinonolo",

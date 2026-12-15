@@ -267,7 +267,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Non sono stati trovati segnali di tossicità specifici. I rischi noti riguardano la qualità: fumigazione con zolfo e contaminazione da metalli pesanti nel prodotto commerciale.",
+    "sintesi": "Non sono stati trovati segnali di tossicità specifici nelle fonti consultate. La qualità del prodotto commerciale (contaminanti, trattamenti di conservazione) non è documentata in questa scheda e resta una lacuna.",
     "controindicazioni": [
       {
         "testo": "Persone con ritenzione idrica da malattie renali o cardiache, o in terapia diuretica: non usare senza parere medico.",
@@ -299,7 +299,7 @@
         ]
       }
     ],
-    "note": "Rischi di qualità: fumigazione con zolfo e contaminazione da metalli pesanti sono criticità da standardizzare. Arsenico, cadmio e piombo negli sclerozi di Wolfiporia extensa dello Yunnan sono risultati sotto i limiti OMS."
+    "note": "Qualità: scegliere prodotti di origine e controlli dichiarati. Dati su contaminanti e trattamenti non verificati: lacuna di questa scheda."
   },
   "termini": [
     "drenaggio-umidita",

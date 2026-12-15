@@ -190,7 +190,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio crossover in doppio cieco su 14 giovani adulti: 1 g di C. sinensis prima di un esercizio ad alta intensità ha attenuato l'infiltrazione di cellule necrotiche nel muscolo. Campione molto piccolo.",
+        "sintesi": "Studio crossover in doppio cieco su 14 giovani adulti: 1 g di C. sinensis prima di un esercizio ad alta intensità è stato studiato sul muscolo scheletrico dopo l'esercizio; il titolo della fonte riporta un reclutamento accelerato di cellule staminali (esiti dettagliati non letti). Campione molto piccolo.",
         "fonti": [
           "dewi2024"
         ]
@@ -219,8 +219,8 @@
       },
       {
         "area": "immunita",
-        "livello": "clinica-preliminare",
-        "sintesi": "Effetti immunomodulanti riportati in rassegne e in alcuni studi su preparati di micelio; un'unica meta-analisi sulla tiroidite autoimmune ha qualità bassa.",
+        "livello": "preclinica",
+        "sintesi": "Effetti immunomodulanti descritti in rassegne e in modelli sperimentali; i dati clinici sono scarsi e una meta-analisi sulla tiroidite autoimmune ha qualità bassa.",
         "fonti": [
           "wei2023",
           "yao2024"
@@ -236,8 +236,8 @@
       },
       {
         "area": "vitalita",
-        "livello": "tradizionale",
-        "sintesi": "Uso come tonico generale sostenuto dalla tradizione; sulla resistenza fisica esiste solo un piccolo studio su 14 giovani.",
+        "livello": "clinica-preliminare",
+        "sintesi": "Uso come tonico generale sostenuto dalla tradizione; sulla resistenza fisica esiste solo un piccolo studio su 14 giovani adulti.",
         "fonti": [
           "lo2013",
           "dewi2024"
