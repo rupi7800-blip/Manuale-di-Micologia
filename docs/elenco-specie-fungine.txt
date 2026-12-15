@@ -1,0 +1,597 @@
+ELENCO TASSOMOMICO E TEMATICO DI SPECIE FUNGINE MEDICINALI, TERAPEUTICHE ED ETNOMICOLOGICHE
+(Include specie con evidenze cliniche, precliniche, uso tradizionale, storico o studi farmacologici)
+
+NOTA METODOLOGICA:
+- La letteratura etnomicologica e micoterapica censisce centinaia di specie (oltre 600-700 taxa tra funghi macroscopici e ascomiceti/basidiomiceti d'interesse).
+- Di seguito è riportato un repertorio esteso organizzato per gruppi tassonomici/morfologici principali, includendo sinonimi frequenti in letteratura e nomi comuni.
+- Attenzione: diverse specie presenti nell'elenco (es. generi Amanita, Psilocybe, Claviceps, Inocybe, Gyromitra, ecc.) sono tossiche, velenose o psicoattive e rientrano nell'elenco esclusivamente per interesse storico, tossicologico o di ricerca farmacologica sui metaboliti.
+
+================================================================================
+1. GENERE GANODERMA E AFFINI (Ganodermataceae)
+================================================================================
+1. Ganoderma lucidum (Reishi / Lingzhi)
+2. Ganoderma lingzhi (spesso distinto tassonomicamente dal G. lucidum europeo)
+3. Ganoderma sichuanense
+4. Ganoderma applanatum (Fungo dell'artista)
+5. Ganoderma tsugae (Reishi della tsuga)
+6. Ganoderma sinense (Zizhi / Reishi nero)
+7. Ganoderma australe
+8. Ganoderma boninense
+9. Ganoderma capense
+10. Ganoderma carnosum
+11. Ganoderma cochlear
+12. Ganoderma colossus (Tomophagus colossus)
+13. Ganoderma curtisii
+14. Ganoderma formosanum
+15. Ganoderma japonicum
+16. Ganoderma lipsiense
+17. Ganoderma lobatum
+18. Ganoderma neo-japonicum
+19. Ganoderma oregonense
+20. Ganoderma pfeifferi
+21. Ganoderma resinaceum
+22. Ganoderma sessile
+23. Ganoderma tropicum
+24. Ganoderma valesiacum
+25. Ganoderma weberianum
+26. Amauroderma rugosum
+27. Amauroderma rude
+28. Haddowia longipes
+
+================================================================================
+2. GENERE CORDYCEPS, OPHIOCORDYCEPS E CLAVICIPITACEAE / HYPOCREALES
+================================================================================
+29. Ophiocordyceps sinensis (sin. Cordyceps sinensis - Dong Chong Xia Cao)
+30. Cordyceps militaris
+31. Cordyceps cicadae (Isaria cicadae)
+32. Cordyceps kyushuensis
+33. Cordyceps pruinosa
+34. Cordyceps sobolifera (Ophiocordyceps sobolifera)
+35. Cordyceps takaomontana (Isaria tenuipes)
+36. Cordyceps gunnii (Hawkesiophion gunnii)
+37. Cordyceps liangshanensis
+38. Cordyceps ophioglossoides (Tolypocladium ophioglossoides)
+39. Cordyceps capitata (Tolypocladium capitatum)
+40. Cordyceps bassiana (Beauveria bassiana)
+41. Cordyceps sphecocephala
+42. Tolypocladium inflatum (fonte storica della ciclosporina)
+43. Claviceps purpurea (Segale cornuta - interesse farmacologico/storico, tossico)
+44. Claviceps fusiformis
+45. Hypomyces lactifluorum (Fungo aragosta)
+46. Engleromyces goetzei (uso tradizionale africano)
+47. Shiraia bambusicola
+
+================================================================================
+3. GENERI HERICIUM, LENTINULA, GRIFOLA, TRAMETES (Polipori e Funghi Idnoidi)
+================================================================================
+48. Hericium erinaceus (Lion's Mane / Criniera di leone / Yamabushitake)
+49. Hericium coralloides
+50. Hericium americanum
+51. Hericium abietis
+52. Hericium alpestre
+53. Hericium cirrhatum (Creolophus cirrhatus)
+54. Lentinula edodes (Shiitake)
+55. Lentinula boryana
+56. Lentinus tigrinus
+57. Lentinus squarrosulus
+58. Lentinus strigosus (Panus lecomtei)
+59. Lentinus tuber-regium (Pleurotus tuber-regium)
+60. Grifola frondosa (Maitake)
+61. Grifola umbellata (Polyporus umbellatus / Zhu Ling)
+62. Trametes versicolor (sin. Coriolus versicolor - Coda di tacchino / Yun Zhi)
+63. Trametes hirsuta
+64. Trametes pubescens
+65. Trametes gibbosa
+66. Trametes suaveolens
+67. Trametes ochracea
+68. Trametes cinnabarina (Pycnoporus cinnabarinus)
+69. Pycnoporus sanguineus
+
+================================================================================
+4. HYMENOCHAETACEAE (Chaga, Sanghuang, Phellinus, Inonotus)
+================================================================================
+70. Inonotus obliquus (Chaga)
+71. Inonotus hispidus
+72. Inonotus radiatus
+73. Inonotus cuticularis
+74. Inonotus dryadeus (Pseudoinonotus dryadeus)
+75. Sanghuangporus sanghuang
+76. Sanghuangporus baumii (sin. Phellinus baumii)
+77. Sanghuangporus vaninii
+78. Sanghuangporus lonicericola
+79. Phellinus linteus (sensu lato / Sanghuang)
+80. Phellinus igniarius
+81. Phellinus pini (Porodaedalea pini)
+82. Phellinus robustus (Fomitiporia robusta)
+83. Phellinus rimosus
+84. Phellinus gilvus (Fuscoporia gilva)
+85. Phellinus merrillii
+86. Phellinus conchatus
+87. Phellinus ribis (Phylloporia ribis)
+88. Fuscoporia torulosa (Phellinus torulosus)
+89. Onnia tomentosa
+
+================================================================================
+5. FOMITOPSIDACEAE, POLYPORACEAE E ALTRI POLIPORI LEGNOSI
+================================================================================
+90. Fomitopsis betulina (sin. Piptoporus betulinus - Poliporo della betulla)
+91. Fomitopsis pinicola
+92. Fomitopsis officinalis (sin. Laricifomes officinalis - Agarikon)
+93. Fomitopsis rosea (Rhodofomes roseus)
+94. Fomitopsis cajanderi
+95. Fomes fomentarius (Fungo dell'esca)
+96. Fomes fasciatus
+97. Wolfiporia extensa (sin. Wolfiporia cocos / Poria cocos - Fu Ling)
+98. Antrodia cinnamomea (sin. Taiwanofungus camphoratus - Niu-Chang-Chih)
+99. Antrodia salmonea
+100. Antrodia xantha
+101. Daedalea quercina
+102. Daedaleopsis confragosa
+103. Lenzites betulina (Trametes betulina)
+104. Gloeophyllum sepiarium
+105. Gloeophyllum trabeum
+106. Laetiporus sulphureus (Pollo dei boschi)
+107. Laetiporus gilbertsonii
+108. Laetiporus conifericola
+109. Meripilus giganteus
+110. Bondarzewia berkeleyi
+111. Bondarzewia montana
+112. Albatrellus ovinus
+113. Albatrellus confluens
+114. Albatrellus cristatus
+115. Jahnoporus hirtus
+116. Polyporus squamosus (Cerioporus squamosus)
+117. Polyporus tuberaster
+118. Polyporus badius (Picipes badius)
+119. Polyporus brumalis (Lentinus brumalis)
+120. Polyporus arcularius (Lentinus arcularius)
+121. Polyporus rhinosporus / Lignosus rhinocerus (Fungo latte di tigre)
+122. Lignosus cameronensis
+123. Lignosus tigris
+124. Microporus xanthopus
+125. Hexagonia hydnoides
+126. Bjerkandera adusta
+127. Irpex lacteus
+128. Cerrena unicolor
+129. Oxyporus populinus
+130. Heterobasidion annosum
+131. Trichaptum biforme
+132. Trichaptum abietinum
+133. Ganoderma / Humphreya coffeata
+134. Perenniporia fraxinea
+135. Rigidoporus ulmarius
+136. Schizophyllum commune (Fungo a lamelle divise - Schizofillano)
+
+================================================================================
+6. AGARICALES COMMESTIBILI E FUNZIONALI (Agaricus, Pleurotus, Flammulina, ecc.)
+================================================================================
+137. Agaricus subrufescens (sin. Agaricus blazei Murrill / A. brasiliensis)
+138. Agaricus bisporus (Champignon / Portobello)
+139. Agaricus campestris (Prataiolo)
+140. Agaricus arvensis
+141. Agaricus sylvaticus
+142. Agaricus xanthodermus (tossico - studi biochimici)
+143. Pleurotus ostreatus (Orecchione)
+144. Pleurotus eryngii (Cardoncello)
+145. Pleurotus pulmonarius
+146. Pleurotus citrinopileatus (Pleuroto giallo)
+147. Pleurotus djamor (Pleuroto rosa)
+148. Pleurotus cystidiosus
+149. Pleurotus sajor-caju (Lentinus sajor-caju)
+150. Pleurotus nebrodensis
+151. Pleurotus ferulae
+152. Pleurotus cornucopiae
+153. Flammulina velutipes (Enoki)
+154. Flammulina filiformis
+155. Coprinus comatus (Fungo dell'inchiostro / Chioma di cavallo)
+156. Coprinopsis atramentaria
+157. Coprinellus micaceus
+158. Volvariella volvacea (Fungo della paglia)
+159. Hypsizygus tessellatus (Buna-shimeji)
+160. Hypsizygus marmoreus
+161. Hypsizygus ulmarius
+162. Agrocybe aegerita (sin. Cyclocybe aegerita - Pioppino)
+163. Cyclocybe cylindracea
+164. Pholiota nameko (Nameko)
+165. Pholiota adiposa
+166. Pholiota squarrosa
+167. Stropharia rugosoannulata (Fungo regina)
+168. Macrolepiota procera (Mazza di tamburo)
+169. Chlorophyllum rhacodes
+170. Lepista nuda (sin. Clitocybe nuda - Agarico violetto)
+171. Lepista sordida
+172. Clitocybe nebularis (Nebbiolo)
+173. Clitocybe odora
+174. Clitocybe geotropa (Infundibulicybe geotropa)
+175. Armillaria mellea (Chiodino - studi su polisaccaridi e melleolide)
+176. Armillaria ostoyae
+177. Armillaria tabescens (Desarmillaria tabescens)
+178. Oudemansiella radicata (Hymenopellis radicata)
+179. Oudemansiella mucida (Mucidula mucida)
+180. Oudemansiella canarii
+181. Marasmius oreades (Gambesecche)
+182. Marasmius androsaceus (uso tradizionale cinese)
+183. Mycena haematopus
+184. Mycena pura
+185. Calocybe gambosa (Prugnolo)
+186. Calocybe indica (Fungo latteo)
+187. Tricholoma matsutake (Matsutake)
+188. Tricholoma terreum
+189. Tricholoma portentosum
+190. Tricholoma equestre (tossicità da rabdomiolisi)
+191. Tricholoma mongolicum
+192. Tricholoma giganteum (Macrocybe gigantea)
+193. Lyophyllum decastes
+194. Lyophyllum shimeji
+195. Termitomyces albuminosus (Ji Zong)
+196. Termitomyces heimii
+197. Termitomyces eurrhizus
+198. Termitomyces microcarpus
+199. Fistulina hepatica (Lingua di bue)
+200. Sparassis crispa (Cavolfiore di bosco)
+201. Sparassis latifolia
+202. Sparassis radicata
+
+================================================================================
+7. TREMELLALES E FUNGHI GELATINOSI (Tremella, Auricularia, Exidia)
+================================================================================
+203. Tremella fuciformis (Fungo della neve / Bai Mu Er)
+204. Tremella mesenterica
+205. Tremella aurantialba (Naematelia aurantialba)
+206. Tremella foliacea (Phaeotremella foliacea)
+207. Tremella encephala (Naematelia encephala)
+208. Auricularia auricula-judae (Orecchio di Giuda / Mu Er)
+209. Auricularia cornea
+210. Auricularia polytricha (sin. A. nigricans)
+211. Auricularia heimuer
+212. Auricularia delicata
+213. Auricularia mesenterica
+214. Exidia glandulosa
+215. Exidia recisa
+216. Pseudohydnum gelatinosum
+217. Guepinia helvelloides (Tremiscus helvelloides)
+218. Dacrymyces palmatus (Dacrymyces chrysospermus)
+
+================================================================================
+8. BOLETALES, RUSSULALES E CANTHARELLALES
+================================================================================
+219. Boletus edulis (Porcino)
+220. Boletus aereus
+221. Boletus reticulatus
+222. Boletus pinophilus
+223. Imleria badia (Boletus badius)
+224. Suillus luteus
+225. Suillus granulatus
+226. Suillus bovinus
+227. Suillus grevillei
+228. Leccinum scabrum
+229. Leccinum aurantiacum
+230. Tylopilus felleus
+231. Paxillus involutus (tossico - studi immunologici)
+232. Tapinella atrotomentosa
+233. Chroogomphus rutilus
+234. Gomphidius glutinosus
+235. Phlebopus portentosus
+236. Cantharellus cibarius (Finferlo / Gallinaccio)
+237. Cantharellus tubaeformis (Craterellus tubaeformis)
+238. Craterellus cornucopioides (Trombetta dei morti)
+239. Hydnum repandum (Steccherino dorato)
+240. Hydnum rufescens
+241. Sarcodon imbricatus
+242. Sarcodon aspratus
+243. Sarcodon scabrosus
+244. Phellodon niger
+245. Ramaria botrytis
+246. Ramaria flava
+247. Ramaria formosa
+248. Gomphus clavatus
+249. Russula virescens
+250. Russula cyanoxantha
+251. Russula vesca
+252. Russula emetica (tossico/irritante)
+253. Russula subnigricans (tossico)
+254. Russula lepida
+255. Russula delica
+256. Lactarius deliciosus (Sanguinello)
+257. Lactarius sanguifluus
+258. Lactarius piperatus
+259. Lactarius volemus (Lactifluus volemus)
+260. Lactarius torminosus
+261. Stereum hirsutum
+262. Stereum ostrea
+263. Bondarzewia / Amylosporus campbellii
+
+================================================================================
+9. GASTEROMICETI (Vesce, Phallus, Astraeus, Scleroderma, Cyathus)
+================================================================================
+264. Calvatia gigantea (Vescia gigante - uso tradizionale emostatico)
+265. Calvatia craniiformis
+266. Calvatia cyathiformis
+267. Calvatia utriformis (Lycoperdon utriforme)
+268. Lycoperdon perlatum
+269. Lycoperdon pyriforme (Apioperdon pyriforme)
+270. Bovista plumbea
+271. Bovista nigrescens
+272. Phallus indusiatus (sin. Dictyophora indusiata - Fungo velo di sposa / Zhu Sun)
+273. Phallus impudicus (Satiro puzzolente - uso popolare europeo)
+274. Phallus rubicundus
+275. Mutinus caninus
+276. Clathrus ruber
+277. Clathrus archeri
+278. Astraeus hygrometricus (Falso geastro)
+279. Geastrum triplex (Stella di terra)
+280. Geastrum fimbriatum
+281. Geastrum saccatum
+282. Pisolithus arhizus (sin. Pisolithus tinctorius)
+283. Scleroderma citrinum (tossico)
+284. Scleroderma verrucosum
+285. Cyathus striatus (Nido d'uccello)
+286. Cyathus stercoreus (studi su ciatine / NGF)
+287. Cyathus africanus
+288. Crucibulum laeve
+289. Podaxis pistillaris (uso tradizionale desertico/aborigeno)
+290. Battarrea phalloides
+291. Tulostoma brumale
+
+================================================================================
+10. ASCOMICETI MACROSCOPICI (Morchella, Tuber, Helvella, Xylaria, Daldinia)
+================================================================================
+292. Morchella esculenta (Spugnola)
+293. Morchella elata
+294. Morchella conica
+295. Morchella importuna
+296. Morchella crassipes
+297. Verpa bohemica
+298. Gyromitra esculenta (tossico - giromitrina)
+299. Helvella crispa
+300. Helvella lacunosa
+301. Tuber melanosporum (Tartufo nero pregiato)
+302. Tuber magnatum (Tartufo bianco)
+303. Tuber aestivum (Scorzone)
+304. Tuber indicum
+305. Tuber sinense
+306. Tirmania nivea (Tartufo del deserto)
+307. Terfezia claveryi (Tartufo del deserto)
+308. Terfezia boudieri
+309. Xylaria nigripes (Wu Ling Shen - uso tradizionale neurologico/sonno)
+310. Xylaria hypoxylon
+311. Xylaria polymorpha (Dita di morto)
+312. Daldinia concentrica (uso popolare europeo)
+313. Hypoxylon fragiforme
+314. Sarcoscypha coccinea (uso tradizionale emostatico)
+315. Peziza vesiculosa
+316. Aleuria aurantia
+317. Bulgaria inquinans
+318. Geoglossum umbratile
+319. Trichoglossum hirsutum
+320. Scutellinia scutellata
+
+================================================================================
+11. SPECIE PSICOATTIVE, ENTEOGENE E TOSSICHE D'INTERESSE STORICO/FARMACOLOGICO
+(Nota: specie con metaboliti neuroattivi o tossine studiate in farmacologia)
+================================================================================
+321. Psilocybe cubensis (Psilocibina / Psilocina)
+322. Psilocybe semilanceata
+323. Psilocybe mexicana (Teonanácatl)
+324. Psilocybe cyanescens
+325. Psilocybe azurescens
+326. Psilocybe baeocystis
+327. Psilocybe bohemica
+328. Psilocybe caerulescens
+329. Psilocybe zapotecorum
+330. Psilocybe tampanensis
+331. Psilocybe stuntzii
+332. Psilocybe subaeruginosa
+333. Psilocybe serbica
+334. Psilocybe pelliculosa
+335. Psilocybe hispanica
+336. Panaeolus cyanescens (sin. Copelandia cyanescens)
+337. Panaeolus subbalteatus (Panaeolus cinctulus)
+338. Panaeolus sphinctrinus
+339. Gymnopilus junonius (sin. Gymnopilus spectabilis)
+340. Gymnopilus aeruginosus
+341. Pluteus salicinus
+342. Inocybe aeruginascens
+343. Inocybe corydalina
+344. Conocybe cyanopus
+345. Amanita muscaria (Ovulo malefico - acido ibotenico, muscimolo)
+346. Amanita pantherina (tossico)
+347. Amanita regalis (tossico)
+348. Amanita phalloides (mortale - amatossine e falloidine studiate in biologia cellulare)
+349. Amanita virosa (mortale)
+350. Amanita bisporigera (mortale)
+351. Amanita rubescens (commestibile solo ben cotto - rubescentolisina)
+352. Amanita caesarea (Ovolo buono)
+353. Omphalotus olearius (tossico - fonte dell'illudina S, base per analoghi antitumorali come irofulven)
+354. Omphalotus illudens (illudine)
+355. Omphalotus japonicus (Lampteromyces japonicus)
+356. Cortinarius rubellus (mortale - orellanina)
+357. Cortinarius orellanus (mortale - orellanina)
+358. Cortinarius violaceus
+359. Podostroma cornu-damae (mortale - tricoteceni macrociclici)
+360. Stropharia aeruginosa
+
+================================================================================
+12. LICHENI E ASCOMICETI/BASIDIOMICETI TRADIZIONALI CORRELATI
+(Inclusi spesso nelle farmacopee etnomicologiche tradizionali)
+================================================================================
+361. Cetraria islandica (Lichene islandico - acido usnico, lichenina)
+362. Usnea barbata (Barba di bosco - acido usnico)
+363. Usnea longissima
+364. Lobaria pulmonaria (Polmonaria arborea - uso tradizionale respiratorio)
+365. Cladonia rangiferina
+366. Xanthoria parietina
+367. Evernia prunastri
+368. Peltigera canina
+369. Umbilicaria esculenta (Iwatake)
+370. Letharia vulpina (acido vulpinico - tossico)
+
+================================================================================
+13. ULTERIORI SPECIE DI INTERESSE ETNOMICOLOGICO, BIOTECNOLOGICO O PRECLINICO
+================================================================================
+371. Monascus purpureus (Riso rosso fermentato - monacolina K / lovastatina)
+372. Monascus ruber
+373. Aspergillus oryzae (Koji - enzimi digestivi, uso alimentare/tradizionale)
+374. Rhizopus oligosporus (Tempeh)
+375. Kombucha / Medusomyces gisevii (consorzio simbiotico lieviti-batteri)
+376. Saccharomyces boulardii (lievito probiotico clinicamente validato)
+377. Cryptoporus volvatus (uso tradizionale respiratorio in Cina)
+378. Elmerina caryae
+379. Favolus tenuiculus
+380. Panellus stipticus (bioluminescente, uso tradizionale emostatico)
+381. Panellus serotinus (Sarcomyxa serotina - Mukitake)
+382. Hohenbuehelia petaloides
+383. Schizophyllum radiatum
+384. Auriscalpium vulgare
+385. Hericium erinaceus var. sulcatum
+386. Trametes villosa
+387. Trametes lactinea
+388. Trametes cubensis
+389. Trametes elegans
+390. Funalia trogii (Coriolopsis trogii)
+391. Hexagonia tenuis
+392. Earliella scabrosa
+393. Nigroporus vinosus
+394. Ganoderma multipileum
+395. Ganoderma philippii
+396. Ganoderma weixiense
+397. Ganoderma leucocontextum
+398. Ganoderma chocoense
+399. Sanghuangporus zonatus
+400. Inonotus linteus (vedi Phellinus/Sanghuangporus)
+401. Inonotus andersonii
+402. Inocutis tamaricis
+403. Mensularia radiata
+404. Phylloporia fontanesiae
+405. Coltricia perennis
+406. Coltricia cinnamomea
+407. Thelephora ganbajun
+408. Thelephora vialis
+409. Thelephora palmata
+410. Polyozellus multiplex (Poliozellina)
+411. Bankera fuligineoalba
+412. Hydnellum peckii (Dente sanguinante - atromentina)
+413. Hydnellum suaveolens
+414. Boletopsis leucomelaena
+415. Boletopsis grisea
+416. Cortinarius caperatus (Rozites caperatus)
+417. Cortinarius praestans
+418. Hebeloma crustuliniforme
+419. Hebeloma sinapizans
+420. Laccaria laccata
+421. Laccaria amethystina
+422. Megacollybia platyphylla
+423. Gymnopus dryophilus
+424. Rhodocollybia butyracea
+425. Lentinellus cochleatus
+426. Lentinellus ursinus
+427. Pleurocybella porrigens (tossico in soggetti nefropatici)
+428. Kuehneromyces mutabilis
+429. Galerina marginata (mortale - amatossine)
+430. Lepiota brunneoincarnata (mortale - amatossine)
+431. Lepiota cristata
+432. Cystoderma amianthinum
+433. Melanoleuca melaleuca
+434. Leucopaxillus giganteus (clitocibina)
+435. Leucopaxillus albissimus
+436. Clitopilus prunulus (Prugnolo bastardo)
+437. Entoloma sinuatum (tossico)
+438. Entoloma clypeatum
+439. Pluteus cervinus
+440. Volvariella bombycina
+441. Coprinellus disseminatus
+442. Psathyrella candolleana (Candolleomyces candolleanus)
+443. Lacrymaria lacrymabunda
+444. Panaeolus papilionaceus
+445. Stropharia semiglobata (Protostropharia semiglobata)
+446. Hypholoma fasciculare (tossico - fasciculoli)
+447. Hypholoma capnoides
+448. Hypholoma lateritium (Kuritake)
+449. Pholiota lubrica
+450. Pholiota lenta
+451. Suillus plorans
+452. Suillus variegatus
+453. Xerocomellus chrysenteron
+454. Xerocomus subtomentosus
+455. Neoboletus luridiformis (sin. Boletus erythropus)
+456. Suillellus luridus (sin. Boletus luridus)
+457. Rubroboletus satanas (tossico)
+458. Gyroporus cyanescens
+459. Gyroporus castaneus
+460. Strobilomyces strobilaceus
+461. Paxillus atrotomentosus
+462. Chroogomphus vinicolor
+463. Russula xerampelina
+464. Russula aurea
+465. Russula foetens
+466. Russula nigricans
+467. Lactarius deterrimus
+468. Lactarius pubescens
+469. Lactarius helvus
+470. Lactarius camphoratus
+471. Cantharellus lutescens (Craterellus lutescens)
+472. Cantharellus cinereus (Craterellus cinereus)
+473. Clavulina coralloides
+474. Clavulina cinerea
+475. Clavaria zollingeri
+476. Clavariadelphus pistillaris
+477. Clavariadelphus truncatus
+478. Sparassis spathulata
+479. Stereum subtomentosum
+480. Chondrostereum purpureum
+481. Peniophora incarnata
+482. Corticium roseum
+483. Tremella exigua
+484. Exidia thuretiana
+485. Calocera viscosa
+486. Calocera cornea
+487. Dacryopinax spathularia
+488. Phallus duplicatus
+489. Lysurus mokusin
+490. Anthurus archeri
+491. Geastrum coronatum
+492. Geastrum rufescens
+493. Scleroderma cepa
+494. Scleroderma polyrhizum
+495. Rhizopogon roseolus
+496. Rhizopogon luteolus
+497. Melanogaster variegatus
+498. Elaphomyces granulatus (Tartufo dei cervi - uso popolare/storico)
+499. Elaphomyces muricatus
+500. Choiromyces meandriformis
+501. Tuber borchii (Bianchetto)
+502. Tuber brumale
+503. Tuber mesentericum
+504. Tuber rufum
+505. Morchella deliciosa
+506. Morchella semilibera
+507. Gyromitra infula
+508. Gyromitra gigas
+509. Helvella acetabulum
+510. Helvella elastica
+511. Otidea onotica
+512. Sarcosphaera coronaria (tossico)
+513. Disciotis venosa
+514. Wynnea americana
+515. Wynnea gigantea
+516. Xylaria feei
+517. Xylaria arbuscula
+518. Kretzschmaria deusta
+519. Hypocreopsis lichenoides
+520. Nectria cinnabarina
+521. Cordyceps militaris var. alba
+522. Cordyceps fumosorosea (Isaria fumosorosea)
+523. Ophiocordyceps unilateralis
+524. Ophiocordyceps nutans
+525. Ophiocordyceps gracilis
+526. Ophiocordyceps stylophora
+527. Elaphocordyceps subsessilis
+528. Metacordyceps taii
+529. Paecilomyces hepiali (ceppo Cs-4 associato alla ricerca su Cordyceps)
+530. Hirsutella sinensis (forma anamorfa di Ophiocordyceps sinensis)
+
+================================================================================
+SUGGERIMENTI PER LA RICERCA BIBLIOGRAFICA
+================================================================================
+- Database consigliati: PubMed, Scopus, Web of Science, MycoBank e Index Fungorum (per verificare l'aggiornamento tassonomico dei sinonimi).
+- Parole chiave utili: "medicinal mushrooms", "ethnomycology", "beta-glucans", "triterpenoids", "polysaccharides", "clinical trial", "pharmacological activity".

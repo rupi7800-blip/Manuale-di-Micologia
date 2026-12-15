@@ -1,0 +1,320 @@
+{
+  "nomeScientifico": "Pleurotus eryngii",
+  "autoreTassonomico": "(DC.) Quél.",
+  "famiglia": "da verificare (Pleurotaceae)",
+  "sinonimi": [
+    {
+      "nome": "Pleurotus eryngii var. eryngii",
+      "nota": "Forma usata in uno studio sui topi con tumore del colon."
+    },
+    {
+      "nome": "Pleurotus eryngii var./subsp. tuoliensis",
+      "nota": "Il rango (varietà o sottospecie) è incoerente tra le fonti. Una revisione tassonomica indica che molti ceppi cinesi commerciali etichettati «P. nebrodensis» corrispondono a questo taxon."
+    },
+    {
+      "nome": "Pleurotus eryngii var. ferulae, var. elaeoselini",
+      "nota": "Citate per ceppi tunisini; stato tassonomico da verificare."
+    },
+    {
+      "nome": "Pleurotus ferulae",
+      "nota": "Nessuna fonte letta lo conferma come sinonimo accettato: da verificare, non attribuito."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "King oyster mushroom",
+      "King trumpet mushroom"
+    ],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "エリンギ",
+        "romaji": "eringi"
+      }
+    ]
+  },
+  "notaTassonomica": "È un complesso di specie con varietà dal rango incoerente. Pleurotus nebrodensis (fungo di Palermo) è un taxon distinto, con materiale autentico in Italia e Grecia: i suoi dati non sono usati qui. I nomi «cardoncello» e «fungo di ferla» non sono confermati da fonti PubMed. Pleurotus ostreatus ha una scheda propria.",
+  "fontiNota": [
+    "venturella2016",
+    "stajic2009"
+  ],
+  "sintesi": "Fungo coltivato e consumato come alimento (cardoncello o «king oyster»); non ha un uso medicinale tradizionale documentato. Sull'uomo esistono solo tre studi: due prove acute su pochi volontari e uno studio randomizzato di tre mesi su 100 persone con disturbi metabolici, in cui il fungo era in uno snack addizionato di vitamina D2, per cui l'effetto non si attribuisce al solo fungo. Gli altri dati (lipidi, glicemia, immunità, effetti antitumorali) vengono da cellule e animali. Un rischio documentato è la polmonite da ipersensibilità da spore nei lavoratori delle coltivazioni. Non esistono studi clinici in oncologia.",
+  "ecologia": {
+    "habitat": "Non descritto dalle fonti lette; i riassunti trattano la specie coltivata.",
+    "substrato": "Residui lignocellulosici (paglia, segatura) grazie a laccasi e perossidasi.",
+    "distribuzione": "Specie «complessa» ad ampia distribuzione; coltivata in Cina, Turchia e altri paesi.",
+    "coltivazione": "Commerciale su substrati vegetali di vario tipo; biofortificazione con selenio e zinco studiata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; fonte di polisaccaridi, ergotioneina e proteine."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi e polipeptidi studiati in laboratorio."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "polvere",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale tradizionale documentato nelle fonti lette (definito solo «culinario-medicinale»).",
+    "Nomi italiano e cinese e famiglia: non confermati da fonti PubMed.",
+    "Oncologia: nessuno studio clinico; solo cellule e topi.",
+    "Interazioni con statine, anticoagulanti: nessuna fonte; la lovastatina è solo misurata nel fungo.",
+    "Allergia alimentare: non trovati studi; solo casi occupazionali.",
+    "Tassonomia varietale incoerente: i dati di ceppi diversi possono non essere confrontabili.",
+    "Uno studio acuto (volontari «obesi» nel titolo, «sani» nel riassunto) ha una discrepanza non risolta."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina",
+        "classe": "Amminoacido solforato antiossidante",
+        "note": "0,86 mg/g di peso secco in un estratto ad acqua calda; 2,05 mg/g nei corpi fruttiferi e fino a 5,76 mg/g in un micelio arricchito; riduce mediatori infiammatori in microglia in vitro.",
+        "fonti": [
+          "yen2018",
+          "liang2013",
+          "hininger2026"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-glucani (1→3)/(1→6) e mannogalattano",
+        "classe": "Polisaccaridi",
+        "note": "Mannogalattano e β-glucani con affinità per TLR2 e dectina-1; un β-1,6-glucano aumenta la proliferazione dei linfociti, l'attività delle cellule NK e la fagocitosi. In vitro e nel topo.",
+        "fonti": [
+          "abreu2021",
+          "ellefsen2021",
+          "ellefsen2023",
+          "wang2022"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ribotossine",
+        "nome": "Eryngitine (proteine tipo ribotossine)",
+        "classe": "Proteine",
+        "note": "Quattro proteine con attività citotossica in vitro.",
+        "fonti": [
+          "landi2022"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "lovastatina",
+        "nome": "Lovastatina",
+        "classe": "Statina fungina",
+        "note": "Misurata in fungo arricchito con selenio e zinco; valori non estratti. Nessun dato clinico né di interazione.",
+        "fonti": [
+          "stajic2009"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I polisaccaridi attivano recettori dell'immunità innata (TLR2, dectina-1) e cellule immunitarie in vitro; nei roditori riducono lipidi e glicemia. Per i tumori l'effetto è antiproliferativo in vitro.",
+        "fonti": [
+          "ellefsen2021",
+          "chen2016-27693745",
+          "ren2016"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio crossover randomizzato acuto su 19 volontari con obesità metabolicamente non sana: il pasto con il fungo ha ridotto l'area incrementale di glicemia e grelina e la fame; nessuna differenza per insulina, PYY, GLP-1.",
+        "fonti": [
+          "kleftaki2022a"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "RCT di 3 mesi su 100 pazienti con disturbi metabolici: snack di P. eryngii al forno e irradiato con UV-B (più vitamina D2) più consiglio nutrizionale, contro il solo consiglio. Nel gruppo del fungo glicemia regolata, peso, grasso e circonferenze ridotti, LDL e SGOT più bassi, IL-6 e ox-LDL ridotti. L'effetto non è attribuibile al solo fungo.",
+        "fonti": [
+          "kleftaki2022b"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio crossover acuto: nel riassunto 13 volontari maschi sani (il titolo parla di adulti obesi): meno ammine aromatiche (fenilalanina, tirosina, triptofano) dopo il pasto con il fungo rispetto a quello di controllo. Da usare con cautela.",
+        "fonti": [
+          "amerikanou2025"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Due casi clinici giapponesi di polmonite da ipersensibilità da spore in lavoratori di fabbriche di funghi eringi (un uomo di 52 anni; una donna di 54 anni, il primo caso riportato). Il riassunto cita oltre 30 casi giapponesi da spore di funghi.",
+        "fonti": [
+          "miyazaki2003",
+          "saikai2002"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi KKAy con dieta ricca di grassi e polisaccaride per 6 settimane: effetti ipolipemizzanti e ipoglicemizzanti; ratti ipercolesterolemici con polvere al 5%: colesterolo totale -24%, trigliceridi -46%, LDL -62% (dati del riassunto).",
+        "fonti": [
+          "chen2016-27693745",
+          "alam2011",
+          "zhao2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi diabetici da alloxano (60 animali) con estratti a 50 e 100 mg/kg confrontati con glibenclamide; effetti su lipidi ed enzimi epatici con polisaccaridi arricchiti con zinco.",
+        "fonti": [
+          "li2014",
+          "xu2017"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con carcinoma del colon C26 e dieta con polvere del fungo: maggiore sopravvivenza, nessun effetto sulla crescita del tumore né sulla cachessia (riassunto letto in parte).",
+        "fonti": [
+          "barone2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS e topi con mastite: protezione con polisaccaridi.",
+        "fonti": [
+          "ma2024-38954951",
+          "li2025-40946995"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Il polisaccaride PEP-2 inibisce la crescita di cellule HepG-2 con apoptosi e arresto in fase S; una proteina e un polipeptide sono antiproliferativi su cellule di polmone, cervice, mammella e stomaco; estratti ottimizzati su A549.",
+        "fonti": [
+          "ren2016",
+          "mariga2014",
+          "sun2017-28093329",
+          "gurgen2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fermentazione con microbiota fecale di anziani sani: effetti immunomodulanti dei surnatanti.",
+        "fonti": [
+          "vlassopoulou2022",
+          "christodoulou2023"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione dei polisaccaridi (estrazione, struttura, attività antiossidante, ipolipemizzante, antitumorale, immunoregolatoria): la maggior parte dei dati è in vitro e animale.",
+        "fonti": [
+          "zhang2020",
+          "stajic2009"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un RCT di 3 mesi (100 pazienti) con effetti su glicemia, lipidi e peso, confuso dalla vitamina D2 dello snack e dal consiglio nutrizionale; due prove acute su pochi volontari; dati animali concordi.",
+        "fonti": [
+          "kleftaki2022b",
+          "kleftaki2022a",
+          "chen2016-27693745",
+          "alam2011"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Attività antiproliferativa su linee di fegato, polmone, cervice e mammella in vitro; un modello murino di tumore del colon con maggiore sopravvivenza ma senza effetto sul tumore; nessun dato clinico.",
+        "fonti": [
+          "ren2016",
+          "mariga2014",
+          "barone2021",
+          "gurgen2026"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attivazione di macrofagi, cellule NK e linfociti con polisaccaridi in vitro e nel topo.",
+        "fonti": [
+          "abreu2021",
+          "ellefsen2021",
+          "wang2022"
+        ]
+      }
+    ],
+    "limiti": [
+      "Solo tre studi sull'uomo, due acuti; l'RCT di 3 mesi non isola l'effetto del fungo.",
+      "Nessuno studio clinico oncologico.",
+      "Molti riassunti non riportano dosi né numero di animali.",
+      "Tassonomia varietale incoerente.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Come alimento non sono riportati effetti avversi negli studi sull'uomo, che sono piccoli e brevi. Il rischio documentato è la polmonite da ipersensibilità da inalazione di spore nei lavoratori delle coltivazioni. Mancano dati su gravidanza, bambini e allergia alimentare.",
+    "controindicazioni": [
+      {
+        "testo": "Lavoratori di coltivazioni e fabbriche di funghi: rischio di polmonite da ipersensibilità da spore (casi di inalazione occupazionale, non di consumo alimentare).",
+        "fonti": [
+          "miyazaki2003",
+          "saikai2002"
+        ]
+      },
+      {
+        "testo": "Gravidanza, bambini, insufficienza renale o epatica, allergia alimentare specifica: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato clinico; non usare al posto delle cure.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata. Statine e anticoagulanti: nessuno studio; la lovastatina è stata solo misurata nel fungo. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Polmonite da ipersensibilità occupazionale da spore (2 casi clinici).",
+        "fonti": [
+          "miyazaki2003",
+          "saikai2002"
+        ]
+      },
+      {
+        "testo": "Nessun effetto avverso da consumo alimentare riportato negli studi sull'uomo letti (piccoli e brevi).",
+        "fonti": [
+          "kleftaki2022a",
+          "kleftaki2022b"
+        ]
+      }
+    ],
+    "note": "Metalli: il fungo può assorbire piombo e cadmio dal substrato in coltura; il selenio ha ridotto l'assorbimento di piombo in modelli sperimentali. I valori nei prodotti commerciali non sono stati estratti."
+  },
+  "termini": [
+    "ergotioneina",
+    "beta-glucani",
+    "ribotossine",
+    "lovastatina"
+  ],
+  "slug": "pleurotus-eryngii"
+}

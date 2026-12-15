@@ -5279,5 +5279,583 @@
     "pmid": "23983976",
     "verifica": "pubmed",
     "id": "hermle2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jonnalagadda SB, Pienaar DH, Haripersad K. Elemental distribution in selected Agaricus and Rhizina mushrooms in South Africa. J Environ Sci Health A Tox Hazard Subst Environ Eng 2006;41(3):507-14.",
+    "anno": "2006",
+    "doi": "10.1080/10934520500542425",
+    "pmid": "16484080",
+    "verifica": "pubmed",
+    "id": "jonnalagadda2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Blumfield M, Abbott K, Duve E, Cassettari T, Marshall S, Fayet-Moore F. Examining the health effects and bioactive components in Agaricus bisporus mushrooms: a scoping review. J Nutr Biochem 2020;84:108453.",
+    "anno": "2020",
+    "doi": "10.1016/j.jnutbio.2020.108453",
+    "pmid": "32653808",
+    "verifica": "pubmed",
+    "id": "blumfield2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Schulzová V, Hajslová J, Peroutka R, Gry J, Andersson HC. Influence of storage and household processing on the agaritine content of the cultivated Agaricus mushroom. Food Addit Contam 2002;19(9):853-62.",
+    "anno": "2002",
+    "doi": "10.1080/02652030210156340",
+    "pmid": "12396396",
+    "verifica": "pubmed",
+    "id": "schulzova2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Schulzova V, Hajslova J, Peroutka R, Hlavasek J, Gry J, Andersson HC. Agaritine content of 53 Agaricus species collected from nature. Food Addit Contam Part A Chem Anal Control Expo Risk Assess 2009;26(1):82-93.",
+    "anno": "2009",
+    "doi": "10.1080/02652030802039903",
+    "pmid": "19680875",
+    "verifica": "pubmed",
+    "id": "schulzova2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hashida C, Hayashi K, Jie L, Haga S, Sakurai M, Shimizu H. [Quantities of agaritine in mushrooms (Agaricus bisporus) and the carcinogenicity of mushroom methanol extracts on the mouse bladder epithelium]. Nihon Koshu Eisei Zasshi 1990;37(6):400-5.",
+    "anno": "1990",
+    "pmid": "2132000",
+    "verifica": "pubmed",
+    "id": "hashida1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kondo K, Watanabe A, Akiyama H, Maitani T. The metabolisms of agaritine, a mushroom hydrazine in mice. Food Chem Toxicol 2008;46(3):854-62.",
+    "anno": "2008",
+    "doi": "10.1016/j.fct.2007.10.022",
+    "pmid": "18061328",
+    "verifica": "pubmed",
+    "id": "kondo2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). Safety of Vitamin D2 mushroom powder (Agaricus bisporus) as a Novel food pursuant to Regulation (EU) 2015/2283. EFSA J. 2021;19:6516.",
+    "anno": "2021",
+    "doi": "10.2903/j.efsa.2021.6516",
+    "pmid": "33854579",
+    "verifica": "pubmed",
+    "id": "efsa2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Koyyalamudi SR, Jeong SC, Song CH, Cho KY, Pang G. Vitamin D2 formation and bioavailability from Agaricus bisporus button mushrooms treated with ultraviolet irradiation. J Agric Food Chem 2009;57(8):3351-5.",
+    "anno": "2009",
+    "doi": "10.1021/jf803908q",
+    "pmid": "19281276",
+    "verifica": "pubmed",
+    "id": "koyyalamudi2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rutckeviski R, Corso CR, Román-Ochoa Y, Cipriani TR, Centa A, Smiderle FR. Agaricus bisporus β-(1 → 6)-d-glucan induces M1 phenotype on macrophages and increases sensitivity to doxorubicin of triple negative breast cancer cells. Carbohydr Polym 2022;278:118917.",
+    "anno": "2022",
+    "doi": "10.1016/j.carbpol.2021.118917",
+    "pmid": "34973736",
+    "verifica": "pubmed",
+    "id": "rutckeviski2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Zwaan W, Mensink RP, Baars JJP, van Peer AF, van den Heuvel EGHM, Godschalk R, et al. The effects of Agaricus bisporus strain MES01706 on influenza vaccination responses: a double-blind, randomized, placebo-controlled intervention study in men and women aged 60 years or older. Food Funct 2026;17(16):7152-7161.",
+    "anno": "2026",
+    "doi": "10.1039/d6fo00915h",
+    "pmid": "42475253",
+    "verifica": "pubmed",
+    "id": "zwaan2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Ha D, Mori H, Chen S. White button mushroom (Agaricus bisporus) disrupts androgen receptor signaling in human prostate cancer cells and patient-derived xenograft. J Nutr Biochem 2021;89:108580.",
+    "anno": "2021",
+    "doi": "10.1016/j.jnutbio.2020.108580",
+    "pmid": "33388344",
+    "verifica": "pubmed",
+    "id": "wang2021-33388344"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Hess JM, Wang Q, Kraft C, Slavin JL. Impact of Agaricus bisporus mushroom consumption on satiety and food intake. Appetite 2017;117:179-185.",
+    "anno": "2017",
+    "doi": "10.1016/j.appet.2017.06.021",
+    "pmid": "28647383",
+    "verifica": "pubmed",
+    "id": "hess2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Hess J, Wang Q, Gould T, Slavin J. Impact of Agaricus bisporus Mushroom Consumption on Gut Health Markers in Healthy Adults. Nutrients 2018;10(10):da-verificare.",
+    "anno": "2018",
+    "doi": "10.3390/nu10101402",
+    "pmid": "30279332",
+    "verifica": "pubmed",
+    "id": "hess2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Uffelman CN, Harold R, Hodson ES, Chan NI, Foti D, Campbell WW. Effects of Consuming White Button and Oyster Mushrooms within a Healthy Mediterranean-Style Dietary Pattern on Changes in Subjective Indexes of Brain Health or Cognitive Function in Healthy Middle-Aged and Older Adults. Foods 2024;13(15):da-verificare.",
+    "anno": "2024",
+    "doi": "10.3390/foods13152319",
+    "pmid": "39123511",
+    "verifica": "pubmed",
+    "id": "uffelman2024a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Jeong SC, Koyyalamudi SR, Pang G. Dietary intake of Agaricus bisporus white button mushroom accelerates salivary immunoglobulin A secretion in healthy volunteers. Nutrition 2012;28(5):527-31.",
+    "anno": "2012",
+    "doi": "10.1016/j.nut.2011.08.005",
+    "pmid": "22113068",
+    "verifica": "pubmed",
+    "id": "jeong2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Twardowski P, Kanaya N, Frankel P, Synold T, Ruel C, Pal SK, et al. A phase I trial of mushroom powder in patients with biochemically recurrent prostate cancer: Roles of cytokines and myeloid-derived suppressor cells for Agaricus bisporus-induced prostate-specific antigen responses. Cancer 2015;121(17):2942-50.",
+    "anno": "2015",
+    "doi": "10.1002/cncr.29421",
+    "pmid": "25989179",
+    "verifica": "pubmed",
+    "id": "twardowski2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Cunha IM, Marques ML, Abreu C, Bartolomé B, Gomes E. Anaphylaxis to Agaricus bisporus ingestion. Einstein (Sao Paulo) 2020;18:eRC5478.",
+    "anno": "2020",
+    "doi": "10.31744/einstein_journal/2020RC5478",
+    "pmid": "33263677",
+    "verifica": "pubmed",
+    "id": "cunha2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Gabriel MF, González-Delgado P, Postigo I, Fernández J, Soriano V, Cueva B, et al. From respiratory sensitization to food allergy: Anaphylactic reaction after ingestion of mushrooms (Agaricus bisporus). Med Mycol Case Rep 2015;8:14-6.",
+    "anno": "2015",
+    "doi": "10.1016/j.mmcr.2015.02.003",
+    "pmid": "25750856",
+    "verifica": "pubmed",
+    "id": "gabriel2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Khakzad Z, Hedayati MT, Mahdian S, Mayahi S. Serum immunoglobulin E and immunoglobulin G reactivity to Agaricus bisporus proteins in mushroom cultivation workers. Curr Med Mycol 2015;1(2):25-30.",
+    "anno": "2015",
+    "doi": "10.18869/acadpub.cmm.1.2.25",
+    "pmid": "28680985",
+    "verifica": "pubmed",
+    "id": "khakzad2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Latif A, Issa Khan M, Rakha A, Ali Khan J. Evaluating the therapeutic potential of white button mushroom (Agaricus bisporus) against DMBA-induced breast cancer in Sprague Dawley rats. J Food Biochem 2021;45(12):e13979.",
+    "anno": "2021",
+    "doi": "10.1111/jfbc.13979",
+    "pmid": "34698374",
+    "verifica": "pubmed",
+    "id": "latif2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shephard SE, Gunz D, Schlatter C. Genotoxicity of agaritine in the lacI transgenic mouse mutation assay: evaluation of the health risk of mushroom consumption. Food Chem Toxicol 1995;33(4):257-64.",
+    "anno": "1995",
+    "doi": "10.1016/0278-6915(94)00142-b",
+    "pmid": "7737599",
+    "verifica": "pubmed",
+    "id": "shephard1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Walton K, Coombs MM, Catterall FS, Walker R, Ioannides C. Bioactivation of the mushroom hydrazine, agaritine, to intermediates that bind covalently to proteins and induce mutations in the Ames test. Carcinogenesis 1997;18(8):1603-8.",
+    "anno": "1997",
+    "doi": "10.1093/carcin/18.8.1603",
+    "pmid": "9276636",
+    "verifica": "pubmed",
+    "id": "walton1997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Román Y, Iacomini M, Sassaki GL, Cipriani TR. Optimization of chemical sulfation, structural characterization and anticoagulant activity of Agaricus bisporus fucogalactan. Carbohydr Polym 2016;146:345-52.",
+    "anno": "2016",
+    "doi": "10.1016/j.carbpol.2016.03.061",
+    "pmid": "27112883",
+    "verifica": "pubmed",
+    "id": "roman2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Román Ochoa Y, Iacomini M, Sassaki GL, Cipriani TR. Sulfation of fucogalactan from Agaricus bisporus: Different patterns in the chemical structure and their effects on anticoagulant activity. Int J Biol Macromol 2017;97:357-364.",
+    "anno": "2017",
+    "doi": "10.1016/j.ijbiomac.2017.01.035",
+    "pmid": "28082227",
+    "verifica": "pubmed",
+    "id": "romanOchoa2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wong JH, Ng TB, Chan HHL, Liu Q, Man GCW, Zhang CZ, et al. Mushroom extracts and compounds with suppressive action on breast cancer: evidence from studies using cultured cancer cells, tumor-bearing animals, and clinical trials. Appl Microbiol Biotechnol 2020;104(11):4675-4703.",
+    "anno": "2020",
+    "doi": "10.1007/s00253-020-10476-4",
+    "pmid": "32274562",
+    "verifica": "pubmed",
+    "id": "wong2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Xu T, Beelman RB, Lambert JD. The cancer preventive effects of edible mushrooms. Anticancer Agents Med Chem 2012;12(10):1255-63.",
+    "anno": "2012",
+    "doi": "10.2174/187152012803833017",
+    "pmid": "22583406",
+    "verifica": "pubmed",
+    "id": "xu2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Boxshall AG, Birch JL, Lebel T, Symonds MRE, Callahan DL. A field-based investigation of simple phenol variation in Australian Agaricus xanthodermus. Mycologia 2021;113(6):1123-1135.",
+    "anno": "2021",
+    "doi": "10.1080/00275514.2021.1936851",
+    "pmid": "34494944",
+    "verifica": "pubmed",
+    "id": "boxshall2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "La Rosa L, Corrias S, Pintor I, Cosentino S. Epidemiology and clinical aspect of mushroom poisonings in South Sardinia: A 10-year retrospective analysis (2011-2021). Food Sci Nutr 2024;12(1):430-438.",
+    "anno": "2024",
+    "doi": "10.1002/fsn3.3793",
+    "pmid": "38268883",
+    "verifica": "pubmed",
+    "id": "larosa2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Venturella G, Zervakis GI, Polemis E, Gargano ML. Taxonomic Identity, Geographic Distribution, and Commercial Exploitation of the Culinary-Medicinal Mushroom Pleurotus nebrodensis (Basidiomycetes). Int J Med Mushrooms. 2016;18(1):59-65.",
+    "anno": "2016",
+    "doi": "10.1615/IntJMedMushrooms.v18.i1.70",
+    "pmid": "27279445",
+    "verifica": "pubmed",
+    "id": "venturella2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Stajić M, Vukojević J, Duletić-Lausević S. Biology of Pleurotus eryngii and role in biotechnological processes: a review. Crit Rev Biotechnol. 2009;29(1):55-66.",
+    "anno": "2009",
+    "doi": "10.1080/07388550802688821",
+    "pmid": "19514895",
+    "verifica": "pubmed",
+    "id": "stajic2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yen MT, Chang YH, Huang SJ, Cheng MC, Mau JL. Extraction of Ergothioneine from Pleurotus eryngii and P. citrinopileatus (Agaricomycetes) and Preparation of Its Product. Int J Med Mushrooms. 2018;20(4):381-392.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018025953",
+    "pmid": "29953398",
+    "verifica": "pubmed",
+    "id": "yen2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Liang CH, Ho KJ, Huang LY, Tsai CH, Lin SY, Mau JL. Antioxidant properties of fruiting bodies, mycelia, and fermented products of the culinary-medicinal king oyster mushroom, Pleurotus eryngii (higher Basidiomycetes), with high ergothioneine content. Int J Med Mushrooms. 2013;15(3):267-75.",
+    "anno": "2013",
+    "doi": "10.1615/intjmedmushr.v15.i3.40",
+    "pmid": "23662614",
+    "verifica": "pubmed",
+    "id": "liang2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hininger-Favier IA, Fisher DR, Boumendjel A, Shukitt-Hale B. King Oyster Mushroom, Pleurotus eryngii, Inhibits Microglia Activation via the Interplay of NLRP3 to Alleviate Neuroinflammation. Nutrients. 2026;18(10).",
+    "anno": "2026",
+    "doi": "10.3390/nu18101495",
+    "pmid": "42196954",
+    "verifica": "pubmed",
+    "id": "hininger2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Abreu H, Zavadinack M, Smiderle FR, Cipriani TR, Cordeiro LMC, Iacomini M. Polysaccharides from Pleurotus eryngii: Selective extraction methodologies and their modulatory effects on THP-1 macrophages. Carbohydr Polym. 2021;252:117177.",
+    "anno": "2021",
+    "doi": "10.1016/j.carbpol.2020.117177",
+    "pmid": "33183624",
+    "verifica": "pubmed",
+    "id": "abreu2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ellefsen CF, Wold CW, Wilkins AL, Rise F, Samuelsen ABC. Water-soluble polysaccharides from Pleurotus eryngii fruiting bodies, their activity and affinity for Toll-like receptor 2 and dectin-1. Carbohydr Polym. 2021;264:117991.",
+    "anno": "2021",
+    "doi": "10.1016/j.carbpol.2021.117991",
+    "pmid": "33910729",
+    "verifica": "pubmed",
+    "id": "ellefsen2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ellefsen CF, Lindstad L, Klau LJ, Aachmann FL, Hiorth M, Samuelsen ABC. Investigation of the structural and immunomodulatory properties of alkali-soluble β-glucans from Pleurotus eryngii fruiting bodies. Carbohydr Polym. 2023;322:121367.",
+    "anno": "2023",
+    "doi": "10.1016/j.carbpol.2023.121367",
+    "pmid": "37839837",
+    "verifica": "pubmed",
+    "id": "ellefsen2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Qu Y, Wang Y, Wang X, Xu J, Zhao H, et al. β-1,6-Glucan From Pleurotus eryngii Modulates the Immunity and Gut Microbiota. Front Immunol. 2022;13:859923.",
+    "anno": "2022",
+    "doi": "10.3389/fimmu.2022.859923",
+    "pmid": "35585984",
+    "verifica": "pubmed",
+    "id": "wang2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Landi N, Grundner M, Ragucci S, Pavšič M, Mravinec M, Pedone PV, et al. Characterization and cytotoxic activity of ribotoxin-like proteins from the edible mushroom Pleurotus eryngii. Food Chem. 2022;396:133655.",
+    "anno": "2022",
+    "doi": "10.1016/j.foodchem.2022.133655",
+    "pmid": "35868286",
+    "verifica": "pubmed",
+    "id": "landi2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen L, Zhang Y, Sha O, Xu W, Wang S. Hypolipidaemic and hypoglycaemic activities of polysaccharide from Pleurotus eryngii in Kunming mice. Int J Biol Macromol. 2016;93(Pt A):1206-1209.",
+    "anno": "2016",
+    "doi": "10.1016/j.ijbiomac.2016.09.094",
+    "pmid": "27693745",
+    "verifica": "pubmed",
+    "id": "chen2016-27693745"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ren D, Wang N, Guo J, Yuan L, Yang X. Chemical characterization of Pleurotus eryngii polysaccharide and its tumor-inhibitory effects against human hepatoblastoma HepG-2 cells. Carbohydr Polym. 2016;138:123-33.",
+    "anno": "2016",
+    "doi": "10.1016/j.carbpol.2015.11.051",
+    "pmid": "26794745",
+    "verifica": "pubmed",
+    "id": "ren2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Kleftaki SA, Simati S, Amerikanou C, et al. Pleurotus eryngii improves postprandial glycaemia, hunger and fullness perception, and enhances ghrelin suppression in people with metabolically unhealthy obesity. Pharmacol Res. 2022;175:105979.",
+    "anno": "2022",
+    "doi": "10.1016/j.phrs.2021.105979",
+    "pmid": "34798266",
+    "verifica": "pubmed",
+    "id": "kleftaki2022a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Kleftaki SA, Amerikanou C, Gioxari A, et al. A Randomized Controlled Trial on Pleurotus eryngii Mushrooms with Antioxidant Compounds and Vitamin D2 in Managing Metabolic Disorders. Antioxidants (Basel). 2022;11(11):2113.",
+    "anno": "2022",
+    "doi": "10.3390/antiox11112113",
+    "pmid": "36358485",
+    "verifica": "pubmed",
+    "id": "kleftaki2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Amerikanou C, Kleftaki SA, Gioxari A, et al. The Performance of Pleurotus eryngii β-Glucans on Protein Digestion and the Release of Free Amino Acids in the Bloodstream of Obese Adults. Foods. 2025;14(15):2649.",
+    "anno": "2025",
+    "doi": "10.3390/foods14152649",
+    "pmid": "40807584",
+    "verifica": "pubmed",
+    "id": "amerikanou2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Miyazaki H, Gemma H, Koshimizu N, Sato M, Ito I, Suda T, Chida K, Nakamura H. [Hypersensitivity pneumonitis induced by Pleurotus eryngii spores--a case report]. Nihon Kokyuki Gakkai Zasshi. 2003;41(11):827-33. (in giapponese)",
+    "anno": "2003",
+    "pmid": "14661557",
+    "verifica": "pubmed",
+    "id": "miyazaki2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Saikai T, Tanaka H, Fuji M, Sugawara H, Takeya I, Tsunematsu K, Abe S. Hypersensitivity pneumonitis induced by the spore of Pleurotus Eryngii (Eringi). Intern Med. 2002;41(7):571-3.",
+    "anno": "2002",
+    "doi": "10.2169/internalmedicine.41.571",
+    "pmid": "12132527",
+    "verifica": "pubmed",
+    "id": "saikai2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alam N, Yoon KN, Lee JS, Cho HJ, Shim MJ, Lee TS. Dietary effect of Pleurotus eryngii on biochemical function and histology in hypercholesterolemic rats. Saudi J Biol Sci. 2011;18(4):403-9.",
+    "anno": "2011",
+    "doi": "10.1016/j.sjbs.2011.07.001",
+    "pmid": "23961153",
+    "verifica": "pubmed",
+    "id": "alam2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao Y, Chen X, Zhao Y, Jia W, Chang X, Liu H, et al. Optimization of extraction parameters of Pleurotus eryngii polysaccharides and evaluation of the hypolipidemic effect. RSC Adv. 2020;10(20):11918-11928.",
+    "anno": "2020",
+    "doi": "10.1039/c9ra10991a",
+    "pmid": "35694324",
+    "verifica": "pubmed",
+    "id": "zhao2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li JP, Lei YL, Zhan H. The effects of the king oyster mushroom Pleurotus eryngii (higher Basidiomycetes) on glycemic control in alloxan-induced diabetic mice. Int J Med Mushrooms. 2014;16(3):219-25.",
+    "anno": "2014",
+    "doi": "10.1615/intjmedmushr.v16.i3.20",
+    "pmid": "24941163",
+    "verifica": "pubmed",
+    "id": "li2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu N, Gao Z, Zhang J, Jing H, Li S, Ren Z, Wang S, Jia L. Hepatoprotection of enzymatic-extractable mycelia zinc polysaccharides by Pleurotus eryngii var. tuoliensis. Carbohydr Polym. 2017;157:196-206.",
+    "anno": "2017",
+    "doi": "10.1016/j.carbpol.2016.09.082",
+    "pmid": "27987917",
+    "verifica": "pubmed",
+    "id": "xu2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Barone R, Caruso Bavisotto C, Rappa F, Gargano ML, Macaluso F, Paladino L, et al. JNK pathway and heat shock response mediate the survival of C26 colon carcinoma bearing mice fed with the mushroom Pleurotus eryngii var. eryngii without affecting tumor growth or cachexia. Food Funct. 2021;12(7):3083-3095.",
+    "anno": "2021",
+    "doi": "10.1039/d0fo03171b",
+    "pmid": "33720221",
+    "verifica": "pubmed",
+    "id": "barone2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma G, Tao Q, Li X, Han Y, Du H, Hu Q, et al. Metabolomics study of dietary Pleurotus eryngii β-type glycosidic polysaccharide on colitis induced by dextran sodium sulfate in mice - Exploration for the potential metabolic indicators in urine and serum. Food Chem. 2024;458:140195.",
+    "anno": "2024",
+    "doi": "10.1016/j.foodchem.2024.140195",
+    "pmid": "38954951",
+    "verifica": "pubmed",
+    "id": "ma2024-38954951"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li L, Sun J, Zhou J, Song P, Zuo S, Chang Z, et al. Structural characteristics of Pleurotus eryngii polysaccharide and its protective mechanisms against mastitis in mice. Int J Biol Macromol. 2025;329(Pt 2):147645.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.147645",
+    "pmid": "40946995",
+    "verifica": "pubmed",
+    "id": "li2025-40946995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mariga AM, Yang WJ, Mugambi DK, Pei F, Zhao LY, Shao YN, et al. Antiproliferative and immunostimulatory activity of a protein from Pleurotus eryngii. J Sci Food Agric. 2014;94(15):3152-62.",
+    "anno": "2014",
+    "doi": "10.1002/jsfa.6665",
+    "pmid": "24652704",
+    "verifica": "pubmed",
+    "id": "mariga2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun Y, Hu X, Li W. Antioxidant, antitumor and immunostimulatory activities of the polypeptide from Pleurotus eryngii mycelium. Int J Biol Macromol. 2017;97:323-330.",
+    "anno": "2017",
+    "doi": "10.1016/j.ijbiomac.2017.01.043",
+    "pmid": "28093329",
+    "verifica": "pubmed",
+    "id": "sun2017-28093329"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gürgen A, Sevindik M. Biological activity of Pleurotus eryngii based on antioxidant, anticholinesterase and antiproliferative effects using optimized extraction methods. Sci Rep. 2026;16(1). [pagine non estratte dai metadati]",
+    "anno": "2026",
+    "doi": "10.1038/s41598-026-55666-8",
+    "pmid": "42209706",
+    "verifica": "pubmed",
+    "id": "gurgen2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Vlassopoulou M, Paschalidis N, Savvides AL, Saxami G, Mitsou EK, Kerezoudi EN, et al. Immunomodulating Activity of Pleurotus eryngii Mushrooms Following Their In Vitro Fermentation by Human Fecal Microbiota. J Fungi (Basel). 2022;8(4):329.",
+    "anno": "2022",
+    "doi": "10.3390/jof8040329",
+    "pmid": "35448559",
+    "verifica": "pubmed",
+    "id": "vlassopoulou2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Christodoulou P, Vlassopoulou M, Zervou M, Xanthakos E, Moulos P, Koutrotsios G, et al. In Vitro Fermentation of Pleurotus eryngii Mushrooms by Human Fecal Microbiota: Metataxonomic Analysis and Metabolomic Profiling of Fermentation Products. J Fungi (Basel). 2023;9(1):128.",
+    "anno": "2023",
+    "doi": "10.3390/jof9010128",
+    "pmid": "36675949",
+    "verifica": "pubmed",
+    "id": "christodoulou2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zhang B, Li Y, Zhang F, Linhardt RJ, Zeng G, Zhang A. Extraction, structure and bioactivities of the polysaccharides from Pleurotus eryngii: A review. Int J Biol Macromol. 2020;150:1342-1347.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2019.10.144",
+    "pmid": "31759001",
+    "verifica": "pubmed",
+    "id": "zhang2020"
   }
 ]

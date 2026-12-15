@@ -285,5 +285,17 @@
     "termine": "Metaboliti fungini secondari",
     "categoria": "composto",
     "definizione": "Molecole prodotte dai funghi che non servono alla crescita di base (pigmenti, antibiotici, terpeni). Molte sono studiate in laboratorio per attività antinfiammatorie o antimicrobiche."
+  },
+  {
+    "slug": "agaritina",
+    "termine": "Agaritina",
+    "categoria": "composto",
+    "definizione": "Idrazina presente in Agaricus bisporus (circa 200-500 mg/kg di fungo fresco) e specie vicine. Genotossica nel topo a dosi alte di estratto; il rischio per l'uomo non è dimostrato. Diminuisce con cottura, essiccazione e conservazione."
+  },
+  {
+    "slug": "ribotossine",
+    "termine": "Ribotossine",
+    "categoria": "composto",
+    "definizione": "Proteine che tagliano l'RNA dei ribosomi e bloccano la sintesi proteica; in laboratorio sono citotossiche. Nei funghi sono studiate come composti di interesse farmacologico, senza dati sull'uomo."
   }
 ]

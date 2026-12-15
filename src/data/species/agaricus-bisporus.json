@@ -1,0 +1,338 @@
+{
+  "nomeScientifico": "Agaricus bisporus",
+  "autoreTassonomico": "da verificare",
+  "famiglia": "Agaricaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "White button mushroom",
+      "Button mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È il fungo coltivato più diffuso al mondo; le varietà brune (portobello, Swiss brown) sono descritte come varietà della stessa specie in una fonte; «cremini» e il nome italiano «prataiolo coltivato»/«champignon» non sono confermati da fonti PubMed. Non va confuso con Agaricus subrufescens (già nel manuale), con A. blazei né con l'Agaricus xanthodermus tossico. Alcuni studi usano ceppi specifici (MES01706): i risultati non si generalizzano a tutto il fungo.",
+  "fontiNota": [
+    "jonnalagadda2006",
+    "blumfield2020"
+  ],
+  "sintesi": "È il comune champignon, coltivato in 19 paesi. Non ha un uso medicinale tradizionale documentato: i dati sull'uomo vengono da piccoli studi di nutrizione su volontari, che mostrano effetti modesti (sazietà, microbiota, vitamina D se esposto ai raggi UV, un lieve calo della glicemia a digiuno). In oncologia l'unico studio sull'uomo è una fase I su 36 uomini con recidiva di tumore della prostata, senza gruppo di controllo; il resto è su cellule e animali. Il principale rischio documentato è l'agaritina, una sostanza genotossica nel topo, il cui rischio per l'uomo non è dimostrato; esistono inoltre casi di allergia grave (anafilassi) e rischio di scambio con Agaricus xanthodermus, tossico.",
+  "ecologia": {
+    "habitat": "Non documentato come specie selvatica nelle fonti lette: le fonti descrivono la coltivazione.",
+    "substrato": "Compost.",
+    "distribuzione": "Specie coltivata e consumata più diffusa al mondo (19 paesi produttori).",
+    "coltivazione": "Ceppi commerciali diversi (decine di ceppi distinti per marcatori genetici)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; fonte di ergosterolo (vitamina D2 dopo esposizione a UV), beta-glucani e agaritina."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale tradizionale documentato nelle fonti lette; è soprattutto un alimento.",
+    "Nomi italiano (champignon, prataiolo coltivato), cinese e giapponese; autore tassonomico: non confermati.",
+    "Oncologia: un solo studio sull'uomo (fase I, 36 pazienti, senza controllo); nessun RCT oncologico.",
+    "Interazioni con anticoagulanti, immunosoppressori e ipoglicemizzanti: nessuno studio clinico; solo derivati chimici solfati con attività anticoagulante in vitro.",
+    "Agaritina: nessun dato umano sull'esposizione o sulla cancerogenicità.",
+    "Cadmio e piombo nel prodotto commerciale: valori non letti nei riassunti.",
+    "Gravidanza, bambini, insufficienza renale o epatica: nessun dato.",
+    "Confusione con A. xanthodermus: nessuno studio specifico sulla confusione."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "agaritina",
+        "nome": "Agaritina",
+        "classe": "Idrazina (fenilidrazina)",
+        "note": "Circa 200-500 mg/kg di peso fresco nei funghi coltivati; in un campione di supermercato in media 272 mg/kg, con riduzione del 20-75% durante conservazione ed essiccazione; riduzione anche con la bollitura. Genotossica nel topo (vedi sicurezza).",
+        "fonti": [
+          "schulzova2002",
+          "schulzova2009",
+          "hashida1990",
+          "kondo2008"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo e vitamina D2",
+        "classe": "Steroli",
+        "note": "L'esposizione a UV converte l'ergosterolo in vitamina D2; EFSA ha valutato la polvere di funghi con vitamina D2 da UV (580-595 µg/g) senza preoccupazioni di sicurezza nelle condizioni dichiarate; la biodisponibilità è stata studiata nel ratto.",
+        "fonti": [
+          "efsa2021",
+          "koyyalamudi2009",
+          "blumfield2020"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-(1→6)-glucano",
+        "classe": "Polisaccaridi",
+        "note": "Isolato dal fungo e studiato in vitro su macrofagi e cellule di tumore mammario: sinergia con la doxorubicina (vitalità tumorale -31%). Nessun dato sull'uomo.",
+        "fonti": [
+          "rutckeviski2022"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina",
+        "classe": "Amminoacido solforato antiossidante",
+        "note": "Usata come marcatore di compliance in uno studio sulla risposta vaccinale.",
+        "fonti": [
+          "zwaan2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti riducono in vitro la proliferazione e l'espressione del PSA in cellule di prostata (LNCaP, VCaP) dipendente dalla dose; i glucani attivano i macrofagi in vitro. Dati di laboratorio.",
+        "fonti": [
+          "wang2021-33388344",
+          "rutckeviski2022"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "32 adulti sani, studio crossover randomizzato in aperto di 10 giorni (226 g di funghi contro 28 g di carne): dopo la colazione con funghi meno fame e più sazietà; nessuna differenza nell'energia assunta. Con due porzioni al giorno più sintomi gastrointestinali nei primi due giorni, feci più pesanti e microbiota diverso.",
+        "fonti": [
+          "hess2017",
+          "hess2018"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "60 adulti in dieta mediterranea per 8 settimane con 84 g/die di funghi (A. bisporus e ostrica) o controllo: glicemia a digiuno -2,9 mg/dL con funghi contro +0,6 mg/dL nel controllo; il colesterolo scende con la dieta indipendentemente dai funghi; miglioramenti di vigore e memoria non attribuiti ai funghi.",
+        "fonti": [
+          "uffelman2024",
+          "uffelman2024a"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "RCT in doppio cieco su 85 adulti di almeno 60 anni (5 g/die di polvere, ceppo MES01706, 8 settimane): IgM vaccinali +73% (p=0,09, non significativo); IgG senza differenze. Risultato limitato a quel ceppo.",
+        "fonti": [
+          "zwaan2026"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "24 volontari sani, 100 g/die per una settimana: IgA salivare +53% e +56% alle settimane 1 e 2, poi ritorno al valore iniziale.",
+        "fonti": [
+          "jeong2012"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Fase I (gruppo unico, non randomizzato) in 36 pazienti con recidiva biochimica di tumore della prostata: nessun effetto limitante la dose; risposta PSA nell'11%, 2 risposte complete (dosi 8 e 14 g/die) con PSA non rilevabile per 49 e 30 mesi, 2 parziali; 13 pazienti (36%) con PSA sotto il basale a 3 mesi.",
+        "fonti": [
+          "twardowski2015"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Allergia: casi di anafilassi dopo ingestione e IgE verso proteine del fungo in lavoratori delle coltivazioni.",
+        "fonti": [
+          "cunha2020",
+          "ali2024",
+          "gabriel2015",
+          "khakzad2015"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con tumore mammario indotto da DMBA: l'estratto ha migliorato gli enzimi antiossidanti e ridotto alcuni marcatori tumorali (numero di animali non riportato).",
+        "fonti": [
+          "latif2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi transgenici lacI per 15 settimane: effetto genotossico significativo solo con un estratto con 30% di agaritina a 120 mg/kg/die (mutazioni +100% nel rene, +50% nel prestomaco); il fungo intero a dosi minori di agaritina non ha dato effetti significativi. Agaritina per os: emivita plasmatica 0,71 h e aumento dell'8-OHdG urinario (danno al DNA) nel topo.",
+        "fonti": [
+          "shephard1995",
+          "kondo2008"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con impianto nella vescica (studio giapponese): carcinoma nel 30,8% con funghi freschi contro 5,4% nel controllo. Il metodo (impianto intravescicale) non è orale: rilevanza limitata.",
+        "fonti": [
+          "hashida1990"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Test di Ames: l'agaritina è debolmente mutagena in Salmonella TA104; i reni di ratto e topo ne potenziano l'effetto, il fegato no.",
+        "fonti": [
+          "walton1997"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Derivati solfati del fucogalattano (chimicamente modificati, non il fungo tal quale) con attività anticoagulante in vitro.",
+        "fonti": [
+          "roman2016",
+          "romanOchoa2017"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica su A. bisporus: l'evidenza umana più solida riguarda il miglioramento dello stato di vitamina D con funghi esposti a UVB. Altre revisioni su funghi e cancro citano A. bisporus con dati prevalentemente in vitro e animali.",
+        "fonti": [
+          "blumfield2020",
+          "wong2020",
+          "xu2012"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Una sola fase I senza controllo (36 pazienti): sicurezza e alcune risposte del PSA, senza prova di efficacia; il resto è in vitro e animale.",
+        "fonti": [
+          "twardowski2015",
+          "wang2021-33388344",
+          "latif2021"
+        ],
+        "onco": true
+      },
+      {
+        "area": "digestivo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Più sazietà e variazioni del microbiota in volontari sani, con più sintomi gastrointestinali all'inizio; studi piccoli e brevi.",
+        "fonti": [
+          "hess2017",
+          "hess2018"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Lieve calo della glicemia a digiuno in uno studio di 8 settimane (60 adulti); lo stato di vitamina D migliora con funghi esposti a UV.",
+        "fonti": [
+          "uffelman2024",
+          "blumfield2020"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Aumento transitorio di IgA salivare in 24 volontari; nessun effetto significativo sulla risposta al vaccino in 85 anziani.",
+        "fonti": [
+          "jeong2012",
+          "zwaan2026"
+        ]
+      }
+    ],
+    "limiti": [
+      "Studi umani piccoli (24-85 persone) e brevi (1-8 settimane), spesso in aperto, con esiti secondari.",
+      "Oncologia clinica: un solo studio di fase I senza controllo; nessun RCT oncologico.",
+      "Molti studi usano un ceppo, un estratto o un polisaccaride: non sono generalizzabili al fungo intero.",
+      "Dati di altre specie (A. blazei, A. subrufescens) non attribuiti ad A. bisporus.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Come alimento è comune; i rischi documentati sono l'allergia (anche grave) e la presenza di agaritina, che nel topo è genotossica ad alte dosi di estratto, senza dati sull'uomo. Cottura, conservazione ed essiccazione riducono l'agaritina. Il rischio principale nella raccolta è lo scambio con Agaricus xanthodermus, tossico.",
+    "controindicazioni": [
+      {
+        "testo": "Allergia ai funghi: descritti casi di anafilassi dopo ingestione e IgE contro proteine del fungo; possibile reattività crociata in chi è sensibilizzato alle muffe.",
+        "fonti": [
+          "cunha2020",
+          "ali2024",
+          "gabriel2015"
+        ]
+      },
+      {
+        "testo": "Non raccogliere in natura senza identificazione esperta: Agaricus xanthodermus è tossico e causa una quota rilevante degli avvelenamenti in alcune regioni.",
+        "fonti": [
+          "boxshall2021",
+          "larosa2024"
+        ]
+      },
+      {
+        "testo": "Gravidanza, bambini, insufficienza renale o epatica: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: l'unico dato clinico è una fase I senza controllo. Non usare al posto delle cure; con la terapia parlarne con l'oncologo.",
+        "fonti": [
+          "twardowski2015"
+        ],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Anticoagulanti: nessuno studio clinico; solo derivati chimici solfati con attività anticoagulante in vitro. Rilevanza clinica non nota: chiedere al medico.",
+        "fonti": [
+          "roman2016",
+          "romanOchoa2017"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Immunosoppressori e ipoglicemizzanti: nessun dato di interazione; un effetto immunostimolante e un lieve calo della glicemia sono osservati in volontari sani con porzioni alimentari.",
+        "fonti": [
+          "jeong2012",
+          "uffelman2024"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Più sintomi gastrointestinali con due porzioni al giorno nei primi due giorni.",
+        "fonti": [
+          "hess2018"
+        ]
+      },
+      {
+        "testo": "Anafilassi e angioedema da ingestione.",
+        "fonti": [
+          "cunha2020",
+          "ali2024",
+          "gabriel2015"
+        ]
+      },
+      {
+        "testo": "Agaritina: effetto genotossico nel topo con estratto concentrato; cancerogenicità in studi di impianto vescicale; una revisione la definisce possibile cancerogeno debole nel topo, senza dati umani.",
+        "fonti": [
+          "shephard1995",
+          "hashida1990",
+          "lagrange2020"
+        ]
+      },
+      {
+        "testo": "EFSA: la polvere con vitamina D2 da UV non solleva preoccupazioni di sicurezza nelle condizioni dichiarate.",
+        "fonti": [
+          "efsa2021"
+        ]
+      }
+    ],
+    "note": "Metalli pesanti: cadmio e piombo sono risultati più alti in A. xanthodermus che in A. bisporus nei campioni studiati; i valori per A. bisporus non sono stati letti nel dettaglio. In una fonte le denominazioni di alcuni funghi sono errate: il dato non è usato."
+  },
+  "termini": [
+    "agaritina",
+    "ergosterolo",
+    "beta-glucani",
+    "ergotioneina"
+  ],
+  "slug": "agaricus-bisporus"
+}
