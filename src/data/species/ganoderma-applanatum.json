@@ -11,13 +11,12 @@
   "nomiComuni": {
     "it": [],
     "en": [
-      "Artist's conk",
-      "Flat-ling Ganoderma"
+      "Artist's conk"
     ],
     "zh": [
       {
         "hanzi": "da verificare",
-        "pinyin": "biǎn língzhī"
+        "pinyin": "da verificare"
       }
     ],
     "ja": []
@@ -161,7 +160,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisioni su composizione e attività (antitumorale, epatoprotettiva, ipoglicemizzante, antiobesità, antiossidante e antibatterica) e sui polisaccaridi e il metabolismo epatico: evidenza «limitata e prevalentemente preclinica».",
+        "sintesi": "Revisioni su composizione e attività (antitumorale, epatoprotettiva, ipoglicemizzante, antiobesità, antiossidante e antibatterica) e sui polisaccaridi e il metabolismo epatico: evidenza limitata e prevalentemente preclinica.",
         "fonti": [
           "cheng2024",
           "mfopa2026",
@@ -185,7 +184,7 @@
       {
         "area": "epatico",
         "livello": "preclinica",
-        "sintesi": "Riduzione di fibrosi epatica in vitro (triterpenoidi) e nel ratto con epatocarcinoma.",
+        "sintesi": "Attività antifibrotica in vitro di triterpenoidi (TGF-β1); un estratto valutato nel ratto con epatocarcinoma da dietilnitrosammina (studio oncologico, non sulla fibrosi).",
         "fonti": [
           "tian2025",
           "rijia2025"
@@ -223,8 +222,10 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione documentata; nessuno studio su anticoagulanti o chemioterapici. L'assenza di dati non equivale a sicurezza.",
-        "fonti": [],
+        "testo": "Nessuna interazione documentata; nel topo il polisaccaride è stato usato in combinazione con paclitaxel, quindi un effetto sulle terapie antitumorali non è escluso. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "tang2020"
+        ],
         "onco": true
       }
     ],

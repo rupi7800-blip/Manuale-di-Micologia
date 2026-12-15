@@ -9,7 +9,7 @@
     },
     {
       "nome": "Fomes igniarius",
-      "nota": "Nome storico, presente in un titolo del 1921."
+      "nota": "Nome storico; da verificare su Index Fungorum o MycoBank."
     },
     {
       "nome": "«Sanghuang» (桑黄)",
@@ -29,11 +29,11 @@
     "zhou2016",
     "zhang2026-42698582"
   ],
-  "sintesi": "Poliporo legnoso usato nella medicina cinese come fungo medicinale, anche nel cancro, di cui le fonti dicono però poco di preciso. Esiste un solo studio randomizzato sull'uomo (2026, 198 pazienti con tumore del colon-retto dopo chemioterapia): un decotto per 8 settimane ha migliorato indici immunitari e qualità di vita rispetto al controllo, senza esiti su sopravvivenza né recidiva e con eventi avversi descritti come comparabili al controllo; le informazioni sulla sicurezza sono limitate. Tutto il resto è su cellule e animali: polisaccaridi, polifenoli (hispidina) e altri composti con effetti antitumorali, antinfiammatori e sull'acido urico. Mancano dati di tossicità e interazioni.",
+  "sintesi": "Poliporo legnoso usato nella medicina cinese come fungo medicinale, anche nel cancro, di cui le fonti dicono però poco di preciso. Esiste un solo studio randomizzato sull'uomo (2026, 198 pazienti con tumore del colon-retto dopo chemioterapia): un decotto per 8 settimane ha migliorato indici immunitari e qualità di vita rispetto ai gruppi di controllo (placebo e timalfasina; confronti nel dettaglio non chiari dal riassunto), senza esiti su sopravvivenza né recidiva e con eventi avversi descritti come comparabili al controllo; le informazioni sulla sicurezza sono limitate. Tutto il resto è su cellule e animali: polisaccaridi e polifenoli con effetti antitumorali, antinfiammatori e sull'acido urico (l'hispidina è studiata solo per la biosintesi). Mancano dati di tossicità e interazioni.",
   "ecologia": {
     "habitat": "Non descritto dai riassunti letti.",
-    "substrato": "Legno; un nome inglese («willow bracket») suggerisce il salice, non confermato. Degrada la lignina con lacasi.",
-    "distribuzione": "Collezioni del complesso da Cina, Repubblica Ceca e USA; un ceppo selvatico dall'altopiano del Loess (Cina).",
+    "substrato": "Legno; un nome inglese («willow bracket») suggerisce il salice, non confermato.",
+    "distribuzione": "Collezioni del complesso da Cina, Repubblica Ceca e USA; uno studio usa un ceppo selvatico (YASH1) della regione di Yan'an, in Cina.",
     "coltivazione": "Micelio coltivato in fermentazione in laboratorio; esistono ceppi cinesi selvatici e coltivati."
   },
   "partiUsate": [
@@ -126,9 +126,9 @@
       },
       {
         "slug": "hispidina",
-        "nome": "Hispidina e hispolon (idrossipironi)",
-        "classe": "Pironi / polifenoli",
-        "note": "L'hispolon è stato isolato dal fungo; la via biosintetica dell'hispidina è studiata con proteomica e con l'enzima PheG. I dati farmacologici sull'hispolon vengono in gran parte da revisioni non specifiche della specie.",
+        "nome": "Hispidina e hispolon",
+        "classe": "Polifenoli (stirilpironi e affini)",
+        "note": "Dal fungo sono state isolate le phelligridine C-F, citotossiche in vitro; la via biosintetica dell'hispidina è studiata con proteomica e con l'enzima PheG; i dati sull'hispolon vengono da una revisione non specifica della specie.",
         "fonti": [
           "mo2004",
           "guo2021",
@@ -220,7 +220,7 @@
       {
         "area": "oncologico",
         "livello": "clinica-preliminare",
-        "sintesi": "Un solo RCT in pazienti con tumore del colon-retto dopo chemioterapia: miglioramento di indici immunitari e della qualità di vita con il decotto; nessun esito su sopravvivenza o recidiva. In laboratorio effetti antiproliferativi.",
+        "sintesi": "Un solo RCT in pazienti con tumore del colon-retto dopo chemioterapia: miglioramento di indici immunitari e della qualità di vita con il decotto; nessun esito su sopravvivenza o recidiva. In laboratorio effetti antiproliferativi. Allocazione 1:4:1 con 33 pazienti nel braccio placebo; cecità non specificata; testo completo non letto.",
         "fonti": [
           "zhang2026-42698582",
           "song2008",

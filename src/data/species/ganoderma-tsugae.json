@@ -5,18 +5,16 @@
   "sinonimi": [
     {
       "nome": "Songshan lingzhi",
-      "nota": "Nome locale del G. tsugae coltivato a Taiwan; non è un sinonimo tassonomico confermato."
+      "nota": "Nome locale del G. tsugae coltivato a Taiwan citato in uno studio; non è un sinonimo tassonomico confermato."
     }
   ],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "Hemlock reishi"
-    ],
+    "en": [],
     "zh": [
       {
         "hanzi": "da verificare",
-        "pinyin": "Sōngshān língzhī"
+        "pinyin": "da verificare"
       }
     ],
     "ja": []
@@ -26,12 +24,12 @@
     "cheng2024",
     "chen2010-20302086"
   ],
-  "sintesi": "Specie di Ganoderma coltivata a Taiwan su tronchi, usata nella medicina cinese per nutrire, scaldare e favorire la circolazione. Non esiste alcuno studio clinico sull'uomo trovato (una segnalazione di uno studio clinico non è stata confermata). Gli studi sono su cellule e roditori: effetti antitumorali (colon, leucemia, endometrio, prostata, sinergia con la doxorubicina), epatoprotettivi, cardioprotettivi, immunomodulanti e sul declino cognitivo. L'unico dato di sicurezza è preclinico: estratti non mutageni in un saggio batterico.",
+  "sintesi": "Specie di Ganoderma coltivata a Taiwan, usata nella medicina cinese per nutrire, scaldare e favorire la circolazione. Non esiste alcuno studio clinico sull'uomo trovato (una segnalazione di uno studio clinico non è stata confermata). Gli studi sono su cellule e roditori: effetti antitumorali (colon, polmone, leucemia, endometrio, prostata; sensibilizzazione alla doxorubicina in cellule resistenti), epatoprotettivi, cardioprotettivi, immunomodulanti e sul declino cognitivo. L'unico dato di sicurezza è preclinico: estratti non mutageni in un saggio batterico.",
   "ecologia": {
     "habitat": "Non documentato per la forma selvatica nei riassunti letti.",
-    "substrato": "Tronchi corti in coltivazione; fungo lignicolo.",
-    "distribuzione": "Coltivato a Taiwan, in boschi di pino e miscele pino-quercia (campo sperimentale).",
-    "coltivazione": "Ombreggiatura e tipo di bosco influenzano resa e composti dei corpi fruttiferi."
+    "substrato": "Fungo lignicolo.",
+    "distribuzione": "Coltivato a Taiwan; distribuzione selvatica non documentata nelle fonti lette.",
+    "coltivazione": "Le fonti lette non descrivono in dettaglio la coltivazione."
   },
   "partiUsate": [
     {
@@ -61,8 +59,7 @@
             "vitalita"
           ],
           "fonti": [
-            "luo2026",
-            "lin2006b"
+            "luo2026"
           ]
         }
       ]
@@ -120,7 +117,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi nudi con tumore del colon: riduzione del tumore con estratto, senza effetti collaterali significativi nel modello; linea resistente alla doxorubicina (H23/0.3) in vitro e in vivo: sinergia con doxorubicina e arresto in fase S.",
+        "sintesi": "Topi nudi con tumore del colon: riduzione del tumore con estratto, senza effetti collaterali significativi nel modello; adenocarcinoma polmonare resistente alla doxorubicina (H23/0.3), in vitro e in vivo: l'estratto riduce la vitalità, sensibilizza alla doxorubicina, causa arresto in fase S e apoptosi.",
         "fonti": [
           "hsu2008",
           "yu2012"
@@ -177,7 +174,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Effetti antiproliferativi e pro-apoptotici su linee di colon, leucemia, endometrio e prostata; un modello murino con riduzione del tumore del colon e sinergia con la doxorubicina; nessun dato clinico.",
+        "sintesi": "Effetti antiproliferativi e pro-apoptotici su linee di colon, polmone (resistente alla doxorubicina), leucemia, endometrio e prostata; modelli murini con riduzione del tumore; nessun dato clinico.",
         "fonti": [
           "hsu2008",
           "yu2012",
@@ -230,7 +227,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Non esistono dati di sicurezza sull'uomo. Gli estratti non sono risultati mutageni nel saggio batterico e nei modelli animali non sono segnalati effetti collaterali significativi; sono dati preclinici. Epatotossicità e interazioni non sono state studiate.",
+    "sintesi": "Non esistono dati di sicurezza sull'uomo. Gli estratti non sono risultati mutageni nel saggio batterico e in un modello murino di tumore del colon non sono segnalati effetti collaterali significativi; sono dati preclinici. Epatotossicità e interazioni non sono state studiate.",
     "controindicazioni": [
       {
         "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
@@ -257,12 +254,6 @@
         "testo": "Nessun potenziale mutageno e nessuna citotossicità significativa per l'estratto ad acqua calda e per le particelle nanometriche nel saggio.",
         "fonti": [
           "chiang2014"
-        ]
-      },
-      {
-        "testo": "Nel ratto con danno epatico da CCl4 l'estratto è epatoprotettivo; nessuna tossicità epatica segnalata nel riassunto.",
-        "fonti": [
-          "wu2004"
         ]
       }
     ],
