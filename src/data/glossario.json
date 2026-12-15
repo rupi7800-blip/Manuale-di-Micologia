@@ -171,5 +171,23 @@
     "categoria": "mtc",
     "scritto": "利水渗湿 (lì shuǐ shèn shī)",
     "definizione": "Azione terapeutica della MTC che favorisce l'eliminazione dei liquidi in eccesso, usata per edema, ritenzione idrica e difficoltà urinarie. Poria e Polyporus sono tra le sostanze tipiche."
+  },
+  {
+    "slug": "lovastatina",
+    "termine": "Lovastatina",
+    "categoria": "composto",
+    "definizione": "Statina di origine fungina, inibitore dell'enzima HMG-CoA reduttasi. Alcuni ceppi di Pleurotus ne contengono quantità molto variabili; il contenuto in una porzione di fungo non è standardizzato."
+  },
+  {
+    "slug": "ergotioneina",
+    "termine": "Ergotioneina",
+    "categoria": "composto",
+    "definizione": "Amminoacido solforato antiossidante, presente in quantità apprezzabili in alcuni funghi. In piccoli studi umani su donne sane è stato usato in forma purificata; l'effetto del fungo intero non è stabilito."
+  },
+  {
+    "slug": "fip-fve",
+    "termine": "FIP-fve",
+    "categoria": "composto",
+    "definizione": "Proteina immunomodulante fungina (Fungal Immunomodulatory Protein) isolata da Flammulina velutipes. Gli studi sono in vitro e su animali; nessun dato clinico umano è stato trovato."
   }
 ]

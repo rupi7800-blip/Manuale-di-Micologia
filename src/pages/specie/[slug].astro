@@ -109,7 +109,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
     <h2>Ricerca moderna</h2>
     <h3>Composti bioattivi</h3>
     <ul class="voci">
-      {s.ricerca.composti.map((c) => <li><a href={base(`glossario/${c.slug}/`)}><strong>{c.nome}</strong></a> ({c.classe}). {c.note}</li>)}
+      {s.ricerca.composti.map((c) => <li><a href={base(`glossario/${c.slug}/`)}><strong>{c.nome}</strong></a> ({c.classe}). {c.note} <Citazioni ids={c.fonti ?? []} numeri={numeri} /></li>)}
     </ul>
     <h3>Meccanismi d'azione proposti</h3>
     <ul class="voci">

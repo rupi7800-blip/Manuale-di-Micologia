@@ -1,0 +1,302 @@
+{
+  "nomeScientifico": "Sparassis crispa",
+  "autoreTassonomico": "(Wulfen) Fr.",
+  "famiglia": "Sparassidaceae",
+  "sinonimi": [
+    {
+      "nome": "Sparassis latifolia",
+      "nota": "La letteratura asiatica chiama spesso «S. crispa» materiale che oggi alcuni autori attribuiscono a S. latifolia: in uno studio le due specie sono trattate come distinte. La distinzione non è risolta nelle fonti consultate."
+    },
+    {
+      "nome": "Sparassis radicata",
+      "nota": "Specie affine; il rapporto con S. crispa non è stato verificato."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Cavolfiore del bosco"
+    ],
+    "en": [
+      "Cauliflower mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "绣球菌",
+        "pinyin": "xiùqiújūn"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "ハナビラタケ",
+        "romaji": "hanabiratake"
+      }
+    ]
+  },
+  "sintesi": "Fungo a forma di cavolfiore, molto ricco di beta-glucani (fino al 43,6% del peso secco secondo una rassegna), coltivato in Giappone con il nome di hanabiratake. La ricerca è quasi tutta su cellule e animali: immunità, ferite, tumori, glicemia. Le prove sull'uomo sono pochissime: un piccolo studio randomizzato sulla pelle. Molti studi sono di un gruppo giapponese legato a un'azienda produttrice. Il nome «Sparassis crispa» nella letteratura asiatica può riferirsi a un'altra specie.",
+  "ecologia": {
+    "habitat": "Raccolto spontaneamente anche in Asia occidentale (Kashmir); l'habitat naturale non è stato verificato nelle fonti consultate.",
+    "substrato": "Forma selvatica non verificata; in coltivazione segatura di conifere.",
+    "distribuzione": "Zona temperata settentrionale (Asia, Europa, Nord America), secondo le fonti consultate.",
+    "coltivazione": "Coltivabile su segatura di conifere; coltivazione diffusa in Giappone da circa dieci anni, secondo una rassegna del 2013."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Parte usata principale."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Estratto testato in uno studio genomico."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Un abstract genomico afferma che il fungo è impiegato nella medicina cinese, senza citare una fonte primaria: l'uso tradizionale non è verificato (da una farmacopea o da un testo classico).",
+      "usi": [
+        {
+          "uso": "Fungo medicinale della MTC, secondo un abstract genomico, senza fonte primaria (certezza bassa).",
+          "aree": [
+            "immunita"
+          ],
+          "fonti": [
+            "kiyama2018"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "locale",
+      "sintesi": "In un'indagine etnomicologica su 923 informatori rurali del Kashmir occidentale il fungo risulta raccolto spontaneamente e usato come alimento e rimedio popolare.",
+      "usi": [
+        {
+          "uso": "Alimento e rimedio popolare per gli informatori rurali del Kashmir occidentale (certezza media, un solo studio).",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "ullah2022"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale cinese (绣球菌), coreano e giapponese (ハナビラタケ): nessuna fonte primaria o di farmacopea verificata. I nomi cinese e giapponese sono forme standard, da confermare.",
+    "Studio clinico giapponese sui tumori: non trovato su PubMed; potrebbe esistere in fonti non indicizzate.",
+    "Sparassan: il termine non compare nei dati consultati; la percentuale di beta-glucano deriva da abstract e rassegne.",
+    "Allergia e dermatite: nessun caso clinico o studio dedicato trovato.",
+    "Dosi umane: non riportate negli abstract letti.",
+    "Tassonomia (S. crispa, S. latifolia, S. radicata): non risolta nelle fonti consultate."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucano (beta-1,3 ramificato)",
+        "classe": "Polisaccaridi",
+        "note": "Fino al 43,6% del peso secco secondo una rassegna del 2026; il beta-1,3-D-glucano purificato ha soppresso l'angiogenesi e la crescita tumorale nel topo.",
+        "fonti": [
+          "chen2026",
+          "yamamoto2009"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo",
+        "classe": "Sterolo",
+        "note": "Composto maggiore dell'estratto etanolico in uno studio sul topo con deficit cognitivo; effetto dose-dipendente sulla memoria spaziale.",
+        "fonti": [
+          "park2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo il beta-glucano orale potenzia macrofagi, cellule NK e neutrofili nella mucosa intestinale e nella milza; l'effetto si riduce con la beta-glucanasi. In vitro, su cellule umane del sangue, il glucano aumenta la citotossicità anticorpo-dipendente contro un linfoma, scomparendo senza cellule NK.",
+        "fonti": [
+          "nishioka2020",
+          "adachi2023"
+        ]
+      },
+      {
+        "testo": "Una frazione non acquosa riduce nelle cellule RAW264.7 stimolate con LPS NO, PGE2, TNF-alfa, IL-6 e IL-1beta, inibendo NF-kB e MAPK, senza citotossicità (solo in vitro).",
+        "fonti": [
+          "han2019"
+        ]
+      },
+      {
+        "testo": "Rassegne descrivono attività immunomodulante, antitumorale, antinfiammatoria, antidiabetica e di guarigione delle ferite, ma quasi esclusivamente in modelli sperimentali.",
+        "fonti": [
+          "sharma2022",
+          "kimura2013",
+          "chen2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco con placebo: dopo 4 settimane la perdita d'acqua transepidermica alla guancia è più bassa con S. crispa. Numero dei partecipanti non indicato nell'abstract. Gli autori sono legati a un'azienda produttrice (da verificare).",
+        "fonti": [
+          "kimura2013b"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica con meta-analisi di 33 «esperimenti controllati randomizzati» (623 articoli): riduzione dell'insulina sierica (SMD 1,92) e guarigione delle ferite (SMD 3,55). L'abstract non chiarisce quanti studi siano sull'uomo: i dati sono prevalentemente sperimentali.",
+        "fonti": [
+          "thinhungoc2018"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti diabetici con ferite a tutto spessore: S. crispa per bocca, 1.000 mg/kg/die per 4 settimane, accelera la chiusura della ferita e aumenta collagene e riepitelizzazione.",
+        "fonti": [
+          "kwon2009"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi: il beta-1,3-D-glucano purificato per via orale sopprime l'angiogenesi, la crescita tumorale e le metastasi polmonari. Dosi non riportate nell'abstract.",
+        "fonti": [
+          "yamamoto2009"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti: riduzione delle lesioni precancerose del colon indotte da azossimetano; i composti hanabiratakelidi inibiscono la crescita di cellule tumorali del colon in vitro.",
+        "fonti": [
+          "yoshikawa2010"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi grezzi su linee di cancro del colon (Caco-2, LS180, HT-29): inibiscono la proliferazione senza tossicità sulle cellule normali; inibiscono COX-2 e LOX.",
+        "fonti": [
+          "nowacka2021"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con deficit cognitivo da trimetilstagno: la dieta con S. crispa migliora la memoria spaziale; l'ergosterolo ha effetto dose-dipendente, senza segni di tossicità epatica.",
+        "fonti": [
+          "park2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con cancro del colon: polisaccaridi di Sparassis latifolia (specie diversa secondo gli autori) riducono le citochine infiammatorie e modulano il microbiota. Non applicabile direttamente a S. crispa.",
+        "fonti": [
+          "wei2023-36649865"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cutaneo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio randomizzato, di 4 settimane, sulla perdita d'acqua della pelle; nelle ferite i dati sono su ratti diabetici.",
+        "fonti": [
+          "kimura2013b",
+          "kwon2009",
+          "wang2026"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali e antimetastatici del beta-glucano in topi e ratti e in cellule; nessun trial umano trovato.",
+        "fonti": [
+          "yamamoto2009",
+          "yoshikawa2010",
+          "nowacka2021",
+          "adachi2023"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attivazione di macrofagi, NK e neutrofili nel topo e in cellule umane in vitro; dati umani in vivo assenti.",
+        "fonti": [
+          "nishioka2020",
+          "adachi2023",
+          "han2019"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Meta-analisi di esperimenti prevalentemente sperimentali su insulina e glicemia; nessun trial su diabete umano trovato.",
+        "fonti": [
+          "thinhungoc2018",
+          "sharma2022"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Miglior memoria spaziale in topi con deficit cognitivo; inibizione dell'acetilcolinesterasi in vitro.",
+        "fonti": [
+          "park2026"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio umano randomizzato (pelle, 4 settimane); nessun trial su diabete o tumori.",
+      "Le prove sono quasi tutte su cellule e animali, con dosi spesso non riportate.",
+      "Molti studi vengono da un gruppo giapponese legato a un'azienda produttrice (da verificare).",
+      "Confusione tassonomica tra S. crispa, S. latifolia e S. radicata.",
+      "Tutte le sintesi si basano su abstract e metadati di PubMed."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non sono stati trovati studi dedicati di tossicità, allergia o interazione. Un'analisi alimentare giapponese ha rilevato tiramina nel fungo hanabiratake (fino a 132 microgrammi per grammo): una cautela teorica per chi assume inibitori delle MAO. Nell'unico studio umano l'abstract non riporta dati di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Chi assume inibitori delle monoamino ossidasi (MAO): cautela teorica per la tiramina riscontrata nel fungo; chiedere al medico.",
+        "fonti": [
+          "ueda2025"
+        ]
+      },
+      {
+        "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso terapeutico.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Inibitori delle MAO: un'analisi alimentare (in giapponese) ha misurato tiramina fino a 132 microgrammi per grammo nel fungo hanabiratake; non esistono studi di interazione. Chiedere al medico.",
+        "fonti": [
+          "ueda2025"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Nessuno studio di interazione farmacologica specifico trovato. L'assenza di dati non equivale a sicurezza.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nello studio umano sulla pelle l'abstract non riporta eventi avversi né dati di sicurezza; nel topo l'ergosterolo non ha mostrato tossicità epatica.",
+        "fonti": [
+          "kimura2013b",
+          "park2026"
+        ]
+      }
+    ],
+    "note": "Valutazioni di sicurezza ricavate solo da abstract di studi di efficacia."
+  },
+  "termini": [
+    "beta-glucani",
+    "ergosterolo"
+  ],
+  "slug": "sparassis-crispa"
+}

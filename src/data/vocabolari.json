@@ -9,7 +9,8 @@
     "tibetana": "Medicina tradizionale tibetana",
     "russa": "Tradizione popolare russo-siberiana",
     "taiwanese": "Medicina popolare taiwanese",
-    "brasiliana": "Medicina popolare brasiliana"
+    "brasiliana": "Medicina popolare brasiliana",
+    "locale": "Uso popolare locale (etnomicologia)"
   },
   "aree": {
     "immunita": {
@@ -59,6 +60,10 @@
     "ginecologico": {
       "nome": "Ginecologico",
       "definizione": "Salute dell'apparato genitale femminile: lesioni cervicali da HPV, ovulazione, miomi."
+    },
+    "cutaneo": {
+      "nome": "Pelle",
+      "definizione": "Idratazione e barriera cutanea, guarigione delle ferite e condizioni della pelle. Gli studi umani sono per lo più piccoli e su esiti di superficie (per esempio la perdita d'acqua transepidermica)."
     }
   },
   "forme": {

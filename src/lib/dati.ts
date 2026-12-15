@@ -61,6 +61,7 @@ export function fontiCitate(s: Specie): string[] {
   const add = (l: string[]) => l.forEach((i) => ids.includes(i) || ids.push(i));
   add(s.fontiNota ?? []);
   s.tradizioni.forEach((t) => t.usi.forEach((u) => add(u.fonti)));
+  s.ricerca.composti.forEach((c) => add(c.fonti ?? []));
   s.ricerca.meccanismi.forEach((m) => add(m.fonti));
   s.ricerca.studi.forEach((m) => add(m.fonti));
   s.ricerca.evidenzePerArea.forEach((m) => add(m.fonti));

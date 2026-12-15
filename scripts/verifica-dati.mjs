@@ -71,7 +71,7 @@ for (const { file, dati: s } of specie) {
   if (!s.tradizioni?.length) err(d, 'nessuna tradizione');
   for (const t of s.tradizioni ?? []) {
     if (!(t.tradizione in vocab.tradizioni)) err(d, `tradizione sconosciuta: ${t.tradizione}`);
-    if (!t.usi?.length) err(d, `tradizione ${t.tradizione}: nessun uso`);
+    if (!t.usi?.length && !stringa(t.sintesi)) err(d, `tradizione ${t.tradizione}: nessun uso e nessuna sintesi`);
     for (const u of t.usi ?? []) {
       if (!stringa(u.uso)) err(d, 'uso senza testo');
       controllaAree(`uso "${u.uso?.slice(0, 40)}"`, u.aree);
@@ -79,7 +79,10 @@ for (const { file, dati: s } of specie) {
     }
   }
 
-  for (const c of s.ricerca?.composti ?? []) if (!slugTermini.has(c.slug)) err(d, `composto senza voce di glossario: ${c.slug}`);
+  for (const c of s.ricerca?.composti ?? []) {
+    if (!slugTermini.has(c.slug)) err(d, `composto senza voce di glossario: ${c.slug}`);
+    controllaFonti(`composto ${c.slug}`, c.fonti ?? [], false);
+  }
   for (const m of s.ricerca?.meccanismi ?? []) controllaFonti('meccanismo', m.fonti, true);
   for (const m of s.ricerca?.studi ?? []) {
     if (!['in-vitro', 'animale', 'umano', 'revisione'].includes(m.tipo)) err(d, `tipo di studio non valido: ${m.tipo}`);

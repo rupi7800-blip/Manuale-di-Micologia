@@ -1638,5 +1638,534 @@
     "url": "https://cmro.gov.hk/hkcmms/vol7/pdf_e/Polyporus_v7_e.pdf",
     "verifica": "da-verificare",
     "nota": "Questa è la monografia degli standard di Hong Kong (Hong Kong Chinese Materia Medica Standards), non il testo della Farmacopea della Repubblica Popolare Cinese, che non è stato consultato. Letta direttamente il 15 dicembre 2026; l'anno dell'edizione non è stato verificato."
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lam YS, Okello EJ. Determination of Lovastatin, β-glucan, Total Polyphenols, and Antioxidant Activity in Raw and Processed Oyster Culinary-Medicinal Mushroom, Pleurotus ostreatus (Higher Basidiomycetes). Int J Med Mushrooms. 2015;17(2):117-128.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i2.30",
+    "pmid": "25746617",
+    "verifica": "pubmed",
+    "id": "lam2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Bergendiova K, Tibenska E, Majtan J. Pleuran (β-glucan from Pleurotus ostreatus) supplementation, cellular immune response and respiratory tract infections in athletes. Eur J Appl Physiol. 2011;111(9):2033-2040.",
+    "anno": "2011",
+    "doi": "10.1007/s00421-011-1837-z",
+    "pmid": "21249381",
+    "verifica": "pubmed",
+    "id": "bergendiova2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Majtan J. Pleuran (β-glucan from Pleurotus ostreatus): an effective nutritional supplement against upper respiratory tract infections? Med Sport Sci. 2012;59:57-61.",
+    "anno": "2012",
+    "doi": "10.1159/000341967",
+    "pmid": "23075555",
+    "verifica": "pubmed",
+    "id": "majtan2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kuru F, Atli B, Soylu MK, et al. Intraspecific Variability in the Gray Oyster Culinary-Medicinal Mushroom Pleurotus ostreatus (Agaricomycetes): Glucan, Ergothioneine, and Lovastatin Profiles with Biological Implications. Int J Med Mushrooms. 2026;28(10):61-77.",
+    "anno": "2026",
+    "doi": "10.1615/IntJMedMushrooms.2026066509",
+    "pmid": "42962183",
+    "verifica": "pubmed",
+    "id": "kuru2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pang L, Wang T, Liao Q, et al. Protective role of ergothioneine isolated from Pleurotus ostreatus against dextran sulfate sodium-induced ulcerative colitis in rat model. J Food Sci. 2022;87(1):415-426.",
+    "anno": "2022",
+    "doi": "10.1111/1750-3841.15982",
+    "pmid": "34873706",
+    "verifica": "pubmed",
+    "id": "pang2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Hanayama M, Mori K, Ishimoto T, et al. Effects of an ergothioneine-rich Pleurotus sp. on skin moisturizing functions and facial conditions: a randomized, double-blind, placebo-controlled trial. Front Med (Lausanne). 2024;11:1396783.",
+    "anno": "2024",
+    "doi": "10.3389/fmed.2024.1396783",
+    "pmid": "38887673",
+    "verifica": "pubmed",
+    "id": "hanayama2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Jesenak M, Urbancikova I, Banovcin P. Respiratory Tract Infections and the Role of Biologically Active Polysaccharides in Their Management and Prevention. Nutrients. 2017;9(7).",
+    "anno": "2017",
+    "doi": "10.3390/nu9070779",
+    "pmid": "28726737",
+    "verifica": "pubmed",
+    "id": "jesenak2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Jesenak M, Prokopova E, Bozensky J, et al. Novel Chewable Pleuran-Based Supplement Decreases Respiratory Tract Infections in Children: A Randomised Controlled Trial. Adv Ther. 2025;42(12):6132-6149.",
+    "anno": "2025",
+    "doi": "10.1007/s12325-025-03393-3",
+    "pmid": "41085920",
+    "verifica": "pubmed",
+    "id": "jesenak2025a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Jesenak M, Hrubisko M, Chudek J, et al. Beneficial effects of pleuran on asthma control and respiratory tract-infection frequency in children with perennial asthma. Sci Rep. 2025;15(1):7146.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-91830-2",
+    "pmid": "40021713",
+    "verifica": "pubmed",
+    "id": "jesenak2025b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Urbancikova I, Hudackova D, Majtan J, et al. Efficacy of Pleuran (β-Glucan from Pleurotus ostreatus) in the Management of Herpes Simplex Virus Type 1 Infection. Evid Based Complement Alternat Med. 2020;2020:8562309.",
+    "anno": "2020",
+    "doi": "10.1155/2020/8562309",
+    "pmid": "32419831",
+    "verifica": "pubmed",
+    "id": "urbancikova2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Rennerova Z, Picó Sirvent L, Carvajal Roca E, et al. Beta-(1,3/1,6)-D-glucan from Pleurotus ostreatus in the prevention of recurrent respiratory tract infections: An international, multicentre, open-label, prospective study. Front Pediatr. 2022;10:999701.",
+    "anno": "2022",
+    "doi": "10.3389/fped.2022.999701",
+    "pmid": "36324817",
+    "verifica": "pubmed",
+    "id": "rennerova2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Minov J, Bislimovska-Karadzhinska J, Petrova T, et al. Effects of Pleuran (β-Glucan from Pleurotus Ostreatus) Supplementation on Incidence and Duration of COPD Exacerbations. Open Access Maced J Med Sci. 2017;5(7):893-898.",
+    "anno": "2017",
+    "doi": "10.3889/oamjms.2017.198",
+    "pmid": "29362614",
+    "verifica": "pubmed",
+    "id": "minov2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Dicks L, Jakobs L, Sari M, et al. Fortifying a meal with oyster mushroom powder beneficially affects postprandial glucagon-like peptide-1, non-esterified free fatty acids and hunger sensation in adults with impaired glucose tolerance: a double-blind randomized controlled crossover trial. Eur J Nutr. 2022;61(2):687-701.",
+    "anno": "2022",
+    "doi": "10.1007/s00394-021-02674-1",
+    "pmid": "34505919",
+    "verifica": "pubmed",
+    "id": "dicks2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Uffelman CN, Schmok JN, Campbell RE, et al. Consuming Mushrooms When Adopting a Healthy Mediterranean-Style Dietary Pattern Does Not Influence Short-Term Changes of Most Cardiometabolic Disease Risk Factors in Healthy Middle-Aged and Older Adults. J Nutr. 2024;154(2):574-582.",
+    "anno": "2024",
+    "doi": "10.1016/j.tjnut.2023.12.026",
+    "pmid": "38135005",
+    "verifica": "pubmed",
+    "id": "uffelman2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Cha S, Bell L, Fisher DR, et al. A randomised controlled study to investigate the cognitive, mood, metabolic and anti-inflammatory effects of acute oyster mushroom intervention in healthy older adults. Food Funct. 2026;17(2):784-795.",
+    "anno": "2026",
+    "doi": "10.1039/d5fo03075g",
+    "pmid": "41416984",
+    "verifica": "pubmed",
+    "id": "cha2026a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Cha S, Bell L, Eastwood J, et al. A randomised controlled study to investigate the cognitive, mood, metabolic and anti-inflammatory effects of chronic oyster mushroom intervention in healthy older adults. Food Funct. 2026;17(12):5621-5633.",
+    "anno": "2026",
+    "doi": "10.1039/d5fo04951b",
+    "pmid": "42299921",
+    "verifica": "pubmed",
+    "id": "cha2026b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Branicka O, Rozłucka L, Gawlik R. A case of anaphylactic reaction following oyster mushroom (Pleurotus ostreatus) inhalation. Int J Occup Med Environ Health. 2021;34(4):575-579.",
+    "anno": "2021",
+    "doi": "10.13075/ijomeh.1896.01610",
+    "pmid": "33630827",
+    "verifica": "pubmed",
+    "id": "branicka2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Baldassarre A, Dragonieri S, Luisi V, et al. Occupational asthma in a fruit and vegetables vendor. Med Lav. 2016;107(2):87-91.",
+    "anno": "2016",
+    "pmid": "27015024",
+    "verifica": "pubmed",
+    "id": "baldassarre2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Dicks L, Ellinger S. Effect of the Intake of Oyster Mushrooms (Pleurotus ostreatus) on Cardiometabolic Parameters-A Systematic Review of Clinical Trials. Nutrients. 2020;12(4):1134.",
+    "anno": "2020",
+    "doi": "10.3390/nu12041134",
+    "pmid": "32316680",
+    "verifica": "pubmed",
+    "id": "dicks2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Motta F, Gershwin ME, Selmi C. Mushrooms and immunity. J Autoimmun. 2021;117:102576.",
+    "anno": "2021",
+    "doi": "10.1016/j.jaut.2020.102576",
+    "pmid": "33276307",
+    "verifica": "pubmed",
+    "id": "motta2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kiyama R, Furutani Y, Kawaguchi K, Nakanishi T. Genome sequence of the cauliflower mushroom Sparassis crispa (Hanabiratake) and its association with beneficial usage. Sci Rep. 2018;8(1):16053.",
+    "anno": "2018",
+    "doi": "10.1038/s41598-018-34415-6",
+    "pmid": "30375506",
+    "verifica": "pubmed",
+    "id": "kiyama2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ullah TS, Firdous SS, Shier WT, et al. Diversity and ethnomycological importance of mushrooms from Western Himalayas, Kashmir. J Ethnobiol Ethnomed. 2022;18(1):32.",
+    "anno": "2022",
+    "doi": "10.1186/s13002-022-00527-7",
+    "pmid": "35418143",
+    "verifica": "pubmed",
+    "id": "ullah2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Chen X, Guo Y, Dong X, et al. A Comprehensive Review of Bioactive Constituents, Health-Promoting Effects, Processing Technologies, and Industrial Applications of Sparassis crispa Sensu Lato. Foods. 2026;15(12).",
+    "anno": "2026",
+    "doi": "10.3390/foods15122152",
+    "pmid": "42354121",
+    "verifica": "pubmed",
+    "id": "chen2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yamamoto K, Kimura T, Sugitachi A, Matsuura N. Anti-angiogenic and anti-metastatic effects of beta-1,3-D-glucan purified from Hanabiratake, Sparassis crispa. Biol Pharm Bull. 2009;32(2):259-63.",
+    "anno": "2009",
+    "doi": "10.1248/bpb.32.259",
+    "pmid": "19182386",
+    "verifica": "pubmed",
+    "id": "yamamoto2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Park CK, Kang G, Choi SJ, et al. Sparassis crispa and a Bioactive Compound Therein, Ergosterol, Were Effective in Preventing Acetylcholinesterase Inhibition In Vitro and In Vivo. Food Sci Nutr. 2026;14(4):e71653.",
+    "anno": "2026",
+    "doi": "10.1002/fsn3.71653",
+    "pmid": "41948388",
+    "verifica": "pubmed",
+    "id": "park2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nishioka J, Hiramoto K, Suzuki K. Mushroom Sparassis crispa (Hanabiratake) Fermented with Lactic Acid Bacteria Significantly Enhances Innate Immunity of Mice. Biol Pharm Bull. 2020;43(4):629-638.",
+    "anno": "2020",
+    "doi": "10.1248/bpb.b19-00724",
+    "pmid": "31983724",
+    "verifica": "pubmed",
+    "id": "nishioka2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Adachi Y, Momose F, Momose H, et al. Potentiation of Antitumor Activity by Antibody Drugs and Mushroom-Derived β-Glucans in Natural Killer Cell-Mediated Tumoricidal Activities against Non-Hodgkin's B-Cell Lymphoma. Int J Med Mushrooms. 2023;25(3).",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2022047219",
+    "pmid": "37017658",
+    "verifica": "pubmed",
+    "id": "adachi2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han JM, Lee EK, Gong SY, et al. Sparassis crispa exerts anti-inflammatory activity via suppression of TLR-mediated NF-κB and MAPK signaling pathways in LPS-induced RAW264.7 macrophage cells. J Ethnopharmacol. 2019;231:10-18.",
+    "anno": "2019",
+    "doi": "10.1016/j.jep.2018.11.003",
+    "pmid": "30395976",
+    "verifica": "pubmed",
+    "id": "han2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sharma N, Tapwal A, Verma R, et al. Medicinal, nutritional, and nutraceutical potential of Sparassis crispa s. lat.: a review. IMA Fungus. 2022;13(1).",
+    "anno": "2022",
+    "doi": "10.1186/s43008-022-00095-1",
+    "pmid": "35513833",
+    "verifica": "pubmed",
+    "id": "sharma2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kimura T. Natural products and biological activity of the pharmacologically active cauliflower mushroom Sparassis crispa. Biomed Res Int. 2013;2013:982317.",
+    "anno": "2013",
+    "doi": "10.1155/2013/982317",
+    "pmid": "23586068",
+    "verifica": "pubmed",
+    "id": "kimura2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Kimura T, Hashimoto M, Yamada M, Nishikawa Y. Sparassis crispa (Hanabiratake) ameliorates skin conditions in rats and humans. Biosci Biotechnol Biochem. 2013;77(9):1961-3.",
+    "anno": "2013",
+    "doi": "10.1271/bbb.130185",
+    "pmid": "24018675",
+    "verifica": "pubmed",
+    "id": "kimura2013b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Thi Nhu Ngoc L, Oh YK, Lee YJ, Lee YC. Effects of Sparassis crispa in Medical Therapeutics: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Int J Mol Sci. 2018;19(5).",
+    "anno": "2018",
+    "doi": "10.3390/ijms19051487",
+    "pmid": "29772715",
+    "verifica": "pubmed",
+    "id": "thinhungoc2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kwon AH, Qiu Z, Hashimoto M, et al. Effects of medicinal mushroom (Sparassis crispa) on wound healing in streptozotocin-induced diabetic rats. Am J Surg. 2009;197(4):503-9.",
+    "anno": "2009",
+    "doi": "10.1016/j.amjsurg.2007.11.021",
+    "pmid": "18585672",
+    "verifica": "pubmed",
+    "id": "kwon2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yoshikawa K, Kokudo N, Hashimoto T, et al. Novel phthalide compounds from Sparassis crispa (Hanabiratake), Hanabiratakelide A-C, exhibiting anti-cancer related activity. Biol Pharm Bull. 2010;33(8):1355-9.",
+    "anno": "2010",
+    "doi": "10.1248/bpb.33.1355",
+    "pmid": "20686231",
+    "verifica": "pubmed",
+    "id": "yoshikawa2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nowacka-Jechalke N, Nowak R, Lemieszek MK, et al. Promising Potential of Crude Polysaccharides from Sparassis crispa against Colon Cancer: An In Vitro Study. Nutrients. 2021;13(1):161.",
+    "anno": "2021",
+    "doi": "10.3390/nu13010161",
+    "pmid": "33419097",
+    "verifica": "pubmed",
+    "id": "nowacka2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wei X, Cheng F, Liu J, et al. Sparassis latifolia polysaccharides inhibit colon cancer in mice by modulating gut microbiota and metabolism. Int J Biol Macromol. 2023;232:123299.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.123299",
+    "pmid": "36649865",
+    "verifica": "pubmed",
+    "id": "wei2023-36649865"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wang C, Wang Y, Chen H, et al. Edible Fungi and Skin Redox Homeostasis: Bioactive Diversity, Processing, Oral Exposure, and Evidence Gaps. Antioxidants (Basel). 2026;15(9).",
+    "anno": "2026",
+    "doi": "10.3390/antiox15091111",
+    "pmid": "42792150",
+    "verifica": "pubmed",
+    "id": "wang2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ueda Y, Fujii Y, Omae S, et al. [Investigation of Nonvolatile Amines in Agricultural Products]. Shokuhin Eiseigaku Zasshi. 2025;66(6):141-145.",
+    "anno": "2025",
+    "doi": "10.3358/shokueishi.66.141",
+    "pmid": "41443853",
+    "verifica": "pubmed",
+    "id": "ueda2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hussain S, Sher H, Ullah Z, et al. Traditional Uses of Wild Edible Mushrooms among the Local Communities of Swat, Pakistan. Foods. 2023;12(8):1705.",
+    "anno": "2023",
+    "doi": "10.3390/foods12081705",
+    "pmid": "37107503",
+    "verifica": "pubmed",
+    "id": "hussain2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ye S, Gao Y, Hu X, et al. Research progress and future development potential of Flammulina velutipes polysaccharides in the preparation process, structure analysis, biology, and pharmacology: A review. Int J Biol Macromol. 2024;267(Pt 1):131467.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.131467",
+    "pmid": "38599436",
+    "verifica": "pubmed",
+    "id": "ye2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang PH, Hsu CI, Tang SC, et al. Fungal immunomodulatory protein from Flammulina velutipes induces interferon-gamma production through p38 mitogen-activated protein kinase signaling pathway. J Agric Food Chem. 2004;52(9):2721-5.",
+    "anno": "2004",
+    "doi": "10.1021/jf034556s",
+    "pmid": "15113182",
+    "verifica": "pubmed",
+    "id": "wangPH2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hsiao CH, Ko JL, Wu TS, Lue KH, Wu CT. Fungal immunomodulatory protein FIP-fve mitigates airway inflammation and metabolic dysfunction in an obese allergic asthma model. Sci Rep. 2025;15(1):32770.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-18166-9",
+    "pmid": "40998975",
+    "verifica": "pubmed",
+    "id": "hsiao2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Özgen R, Şöhretoğlu D, Kuruüzüm-Uz A. Biological activities and bioactive constituents of Flammulina velutipes: An updated systematic review. J Sci Food Agric. 2026;106(14):8298-8314.",
+    "anno": "2026",
+    "doi": "10.1002/jsfa.70609",
+    "pmid": "41906329",
+    "verifica": "pubmed",
+    "id": "ozgen2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yeh MY, Ko WC, Lin LY. Hypolipidemic and antioxidant activity of enoki mushrooms (Flammulina velutipes). Biomed Res Int. 2014;2014:352385.",
+    "anno": "2014",
+    "doi": "10.1155/2014/352385",
+    "pmid": "25250317",
+    "verifica": "pubmed",
+    "id": "yeh2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu J, Nong Y, Chen B, et al. Flammutoxin, a Degradation Product of Transepithelial Electrical Resistance-Decreasing Protein, Induces Reactive Oxygen Species and Apoptosis in HepG2 Cells. Foods. 2023;13(1):66.",
+    "anno": "2023",
+    "doi": "10.3390/foods13010066",
+    "pmid": "38201094",
+    "verifica": "pubmed",
+    "id": "wu2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mustonen AM, Määttänen M, Kärjä V, et al. Myo- and cardiotoxic effects of the wild winter mushroom (Flammulina velutipes) on mice. Exp Biol Med (Maywood). 2018;243(7):639-644.",
+    "anno": "2018",
+    "doi": "10.1177/1535370218762340",
+    "pmid": "29495884",
+    "verifica": "pubmed",
+    "id": "mustonen2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Kirchner M, Palacios A, Cataldo N, et al. A Binational Sample-Initiated Retrospective Outbreak Investigation of Listeria monocytogenes Infections in the United States and Canada Linked to Enoki Mushrooms Imported from China 2022-2023. J Food Prot. 2025;88(1):100413.",
+    "anno": "2025",
+    "doi": "10.1016/j.jfp.2024.100413",
+    "pmid": "39571796",
+    "verifica": "pubmed",
+    "id": "kirchner2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Viazis S, Conrad A, Palacios A, et al. An Overview of Listeriosis Outbreak Investigations in the United States Linked to Imported Enoki Mushrooms and Associated Regulatory Activities, Research, and Food Safety Knowledge Gaps. Compr Rev Food Sci Food Saf. 2025;24(5):e70292.",
+    "anno": "2025",
+    "doi": "10.1111/1541-4337.70292",
+    "pmid": "40958164",
+    "verifica": "pubmed",
+    "id": "viazis2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Ali SB, Smith W. Agaricus bisporus mushroom anaphylaxis: A case report and review of the literature. J Allergy Clin Immunol Glob. 2024;3(4):100324.",
+    "anno": "2024",
+    "doi": "10.1016/j.jacig.2024.100324",
+    "pmid": "39282616",
+    "verifica": "pubmed",
+    "id": "ali2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Chen M, Wu Q, Zhang J, et al. Prevalence and contamination patterns of Listeria monocytogenes in Flammulina velutipes plants. Foodborne Pathog Dis. 2014;11(8):620-7.",
+    "anno": "2014",
+    "doi": "10.1089/fpd.2013.1727",
+    "pmid": "24824447",
+    "verifica": "pubmed",
+    "id": "chenM2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Bae D, Bae SJ, Hong S, et al. Contamination pathways of Listeria monocytogenes in Enoki mushrooms and their production environment at a commercial farm in South Korea. Food Res Int. 2025;221(Pt 1):117267.",
+    "anno": "2025",
+    "doi": "10.1016/j.foodres.2025.117267",
+    "pmid": "41606860",
+    "verifica": "pubmed",
+    "id": "bae2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Fay ML, Salazar JK, George J, et al. Modeling the Fate of Listeria monocytogenes and Salmonella enterica on Fresh Whole and Chopped Wood Ear and Enoki Mushrooms. J Food Prot. 2023;86(5):100075.",
+    "anno": "2023",
+    "doi": "10.1016/j.jfp.2023.100075",
+    "pmid": "36989858",
+    "verifica": "pubmed",
+    "id": "fay2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Yoshikawa S, Tsushima K, Yasuo M, et al. Hypersensitivity pneumonitis caused by Penicillium citrinum, not Enoki spores. Am J Ind Med. 2007;50(12):1010-7.",
+    "anno": "2007",
+    "doi": "10.1002/ajim.20535",
+    "pmid": "17979128",
+    "verifica": "pubmed",
+    "id": "yoshikawa2007"
   }
 ]

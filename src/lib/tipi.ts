@@ -66,7 +66,7 @@ export interface Specie {
   forme: string[];
   tradizioni: Tradizione[];
   ricerca: {
-    composti: { slug: string; nome: string; classe: string; note: string }[];
+    composti: { slug: string; nome: string; classe: string; note: string; fonti?: string[] }[];
     meccanismi: Voce[];
     studi: { tipo: 'in-vitro' | 'animale' | 'umano' | 'revisione'; sintesi: string; fonti: string[] }[];
     evidenzePerArea: { area: string; livello: string; sintesi: string; fonti: string[] }[];

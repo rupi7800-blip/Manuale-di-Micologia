@@ -1,0 +1,259 @@
+{
+  "nomeScientifico": "Flammulina velutipes",
+  "autoreTassonomico": "(Curtis) Singer",
+  "famiglia": "Physalacriaceae",
+  "sinonimi": [
+    {
+      "nome": "Flammulina filiformis",
+      "nota": "Nome usato per la forma coltivata asiatica in alcuni studi; il rapporto con F. velutipes non è risolto nelle fonti consultate."
+    },
+    {
+      "nome": "Flammulina rossica",
+      "nota": "Altro nome che compare nella letteratura; stato tassonomico non verificato."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Chiodino invernale"
+    ],
+    "en": [
+      "Enoki",
+      "Enokitake",
+      "Winter mushroom",
+      "Golden needle mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "金针菇",
+        "pinyin": "jīnzhēngū"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "エノキタケ",
+        "romaji": "enokitake"
+      }
+    ]
+  },
+  "sintesi": "Il fungo enoki è un alimento molto diffuso in Asia. Non esiste nessun trial clinico: le prove sono su cellule e animali (polisaccaridi, proteina FIP-fve, effetti sui lipidi nel criceto). Per chi lo mangia il rischio concreto non è la tossicità del fungo ma la contaminazione da Listeria monocytogenes nella filiera di produzione, con focolai di listeriosi documentati in Nord America. Un uso medicinale tradizionale non è verificato.",
+  "ecologia": {
+    "habitat": "Non documentato nelle fonti consultate; uno studio sul topo usa un fungo selvatico invernale.",
+    "substrato": "Coltivato su substrati con residui vegetali; i residui di coltivazione sono studiati come fonte di polisaccaridi.",
+    "distribuzione": "Coltivato su larga scala in Cina; in Corea circa 26.000 t/anno (17% dei funghi coltivati); esportato verso Stati Uniti e Canada.",
+    "coltivazione": "Coltivazione industriale in ambienti chiusi; la raschiatura del micelio è un punto critico per la contaminazione da Listeria."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento."
+    },
+    {
+      "parte": "Residui di coltivazione",
+      "nota": "Fonte di polisaccaridi in studi sperimentali."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Per l'uso medicinale tradizionale (cinese 金针菇, giapponese enokitake) non è stata trovata alcuna fonte verificabile. L'unica menzione è un'indagine etnomicologica nello Swat (Pakistan), dove il fungo è citato tra i più usati.",
+      "usi": [
+        {
+          "uso": "Uso alimentare e medicinale locale nelle comunità dello Swat, Pakistan (certezza bassa, un solo studio).",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "hussain2023"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale cinese, giapponese e Kampo: nessuna fonte verificata.",
+    "Nessun trial clinico umano trovato su PubMed; un piccolo trial cutaneo citato da una rassegna non è stato identificato.",
+    "Scambio con Galerina marginata nei raccolti selvatici: una fonte conferma le amatossine in Galerina, ma nessuna documenta la confusione con questa specie; da confermare con fonti micologiche.",
+    "Richiami alimentari e dati CDC/FDA aggiornati: non verificati direttamente.",
+    "Ergotioneina, velutina e proflamina: non verificate per questa specie.",
+    "Tassonomia (F. velutipes, F. filiformis, F. rossica) non risolta."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi di F. velutipes (FVP)",
+        "classe": "Polisaccaridi",
+        "note": "Una rassegna descrive estrazione, struttura e attività dei polisaccaridi, con dati in vitro e in vivo e senza studi clinici.",
+        "fonti": [
+          "ye2024"
+        ]
+      },
+      {
+        "slug": "fip-fve",
+        "nome": "FIP-fve",
+        "classe": "Proteina immunomodulante",
+        "note": "Proteina purificata che stimola in vitro linfociti umani a proliferare e a produrre interferone gamma; nel topo riduce l'iperreattività bronchiale e il peso in un modello di dieta grassa.",
+        "fonti": [
+          "wangPH2004",
+          "hsiao2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nei linfociti periferici umani in vitro la proteina FIP-fve induce proliferazione e interferone gamma attraverso la via p38 MAPK. Studio solo in vitro.",
+        "fonti": [
+          "wangPH2004"
+        ]
+      },
+      {
+        "testo": "Rassegne descrivono attività antiossidante, antinfiammatoria, antitumorale e immunomodulante, con dati su cellule e animali.",
+        "fonti": [
+          "ozgen2026",
+          "ye2024"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Criceti con dieta all'1%, 2% e 3% di polvere o estratto per 8 settimane: al 3% riduzione di colesterolo totale, trigliceridi e LDL nel siero e nel fegato.",
+        "fonti": [
+          "yeh2014"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta grassa e sensibilizzati ad acaro della polvere: FIP-fve per bocca riduce peso, iperreattività bronchiale, IL-6, IL-33, colesterolo e glicemia. Dose e numero non riportati nell'abstract.",
+        "fonti": [
+          "hsiao2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "La flammutossina (da F. filiformis) è citotossica in vitro su cellule epiteliali; effetti in vivo sull'uomo non documentati.",
+        "fonti": [
+          "wu2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi (n=6 per gruppo) con fungo selvatico essiccato a 0, 3, 6 o 9 g/kg/die per 5 giorni: a 6-9 g/kg/die aumentano la creatinchinasi plasmatica e la frazione MB e diminuiscono i leucociti. Dosi molto alte; rilevanza per l'uomo non nota.",
+        "fonti": [
+          "mustonen2018"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sistematiche e narrative su F. velutipes (attività antiossidante, antinfiammatoria, antitumorale, immunomodulante e microbiota): nessun dato clinico controllato sull'uomo; una rassegna dei funghi edibili sulla pelle cita piccoli trial su idratazione cutanea senza biomarcatori di esposizione.",
+        "fonti": [
+          "ozgen2026",
+          "wang2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di colesterolo e trigliceridi nel criceto; nessun dato umano.",
+        "fonti": [
+          "yeh2014",
+          "ozgen2026"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Proteina FIP-fve attiva su linfociti umani in vitro e nel topo; nessun dato clinico.",
+        "fonti": [
+          "wangPH2004",
+          "hsiao2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessun trial clinico umano controllato trovato.",
+      "Prove su cellule e animali, spesso con dosi non riportate nell'abstract.",
+      "Molti dati sui polisaccaridi vengono da estratti non standardizzati o da residui di coltivazione.",
+      "Nomenclatura confusa tra F. velutipes, F. filiformis e F. rossica nelle fonti.",
+      "Tutte le sintesi si basano su abstract e metadati di PubMed."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il segnale di sicurezza principale è la contaminazione da Listeria monocytogenes lungo la filiera, non la tossicità del fungo: focolai di listeriosi in Stati Uniti e Canada nel 2022-2023 legati a enoki importato, con 6 persone ospedalizzate. Altri dati: un caso di anafilassi da altro fungo con reattività al test cutaneo anche per l'enoki, e un'alta dose in topo che ha aumentato la creatinchinasi.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, persone immunodepresse e anziani: più esposti alla listeriosi; chiedere al medico prima di consumarlo e non mangiarlo crudo.",
+        "fonti": [
+          "kirchner2025",
+          "viazis2025"
+        ]
+      },
+      {
+        "testo": "Allergia ai funghi: in un paziente con anafilassi da Agaricus bisporus il test cutaneo è risultato positivo anche per l'enoki bollito; reazioni crociate descritte, prevalenza non quantificata.",
+        "fonti": [
+          "ali2024"
+        ]
+      },
+      {
+        "testo": "Patologie muscolari o cardiache e dosi elevate: cautela suggerita dagli autori di uno studio sul topo con fungo selvatico (dati solo animali, dosi molto alte).",
+        "fonti": [
+          "mustonen2018"
+        ]
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione farmacologica documentata nelle fonti consultate; non è stata valutata. L'assenza di dati non equivale a sicurezza.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Listeriosi: focolaio binazionale Stati Uniti-Canada (2022-2023) legato a enoki, con 6 persone malate tutte ospedalizzate. Nella filiera, Listeria rilevata nel 18,6% di 295 campioni in 4 impianti (studio del 2014) e nell'1,12% di 2088 campioni in un impianto coreano, con contaminazione crociata nella fase di raschiatura del micelio.",
+        "fonti": [
+          "kirchner2025",
+          "chenM2014",
+          "bae2025"
+        ]
+      },
+      {
+        "testo": "Sul fungo fresco Listeria non cresce a 5 °C, cresce moderatamente a 10 °C e prolifera a 25 °C: la conservazione al freddo è la misura documentata.",
+        "fonti": [
+          "fay2023"
+        ]
+      },
+      {
+        "testo": "Nel topo, a 6-9 g/kg/die per 5 giorni, aumento di creatinchinasi e della frazione MB e calo dei leucociti.",
+        "fonti": [
+          "mustonen2018"
+        ]
+      },
+      {
+        "testo": "In vitro la flammutossina è citotossica; effetti in vivo sull'uomo non documentati.",
+        "fonti": [
+          "wu2023"
+        ]
+      },
+      {
+        "testo": "In una coorte di coltivatori di enoki, 4 casi su 9 valutati hanno avuto ipersensibilità polmonare da Penicillium citrinum, non dal fungo: il rischio è professionale.",
+        "fonti": [
+          "yoshikawa2007"
+        ]
+      }
+    ],
+    "note": "Il fungo selvatico non va raccolto senza l'identificazione di un esperto micologo (indicazione generale di prudenza; la confusione con funghi tossici non è documentata nelle fonti di questa scheda). La cottura accurata è la misura comune di sicurezza alimentare, ma la scheda non la verifica su una fonte dedicata."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fip-fve"
+  ],
+  "slug": "flammulina-velutipes"
+}

@@ -1,0 +1,322 @@
+{
+  "nomeScientifico": "Pleurotus ostreatus",
+  "autoreTassonomico": "(Jacq.) P. Kumm.",
+  "famiglia": "Pleurotaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Orecchione",
+      "Gelone"
+    ],
+    "en": [
+      "Oyster mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "平菇",
+        "pinyin": "píngɡū"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "ヒラタケ",
+        "romaji": "hiratake"
+      }
+    ]
+  },
+  "sintesi": "Fungo alimentare tra i più coltivati al mondo. La ricerca clinica riguarda soprattutto il pleuran, un beta-glucano insolubile ricavato da questa specie: alcuni studi randomizzati in bambini con infezioni respiratorie ricorrenti e in atleti mostrano meno episodi, ma i prodotti testati spesso contengono anche vitamina D, zinco o vitamina C, e molti studi vengono dallo stesso gruppo. Sul glucosio e sul profilo cardiometabolico i risultati sono misti. Non è stato trovato nessun uso tradizionale medicinale verificato. Il rischio più documentato è l'allergia alle spore in chi coltiva il fungo.",
+  "ecologia": {
+    "habitat": "Fungo saprofita che degrada il legno e i residui vegetali.",
+    "substrato": "Materiali lignocellulosici; in coltivazione paglia, segatura e altri residui agricoli.",
+    "distribuzione": "Coltivato in tutto il mondo; la distribuzione selvatica non è stata verificata nelle fonti consultate.",
+    "coltivazione": "Coltivato su larga scala; la scelta del ceppo cambia molto il contenuto di glucani, ergotioneina e lovastatina."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento e materia prima per estratti e polveri."
+    },
+    {
+      "parte": "Pleuran (beta-glucano purificato)",
+      "nota": "Ingrediente dei prodotti usati negli studi pediatrici; non coincide con il fungo intero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo alimentare diffuso in Asia, in Europa e altrove. Non è stata trovata nessuna fonte verificabile su un uso tradizionale medicinale (né nella medicina cinese né in quella europea): le schede dei prodotti riportano indicazioni moderne, non storiche.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale (cinese: 平菇, 侧耳; europeo): nessuna fonte verificabile trovata. I caratteri cinesi e giapponesi sono forme standard, da confermare su una fonte primaria.",
+    "Nessuna meta-analisi specifica su P. ostreatus: la ricerca su PubMed non ne ha restituite.",
+    "Interazione tra il contenuto di lovastatina e le statine: nessuno studio specifico trovato.",
+    "Famiglia e autorità tassonomica da confermare in una banca dati di nomenclatura.",
+    "Effetti avversi dell'assunzione orale in forma di integratore: ricerca interrotta da un limite del servizio, non completata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Pleuran (beta-glucano insolubile)",
+        "classe": "Polisaccaridi",
+        "note": "Composto più studiato nei trial clinici; in un'analisi del fungo crudo i beta-glucani erano il 23,9% del peso secco. La struttura e la solubilità del glucano influenzano l'effetto.",
+        "fonti": [
+          "lam2015",
+          "bergendiova2011",
+          "majtan2012"
+        ]
+      },
+      {
+        "slug": "lovastatina",
+        "nome": "Lovastatina",
+        "classe": "Statina naturale",
+        "note": "Contenuto molto variabile: fino a 1,509 mg/g di peso secco nel miglior isolato selvatico di uno studio, non rilevata in un altro campione. Non è stata quantificata per porzione.",
+        "fonti": [
+          "kuru2026",
+          "lam2015"
+        ]
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina",
+        "classe": "Amminoacido solforato antiossidante",
+        "note": "Estratta dal fungo in un lavoro sul ratto (1,916 mg/g di peso secco); un piccolo trial cutaneo ha usato un ceppo di Pleurotus non precisato.",
+        "fonti": [
+          "pang2022",
+          "hanayama2024"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Le rassegne descrivono per il pleuran un'azione sul sistema immunitario (cellule NK e risposta cellulare) come meccanismo ipotizzato dei minori episodi respiratori; la solubilità del glucano condiziona l'attività.",
+        "fonti": [
+          "majtan2012",
+          "jesenak2017",
+          "bergendiova2011"
+        ]
+      },
+      {
+        "testo": "Nel ratto con colite da destrano solfato l'ergotioneina isolata dal fungo riduce il danno e inibisce la via TLR4/MyD88/NF-kB.",
+        "fonti": [
+          "pang2022"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 249 bambini con infezioni respiratorie ricorrenti: 3 mesi di integratore masticabile con pleuran, vitamina D e zinco contro placebo attivo con vitamina D e zinco. Infezioni totali 2,35 contro 2,77 (P=0,042), riduzione del 15,2%. Il disegno non isola l'effetto del solo pleuran. Alcuni autori risultano affiliati a un'azienda produttrice (da verificare).",
+        "fonti": [
+          "jesenak2025a"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 230 bambini di 7-17 anni con asma parzialmente controllata: pleuran con vitamina C contro sola vitamina C per 24 settimane. Miglior controllo dell'asma sotto i 12 anni e meno infezioni respiratorie dai 12 anni in su; nessun evento avverso grave correlato.",
+        "fonti": [
+          "jesenak2025b"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 50 atleti per 3 mesi: meno sintomi di infezioni delle vie aeree superiori con pleuran e più cellule NK circolanti.",
+        "fonti": [
+          "bergendiova2011"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 90 pazienti con herpes simplex di tipo 1: sintomi erpetici più brevi con pleuran sistemico; nella fase preventiva di 120 giorni sintomi respiratori più lievi, ma con differenza significativa solo per la tosse.",
+        "fonti": [
+          "urbancikova2020"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio prospettico in aperto su 1030 bambini, con confronto storico (la stessa stagione dell'anno precedente): infezioni respiratorie 3,87 contro 7,07 con 3 mesi di pleuran. Il disegno non prevede un gruppo di controllo contemporaneo.",
+        "fonti": [
+          "rennerova2022"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio osservazionale non randomizzato su 32 pazienti con BPCO e 32 controlli per 3 mesi: esacerbazioni 0,7 contro 1,0 (P=0,0218), nessun effetto avverso riportato.",
+        "fonti": [
+          "minov2017"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio crossover su 22 adulti con ridotta tolleranza al glucosio, con 20 g di polvere di P. ostreatus (8,1 g di beta-glucani) nel pasto: l'esito primario (area glicemica) NON è cambiato; ridotti gli acidi grassi liberi (-14%) e la fame (-22%), aumentato il GLP-1 (+17%).",
+        "fonti": [
+          "dicks2022"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 60 adulti con dieta mediterranea con o senza 84 g/die di funghi (Agaricus bisporus e P. ostreatus) per 8 settimane: glicemia a digiuno migliore nel gruppo funghi, altri fattori di rischio cardiometabolici invariati.",
+        "fonti": [
+          "uffelman2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Due studi randomizzati su anziani sani (n=33 acuto; n=80 per 12 settimane) con porzioni di funghi: memoria episodica e umore migliori nello studio di 12 settimane, risposte cognitive miste nello studio acuto, con un calo dose-dipendente di BDNF inatteso; marcatori infiammatori ridotti.",
+        "fonti": [
+          "cha2026a",
+          "cha2026b"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 80 donne sane per 12 settimane con 25 mg/die di ergotioneina da un ceppo di Pleurotus (specie non precisata nell'abstract): migliore idratazione cutanea a 8 settimane. Non attribuibile con certezza a P. ostreatus.",
+        "fonti": [
+          "hanayama2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Casi clinici di ipersensibilità professionale: anafilassi e asma da inalazione di spore in una coltivatrice (prick-to-prick positivo al fungo fresco) e asma occupazionale in una venditrice di frutta e verdura, risolto dopo l'allontanamento dall'esposizione.",
+        "fonti": [
+          "branicka2021",
+          "baldassarre2016"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica di 8 studi clinici su P. ostreatus: effetti favorevoli su glicemia e lipidi e possibile calo della pressione, peso invariato. Rischio di bias alto o non chiaro nella maggior parte degli studi; evidenza giudicata bassa.",
+        "fonti": [
+          "dicks2020"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegne sul pleuran nelle infezioni respiratorie (atleti, bambini): dati promettenti ma prodotti e dosi specifici; per gli adulti le evidenze con beta-glucani riguardano soprattutto quelli di lievito.",
+        "fonti": [
+          "majtan2012",
+          "jesenak2017"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegna sui funghi e l'immunità: molti dati su cellule e topi, pochi studi clinici; evidenza non sufficiente per trattare malattie umane con estratti fungini.",
+        "fonti": [
+          "motta2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "respiratorio",
+        "livello": "clinica-preliminare",
+        "sintesi": "Più studi randomizzati su bambini e atleti con pleuran, ma con formulazioni combinate, prodotto specifico e gruppi di ricerca ripetuti; due studi sono osservazionali con confronto storico o non randomizzato.",
+        "fonti": [
+          "jesenak2025a",
+          "jesenak2025b",
+          "bergendiova2011",
+          "rennerova2022",
+          "minov2017"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Aumento delle cellule NK in un piccolo studio su atleti e sintomi erpetici più brevi in uno su 90 pazienti; l'effetto sul sistema immunitario resta da confermare.",
+        "fonti": [
+          "bergendiova2011",
+          "urbancikova2020",
+          "motta2021"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Risultati misti: esito primario negativo in uno studio crossover, glicemia a digiuno migliore in un altro, revisione sistematica con evidenza bassa.",
+        "fonti": [
+          "dicks2020",
+          "dicks2022",
+          "uffelman2024"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Due studi in anziani sani con risultati cognitivi misti e miglior memoria episodica solo nello studio più lungo; i prodotti usano funghi in porzioni alimentari.",
+        "fonti": [
+          "cha2026a",
+          "cha2026b"
+        ]
+      }
+    ],
+    "limiti": [
+      "Gli studi sul pleuran usano un prodotto commerciale specifico e spesso formulazioni con vitamina D, zinco o vitamina C: non si può attribuire l'effetto al solo fungo.",
+      "Molti trial vengono dallo stesso gruppo di ricerca, con possibili legami con il produttore (da verificare).",
+      "Sul metabolismo e sulla cognizione i risultati sono in gran parte misti o inconcludenti.",
+      "Tutte le sintesi si basano su abstract e metadati di PubMed, non sui testi completi.",
+      "Il contenuto di composti bioattivi varia molto tra ceppi e preparazioni."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare di consumo comune. Nei trial sul pleuran gli eventi avversi sono lievi o assenti. Il rischio più documentato è l'ipersensibilità alle spore in chi lo coltiva o lo maneggia: alveolite, asma professionale e un caso di anafilassi da inalazione. Il contenuto di lovastatina è variabile e non standardizzato.",
+    "controindicazioni": [
+      {
+        "testo": "Allergia nota ai funghi o asma allergico: cautela, perché sono descritti casi di ipersensibilità da inalazione di spore (nel contesto professionale).",
+        "fonti": [
+          "branicka2021",
+          "baldassarre2016"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento e uso di integratori ad alte dosi: dati assenti nelle fonti consultate; per precauzione se ne sconsiglia l'uso terapeutico.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Statine e altri farmaci per il colesterolo: il fungo può contenere lovastatina in quantità molto variabile (fino a 1,5 mg/g nel peso secco di un isolato, non rilevata in un altro campione); in teoria un effetto additivo, ma nessuna interazione clinica è stata documentata nelle fonti consultate. Chiedere al medico, soprattutto per integratori concentrati.",
+        "fonti": [
+          "kuru2026",
+          "lam2015"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata nelle fonti consultate per altri farmaci. L'assenza di dati non equivale a sicurezza.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nei trial sul pleuran in bambini, atleti e pazienti con BPCO gli eventi avversi sono stati lievi o assenti.",
+        "fonti": [
+          "jesenak2025a",
+          "jesenak2025b",
+          "minov2017"
+        ]
+      },
+      {
+        "testo": "Ipersensibilità da inalazione di spore in chi coltiva o maneggia il fungo: asma professionale e un caso di anafilassi; il rischio descritto riguarda l'esposizione professionale, non il consumo alimentare.",
+        "fonti": [
+          "branicka2021",
+          "baldassarre2016"
+        ]
+      }
+    ],
+    "note": "Gli studi di sicurezza sono tratti da abstract. Un caso di polmonite da ipersensibilità da spore riguarda P. eryngii e non è attribuito a questa specie."
+  },
+  "termini": [
+    "beta-glucani",
+    "lovastatina",
+    "ergotioneina"
+  ],
+  "slug": "pleurotus-ostreatus"
+}
