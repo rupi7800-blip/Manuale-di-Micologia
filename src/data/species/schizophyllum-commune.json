@@ -26,7 +26,7 @@
   "fontiNota": [
     "kumar2025"
   ],
-  "sintesi": "Fungo piccolo, coriaceo, a forma di ventaglio, diffusissimo sul legno morto. La sua importanza medica è moderna e riguarda un prodotto purificato, il sizofiran (schizofillano), un beta-glucano iniettabile usato in Giappone con la radioterapia nel carcinoma della cervice e studiato in altri tumori. Gli studi clinici sono giapponesi, degli anni Ottanta e Novanta, letti solo come abstract: il beneficio sulla sopravvivenza è documentato nel carcinoma della cervice (stadio II), ma è in gran parte negativo nel tumore dello stomaco. Il fungo vivo può causare infezioni in persone immunodepresse e allergia.",
+  "sintesi": "Fungo piccolo, coriaceo, a forma di ventaglio, diffusissimo sul legno morto. La sua importanza medica è moderna e riguarda un prodotto purificato, il sizofiran (schizofillano), un beta-glucano iniettabile usato in Giappone con la radioterapia nel carcinoma della cervice e studiato in altri tumori. Gli studi clinici sono giapponesi, degli anni Ottanta e Novanta, letti solo come abstract: nel carcinoma della cervice due studi riportano una sopravvivenza più lunga con sizofiran e radioterapia (nello stadio II a 5 anni resta solo una tendenza), mentre nel tumore dello stomaco i risultati sono in gran parte negativi. Il fungo vivo può causare infezioni in persone immunodepresse e allergia.",
   "ecologia": {
     "habitat": "Non descritto nelle fonti incluse; altre fonti lo descrivono su legno marcescente.",
     "substrato": "Legno (dato non verificato nelle fonti incluse).",
@@ -59,7 +59,7 @@
     "Oncologia: nessuno studio clinico recente (dopo il 2000) né con sizofiran da solo; gli studi giapponesi sono combinazioni con radioterapia o chemioterapia, letti solo come abstract, con qualità metodologica non verificabile.",
     "Famiglia, habitat e distribuzione non confermati; commestibilità in Europa non verificata.",
     "Nome commerciale del prodotto (Sonifilan) non verificato in fonti incluse.",
-    "Altri studi clinici trovati ma non inclusi (ad esempio su doxifluridina con radioterapia, altri RCT oltre ai due gastrici inclusi (fujimoto1984, fujimoto1991)): da integrare."
+    "Altri studi clinici trovati ma non inclusi (per esempio altri RCT oltre ai due gastrici inclusi, fujimoto1984 e fujimoto1991): da integrare."
   ],
   "ricerca": {
     "composti": [
@@ -189,13 +189,13 @@
     "limiti": [
       "Gli studi clinici sono giapponesi, degli anni 1980-1990, letti solo come abstract: cecità, randomizzazione e ritiri non verificabili.",
       "Quasi tutti combinano il sizofiran con radioterapia o chemioterapia: l'effetto del solo sizofiran non è isolabile.",
-      "I benefici di sopravvivenza sono limitati a sottogruppi (stadio II cervicale, resezione curativa gastrica); nel complesso gli studi gastrici sono negativi.",
+      "I benefici di sopravvivenza sono incerti e in parte limitati a sottogruppi (stadio II cervicale a 48 mesi, resezione curativa gastrica); nel complesso gli studi gastrici sono negativi.",
       "Il sizofiran è un farmaco purificato: le conclusioni non si applicano al fungo né a integratori.",
       "I nomi sizofiran, schizofillano, SPG e Sonifilan non sono chiariti come lo stesso prodotto in tutte le fonti."
     ]
   },
   "sicurezza": {
-    "sintesi": "Il fungo vivo può causare infezioni (sinusite fungina, micosi polmonare allergica, polmoniti in pazienti immunodepressi, anche dopo CAR-T) e allergia. Il sizofiran, usato per iniezione, ha dato effetti avversi in circa il 5% dei casi in uno studio cervicale; nessuna ipersensibilità documentata nelle fonti lette. Dopo sizofiran il beta-D-glucano nel sangue può risultare molto alto e falsare un esame.",
+    "sintesi": "Il fungo vivo può causare infezioni (sinusite fungina, micosi polmonare allergica, polmoniti in pazienti immunodepressi, anche dopo CAR-T) e allergia. Il sizofiran, usato per iniezione, ha dato effetti avversi probabilmente correlati in 11 casi in uno studio cervicale (3,8-5,2% secondo il denominatore); nessuna ipersensibilità documentata nelle fonti lette. Dopo sizofiran il beta-D-glucano nel sangue può risultare molto alto e falsare un esame.",
     "controindicazioni": [
       {
         "testo": "Persone immunodepresse (dopo CAR-T o trapianto, ematologici): descritte infezioni polmonari e sinusali da S. commune; evitare l'esposizione e parlarne con il medico.",
@@ -230,7 +230,7 @@
       },
       {
         "tipo": "teorica",
-        "testo": "Il sizofiran è stato dato in studi insieme a radioterapia, 5-fluorouracile, tegafur, mitomicina C e doxifluridina; interazioni farmacocinetiche non valutate nelle fonti lette.",
+        "testo": "Il sizofiran è stato dato in studi insieme a radioterapia, a 5-fluorouracile (nel carcinoma della cervice) e a chemioterapia adiuvante (nel tumore gastrico); interazioni farmacocinetiche non valutate nelle fonti lette.",
         "fonti": [
           "okamura1986",
           "miyazaki1995",
@@ -241,7 +241,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Negli studi sul carcinoma della cervice effetti avversi probabilmente correlati al sizofiran in 11 casi (5,2%).",
+        "testo": "In uno studio sul carcinoma della cervice (noda1992) effetti avversi probabilmente correlati al sizofiran in 11 casi (5,2% secondo gli autori; 3,8% su 292 analizzati).",
         "fonti": [
           "noda1992"
         ],
