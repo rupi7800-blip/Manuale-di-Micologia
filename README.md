@@ -56,4 +56,8 @@ Richiede Node 22 o superiore.
 
 ## Stato dei contenuti
 
-Catalogo iniziale: *Ganoderma lucidum* e *Hericium erinaceus*. Le citazioni moderne con PMID sono state controllate su PubMed; i testi classici e i compendi sono marcati «da verificare» finché non si confrontano con un'edizione di riferimento. Le lacune note sono elencate in ciascuna scheda.
+Catalogo attuale: 14 specie (*Ganoderma lucidum*, *Hericium erinaceus*, *Ophiocordyceps sinensis*, *Cordyceps militaris*, *Trametes versicolor*, *Inonotus obliquus*, *Sanghuangporus sanghuang*, *Antrodia cinnamomea*, *Grifola frondosa*, *Lentinula edodes*, *Agaricus subrufescens*, *Wolfiporia cocos*, *Polyporus umbellatus*, *Tremella fuciformis*).
+
+Le citazioni moderne con PMID sono state controllate su PubMed (le schede aggiunte per ultime con verifica a campione); i testi classici e i compendi sono marcati «da verificare» finché non si confrontano con un'edizione di riferimento. Le lacune note sono elencate in ciascuna scheda.
+
+**Da aggiungere** (in ordine di priorità, sempre con fonti verificate): *Pleurotus ostreatus*, *Sparassis crispa*, *Flammulina velutipes*, *Auricularia*, *Lignosus rhinocerotis*, *Morchella*, *Schizophyllum commune*, *Fomitopsis officinalis*, *Fomes fomentarius*, *Piptoporus betulinus*, *Armillaria mellea*, *Laetiporus*. *Psilocybe* e *Amanita muscaria* andrebbero trattati solo come note di sicurezza e di normativa, non come funghi da assumere.
