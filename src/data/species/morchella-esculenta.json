@@ -92,6 +92,7 @@
     "composti": [
       {
         "slug": "polisaccaridi",
+        "onco": true,
         "nome": "Polisaccaridi",
         "classe": "Polisaccaridi",
         "note": "Con massa molecolare tra 4,7 e 1391,5 kDa, fatti di xilosio, glucosio, mannosio, ramnosio e galattosio; un polisaccaride acetilato ha mostrato maggiore attività antiossidante in vitro.",
@@ -251,7 +252,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Sindrome neurologica (vertigini, instabilità o atassia, tremore, disturbi visivi, parestesie) con esordio mediano intorno a 12 ore; sintomi gastrointestinali precoci (mediana 2,3 ore) in circa la metà dei casi della rassegna di Simon 2025. Nessun decesso da Morchella era riportato fino al 2024; tre articoli del 2024 descrivono casi critici e mortali (mortalità 7,7% nei 52 casi della rassegna, contro 28,9% nei 201 casi di Gyromitra).",
+        "testo": "Sindrome neurologica (vertigini, instabilità o atassia, tremore, disturbi visivi, parestesie) con esordio mediano intorno a 12 ore; sintomi gastrointestinali precoci (mediana 2,3 ore) in circa la metà dei casi della rassegna di Simon 2025. Fino al 2023 i decessi da Morchella erano rari o non documentati; tre articoli del 2024 descrivono casi critici e mortali (mortalità 7,7% nei 52 casi della rassegna, contro 28,9% nei 201 casi di Gyromitra).",
         "fonti": [
           "simon2025"
         ]

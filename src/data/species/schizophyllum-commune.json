@@ -40,7 +40,7 @@
     },
     {
       "parte": "Corpo fruttifero",
-      "nota": "Alimento in alcune regioni, secondo una rassegna; la sicurezza alimentare non è verificata."
+      "nota": "Alimento in alcune regioni, secondo una rassegna; la sicurezza alimentare non è verificata: non si consiglia di raccoglierlo e mangiarlo."
     }
   ],
   "forme": [
@@ -59,7 +59,7 @@
     "Oncologia: nessuno studio clinico recente (dopo il 2000) né con sizofiran da solo; gli studi giapponesi sono combinazioni con radioterapia o chemioterapia, letti solo come abstract, con qualità metodologica non verificabile.",
     "Famiglia, habitat e distribuzione non confermati; commestibilità in Europa non verificata.",
     "Nome commerciale del prodotto (Sonifilan) non verificato in fonti incluse.",
-    "Altri studi clinici trovati ma non inclusi (ad esempio su doxifluridina con radioterapia, RCT gastrici del 1983 e 1989): da integrare."
+    "Altri studi clinici trovati ma non inclusi (ad esempio su doxifluridina con radioterapia, altri RCT oltre ai due gastrici inclusi (fujimoto1984, fujimoto1991)): da integrare."
   ],
   "ricerca": {
     "composti": [
@@ -104,7 +104,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato multicentrico (52 istituti; 292 pazienti analizzati su 315, stadi II-III): risposta completa 91,0% contro 79,1% nello stadio II e 77,9% contro 61,2% nello stadio III con sizofiran più radioterapia contro sola radioterapia. Effetti avversi probabilmente da sizofiran in 11 casi (5,2%). L'abstract non riporta la sopravvivenza.",
+        "sintesi": "Studio randomizzato multicentrico (52 istituti; 292 pazienti analizzati su 315, stadi II-III): risposta completa 91,0% contro 79,1% nello stadio II e 77,9% contro 61,2% nello stadio III con sizofiran più radioterapia contro sola radioterapia. Effetti avversi probabilmente da sizofiran in 11 casi (5,2%, percentuale riportata dagli autori: con 292 analizzati sarebbe il 3,8%, quindi il denominatore non è chiaro). Il riassunto non riporta la sopravvivenza.",
         "fonti": [
           "noda1992"
         ],
@@ -112,7 +112,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio prospettico randomizzato su 312 pazienti con carcinoma cervicale localmente avanzato (FIGO IB-IV): sopravvivenza a 5 anni più alta con radioterapia più sizofiran rispetto alla sola radioterapia (p=0,045).",
+        "sintesi": "Studio prospettico randomizzato su 312 pazienti con carcinoma cervicale (stadi FIGO IB-IV): sopravvivenza a 5 anni più alta con radioterapia più sizofiran rispetto alla sola radioterapia (p=0,045).",
         "fonti": [
           "miyazaki1995"
         ],
@@ -129,7 +129,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio controllato su 15 pazienti con carcinoma testa-collo: sopravvivenza a 5 anni 86,7% con sizofiran contro 73,4% nel controllo; recupero dell'immunità cellulare dopo radioterapia e chemioterapia. Campione molto piccolo.",
+        "sintesi": "Studio controllato su 15 pazienti con carcinoma testa-collo: sopravvivenza a 5 anni 86,7% con sizofiran contro 73,4% nel controllo (cifre del riassunto, che parla di 15 pazienti senza chiarire quanti per gruppo); recupero dell'immunità cellulare dopo radioterapia e chemioterapia. Campione molto piccolo.",
         "fonti": [
           "kimura1994"
         ],
@@ -222,6 +222,7 @@
     "interazioni": [
       {
         "tipo": "documentata",
+        "onco": true,
         "testo": "Interferenza con gli esami: dopo sizofiran il (1→3)-beta-D-glucano nel sangue può risultare molto elevato (descritto in una donna 18 anni dopo la somministrazione); avvisare il laboratorio e il medico.",
         "fonti": [
           "tokuyasu2010"
