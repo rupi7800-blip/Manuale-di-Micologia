@@ -1,15 +1,15 @@
 {
   "nomeScientifico": "Pycnoporus sanguineus",
-  "autoreTassonomico": "(L.) Murrill",
+  "autoreTassonomico": "(L.) Murrill (da verificare: un titolo riporta «(Fr.) Murr.»)",
   "famiglia": "Polyporaceae",
   "sinonimi": [
     {
       "nome": "Pycnoporus cinnabarinus",
-      "nota": "Usato da alcuni studi; potrebbe essere il nome accettato per un fungo molto vicino o coincidente: da verificare su Index Fungorum o MycoBank, non confermato dalle fonti lette."
+      "nota": "Rapporto con P. sanguineus incerto, da verificare su Index Fungorum o MycoBank."
     },
     {
       "nome": "Trametes sanguinea",
-      "nota": "Nome indicato nella richiesta; non compare nei riassunti letti."
+      "nota": "Sinonimo da verificare su Index Fungorum o MycoBank; non compare nei riassunti letti."
     }
   ],
   "nomiComuni": {
@@ -66,7 +66,7 @@
         ]
       },
       {
-        "slug": "metaboliti-microbici",
+        "slug": "metaboliti-fungini",
         "nome": "Lambertellina",
         "classe": "Composto spiro",
         "note": "Riduce l'ossido nitrico e l'espressione di iNOS e COX-2 in macrofagi RAW264.7 (IC50 3,19 µM) tramite MAPK e NF-κB; in vitro.",
@@ -191,8 +191,8 @@
   },
   "termini": [
     "pigmenti-fungini",
-    "metaboliti-microbici",
-    "polisaccaridi"
+    "polisaccaridi",
+    "metaboliti-fungini"
   ],
   "slug": "pycnoporus-sanguineus"
 }

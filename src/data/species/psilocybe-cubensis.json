@@ -91,8 +91,7 @@
           "griffiths2016",
           "ross2016",
           "ross2025"
-        ],
-        "onco": true
+        ]
       },
       {
         "tipo": "umano",
@@ -160,7 +159,7 @@
     "sintesi": "Il manuale non raccomanda l'uso e non indica dosi. Rischi documentati: episodi psicotici e disturbo percettivo persistente, effetti cardiovascolari, confusione con funghi mortali e scambio con altre specie psicoattive o tossiche. Gli studi clinici escludono le persone con storia di psicosi. In caso di malessere dopo l'ingestione chiamare il 112 o rivolgersi a un centro antiveleni.",
     "controindicazioni": [
       {
-        "testo": "Storia di psicosi o disturbi psichiatrici gravi: criterio di esclusione negli studi clinici; rischio di episodi psicotici.",
+        "testo": "Storia di psicosi o disturbi psichiatrici gravi: rischio di stati simil-psicotici (sperimentali in volontari sani) e, in base alle revisioni sugli eventi avversi, possibile peggioramento dei sintomi; negli studi clinici questi pazienti sono di norma esclusi (da verificare sui testi).",
         "fonti": [
           "vollenweider1998",
           "simonsson2023",
@@ -220,7 +219,7 @@
         ]
       }
     ],
-    "note": "Scambio con specie pericolose: Galerina marginata (amatossine, potenzialmente mortale), Cortinarius orellanus e specie vicine (orellanina, insufficienza renale), Panaeolus subbalteatus (avvelenamenti con triptamine) e Inocybe: i dati sono sui singoli avvelenamenti, non sul confronto morfologico con Psilocybe. Un prodotto a base di cioccolato con funghi ha causato esposizioni soprattutto in giovani. Il contenuto di psilocibina nei prodotti non è stato verificato. Normativa: non descritta dalle fonti; da verificare."
+    "note": "Scambio con specie pericolose: Galerina marginata (amatossine, potenzialmente mortale), Cortinarius orellanus e specie vicine (orellanina, insufficienza renale), Panaeolus subbalteatus (avvelenamenti con triptamine) e Inocybe: elenco dai riassunti letti (Akata 2020, Diaz 2021, Horn 1997, Short 1980, Yao 2024, Tuğcan 2025): descrivono i singoli avvelenamenti, non il confronto morfologico con Psilocybe. Un prodotto a base di cioccolato con funghi ha causato esposizioni soprattutto in giovani. Il contenuto di psilocibina nei prodotti non è stato verificato. Normativa: non descritta dalle fonti; da verificare."
   },
   "termini": [
     "psilocibina"

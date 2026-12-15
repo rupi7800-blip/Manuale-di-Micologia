@@ -25,7 +25,7 @@
     "lindner2011",
     "paez2023"
   ],
-  "sintesi": "Fungo a mensole di colore giallo-arancio che causa la carie bruna di latifoglie. È considerato commestibile e funzionale, ma l'unico dato di sicurezza sull'uomo trovato è un caso pediatrico del 1988 (allucinazioni visive e atassia in una bambina) di cui non è disponibile il riassunto. Gli studi sull'attività biologica sono tutti di laboratorio o sull'animale: polisaccaridi solfati e triterpeni (acido eburicoico) con effetti antiproliferativi su cellule tumorali e antinfiammatori; nessun dato clinico. Non va confuso con specie vicine né con le altre specie del genere.",
+  "sintesi": "Fungo a mensole di colore giallo-arancio che causa la carie bruna di latifoglie. È considerato commestibile e funzionale, ma l'unico dato di sicurezza sull'uomo trovato è un caso pediatrico del 1988 (allucinazioni visive e atassia in un bambino, attribuite dagli autori al fungo) di cui non è disponibile il riassunto. Gli studi sull'attività biologica sono tutti di laboratorio o sull'animale: polisaccaridi solfati e triterpeni (acido eburicoico) con effetti antiproliferativi su cellule tumorali e antinfiammatori; nessun dato clinico. Non va confuso con specie vicine né con le altre specie del genere.",
   "ecologia": {
     "habitat": "Parassita o saprofita che causa carie bruna del legno, in foresta.",
     "substrato": "Latifoglie. I dati su conifere riguardano altre specie del genere (L. conifericola e L. montanus).",
@@ -54,11 +54,10 @@
       "sintesi": "Una revisione sui poliporacei europei cita L. sulphureus tra cinque specie dell'etnofarmacologia europea (usi popolari per dismenorrea, emorroidi, vescica, febbre, tosse, cancro e reumatismi, riferiti ai cinque funghi insieme). Le introduzioni di alcuni studi lo descrivono come fungo commestibile e medicinale in Asia, America ed Europa, senza dettagli: certezza bassa.",
       "usi": [
         {
-          "uso": "Medicina popolare europea (cancro, tosse, reumatismi, disturbi gastrici; dichiarazioni generiche di revisioni).",
+          "uso": "Medicina popolare europea (cancro, tosse, reumatismi; dichiarazioni generiche di revisioni riferite a cinque poliporacei insieme).",
           "aree": [
             "oncologico",
-            "respiratorio",
-            "digestivo"
+            "respiratorio"
           ],
           "fonti": [
             "grienke2014"
@@ -132,7 +131,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Bambina con allucinazioni visive e atassia dopo aver mangiato L. sulphureus (CMAJ 1988). Riassunto non disponibile: dose, preparazione e decorso non verificati.",
+        "sintesi": "Bambino (età e sesso non verificati) con allucinazioni visive e atassia dopo aver mangiato L. sulphureus (CMAJ 1988). Riassunto non disponibile: dose, preparazione e decorso non verificati.",
         "fonti": [
           "appleton1988"
         ]
@@ -224,14 +223,14 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Il solo dato di tossicità sull'uomo è un caso pediatrico del 1988 con disturbi neurologici (allucinazioni visive e atassia), di cui non si conosce la causa. Non si può quindi escludere un rischio di effetti neurologici o di altro tipo nel consumo come alimento: consumare solo esemplari ben identificati, giovani e in piccole quantità, e sospendere in caso di disturbi, non è un consiglio basato su studi ma una cautela. Non usare come rimedio.",
+    "sintesi": "Il solo dato di tossicità sull'uomo è un caso pediatrico del 1988 con disturbi neurologici (allucinazioni visive e atassia), attribuito dagli autori al fungo; senza riassunto, dose, preparazione e decorso non sono verificabili. Non si può escludere un rischio neurologico o di altro tipo nel consumo come alimento. Non esistono dati sufficienti per indicare un consumo sicuro: chi raccoglie il fungo deve farlo identificare da un esperto e, in caso di disturbi, contattare il 112 o un centro antiveleni. Non usare come rimedio.",
     "controindicazioni": [
       {
         "testo": "Persone con disturbi neurologici o già in terapia con farmaci che agiscono sul sistema nervoso: nessun dato; evitare senza parere medico.",
         "fonti": []
       },
       {
-        "testo": "Gravidanza, allattamento, bambini: nessun dato; il solo caso tossico riguarda una bambina.",
+        "testo": "Gravidanza, allattamento, bambini: nessun dato; il solo caso tossico riguarda un bambino (età e sesso non verificati).",
         "fonti": [
           "appleton1988"
         ]
@@ -252,7 +251,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Allucinazioni visive e atassia in una bambina dopo consumo (caso del 1988, senza riassunto).",
+        "testo": "Allucinazioni visive e atassia in un bambino (età e sesso non verificati) dopo consumo (caso del 1988, senza riassunto).",
         "fonti": [
           "appleton1988"
         ]
@@ -264,14 +263,14 @@
         ]
       },
       {
-        "testo": "Estratti non tossici nel pesce zebra alle dosi attive.",
+        "testo": "Estratti non tossici nel pesce zebra alle dosi attive: non indica sicurezza per l'uomo.",
         "fonti": [
           "petrovic2020",
           "pavic2021"
         ]
       }
     ],
-    "note": "Una ricerca specifica su reazioni gastrointestinali e allergiche non ha dato risultati utilizzabili: l'assenza di casi non è dimostrata. Evitare il consumo di esemplari su substrati insoliti (conifere, tasso, eucalipto, robinia): i dati PubMed non documentano differenze di composizione o tossicità."
+    "note": "In letteratura divulgativa si raccomanda cautela con esemplari cresciuti su conifere, tasso, eucalipto o robinia; le fonti PubMed consultate non documentano differenze di composizione o tossicità (da verificare). Una ricerca specifica su reazioni gastrointestinali e allergiche non ha dato risultati utilizzabili: l'assenza di casi non è dimostrata."
   },
   "termini": [
     "polisaccaridi",

@@ -128,13 +128,6 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Nessuno studio sperimentale (randomizzato, coorte) sull'uomo trovato. I soli dati sull'uomo sono casi di intossicazione.",
-        "fonti": [
-          "feldman2026"
-        ]
-      },
-      {
-        "tipo": "umano",
         "sintesi": "Serie di 18 casi di avvelenamento da Armillaria raccolti da un centro antiveleni del Wisconsin (2000-2025): 15 (83%) con disturbi gastrointestinali; esordio mediano 3,5 ore (0,25-7,5), risoluzione mediana 8,75 ore (2-41); 5 visite al pronto soccorso, un breve ricovero; nessun decesso; i disturbi comparvero nonostante la cottura; solo metà dei casi era confermata da un micologo; alcuni casi indicati come Armillaria erano in realtà Gymnopilus con psilocibina.",
         "fonti": [
           "feldman2026"
@@ -306,7 +299,7 @@
         ]
       }
     ],
-    "note": "La frequenza di scambio con Galerina non è documentata da studi. Il quadro gastrointestinale dell'Armillaria può comparire dopo più di 6 ore e può essere difficile da distinguere da quello delle amatossine: in caso di dubbio rivolgersi subito a un centro antiveleni o al pronto soccorso."
+    "note": "La frequenza di scambio con Galerina non è documentata da studi. Il quadro gastrointestinale dell'Armillaria può comparire dopo più di 6 ore (cautela clinica, senza fonte specifica: può essere difficile da distinguere da quello delle amatossine): in caso di dubbio rivolgersi subito a un centro antiveleni o al pronto soccorso."
   },
   "termini": [
     "polisaccaridi",

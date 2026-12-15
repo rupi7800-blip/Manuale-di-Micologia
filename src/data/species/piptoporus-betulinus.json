@@ -95,7 +95,7 @@
     "Studi sull'uomo: nessuno (RCT, osservazionali o casi clinici) trovato.",
     "Attività antivirale moderna: solo induzione di interferone in studi del 1974-1982; nessuno studio su un virus specifico.",
     "Attività antiparassitaria: citata da una revisione, studio primario non letto.",
-    "Tre riassunti mancano (11099232 piptamina; 4838508; 15712671): dati quantitativi non estratti.",
+    "Tre studi (uno sulla piptamina, due datati) senza riassunto in PubMed, non registrati tra le fonti: dati non estratti.",
     "Sicurezza e interazioni: ricerca specifica non eseguita; l'assenza di casi non è dimostrata."
   ],
   "ricerca": {
@@ -292,7 +292,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Non risultano casi di intossicazione né reazioni allergiche nei riassunti letti, ma una ricerca mirata sui casi clinici non è stata eseguita e non esistono dati sull'uomo: l'assenza di casi non dimostra sicurezza. Come tutti i funghi raccolti in natura può accumulare metalli e radiocesio.",
+    "sintesi": "Non risultano casi di intossicazione né reazioni allergiche nei riassunti letti, ma una ricerca mirata sui casi clinici non è stata eseguita e non esistono dati sull'uomo: l'assenza di casi non dimostra sicurezza. Sono documentati accumuli di arsenico e radiocesio in campioni specifici.",
     "controindicazioni": [
       {
         "testo": "Nessuna controindicazione documentata, ma nessun dato su gravidanza, allattamento, bambini, malattie di fegato o rene, né su allergie: evitare senza indicazione medica.",

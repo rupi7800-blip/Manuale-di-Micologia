@@ -67,7 +67,7 @@
         "slug": "muscarina",
         "nome": "Muscarina",
         "classe": "Alcaloide colinergico",
-        "note": "0,004-0,043% nei campioni analizzati contro lo 0,0003% del valore storico di riferimento; sintomi colinergici da lievi a moderati con 1-20 g di fungo secco in un'indagine su 53 persone.",
+        "note": "0,004-0,043% nei campioni analizzati contro lo 0,0003% del valore storico di riferimento; sintomi colinergici da lievi a moderati con 1-20 g di fungo secco in un'indagine su 53 persone. Non è una soglia di sicurezza.",
         "fonti": [
           "feeney2025"
         ]
@@ -149,7 +149,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Analisi qualitativa di 998 post e 9.542 commenti online: più esperienze positive che avverse; sono racconti non verificati, senza studi clinici, e non indicano sicurezza.",
+        "sintesi": "Racconti online non verificati, che non indicano sicurezza: analisi qualitativa di 998 post e 9.542 commenti, con più esperienze positive che avverse; gli autori riconoscono l'assenza di studi clinici.",
         "fonti": [
           "hartwig2025"
         ]
@@ -201,7 +201,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo tossico: il manuale non ne raccomanda l'uso, né come alimento né come rimedio né come psicoattivo. Dopo l'ingestione i sintomi compaiono in genere entro 30 minuti-3 ore: confusione, agitazione o depressione del sistema nervoso, vomito, convulsioni nei bambini, insufficienza respiratoria nei casi gravi; è documentato un decesso. In caso di ingestione chiamare subito un centro antiveleni (in Italia il numero di emergenza è il 112) o andare al pronto soccorso portando un campione del fungo.",
+    "sintesi": "Fungo tossico: il manuale non ne raccomanda l'uso, né come alimento né come rimedio né come psicoattivo. Nelle serie descritte i sintomi compaiono entro 30 minuti-3 ore: confusione, agitazione o depressione del sistema nervoso, vomito, convulsioni nei bambini, insufficienza respiratoria nei casi gravi; è documentato un decesso. In caso di ingestione chiamare il 112 o un centro antiveleni, o andare al pronto soccorso portando un campione del fungo.",
     "controindicazioni": [
       {
         "testo": "Non consumare: nessuna dose è dimostrata sicura. Le quantità riportate nei casi (1-20 g secchi con sintomi lievi-moderati; 4-5 cappelli secchi nel caso letale) non sono soglie di sicurezza.",
@@ -226,7 +226,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione documentata: ricerca specifica non eseguita. Plausibili interazioni con farmaci sedativi, anticolinergici, benzodiazepine e serotoninergici (non verificate). Una revisione segnala interazioni con il citocromo P450 per i funghi psicoattivi in generale.",
+        "testo": "Non documentate: ricerca specifica non eseguita. Plausibile un effetto additivo con alcol e farmaci che deprimono il sistema nervoso (ipotesi, non verificata). Una revisione segnala interazioni con il citocromo P450 per i funghi psicoattivi in generale.",
         "fonti": [
           "gawlowska2026"
         ],
@@ -262,7 +262,7 @@
         ]
       }
     ],
-    "note": "Scambio con commestibili: un uomo ha mangiato Amanita muscaria credendola Amanita caesarea; Amanita pantherina può essere scambiata con specie commestibili. Prodotti commerciali (gommose, cioccolatini): in due prodotti che dichiaravano Amanita muscaria non sono stati rilevati acido ibotenico né muscimolo, ma psilocina e triptamine; un prodotto «medicinale» ritirato per contaminazione da muscimolo ha causato intossicazione in una diciassettenne. Normativa: secondo i riassunti, negli Stati Uniti la FDA considera il fungo e i suoi componenti additivi non approvati; nell'Unione Europea è largamente non regolato e segnalato come rischio emergente da EFSA. La normativa italiana non è descritta nelle fonti: da verificare con le autorità sanitarie. Il trattamento in ospedale è sintomatico (sostegno respiratorio, benzodiazepine per agitazione o mioclonie, atropina nei casi colinergici)."
+    "note": "Scambio con commestibili: un uomo ha mangiato Amanita muscaria credendola Amanita caesarea; Amanita pantherina può essere scambiata con specie commestibili. Prodotti commerciali (gommose, cioccolatini): (Correia 2025) in due prodotti che dichiaravano Amanita muscaria non sono stati rilevati acido ibotenico né muscimolo, ma psilocina e triptamine; un prodotto «medicinale» ritirato per contaminazione da muscimolo ha causato intossicazione in una diciassettenne. Normativa (riportata dai riassunti di LoParco 2026 e Savickaitė 2025, non verificata sulle norme):  negli Stati Uniti la FDA considera il fungo e i suoi componenti additivi non approvati; nell'Unione Europea è largamente non regolato e segnalato come rischio emergente da EFSA. La normativa italiana non è descritta nelle fonti: da verificare con le autorità sanitarie. Il trattamento descritto nei casi (Ebbens 2024, Stoeva-Grigorova 2025) è sintomatico (sostegno respiratorio, benzodiazepine per agitazione o mioclonie, atropina nei casi colinergici)."
   },
   "termini": [
     "isossazoli",

@@ -279,5 +279,11 @@
     "termine": "Psilocibina e psilocina",
     "categoria": "composto",
     "definizione": "Triptamine psicoattive di alcuni funghi (Psilocybe e altri). Nell'organismo la psilocibina diventa psilocina, che agisce sui recettori della serotonina. Gli studi clinici usano psilocibina purificata in ambiente controllato: non equivalgono al consumo dei funghi."
+  },
+  {
+    "slug": "metaboliti-fungini",
+    "termine": "Metaboliti fungini secondari",
+    "categoria": "composto",
+    "definizione": "Molecole prodotte dai funghi che non servono alla crescita di base (pigmenti, antibiotici, terpeni). Molte sono studiate in laboratorio per attività antinfiammatorie o antimicrobiche."
   }
 ]
