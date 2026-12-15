@@ -137,7 +137,8 @@
         "sintesi": "Studio randomizzato giapponese del 1986 su 166 pazienti (115 gastrici, 51 colorettali): sopravvivenza maggiore con il lentinano (p<0,05), differenza di risposta non significativa. Letto solo come abstract.",
         "fonti": [
           "wakui1986"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "revisione",

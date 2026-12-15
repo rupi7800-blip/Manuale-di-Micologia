@@ -180,8 +180,8 @@
       },
       {
         "area": "oncologico",
-        "livello": "preclinica",
-        "sintesi": "Effetti antitumorali in cellule e topi, anche per l'antroquinonolo. L'unico studio umano usa un prodotto di cinque ingredienti e non mostra benefici significativi: non è attribuibile alla sola Antrodia, perciò il livello resta preclinico.",
+        "livello": "clinica-preliminare",
+        "sintesi": "Effetti antitumorali in cellule e topi, anche per l'antroquinonolo. L'unico studio oncologico sull'uomo usa un prodotto di cinque ingredienti e non mostra benefici significativi: non è attribuibile alla sola Antrodia, e il risultato non sostiene alcuna efficacia.",
         "fonti": [
           "chang2015",
           "chen2014",

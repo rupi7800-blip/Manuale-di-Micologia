@@ -202,8 +202,7 @@
         "testo": "Segnalazione di un caso: aumento dell'INR in un paziente che assumeva estratto di maitake insieme a warfarin. Evitare l'associazione senza controllo medico degli esami della coagulazione; cautela anche con antidiabetici.",
         "fonti": [
           "hanselin2010"
-        ],
-        "onco": true
+        ]
       },
       {
         "tipo": "teorica",

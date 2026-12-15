@@ -171,8 +171,7 @@
         "slug": "triterpenoidi",
         "nome": "Triterpenoidi (acidi ganoderici)",
         "classe": "Triterpenoidi",
-        "note": "Frazione lipofila e amara, da estratti alcolici. Le attività descritte (antinfiammatoria, citotossica, epatoprotettiva) vengono soprattutto da saggi in vitro.",
-        "onco": true
+        "note": "Frazione lipofila e amara, da estratti alcolici. Le attività descritte (antinfiammatoria, citotossica, epatoprotettiva) vengono soprattutto da saggi in vitro."
       }
     ],
     "meccanismi": [
@@ -180,8 +179,7 @@
         "testo": "I polisaccaridi agiscono su linfociti B e T, cellule dendritiche, macrofagi e cellule NK; a questi effetti immunitari si aggiungono, nei modelli, azioni antiangiogeniche e citotossiche dirette.",
         "fonti": [
           "xu2011"
-        ],
-        "onco": true
+        ]
       },
       {
         "testo": "Il fungo contiene circa 400 composti bioattivi, tra cui triterpenoidi, polisaccaridi, nucleotidi e steroli.",
@@ -311,16 +309,14 @@
         "testo": "Anticoagulanti e antiaggreganti: la scheda MSK indica un aumento del rischio di sanguinamento e un possibile allungamento di INR, PT e aPTT; la rilevanza clinica non è accertata. Chiedere al medico.",
         "fonti": [
           "msk-reishi"
-        ],
-        "onco": true
+        ]
       },
       {
         "tipo": "teorica",
         "testo": "Immunosoppressori (per esempio dopo trapianto): la scheda MSK segnala che il reishi può potenziare la risposta immunitaria; possibile antagonismo.",
         "fonti": [
           "msk-reishi"
-        ],
-        "onco": true
+        ]
       },
       {
         "tipo": "teorica",

@@ -217,8 +217,7 @@
         "testo": "La scheda MSK riguarda Cordyceps sinensis; per C. militaris il dato non è stato verificato. Anticoagulanti e antiaggreganti: in laboratorio inibisce l'aggregazione piastrinica; un caso di sanguinamento eccessivo dopo estrazione dentaria in chi lo usava ogni giorno come tonico (MSK).",
         "fonti": [
           "msk-cordyceps"
-        ],
-        "onco": true
+        ]
       }
     ],
     "effettiAvversi": [

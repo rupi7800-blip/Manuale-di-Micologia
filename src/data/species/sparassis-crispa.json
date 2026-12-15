@@ -121,8 +121,7 @@
         "testo": "Una frazione non acquosa riduce nelle cellule RAW264.7 stimolate con LPS NO, PGE2, TNF-alfa, IL-6 e IL-1beta, inibendo NF-kB e MAPK, senza citotossicità (solo in vitro).",
         "fonti": [
           "han2019"
-        ],
-        "onco": true
+        ]
       },
       {
         "testo": "Rassegne descrivono attività immunomodulante, antitumorale, antinfiammatoria, antidiabetica e di guarigione delle ferite, ma quasi esclusivamente in modelli sperimentali.",

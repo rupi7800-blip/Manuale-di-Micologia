@@ -23,7 +23,7 @@ const trad = vocab.tradizioni as Record<string, string>;
 const blocchi: Blocco[] = tutteLeSpecie.map((s) => {
   const e = s.ricerca.evidenzePerArea.find((x) => x.area === 'oncologico');
   const meccanismi = [
-    ...s.ricerca.composti.filter((c) => c.onco).map((c) => ({ testo: `${c.nome} (${c.classe}). ${c.note}`, fonti: c.fonti ?? [] })),
+    ...s.ricerca.composti.filter((c) => c.onco).map((c) => ({ testo: c.nome === c.classe ? `${c.nome}. ${c.note}` : `${c.nome} (${c.classe}). ${c.note}`, fonti: c.fonti ?? [] })),
     ...s.ricerca.meccanismi.filter((m) => m.onco).map((m) => ({ testo: m.testo, fonti: m.fonti })),
   ];
   const sic = s.sicurezza;
@@ -66,13 +66,13 @@ const area = (vocab.aree as Record<string, { nome: string; definizione: string }
   <h1>Oncologia</h1>
   <p class="sottotitolo">Tutto ciò che il manuale riporta, specie per specie, sui tumori e sui pazienti oncologici: che cosa è stato studiato, con quale certezza, quali cautele e che cosa manca.</p>
   <div class="riquadro attenzione" role="note">
-    <strong>Mai al posto delle cure.</strong> {area.definizione} Nessuna scheda del manuale riporta prove che un fungo curi un tumore. Chi è in terapia (chemioterapia, radioterapia, terapie mirate, anticoagulanti) deve parlarne prima con l'oncologo: alcuni prodotti possono interferire con le cure o con gli esami.
+    <strong>Mai al posto delle cure.</strong> {area.definizione} Nessuna scheda del manuale riporta prove che un fungo curi un tumore. Chi è in terapia (chemioterapia, radioterapia, terapie mirate) deve parlarne prima con l'oncologo: alcuni prodotti possono interferire con le cure o con gli esami.
   </div>
 
   <h2>Come leggere queste prove</h2>
   <ul class="voci">
-    <li><strong>Farmaco o estratto standardizzato, non fungo intero.</strong> Le prove cliniche più solide riguardano prodotti precisi (il PSK da <i>Trametes versicolor</i>, il lentinano iniettabile da <i>Lentinula edodes</i>, la frazione D del maitake), usati in Asia sotto controllo medico. Non valgono per la polvere o l'integratore generico.</li>
-    <li><strong>Adiuvante, non terapia.</strong> Gli studi valutano l'aggiunta del prodotto alla chemioterapia o alla radioterapia. Gli esiti più frequenti sono immunità, qualità di vita e tollerabilità; per la sopravvivenza i risultati sono incerti o assenti.</li>
+    <li><strong>Prodotti precisi, non fungo intero.</strong> Le prove cliniche riguardano per lo più prodotti definiti (il PSK da <i>Trametes versicolor</i>, il lentinano iniettabile da <i>Lentinula edodes</i>, la frazione D del maitake); PSK e lentinano sono impiegati in Asia come adiuvanti. Non valgono per la polvere o per l'integratore generico.</li>
+    <li><strong>Adiuvante, non terapia.</strong> Gli studi valutano l'aggiunta del prodotto alla chemioterapia o alla radioterapia. Gli esiti più frequenti sono immunità, qualità di vita e tollerabilità; per la sopravvivenza i risultati sono contrastanti e, nelle revisioni, di certezza per lo più bassa.</li>
     <li><strong>Prodotti misti e altre specie.</strong> Molti studi usano miscele di funghi o di erbe, e non si può attribuire l'effetto a una sola specie. Il «Huaier» (<i>Trametes robiniophila</i>), citato nelle rassegne cliniche, è un'altra specie e non ha una scheda in questo manuale <Citazioni ids={['narayanan2023']} numeri={numeri} />.</li>
     <li><strong>Cellule e animali non sono pazienti.</strong> Quasi tutte le attività «antitumorali» descritte sono state osservate in laboratorio o nel topo. Il livello di evidenza di ogni specie dice a che punto si è arrivati.</li>
   </ul>
