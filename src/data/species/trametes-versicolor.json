@@ -1,0 +1,249 @@
+{
+  "nomeScientifico": "Trametes versicolor",
+  "autoreTassonomico": "(L.) Lloyd",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Coriolus versicolor",
+      "nota": "Nome ancora usato in molti titoli e abstract."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Coda di tacchino",
+      "Trametes versicolor"
+    ],
+    "en": [
+      "Turkey tail",
+      "Many-zoned polypore"
+    ],
+    "zh": [
+      {
+        "hanzi": "云芝 / 雲芝",
+        "pinyin": "yúnzhī"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "カワラタケ (川原茸)",
+        "romaji": "kawaratake"
+      }
+    ]
+  },
+  "sintesi": "Fungo lignicolo molto comune, dal cappello a zone concentriche. In Asia il polisaccaride-proteina PSK (krestin) è usato come adiuvante in oncologia; la ricerca sul fungo intero è meno solida. In Europa è noto anche per un gel vaginale studiato nelle lesioni da HPV, su cui le società ginecologiche internazionali non danno raccomandazioni.",
+  "ecologia": {
+    "habitat": "Boschi e ceppaie.",
+    "substrato": "Legno morto di latifoglie (e talvolta conifere).",
+    "distribuzione": "Cosmopolita, molto comune in Europa, Asia e Nord America.",
+    "coltivazione": "Preparati da coltura; i prodotti PSK e PSP derivano da ceppi specifici (i nomi dei ceppi non sono univoci nelle fonti)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Estratto polisaccaridico (PSK, PSP)",
+      "nota": "PSK: polisaccaride legato a proteina, approvato in Giappone come adiuvante oncologico. PSP: polisaccaropeptide, usato in Cina."
+    },
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Decotto o polvere; poche prove cliniche specifiche."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "polvere",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "In Cina è noto come Yunzhi. Le indicazioni tradizionali non sono state verificate su fonti classiche: l'uso più documentato è moderno.",
+      "usi": [
+        {
+          "uso": "Uso come medicina tradizionale in Cina con il nome Yunzhi per le malattie polmonari, riportato da una scheda dell'Istituto Nazionale dei Tumori statunitense letta solo come estratto: bassa certezza.",
+          "aree": [
+            "respiratorio"
+          ],
+          "fonti": [
+            "nci-pdq-funghi"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Fonti classiche cinesi sul Yunzhi: non trovate né verificate.",
+    "L'affermazione, diffusa in rete, di un uso cinese «da duemila anni» non è collegata a una fonte e non è stata riportata.",
+    "Il PSK è un farmaco moderno giapponese e non va letto come uso tradizionale."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "psk-psp",
+        "nome": "PSK e PSP",
+        "classe": "Polisaccaridi legati a proteine",
+        "note": "PSK (krestin) è approvato in Giappone come adiuvante in oncologia; PSP è l'estratto cinese equivalente."
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucani",
+        "classe": "Polisaccaridi",
+        "note": "Secondo una revisione dei polisaccaridi alimentari, i glucani di T. versicolor hanno migliorato sopravvivenza e immunità in studi su pazienti oncologici (la rassegna ha autori legati a un'azienda di integratori)."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Polisaccaridi immunomodulanti (PSK e PSP, glucani) che stimolano risposte immunitarie; l'effetto clinico dipende dal prodotto, non dal fungo come tale.",
+        "fonti": [
+          "fritz2015",
+          "ramberg2010"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione Cochrane 2022 in tumori del colon-retto durante chemioterapia o radioterapia: 7 studi (1569 partecipanti, 6 giapponesi con PSK). Sopravvivenza a 5 anni RR 1,08 (IC 95% 1,01-1,15), certezza bassa; per gli eventi avversi la certezza è molto bassa.",
+        "fonti": [
+          "pilkington2022"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica di PSK ed estratti di T. versicolor nel tumore del polmone: 31 articoli (6 studi randomizzati). Benefici su immunità, stato funzionale, sintomi e sopravvivenza nella maggior parte degli studi, con risultati contrastanti e qualità limitata.",
+        "fonti": [
+          "fritz2015"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 23 studi (4246 pazienti) su prodotti di T. versicolor e Ganoderma lucidum in oncologia: mortalità HR 0,82 (IC 0,72-0,94). Prodotti misti: l'effetto non è attribuibile a una sola specie.",
+        "fonti": [
+          "zhong2019"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 15 pazienti con carcinoma epatocellulare avanzato: nessuna differenza significativa in sopravvivenza o tempo alla progressione; migliore qualità di vita nel gruppo trattato. Campione molto piccolo.",
+        "fonti": [
+          "chay2017"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Gel vaginale a base di estratto di T. versicolor: studio randomizzato in aperto su 91 donne con lesioni cervicali da HPV; normalizzazione di Pap test e colposcopia a 6 mesi 84,9% contro 64,5%. Studi osservazionali su 183 e 600 donne vanno nella stessa direzione ma non sono randomizzati.",
+        "fonti": [
+          "serrano2021",
+          "criscuolo2021",
+          "tuncer2026"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Dichiarazione FIGO/IGCS: non esistono studi randomizzati adeguati sul gel vaginale; campioni piccoli ed esiti surrogati; i trattamenti topici per HPV ad alto rischio non sono raccomandati di routine.",
+        "fonti": [
+          "pareja2026"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Consenso di esperti con revisione sistematica rapida: possibili benefici del gel in donne HPV-positive con lesioni di basso grado (accordo oltre l'80%), ma prove giudicate insufficienti per una conclusione definitiva.",
+        "fonti": [
+          "cortes2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "clinica-moderata",
+        "sintesi": "Più studi controllati su PSK come adiuvante (soprattutto in Giappone), con benefici di sopravvivenza di certezza bassa nel tumore del colon-retto. Vale per il PSK, non per il fungo intero, e mai in sostituzione delle terapie.",
+        "fonti": [
+          "pilkington2022",
+          "fritz2015",
+          "zhong2019"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Effetti su marcatori immunitari in studi oncologici; in una meta-analisi aumenti di CD3 e CD4 ma non di CD8, con prodotti misti.",
+        "fonti": [
+          "zhong2019",
+          "ramberg2010"
+        ]
+      },
+      {
+        "area": "ginecologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Gel vaginale: un solo studio randomizzato (n=91) e coorti non randomizzate; società scientifiche internazionali giudicano le prove insufficienti.",
+        "fonti": [
+          "serrano2021",
+          "pareja2026",
+          "cortes2026"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "tradizionale",
+        "sintesi": "Uso come rimedio per le malattie polmonari nella tradizione cinese riportato da una fonte secondaria; nessuno studio clinico incluso.",
+        "fonti": [
+          "nci-pdq-funghi"
+        ]
+      }
+    ],
+    "limiti": [
+      "La maggior parte delle prove riguarda prodotti specifici (PSK giapponese, gel vaginale), non il fungo intero.",
+      "Le prove oncologiche sono di certezza bassa o molto bassa (Cochrane 2022).",
+      "Possibili conflitti di interesse: autori con legami con aziende in alcune rassegne; la dichiarazione FIGO critica la promozione commerciale dei gel.",
+      "Nessuna prova di efficacia dell'uso tradizionale nelle fonti consultate."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il PSK è stato somministrato con chemio e radioterapia senza problemi di sicurezza evidenti, ma nelle prove Cochrane la certezza sugli eventi avversi è molto bassa. Interazioni farmacologiche: non documentate nelle fonti consultate.",
+    "controindicazioni": [
+      {
+        "testo": "Pazienti oncologici: l'integrazione va concordata con l'oncologo e non sostituisce le terapie.",
+        "fonti": []
+      },
+      {
+        "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Una ricerca su PubMed non ha trovato studi sulle interazioni farmacologiche. L'assenza di segnalazioni non equivale a sicurezza: chiedere al medico, in particolare con farmaci immunosoppressori.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Cochrane 2022: ritiro dal trattamento per eventi avversi RR 1,03 (IC 0,45-2,34), certezza molto bassa; per neutropenia, nausea, diarrea e astenia l'incertezza è elevata.",
+        "fonti": [
+          "pilkington2022"
+        ]
+      },
+      {
+        "testo": "Revisione di integratori fungini in oncologia: eventi avversi per lo più di grado 2 o inferiore (nausea, vomito, diarrea, dolore muscolare); studi per lo più piccoli e osservazionali.",
+        "fonti": [
+          "narayanan2023"
+        ]
+      },
+      {
+        "testo": "Biomassa di T. versicolor nel ratto fino a 7,5 g/kg: nessun effetto avverso né lesione all'autopsia (studio animale).",
+        "fonti": [
+          "barros2016"
+        ]
+      }
+    ],
+    "note": "Gel vaginale: sette eventi avversi possibili o probabili, per lo più lievi o moderati, nello studio randomizzato."
+  },
+  "termini": [
+    "psk-psp",
+    "beta-glucani",
+    "polisaccaridi",
+    "meridiano-polmone"
+  ],
+  "slug": "trametes-versicolor"
+}

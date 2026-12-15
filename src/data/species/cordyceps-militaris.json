@@ -1,0 +1,224 @@
+{
+  "nomeScientifico": "Cordyceps militaris",
+  "autoreTassonomico": "(L.) Fr.",
+  "famiglia": "Cordycipitaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Cordyceps militaris",
+      "Cordyceps dei bachi"
+    ],
+    "en": [
+      "Caterpillar fungus",
+      "Scarlet caterpillarclub"
+    ],
+    "zh": [
+      {
+        "hanzi": "蛹虫草 / 蛹蟲草",
+        "pinyin": "yǒngchóngcǎo"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "サナギタケ",
+        "romaji": "sanagitake"
+      }
+    ]
+  },
+  "notaTassonomica": "È una specie diversa da Ophiocordyceps sinensis e, a differenza di questa, è coltivabile su larga scala su substrati artificiali e su insetti. Uno degli studi clinici inclusi usa il nome Paecilomyces hepiali per un estratto di micelio: la corrispondenza con C. militaris va verificata.",
+  "sintesi": "Fungo entomopatogeno facile da coltivare, ricco di cordicepina. Si usa come alternativa economica al Cordyceps tibetano. I dati sull'uomo sono pochi e piccoli (poche settimane di durata, 12-80 partecipanti); il resto è preclinico e di revisione narrativa.",
+  "ecologia": {
+    "habitat": "Fungo parassita di insetti, soprattutto pupe di lepidotteri.",
+    "substrato": "Pupe e larve di insetti; in coltivazione terreni sintetici ricchi di carboidrati e azoto e substrati con insetti commestibili.",
+    "distribuzione": "Diffuso nell'emisfero nord (distribuzione non verificata nelle fonti consultate).",
+    "coltivazione": "Coltivabile su pupe di baco da seta e su insetti commestibili; la scelta del substrato cambia molto la resa in cordicepina, fino a 34 volte in un confronto tra insetti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti e prodotti alimentari; parte non sempre specificata negli studi."
+    },
+    {
+      "parte": "Micelio fermentato",
+      "nota": "Bevande fermentate ed estratti standardizzati."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Usato in Asia come medicina e alimento. Le indicazioni tradizionali riportate dalla letteratura moderna sono simili a quelle del Dongchongxiacao.",
+      "usi": [
+        {
+          "uso": "Fungo medicinale tradizionale in Asia, con lunga storia di uso popolare.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "raethong2020"
+          ]
+        },
+        {
+          "uso": "Tonificare Polmone e Rene, «rinforzare l'essenza», sciogliere il catarro e arrestare le emorragie (indicazioni tradizionali citate nell'introduzione di uno studio sperimentale).",
+          "aree": [
+            "respiratorio",
+            "vitalita"
+          ],
+          "fonti": [
+            "zhang2025"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Testi classici: non verificati. La specie compare nella farmacopea moderna cinese, ma non è stata consultata.",
+    "Nomi giapponese e cinese: forme standard, da confermare su una fonte primaria."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "cordicepina",
+        "nome": "Cordicepina (3'-deossiadenosina)",
+        "classe": "Nucleoside",
+        "note": "Componente principale; 2,85 mg per porzione nella bevanda dello studio sull'immunità."
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (galattomannano, glucani)",
+        "classe": "Polisaccaridi",
+        "note": "Immunomodulanti; secondo una revisione tendono a stimolare la risposta di tipo 1, la cordicepina quella di tipo 2."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Estratti totali, polisaccaridi e cordicepina hanno effetti immunomodulanti diversi tra loro (risposte di tipo 1 e di tipo 2).",
+        "fonti": [
+          "lee2020"
+        ]
+      },
+      {
+        "testo": "Effetti antinfiammatori su citochine, COX-2 e metalloproteasi in modelli in vivo e in vitro.",
+        "fonti": [
+          "phull2022"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in volontari sani (Thailandia): bevanda fermentata con 2,85 mg di cordicepina per 8 settimane. Aumento dell'attività delle cellule NK e riduzione di IL-1 beta in alcuni sottogruppi. Gruppi molto piccoli.",
+        "fonti": [
+          "ontawong2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 79 adulti sani: 1,68 g/die di estratto di micelio (nominato Paecilomyces hepiali) per 8 settimane; attività citotossica NK aumentata del 38,8% rispetto al placebo.",
+        "fonti": [
+          "jung2019"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio crossover su 12 giovani uomini: 1 g di estratto standardizzato 30 minuti prima di un test a esaurimento. Tempo di reazione più rapido e consumo di ossigeno a riposo più alto; nessun effetto sul picco. Campione piccolo.",
+        "fonti": [
+          "farzan2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con trauma cerebrale: la cordicepina ha migliorato gli esiti neurologici e ridotto neuroinfiammazione e infiltrazione di neutrofili.",
+        "fonti": [
+          "wei2021"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con BPCO: l'estratto di C. militaris ha migliorato la funzione polmonare e modulato il microbiota intestinale.",
+        "fonti": [
+          "zhang2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Due piccoli studi randomizzati su volontari sani mostrano maggiore attività NK dopo 8 settimane; gli effetti clinici sul rischio di infezioni non sono stati misurati.",
+        "fonti": [
+          "ontawong2024",
+          "jung2019"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Piccolo studio acuto su 12 uomini con tempo di reazione più rapido; risultato da replicare.",
+        "fonti": [
+          "farzan2026"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Effetto protettivo in un modello murino di BPCO; usato in Cina in clinica secondo la fonte, senza dati di efficacia umani.",
+        "fonti": [
+          "zhang2025"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Neuroprotezione della cordicepina in topi con trauma cerebrale; nessun dato clinico.",
+        "fonti": [
+          "wei2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Campioni piccoli (da 12 a circa 80) e follow-up brevi (una dose oppure 8 settimane).",
+      "Prodotti molto diversi (bevanda fermentata, estratto standardizzato, micelio): non confrontabili.",
+      "Non esistono revisioni sistematiche o meta-analisi dedicate: solo revisioni narrative.",
+      "Dosi non indicate negli abstract degli studi animali."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei pochi studi umani non sono stati riportati problemi di sicurezza, ma sono brevi e piccoli. Non esistono studi dedicati alla sicurezza né interazioni documentate.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza e allattamento: non esistono dati; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di segnalazioni non equivale a sicurezza: chiedere al medico, soprattutto con antidepressivi, anticoagulanti e antidiabetici (per il Cordyceps sinensis è stata segnalata un'interazione con la sertralina).",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nello studio da 8 settimane su volontari sani non sono state osservate alterazioni dei parametri di funzione epatica, renale ed ematica.",
+        "fonti": [
+          "ontawong2024"
+        ]
+      }
+    ],
+    "note": "Gli studi usano prodotti non standardizzati. Il contenuto di cordicepina cambia di molto tra substrati di coltivazione."
+  },
+  "termini": [
+    "qi",
+    "cordicepina",
+    "polisaccaridi",
+    "meridiano-polmone",
+    "meridiano-rene"
+  ],
+  "slug": "cordyceps-militaris"
+}

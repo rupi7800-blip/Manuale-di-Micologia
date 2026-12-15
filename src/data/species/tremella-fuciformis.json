@@ -1,0 +1,188 @@
+{
+  "nomeScientifico": "Tremella fuciformis",
+  "autoreTassonomico": "Berk.",
+  "famiglia": "Tremellaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Tremella",
+      "Fungo della neve"
+    ],
+    "en": [
+      "Snow fungus",
+      "Snow mushroom",
+      "Silver ear"
+    ],
+    "zh": [
+      {
+        "hanzi": "银耳 / 銀耳",
+        "pinyin": "yín'ěr"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "白きくらげ (シロキクラゲ)",
+        "romaji": "shirokikurage"
+      }
+    ]
+  },
+  "sintesi": "Fungo gelatinoso bianco, molto usato nella cucina cinese e nella cosmesi. La ricerca riguarda i polisaccaridi in studi su cellule e animali. Esiste un solo studio randomizzato umano trovato (56 persone prediabetiche, 12 settimane).",
+  "ecologia": {
+    "habitat": "Cresce su legno di latifoglie, spesso insieme a un fungo ospite (Annulohypoxylon).",
+    "substrato": "Legno di latifoglie; in coltivazione segatura.",
+    "distribuzione": "Zone calde e tropicali, coltivata soprattutto in Cina.",
+    "coltivazione": "Coltivata su larga scala in Cina."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento e fonte dei polisaccaridi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Alimento e medicina tradizionale asiatica. Le indicazioni specifiche della MTC (nutrire lo Yin, umettare il Polmone) sono comunemente citate ma non sono state verificate.",
+      "usi": [
+        {
+          "uso": "Alimento e medicina tradizionale in Asia (uso storico generico, riportato da una rassegna dermatologica).",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "mineroff2023"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Indicazioni specifiche della MTC (nutrire lo Yin, umettare il Polmone, nutrire lo Stomaco): non verificate su fonti.",
+    "Habitat e ospite fungino non verificati nelle fonti consultate.",
+    "Sicurezza, allergie e interazioni: nessuno studio dedicato trovato."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi di T. fuciformis",
+        "classe": "Polisaccaridi",
+        "note": "Componente bioattivo principale, con attività antiossidante, immunomodulante e antinfiammatoria in modelli sperimentali."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Rassegne su struttura, funzione e applicazioni dei polisaccaridi; gli effetti cutanei descritti sono soprattutto in vitro o in modelli animali.",
+        "fonti": [
+          "rui2025",
+          "mineroff2023"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 56 persone prediabetiche in sovrappeso: bevanda con beta-glucano di T. fuciformis per 12 settimane. HbA1c da 6,03% a 5,96% (p=0,047), circonferenza vita da 95,2 a 93,46 cm (p=0,022). Nessun evento avverso riportato. Studio esplorativo.",
+        "fonti": [
+          "gitsomboon2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta carente di metionina e colina: i polisaccaridi riducono steatosi, stress ossidativo e infiammazione epatica.",
+        "fonti": [
+          "khan2022"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi ApoE-/- con dieta ricca di grassi: riduzione dello spessore della parete aortica e dei lipidi.",
+        "fonti": [
+          "dong2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule di tumore gastrico EBV-positivo: i polisaccaridi riducono la vitalità e inducono ferroptosi. Nessun dato sull'uomo.",
+        "fonti": [
+          "kong2024"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio randomizzato (n=56) con riduzione di HbA1c e circonferenza vita, esiti surrogati e prodotto specifico.",
+        "fonti": [
+          "gitsomboon2024"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Effetti su aterosclerosi e lipidi nel topo.",
+        "fonti": [
+          "dong2024"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della steatosi epatica in un modello murino.",
+        "fonti": [
+          "khan2022"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali in cellule gastriche EBV-positive.",
+        "fonti": [
+          "kong2024"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio umano, con esiti surrogati e una bevanda con beta-glucano specifico.",
+      "Prove prevalentemente in vitro e animali.",
+      "Nessuno studio su tossicità, allergie e interazioni.",
+      "Dosi umane standard non riportate."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare comune; nell'unico studio umano non sono stati riportati eventi avversi. Non esistono studi dedicati su allergie, tossicità o interazioni.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza e allattamento a dosi terapeutiche: dati assenti; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessun dato disponibile. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare con antidiabetici.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nello studio su 56 persone (12 settimane) non sono stati riportati eventi avversi.",
+        "fonti": [
+          "gitsomboon2024"
+        ]
+      }
+    ],
+    "note": "Una ricerca su sicurezza e allergie non ha restituito risultati pertinenti."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani"
+  ],
+  "slug": "tremella-fuciformis"
+}

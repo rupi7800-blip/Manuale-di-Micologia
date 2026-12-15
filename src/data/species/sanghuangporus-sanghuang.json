@@ -1,0 +1,228 @@
+{
+  "nomeScientifico": "Sanghuangporus sanghuang",
+  "autoreTassonomico": "(Sheng H. Wu, T. Hatt. & Y.C. Dai) Sheng H. Wu, L.W. Zhou & Y.C. Dai",
+  "famiglia": "Hymenochaetaceae",
+  "sinonimi": [
+    {
+      "nome": "Phellinus linteus",
+      "nota": "Nome usato per anni per il «Meshimakobu» o «Sanghuang»; la letteratura più recente lo considera applicato in modo improprio a più specie."
+    },
+    {
+      "nome": "Sanghuangporus vaninii",
+      "nota": "Specie distinta dello stesso genere, spesso confusa con S. sanghuang."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Sanghuang",
+      "Phellinus"
+    ],
+    "en": [
+      "Sanghuang"
+    ],
+    "zh": [
+      {
+        "hanzi": "桑黄",
+        "pinyin": "sāng huáng"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "メシマコブ",
+        "romaji": "meshimakobu"
+      }
+    ]
+  },
+  "notaTassonomica": "Il Sanghuang è un genere (Sanghuangporus) con una dozzina di specie. Una verifica di 271 sequenze ITS di «Sanghuang» in GenBank ha mostrato che oltre la metà era etichettata con il nome sbagliato. Gli studi che parlano di «Phellinus linteus» potrebbero riguardare specie diverse: è il motivo per cui ogni risultato va letto insieme alla specie davvero testata.",
+  "fontiNota": [
+    "shen2021"
+  ],
+  "sintesi": "Fungo legnoso usato da secoli in Cina, Corea e Giappone. Per la ricerca moderna i polisaccaridi sono il bersaglio principale, ma la confusione di specie complica la lettura degli studi. Non risultano studi randomizzati sul solo Sanghuang con risultati pubblicati.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo su alberi vivi o morti (soprattutto latifoglie).",
+    "substrato": "Legno di latifoglie; per la specie esatta l'habitat non è verificato.",
+    "distribuzione": "Asia orientale come probabile area d'origine del genere; altre specie nel mondo.",
+    "coltivazione": "Specie commerciali coltivate in Asia; la coltivazione su legno e la fermentazione di micelio sono usate per le forniture."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Parte usata tradizionalmente."
+    },
+    {
+      "parte": "Micelio e brodo di fermentazione",
+      "nota": "Fonte di polisaccaridi nei preparati moderni."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Il Sanghuang è un fungo di lungo uso nell'Asia orientale. Le rassegne parlano di circa due millenni, ma i testi classici non sono stati verificati.",
+      "usi": [
+        {
+          "uso": "Uso orale di lunga data in Asia orientale per migliorare la salute generale.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "lu2024"
+          ]
+        },
+        {
+          "uso": "Etnomedicina diffusa in Cina, Giappone e Corea per effetti anticancro, antiossidanti, ipoglicemizzanti, epatoprotettivi e antinfiammatori (riportati dalle rassegne).",
+          "aree": [
+            "oncologico",
+            "metabolico",
+            "epatico"
+          ],
+          "fonti": [
+            "peng2024"
+          ]
+        },
+        {
+          "uso": "Medicina dell'Asia orientale da circa duemila anni, secondo una rassegna.",
+          "aree": [
+            "immunita"
+          ],
+          "fonti": [
+            "ma2026"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Testi classici (Shennong Bencao Jing, Bencao Gangmu): citati solo da fonti secondarie; passo originale non verificato.",
+    "Nome giapponese «Meshimakobu» e hanzi: forme standard da confermare.",
+    "Quasi tutta la letteratura usa il nome Phellinus linteus: va controllata la specie realmente studiata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (beta-glucani, eterogalattani, mannani)",
+        "classe": "Polisaccaridi",
+        "note": "Principali composti immunoattivi secondo una rassegna; struttura molto variabile e non standardizzata."
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Polifenoli, flavonoidi e triterpenoidi",
+        "classe": "Composti vari",
+        "note": "Tre classi citate dalle rassegne, quasi sempre senza quantità."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli studi sui polisaccaridi sono in gran parte correlativi (fosforilazione di vie, citochine) e non dimostrano il recettore; manca la standardizzazione.",
+        "fonti": [
+          "ma2026"
+        ]
+      },
+      {
+        "testo": "Gli effetti antitumorali dei polisaccaridi su stomaco, fegato, colon, mammella e prostata sono descritti soprattutto in vitro.",
+        "fonti": [
+          "liang2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 72 fumatori sani: 900 mg/die di una combinazione Sanghuang-Danshen per 4 settimane. Miglioramento della velocità dell'onda di polso e della pressione. Prodotto combinato, non Sanghuang da solo.",
+        "fonti": [
+          "lim2019a"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Tre protocolli di studi randomizzati su P. linteus (immunità, osteoartrosi del ginocchio, 1000-2000 mg per 8-10 settimane) sono stati pubblicati senza risultati.",
+        "fonti": [
+          "jung2020",
+          "ku2020",
+          "ku2021"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegne su composti bioattivi e polisaccaridi di Sanghuang: la maggior parte degli studi è in vitro o su animali.",
+        "fonti": [
+          "lu2024",
+          "ma2026",
+          "liang2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cardiovascolare",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio randomizzato su 72 fumatori, con un prodotto che combina Sanghuang e Danshen (Salvia): non è attribuibile al solo fungo.",
+        "fonti": [
+          "lim2019a",
+          "lim2019b"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Modulazione immunitaria dei polisaccaridi in modelli sperimentali; il protocollo del trial sull'immunità non ha risultati pubblicati.",
+        "fonti": [
+          "ma2026",
+          "ku2021"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali in cellule e animali; nessuno studio clinico con risultati.",
+        "fonti": [
+          "liang2025",
+          "lu2024"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio randomizzato sul solo Sanghuang con risultati pubblicati.",
+      "Confusione tassonomica: più della metà delle sequenze «Sanghuang» in GenBank erano etichettate male.",
+      "Composizione chimica variabile e non standardizzata tra estratti.",
+      "Dati di tossicità solo da rassegne."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non sono stati trovati eventi avversi specifici nei pochi studi umani, ma i dati sono scarsi e riguardano prodotti combinati. Per le tossicità si hanno solo dati riportati dalle rassegne.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nelle fonti consultate non risultano interazioni documentate. L'assenza di segnalazioni non equivale a sicurezza: chiedere al medico, soprattutto in terapia oncologica o con anticoagulanti.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Studi di tossicità sull'animale riportati in una rassegna (1 g/kg nei topi): non è un dato di sicurezza umana.",
+        "fonti": [
+          "lu2024"
+        ]
+      }
+    ],
+    "note": "L'errata identificazione della specie nei prodotti commerciali è un rischio concreto."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "triterpenoidi"
+  ],
+  "slug": "sanghuangporus-sanghuang"
+}

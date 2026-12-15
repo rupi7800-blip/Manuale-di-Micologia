@@ -1,0 +1,201 @@
+{
+  "nomeScientifico": "Polyporus umbellatus",
+  "autoreTassonomico": "(Pers.) Fr.",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Zhuling"
+    ],
+    "en": [
+      "Zhu Ling"
+    ],
+    "zh": [
+      {
+        "hanzi": "猪苓 / 豬苓",
+        "pinyin": "zhūlíng"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "猪苓 (チョレイ)",
+        "romaji": "chorei"
+      }
+    ]
+  },
+  "sintesi": "Sclerozio sotterraneo raro, parte di formule diuretiche come il Wuling San. Il polisaccaride è stato testato nell'epatite B cronica in studi cinesi datati e di bassa qualità. Gli altri risultati sono quasi tutti di laboratorio.",
+  "ecologia": {
+    "habitat": "Sclerozio sotterraneo, raro.",
+    "substrato": "Associato all'Armillaria mellea, da cui deriva la formazione dello sclerozio.",
+    "distribuzione": "Non verificata nelle fonti consultate (usato soprattutto in Cina).",
+    "coltivazione": "Difficile; la raccolta è limitata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Sclerozio secco",
+      "nota": "Parte medicinale."
+    },
+    {
+      "parte": "Micelio e corpo fruttifero",
+      "nota": "Fonti di polisaccaridi nella ricerca."
+    }
+  ],
+  "forme": [
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Usato soprattutto come diuretico in formule composte. La voce nel Shennong Bencao Jing non è stata verificata.",
+      "usi": [
+        {
+          "uso": "Drenare l'umidità: diuresi, eliminare l'umidità.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "ren2025",
+            "liu2021",
+            "shennong-fuling-zhuling"
+          ]
+        },
+        {
+          "uso": "Formula Wuling San (五苓散), che contiene Polyporus e Poria, per ritenzione idrica; attribuita allo Shang Han Lun.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "shang-han-lun"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Voce Zhuling nel Shennong Bencao Jing, Kampo (Chorei) e famiglia: da verificare su fonti primarie.",
+    "Distribuzione geografica e nome italiano non verificati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi di P. umbellatus (beta-glucano 1,3/1,6)",
+        "classe": "Polisaccaridi",
+        "note": "Principale componente bioattivo; usati in capsule e iniezioni in Cina."
+      },
+      {
+        "slug": "polyporusterone",
+        "nome": "Polyporusterone B",
+        "classe": "Steroide",
+        "note": "Riduce le citochine infiammatorie in macrofagi e in topi con shock da LPS (preclinico)."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Rassegne sui polisaccaridi descrivono estrazione, struttura e attività immunomodulanti; negli studi sul topo il beta-glucano riduce steatosi e fibrosi in un modello di steatoepatite, con effetto dipendente dal microbiota.",
+        "fonti": [
+          "liu2021",
+          "ren2025",
+          "gao2027"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato cinese del 1993 su 90 pazienti con epatite B cronica: normalizzazione delle transaminasi e negativizzazione di HBeAg più frequenti con Salvia più P. umbellatus. Randomizzazione e cecità non descritte nell'abstract.",
+        "fonti": [
+          "xiong1993"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica (2001) di 9 studi (936 pazienti): il polisaccaride si associa a eliminazione di HBeAg e di HBV DNA, ma un solo trial è di alta qualità e gli autori non raccomandano l'uso.",
+        "fonti": [
+          "liu2001b",
+          "liu2001"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con fibrosi renale, artrite da collagene o steatoepatite: i polisaccaridi riducono danno, infiammazione e fibrosi; dosi non riportate negli abstract.",
+        "fonti": [
+          "li2019",
+          "zheng2025",
+          "gao2027"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un trial datato e una revisione del 2001 nell'epatite B cronica: segnali su marcatori virali, ma qualità bassa e raccomandazione contraria degli autori.",
+        "fonti": [
+          "xiong1993",
+          "liu2001b"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Protezione renale nel topo; uso diuretico tradizionale in formule.",
+        "fonti": [
+          "li2019",
+          "ren2025"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Effetti immunomodulanti e antinfiammatori in cellule e topi.",
+        "fonti": [
+          "song2025",
+          "zheng2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Prove umane datate (1993 e 2001) e di bassa qualità metodologica.",
+      "I trial usano combinazioni con altri farmaci, non il polisaccaride da solo.",
+      "Nessuno studio di tossicità o interazioni dedicato.",
+      "Distribuzione e classificazione da verificare."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nelle revisioni sull'epatite B non sono stati osservati eventi avversi seri con i polisaccaridi, su trial di bassa qualità. Non esistono studi di tossicità dedicati.",
+    "controindicazioni": [
+      {
+        "testo": "Persone con ritenzione idrica da malattie renali o cardiache, o in terapia diuretica: non usare senza parere medico.",
+        "fonti": []
+      },
+      {
+        "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso a scopo terapeutico.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuno studio specifico trovato. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare con diuretici.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nelle revisioni su epatite B non sono stati osservati eventi avversi seri con i polisaccaridi (dati su studi di bassa qualità).",
+        "fonti": [
+          "liu2001b"
+        ]
+      }
+    ],
+    "note": "Sclerozio raro e costoso: adulterazioni e identificazioni errate sono possibili."
+  },
+  "termini": [
+    "drenaggio-umidita",
+    "polisaccaridi",
+    "beta-glucani"
+  ],
+  "slug": "polyporus-umbellatus"
+}

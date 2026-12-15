@@ -1,0 +1,301 @@
+{
+  "nomeScientifico": "Ophiocordyceps sinensis",
+  "autoreTassonomico": "(Berk.) G.H. Sung, J.M. Sung, Hywel-Jones & Spatafora",
+  "famiglia": "Ophiocordycipitaceae",
+  "sinonimi": [
+    {
+      "nome": "Cordyceps sinensis (Berk.) Sacc.",
+      "nota": "Nome precedente, ancora molto usato nella letteratura e nel commercio."
+    },
+    {
+      "nome": "Hirsutella sinensis",
+      "nota": "Forma asessuata (anamorfo). Dal 2013 il codice di nomenclatura impone un solo nome per fungo, quindi H. sinensis è sostituito da O. sinensis."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Cordyceps",
+      "Fungo bruco cinese"
+    ],
+    "en": [
+      "Chinese caterpillar fungus",
+      "Caterpillar fungus"
+    ],
+    "zh": [
+      {
+        "hanzi": "冬虫夏草 / 冬蟲夏草",
+        "pinyin": "dōngchóng xiàcǎo"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "冬虫夏草 (トウチュウカソウ)",
+        "romaji": "tōchūkasō"
+      }
+    ]
+  },
+  "notaTassonomica": "Il nome «Cordyceps» indica molti organismi diversi. Un fungo selvatico parassita di larve e i prodotti fermentati di micelio venduti con lo stesso nome (capsule Bailing, Jinshuibao, Zhiling) non sono equivalenti: i risultati degli studi clinici si riferiscono quasi sempre ai secondi.",
+  "fontiNota": [
+    "lo2013"
+  ],
+  "sintesi": "Fungo parassita di larve di lepidotteri degli altopiani tibetani, raccolto in natura e carissimo, simbolo della materia medica tibetana e cinese. I dati clinici moderni, per lo più cinesi, riguardano i preparati fermentati di micelio e sono di certezza bassa o molto bassa, soprattutto in ambito renale e respiratorio.",
+  "ecologia": {
+    "habitat": "Prati alpini d'alta quota dell'Altopiano del Qinghai-Tibet e di zone montane del Sichuan.",
+    "substrato": "Larve sotterranee di farfalle del genere Thitarodes (Hepialidae), che il fungo parassita e mummifica.",
+    "distribuzione": "Altopiano tibetano e aree montane adiacenti. Gli studi segnalano pressione di raccolta e rischi di conservazione.",
+    "coltivazione": "Il prodotto naturale non è coltivabile facilmente. Esistono prodotti da micelio fermentato (cosiddetto «cordyceps artificiale»)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Complesso larva-fungo selvatico",
+      "nota": "Parte usata nella tradizione: sclerozio fungino che sostituisce il corpo dell'insetto."
+    },
+    {
+      "parte": "Micelio fermentato",
+      "nota": "Base dei prodotti moderni (Bailing, Jinshuibao, Zhiling); composizione diversa dal fungo selvatico."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "tibetana",
+      "sintesi": "Il Dongchongxiacao nasce come rimedio dell'altopiano tibetano; il nome cinese significa «verme d'inverno, erba d'estate».",
+      "usi": [
+        {
+          "uso": "Uso originario nella medicina tradizionale tibetana e cinese come rimedio tonico.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "lo2013"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "mtc",
+      "sintesi": "Nella MTC è un'erba tonica «nutriente», legata nell'uso moderno a rene e polmone. Una prima registrazione in un testo di materia medica cinese è tradizionalmente datata al Settecento.",
+      "usi": [
+        {
+          "uso": "Erba tonica nutriente, con lunga storia di uso nella medicina tradizionale cinese.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "li2024",
+            "ben-cao-bei-yao"
+          ]
+        },
+        {
+          "uso": "Uso come tonico dei reni, riportato da una revisione consultata solo parzialmente: indicazione di bassa certezza, da confermare.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "tan2022"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Il passo originale del Ben Cao Bei Yao e le indicazioni tibetane primarie non sono stati verificati.",
+    "Non risulta in fonti verificate che il Shennong Bencao Jing registri questo fungo: non va attribuito a quel testo.",
+    "Nomi e uso in Kampo e nella tradizione coreana: da raccogliere."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "cordicepina",
+        "nome": "Cordicepina (3'-deossiadenosina)",
+        "classe": "Nucleoside",
+        "note": "Tra i principali bioattivi citati nelle rassegne; le quantità variano molto tra prodotti."
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (inclusi beta-glucani)",
+        "classe": "Polisaccaridi",
+        "note": "Nel cordyceps fermentato sono stati identificati 34 polisaccaridi, tra cui glucani ed eteropolisaccaridi; attività immunomodulante, antiossidante e antitumorale in modelli sperimentali."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Le rassegne descrivono, in modelli sperimentali, effetti antinfiammatori, antiossidanti e antifibrotici dei componenti del Cordyceps (adenosina, cordicepina, mannitolo, polisaccaridi) su rene, cuore e cervello.",
+        "fonti": [
+          "li2024",
+          "tan2022"
+        ]
+      },
+      {
+        "testo": "Rassegna dei polisaccaridi del cordyceps fermentato: attività antiossidante, renoprotettiva, immunomodulante e ipolipidemizzante, ma senza dati clinici nell'abstract.",
+        "fonti": [
+          "yao2024"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione Cochrane 2014 su malattia renale cronica non in dialisi: 22 studi (1746 partecipanti). Calo della creatinina sierica e della proteinuria con Cordyceps; rischio di bias alto o non chiaro in tutti gli studi, prove di bassa qualità.",
+        "fonti": [
+          "zhang2014"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 38 studi randomizzati (3167 pazienti) in nefropatia diabetica: l'aggiunta di O. sinensis ad ACE-inibitori/sartani riduce creatinina, urea e proteinuria. Nessun trial su progressione renale o eventi cardiovascolari.",
+        "fonti": [
+          "yan2023"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Umbrella review di 14 revisioni (157 studi, 13.143 partecipanti): certezza moderata per alcuni esiti con Jinshuibao, ma 13 revisioni su 14 di qualità metodologica criticamente bassa.",
+        "fonti": [
+          "xue2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 35 studi (2914 pazienti) in dialisi: riduzione di PCR e creatinina, aumento di albumina ed emoglobina. Certezza molto bassa o bassa.",
+        "fonti": [
+          "liu2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 240 pazienti con bronchite cronica: capsule Bailing (micelio di Hirsutella sinensis) 2 g tre volte al giorno per 48 settimane. Riacutizzazioni 0,43 contro 1,56 nel placebo (P<0,001). Eventi avversi simili (29,6% e 30,4%).",
+        "fonti": [
+          "shu2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 27 studi su capsule Bailing nella BPCO: miglioramento di FEV1, rapporto FEV1/FVC e test del cammino, meno riacutizzazioni.",
+        "fonti": [
+          "ma2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 14 studi sulla tiroidite di Hashimoto: riduzione degli anticorpi anti-TPO e anti-Tg; qualità degli studi generalmente bassa e sicurezza poco chiara.",
+        "fonti": [
+          "wei2023"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio crossover in doppio cieco su 14 giovani adulti: 1 g di C. sinensis prima di un esercizio ad alta intensità ha attenuato l'infiltrazione di cellule necrotiche nel muscolo. Campione molto piccolo.",
+        "fonti": [
+          "dewi2024"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "renale",
+        "livello": "clinica-preliminare",
+        "sintesi": "Molte meta-analisi di studi cinesi con miglioramento di indici di funzione renale e proteinuria, ma con rischio di bias alto e certezza bassa o molto bassa; mancano esiti clinici duri come la progressione della malattia.",
+        "fonti": [
+          "zhang2014",
+          "yan2023",
+          "xue2024",
+          "liu2024"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "clinica-preliminare",
+        "sintesi": "Uno studio randomizzato ampio e una meta-analisi su preparati fermentati (capsule Bailing) mostrano meno riacutizzazioni in bronchite cronica e BPCO. Il risultato vale per quel prodotto specifico.",
+        "fonti": [
+          "shu2024",
+          "ma2024"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Effetti immunomodulanti riportati in rassegne e in alcuni studi su preparati di micelio; un'unica meta-analisi sulla tiroidite autoimmune ha qualità bassa.",
+        "fonti": [
+          "wei2023",
+          "yao2024"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Effetti protettivi su lesioni ischemiche di cuore e cervello descritti soprattutto in modelli sperimentali; nell'abstract non sono indicate sperimentazioni umane.",
+        "fonti": [
+          "li2024"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "tradizionale",
+        "sintesi": "Uso come tonico generale sostenuto dalla tradizione; sulla resistenza fisica esiste solo un piccolo studio su 14 giovani.",
+        "fonti": [
+          "lo2013",
+          "dewi2024"
+        ]
+      }
+    ],
+    "limiti": [
+      "Molti studi sono cinesi, piccoli e con rischio di bias alto o non chiaro; la certezza delle prove è spesso bassa o molto bassa.",
+      "I prodotti fermentati (Bailing, Jinshuibao, Zhiling) non coincidono con il fungo selvatico: i risultati non si trasferiscono automaticamente.",
+      "Mancano studi con esiti clinici duri (progressione renale, mortalità, eventi cardiovascolari).",
+      "La nomenclatura «Cordyceps» comprende organismi diversi e rende ambigua la lettura di parte della letteratura."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei trial inclusi nelle meta-analisi non risultano eventi avversi seri, ma molti studi non monitorano o documentano male gli eventi avversi. Segnalata un'interazione con un antidepressivo.",
+    "controindicazioni": [
+      {
+        "testo": "Pazienti con malattie renali, tiroidee o respiratorie: non usare al posto delle terapie in corso e senza parere del medico.",
+        "fonti": []
+      },
+      {
+        "testo": "Gravidanza e allattamento: non esistono dati sufficienti; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "documentata",
+        "testo": "Segnalazioni di sanguinamento gastrointestinale superiore con sertralina e Cordyceps sinensis in una revisione di segnalazioni su adattogeni e antidepressivi (1816 segnalazioni, 30 casi causali).",
+        "fonti": [
+          "siwek2023"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nello studio su 240 pazienti gli eventi avversi (principalmente infettivi e gastrointestinali) sono stati il 29,6% con Bailing e il 30,4% con placebo.",
+        "fonti": [
+          "shu2024"
+        ]
+      },
+      {
+        "testo": "Nella meta-analisi su nefropatia diabetica non c'erano differenze significative negli eventi avversi; ma nelle revisioni sull'emodialisi la maggior parte dei trial non monitorava bene gli eventi avversi.",
+        "fonti": [
+          "yan2023",
+          "beeyean2019"
+        ]
+      }
+    ],
+    "note": "Il fungo selvatico è raro e costoso: la contaminazione e le adulterazioni sono un rischio noto. La qualità dei prodotti commerciali non è garantita."
+  },
+  "termini": [
+    "qi",
+    "meridiano-rene",
+    "meridiano-polmone",
+    "polisaccaridi",
+    "cordicepina",
+    "beta-glucani"
+  ],
+  "slug": "ophiocordyceps-sinensis"
+}

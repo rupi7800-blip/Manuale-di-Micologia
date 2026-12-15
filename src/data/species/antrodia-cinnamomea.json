@@ -1,0 +1,234 @@
+{
+  "nomeScientifico": "Antrodia cinnamomea",
+  "autoreTassonomico": "T.T. Chang & W.N. Chou",
+  "famiglia": "Fomitopsidaceae",
+  "sinonimi": [
+    {
+      "nome": "Antrodia camphorata",
+      "nota": "Nome usato a lungo nella letteratura."
+    },
+    {
+      "nome": "Taiwanofungus camphoratus",
+      "nota": "Nome proposto in tassonomia più recente."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Antrodia"
+    ],
+    "en": [
+      "Niu-chang-chih"
+    ],
+    "zh": [
+      {
+        "hanzi": "牛樟芝",
+        "pinyin": "niúzhāngzhī"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "La famiglia è indicata secondo la letteratura corrente e andrebbe confermata. L'autorità del nome è la forma più diffusa nella letteratura, da verificare sulle banche dati di nomenclatura.",
+  "sintesi": "Fungo endemico di Taiwan che cresce all'interno di un albero minacciato, il Cinnamomum kanehirai. Il materiale usato nella ricerca e nel commercio è soprattutto micelio coltivato. Ha prodotto piccoli studi sul fegato, spesso con autori legati alle aziende produttrici.",
+  "ecologia": {
+    "habitat": "Foreste di Taiwan, nella cavità interna del tronco di Cinnamomum kanehirai.",
+    "substrato": "Parete interna del tronco di Cinnamomum kanehirai, albero nativo di Taiwan a rischio di estinzione.",
+    "distribuzione": "Endemico di Taiwan.",
+    "coltivazione": "Il micelio si coltiva in fermentazione sommersa; il fungo selvatico è raro e protetto."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio",
+      "nota": "Fonte di composti ed estratti negli studi."
+    },
+    {
+      "parte": "Prodotti fermentati commerciali",
+      "nota": "Per esempio Golden-Antrodia camphorata."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "taiwanese",
+      "sintesi": "È un rimedio popolare taiwanese; le rassegne lo collegano soprattutto al fegato.",
+      "usi": [
+        {
+          "uso": "Rimedio tradizionale taiwanese per vari disturbi (epatoprotezione, ipertensione, infiammazione), riportato da una rassegna.",
+          "aree": [
+            "epatico",
+            "cardiovascolare"
+          ],
+          "fonti": [
+            "ganesan2019"
+          ]
+        },
+        {
+          "uso": "Protezione del fegato come base dell'uso tradizionale, secondo una rassegna.",
+          "aree": [
+            "epatico"
+          ],
+          "fonti": [
+            "liu2026"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Testi classici taiwanesi o cinesi: non verificati.",
+    "Nome giapponese: non trovato.",
+    "L'uso del fungo selvatico e il rapporto con l'uso del micelio non sono chiariti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "antroquinonolo",
+        "nome": "Antroquinonolo",
+        "classe": "Chinone",
+        "note": "Composto principale del micelio; attività antinfiammatoria e antiossidante nei modelli; più di 78 composti identificati, soprattutto terpenoidi."
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi (acido deidrosulfurenico)",
+        "classe": "Triterpenoidi",
+        "note": "In topi con ipertrofia cardiaca, l'effetto dipende dall'enzima ALDH2."
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi",
+        "classe": "Polisaccaridi",
+        "note": "Nel ratto un polisaccaride riduce il danno ovarico in un modello di sindrome dell'ovaio policistico."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'antroquinonolo attiva Nrf2/HO-1 e migliora il microbiota in ratti con danno epatico da alcol; a dosi basse e alte migliora i deficit cognitivi nell'ischemia cerebrale cronica.",
+        "fonti": [
+          "liu2026",
+          "yang2025"
+        ]
+      },
+      {
+        "testo": "Il 4-acetilantroquinonolo B riduce la crescita del tumore del colon nel topo con efficacia simile a FOLFOX e ne potenzia l'effetto.",
+        "fonti": [
+          "chang2015"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 80 persone con gamma-GT elevate per alcol: 300 mg/die per 12 settimane, riduzione di AST, ALT e trigliceridi rispetto al placebo. Autori affiliati all'azienda produttrice.",
+        "fonti": [
+          "yen2022"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 44 adulti giapponesi con ALT lievemente alta: 250 mg/die per 12 settimane; nessuna differenza nella popolazione per protocollo, miglioramento di ALT solo in un sottogruppo esplorativo di bevitori. Autori affiliati all'azienda produttrice.",
+        "fonti": [
+          "ho2023"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 28 pazienti con steatoepatite: 420 mg/die di micelio per 6 mesi, miglioramento di steatosi e riduzione del TNF-alfa. Autori affiliati all'azienda produttrice.",
+        "fonti": [
+          "chiou2021"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 72 pazienti con tumore colorettale metastatico: un prodotto di 5 ingredienti, di cui A. camphorata, più chemioterapia. Nessuna differenza di risposta o di sopravvivenza globale; non attribuibile alla sola Antrodia.",
+        "fonti": [
+          "chen2014"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con danno epatico alcolico: l'antroquinonolo riduce epatomegalia e danno istologico.",
+        "fonti": [
+          "liu2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Tre piccoli studi randomizzati (28-80 partecipanti, 12 settimane o 6 mesi) con risultati variabili e autori legati ai produttori. Nessuna epatotossicità umana segnalata.",
+        "fonti": [
+          "yen2022",
+          "ho2023",
+          "chiou2021"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali in cellule e topi; l'unico studio umano usa un prodotto combinato e non mostra benefici significativi.",
+        "fonti": [
+          "chang2015",
+          "chen2014"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Riduzione dell'ipertrofia cardiaca in topi con enzima ALDH2 funzionante.",
+        "fonti": [
+          "ma2024-39591904"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Antroquinonolo migliora deficit motori e cognitivi in ratti con ischemia cerebrale cronica.",
+        "fonti": [
+          "yang2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Studi umani piccoli e brevi; tre su quattro con autori affiliati ai produttori.",
+      "Gli studi di laboratorio sull'antroquinonolo sono su roditori o cellule; nessuna dose umana stabilita.",
+      "I prodotti commerciali (micelio, Golden-Antrodia, MB-6) non coincidono con il fungo selvatico.",
+      "Una ricerca in PubMed su epatotossicità non ha trovato segnalazioni umane."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei tre piccoli studi randomizzati non sono stati riportati eventi avversi correlati al trattamento. Il campione è piccolo e gli autori hanno legami con i produttori.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza; chiedere al medico in caso di terapie in corso, in particolare epatiche e oncologiche.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun evento avverso correlato al trattamento nello studio su adulti giapponesi (250 mg/die per 12 settimane) né nello studio su 28 pazienti con steatoepatite (420 mg/die per 6 mesi).",
+        "fonti": [
+          "ho2023",
+          "chiou2021"
+        ]
+      }
+    ],
+    "note": "Autori affiliati ad aziende produttrici in tre studi su quattro."
+  },
+  "termini": [
+    "antroquinonolo",
+    "triterpenoidi",
+    "polisaccaridi"
+  ],
+  "slug": "antrodia-cinnamomea"
+}

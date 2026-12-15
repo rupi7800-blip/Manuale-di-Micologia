@@ -1,0 +1,236 @@
+{
+  "nomeScientifico": "Agaricus subrufescens",
+  "autoreTassonomico": "Peck",
+  "famiglia": "Agaricaceae",
+  "sinonimi": [
+    {
+      "nome": "Agaricus blazei Murrill",
+      "nota": "Nome usato in gran parte della letteratura clinica; l'identità tassonomica è contestata."
+    },
+    {
+      "nome": "Agaricus brasiliensis",
+      "nota": "Nome usato in altri lavori; sovrapposto ad A. blazei."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Agaricus blazei",
+      "Fungo del sole"
+    ],
+    "en": [
+      "Almond mushroom",
+      "Royal sun agaricus",
+      "Brazilian mushroom"
+    ],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "ヒメマツタケ",
+        "romaji": "himematsutake"
+      }
+    ]
+  },
+  "notaTassonomica": "Il nome A. blazei è stato applicato a organismi diversi. Nelle fonti consultate i nomi A. blazei, A. brasiliensis e A. subrufescens si sovrappongono: il materiale studiato va verificato volta per volta.",
+  "sintesi": "Fungo di origine brasiliana, commercializzato soprattutto in Giappone, Brasile e Norvegia. Gli studi clinici (7 studi randomizzati piccoli) usano formulazioni commerciali come l'AndoSan e hanno risultati contrastanti. Non esiste una meta-analisi e una revisione clinica segnala il rischio di epatotossicità.",
+  "ecologia": {
+    "habitat": "Origine brasiliana (verificata solo da fonti web).",
+    "substrato": "Terriccio ricco di materia organica; coltivato su compost.",
+    "distribuzione": "Brasile, poi coltivato in Giappone e altrove.",
+    "coltivazione": "Molto coltivato in Giappone (da verificare su fonte primaria)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti acquosi e ricchi di ergosterolo."
+    },
+    {
+      "parte": "Estratti commerciali",
+      "nota": "Per esempio AndoSan (82% di A. blazei) usato in molti studi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Nessun uso tradizionale ben documentato. Le rassegne parlano genericamente di medicina brasiliana e orientale, ma una fonte web afferma che non esiste uso tradizionale documentato nella pratica brasiliana: il conflitto non è risolto.",
+      "usi": [
+        {
+          "uso": "Riferimento generico a «medicina brasiliana e orientale» in una rassegna, senza descrivere usi specifici (bassa certezza).",
+          "aree": [
+            "immunita"
+          ],
+          "fonti": [
+            "hetland2020"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Nessun uso tradizionale verificato: la tradizione attribuita al fungo è in gran parte commerciale e recente.",
+    "Famiglia e nome giapponese sono forme standard da confermare su fonti primarie.",
+    "Nessuna revisione sistematica o meta-analisi dedicata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucani e altri polisaccaridi",
+        "classe": "Polisaccaridi",
+        "note": "Considerati i principali candidati dell'effetto immunomodulante."
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo",
+        "classe": "Sterolo",
+        "note": "Estratto ricco di ergosterolo da corpi fruttiferi scartati; antiossidante e antimicrobico negli studi preclinici, senza epatotossicità dichiarata."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La rassegna sui suoi effetti antitumorali, antinfiammatori e antiallergici descrive soprattutto dati su cellule, animali e studi clinici piccoli con la formulazione AndoSan.",
+        "fonti": [
+          "hetland2020"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 40 pazienti con mieloma multiplo in chemioterapia ad alte dosi e trapianto: aumento di Treg e cellule dendritiche plasmacitoidi; nessuna differenza significativa in risposta e sopravvivenza.",
+        "fonti": [
+          "tangen2015"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 72 persone con diabete di tipo 2 già in metformina e gliclazide: 1500 mg/die per 12 settimane; HOMA-IR più basso (3,6 contro 6,6; p=0,04) e adiponectina più alta.",
+        "fonti": [
+          "hsu2007"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Due studi randomizzati a singolo cieco su 50 pazienti ciascuno con Crohn e colite ulcerosa (21 giorni di AndoSan): nella colite miglioramento dei sintomi rispetto al placebo; nel Crohn nessuna differenza tra gruppi. Nessun danno riportato.",
+        "fonti": [
+          "therkelsen2016crohn",
+          "therkelsen2016uc"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 60 donatori di sangue con allergia al polline di betulla: 7 settimane di estratto, minori sintomi e farmaci durante la stagione; IgE specifiche ridotte.",
+        "fonti": [
+          "mahmood2019"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 57 donne anziane (900 mg/die per 60 giorni): nessuna variazione di IL-6, IFN-gamma e TNF-alfa.",
+        "fonti": [
+          "lima2012"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti e topi con danno epatico da CCl4 o da dietilnitrosamina: gli estratti riducono enzimi epatici, necrosi e fibrosi (effetto protettivo).",
+        "fonti": [
+          "chang2011",
+          "aldbass2012",
+          "barbisan2002"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Piccoli studi con modulazione di cellule immunitarie; uno studio su 57 anziane non ha mostrato variazioni delle citochine.",
+        "fonti": [
+          "tangen2015",
+          "mahmood2019",
+          "lima2012"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Due studi a singolo cieco di 21 giorni, con miglioramento solo nella colite ulcerosa.",
+        "fonti": [
+          "therkelsen2016crohn",
+          "therkelsen2016uc"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio randomizzato su diabetici già in terapia, con miglioramento dell'insulino-resistenza.",
+        "fonti": [
+          "hsu2007"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Effetto protettivo in roditori; ma una revisione clinica lo cita tra i prodotti noti o potenzialmente epatotossici (vedi Sicurezza).",
+        "fonti": [
+          "chang2011",
+          "aldbass2012",
+          "teschke2014"
+        ]
+      }
+    ],
+    "limiti": [
+      "Identità tassonomica contestata: i risultati vanno riferiti al preparato specifico.",
+      "Quasi tutti gli studi clinici usano formulazioni commerciali (AndoSan), non il fungo intero.",
+      "La sicurezza epatica è discordante tra studi animali e revisioni cliniche.",
+      "Nessuna meta-analisi e nessun caso clinico dettagliato di epatotossicità trovati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Una revisione clinica sulla medicina tradizionale cinese lo cita tra i prodotti noti o potenzialmente epatotossici: per le sostanze di quella rassegna sono descritti casi gravi, ma nulla di specifico su A. blazei è stato letto nel dettaglio. I dati sono misti per adulterazioni e identificazioni errate; gli studi animali mostrano invece protezione del fegato.",
+    "controindicazioni": [
+      {
+        "testo": "Malattie del fegato o uso di farmaci epatotossici: cautela e parere medico.",
+        "fonti": [
+          "teschke2014"
+        ]
+      },
+      {
+        "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare con antidiabetici.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nei due studi su Crohn e colite ulcerosa i pazienti non hanno riferito danni o effetti indesiderati; negli altri studi l'abstract non riporta dati di sicurezza.",
+        "fonti": [
+          "therkelsen2016uc"
+        ]
+      },
+      {
+        "testo": "Revisione clinica sulla medicina tradizionale cinese: A. blazei tra gli elementi noti o potenzialmente epatotossici; qualità dei dati mista, nessun caso specifico letto nel dettaglio.",
+        "fonti": [
+          "teschke2014"
+        ]
+      }
+    ],
+    "note": "La discordanza tra dati animali e revisione clinica non è risolta."
+  },
+  "termini": [
+    "beta-glucani",
+    "polisaccaridi"
+  ],
+  "slug": "agaricus-subrufescens"
+}

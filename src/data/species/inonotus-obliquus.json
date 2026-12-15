@@ -1,0 +1,252 @@
+{
+  "nomeScientifico": "Inonotus obliquus",
+  "autoreTassonomico": "(Ach. ex Pers.) Pilát",
+  "famiglia": "Hymenochaetaceae",
+  "sinonimi": [
+    {
+      "nome": "Inonotus obliquus f. sterilis",
+      "nota": "Forma sterile descritta nella letteratura russa."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Chaga"
+    ],
+    "en": [
+      "Chaga",
+      "Clinker polypore",
+      "Cinder conk"
+    ],
+    "zh": [
+      {
+        "hanzi": "桦褐孔菌 / 樺褐孔菌",
+        "pinyin": "huà hè kǒng jùn"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "カバノアナタケ",
+        "romaji": "kabanoanatake"
+      }
+    ]
+  },
+  "sintesi": "Fungo parassita della betulla che forma un'escrescenza nera e dura, il «conk» sterile, usato in infuso nelle tradizioni popolari russa e siberiana. La ricerca è quasi tutta su animali e cellule. Non esistono studi clinici sul solo Chaga e sono documentati casi di grave danno renale da ossalati con l'uso prolungato di polvere.",
+  "ecologia": {
+    "habitat": "Boschi boreali di betulla.",
+    "substrato": "Tronco vivo di betulla (Betula) e, più raramente, di altre latifoglie; il conk sterile si forma sul tronco.",
+    "distribuzione": "Regioni boreali: Russia, Siberia, Europa settentrionale, Nord America (distribuzione dettagliata non verificata).",
+    "coltivazione": "Raccolto in natura; esistono metodi di coltivazione per ridurre la raccolta eccessiva, senza produzione commerciale ampia verificata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Conk sterile (sclerozio)",
+      "nota": "Massa dura ricca di melanina; si usa in infuso o in polvere. Non è il corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "polvere",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "russa",
+      "sintesi": "Il Chaga è un rimedio popolare russo-siberiano, trasmesso soprattutto per via orale. Le descrizioni scritte sono moderne.",
+      "usi": [
+        {
+          "uso": "Disturbi gastrointestinali, nella medicina popolare riportata dalle rassegne.",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "szychowski2021"
+          ]
+        },
+        {
+          "uso": "Tumori gastrointestinali, diabete, infezioni batteriche e malattie epatiche, secondo raccolte di medicina popolare riportate in una rassegna.",
+          "aree": [
+            "oncologico",
+            "metabolico",
+            "epatico"
+          ],
+          "fonti": [
+            "ern2024"
+          ]
+        },
+        {
+          "uso": "Tradizione popolare russo-siberiana per vermi intestinali, tubercolosi e malattie epatiche: tradizione orale, non fonte scritta verificata (bassa certezza).",
+          "aree": [
+            "epatico",
+            "digestivo"
+          ],
+          "fonti": [
+            "frontiers-chaga-2023"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Fonti storiche primarie russe e siberiane: non verificate. Le notizie divulgative sulla datazione, anche letteraria, non sono state riportate come fatto.",
+    "Nomi in cinese e giapponese: forme standard, da confermare su fonte primaria.",
+    "Interazioni con anticoagulanti e ipoglicemizzanti: nessun dato clinico trovato in PubMed."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici (inotodiolo, acido trametenolico)",
+        "classe": "Triterpenoidi",
+        "note": "Candidati attivi nei modelli murini di fibrosi renale; in parte identificati con previsione in silico."
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi",
+        "classe": "Polisaccaridi",
+        "note": "Attività antitumorali, antivirali e ipoglicemizzanti riportate nelle rassegne su dati in vitro e animali."
+      },
+      {
+        "slug": "ossalati",
+        "nome": "Ossalati",
+        "classe": "Sali organici",
+        "note": "Contenuto molto alto in un campione analizzato (14,2 g/100 g): causa del danno renale nei casi clinici."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Estratti di Chaga migliorano glicemia, lipidi, infiammazione e danno renale in ratti e topi diabetici o obesi; si ipotizzano vie NOS-cGMP-PDE5 e modulazione del microbiota.",
+        "fonti": [
+          "feng2024a",
+          "ye2022",
+          "han2024"
+        ]
+      },
+      {
+        "testo": "L'acido trametenolico riduce la fibrosi renale in topi tramite TGF-beta1 e polarizzazione dei macrofagi.",
+        "fonti": [
+          "han2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con diabete di tipo 2 (dieta grassa + streptozotocina), 8 settimane di estratto a 50 e 100 mg/kg: migliorano glicemia, lipidi, creatinina e proteinuria.",
+        "fonti": [
+          "feng2024a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con fibrosi renale da acido folico: l'estratto riduce il danno tubulare (punteggio da 5,00 a 2,00) e l'area di collagene (da 11,40% a 4,06%). La pubblicazione ha un erratum.",
+        "fonti": [
+          "peng2025"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "L'unico studio randomizzato umano trovato usa un integratore misto (barbabietola, caffeina, vitamina C e 2,5 g di una miscela di Cordyceps e Chaga) su 20 ciclisti: non permette di attribuire effetti al solo Chaga.",
+        "fonti": [
+          "nieman2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegne narrative su composti, farmacologia e uso tradizionale; sottolineano l'assenza di prove cliniche e la necessità di studi di sicurezza.",
+        "fonti": [
+          "ern2024",
+          "szychowski2021",
+          "lu2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di glicemia e lipidi in roditori diabetici o obesi; nessuno studio clinico sul solo Chaga.",
+        "fonti": [
+          "feng2024a",
+          "ye2022"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Protezione renale in topi con fibrosi e danno podocitario; non è dimostrata nell'uomo ed è contraddetta dai casi di nefropatia da ossalati.",
+        "fonti": [
+          "han2024",
+          "peng2025",
+          "han2026"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "tradizionale",
+        "sintesi": "Uso popolare nei tumori gastrointestinali; le rassegne riportano effetti antitumorali solo in vitro o negli animali.",
+        "fonti": [
+          "ern2024",
+          "lu2021"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "tradizionale",
+        "sintesi": "Uso popolare per i disturbi gastrointestinali.",
+        "fonti": [
+          "szychowski2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sul solo Chaga come ingrediente.",
+      "Tutti gli studi meccanicistici sono su cellule, ratti e topi; i composti attivi sono spesso previsti in silico.",
+      "Il contenuto di ossalati varia molto: nessuna dose umana sicura è stabilita.",
+      "Interazioni con warfarin e ipoglicemizzanti: nessun dato clinico."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è il danno renale da ossalati con uso prolungato di polvere. Non è un prodotto da assumere a lungo senza controllo medico e va evitato da chi ha malattie renali o calcoli.",
+    "controindicazioni": [
+      {
+        "testo": "Malattie renali, calcolosi renale o storia di nefropatia: evitare. Non assumere polvere di Chaga per periodi prolungati.",
+        "fonti": [
+          "kwon2022",
+          "lee2020-32419395"
+        ]
+      },
+      {
+        "testo": "Gravidanza e allattamento: non esistono dati; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Non sono state trovate interazioni documentate con anticoagulanti e antidiabetici: in PubMed nessun risultato per warfarin. L'assenza di dati non equivale a sicurezza. Per il possibile effetto sulla glicemia (dimostrato solo in modelli animali) chiedere al medico.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nefropatia da ossalati con sindrome nefrosica e danno renale acuto in un uomo di 69 anni che assumeva 10-15 g/die di polvere per 3 mesi; servì l'emodialisi, la funzione renale si ripristinò dopo un mese.",
+        "fonti": [
+          "kwon2022"
+        ]
+      },
+      {
+        "testo": "Malattia renale terminale in un uomo di 49 anni dopo circa 4 anni di uso di polvere; il campione di Chaga conteneva 14,2 g/100 g di ossalati.",
+        "fonti": [
+          "lee2020-32419395"
+        ]
+      }
+    ],
+    "note": "Gli infusi tradizionali e le polveri moderne non hanno la stessa esposizione agli ossalati."
+  },
+  "termini": [
+    "triterpenoidi",
+    "polisaccaridi",
+    "ossalati"
+  ],
+  "slug": "inonotus-obliquus"
+}

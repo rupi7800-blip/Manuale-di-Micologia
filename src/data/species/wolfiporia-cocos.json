@@ -1,0 +1,313 @@
+{
+  "nomeScientifico": "Wolfiporia cocos",
+  "autoreTassonomico": "(F.A. Wolf) Ryvarden & Gilb.",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Poria cocos (Schwein.) F.A. Wolf",
+      "nota": "Nome ancora molto usato in farmacologia e nelle farmacopee."
+    },
+    {
+      "nome": "Macrohyporia cocos",
+      "nota": "Sinonimo."
+    },
+    {
+      "nome": "Pachyma cocos",
+      "nota": "Sinonimo storico."
+    },
+    {
+      "nome": "Wolfiporia extensa",
+      "nota": "Specie considerata da alcuni autori distinta o sinonima: il rapporto non è verificato."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Poria",
+      "Fuling"
+    ],
+    "en": [
+      "Poria",
+      "Hoelen"
+    ],
+    "zh": [
+      {
+        "hanzi": "茯苓",
+        "pinyin": "fúlíng"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "茯苓 (ブクリョウ)",
+        "romaji": "bukuryō"
+      }
+    ]
+  },
+  "sintesi": "Sclerozio sotterraneo che cresce sulle radici dei pini; è uno degli ingredienti più usati nelle formule della MTC e del Kampo, soprattutto per «drenare l'umidità». Non esistono studi randomizzati sulla Poria da sola: le prove umane riguardano formule con molte erbe. Gli studi sui triterpenoidi (acido pachimico) sono quasi tutti su animali e cellule.",
+  "ecologia": {
+    "habitat": "Sclerozio sotterraneo, associato a pini.",
+    "substrato": "Radici e legno di pino; in coltivazione segmenti di legno di pino o substrati alternativi.",
+    "distribuzione": "Cina come area principale; segnalata anche in Corea, Giappone e Nord America.",
+    "coltivazione": "Coltivata su larga scala in Cina su legno di pino; una rassegna segnala il compromesso tra resa, costi e impatto ambientale."
+  },
+  "partiUsate": [
+    {
+      "parte": "Sclerozio secco",
+      "nota": "Parte principale usata."
+    },
+    {
+      "parte": "Strato superficiale dello sclerozio",
+      "nota": "Usato separatamente in alcune formule."
+    }
+  ],
+  "forme": [
+    "polvere",
+    "estratto-acquoso",
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Poria è un pilastro della materia medica cinese, per lo più in formule composte. La voce nel Shennong Bencao Jing, la formula Wuling San e l'uso nel Kampo sono riportati qui da fonti non verificate sul testo originale.",
+      "usi": [
+        {
+          "uso": "Drenare l'umidità: diuresi, edema e ritenzione idrica.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "guo2025",
+            "xiong2025",
+            "li2022",
+            "shennong-fuling-zhuling"
+          ]
+        },
+        {
+          "uso": "Rinforzare la Milza (deficit della funzione di trasformazione).",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "xiong2025",
+            "li2022"
+          ]
+        },
+        {
+          "uso": "Calmare lo Shen: insonnia e ansia.",
+          "aree": [
+            "sonno-stress"
+          ],
+          "fonti": [
+            "xiong2025",
+            "li2022",
+            "he2026"
+          ]
+        },
+        {
+          "uso": "Formula Wuling San (五苓散), a base di Poria e Polyporus, per ritenzione idrica con sete o vomito dopo aver bevuto; attribuita allo Shang Han Lun.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "shang-han-lun"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "kampo",
+      "sintesi": "Nel Kampo la formula corrispondente al Wuling San è il Goreisan (五苓散), che contiene Poria.",
+      "usi": [
+        {
+          "uso": "Goreisan (五苓散), contenente Poria, per ritenzione idrica (nome giapponese trovato in una sola scheda prodotto: da verificare nelle farmacopee Kampo).",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "shang-han-lun"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Il testo del Shennong Bencao Jing, dello Shang Han Lun e del Jin Gui Yao Lue non è stato verificato su edizioni critiche.",
+    "Il Goreisan nella farmacopea Kampo non è stato consultato.",
+    "Il pachimano (pachymaran) è citato in alcune descrizioni ma non è stato verificato in nessun abstract: non va usato come dato.",
+    "Dose umana abituale: non riportata negli abstract letti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "acido-pachimico",
+        "nome": "Acido pachimico",
+        "classe": "Triterpenoide lanostanico",
+        "note": "Componente triterpenico principale; in vitro e negli animali ha mostrato effetti antitumorali, renoprotettivi e neuroprotettivi."
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi (acido poricoico A e altri)",
+        "classe": "Triterpenoidi",
+        "note": "120 triterpenoidi riportati; l'acido poricoico A inibisce la crescita tumorale in xenotrapianti nel topo."
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Polisaccaridi (beta-glucani)",
+        "classe": "Polisaccaridi",
+        "note": "Componente più abbondante; in topi con colite protettivi in modelli sperimentali."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Rassegne su composizione e farmacologia della Poria descrivono effetti antiossidanti, antinfiammatori, immunomodulanti e antitumorali dei triterpenoidi e dei polisaccaridi, quasi tutti in modelli preclinici.",
+        "fonti": [
+          "lei2025",
+          "guo2025",
+          "nie2020",
+          "lai2025"
+        ]
+      },
+      {
+        "testo": "L'acido pachimico attenua nel topo la nefropatia da fruttosio attivando Nrf2/GPX-4 e inibendo la ferroptosi; nel ratto riduce il volume di infarto cerebrale dopo riperfusione con tPA.",
+        "fonti": [
+          "zhang2025-40864644",
+          "wu2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 40 adulti con HIV: terapia antiretrovirale più un decotto di sette erbe (con Poria) contro la sola terapia; CD4+ a 6-12 mesi 37,58 contro 30,25 cellule/µL. Poria non isolata.",
+        "fonti": [
+          "zhang2026"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 28 studi (2813 pazienti) sulla formula Guizhi Fuling (contiene Poria) con mifepristone a basso dosaggio: riduzione di volume dei miomi e flusso mestruale. Poria non isolata; qualità da molto bassa a moderata.",
+        "fonti": [
+          "lei2023"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 16 studi (1385 pazienti) sulla sindrome dell'ovaio policistico: la formula Guizhi Fuling aggiunta alla terapia occidentale aumenta ovulazione (RR 1,24) e gravidanza (RR 1,53). Poria non isolata.",
+        "fonti": [
+          "rong2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da Salmonella: polisaccaridi di Poria a 100, 200 e 400 mg/kg migliorano la barriera intestinale e riducono IL-6 e TNF-alfa.",
+        "fonti": [
+          "cheng2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Test di genotossicità in vitro (Ames e micronucleo) su un materiale di Poria: negativi.",
+        "fonti": [
+          "sun2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "renale",
+        "livello": "tradizionale",
+        "sintesi": "Uso diuretico confermato da più rassegne della letteratura tradizionale; nessun studio randomizzato su Poria da sola. Esistono prove preliminari per la formula Guizhi Fuling in altre indicazioni.",
+        "fonti": [
+          "guo2025",
+          "xiong2025",
+          "li2022"
+        ]
+      },
+      {
+        "area": "ginecologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Meta-analisi su formule con Poria (Guizhi Fuling) in miomi e PCOS; il merito della sola Poria non è separabile e la qualità degli studi è bassa.",
+        "fonti": [
+          "lei2023",
+          "rong2023"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un piccolo studio con decotto multi-erba su persone con HIV; non attribuibile alla sola Poria.",
+        "fonti": [
+          "zhang2026"
+        ]
+      },
+      {
+        "area": "sonno-stress",
+        "livello": "tradizionale",
+        "sintesi": "Uso tradizionale «per calmare lo Shen» riportato in rassegne; una revisione narrativa sul sonno non riporta studi randomizzati su Poria isolata.",
+        "fonti": [
+          "xiong2025",
+          "li2026",
+          "he2026"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Acidi pachimico e poricoico A inibiscono la crescita tumorale in cellule e topi.",
+        "fonti": [
+          "xiao2024",
+          "sun2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio randomizzato su Poria come singola sostanza: le prove umane riguardano formule multi-erba.",
+      "Prove prevalentemente precliniche, spesso di gruppi cinesi.",
+      "Dose umana standard non riportata negli abstract letti.",
+      "Sicurezza in anziani polimedicati quasi assente."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non sono stati trovati segnali di tossicità specifici. I rischi noti riguardano la qualità: fumigazione con zolfo e contaminazione da metalli pesanti nel prodotto commerciale.",
+    "controindicazioni": [
+      {
+        "testo": "Persone con ritenzione idrica da malattie renali o cardiache, o in terapia diuretica: non usare senza parere medico.",
+        "fonti": []
+      },
+      {
+        "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso a scopo terapeutico.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione farmacologica specifica trovata in PubMed. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare con diuretici e antipertensivi.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Formula Guizhi Fuling (contiene Poria): reazioni avverse nell'1,99% in monoterapia e nell'8,21% in associazione; nessuna reazione grave. Non attribuibile alla sola Poria.",
+        "fonti": [
+          "wang2018"
+        ]
+      },
+      {
+        "testo": "Nello studio sugli adulti con HIV gli eventi avversi sono stati simili tra i gruppi.",
+        "fonti": [
+          "zhang2026"
+        ]
+      }
+    ],
+    "note": "Rischi di qualità: fumigazione con zolfo e contaminazione da metalli pesanti sono criticità da standardizzare. Arsenico, cadmio e piombo negli sclerozi di Wolfiporia extensa dello Yunnan sono risultati sotto i limiti OMS."
+  },
+  "termini": [
+    "drenaggio-umidita",
+    "milza-stomaco",
+    "shen",
+    "triterpenoidi",
+    "acido-pachimico",
+    "beta-glucani"
+  ],
+  "slug": "wolfiporia-cocos"
+}

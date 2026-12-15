@@ -201,5 +201,1326 @@
     "anno": "1994",
     "verifica": "da-verificare",
     "nota": "Rivista di chimica non indicizzata in PubMed: verificare i dati bibliografici all'origine."
+  },
+  {
+    "id": "ben-cao-bei-yao",
+    "tipo": "antica",
+    "categoria": "classico",
+    "citazione": "Wang Ang 汪昂, Ben Cao Bei Yao 本草备要 (Elementi essenziali di Materia Medica), 1694. Tradizionalmente indicato come uno dei primi testi di materia medica cinese a registrare il Dongchongxiacao.",
+    "anno": "1694",
+    "verifica": "da-verificare",
+    "nota": "Attribuzione della prima attestazione e passo esatto da verificare su un'edizione di riferimento."
+  },
+  {
+    "id": "nci-pdq-funghi",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "National Cancer Institute, PDQ Medicinal Mushrooms (Integrative, Alternative, and Complementary Therapies). Scheda informativa per professionisti sanitari.",
+    "anno": "aggiornamento continuo",
+    "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq",
+    "verifica": "da-verificare",
+    "nota": "Il dominio non era consultabile dalla sessione: riferimento letto solo come estratto di ricerca. Verificare sul testo."
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lo HC, et al. A Systematic Review of the Mysterious Caterpillar Fungus Ophiocordyceps sinensis in Dong-ChongXiaCao (Dong Chong Xia Cao) and Related Bioactive Ingredients. J Tradit Complement Med. 2013;3(1):16-32.",
+    "anno": "2013",
+    "doi": "10.4103/2225-4110.106538",
+    "pmid": "24716152",
+    "verifica": "pubmed",
+    "id": "lo2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Li Y, et al. Cordyceps: Alleviating ischemic cardiovascular and cerebrovascular injury - A comprehensive review. J Ethnopharmacol. 2024;332:118321.",
+    "anno": "2024",
+    "doi": "10.1016/j.jep.2024.118321",
+    "pmid": "38735418",
+    "verifica": "pubmed",
+    "id": "li2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Tan W, et al. Potential Therapeutic Strategies for Renal Fibrosis: Cordyceps and Related Products. Front Pharmacol. 2022;13:932172.",
+    "anno": "2022",
+    "doi": "10.3389/fphar.2022.932172",
+    "pmid": "35873549",
+    "verifica": "pubmed",
+    "id": "tan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Yao L, et al. A systematic review on polysaccharides from fermented Cordyceps sinensis: Advances in the preparation, structural characterization, bioactivities, structure-activity relationships. Int J Biol Macromol. 2024;282(Pt 5):137275.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.137275",
+    "pmid": "39510481",
+    "verifica": "pubmed",
+    "id": "yao2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Zhang HW, et al. Cordyceps sinensis (a traditional Chinese medicine) for treating chronic kidney disease. Cochrane Database Syst Rev. 2014;(12):CD008353.",
+    "anno": "2014",
+    "doi": "10.1002/14651858.CD008353.pub2",
+    "pmid": "25519252",
+    "verifica": "pubmed",
+    "id": "zhang2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Yan G, et al. The effects of Ophiocordyceps sinensis combined with ACEI/ARB on diabetic kidney disease: A systematic review and meta-analysis. Phytomedicine. 2023;108:154531.",
+    "anno": "2023",
+    "doi": "10.1016/j.phymed.2022.154531",
+    "pmid": "36375237",
+    "verifica": "pubmed",
+    "id": "yan2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Xue X, et al. Ophiocordyceps sinensis preparations combined with the renin-angiotensin system inhibitor for diabetic kidney disease treatment: an umbrella review of systematic reviews and network meta-analysis. Front Pharmacol. 2024;15:1360633.",
+    "anno": "2024",
+    "doi": "10.3389/fphar.2024.1360633",
+    "pmid": "38716236",
+    "verifica": "pubmed",
+    "id": "xue2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Liu M, et al. Effects and safety of Ophiocordyceps sinensis preparation in the adjuvant treatment for dialysis patients: a systematic review and meta-analysis. Front Pharmacol. 2024;15:1360997.",
+    "anno": "2024",
+    "doi": "10.3389/fphar.2024.1360997",
+    "pmid": "39101133",
+    "verifica": "pubmed",
+    "id": "liu2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Shu X, et al. Efficacy and safety of Cordyceps sinensis (Hirsutella sinensis, Cs-C-Q80) in chronic bronchitis. Front Pharmacol. 2024;15:1428216.",
+    "anno": "2024",
+    "doi": "10.3389/fphar.2024.1428216",
+    "pmid": "39193337",
+    "verifica": "pubmed",
+    "id": "shu2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ma G, Jin Y. Therapeutic efficacy and pharmacological mechanism of Bailing capsule on chronic obstructive pulmonary disease: a meta-analysis and network pharmacology. Pharm Biol. 2024;62(1):803-817.",
+    "anno": "2024",
+    "doi": "10.1080/13880209.2024.2415643",
+    "pmid": "39460586",
+    "verifica": "pubmed",
+    "id": "ma2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Wei M, et al. Efficacy and safety of Ophiocordyceps sinensis in the treatment of Hashimoto's thyroiditis: a systematic review and meta-analysis. Front Pharmacol. 2023;14:1272124.",
+    "anno": "2023",
+    "doi": "10.3389/fphar.2023.1272124",
+    "pmid": "37854714",
+    "verifica": "pubmed",
+    "id": "wei2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Dewi L, et al. Cordyceps sinensis accelerates stem cell recruitment to human skeletal muscle after exercise. Food Funct. 2024;15(8):4010-4020.",
+    "anno": "2024",
+    "doi": "10.1039/d3fo03770c",
+    "pmid": "38501161",
+    "verifica": "pubmed",
+    "id": "dewi2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Siwek M, et al. Harder, better, faster, stronger? Retrospective chart review of adverse events of interactions between adaptogens and antidepressant drugs. Front Pharmacol. 2023;14:1271776.",
+    "anno": "2023",
+    "doi": "10.3389/fphar.2023.1271776",
+    "pmid": "37829299",
+    "verifica": "pubmed",
+    "id": "siwek2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Bee Yean O, Zoriah A. Efficacy of Cordyceps sinensis as an adjunctive treatment in hemodialysis patients: a systematic review and Meta-analysis. J Tradit Chin Med. 2019;39(1):1-14.",
+    "anno": "2019",
+    "pmid": "32186018",
+    "verifica": "pubmed",
+    "id": "beeyean2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Raethong N, et al. Optimizing cultivation of Cordyceps militaris for fast growth and cordycepin overproduction using rational design of synthetic media. Comput Struct Biotechnol J. 2020;18:1-8.",
+    "anno": "2020",
+    "doi": "10.1016/j.csbj.2019.11.003",
+    "pmid": "31890138",
+    "verifica": "pubmed",
+    "id": "raethong2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang W, et al. Cordyceps militaris alleviates COPD by regulating amino acid metabolism, gut microbiota and short chain fatty acids. J Ethnopharmacol. 2025;346:119701.",
+    "anno": "2025",
+    "doi": "10.1016/j.jep.2025.119701",
+    "pmid": "40147677",
+    "verifica": "pubmed",
+    "id": "zhang2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lee CT, et al. Trends in the Immunomodulatory Effects of Cordyceps militaris: Total Extracts, Polysaccharides and Cordycepin. Front Pharmacol. 2020;11:575704.",
+    "anno": "2020",
+    "doi": "10.3389/fphar.2020.575704",
+    "pmid": "33328984",
+    "verifica": "pubmed",
+    "id": "lee2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Phull AR, Ahmed M, Park HJ. Cordyceps militaris as a Bio Functional Food Source: Pharmacological Potential, Anti-Inflammatory Actions and Related Molecular Mechanisms. Microorganisms. 2022;10(2):405.",
+    "anno": "2022",
+    "doi": "10.3390/microorganisms10020405",
+    "pmid": "35208860",
+    "verifica": "pubmed",
+    "id": "phull2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Ontawong A, et al. A randomized controlled clinical trial examining the effects of Cordyceps militaris beverage on the immune response in healthy adults. Sci Rep. 2024;14(1):7994.",
+    "anno": "2024",
+    "doi": "10.1038/s41598-024-58742-z",
+    "pmid": "38580687",
+    "verifica": "pubmed",
+    "id": "ontawong2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Jung SJ, et al. Immunomodulatory effects of a mycelium extract of Cordyceps (Paecilomyces hepiali; CBG-CS-2): a randomized and double-blind clinical trial. BMC Complement Altern Med. 2019;19(1):77.",
+    "anno": "2019",
+    "doi": "10.1186/s12906-019-2483-y",
+    "pmid": "30925876",
+    "verifica": "pubmed",
+    "id": "jung2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Farzan H, Koushkie Jahromi M. Acute Cordyceps militaris supplementation and elevated resting oxygen uptake with faster reaction times: A randomized crossover trial. PLoS One. 2026;21(7):e0351725.",
+    "anno": "2026",
+    "doi": "10.1371/journal.pone.0351725",
+    "pmid": "42455764",
+    "verifica": "pubmed",
+    "id": "farzan2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wei P, et al. Cordycepin confers long-term neuroprotection via inhibiting neutrophil infiltration and neuroinflammation after traumatic brain injury. J Neuroinflammation. 2021;18(1):137.",
+    "anno": "2021",
+    "doi": "10.1186/s12974-021-02188-x",
+    "pmid": "34130727",
+    "verifica": "pubmed",
+    "id": "wei2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Fritz H, et al. Polysaccharide K and Coriolus versicolor extracts for lung cancer: a systematic review. Integr Cancer Ther. 2015;14(3):201-11.",
+    "anno": "2015",
+    "doi": "10.1177/1534735415572883",
+    "pmid": "25784670",
+    "verifica": "pubmed",
+    "id": "fritz2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Ramberg JE, Nelson ED, Sinnott RA. Immunomodulatory dietary polysaccharides: a systematic review of the literature. Nutr J. 2010;9:54.",
+    "anno": "2010",
+    "doi": "10.1186/1475-2891-9-54",
+    "pmid": "21087484",
+    "verifica": "pubmed",
+    "id": "ramberg2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Pilkington K, et al. Coriolus (Trametes) versicolor mushroom to reduce adverse effects from chemotherapy or radiotherapy in people with colorectal cancer. Cochrane Database Syst Rev. 2022;11:CD012053.",
+    "anno": "2022",
+    "doi": "10.1002/14651858.CD012053.pub2",
+    "pmid": "36445793",
+    "verifica": "pubmed",
+    "id": "pilkington2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Zhong L, et al. Coriolus Versicolor and Ganoderma Lucidum Related Natural Products as an Adjunct Therapy for Cancers: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Front Pharmacol. 2019;10:703.",
+    "anno": "2019",
+    "doi": "10.3389/fphar.2019.00703",
+    "pmid": "31333449",
+    "verifica": "pubmed",
+    "id": "zhong2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Chay WY, et al. Coriolus versicolor (Yunzhi) Use as Therapy in Advanced Hepatocellular Carcinoma Patients with Poor Liver Function or Who Are Unfit for Standard Therapy. J Altern Complement Med. 2017;23(8):648-652.",
+    "anno": "2017",
+    "doi": "10.1089/acm.2016.0136",
+    "pmid": "28375640",
+    "verifica": "pubmed",
+    "id": "chay2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Serrano L, et al. Efficacy of a Coriolus versicolor-Based Vaginal Gel in Women With Human Papillomavirus-Dependent Cervical Lesions: The PALOMA Study. J Low Genit Tract Dis. 2021;25(2):130-136.",
+    "anno": "2021",
+    "doi": "10.1097/LGT.0000000000000596",
+    "pmid": "33746195",
+    "verifica": "pubmed",
+    "id": "serrano2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Criscuolo AA, et al. Therapeutic Efficacy of a Coriolus versicolor-Based Vaginal Gel in Women with Cervical Uterine High-Risk HPV Infection: A Retrospective Observational Study. Adv Ther. 2021;38(2):1202-1211.",
+    "anno": "2021",
+    "doi": "10.1007/s12325-020-01594-6",
+    "pmid": "33367986",
+    "verifica": "pubmed",
+    "id": "criscuolo2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Tuncer H, et al. High-Risk Human Papillomavirus Clearance with a Coriolus versicolor-Based Vaginal Gel. Diseases. 2026;14(5):156.",
+    "anno": "2026",
+    "doi": "10.3390/diseases14050156",
+    "pmid": "42187868",
+    "verifica": "pubmed",
+    "id": "tuncer2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Pareja R, et al. FIGO/IGCS statement on the efficacy of topical treatments for high-risk human papillomavirus in preventing CIN 3+ lesions. Int J Gynaecol Obstet. 2026;175(1):18-25.",
+    "anno": "2026",
+    "doi": "10.1002/ijgo.71285",
+    "pmid": "42677467",
+    "verifica": "pubmed",
+    "id": "pareja2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Cortes J, et al. Rapid Systematic Review-Informed Multidisciplinary Expert Consensus on the Management of HPV-Positive Women with Low-Grade Cervical Lesions and the Role of a Coriolus versicolor-Based Vaginal Treatment. Medicina (Kaunas). 2026;62(7).",
+    "anno": "2026",
+    "doi": "10.3390/medicina62071283",
+    "pmid": "42512825",
+    "verifica": "pubmed",
+    "id": "cortes2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Narayanan S, et al. Medicinal Mushroom Supplements in Cancer: A Systematic Review of Clinical Studies. Curr Oncol Rep. 2023;25(6):569-587.",
+    "anno": "2023",
+    "doi": "10.1007/s11912-023-01408-2",
+    "pmid": "36995535",
+    "verifica": "pubmed",
+    "id": "narayanan2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Barros AB, Ferrao J, Fernandes T. A safety assessment of Coriolus versicolor biomass as a food supplement. Food Nutr Res. 2016;60:29953.",
+    "anno": "2016",
+    "doi": "10.3402/fnr.v60.29953",
+    "pmid": "26969586",
+    "verifica": "pubmed",
+    "id": "barros2016"
+  },
+  {
+    "id": "frontiers-chaga-2023",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Articolo di rassegna su Inonotus obliquus (Chaga), Frontiers in Pharmacology 2023, DOI 10.3389/fphar.2023.1273786. Citato dalla tradizione popolare russo-siberiana per vermi intestinali, tubercolosi e malattie epatiche.",
+    "anno": "2023",
+    "doi": "10.3389/fphar.2023.1273786",
+    "verifica": "da-verificare",
+    "nota": "Letto solo come estratto di ricerca web, non tramite PubMed: autori, titolo e passaggio sulla tradizione popolare vanno verificati."
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Szychowski KA, Skóra B, Pomianek T, Gmiński J. Inonotus obliquus - from folk medicine to clinical use. J Tradit Complement Med. 2021;11(4):293-302.",
+    "anno": "2021",
+    "doi": "10.1016/j.jtcme.2020.08.003",
+    "pmid": "34195023",
+    "verifica": "pubmed",
+    "id": "szychowski2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ern PTY, Quan TY, Yee FS, Yin ACY. Therapeutic properties of Inonotus obliquus (Chaga mushroom): A review. Mycology. 2024;15(2):144-161.",
+    "anno": "2024",
+    "doi": "10.1080/21501203.2023.2260408",
+    "pmid": "38813471",
+    "verifica": "pubmed",
+    "id": "ern2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Feng Y, Liu J, Gong L, Han Z, Zhang Y, Li R, Liao H. Inonotus obliquus (Chaga) against HFD/STZ-induced glucolipid metabolism disorders and abnormal renal functions by regulating NOS-cGMP-PDE5 signaling pathway. Chin J Nat Med. 2024;22(7):619-631.",
+    "anno": "2024",
+    "doi": "10.1016/S1875-5364(24)60571-6",
+    "pmid": "39059831",
+    "verifica": "pubmed",
+    "id": "feng2024a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ye X, Wu K, Xu L, Cen Y, Ni J, Chen J, Zheng W, Liu W. Methanol extract of Inonotus obliquus improves type 2 diabetes mellitus through modifying intestinal flora. Front Endocrinol (Lausanne). 2022;13:1103972.",
+    "anno": "2022",
+    "doi": "10.3389/fendo.2022.1103972",
+    "pmid": "36686454",
+    "verifica": "pubmed",
+    "id": "ye2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han Z, Gong L, Xue Y, Wang R, Liu J, Wang X, Zhao W, Liao H, Li R. Effects of Inonotus obliquus on ameliorating podocyte injury in ORG mice through TNF pathway and prediction of active compounds. Front Pharmacol. 2024;15:1426917.",
+    "anno": "2024",
+    "doi": "10.3389/fphar.2024.1426917",
+    "pmid": "39234117",
+    "verifica": "pubmed",
+    "id": "han2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han Z, Ding S, Wang R, Wang X, Zhao W, Hao R, Li R, Liao H. Trametenolic acid alleviates folic acid-induced renal fibrosis by inhibiting TGF-β1 to regulate M2a/M2c macrophage polarization. Front Pharmacol. 2026;17:1946691.",
+    "anno": "2026",
+    "doi": "10.3389/fphar.2026.1946691",
+    "pmid": "43169772",
+    "verifica": "pubmed",
+    "id": "han2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng Y, Zhang Y, Wang R, Wang X, Liu X, Liao H, Li R. Inonotus obliquus (chaga) ameliorates folic acid-induced renal fibrosis in mice: the crosstalk analysis among PT cells, macrophages and T cells based on single-cell sequencing. Front Pharmacol. 2025;16:1556739.",
+    "anno": "2025",
+    "doi": "10.3389/fphar.2025.1556739",
+    "pmid": "40160460",
+    "verifica": "pubmed",
+    "id": "peng2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Nieman DC, Sakaguchi CA, Williams JC, Mulani FA, Shivprasad Suresh P, Omar AM, Zhang Q. Beet supplementation mitigates post-exercise inflammation. Front Nutr. 2024;11:1408804.",
+    "anno": "2024",
+    "doi": "10.3389/fnut.2024.1408804",
+    "pmid": "38873567",
+    "verifica": "pubmed",
+    "id": "nieman2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lu Y, Jia Y, Xue Z, Li N, Liu J, Chen H. Recent Developments in Inonotus obliquus (Chaga mushroom) Polysaccharides: Isolation, Structural Characteristics, Biological Activities and Application. Polymers. 2021;13(9):1441.",
+    "anno": "2021",
+    "doi": "10.3390/polym13091441",
+    "pmid": "33947037",
+    "verifica": "pubmed",
+    "id": "lu2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Kwon O, Kim Y, Paek JH, Park WY, Han S, Sin H, Jin K. Chaga mushroom-induced oxalate nephropathy that clinically manifested as nephrotic syndrome: A case report. Medicine (Baltimore). 2022;101(10):e28997.",
+    "anno": "2022",
+    "doi": "10.1097/MD.0000000000028997",
+    "pmid": "35451393",
+    "verifica": "pubmed",
+    "id": "kwon2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Lee S, Lee HY, Park Y, Ko EJ, Ban TH, Chung BH, Lee HS, Yang CW. Development of End Stage Renal Disease after Long-Term Ingestion of Chaga Mushroom: Case Report and Review of Literature. J Korean Med Sci. 2020;35(19):e122.",
+    "anno": "2020",
+    "doi": "10.3346/jkms.2020.35.e122",
+    "pmid": "32419395",
+    "verifica": "pubmed",
+    "id": "lee2020-32419395"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Shen S, Liu SL, Jiang JH, Zhou LW. Addressing widespread misidentifications of traditional medicinal mushrooms in Sanghuangporus (Basidiomycota) through ITS barcoding and designation of reference sequences. IMA Fungus. 2021;12(1):10.",
+    "anno": "2021",
+    "doi": "10.1186/s43008-021-00059-x",
+    "pmid": "33853671",
+    "verifica": "pubmed",
+    "id": "shen2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lu J, Su M, Zhou X, Li D, Niu X, Wang Y. Research Progress of Bioactive Components in Sanghuangporus spp. Molecules. 2024;29(6):1195.",
+    "anno": "2024",
+    "doi": "10.3390/molecules29061195",
+    "pmid": "38542832",
+    "verifica": "pubmed",
+    "id": "lu2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Peng SY, He J, Jiang GZ, Ding C, Jiang PC, Gong J, Li X, Cui PW. [Mycology, chemical components, bioactivities, and fermentation process regulation of Sanghuang: a review]. Zhongguo Zhong Yao Za Zhi. 2024;49(24):6635-6659.",
+    "anno": "2024",
+    "doi": "10.19540/j.cnki.cjcmm.20240812.201",
+    "pmid": "39805753",
+    "verifica": "pubmed",
+    "id": "peng2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ma X, Chen X, Liu G, Xiao J, Zhao Y, Gong N. Sanghuang polysaccharides as emerging immunomodulators: linking molecular structure, immune recognition and the gut microbiota-immune axis. Front Immunol. 2026;17:1991956.",
+    "anno": "2026",
+    "doi": "10.3389/fimmu.2026.1991956",
+    "pmid": "43061434",
+    "verifica": "pubmed",
+    "id": "ma2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Liang H, Ma Y, Zhao Y, Qayyum N, He F, Tian J, Sun X, Li B, Wang Y, Wu M, Liu G. A Review on the Extraction, Structural Analysis, and Antitumor Mechanisms of Sanghuangporus Polysaccharides. Foods. 2025;14(4):707.",
+    "anno": "2025",
+    "doi": "10.3390/foods14040707",
+    "pmid": "40002150",
+    "verifica": "pubmed",
+    "id": "liang2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Lim Y, Song TJ, Hwang W, Kim JY, Lee D, Kim YJ, Kwon O. Synergistic Effects of Sanghuang-Danshen Bioactives on Arterial Stiffness in a Randomized Clinical Trial of Healthy Smokers: An Integrative Approach to in silico Network Analysis. Nutrients. 2019;11(1):108.",
+    "anno": "2019",
+    "doi": "10.3390/nu11010108",
+    "pmid": "30621047",
+    "verifica": "pubmed",
+    "id": "lim2019a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Jung GH, Kang JH. Efficacy of Phellinus linteus (sanghuang) extract for improving immune functions: Study protocol for a randomized, double-blinded, placebo-controlled pilot trial. Medicine (Baltimore). 2020;99(3):e18829.",
+    "anno": "2020",
+    "doi": "10.1097/MD.0000000000018829",
+    "pmid": "32011496",
+    "verifica": "pubmed",
+    "id": "jung2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Ku YH, Lee H, Ryu HY, Park HJ, Shin MR, Kang JH. A clinical pilot study to evaluate the efficacy of oral intake of Phellinus linteus (sanghuang) extract on knee joint and articular cartilage: Study protocol clinical trial. Medicine (Baltimore). 2020;99(8):e18912.",
+    "anno": "2020",
+    "doi": "10.1097/MD.0000000000018912",
+    "pmid": "32080074",
+    "verifica": "pubmed",
+    "id": "ku2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Ku YH, Lee H, Ryu HY, Kang JH. Clinical trial to analyze the effects of oral intake of Phellinus linteus (sanghuang) extract on immune function: a study protocol for a randomized, double-blind controlled trial. Trials. 2021;22:849.",
+    "anno": "2021",
+    "doi": "10.1186/s13063-021-05740-5",
+    "pmid": "34838112",
+    "verifica": "pubmed",
+    "id": "ku2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Lim Y, Hwang W, Kim JY, Lee CH, Kim YJ, Lee D, Kwon O. Synergistic mechanisms of Sanghuang-Danshen phytochemicals on postprandial vascular dysfunction in healthy subjects: A network biology approach based on a clinical trial. Sci Rep. 2019;9:9746.",
+    "anno": "2019",
+    "doi": "10.1038/s41598-019-46289-3",
+    "pmid": "31278329",
+    "verifica": "pubmed",
+    "id": "lim2019b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ganesan N, Baskaran R, Velmurugan BK, Thanh NC. Antrodia cinnamomea-An updated minireview of its bioactive components and biological activity. J Food Biochem. 2019;43(8):e12936.",
+    "anno": "2019",
+    "doi": "10.1111/jfbc.12936",
+    "pmid": "31368557",
+    "verifica": "pubmed",
+    "id": "ganesan2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu X, Wang Q, Yu S, Li Y, Zhong H, Zhang Y, Guan R. Antroquinonol against alcoholic liver injury by reducing oxidative stress and regulating gut microbiota in rats. J Sci Food Agric. 2026 (epub 2026-12-06).",
+    "anno": "2026",
+    "doi": "10.1002/jsfa.71291",
+    "pmid": "43144988",
+    "verifica": "pubmed",
+    "id": "liu2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang LY, Hsu CH, Cheng YW, Chen KW, Chou SC, Chen YR, Chen YT, Deng CR, Chen IC, Kuo MF, Wang KC. Antroquinonol mitigates Tau hyperphosphorylation, neuronal damage and cognitive impairments in a chronic cerebral ischemia rat model. Biomed Pharmacother. 2025;189:118271.",
+    "anno": "2025",
+    "doi": "10.1016/j.biopha.2025.118271",
+    "pmid": "40544750",
+    "verifica": "pubmed",
+    "id": "yang2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chang TC, Yeh CT, Adebayo BO, Lin YC, Deng L, Rao YK, Huang CC, Lee WH, Wu AT, Hsiao M, Wu CH, Wang LS, Tzeng YM. 4-Acetylantroquinonol B inhibits colorectal cancer tumorigenesis and suppresses cancer stem-like phenotype. Toxicol Appl Pharmacol. 2015;288(2):258-268.",
+    "anno": "2015",
+    "doi": "10.1016/j.taap.2015.07.025",
+    "pmid": "26235807",
+    "verifica": "pubmed",
+    "id": "chang2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Yen YT, Park JH, Kang SH, Su T, Cheng H, Wen WC, Lin SS, Tai YL, Chen PN, Tsai SC. Clinical Benefits of Golden-Antrodia Camphorata Containing Antroquinonol in Liver Protection and Liver Fat Reduction After Alcoholic Hepatitis. Front Pharmacol. 2022;13:757494.",
+    "anno": "2022",
+    "doi": "10.3389/fphar.2022.757494",
+    "pmid": "35800453",
+    "verifica": "pubmed",
+    "id": "yen2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Ho CY, Kuan CM, Hsu PK. Hepatoprotective effect of Antrodia Cinnamomea mycelia extract in subhealth Japanese adults: a randomized, double-blind, placebo-controlled clinical study. J Diet Suppl. 2023;20(6):939-949.",
+    "anno": "2023",
+    "doi": "10.1080/19390211.2022.2152147",
+    "pmid": "36476310",
+    "verifica": "pubmed",
+    "id": "ho2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Chiou YL, Chyau CC, Li TJ, Kuo CF, Kang YY, Chen CC, Ko WS. Hepatoprotective Effect of Antrodia cinnamomea Mycelium in Patients with Nonalcoholic Steatohepatitis: A Randomized, Double-Blind, Placebo-Controlled Trial. J Am Coll Nutr. 2021;40(4):349-357.",
+    "anno": "2021",
+    "doi": "10.1080/07315724.2020.1779850",
+    "pmid": "32657670",
+    "verifica": "pubmed",
+    "id": "chiou2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Chen WTL, Yang TS, Chen HC, Chen HH, Chiang HC, Lin TC, Yeh CH, Ke TW, Chen JS, Hsiao KH, Kuo ML. Effectiveness of a novel herbal agent MB-6 as a potential adjunct to 5-fluoracil-based chemotherapy in colorectal cancer. Nutr Res. 2014;34(7):585-594.",
+    "anno": "2014",
+    "doi": "10.1016/j.nutres.2014.06.010",
+    "pmid": "25150117",
+    "verifica": "pubmed",
+    "id": "chen2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma Y, Wang Y, Anwaier G, Tuerdi N, Wu Y, Huang Y, Qin B, Ma H, Zhang Q, Wu D, Zeng K, Qi R. Antrodia cinnamomea triterpenoids attenuate cardiac hypertrophy via the SNW1/RXR/ALDH2 axis. Redox Biol. 2024;78:103437.",
+    "anno": "2024",
+    "doi": "10.1016/j.redox.2024.103437",
+    "pmid": "39591904",
+    "verifica": "pubmed",
+    "id": "ma2024-39591904"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "He X, et al. Polysaccharides in Grifola frondosa mushroom and their health promoting properties: A review. Int J Biol Macromol. 2017;101:910-921.",
+    "anno": "2017",
+    "doi": "10.1016/j.ijbiomac.2017.03.177",
+    "pmid": "28366857",
+    "verifica": "pubmed",
+    "id": "he2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Cui FJ. Grifola frondosa polysaccharides: A review on structure/activity, biosynthesis and engineering strategies. Int J Biol Macromol. 2024;257(Pt 1):128584.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2023.128584",
+    "pmid": "38056754",
+    "verifica": "pubmed",
+    "id": "cui2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wu JY, et al. Bioactive Ingredients and Medicinal Values of Grifola frondosa (Maitake). Foods. 2021;10(1):95.",
+    "anno": "2021",
+    "doi": "10.3390/foods10010095",
+    "pmid": "33466429",
+    "verifica": "pubmed",
+    "id": "wu2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Zhao F, et al. Antitumor activities of Grifola frondosa (Maitake) polysaccharide: a meta-analysis based on preclinical evidence [titolo completo da verificare sul DOI]. J Ethnopharmacol. 2021;280:114395.",
+    "anno": "2021",
+    "doi": "10.1016/j.jep.2021.114395",
+    "pmid": "34271115",
+    "verifica": "pubmed",
+    "id": "zhaof2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Jogi EM, et al. Maitake Mushroom (Grifola frondosa) Enhances Cognitive Function in Healthy Older Japanese: A Randomized, Double-Blind, Placebo-Controlled Trial. J Nutr Sci Vitaminol (Tokyo). 2026;72(2):163-175.",
+    "anno": "2026",
+    "doi": "10.3177/jnsv.72.163",
+    "pmid": "42055721",
+    "verifica": "pubmed",
+    "id": "jogi2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Hu Q, et al. Effect of Maitake D-fraction in advanced laryngeal and pharyngeal cancers during concurrent chemoradiotherapy. Acta Biochim Pol. 2022;69(3):625-632.",
+    "anno": "2022",
+    "doi": "10.18388/abp.2020_5996",
+    "pmid": "36070433",
+    "verifica": "pubmed",
+    "id": "hu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Deng G, et al. A phase I/II trial of a polysaccharide extract from Grifola frondosa (Maitake mushroom) in breast cancer patients. J Cancer Res Clin Oncol. 2009;135(9):1215-21.",
+    "anno": "2009",
+    "doi": "10.1007/s00432-009-0562-z",
+    "pmid": "19253021",
+    "verifica": "pubmed",
+    "id": "deng2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Chen JT, et al. Maitake mushroom (Grifola frondosa) extract induces ovulation in patients with polycystic ovary syndrome: a po [titolo troncato nel metadato: verificare sul DOI]. J Altern Complement Med. 2010;16(12):1295-9.",
+    "anno": "2010",
+    "doi": "10.1089/acm.2009.0696",
+    "pmid": "21034160",
+    "verifica": "pubmed",
+    "id": "chen2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Masuda Y, et al. Maitake mushroom supplementation modulates upper respiratory symptoms and immune responses in healthy adults. Food Funct. 2026;17(18):8114-8126.",
+    "anno": "2026",
+    "doi": "10.1039/d6fo01593j",
+    "pmid": "42627298",
+    "verifica": "pubmed",
+    "id": "masuda2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Zhang M, et al. Mushroom polysaccharide lentinan for treating different types of cancers: A review of 12 years clinical studies. Prog Mol Biol Transl Sci. 2019;163:297-328.",
+    "anno": "2019",
+    "doi": "10.1016/bs.pmbts.2019.02.013",
+    "pmid": "31030752",
+    "verifica": "pubmed",
+    "id": "zhangm2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Chihara G, et al. Antitumor and metastasis-inhibitory activities of lentinan as an immunomodulator: an overview. Cancer Detect Prev Suppl. 1987;1:423-43.",
+    "anno": "1987",
+    "pmid": "3319150",
+    "verifica": "pubmed",
+    "id": "chihara1987"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Choi JY, et al. Active Hexose Correlated Compound (AHCC) Inhibits the Proliferation of Ovarian Cancer Cells by Suppressing Signal Transducer and Activator of Transcription 3 (STAT3) Activation. Nutr Cancer. 2018;70(1):109-115.",
+    "anno": "2018",
+    "doi": "10.1080/01635581.2018.1380203",
+    "pmid": "29111786",
+    "verifica": "pubmed",
+    "id": "choi2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Merchand-Reyes G, et al. Active Hexose-Correlated Compound Shows Direct and Indirect Effects against Chronic Lymphocytic Leukemia. Nutrients. 2023;15(24):5138.",
+    "anno": "2023",
+    "doi": "10.3390/nu15245138",
+    "pmid": "38140397",
+    "verifica": "pubmed",
+    "id": "merchandreyes2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Oba K, et al. Individual patient based meta-analysis of lentinan for unresectable/recurrent gastric cancer. Anticancer Res. 2009;29(7):2739-45.",
+    "anno": "2009",
+    "pmid": "19596954",
+    "verifica": "pubmed",
+    "id": "oba2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Wang Y, et al. Systematic review and meta-analysis on the efficacy and safety of Injectable Lentinan combined with chemotherapy in the treatment of gastric cancer. Phytomedicine. 2024;123:155242.",
+    "anno": "2024",
+    "doi": "10.1016/j.phymed.2023.155242",
+    "pmid": "38100922",
+    "verifica": "pubmed",
+    "id": "wangy2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Zhao C, et al. Lentinan combined with cisplatin for the treatment of non-small cell lung cancer. Medicine (Baltimore). 2021;100(12):e25220.",
+    "anno": "2021",
+    "doi": "10.1097/MD.0000000000025220",
+    "pmid": "33761711",
+    "verifica": "pubmed",
+    "id": "zhaoc2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Wakui A, et al. [Randomized study of lentinan on patients with advanced gastric and colorectal cancer. Tohoku Lentinan Study Group] (in giapponese). Gan To Kagaku Ryoho. 1986;13(4 Pt 1):1050-9.",
+    "anno": "1986",
+    "pmid": "3083785",
+    "verifica": "pubmed",
+    "id": "wakui1986"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Sohn BS, et al. Lentinula edodes in Cancer Treatment: A Systematic Review and Meta-Analysis. Integr Cancer Ther. 2026;25:15347354261483632.",
+    "anno": "2026",
+    "doi": "10.1177/15347354261483632",
+    "pmid": "42648714",
+    "verifica": "pubmed",
+    "id": "sohn2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Kim H, et al. Effect of Active Hexose Correlated Compound (AHCC) in alcohol-induced liver enzyme elevation. J Nutr Sci Vitaminol (Tokyo). 2014;60(5):348-56.",
+    "anno": "2014",
+    "doi": "10.3177/jnsv.60.348",
+    "pmid": "25744424",
+    "verifica": "pubmed",
+    "id": "kim2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Nguyen AH, et al. Clinical features of shiitake dermatitis: a systematic review. Int J Dermatol. 2017;56(6):610-616.",
+    "anno": "2017",
+    "doi": "10.1111/ijd.13433",
+    "pmid": "28054338",
+    "verifica": "pubmed",
+    "id": "nguyen2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Hetland G, et al. Antitumor, Anti-Inflammatory and Antiallergic Effects of Agaricus blazei Mushroom Extract and the Related Medicinal Basi [titolo troncato nel metadato: verificare sul DOI]. Nutrients. 2020;12(5):1339.",
+    "anno": "2020",
+    "doi": "10.3390/nu12051339",
+    "pmid": "32397163",
+    "verifica": "pubmed",
+    "id": "hetland2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Tangen JM, et al. Immunomodulatory effects of the Agaricus blazei Murrill-based mushroom extract AndoSan in patients with multiple myeloma undergoing high dose chemotherapy and autologous stem cell transplantation: a randomized, double blinded clinical study. BioMed Res Int. 2015;2015:718539.",
+    "anno": "2015",
+    "doi": "10.1155/2015/718539",
+    "pmid": "25664323",
+    "verifica": "pubmed",
+    "id": "tangen2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Hsu CH, et al. The mushroom Agaricus Blazei Murill in combination with metformin and gliclazide improves insulin resistance in type 2 diabetes: a randomized, double-blinded, and placebo-controlled clinical trial. J Altern Complement Med. 2007;13(1):97-102.",
+    "anno": "2007",
+    "doi": "10.1089/acm.2006.6054",
+    "pmid": "17309383",
+    "verifica": "pubmed",
+    "id": "hsu2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Therkelsen SP, et al. Effect of the Medicinal Agaricus blazei Murill-Based Mushroom Extract, AndoSan, on Symptoms, Fatigue and Quality of Life in Patients with Crohn's Disease in a Randomized Single-Blinded Placebo Controlled Study. PLoS One. 2016;11(7):e0159288.",
+    "anno": "2016",
+    "doi": "10.1371/journal.pone.0159288",
+    "pmid": "27415795",
+    "verifica": "pubmed",
+    "id": "therkelsen2016crohn"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Therkelsen SP, et al. Effect of a Medicinal Agaricus blazei Murill-Based Mushroom Extract, AndoSan, on Symptoms, Fatigue and Quality of Life in Patients with Ulcerative Colitis in a Randomized Single-Blinded Placebo Controlled Study. PLoS One. 2016;11(3):e0150191.",
+    "anno": "2016",
+    "doi": "10.1371/journal.pone.0150191",
+    "pmid": "26933886",
+    "verifica": "pubmed",
+    "id": "therkelsen2016uc"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Mahmood F, et al. Agaricus blazei-Based Mushroom Extract Supplementation to Birch Allergic Blood Donors: A Randomized Clinical Trial. Nutrients. 2019;11(10):2339.",
+    "anno": "2019",
+    "doi": "10.3390/nu11102339",
+    "pmid": "31581605",
+    "verifica": "pubmed",
+    "id": "mahmood2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Lima CUJO, et al. Agaricus blazei Murrill and inflammatory mediators in elderly women: a randomized clinical trial. Scand J Immunol. 2012;75(3):336-41.",
+    "anno": "2012",
+    "doi": "10.1111/j.1365-3083.2011.02656.x",
+    "pmid": "22010847",
+    "verifica": "pubmed",
+    "id": "lima2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chang JB, et al. Carbon tetrachloride-induced hepatotoxicity and its amelioration by Agaricus blazei Murrill extract in a mouse model. In Vivo. 2011;25(6):971-6.",
+    "anno": "2011",
+    "pmid": "22021691",
+    "verifica": "pubmed",
+    "id": "chang2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Al-Dbass AM, et al. Agaricus blazei Murill as an efficient hepatoprotective and antioxidant agent against CCl4-induced liver injury in rats. Saudi J Biol Sci. 2012;19(3):303-9.",
+    "anno": "2012",
+    "doi": "10.1016/j.sjbs.2012.03.004",
+    "pmid": "23961190",
+    "verifica": "pubmed",
+    "id": "aldbass2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Barbisan LF, et al. Influence of aqueous extract of Agaricus blazei on rat liver toxicity induced by different doses of diethylnitrosamine. J Ethnopharmacol. 2002;83(1-2):25-32.",
+    "anno": "2002",
+    "doi": "10.1016/s0378-8741(02)00171-x",
+    "pmid": "12413704",
+    "verifica": "pubmed",
+    "id": "barbisan2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Teschke R. Traditional Chinese Medicine Induced Liver Injury. J Clin Transl Hepatol. 2014;2(2):80-94.",
+    "anno": "2014",
+    "doi": "10.14218/JCTH.2014.00003",
+    "pmid": "26357619",
+    "verifica": "pubmed",
+    "id": "teschke2014"
+  },
+  {
+    "id": "shennong-fuling-zhuling",
+    "tipo": "antica",
+    "categoria": "classico",
+    "citazione": "Shennong Bencao Jing 神農本草經: voci Fuling 茯苓 e Zhuling 猪苓. Il testo originale è perduto e si ricostruisce da citazioni successive; Fuling è tradizionalmente collocato tra le sostanze di grado superiore.",
+    "anno": "I–II sec. d.C. (compilazione)",
+    "verifica": "da-verificare",
+    "nota": "Presenza delle voci, grado e indicazioni da verificare su un'edizione critica: nessun abstract o fonte verificata ha confermato il testo."
+  },
+  {
+    "id": "shang-han-lun",
+    "tipo": "antica",
+    "categoria": "classico",
+    "citazione": "Zhang Zhongjing 張仲景, Shang Han Lun 傷寒論 (Trattato sulle malattie da freddo), ca. 200-210 d.C. Contiene la formula Wuling San (五苓散), a base di Poria e Polyporus.",
+    "anno": "ca. 200–210 d.C.",
+    "verifica": "da-verificare",
+    "nota": "Attribuzione della formula trovata in una sola fonte web senza citare il testo: verificare su un'edizione critica."
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Guo ZY, Wu X, Zhang SJ, et al. Poria cocos: traditional uses, triterpenoid components and their renoprotective pharmacology. Acta Pharmacol Sin. 2025;46(4):836-851.",
+    "anno": "2025",
+    "doi": "10.1038/s41401-024-01404-7",
+    "pmid": "39482471",
+    "verifica": "pubmed",
+    "id": "guo2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Xiong Q, Li Z, Yang D, et al. Progress in the study of bioactivity, chemical composition and pharmacological mechanism of action in Wolfiporia cocos (F.A. Wolf) Ryvarden & Gilb. Front Pharmacol. 2025;16:1521235.",
+    "anno": "2025",
+    "doi": "10.3389/fphar.2025.1521235",
+    "pmid": "40098611",
+    "verifica": "pubmed",
+    "id": "xiong2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Li L, Zuo ZT, Wang YZ. The Traditional Usages, Chemical Components and Pharmacological Activities of Wolfiporia cocos: A Review. Am J Chin Med. 2022;50(2):389-440.",
+    "anno": "2022",
+    "doi": "10.1142/S0192415X22500161",
+    "pmid": "35300566",
+    "verifica": "pubmed",
+    "id": "li2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "He Z, Wang R, Dai X, et al. Treatment of sleep disorders with traditional Chinese medicine: Pharmacological activities and mechanisms. Phytomedicine. 2026;159:158402.",
+    "anno": "2026",
+    "doi": "10.1016/j.phymed.2026.158402",
+    "pmid": "42308988",
+    "verifica": "pubmed",
+    "id": "he2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lei J, Gong D, Duan L, et al. A multidimensional perspective on Poria cocos, an ancient fungal traditional Chinese medicine. J Ethnopharmacol. 2025;348:119869.",
+    "anno": "2025",
+    "doi": "10.1016/j.jep.2025.119869",
+    "pmid": "40280371",
+    "verifica": "pubmed",
+    "id": "lei2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Nie A, Chao Y, Zhang X, et al. Phytochemistry and Pharmacological Activities of Wolfiporia cocos (F.A. Wolf) Ryvarden & Gilb. Front Pharmacol. 2020;11:505249.",
+    "anno": "2020",
+    "doi": "10.3389/fphar.2020.505249",
+    "pmid": "33071776",
+    "verifica": "pubmed",
+    "id": "nie2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lai Y, Lan X, Chen Z, et al. The Role of Wolfiporia cocos (F. A. Wolf) Ryvarden and Gilb. Polysaccharides in Regulating the Gut Microbiota and Its Health Benefits. Molecules. 2025;30(6):1193.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30061193",
+    "pmid": "40141970",
+    "verifica": "pubmed",
+    "id": "lai2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang C, Xiong Y, Gong M, et al. Pachymic Acid Ameliorates Fructose-Driven Hyperuricemic Nephropathy in Mice by Suppressing Ferroptosis via Activating Nrf2/GPX-4 Pathway. J Agric Food Chem. 2025;73(36):22778-22793.",
+    "anno": "2025",
+    "doi": "10.1021/acs.jafc.5c02398",
+    "pmid": "40864644",
+    "verifica": "pubmed",
+    "id": "zhang2025-40864644"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu Y, Zhang T, Li R, et al. Pachymic Acid Targets PI3K/Akt Signaling Pathway to Attenuate tPA-Induced Hemorrhagic Transformation After Ischemic Stroke. CNS Neurosci Ther. 2026;32(2):e70782.",
+    "anno": "2026",
+    "doi": "10.1002/cns.70782",
+    "pmid": "41689208",
+    "verifica": "pubmed",
+    "id": "wu2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Zhang L, Ren Y, Zhang Z, et al. Clinical effects of adjunctive spleen- and kidney-invigorating Chinese herbal therapy combined with highly active antiretroviral treatment on immune recovery and nutritional status in people living with HIV. Malawi Med J. 2026;38(2):81-86.",
+    "anno": "2026",
+    "doi": "10.4314/mmj.v38i2.4",
+    "pmid": "42597322",
+    "verifica": "pubmed",
+    "id": "zhang2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Lei Y, Yang L, Yang H, et al. The efficacy and safety of Chinese herbal medicine Guizhi Fuling capsule combined with low dose mifepristone in the treatment of uterine fibroids: a systematic review and meta-analysis of 28 randomized controlled trials. BMC Complement Med Ther. 2023;23:54.",
+    "anno": "2023",
+    "doi": "10.1186/s12906-023-03842-y",
+    "pmid": "36803997",
+    "verifica": "pubmed",
+    "id": "lei2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Rong A, Ta N, E L, Meng W. Add-on effect of the Guizhi Fuling formula for management of reduced fertility potential in women with polycystic ovary syndrome: A systematic review and meta-analysis of randomized controlled trials. Front Endocrinol (Lausanne). 2023;13:995106.",
+    "anno": "2023",
+    "doi": "10.3389/fendo.2022.995106",
+    "pmid": "37143960",
+    "verifica": "pubmed",
+    "id": "rong2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cheng H, Peng F, Gong Y, et al. Poria cocos polysaccharides alleviate colitis via the tryptophan metabolism-AhR-redox axis. J Ethnopharmacol. 2026;368:121802.",
+    "anno": "2026",
+    "doi": "10.1016/j.jep.2026.121802",
+    "pmid": "42128077",
+    "verifica": "pubmed",
+    "id": "cheng2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun B, Huang B, Sica VP, et al. A genotoxicity assessment approach for botanical materials demonstrated with Poria cocos. Food Chem Toxicol. 2021;156:112521.",
+    "anno": "2021",
+    "doi": "10.1016/j.fct.2021.112521",
+    "pmid": "34461192",
+    "verifica": "pubmed",
+    "id": "sun2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Li SJ, Jiang JP, Meng ZY, et al. Food & Medicine Homology substances for sleep: a narrative review of evidence, safety, and the brain-clearance question. Front Nutr. 2026;13:2029433.",
+    "anno": "2026",
+    "doi": "10.3389/fnut.2026.2029433",
+    "pmid": "43189725",
+    "verifica": "pubmed",
+    "id": "li2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Xiao Y, Hu Z, Liu H, et al. A review on antitumor effect of pachymic acid. Medicine (Baltimore). 2024;103(38):e39752.",
+    "anno": "2024",
+    "doi": "10.1097/MD.0000000000039752",
+    "pmid": "39312302",
+    "verifica": "pubmed",
+    "id": "xiao2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun X, Jiang H, Ren S, et al. Poricoic Acid A, an Active Ingredient Extracted From Poria cocos, Inhibits Lung Cancer Cell Growth by Suppressing MEK/ERK Signaling Pathway. Phytother Res. 2025;39(10):4642-4657.",
+    "anno": "2025",
+    "doi": "10.1002/ptr.70080",
+    "pmid": "40859778",
+    "verifica": "pubmed",
+    "id": "sun2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Wang GQ, Gao Y, Liu FM, et al. [Post-marketing surveillance on Guizhi Fuling Jiaonang based on literature review]. Zhongguo Zhong Yao Za Zhi. 2018;43(4):820-832.",
+    "anno": "2018",
+    "doi": "10.19540/j.cnki.cjcmm.20180126.002",
+    "pmid": "29600661",
+    "verifica": "pubmed",
+    "id": "wang2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ren S, Liu H, Sang Q, et al. Polyporus umbellatus, A Precious Rare Fungus With Good Pharmaceutical and Food Value. Eng Life Sci. 2025;25(1):e202400048.",
+    "anno": "2025",
+    "doi": "10.1002/elsc.202400048",
+    "pmid": "39834535",
+    "verifica": "pubmed",
+    "id": "ren2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Liu GK, Yang TX, Wang JR. Polysaccharides from Polyporus umbellatus: A review on their extraction, modification, structure, and bioactivities. Int J Biol Macromol. 2021;189:124-134.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2021.08.101",
+    "pmid": "34419536",
+    "verifica": "pubmed",
+    "id": "liu2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao W, Shi J, Xie L, et al. Polyporus umbellatus beta-glucan ameliorates metabolic dysfunction-associated steatohepatitis by remodeling the gut microbiota-bile acid-FXR signaling axis. J Ethnopharmacol. 2027;373:122328 (epub 2026-08-27).",
+    "anno": "2027",
+    "doi": "10.1016/j.jep.2026.122328",
+    "pmid": "42660302",
+    "verifica": "pubmed",
+    "id": "gao2027"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Xiong LL. [Therapeutic effect of combined therapy of Salvia miltiorrhizae and Polyporus umbellatus polysaccharide in the treatment of chronic hepatitis B]. Zhongguo Zhong Xi Yi Jie He Za Zhi. 1993;13(9):533-535, 516-517.",
+    "anno": "1993",
+    "pmid": "8111209",
+    "verifica": "pubmed",
+    "id": "xiong1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Liu J, McIntosh H, Lin H. Chinese medicinal herbs for chronic hepatitis B: a systematic review. Liver. 2001;21(4):280-286.",
+    "anno": "2001",
+    "doi": "10.1034/j.1600-0676.2001.021004280.x",
+    "pmid": "11454192",
+    "verifica": "pubmed",
+    "id": "liu2001b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Liu JP, McIntosh H, Lin H. Chinese medicinal herbs for chronic hepatitis B. Cochrane Database Syst Rev. (metadati PubMed: vol. 2000, num. 1; anno 2001).",
+    "anno": "2001",
+    "doi": "10.1002/14651858.CD001940",
+    "pmid": "11279742",
+    "verifica": "pubmed",
+    "id": "liu2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Yan Z, Xiong Q, et al. Renoprotective effect and mechanism of polysaccharide from Polyporus umbellatus sclerotia on renal fibrosis. Carbohydr Polym. 2019;212:1-10.",
+    "anno": "2019",
+    "doi": "10.1016/j.carbpol.2019.02.026",
+    "pmid": "30832835",
+    "verifica": "pubmed",
+    "id": "li2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng Z, Dai J, Pan X, et al. Polyporus Umbellatus polysaccharide ameliorates rheumatoid arthritis via inhibiting inflammation and regulating gut microbiota. Int J Biol Macromol. 2025;318(Pt 4):145306.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.145306",
+    "pmid": "40527375",
+    "verifica": "pubmed",
+    "id": "zheng2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song D, Zhang Y, Yuan J, et al. Polyporusterone B Alleviates Inflammatory Injury via Suppression of Pro-Inflammatory Cytokine Production. Int J Mol Sci. 2025;26(20):9957.",
+    "anno": "2025",
+    "doi": "10.3390/ijms26209957",
+    "pmid": "41155251",
+    "verifica": "pubmed",
+    "id": "song2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Mineroff J, Jagdeo J. The potential cutaneous benefits of Tremella fuciformis. Arch Dermatol Res. 2023;315(7):1883-1886.",
+    "anno": "2023",
+    "doi": "10.1007/s00403-023-02550-4",
+    "pmid": "36757441",
+    "verifica": "pubmed",
+    "id": "mineroff2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Rui Y, Lee Q, Guo Y, et al. Structure, Function and Application of Tremella Fuciformis Polysaccharide: A Review. J Food Sci. 2025;90(8):e70494.",
+    "anno": "2025",
+    "doi": "10.1111/1750-3841.70494",
+    "pmid": "40814762",
+    "verifica": "pubmed",
+    "id": "rui2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Gitsomboon S, Ratanapornsompong G, Ongphiphadhanakul B, et al. Tremella fuciformis beverage improves glycated hemoglobin A1c and waist circumference in overweight/obese prediabetic subjects: a randomized controlled trial. BMC Nutr. 2024;10:44.",
+    "anno": "2024",
+    "doi": "10.1186/s40795-024-00842-0",
+    "pmid": "38439104",
+    "verifica": "pubmed",
+    "id": "gitsomboon2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Khan TJ, Xu X, Xie X, et al. Tremella fuciformis Crude Polysaccharides Attenuates Steatosis and Suppresses Inflammation in Diet-Induced NAFLD Mice. Curr Issues Mol Biol. 2022;44(3):1224-1234.",
+    "anno": "2022",
+    "doi": "10.3390/cimb44030081",
+    "pmid": "35723304",
+    "verifica": "pubmed",
+    "id": "khan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong Y, Zhang Q, Xie R, et al. Tremella fuciformis Berk Alleviated Atherosclerosis Symptoms via Nuclear Factor-Kappa B-Mediated Inflammatory Response in ApoE-/- Mice. Nutrients. 2024;17(1):160 (epub 2024-12-31).",
+    "anno": "2024",
+    "doi": "10.3390/nu17010160",
+    "pmid": "39796594",
+    "verifica": "pubmed",
+    "id": "dong2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kong W, Liu X, Zhu H, et al. Tremella fuciformis polysaccharides induce ferroptosis in Epstein-Barr virus-associated gastric cancer by inactivating NRF2/HO-1 signaling. Aging (Albany NY). 2024;16(2):1767-1780.",
+    "anno": "2024",
+    "doi": "10.18632/aging.205457",
+    "pmid": "38244583",
+    "verifica": "pubmed",
+    "id": "kong2024"
   }
 ]

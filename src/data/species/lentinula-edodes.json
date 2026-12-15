@@ -1,0 +1,240 @@
+{
+  "nomeScientifico": "Lentinula edodes",
+  "autoreTassonomico": "(Berk.) Pegler",
+  "famiglia": "Omphalotaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Shiitake"
+    ],
+    "en": [
+      "Shiitake"
+    ],
+    "zh": [
+      {
+        "hanzi": "香菇",
+        "pinyin": "xiānggū"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "椎茸 (シイタケ)",
+        "romaji": "shiitake"
+      }
+    ]
+  },
+  "sintesi": "Secondo fungo più coltivato al mondo. Il lentinano, un beta-glucano purificato, è iniettato in Asia come adiuvante nei tumori gastrici e del polmone; la prova più solida è una meta-analisi su dati individuali nel tumore gastrico avanzato. Estratti orali di micelio come l'AHCC hanno prove cliniche ancora scarse. Esiste una reazione cutanea caratteristica, la dermatite da shiitake.",
+  "ecologia": {
+    "habitat": "Boschi caldo-temperati asiatici.",
+    "substrato": "Legno di latifoglie, in coltivazione tronchetti o segatura (in natura soprattutto su Castanopsis e Quercus, da verificare).",
+    "distribuzione": "Asia orientale; coltivato in tutto il mondo.",
+    "coltivazione": "Secondo fungo più coltivato al mondo."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento e fonte del lentinano."
+    },
+    {
+      "parte": "Micelio coltivato",
+      "nota": "Fonte dell'AHCC (Active Hexose Correlated Compound), un estratto standardizzato."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "micelio",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Fungo alimentare asiatico, usato come tonico generale. Le fonti specifiche della MTC non sono state verificate.",
+      "usi": [
+        {
+          "uso": "Uso per migliorare la salute generale in Asia da migliaia di anni, secondo un abstract di rassegna.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "zhangm2019"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Fonti classiche cinesi e giapponesi sull'uso medicinale: non verificate.",
+    "Habitat e substrato naturali non verificati su fonti lette.",
+    "Il kanji e il nome cinese sono forme standard, da confermare."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "lentinano",
+        "nome": "Lentinano",
+        "classe": "Beta-glucano purificato",
+        "note": "Estratto dal corpo fruttifero; il beta-glucano è il principale componente bioattivo."
+      },
+      {
+        "slug": "ahcc",
+        "nome": "AHCC (Active Hexose Correlated Compound)",
+        "classe": "Estratto standardizzato di micelio",
+        "note": "Composizione chimica non descritta negli abstract letti."
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucani",
+        "classe": "Polisaccaridi",
+        "note": "Immunomodulanti nelle rassegne; l'effetto dipende da struttura e via di somministrazione."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il lentinano è stato descritto fin dagli anni Ottanta come immunomodulatore antitumorale che inibisce anche le metastasi in modelli animali.",
+        "fonti": [
+          "chihara1987"
+        ]
+      },
+      {
+        "testo": "L'AHCC riduce la vitalità di cellule di tumore ovarico inibendo STAT3 e, in modelli murini di leucemia, riduce il carico tumorale (studi preclinici).",
+        "fonti": [
+          "choi2018",
+          "merchandreyes2023"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi su dati individuali di 5 studi (650 pazienti) con cancro gastrico avanzato o ricorrente: lentinano più chemioterapia aumenta la sopravvivenza globale (HR 0,80; IC 95% 0,68-0,95) rispetto alla sola chemioterapia.",
+        "fonti": [
+          "oba2009"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 31 studi (2729 pazienti) su lentinano iniettabile più chemioterapia nel tumore gastrico: efficacia RR 1,48 (IC 95% 1,36-1,61) rispetto alla sola chemioterapia; nessun effetto avverso serio riportato; certezza giudicata alta o moderata per alcuni esiti.",
+        "fonti": [
+          "wangy2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 17 studi (1390 pazienti) su lentinano più cisplatino intratoracico nel tumore polmonare non a piccole cellule: RR 1,34 per l'efficacia, minori effetti avversi gastrointestinali e midollari; qualità metodologica bassa.",
+        "fonti": [
+          "zhaoc2021"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato giapponese del 1986 su 166 pazienti (115 gastrici, 51 colorettali): sopravvivenza maggiore con il lentinano (p<0,05), differenza di risposta non significativa. Letto solo come abstract.",
+        "fonti": [
+          "wakui1986"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica e meta-analisi 2026 sugli estratti di L. edodes in oncologia: migliore risposta tumorale e qualità di vita in alcuni studi, ma nessun vantaggio di sopravvivenza; evidenza non sufficiente per raccomandazioni.",
+        "fonti": [
+          "sohn2026"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su persone con transaminasi lievemente alte per alcol: AHCC 1 o 3 g per 12 settimane; variazione di ALT diversa tra i gruppi (p=0,04), con minori TNF-alfa e IL-1 beta. I valori percentuali nell'abstract sono ambigui.",
+        "fonti": [
+          "kim2014"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "clinica-moderata",
+        "sintesi": "Il lentinano iniettabile come adiuvante in Asia ha più meta-analisi nel tumore gastrico (anche su dati individuali) con benefici di sopravvivenza e risposta; le meta-analisi su estratti orali non mostrano vantaggio di sopravvivenza. È un uso specialistico, mai da automedicazione.",
+        "fonti": [
+          "oba2009",
+          "wangy2024",
+          "zhaoc2021",
+          "sohn2026"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio randomizzato con AHCC su transaminasi alte da alcol, con dati ambigui nell'abstract.",
+        "fonti": [
+          "kim2014"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Effetti immunomodulanti del lentinano e dell'AHCC in cellule e animali.",
+        "fonti": [
+          "chihara1987",
+          "merchandreyes2023"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "tradizionale",
+        "sintesi": "Uso tradizionale come tonico generale.",
+        "fonti": [
+          "zhangm2019"
+        ]
+      }
+    ],
+    "limiti": [
+      "Quasi tutti gli studi sul lentinano sono cinesi o giapponesi, con qualità metodologica spesso bassa.",
+      "Nella meta-analisi 2026 non emerge un vantaggio di sopravvivenza per gli estratti orali.",
+      "Per l'AHCC non ci sono studi oncologici con risultati: uno è un protocollo senza esiti.",
+      "Il lentinano usato negli studi è un farmaco iniettabile, non il fungo consumato come alimento."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il fungo cotto è alimento comune; il rischio principale è la dermatite da shiitake, una reazione cutanea autolimitante. Nelle meta-analisi sul lentinano iniettabile non sono stati riportati effetti avversi seri.",
+    "controindicazioni": [
+      {
+        "testo": "Chi ha manifestato dermatite da shiitake dopo il consumo del fungo crudo o poco cotto deve evitare la riesposizione.",
+        "fonti": [
+          "nguyen2017"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: lentinano e AHCC sono impieghi specialistici da concordare con l'oncologo.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza: chiedere al medico con terapie oncologiche o immunosoppressive.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Dermatite da shiitake: reazione cutanea rara collegata al lentinano; in una revisione sistematica di 50 pazienti è autolimitante (circa 12,5 giorni senza trattamento). Raccomandati trattamento dei sintomi ed evitare la riesposizione.",
+        "fonti": [
+          "nguyen2017"
+        ]
+      },
+      {
+        "testo": "Nessuna differenza di eventi avversi tra estratti di L. edodes e controllo nella meta-analisi 2026.",
+        "fonti": [
+          "sohn2026"
+        ]
+      }
+    ],
+    "note": "Casi clinici di dermatite da shiitake pubblicati (Kano 2020, Heineke 2020, Janusonyte 2023, Wang 2026) non hanno abstract disponibile e non sono stati citati."
+  },
+  "termini": [
+    "lentinano",
+    "ahcc",
+    "beta-glucani",
+    "polisaccaridi"
+  ],
+  "slug": "lentinula-edodes"
+}

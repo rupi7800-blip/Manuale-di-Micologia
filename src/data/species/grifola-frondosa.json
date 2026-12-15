@@ -1,0 +1,225 @@
+{
+  "nomeScientifico": "Grifola frondosa",
+  "autoreTassonomico": "(Dicks.) Gray",
+  "famiglia": "Meripilaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Maitake",
+      "Grifola frondosa"
+    ],
+    "en": [
+      "Maitake",
+      "Hen-of-the-woods"
+    ],
+    "zh": [
+      {
+        "hanzi": "灰树花 / 灰樹花",
+        "pinyin": "huīshùhuā"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "舞茸 (マイタケ)",
+        "romaji": "maitake"
+      }
+    ]
+  },
+  "sintesi": "Grande fungo a rosetta dei boschi di latifoglie, molto coltivato e apprezzato in cucina. La ricerca si concentra sulla «frazione D», un complesso di polisaccaride e proteina. Gli studi umani sono piccoli (circa 40-50 partecipanti) e di breve durata; le prove oncologiche vengono quasi solo da animali.",
+  "ecologia": {
+    "habitat": "Boschi di latifoglie, alla base di querce e altri alberi.",
+    "substrato": "Ceppaie e radici di latifoglie (in particolare querce).",
+    "distribuzione": "Zone temperate dell'emisfero nord: Europa, Asia orientale e Nord America (non verificata nelle fonti).",
+    "coltivazione": "Coltivato in modo ampio in Asia, su substrati a base di segatura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei polisaccaridi; alimento e componente di estratti."
+    },
+    {
+      "parte": "Frazione D (D-fraction)",
+      "nota": "Proteoglicano estratto dal fungo, usato negli studi clinici in oncologia."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Nelle rassegne il Maitake è presentato come un fungo dell'Asia orientale con impieghi antichi. I testi antichi non sono identificati per titolo.",
+      "usi": [
+        {
+          "uso": "Rafforzare il Qi, tonificare la Milza, nutrire il Polmone e proteggere il Fegato, secondo la descrizione dei libri antichi riportata da una rassegna.",
+          "aree": [
+            "vitalita",
+            "epatico",
+            "respiratorio"
+          ],
+          "fonti": [
+            "he2017"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "I «libri antichi» citati dalla rassegna non sono identificati per titolo.",
+    "Famiglia e nome giapponese sono standard, ma da confermare su fonte primaria.",
+    "Habitat e coltivazione non verificati sulle fonti lette."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "frazione-d",
+        "nome": "Frazione D (D-fraction)",
+        "classe": "Proteoglicano",
+        "note": "Descritta come proteoglicano con attività antitumorale legata all'immunità; usata negli studi clinici."
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucani",
+        "classe": "Polisaccaridi",
+        "note": "I polisaccaridi del Maitake (GFP) sono i principali candidati attivi."
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Le rassegne descrivono struttura, biosintesi e attività immunomodulanti dei polisaccaridi del Maitake in modelli sperimentali.",
+        "fonti": [
+          "cui2024",
+          "he2017",
+          "wu2021"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Meta-analisi di 24 studi preclinici: il polisaccaride riduce la crescita dei tumori (dose alta MD -1,34; bassa MD -5,68) e migliora marcatori di funzione immunitaria. Qualità degli studi animali limitata.",
+        "fonti": [
+          "zhaof2021"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco su 47 adulti giapponesi di 60 anni e oltre: pane con maitake per 18 settimane. Il ceppo Y10M ha migliorato il punteggio cognitivo (MoCA-J) rispetto al placebo e aumentato l'attività NK; il ceppo C5304 no.",
+        "fonti": [
+          "jogi2026"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in pazienti con tumore avanzato di laringe e faringe in chemioradioterapia: meno eventi avversi gravi e migliore qualità di vita a 5 settimane con la frazione D rispetto al placebo.",
+        "fonti": [
+          "hu2022"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio di fase I/II su un estratto polisaccaridico in pazienti con tumore al seno: nessuna tossicità dose-limitante, due ritiri per effetti lievi; effetti immunologici non proporzionali alla dose.",
+        "fonti": [
+          "deng2009"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio pilota in pazienti con sindrome dell'ovaio policistico: l'ovulazione per ciclo è stata più bassa con maitake (41,7%) che con clomifene (69,9%).",
+        "fonti": [
+          "chen2010"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su adulti sani: l'integrazione con il ceppo Y10M ha ridotto il carico di sintomi delle infezioni respiratorie alte e modulato l'immunità antivirale innata (numero di partecipanti non letto nell'abstract).",
+        "fonti": [
+          "masuda2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Piccoli studi randomizzati con maggiore attività NK e meno sintomi respiratori in adulti sani; da replicare.",
+        "fonti": [
+          "jogi2026",
+          "masuda2026"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio su 47 anziani, con un ceppo specifico e non con un altro.",
+        "fonti": [
+          "jogi2026"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali dimostrati nel modello animale; negli studi umani la frazione D ha ridotto effetti avversi e migliorato qualità di vita senza prove di maggiore sopravvivenza.",
+        "fonti": [
+          "zhaof2021",
+          "hu2022",
+          "deng2009"
+        ]
+      },
+      {
+        "area": "ginecologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Nei pazienti con sindrome dell'ovaio policistico il maitake è risultato inferiore al clomifene per ovulazione per ciclo.",
+        "fonti": [
+          "chen2010"
+        ]
+      }
+    ],
+    "limiti": [
+      "Pochi studi umani, piccoli (circa 40-50 partecipanti) e spesso con un solo centro.",
+      "La meta-analisi è preclinica: gli effetti antitumorali nell'uomo non sono dimostrati.",
+      "Le revisioni sono prevalentemente cinesi e sui polisaccaridi.",
+      "Due studi non riportano il numero di partecipanti nell'abstract."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei trial di fase I/II non sono emerse tossicità dose-limitanti; gli eventi avversi segnalati sono lievi. I dati sono pochi.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso a scopo terapeutico.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare con antidiabetici e anticoagulanti.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Due ritiri per effetti lievi (nausea, gonfiore articolare; eruzione cutanea e prurito) nel trial di fase I/II.",
+        "fonti": [
+          "deng2009"
+        ]
+      },
+      {
+        "testo": "Nessun ritiro per effetti avversi nello studio cognitivo sugli anziani.",
+        "fonti": [
+          "jogi2026"
+        ]
+      }
+    ],
+    "note": "Gli estratti commerciali variano per ceppo e preparazione."
+  },
+  "termini": [
+    "frazione-d",
+    "beta-glucani",
+    "polisaccaridi",
+    "qi"
+  ],
+  "slug": "grifola-frondosa"
+}
