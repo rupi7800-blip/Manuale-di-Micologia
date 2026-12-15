@@ -17,12 +17,12 @@
     "jonnalagadda2006",
     "blumfield2020"
   ],
-  "sintesi": "È il comune champignon, coltivato in 19 paesi. Non ha un uso medicinale tradizionale documentato: i dati sull'uomo vengono da piccoli studi di nutrizione su volontari, che mostrano effetti modesti (sazietà, microbiota, vitamina D se esposto ai raggi UV, un lieve calo della glicemia a digiuno). In oncologia l'unico studio sull'uomo è una fase I su 36 uomini con recidiva di tumore della prostata, senza gruppo di controllo; il resto è su cellule e animali. Il principale rischio documentato è l'agaritina, una sostanza genotossica nel topo, il cui rischio per l'uomo non è dimostrato; esistono inoltre casi di allergia grave (anafilassi) e rischio di scambio con Agaricus xanthodermus, tossico.",
+  "sintesi": "È il fungo coltivato più diffuso al mondo. Non ha un uso medicinale tradizionale documentato: i dati sull'uomo vengono da piccoli studi di nutrizione su volontari, che mostrano effetti modesti (sazietà, microbiota, vitamina D se esposto ai raggi UV, un lieve calo della glicemia a digiuno con una miscela di funghi). In oncologia l'unico studio sull'uomo è una fase I su 36 uomini con recidiva di tumore della prostata, senza gruppo di controllo; il resto è su cellule e animali. Il principale rischio documentato è l'agaritina, una sostanza genotossica nel topo, il cui rischio per l'uomo non è dimostrato; esistono inoltre casi di allergia grave (anafilassi) e il rischio, nella raccolta, di scambio con Agaricus xanthodermus, tossico.",
   "ecologia": {
     "habitat": "Non documentato come specie selvatica nelle fonti lette: le fonti descrivono la coltivazione.",
     "substrato": "Compost.",
-    "distribuzione": "Specie coltivata e consumata più diffusa al mondo (19 paesi produttori).",
-    "coltivazione": "Ceppi commerciali diversi (decine di ceppi distinti per marcatori genetici)."
+    "distribuzione": "Specie coltivata e consumata più diffusa al mondo.",
+    "coltivazione": "Ceppi commerciali diversi."
   },
   "partiUsate": [
     {
@@ -112,7 +112,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "60 adulti in dieta mediterranea per 8 settimane con 84 g/die di funghi (A. bisporus e ostrica) o controllo: glicemia a digiuno -2,9 mg/dL con funghi contro +0,6 mg/dL nel controllo; il colesterolo scende con la dieta indipendentemente dai funghi; miglioramenti di vigore e memoria non attribuiti ai funghi.",
+        "sintesi": "60 adulti in dieta mediterranea per 8 settimane con 84 g/die di una miscela di funghi (A. bisporus e ostrica: effetto non attribuibile al solo A. bisporus) o controllo: glicemia a digiuno -2,9 mg/dL con funghi contro +0,6 mg/dL nel controllo; il colesterolo scende con la dieta indipendentemente dai funghi; miglioramenti di vigore e memoria non attribuiti ai funghi.",
         "fonti": [
           "uffelman2024",
           "uffelman2024a"
@@ -168,7 +168,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con impianto nella vescica (studio giapponese): carcinoma nel 30,8% con funghi freschi contro 5,4% nel controllo. Il metodo (impianto intravescicale) non è orale: rilevanza limitata.",
+        "sintesi": "Topi con impianto nella vescica di estratto metanolico di funghi (studio giapponese): carcinoma nel 30,8% contro 5,4% nel controllo. Il metodo non è orale: rilevanza limitata.",
         "fonti": [
           "hashida1990"
         ]
@@ -223,7 +223,7 @@
       {
         "area": "metabolico",
         "livello": "clinica-preliminare",
-        "sintesi": "Lieve calo della glicemia a digiuno in uno studio di 8 settimane (60 adulti); lo stato di vitamina D migliora con funghi esposti a UV.",
+        "sintesi": "Lieve calo della glicemia a digiuno in uno studio di 8 settimane (60 adulti) con una miscela di funghi, non attribuibile al solo A. bisporus; lo stato di vitamina D migliora con funghi esposti a UV.",
         "fonti": [
           "uffelman2024",
           "blumfield2020"
@@ -248,10 +248,10 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Come alimento è comune; i rischi documentati sono l'allergia (anche grave) e la presenza di agaritina, che nel topo è genotossica ad alte dosi di estratto, senza dati sull'uomo. Cottura, conservazione ed essiccazione riducono l'agaritina. Il rischio principale nella raccolta è lo scambio con Agaricus xanthodermus, tossico.",
+    "sintesi": "Come alimento è comune; i rischi documentati sono l'allergia (anche grave) e la presenza di agaritina, che nel topo è genotossica ad alte dosi di estratto, senza dati sull'uomo. Cottura, conservazione ed essiccazione riducono l'agaritina. Nella raccolta esiste il rischio di scambio con Agaricus xanthodermus, tossico.",
     "controindicazioni": [
       {
-        "testo": "Allergia ai funghi: descritti casi di anafilassi dopo ingestione e IgE contro proteine del fungo; possibile reattività crociata in chi è sensibilizzato alle muffe.",
+        "testo": "Allergia ai funghi: descritti casi di anafilassi dopo ingestione, anche dopo sensibilizzazione respiratoria, e IgE contro proteine del fungo.",
         "fonti": [
           "cunha2020",
           "ali2024",
@@ -259,7 +259,7 @@
         ]
       },
       {
-        "testo": "Non raccogliere in natura senza identificazione esperta: Agaricus xanthodermus è tossico e causa una quota rilevante degli avvelenamenti in alcune regioni.",
+        "testo": "Non raccogliere in natura senza identificazione esperta: Agaricus xanthodermus è tossico e in una casistica di 10 anni nel Sud Sardegna compare tra le cause di avvelenamento.",
         "fonti": [
           "boxshall2021",
           "larosa2024"
@@ -288,7 +288,7 @@
       },
       {
         "tipo": "teorica",
-        "testo": "Immunosoppressori e ipoglicemizzanti: nessun dato di interazione; un effetto immunostimolante e un lieve calo della glicemia sono osservati in volontari sani con porzioni alimentari.",
+        "testo": "Immunosoppressori e ipoglicemizzanti: nessun dato di interazione; in volontari sani sono descritti un aumento transitorio di IgA salivare e un lieve calo della glicemia (con una miscela di funghi).",
         "fonti": [
           "jeong2012",
           "uffelman2024"
@@ -312,7 +312,7 @@
         ]
       },
       {
-        "testo": "Agaritina: effetto genotossico nel topo con estratto concentrato; cancerogenicità in studi di impianto vescicale; una revisione la definisce possibile cancerogeno debole nel topo, senza dati umani.",
+        "testo": "Agaritina: effetto genotossico nel topo con estratto concentrato; cancerogenicità in uno studio con impianto vescicale di estratto metanolico; una revisione la definisce possibile cancerogeno debole nel topo, senza dati umani.",
         "fonti": [
           "shephard1995",
           "hashida1990",

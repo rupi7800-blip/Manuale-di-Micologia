@@ -1,6 +1,6 @@
 {
   "nomeScientifico": "Pleurotus eryngii",
-  "autoreTassonomico": "(DC.) Quél.",
+  "autoreTassonomico": "(DC.) Quél. (da verificare)",
   "famiglia": "da verificare (Pleurotaceae)",
   "sinonimi": [
     {
@@ -39,11 +39,11 @@
     "venturella2016",
     "stajic2009"
   ],
-  "sintesi": "Fungo coltivato e consumato come alimento (cardoncello o «king oyster»); non ha un uso medicinale tradizionale documentato. Sull'uomo esistono solo tre studi: due prove acute su pochi volontari e uno studio randomizzato di tre mesi su 100 persone con disturbi metabolici, in cui il fungo era in uno snack addizionato di vitamina D2, per cui l'effetto non si attribuisce al solo fungo. Gli altri dati (lipidi, glicemia, immunità, effetti antitumorali) vengono da cellule e animali. Un rischio documentato è la polmonite da ipersensibilità da spore nei lavoratori delle coltivazioni. Non esistono studi clinici in oncologia.",
+  "sintesi": "Fungo coltivato e consumato come alimento (in inglese «king oyster»); non ha un uso medicinale tradizionale documentato. Nelle fonti lette esistono tre studi di intervento sull'uomo: due prove acute su pochi volontari e uno studio randomizzato di tre mesi su 100 persone con disturbi metabolici, in cui il fungo era in uno snack addizionato di vitamina D2, per cui l'effetto non si attribuisce al solo fungo. Gli altri dati (lipidi, glicemia, immunità, effetti antitumorali) vengono da cellule e animali. Un rischio documentato è la polmonite da ipersensibilità da spore nei lavoratori delle coltivazioni. Non esistono studi clinici in oncologia.",
   "ecologia": {
     "habitat": "Non descritto dalle fonti lette; i riassunti trattano la specie coltivata.",
     "substrato": "Residui lignocellulosici (paglia, segatura) grazie a laccasi e perossidasi.",
-    "distribuzione": "Specie «complessa» ad ampia distribuzione; coltivata in Cina, Turchia e altri paesi.",
+    "distribuzione": "Specie «complessa» ad ampia distribuzione; la distribuzione precisa non è stata estratta.",
     "coltivazione": "Commerciale su substrati vegetali di vario tipo; biofortificazione con selenio e zinco studiata."
   },
   "partiUsate": [
@@ -78,11 +78,10 @@
         "slug": "ergotioneina",
         "nome": "Ergotioneina",
         "classe": "Amminoacido solforato antiossidante",
-        "note": "0,86 mg/g di peso secco in un estratto ad acqua calda; 2,05 mg/g nei corpi fruttiferi e fino a 5,76 mg/g in un micelio arricchito; riduce mediatori infiammatori in microglia in vitro.",
+        "note": "0,86 mg/g di peso secco in un estratto ad acqua calda; 2,05 mg/g nei corpi fruttiferi e fino a 5,76 mg/g in un micelio arricchito.",
         "fonti": [
           "yen2018",
-          "liang2013",
-          "hininger2026"
+          "liang2013"
         ]
       },
       {
@@ -139,7 +138,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "RCT di 3 mesi su 100 pazienti con disturbi metabolici: snack di P. eryngii al forno e irradiato con UV-B (più vitamina D2) più consiglio nutrizionale, contro il solo consiglio. Nel gruppo del fungo glicemia regolata, peso, grasso e circonferenze ridotti, LDL e SGOT più bassi, IL-6 e ox-LDL ridotti. L'effetto non è attribuibile al solo fungo.",
+        "sintesi": "RCT di 3 mesi su 100 pazienti con disturbi metabolici: snack di P. eryngii al forno e irradiato con UV-B (più vitamina D2) più consiglio nutrizionale, contro il solo consiglio. Nel gruppo del fungo glicemia migliorata, peso, grasso e circonferenze ridotti, LDL e SGOT più bassi, IL-6 e ox-LDL ridotti (secondo il riassunto, rispetto al controllo). L'effetto non è attribuibile al solo fungo.",
         "fonti": [
           "kleftaki2022b"
         ]
@@ -161,7 +160,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi KKAy con dieta ricca di grassi e polisaccaride per 6 settimane: effetti ipolipemizzanti e ipoglicemizzanti; ratti ipercolesterolemici con polvere al 5%: colesterolo totale -24%, trigliceridi -46%, LDL -62% (dati del riassunto).",
+        "sintesi": "Topi Kunming con polisaccaride di P. eryngii: effetti ipolipemizzanti e ipoglicemizzanti; ratti ipercolesterolemici con polvere al 5%: colesterolo totale -24%, trigliceridi -46%, LDL -62% (dati del riassunto).",
         "fonti": [
           "chen2016-27693745",
           "alam2011",
@@ -170,7 +169,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi diabetici da alloxano (60 animali) con estratti a 50 e 100 mg/kg confrontati con glibenclamide; effetti su lipidi ed enzimi epatici con polisaccaridi arricchiti con zinco.",
+        "sintesi": "Topi diabetici da alloxano (60 animali) con estratti a 50 e 100 mg/kg confrontati con glibenclamide; effetti su lipidi ed enzimi epatici con polisaccaridi arricchiti con zinco. I polisaccaridi arricchiti con zinco riguardano la var. tuoliensis (micelio).",
         "fonti": [
           "li2014",
           "xu2017"
@@ -219,13 +218,20 @@
           "stajic2009"
         ],
         "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti del fungo, ergotioneina (500 µM) e N-acetiltriptamina (50 µM) su microglia stimolata con LPS: riduzione di nitriti, TNF-α, iNOS, NOX2 e NLRP3. Non è uno studio clinico.",
+        "fonti": [
+          "hininger2026"
+        ]
       }
     ],
     "evidenzePerArea": [
       {
         "area": "metabolico",
         "livello": "clinica-preliminare",
-        "sintesi": "Un RCT di 3 mesi (100 pazienti) con effetti su glicemia, lipidi e peso, confuso dalla vitamina D2 dello snack e dal consiglio nutrizionale; due prove acute su pochi volontari; dati animali concordi.",
+        "sintesi": "Un RCT di 3 mesi (100 pazienti) con effetti su glicemia, lipidi e peso, confuso dalla vitamina D2 dello snack e dal consiglio nutrizionale; due prove acute su pochi volontari; dati animali concordi. Nessuno studio isola il fungo dalla vitamina D2.",
         "fonti": [
           "kleftaki2022b",
           "kleftaki2022a",
@@ -257,7 +263,7 @@
       }
     ],
     "limiti": [
-      "Solo tre studi sull'uomo, due acuti; l'RCT di 3 mesi non isola l'effetto del fungo.",
+      "Nelle fonti lette solo tre studi di intervento sull'uomo, due acuti; l'RCT di 3 mesi non isola l'effetto del fungo.",
       "Nessuno studio clinico oncologico.",
       "Molti riassunti non riportano dosi né numero di animali.",
       "Tassonomia varietale incoerente.",
@@ -265,7 +271,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Come alimento non sono riportati effetti avversi negli studi sull'uomo, che sono piccoli e brevi. Il rischio documentato è la polmonite da ipersensibilità da inalazione di spore nei lavoratori delle coltivazioni. Mancano dati su gravidanza, bambini e allergia alimentare.",
+    "sintesi": "I riassunti degli studi sull'uomo non riportano dati sugli effetti avversi; gli studi sono piccoli e brevi. Il rischio documentato è la polmonite da ipersensibilità da inalazione di spore nei lavoratori delle coltivazioni. Mancano dati su gravidanza, bambini e allergia alimentare.",
     "controindicazioni": [
       {
         "testo": "Lavoratori di coltivazioni e fabbriche di funghi: rischio di polmonite da ipersensibilità da spore (casi di inalazione occupazionale, non di consumo alimentare).",
@@ -301,14 +307,14 @@
         ]
       },
       {
-        "testo": "Nessun effetto avverso da consumo alimentare riportato negli studi sull'uomo letti (piccoli e brevi).",
+        "testo": "I riassunti degli studi sull'uomo non riportano dati sugli effetti avversi; studi piccoli e brevi.",
         "fonti": [
           "kleftaki2022a",
           "kleftaki2022b"
         ]
       }
     ],
-    "note": "Metalli: il fungo può assorbire piombo e cadmio dal substrato in coltura; il selenio ha ridotto l'assorbimento di piombo in modelli sperimentali. I valori nei prodotti commerciali non sono stati estratti."
+    "note": "Metalli pesanti: da verificare; nessuna fonte letta consente di indicare valori nei prodotti commerciali."
   },
   "termini": [
     "ergotioneina",
