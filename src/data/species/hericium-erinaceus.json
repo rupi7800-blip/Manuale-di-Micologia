@@ -9,7 +9,7 @@
   "nomiComuni": {
     "it": ["Criniera di leone", "Hericium"],
     "en": ["Lion's Mane", "Bearded tooth", "Monkey head mushroom"],
-    "zh": [{ "hanzi": "猴头菇 / 猴頭菇", "pinyin": "hóutóugū" }],
+    "zh": [{ "hanzi": "猴头菇 / 猴頭菇 (猴头菌)", "pinyin": "hóutóugū" }],
     "ja": [{ "scrittura": "山伏茸 (ヤマブシタケ)", "romaji": "yamabushitake" }]
   },
   "sintesi": "Fungo dall'aspetto di cascata di aculei bianchi, commestibile e apprezzato in cucina. Nella tradizione cinese è associato alla salute di stomaco e digestione. Dagli anni Novanta la ricerca si concentra sui composti che stimolano il Fattore di crescita nervoso (NGF): le prove sull'uomo sono incoraggianti ma poche e di piccole dimensioni.",
@@ -56,7 +56,7 @@
   ],
   "ricerca": {
     "composti": [
-      { "slug": "ericenoni", "nome": "Ericenoni", "classe": "Composti aromatici (benzaldeidi)", "note": "Isolati dal corpo fruttifero. Nel modello cellulare più citato non hanno stimolato l'espressione del gene NGF: il ruolo reale è discusso." },
+      { "slug": "ericenoni", "nome": "Ericenoni", "classe": "Composti aromatici (benzaldeidi)", "note": "Isolati dal corpo fruttifero. Isolati come stimolatori dell'NGF, ma nel modello cellulare di Mori 2008 (vedi Meccanismi) non hanno stimolato l'espressione del gene: il ruolo reale è discusso." },
       { "slug": "erinacine", "nome": "Erinacine", "classe": "Diterpenoidi (ciatani)", "note": "Isolate dal micelio. Stimolano la sintesi di NGF in vitro; nelle erinacine A-arricchite si osservano effetti nei modelli animali." },
       { "slug": "polisaccaridi", "nome": "Polisaccaridi (inclusi beta-glucani)", "classe": "Polisaccaridi", "note": "Associati ad attività immunomodulante e antinfiammatoria nei modelli sperimentali." }
     ],
@@ -87,7 +87,7 @@
   "sicurezza": {
     "sintesi": "Nei piccoli studi controllati è risultato ben tollerato. Sono stati riportati disturbi addominali, nausea ed eruzioni cutanee che hanno portato al ritiro di alcuni partecipanti. I dati sulla sicurezza a lungo termine mancano.",
     "controindicazioni": [
-      { "testo": "Allergia nota ai funghi o precedenti di eruzioni dopo l'assunzione: evitare.", "fonti": ["li2020"] },
+      { "testo": "Allergia nota ai funghi: evitare per precauzione. Nello studio pilota sull'Alzheimer un'eruzione cutanea ha causato un ritiro.", "fonti": [] },
       { "testo": "Gravidanza e allattamento: non esistono dati sufficienti; per precauzione se ne sconsiglia l'uso.", "fonti": [] }
     ],
     "interazioni": [

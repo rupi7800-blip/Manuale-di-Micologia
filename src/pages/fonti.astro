@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { tutteLeFonti, tutteLeSpecie, fontiCitate, base } from '../lib/dati';
 const citataDa = (id: string) => tutteLeSpecie.filter((s) => fontiCitate(s).includes(id));
-const gruppi = [['Fonti antiche e testi della tradizione', 'antica'], ['Letteratura scientifica moderna', 'moderna']] as const;
+const gruppi = [['Testi della tradizione (classici e compendi moderni)', 'antica'], ['Letteratura scientifica moderna', 'moderna']] as const;
 const daVerificare = tutteLeFonti.filter((f) => f.verifica === 'da-verificare').length;
 ---
 <Base titolo="Fonti" sezione="fonti" descrizione="Bibliografia completa del manuale, con lo stato di verifica di ogni riferimento.">

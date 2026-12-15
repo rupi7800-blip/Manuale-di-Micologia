@@ -10,7 +10,8 @@ export function getStaticPaths() {
 }
 const { s } = Astro.props as { s: Specie };
 
-const ids = fontiCitate(s);
+const ordinate = fontiCitate(s);
+const ids = [...ordinate.filter((i) => fontePerId.get(i)!.tipo === 'antica'), ...ordinate.filter((i) => fontePerId.get(i)!.tipo === 'moderna')];
 const numeri = new Map(ids.map((id, i) => [id, i + 1]));
 const fonti = ids.map((id) => fontePerId.get(id)!);
 const antiche = fonti.filter((f) => f.tipo === 'antica');
@@ -38,7 +39,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
   </div>
 
   <div class="tab-lista" role="tablist" aria-label="Sezioni della scheda">
-    {tab.map(([id, nome], i) => <button role="tab" id={`tab-${id}`} aria-controls={id} aria-selected={i === 0 ? 'true' : 'false'} data-tab={id}>{nome}</button>)}
+    {tab.map(([id, nome], i) => <button role="tab" id={`tab-${id}`} aria-controls={id} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-tab={id}>{nome}</button>)}
   </div>
 
   <section id="panoramica" class="pannello" role="tabpanel" aria-labelledby="tab-panoramica">
@@ -134,11 +135,11 @@ const biblio = (f: (typeof fonti)[number]) => f;
   <section id="fonti" class="pannello" role="tabpanel" aria-labelledby="tab-fonti">
     <h2>Fonti antiche e studi</h2>
     <p>Le sigle «da verificare» indicano riferimenti non controllati su PubMed o sull'originale. Non vanno citati senza un controllo.</p>
-    {[['Fonti antiche e testi della tradizione', antiche], ['Letteratura scientifica moderna', moderne]].map(([titolo, elenco]) => (
+    {[['Testi della tradizione (classici e compendi moderni)', antiche], ['Letteratura scientifica moderna', moderne]].map(([titolo, elenco]) => (
       (elenco as typeof fonti).length > 0 && (
         <>
           <h3>{titolo}</h3>
-          <ol class="bibliografia" style="list-style:none;padding-left:0">
+          <ol class="bibliografia" role="list">
             {(elenco as typeof fonti).map((f) => (
               <li id={`fonte-${f.id}`}>
                 <strong>[{numeri.get(f.id)}]</strong> {biblio(f).citazione}
@@ -173,7 +174,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
     const pannelli = [...document.querySelectorAll<HTMLElement>('[role=tabpanel]')];
     function mostra(id: string, aggiornaHash = true) {
       if (!pannelli.some((p) => p.id === id)) id = 'panoramica';
-      bottoni.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
+      bottoni.forEach((b) => { const sel = b.dataset.tab === id; b.setAttribute('aria-selected', String(sel)); b.tabIndex = sel ? 0 : -1; });
       pannelli.forEach((p) => (p.hidden = p.id !== id));
       if (aggiornaHash) history.replaceState(null, '', `#${id}`);
     }

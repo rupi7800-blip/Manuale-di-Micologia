@@ -90,7 +90,7 @@ select { font: inherit; padding: .5rem .6rem; border-radius: 10px; border: 1.5px
 }
 a.pillola:hover { border-color: var(--terra); color: var(--terra); }
 .ev { border-color: transparent; color: #fff; }
-.ev-0 { background: #7d7a72; } .ev-1 { background: #8a6d3b; } .ev-2 { background: #b4742c; }
+.ev-0 { background: #6b685f; } .ev-1 { background: #7d6230; } .ev-2 { background: #8a5a20; }
 .ev-3 { background: #4f7a58; } .ev-4 { background: #2f4a37; }
 .nessun-risultato { padding: 2rem 1rem; text-align: center; color: var(--tenue); }
 .nome-sci { font-style: italic; }
@@ -118,8 +118,9 @@ table.tab th, table.tab td { text-align: left; border-bottom: 1px solid var(--li
 .riquadro { background: var(--scheda); border: 1px solid var(--linea); border-radius: var(--raggio); padding: .8rem 1rem; margin: 1rem 0; }
 .riquadro.attenzione { border-left: 4px solid var(--rosso); }
 .badge-verifica { font-size: .75rem; padding: .05rem .5rem; border-radius: 6px; border: 1px solid var(--linea); color: var(--tenue); white-space: nowrap; }
-.badge-verifica.dv { border-color: var(--ocra); color: var(--ocra); }
-ol.bibliografia { padding-left: 1.4rem; }
+.badge-verifica.dv { border-color: #8a6a1c; color: #8a6a1c; }
+@media (prefers-color-scheme: dark) { .badge-verifica.dv { border-color: var(--ocra); color: var(--ocra); } }
+ol.bibliografia { padding-left: 0; list-style: none; }
 ol.bibliografia li { margin: .7rem 0; scroll-margin-top: 1rem; }
 ol.bibliografia li:target { background: color-mix(in srgb, var(--ocra) 18%, transparent); border-radius: 6px; }
 .glossario-gruppo { margin-top: 1.5rem; }

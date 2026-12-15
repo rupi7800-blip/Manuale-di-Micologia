@@ -112,7 +112,7 @@
   "sicurezza": {
     "sintesi": "Nei brevi studi controllati è risultato in genere ben tollerato, con eventi avversi lievi. Esistono però casi clinici di danno epatico, anche grave, associati a preparazioni in polvere. Il consumo prolungato richiede cautela e il parere del medico.",
     "controindicazioni": [
-      { "testo": "Epatopatie preesistenti e consumo di alcol: cautela, per i casi di epatite tossica descritti dopo l'assunzione di polvere di Lingzhi.", "fonti": ["yuen2004", "wanmuang2007", "guedikian2023"] },
+      { "testo": "Cautela in chi ha malattie del fegato o consuma alcol: sono stati descritti casi di epatite tossica dopo l'assunzione di polvere di Lingzhi, uno dei quali in un consumatore di alcol.", "fonti": ["yuen2004", "wanmuang2007", "guedikian2023"] },
       { "testo": "Gravidanza e allattamento: non esistono dati sufficienti; per precauzione se ne sconsiglia l'uso.", "fonti": [] }
     ],
     "interazioni": [
@@ -121,7 +121,7 @@
     ],
     "effettiAvversi": [
       { "testo": "Lievi: nausea e insonnia, riportate in uno degli studi inclusi nella revisione Cochrane; nessuna tossicità ematologica o epatica significativa negli studi analizzati.", "fonti": ["jin2016"] },
-      { "testo": "Epatite acuta dopo assunzione di preparazioni in polvere: caso a Hong Kong (2004), caso fatale in Thailandia (2007, con altri farmaci e dopo passaggio dal decotto alla polvere) e caso in un uomo che consumava anche alcol (2023, risolto con terapia di supporto).", "fonti": ["yuen2004", "wanmuang2007", "guedikian2023"] }
+      { "testo": "Epatite acuta dopo assunzione di preparazioni in polvere: caso a Hong Kong (2004), caso fatale in Thailandia (2007; secondo gli autori anche con altri farmaci e dopo passaggio dal decotto alla polvere) e caso in un uomo che consumava anche alcol (2023, risolto con terapia di supporto).", "fonti": ["yuen2004", "wanmuang2007", "guedikian2023"] }
     ],
     "note": "La sicurezza a lungo termine e la qualità dei prodotti commerciali (identità della specie, contaminanti, standardizzazione) non sono garantite."
   },

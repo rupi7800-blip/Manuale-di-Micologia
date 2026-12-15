@@ -91,6 +91,7 @@ for (const { file, dati: s } of specie) {
     controllaFonti(`evidenza ${e.area}`, e.fonti, true);
   }
   // Sicurezza: le fonti possono mancare solo se dichiarato (principio di precauzione), ma devono esistere se indicate.
+  for (const i of s.sicurezza?.interazioni ?? []) if (!['documentata', 'teorica'].includes(i.tipo)) err(d, `interazione: tipo non valido "${i.tipo}"`);
   for (const v of [...(s.sicurezza?.controindicazioni ?? []), ...(s.sicurezza?.interazioni ?? []), ...(s.sicurezza?.effettiAvversi ?? [])]) {
     controllaFonti('sicurezza', v.fonti, false);
   }
