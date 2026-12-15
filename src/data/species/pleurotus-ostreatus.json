@@ -58,7 +58,7 @@
     "Nessuna meta-analisi specifica su P. ostreatus: la ricerca su PubMed non ne ha restituite.",
     "Interazione tra il contenuto di lovastatina e le statine: nessuno studio specifico trovato.",
     "Famiglia e autorità tassonomica da confermare in una banca dati di nomenclatura.",
-    "Effetti avversi dell'assunzione orale in forma di integratore: ricerca interrotta da un limite del servizio, non completata."
+    "Effetti avversi dell'assunzione orale in forma di integratore: non è stata fatta una ricerca sistematica."
   ],
   "ricerca": {
     "composti": [
@@ -113,7 +113,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato in doppio cieco su 249 bambini con infezioni respiratorie ricorrenti: 3 mesi di integratore masticabile con pleuran, vitamina D e zinco contro controllo attivo con vitamina D e zinco. Infezioni totali 2,35 contro 2,77 (P=0,042), riduzione del 15,2%. Il disegno non isola l'effetto del solo pleuran. Alcuni autori risultano affiliati a un'azienda produttrice (da verificare).",
+        "sintesi": "Studio randomizzato in doppio cieco su 249 bambini con infezioni respiratorie ricorrenti: 3 mesi di integratore masticabile con pleuran, vitamina D e zinco contro controllo attivo con vitamina D e zinco. Infezioni totali 2,35 contro 2,77 (P=0,042), riduzione del 15,2%. Il disegno non isola l'effetto del solo pleuran. Eventuali conflitti di interesse non sono stati verificati.",
         "fonti": [
           "jesenak2025a"
         ]
@@ -258,14 +258,14 @@
     ],
     "limiti": [
       "Gli studi sul pleuran usano un prodotto commerciale specifico e spesso formulazioni con vitamina D, zinco o vitamina C: non si può attribuire l'effetto al solo fungo.",
-      "Molti studi vengono dallo stesso gruppo di ricerca, con possibili legami con il produttore (da verificare).",
+      "Molti studi vengono dallo stesso gruppo di ricerca; eventuali conflitti di interesse non sono stati verificati.",
       "Sul metabolismo e sulla cognizione i risultati sono in gran parte misti o inconcludenti.",
       "Tutte le sintesi si basano su riassunti e metadati di PubMed, non sui testi completi.",
       "Il contenuto di composti bioattivi varia molto tra ceppi e preparazioni."
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo alimentare di consumo comune. Negli studi sul pleuran gli eventi avversi sono lievi o assenti. Il rischio più documentato è l'ipersensibilità alle spore in chi lo coltiva o lo maneggia: alveolite, asma professionale e un caso di anafilassi da inalazione. Il contenuto di lovastatina è variabile e non standardizzato.",
+    "sintesi": "Fungo alimentare di consumo comune. Negli studi sul pleuran gli eventi avversi sono lievi o assenti. Il rischio più documentato è l'ipersensibilità alle spore in chi lo coltiva o lo maneggia: asma professionale e un caso di anafilassi da inalazione. Il contenuto di lovastatina è variabile e non standardizzato.",
     "controindicazioni": [
       {
         "testo": "Allergia nota ai funghi o asma allergico: cautela, perché sono descritti casi di ipersensibilità da inalazione di spore (nel contesto professionale).",
@@ -300,7 +300,8 @@
         "fonti": [
           "jesenak2025a",
           "jesenak2025b",
-          "minov2017"
+          "minov2017",
+          "bergendiova2011"
         ]
       },
       {

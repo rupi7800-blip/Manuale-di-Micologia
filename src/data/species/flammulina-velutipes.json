@@ -5,11 +5,11 @@
   "sinonimi": [
     {
       "nome": "Flammulina filiformis",
-      "nota": "Nome usato per la forma coltivata asiatica in alcuni studi; il rapporto con F. velutipes non è risolto nelle fonti consultate."
+      "nota": "Specie affine o nome alternativo: nome usato per la forma coltivata asiatica in alcuni studi; il rapporto con F. velutipes non è risolto nelle fonti consultate."
     },
     {
       "nome": "Flammulina rossica",
-      "nota": "Altro nome che compare nella letteratura; stato tassonomico non verificato."
+      "nota": "Specie affine o nome alternativo: altro nome che compare nella letteratura; stato tassonomico non verificato."
     }
   ],
   "nomiComuni": {
@@ -35,7 +35,7 @@
       }
     ]
   },
-  "sintesi": "Il fungo enoki è un alimento molto diffuso in Asia. Non esiste nessuno studio clinico sull'uomo: le prove sono su cellule e animali (polisaccaridi, proteina FIP-fve, effetti sui lipidi nel criceto). Per chi lo mangia il rischio concreto non è la tossicità del fungo ma la contaminazione da Listeria monocytogenes nella filiera di produzione, con focolai di listeriosi documentati in Nord America. Un uso medicinale tradizionale non è verificato.",
+  "sintesi": "Il fungo enoki è un alimento molto diffuso in Asia. Non esiste nessuno studio clinico sull'uomo: le prove sono su cellule e animali (polisaccaridi, proteina FIP-fve, effetti sui lipidi nel criceto). Per chi mangia l'enoki coltivato il rischio concreto non è la tossicità del fungo ma la contaminazione da Listeria monocytogenes nella filiera di produzione, con focolai di listeriosi documentati in Nord America. Un uso medicinale tradizionale non è verificato. Chi raccoglie funghi selvatici invernali deve sapere che esistono funghi lignicoli velenosi, anche mortali, e non va mai raccolto senza l'identificazione di un micologo esperto.",
   "ecologia": {
     "habitat": "Non documentato nelle fonti consultate; uno studio sul topo usa un fungo selvatico invernale.",
     "substrato": "Coltivato su substrati con residui vegetali; i residui di coltivazione sono studiati come fonte di polisaccaridi.",
@@ -136,7 +136,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "La flammutossina (da F. filiformis) è citotossica in vitro su cellule epiteliali; effetti in vivo sull'uomo non documentati.",
+        "sintesi": "La flammutossina (da F. filiformis) è citotossica in vitro su linee cellulari umane di tumori gastrointestinali (HT-29, SGC-7901, HepG2); effetti in vivo sull'uomo non documentati.",
         "fonti": [
           "wu2023"
         ]
@@ -152,7 +152,8 @@
         "tipo": "revisione",
         "sintesi": "Revisioni sistematiche e narrative su F. velutipes (attività antiossidante, antinfiammatoria, antitumorale, immunomodulante e microbiota): nessun dato clinico controllato sull'uomo.",
         "fonti": [
-          "ozgen2026"
+          "ozgen2026",
+          "ye2024"
         ]
       }
     ],
@@ -185,8 +186,14 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Il segnale di sicurezza principale è la contaminazione da Listeria monocytogenes lungo la filiera, non la tossicità del fungo: focolai di listeriosi in Stati Uniti e Canada nel 2022-2023 legati a enoki importato, con 6 persone ospedalizzate. Altri dati: un caso di anafilassi da altro fungo con reattività al test cutaneo anche per l'enoki, e un'alta dose in topo che ha aumentato la creatinchinasi.",
+    "sintesi": "Per l'enoki coltivato del commercio il segnale di sicurezza principale è la contaminazione da Listeria monocytogenes lungo la filiera, non la tossicità del fungo: un focolaio di listeriosi in Stati Uniti e Canada (2022) legato a enoki importato, con 6 persone ospedalizzate. Altri dati: un caso di anafilassi da altro fungo con reattività al test cutaneo anche per l'enoki, e un'alta dose in topo che ha aumentato la creatinchinasi.",
     "controindicazioni": [
+      {
+        "testo": "Raccolta di funghi selvatici: non raccogliere né mangiare funghi lignicoli selvatici senza l'identificazione di un micologo esperto. Tra i funghi lignicoli ci sono specie mortali, come quelle del gruppo di Galerina marginata, con amatossine confermate in un'analisi su 70 campioni. L'enoki del commercio è un prodotto coltivato e non va confuso con i funghi selvatici.",
+        "fonti": [
+          "landry2021"
+        ]
+      },
       {
         "testo": "Gravidanza, persone immunodepresse e anziani: più esposti alla listeriosi; chiedere al medico prima di consumarlo e non mangiarlo crudo.",
         "fonti": [
@@ -216,7 +223,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Listeriosi: focolaio binazionale Stati Uniti-Canada (2022-2023) legato a enoki, con 6 persone malate tutte ospedalizzate. Nella filiera, Listeria rilevata nel 18,6% di 295 campioni in 4 impianti (studio del 2014) e nell'1,12% di 2088 campioni in un impianto coreano, con contaminazione crociata nella fase di raschiatura del micelio.",
+        "testo": "Listeriosi: focolaio binazionale Stati Uniti-Canada (indagine 2022-2023) legato a enoki importato dalla Cina: 6 persone malate nel 2022, tutte ospedalizzate. Nella filiera, Listeria rilevata nel 18,6% di 295 campioni in 4 impianti (studio del 2014) e nell'1,12% di 2088 campioni in un impianto coreano, con contaminazione crociata nella fase di raschiatura del micelio.",
         "fonti": [
           "kirchner2025",
           "chenM2014",
@@ -236,7 +243,7 @@
         ]
       },
       {
-        "testo": "In vitro la flammutossina (descritta in F. filiformis, forma coltivata asiatica, e non necessariamente identica in F. velutipes) è citotossica; effetti in vivo sull'uomo non documentati.",
+        "testo": "In vitro la flammutossina (descritta in F. filiformis, forma coltivata asiatica, e non necessariamente identica in F. velutipes) è citotossica su linee cellulari umane di tumori gastrointestinali (HT-29, SGC-7901, HepG2); effetti in vivo sull'uomo non documentati.",
         "fonti": [
           "wu2023"
         ]
@@ -248,7 +255,7 @@
         ]
       }
     ],
-    "note": "ATTENZIONE alla raccolta selvatica: questo fungo cresce su legno in inverno e può essere scambiato con funghi lignicoli velenosi; una fonte consultata conferma amatossine nel gruppo di Galerina marginata (potenzialmente mortale), ma nessuna fonte consultata documenta lo scambio con questa specie. Non raccogliere né consumare funghi selvatici senza l'identificazione di un micologo esperto; l'enoki del commercio è un prodotto coltivato. La cottura accurata è la misura comune di sicurezza alimentare, ma la scheda non la verifica su una fonte dedicata."
+    "note": "ATTENZIONE alla raccolta selvatica: tra i funghi lignicoli ci sono specie velenose; un'analisi filogenetica conferma amatossine in tutti i campioni del gruppo di Galerina marginata (funghi lignicoli potenzialmente mortali), ma nessuna fonte consultata documenta uno scambio con questa specie. Non raccogliere né consumare funghi selvatici senza l'identificazione di un micologo esperto; l'enoki del commercio è un prodotto coltivato. La cottura accurata è la misura comune di sicurezza alimentare, ma la scheda non la verifica su una fonte dedicata."
   },
   "termini": [
     "polisaccaridi",

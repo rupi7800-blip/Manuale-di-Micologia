@@ -5,11 +5,11 @@
   "sinonimi": [
     {
       "nome": "Sparassis latifolia",
-      "nota": "La letteratura asiatica chiama spesso «S. crispa» materiale che oggi alcuni autori attribuiscono a S. latifolia: in uno studio le due specie sono trattate come distinte. La distinzione non è risolta nelle fonti consultate."
+      "nota": "Specie affine o nome alternativo: la letteratura asiatica chiama spesso «S. crispa» materiale che oggi alcuni autori attribuiscono a S. latifolia: in uno studio le due specie sono trattate come distinte. La distinzione non è risolta nelle fonti consultate."
     },
     {
       "nome": "Sparassis radicata",
-      "nota": "Specie affine; il rapporto con S. crispa non è stato verificato."
+      "nota": "Specie affine o nome alternativo: specie affine; il rapporto con S. crispa non è stato verificato."
     }
   ],
   "nomiComuni": {
@@ -32,7 +32,7 @@
       }
     ]
   },
-  "sintesi": "Fungo a forma di cavolfiore, molto ricco di beta-glucani (fino al 43,6% del peso secco secondo una rassegna), coltivato in Giappone con il nome di hanabiratake. La ricerca è quasi tutta su cellule e animali: immunità, ferite, tumori, glicemia. Le prove sull'uomo sono pochissime: un piccolo studio randomizzato sulla pelle tra quelli letti. Alcuni studi vengono da un gruppo giapponese con possibili legami con un'azienda produttrice (da verificare). Il nome «Sparassis crispa» nella letteratura asiatica può riferirsi a un'altra specie.",
+  "sintesi": "Fungo a forma di cavolfiore, molto ricco di beta-glucani (fino al 43,6% del peso secco secondo una rassegna), coltivato in Giappone con il nome di hanabiratake. La ricerca è quasi tutta su cellule e animali: immunità, ferite, tumori, glicemia. Le prove sull'uomo sono pochissime: un piccolo studio randomizzato sulla pelle tra quelli letti. Il gruppo di ricerca è in gran parte lo stesso; eventuali conflitti di interesse non sono stati verificati. Il nome «Sparassis crispa» nella letteratura asiatica può riferirsi a un'altra specie.",
   "ecologia": {
     "habitat": "Raccolto spontaneamente anche in Asia occidentale (Kashmir, secondo un'indagine etnomicologica); l'habitat naturale non è stato verificato.",
     "substrato": "Forma selvatica non verificata; in coltivazione segatura di conifere.",
@@ -58,24 +58,14 @@
     {
       "tradizione": "mtc",
       "sintesi": "Un riassunto genomico afferma che il fungo è impiegato nella medicina cinese, senza citare una fonte primaria: l'uso tradizionale non è verificato (da una farmacopea o da un testo classico).",
-      "usi": [
-        {
-          "uso": "Fungo medicinale della MTC, secondo un riassunto di studio genomico, senza fonte primaria (certezza bassa).",
-          "aree": [
-            "immunita"
-          ],
-          "fonti": [
-            "kiyama2018"
-          ]
-        }
-      ]
+      "usi": []
     },
     {
       "tradizione": "locale",
       "sintesi": "In un'indagine etnomicologica su 923 informatori rurali del Kashmir occidentale il fungo risulta raccolto spontaneamente e usato come alimento e rimedio popolare.",
       "usi": [
         {
-          "uso": "Alimento e rimedio popolare per gli informatori rurali del Kashmir occidentale (certezza media, un solo studio).",
+          "uso": "Alimento e rimedio popolare per gli informatori rurali del Kashmir occidentale (certezza bassa, un solo studio).",
           "aree": [
             "vitalita"
           ],
@@ -91,7 +81,7 @@
     "Studio clinico giapponese sui tumori: non trovato su PubMed; potrebbe esistere in fonti non indicizzate.",
     "Sparassan: il termine non compare nei dati consultati; la percentuale di beta-glucano deriva da riassunto e rassegne.",
     "Allergia e dermatite: nessun caso clinico o studio dedicato trovato.",
-    "Dosi umane: non riportate negli riassunto letti.",
+    "Dosi umane: non riportate nei riassunti letti.",
     "Tassonomia (S. crispa, S. latifolia, S. radicata): non risolta nelle fonti consultate."
   ],
   "ricerca": {
@@ -103,7 +93,8 @@
         "note": "Fino al 43,6% del peso secco secondo una rassegna del 2026 su «S. crispa» in senso lato (più specie); il beta-1,3-D-glucano purificato ha soppresso l'angiogenesi e la crescita tumorale nel topo.",
         "fonti": [
           "chen2026",
-          "yamamoto2009"
+          "yamamoto2009",
+          "kiyama2018"
         ]
       },
       {
@@ -118,7 +109,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Nel topo il beta-glucano orale potenzia macrofagi, cellule NK e neutrofili nella mucosa intestinale e nella milza; l'effetto si riduce con la beta-glucanasi. In vitro, su cellule umane del sangue, un beta-glucano di S. crispa (secondo il riassunto) aumenta la citotossicità anticorpo-dipendente contro un linfoma, scomparendo senza cellule NK.",
+        "testo": "Nel topo S. crispa per bocca, anche fermentato con batteri lattici (più attivo), aumenta macrofagi, cellule NK e neutrofili nella mucosa intestinale e nella milza; su monociti umani l'effetto si riduce con la beta-glucanasi, indicando il ruolo del beta-1,3-glucano. In vitro, su cellule umane del sangue, un beta-glucano di S. crispa (secondo il riassunto) aumenta la citotossicità anticorpo-dipendente contro un linfoma, scomparendo senza cellule NK.",
         "fonti": [
           "nishioka2020",
           "adachi2023"
@@ -142,7 +133,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato in doppio cieco con placebo: dopo 4 settimane la perdita d'acqua transepidermica alla guancia è più bassa con S. crispa. Numero dei partecipanti non indicato nel riassunto. Gli autori sono legati a un'azienda produttrice (da verificare).",
+        "sintesi": "Studio randomizzato in doppio cieco con placebo: dopo 4 settimane la perdita d'acqua transepidermica alla guancia è più bassa con S. crispa. Numero dei partecipanti non indicato nel riassunto. ",
         "fonti": [
           "kimura2013b"
         ]
@@ -250,7 +241,7 @@
     "limiti": [
       "Un solo studio umano randomizzato tra quelli letti (pelle, 4 settimane); nessuno studio clinico su diabete o tumori trovato. La meta-analisi citata potrebbe includere altri studi controllati: il conteggio non è stato verificato sui testi completi.",
       "Le prove sono quasi tutte su cellule e animali, con dosi spesso non riportate.",
-      "Alcuni studi vengono da un gruppo giapponese con possibili legami con un'azienda produttrice (da verificare).",
+      "Il gruppo di ricerca è in gran parte lo stesso; eventuali conflitti di interesse non sono stati verificati.",
       "Confusione tassonomica tra S. crispa, S. latifolia e S. radicata.",
       "Tutte le sintesi si basano su riassunti e metadati di PubMed."
     ]

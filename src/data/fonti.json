@@ -2167,5 +2167,15 @@
     "pmid": "17979128",
     "verifica": "pubmed",
     "id": "yoshikawa2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Landry B, Whitton J, Bazzicalupo AL, Ceska O, Berbee ML. Phylogenetic analysis of the distribution of deadly amatoxins among the little brown mushrooms of the genus Galerina. PLoS One. 2021;16(2):e0246575.",
+    "anno": "2021",
+    "doi": "10.1371/journal.pone.0246575",
+    "pmid": "33566818",
+    "verifica": "pubmed",
+    "id": "landry2021"
   }
 ]
