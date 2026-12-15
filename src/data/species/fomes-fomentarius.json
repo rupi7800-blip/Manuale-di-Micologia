@@ -142,7 +142,7 @@
         "onco": true
       },
       {
-        "testo": "Un estratto metanolico mostra capacità di invertire in vitro la resistenza a vincristina e paclitaxel in cellule MCF-7 (IC50 1,08-2,83 mg/mL secondo il farmaco e l'estratto); un polisaccaride extracellulare potenzia l'inibizione indotta dalla doxorubicina in cellule di tumore gastrico. Dati solo di laboratorio.",
+        "testo": "In cellule di tumore della mammella MCF-7 resistenti a vincristina e paclitaxel, gli estratti di F. fomentarius e di un altro fungo hanno mostrato IC50 di 1,08-2,83 mg/mL e l'estratto metanolico di F. fomentarius ha mostrato capacità di invertire la resistenza ai farmaci; un polisaccaride extracellulare potenzia l'inibizione indotta dalla doxorubicina in cellule di tumore gastrico. Dati solo di laboratorio.",
         "fonti": [
           "dogan2020",
           "chen2008"
