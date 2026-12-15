@@ -121,7 +121,8 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaridi (inclusi beta-glucani)",
         "classe": "Polisaccaridi",
-        "note": "Nel cordyceps fermentato sono stati identificati 34 polisaccaridi, tra cui glucani ed eteropolisaccaridi; attività immunomodulante, antiossidante e antitumorale in modelli sperimentali."
+        "note": "Nel cordyceps fermentato sono stati identificati 34 polisaccaridi, tra cui glucani ed eteropolisaccaridi; attività immunomodulante, antiossidante e antitumorale in modelli sperimentali.",
+        "onco": true
       }
     ],
     "meccanismi": [
@@ -195,6 +196,14 @@
         "fonti": [
           "dewi2024"
         ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 12 studi randomizzati (928 pazienti, banche dati cinesi incluse) su «Cordyceps sinensis» come adiuvante nel tumore del polmone: risposta tumorale RR 1,17 (IC 95% 1,05-1,29); aumento di CD4, CD8 e cellule NK; migliore punteggio di Karnofsky; meno mielosoppressione, leucopenia, trombocitopenia e polmonite da radiazioni. Nessuna differenza significativa per danno epatico o renale e disturbi gastrointestinali. Qualità dei singoli studi e natura dei preparati (selvatico o micelio coltivato) non indicate nel riassunto letto; la sopravvivenza non è riportata.",
+        "fonti": [
+          "wang2024-cs"
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
@@ -243,13 +252,23 @@
           "lo2013",
           "dewi2024"
         ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Una meta-analisi di 12 studi randomizzati cinesi come adiuvante nel tumore del polmone riporta migliore risposta tumorale, immunità e qualità di vita e meno effetti avversi della terapia; sopravvivenza non riportata, qualità degli studi e preparati da verificare. In senso opposto, MSK sconsiglia l'uso nei tumori del sangue di tipo mieloide (dato animale).",
+        "fonti": [
+          "wang2024-cs",
+          "msk-cordyceps"
+        ]
       }
     ],
     "limiti": [
       "Molti studi sono cinesi, piccoli e con rischio di bias alto o non chiaro; la certezza delle prove è spesso bassa o molto bassa.",
       "I prodotti fermentati (Bailing, Jinshuibao, Zhiling) non coincidono con il fungo selvatico: i risultati non si trasferiscono automaticamente.",
       "Mancano studi con esiti clinici duri (progressione renale, mortalità, eventi cardiovascolari).",
-      "La nomenclatura «Cordyceps» comprende organismi diversi e rende ambigua la lettura di parte della letteratura."
+      "La nomenclatura «Cordyceps» comprende organismi diversi e rende ambigua la lettura di parte della letteratura.",
+      "Oncologia: i dati clinici vengono da studi cinesi di cui non è nota la qualità né la natura dei preparati; non vanno estesi al fungo selvatico né ad altri tumori."
     ]
   },
   "sicurezza": {
@@ -267,7 +286,8 @@
         "testo": "Tumori del sangue di tipo mieloide: MSK sconsiglia l'uso perché negli animali ha stimolato la proliferazione dei progenitori dei globuli rossi (dato animale).",
         "fonti": [
           "msk-cordyceps"
-        ]
+        ],
+        "onco": true
       }
     ],
     "interazioni": [
@@ -290,7 +310,8 @@
         "testo": "Anticoagulanti e antiaggreganti: in laboratorio inibisce l'aggregazione piastrinica; un caso di sanguinamento eccessivo dopo estrazione dentaria in chi lo usava ogni giorno come tonico (MSK).",
         "fonti": [
           "msk-cordyceps"
-        ]
+        ],
+        "onco": true
       }
     ],
     "effettiAvversi": [

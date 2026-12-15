@@ -111,7 +111,8 @@
         "sintesi": "Cellule di tumore gastrico EBV-positivo: i polisaccaridi riducono la vitalità e inducono ferroptosi. Nessun dato sull'uomo.",
         "fonti": [
           "kong2024"
-        ]
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [

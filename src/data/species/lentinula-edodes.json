@@ -95,14 +95,16 @@
         "testo": "Il lentinano è stato descritto fin dagli anni Ottanta come immunomodulatore antitumorale che inibisce anche le metastasi in modelli animali.",
         "fonti": [
           "chihara1987"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "L'AHCC riduce la vitalità di cellule di tumore ovarico inibendo STAT3 e, in modelli murini di leucemia, riduce il carico tumorale (studi preclinici).",
         "fonti": [
           "choi2018",
           "merchandreyes2023"
-        ]
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -111,21 +113,24 @@
         "sintesi": "Meta-analisi su dati individuali di 5 studi (650 pazienti) con cancro gastrico avanzato o ricorrente: lentinano più chemioterapia aumenta la sopravvivenza globale (HR 0,80; IC 95% 0,68-0,95) rispetto alla sola chemioterapia.",
         "fonti": [
           "oba2009"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "revisione",
         "sintesi": "Meta-analisi di 31 studi (2729 pazienti) su lentinano iniettabile più chemioterapia nel tumore gastrico: efficacia RR 1,48 (IC 95% 1,36-1,61) rispetto alla sola chemioterapia; nessun effetto avverso serio riportato; certezza giudicata alta o moderata per alcuni esiti.",
         "fonti": [
           "wangy2024"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "revisione",
         "sintesi": "Meta-analisi di 17 studi (1390 pazienti) su lentinano più cisplatino intratoracico nel tumore polmonare non a piccole cellule: RR 1,34 per l'efficacia, minori effetti avversi gastrointestinali e midollari; qualità metodologica bassa.",
         "fonti": [
           "zhaoc2021"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
@@ -139,7 +144,8 @@
         "sintesi": "Revisione sistematica e meta-analisi 2026 sugli estratti di L. edodes in oncologia: migliore risposta tumorale e qualità di vita in alcuni studi, ma nessun vantaggio di sopravvivenza; evidenza non sufficiente per raccomandazioni.",
         "fonti": [
           "sohn2026"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
@@ -205,14 +211,16 @@
       },
       {
         "testo": "Pazienti oncologici: lentinano e AHCC sono impieghi specialistici da concordare con l'oncologo.",
-        "fonti": []
+        "fonti": [],
+        "onco": true
       }
     ],
     "interazioni": [
       {
         "tipo": "teorica",
         "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza: chiedere al medico con terapie oncologiche o immunosoppressive.",
-        "fonti": []
+        "fonti": [],
+        "onco": true
       }
     ],
     "effettiAvversi": [

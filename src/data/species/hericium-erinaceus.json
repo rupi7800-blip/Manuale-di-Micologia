@@ -4,13 +4,33 @@
   "autoreTassonomico": "(Bull.) Pers.",
   "famiglia": "Hericiaceae",
   "sinonimi": [
-    { "nome": "Hydnum erinaceus Bull.", "nota": "Basionimo." }
+    {
+      "nome": "Hydnum erinaceus Bull.",
+      "nota": "Basionimo."
+    }
   ],
   "nomiComuni": {
-    "it": ["Criniera di leone", "Hericium"],
-    "en": ["Lion's Mane", "Bearded tooth", "Monkey head mushroom"],
-    "zh": [{ "hanzi": "猴头菇 / 猴頭菇 (猴头菌)", "pinyin": "hóutóugū" }],
-    "ja": [{ "scrittura": "山伏茸 (ヤマブシタケ)", "romaji": "yamabushitake" }]
+    "it": [
+      "Criniera di leone",
+      "Hericium"
+    ],
+    "en": [
+      "Lion's Mane",
+      "Bearded tooth",
+      "Monkey head mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "猴头菇 / 猴頭菇 (猴头菌)",
+        "pinyin": "hóutóugū"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "山伏茸 (ヤマブシタケ)",
+        "romaji": "yamabushitake"
+      }
+    ]
   },
   "sintesi": "Fungo dall'aspetto di cascata di aculei bianchi, commestibile e apprezzato in cucina. Nella tradizione cinese è associato alla salute di stomaco e digestione. Dagli anni Novanta la ricerca si concentra sui composti che stimolano il Fattore di crescita nervoso (NGF): le prove sull'uomo sono incoraggianti ma poche e di piccole dimensioni.",
   "ecologia": {
@@ -20,10 +40,22 @@
     "coltivazione": "Coltivato su larga scala in Cina, Giappone e Corea, oltre che in Europa e Nord America."
   },
   "partiUsate": [
-    { "parte": "Corpo fruttifero", "nota": "Usato come alimento e in estratti; ricco di ericenoni e polisaccaridi." },
-    { "parte": "Micelio", "nota": "Fonte di erinacine, sfruttato in alcuni preparati sperimentali (per esempio il micelio arricchito in erinacina A degli studi di Taiwan)." }
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Usato come alimento e in estratti; ricco di ericenoni e polisaccaridi."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Fonte di erinacine, sfruttato in alcuni preparati sperimentali (per esempio il micelio arricchito in erinacina A degli studi di Taiwan)."
+    }
   ],
-  "forme": ["corpo-fruttifero", "micelio", "estratto-acquoso", "estratto-duale", "polvere"],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-duale",
+    "polvere"
+  ],
   "tradizioni": [
     {
       "tradizione": "mtc",
@@ -31,20 +63,30 @@
       "usi": [
         {
           "uso": "Rinforzare stomaco e digestione: debolezza gastrica e indigestione.",
-          "aree": ["digestivo"],
-          "fonti": ["zhonghua-bencao-houtougu"]
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "zhonghua-bencao-houtougu"
+          ]
         },
         {
           "uso": "Tonico generale contro stanchezza e debolezza.",
-          "aree": ["vitalita"],
-          "fonti": ["zhonghua-bencao-houtougu"]
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "zhonghua-bencao-houtougu"
+          ]
         }
       ],
       "concettiMtc": {
         "natura": "Neutra (平)",
         "sapore": "Dolce (甘)",
         "meridiani": [],
-        "azioni": ["Rinforzare Milza e Stomaco"],
+        "azioni": [
+          "Rinforzare Milza e Stomaco"
+        ],
         "note": "I meridiani d'ingresso non sono riportati in modo univoco nelle fonti consultate. Le azioni vanno verificate sul testo originale: la fonte è ancora marcata 'da verificare'."
       }
     }
@@ -56,26 +98,127 @@
   ],
   "ricerca": {
     "composti": [
-      { "slug": "ericenoni", "nome": "Ericenoni", "classe": "Composti aromatici (benzaldeidi)", "note": "Isolati dal corpo fruttifero. Isolati come stimolatori dell'NGF, ma nel modello cellulare di Mori 2008 (vedi Meccanismi) non hanno stimolato l'espressione del gene: il ruolo reale è discusso." },
-      { "slug": "erinacine", "nome": "Erinacine", "classe": "Diterpenoidi (ciatani)", "note": "Isolate dal micelio. Stimolano la sintesi di NGF in vitro; nelle erinacine A-arricchite si osservano effetti nei modelli animali." },
-      { "slug": "polisaccaridi", "nome": "Polisaccaridi (inclusi beta-glucani)", "classe": "Polisaccaridi", "note": "Associati ad attività immunomodulante e antinfiammatoria nei modelli sperimentali." }
+      {
+        "slug": "ericenoni",
+        "nome": "Ericenoni",
+        "classe": "Composti aromatici (benzaldeidi)",
+        "note": "Isolati dal corpo fruttifero. Isolati come stimolatori dell'NGF, ma nel modello cellulare di Mori 2008 (vedi Meccanismi) non hanno stimolato l'espressione del gene: il ruolo reale è discusso."
+      },
+      {
+        "slug": "erinacine",
+        "nome": "Erinacine",
+        "classe": "Diterpenoidi (ciatani)",
+        "note": "Isolate dal micelio. Stimolano la sintesi di NGF in vitro; nelle erinacine A-arricchite si osservano effetti nei modelli animali."
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (inclusi beta-glucani)",
+        "classe": "Polisaccaridi",
+        "note": "Associati ad attività immunomodulante e antinfiammatoria nei modelli sperimentali."
+      }
     ],
     "meccanismi": [
-      { "testo": "Gli estratti di H. erinaceus aumentano l'espressione e la secrezione di NGF in cellule 1321N1 (astrocitoma umano) e l'mRNA di NGF nell'ippocampo del topo; l'effetto passa dalla via JNK. Gli ericenoni C, D ed E non hanno prodotto lo stesso effetto in questo modello, quindi altri composti sono responsabili.", "fonti": ["mori2008"] },
-      { "testo": "Ericenoni (corpo fruttifero) ed erinacine (micelio) sono stati isolati negli anni Novanta come stimolatori della sintesi di NGF.", "fonti": ["kawagishi1991", "kawagishi1994"] },
-      { "testo": "Le rassegne descrivono effetti neuroprotettivi, antinfiammatori e antiossidanti nei modelli cellulari e animali, e raccomandano standardizzazione dei preparati e ulteriori studi clinici.", "fonti": ["szucko2023", "friedman2015"] }
+      {
+        "testo": "Gli estratti di H. erinaceus aumentano l'espressione e la secrezione di NGF in cellule 1321N1 (astrocitoma umano) e l'mRNA di NGF nell'ippocampo del topo; l'effetto passa dalla via JNK. Gli ericenoni C, D ed E non hanno prodotto lo stesso effetto in questo modello, quindi altri composti sono responsabili.",
+        "fonti": [
+          "mori2008"
+        ]
+      },
+      {
+        "testo": "Ericenoni (corpo fruttifero) ed erinacine (micelio) sono stati isolati negli anni Novanta come stimolatori della sintesi di NGF.",
+        "fonti": [
+          "kawagishi1991",
+          "kawagishi1994"
+        ]
+      },
+      {
+        "testo": "Le rassegne descrivono effetti neuroprotettivi, antinfiammatori e antiossidanti nei modelli cellulari e animali, e raccomandano standardizzazione dei preparati e ulteriori studi clinici.",
+        "fonti": [
+          "szucko2023",
+          "friedman2015"
+        ]
+      }
     ],
     "studi": [
-      { "tipo": "in-vitro", "sintesi": "Estratto etanolico di H. erinaceus: aumento di espressione e secrezione di NGF in cellule 1321N1 (astrocitoma umano).", "fonti": ["mori2008"] },
-      { "tipo": "animale", "sintesi": "Topi nutriti per 7 giorni con mangime al 5% di polvere di H. erinaceus: aumento dell'mRNA di NGF nell'ippocampo.", "fonti": ["mori2008"] },
-      { "tipo": "umano", "sintesi": "Studio in doppio cieco su 30 adulti di 50-80 anni con lieve deficit cognitivo: 3 g/die di polvere per 16 settimane. Il gruppo trattato ha ottenuto punteggi cognitivi più alti alle settimane 8, 12 e 16; quattro settimane dopo la sospensione i punteggi sono calati significativamente. Nessun effetto avverso negli esami di laboratorio.", "fonti": ["mori2009"] },
-      { "tipo": "umano", "sintesi": "Studio pilota in doppio cieco in pazienti con Alzheimer lieve: 49 settimane di micelio arricchito in erinacina A. Miglioramento di MMSE, CASI e IADL rispetto al placebo; quattro ritiri per disturbi addominali, nausea ed eruzione cutanea.", "fonti": ["li2020"] },
-      { "tipo": "umano", "sintesi": "Studio pilota su 41 adulti sani di 18-45 anni (1,8 g/die): risposta più rapida al test di Stroop un'ora dopo la dose; dopo 28 giorni una tendenza non significativa (p = 0,051) a minor stress percepito. Campione piccolo, risultati da prendere con cautela.", "fonti": ["docherty2023"] }
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico di H. erinaceus: aumento di espressione e secrezione di NGF in cellule 1321N1 (astrocitoma umano).",
+        "fonti": [
+          "mori2008"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi nutriti per 7 giorni con mangime al 5% di polvere di H. erinaceus: aumento dell'mRNA di NGF nell'ippocampo.",
+        "fonti": [
+          "mori2008"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio in doppio cieco su 30 adulti di 50-80 anni con lieve deficit cognitivo: 3 g/die di polvere per 16 settimane. Il gruppo trattato ha ottenuto punteggi cognitivi più alti alle settimane 8, 12 e 16; quattro settimane dopo la sospensione i punteggi sono calati significativamente. Nessun effetto avverso negli esami di laboratorio.",
+        "fonti": [
+          "mori2009"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio pilota in doppio cieco in pazienti con Alzheimer lieve: 49 settimane di micelio arricchito in erinacina A. Miglioramento di MMSE, CASI e IADL rispetto al placebo; quattro ritiri per disturbi addominali, nausea ed eruzione cutanea.",
+        "fonti": [
+          "li2020"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio pilota su 41 adulti sani di 18-45 anni (1,8 g/die): risposta più rapida al test di Stroop un'ora dopo la dose; dopo 28 giorni una tendenza non significativa (p = 0,051) a minor stress percepito. Campione piccolo, risultati da prendere con cautela.",
+        "fonti": [
+          "docherty2023"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione sistematica del 2025 riferisce che in laboratorio l'erinacina A inibisce l'invasività di cellule di tumore gastrico e attiva vie di apoptosi in cellule leucemiche e gastriche; gli studi clinici inclusi riguardano la cognizione e l'umore, non i tumori.",
+        "fonti": [
+          "menon2025"
+        ],
+        "onco": true
+      }
     ],
     "evidenzePerArea": [
-      { "area": "neurocognitivo", "livello": "clinica-preliminare", "sintesi": "Tre piccoli studi randomizzati con esiti positivi in alcuni test cognitivi, di durata e popolazioni diverse e con preparati diversi (corpo fruttifero e micelio). L'effetto sul deficit lieve non persiste dopo la sospensione.", "fonti": ["mori2009", "li2020", "docherty2023"] },
-      { "area": "digestivo", "livello": "tradizionale", "sintesi": "Indicazione tradizionale per stomaco e digestione; il manuale non riporta ancora studi clinici verificati su questo punto.", "fonti": ["zhonghua-bencao-houtougu"] },
-      { "area": "vitalita", "livello": "tradizionale", "sintesi": "Uso tradizionale come tonico generale; nessuno studio verificato incluso.", "fonti": ["zhonghua-bencao-houtougu"] }
+      {
+        "area": "neurocognitivo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Tre piccoli studi randomizzati con esiti positivi in alcuni test cognitivi, di durata e popolazioni diverse e con preparati diversi (corpo fruttifero e micelio). L'effetto sul deficit lieve non persiste dopo la sospensione.",
+        "fonti": [
+          "mori2009",
+          "li2020",
+          "docherty2023"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "tradizionale",
+        "sintesi": "Indicazione tradizionale per stomaco e digestione; il manuale non riporta ancora studi clinici verificati su questo punto.",
+        "fonti": [
+          "zhonghua-bencao-houtougu"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "tradizionale",
+        "sintesi": "Uso tradizionale come tonico generale; nessuno studio verificato incluso.",
+        "fonti": [
+          "zhonghua-bencao-houtougu"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali solo in cellule (erinacina A su linee di tumore gastrico e leucemia); gli studi clinici sul fungo riguardano funzioni cognitive e umore, nessuno è oncologico.",
+        "fonti": [
+          "menon2025"
+        ]
+      }
     ],
     "limiti": [
       "Campioni piccoli (30 e 41 partecipanti nei due studi che riportano il dato nell'abstract) e durata breve.",
@@ -88,17 +231,45 @@
   "sicurezza": {
     "sintesi": "Nei piccoli studi controllati è risultato ben tollerato. Sono stati riportati disturbi addominali, nausea ed eruzioni cutanee che hanno portato al ritiro di alcuni partecipanti. I dati sulla sicurezza a lungo termine mancano.",
     "controindicazioni": [
-      { "testo": "Allergia nota ai funghi: evitare per precauzione. Nello studio pilota sull'Alzheimer un'eruzione cutanea ha causato un ritiro.", "fonti": [] },
-      { "testo": "Gravidanza e allattamento: non esistono dati sufficienti; per precauzione se ne sconsiglia l'uso.", "fonti": [] }
+      {
+        "testo": "Allergia nota ai funghi: evitare per precauzione. Nello studio pilota sull'Alzheimer un'eruzione cutanea ha causato un ritiro.",
+        "fonti": []
+      },
+      {
+        "testo": "Gravidanza e allattamento: non esistono dati sufficienti; per precauzione se ne sconsiglia l'uso.",
+        "fonti": []
+      }
     ],
     "interazioni": [
-      { "tipo": "teorica", "testo": "Nelle fonti consultate in questo manuale non risultano interazioni farmacologiche documentate. L'assenza di segnalazioni non equivale a sicurezza: chiedere al medico, specie con farmaci anticoagulanti o antidiabetici.", "fonti": [] }
+      {
+        "tipo": "teorica",
+        "testo": "Nelle fonti consultate in questo manuale non risultano interazioni farmacologiche documentate. L'assenza di segnalazioni non equivale a sicurezza: chiedere al medico, specie con farmaci anticoagulanti o antidiabetici.",
+        "fonti": []
+      }
     ],
     "effettiAvversi": [
-      { "testo": "Disturbi addominali, nausea ed eruzione cutanea hanno causato quattro ritiri nello studio pilota su micelio arricchito in erinacina A.", "fonti": ["li2020"] },
-      { "testo": "Nessun effetto avverso negli esami di laboratorio dello studio sul deficit cognitivo lieve (16 settimane).", "fonti": ["mori2009"] }
+      {
+        "testo": "Disturbi addominali, nausea ed eruzione cutanea hanno causato quattro ritiri nello studio pilota su micelio arricchito in erinacina A.",
+        "fonti": [
+          "li2020"
+        ]
+      },
+      {
+        "testo": "Nessun effetto avverso negli esami di laboratorio dello studio sul deficit cognitivo lieve (16 settimane).",
+        "fonti": [
+          "mori2009"
+        ]
+      }
     ],
     "note": "Identità della specie, parte usata (corpo fruttifero o micelio) e contenuto in principi attivi variano molto tra i prodotti commerciali."
   },
-  "termini": ["milza-stomaco", "shen", "qi", "natura-neutra", "sapore-dolce", "beta-glucani", "ngf"]
+  "termini": [
+    "milza-stomaco",
+    "shen",
+    "qi",
+    "natura-neutra",
+    "sapore-dolce",
+    "beta-glucani",
+    "ngf"
+  ]
 }

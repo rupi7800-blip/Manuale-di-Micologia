@@ -2177,5 +2177,45 @@
     "pmid": "33566818",
     "verifica": "pubmed",
     "id": "landry2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Wang C, Wang J, Qi Y. Adjuvant treatment with Cordyceps sinensis for lung cancer: A systematic review and meta-analysis of randomized controlled trials. J Ethnopharmacol. 2024;327:118044.",
+    "anno": "2024",
+    "doi": "10.1016/j.jep.2024.118044",
+    "pmid": "38484953",
+    "verifica": "pubmed",
+    "id": "wang2024-cs"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Menon A, Jalal A, Arshad Z, Nawaz FA, Kashyap R. Benefits, side effects, and uses of Hericium erinaceus as a supplement: a systematic review. Front Nutr. 2025;12:1641246.",
+    "anno": "2025",
+    "doi": "10.3389/fnut.2025.1641246",
+    "pmid": "40959699",
+    "verifica": "pubmed",
+    "id": "menon2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Angamuthu V, Shanmugavadivu M, Nagarajan G, Velmurugan BK. Pharmacological activities of antroquinonol - Mini review. Chem Biol Interact. 2019;297:8-15.",
+    "anno": "2019",
+    "doi": "10.1016/j.cbi.2018.10.009",
+    "pmid": "30343039",
+    "verifica": "pubmed",
+    "id": "angamuthu2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kumar VB, Yuan TC, Liou JW, Yang CJ, Sung PJ, Weng CF. Antroquinonol inhibits NSCLC proliferation by altering PI3K/mTOR proteins and miRNA expression profiles. Mutat Res. 2011;707(1-2):42-52.",
+    "anno": "2011",
+    "doi": "10.1016/j.mrfmmm.2010.12.009",
+    "pmid": "21185843",
+    "verifica": "pubmed",
+    "id": "kumar2011"
   }
 ]

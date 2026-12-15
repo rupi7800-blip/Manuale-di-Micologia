@@ -96,7 +96,8 @@
         "testo": "La rassegna sui suoi effetti antitumorali, antinfiammatori e antiallergici descrive soprattutto dati su cellule, animali e studi clinici piccoli con la formulazione AndoSan.",
         "fonti": [
           "hetland2020"
-        ]
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -105,7 +106,8 @@
         "sintesi": "Studio randomizzato su 40 pazienti con mieloma multiplo in chemioterapia ad alte dosi e trapianto: aumento di Treg e cellule dendritiche plasmacitoidi; nessuna differenza significativa in risposta e sopravvivenza.",
         "fonti": [
           "tangen2015"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
@@ -183,6 +185,16 @@
           "aldbass2012",
           "teschke2014"
         ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio randomizzato (40 pazienti con mieloma multiplo in chemioterapia ad alte dosi) con l'estratto AndoSan: cambiamenti di cellule immunitarie, senza differenze di risposta o sopravvivenza. Il resto sono dati su cellule e animali. In pazienti oncologici sono stati segnalati gravi danni epatici con estratti di Agaricus, con due decessi: vedi la sezione Sicurezza.",
+        "fonti": [
+          "tangen2015",
+          "hetland2020",
+          "mukai2006"
+        ]
       }
     ],
     "limiti": [
@@ -199,7 +211,8 @@
         "testo": "Malattie del fegato, tumori in terapia o uso di farmaci epatotossici: evitare senza parere medico, per il rischio di danno epatico segnalato in casi clinici.",
         "fonti": [
           "mukai2006"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Per prudenza (dati incerti): malattie del fegato o uso di farmaci epatotossici, cautela e parere medico. La fonte è una rassegna generale; nulla di specifico su A. blazei è stato letto nel dettaglio.",
@@ -236,7 +249,8 @@
         "testo": "Tre pazienti oncologici con grave danno epatico durante l'assunzione di estratto di Agaricus blazei, due deceduti per epatite fulminante; in una paziente il danno è ricomparso alla ripresa. Il nesso causale è stato giudicato probabile ma non certo (case report).",
         "fonti": [
           "mukai2006"
-        ]
+        ],
+        "onco": true
       }
     ],
     "note": "La discordanza tra dati animali e revisione clinica non è risolta."

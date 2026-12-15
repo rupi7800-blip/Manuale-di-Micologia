@@ -116,7 +116,8 @@
         "fonti": [
           "ozgen2026",
           "ye2024"
-        ]
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -139,7 +140,8 @@
         "sintesi": "La flammutossina (da F. filiformis) è citotossica in vitro su linee cellulari umane di tumori gastrointestinali (HT-29, SGC-7901, HepG2); effetti in vivo sull'uomo non documentati.",
         "fonti": [
           "wu2023"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "animale",
@@ -154,7 +156,8 @@
         "fonti": [
           "ozgen2026",
           "ye2024"
-        ]
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
@@ -174,6 +177,16 @@
         "fonti": [
           "wangPH2004",
           "hsiao2025"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Le rassegne descrivono attività antitumorale su cellule e animali; la flammutossina (descritta in F. filiformis) è citotossica in vitro su linee di tumori gastrointestinali. Nessuno studio clinico controllato sull'uomo.",
+        "fonti": [
+          "ozgen2026",
+          "ye2024",
+          "wu2023"
         ]
       }
     ],

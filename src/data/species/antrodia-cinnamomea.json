@@ -80,7 +80,8 @@
   "lacune": [
     "Testi classici taiwanesi o cinesi: non verificati.",
     "Nome giapponese: non trovato.",
-    "L'uso del fungo selvatico e il rapporto con l'uso del micelio non sono chiariti."
+    "L'uso del fungo selvatico e il rapporto con l'uso del micelio non sono chiariti.",
+    "Oncologia: nessun risultato di studi clinici sull'antroquinonolo verificato; la fase II citata da una rassegna del 2019 non è stata rintracciata."
   ],
   "ricerca": {
     "composti": [
@@ -115,7 +116,8 @@
         "testo": "Il 4-acetilantroquinonolo B riduce la crescita del tumore del colon nel topo in un modello sperimentale (dettagli degli esiti non letti).",
         "fonti": [
           "chang2015"
-        ]
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -145,7 +147,8 @@
         "sintesi": "Studio randomizzato su 72 pazienti con tumore colorettale metastatico: un prodotto di 5 ingredienti, di cui A. camphorata, più chemioterapia. Nessuna differenza di risposta o di sopravvivenza globale; non attribuibile alla sola Antrodia.",
         "fonti": [
           "chen2014"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "animale",
@@ -153,6 +156,15 @@
         "fonti": [
           "liu2026"
         ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "L'antroquinonolo riduce la proliferazione di tre linee di tumore polmonare non a piccole cellule e induce apoptosi nelle cellule A549, con calo delle proteine PI3K e mTOR (solo in vitro). Una rassegna del 2019 cita una sperimentazione di fase II sul tumore del polmone in corso a quella data; risultati non verificati.",
+        "fonti": [
+          "kumar2011",
+          "angamuthu2019"
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
@@ -168,11 +180,13 @@
       },
       {
         "area": "oncologico",
-        "livello": "clinica-preliminare",
-        "sintesi": "Effetti antitumorali in cellule e topi; l'unico studio umano usa un prodotto combinato e non mostra benefici significativi.",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali in cellule e topi, anche per l'antroquinonolo. L'unico studio umano usa un prodotto di cinque ingredienti e non mostra benefici significativi: non è attribuibile alla sola Antrodia, perciò il livello resta preclinico.",
         "fonti": [
           "chang2015",
-          "chen2014"
+          "chen2014",
+          "kumar2011",
+          "angamuthu2019"
         ]
       },
       {
@@ -211,7 +225,8 @@
       {
         "tipo": "teorica",
         "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza; chiedere al medico in caso di terapie in corso, in particolare epatiche e oncologiche.",
-        "fonti": []
+        "fonti": [],
+        "onco": true
       }
     ],
     "effettiAvversi": [

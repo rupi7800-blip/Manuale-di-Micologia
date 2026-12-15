@@ -43,6 +43,8 @@ export interface Tradizione {
 export interface Voce {
   testo: string;
   fonti: string[];
+  /** Voce che riguarda i tumori o i pazienti oncologici: compare nella pagina Oncologia. */
+  onco?: boolean;
 }
 
 export interface Specie {
@@ -66,9 +68,9 @@ export interface Specie {
   forme: string[];
   tradizioni: Tradizione[];
   ricerca: {
-    composti: { slug: string; nome: string; classe: string; note: string; fonti?: string[] }[];
+    composti: { slug: string; nome: string; classe: string; note: string; fonti?: string[]; onco?: boolean }[];
     meccanismi: Voce[];
-    studi: { tipo: 'in-vitro' | 'animale' | 'umano' | 'revisione'; sintesi: string; fonti: string[] }[];
+    studi: { tipo: 'in-vitro' | 'animale' | 'umano' | 'revisione'; sintesi: string; fonti: string[]; onco?: boolean }[];
     evidenzePerArea: { area: string; livello: string; sintesi: string; fonti: string[] }[];
     limiti: string[];
   };

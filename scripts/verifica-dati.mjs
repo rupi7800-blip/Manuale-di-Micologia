@@ -99,6 +99,12 @@ for (const { file, dati: s } of specie) {
     controllaFonti('sicurezza', v.fonti, false);
   }
   controllaFonti('fontiNota', s.fontiNota, false);
+  // Pagina Oncologia: ogni specie deve avere una voce di evidenza oncologica oppure dichiarare la lacuna.
+  const voci = [...(s.ricerca?.composti ?? []), ...(s.ricerca?.meccanismi ?? []), ...(s.ricerca?.studi ?? []), ...(s.sicurezza?.controindicazioni ?? []), ...(s.sicurezza?.interazioni ?? []), ...(s.sicurezza?.effettiAvversi ?? [])];
+  for (const v of voci) if ('onco' in v && v.onco !== true) err(d, 'il campo onco, se presente, deve valere true');
+  const haOnco = (s.ricerca?.evidenzePerArea ?? []).some((e) => e.area === 'oncologico');
+  const haLacuna = (s.lacune ?? []).some((l) => l.startsWith('Oncologia:'));
+  if (!haOnco && !haLacuna) err(d, 'né evidenza oncologica né lacuna "Oncologia: ..." dichiarata');
   for (const t of s.termini ?? []) if (!slugTermini.has(t)) err(d, `termine di glossario inesistente: ${t}`);
 }
 

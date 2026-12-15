@@ -77,7 +77,8 @@
         "slug": "frazione-d",
         "nome": "Frazione D (D-fraction)",
         "classe": "Proteoglicano",
-        "note": "Descritta come proteoglicano con attività antitumorale legata all'immunità; usata negli studi clinici."
+        "note": "Descritta come proteoglicano con attività antitumorale legata all'immunità; usata negli studi clinici.",
+        "onco": true
       },
       {
         "slug": "beta-glucani",
@@ -102,7 +103,8 @@
         "sintesi": "Meta-analisi di 24 studi preclinici: il polisaccaride riduce la crescita dei tumori (dose alta MD -1,34; bassa MD -5,68) e migliora marcatori di funzione immunitaria. Qualità degli studi animali limitata.",
         "fonti": [
           "zhaof2021"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
@@ -116,14 +118,16 @@
         "sintesi": "Studio randomizzato in pazienti con tumore avanzato di laringe e faringe in chemioradioterapia: meno eventi avversi gravi e migliore qualità di vita a 5 settimane con la frazione D rispetto al placebo.",
         "fonti": [
           "hu2022"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
         "sintesi": "Studio di fase I/II su un estratto polisaccaridico in pazienti con tumore al seno: nessuna tossicità dose-limitante, due ritiri per effetti lievi; effetti immunologici non proporzionali alla dose.",
         "fonti": [
           "deng2009"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
@@ -198,7 +202,8 @@
         "testo": "Segnalazione di un caso: aumento dell'INR in un paziente che assumeva estratto di maitake insieme a warfarin. Evitare l'associazione senza controllo medico degli esami della coagulazione; cautela anche con antidiabetici.",
         "fonti": [
           "hanselin2010"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "teorica",

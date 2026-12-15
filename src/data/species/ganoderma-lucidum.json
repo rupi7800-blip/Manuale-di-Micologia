@@ -171,7 +171,8 @@
         "slug": "triterpenoidi",
         "nome": "Triterpenoidi (acidi ganoderici)",
         "classe": "Triterpenoidi",
-        "note": "Frazione lipofila e amara, da estratti alcolici. Le attività descritte (antinfiammatoria, citotossica, epatoprotettiva) vengono soprattutto da saggi in vitro."
+        "note": "Frazione lipofila e amara, da estratti alcolici. Le attività descritte (antinfiammatoria, citotossica, epatoprotettiva) vengono soprattutto da saggi in vitro.",
+        "onco": true
       }
     ],
     "meccanismi": [
@@ -179,7 +180,8 @@
         "testo": "I polisaccaridi agiscono su linfociti B e T, cellule dendritiche, macrofagi e cellule NK; a questi effetti immunitari si aggiungono, nei modelli, azioni antiangiogeniche e citotossiche dirette.",
         "fonti": [
           "xu2011"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Il fungo contiene circa 400 composti bioattivi, tra cui triterpenoidi, polisaccaridi, nucleotidi e steroli.",
@@ -200,7 +202,8 @@
         "sintesi": "Revisione Cochrane in pazienti oncologici: 5 studi randomizzati, di qualità metodologica scadente. Rispetto alla sola chemio-radioterapia, l'aggiunta di G. lucidum si associa a una percentuale lievemente maggiore di CD3, CD4 e CD8 e, in 4 studi, a una migliore qualità di vita. Non è dimostrato alcun effetto sulla sopravvivenza.",
         "fonti": [
           "jin2016"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
@@ -214,7 +217,8 @@
         "sintesi": "Rassegna di studi in vitro e in vivo sui polisaccaridi indicano effetti antitumorali mediati da immunomodulazione, azione antiangiogenica e citotossicità diretta; molte domande restano aperte.",
         "fonti": [
           "xu2011"
-        ]
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
@@ -307,21 +311,24 @@
         "testo": "Anticoagulanti e antiaggreganti: la scheda MSK indica un aumento del rischio di sanguinamento e un possibile allungamento di INR, PT e aPTT; la rilevanza clinica non è accertata. Chiedere al medico.",
         "fonti": [
           "msk-reishi"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "teorica",
         "testo": "Immunosoppressori (per esempio dopo trapianto): la scheda MSK segnala che il reishi può potenziare la risposta immunitaria; possibile antagonismo.",
         "fonti": [
           "msk-reishi"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "teorica",
         "testo": "Chemioterapici che agiscono tramite radicali liberi: in teoria l'aumento della capacità antiossidante del plasma potrebbe interferire (indicazione teorica di MSK).",
         "fonti": [
           "msk-reishi"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "teorica",
@@ -351,9 +358,16 @@
         "fonti": [
           "msk-reishi"
         ]
+      },
+      {
+        "testo": "Esami di laboratorio: secondo MSK le spore di reishi hanno innalzato il marcatore tumorale CA72-4 in pazienti oncologici con tumori gastrointestinali, e gli estratti possono allungare INR, PT e aPTT; avvisare il medico che prescrive gli esami.",
+        "fonti": [
+          "msk-reishi"
+        ],
+        "onco": true
       }
     ],
-    "note": "Se compaiono ittero, urine scure, dolore addominale o forte nausea durante l'assunzione, sospendi il prodotto e rivolgiti subito al medico. La sicurezza a lungo termine e la qualità dei prodotti commerciali (identità della specie, contaminanti, standardizzazione) non sono garantite. Esami: secondo MSK le spore di reishi hanno innalzato il marcatore tumorale CA72-4 in pazienti oncologici gastrointestinali e gli estratti possono allungare INR, PT e aPTT: avvisare il medico che li prescrive."
+    "note": "Se compaiono ittero, urine scure, dolore addominale o forte nausea durante l'assunzione, sospendi il prodotto e rivolgiti subito al medico. La sicurezza a lungo termine e la qualità dei prodotti commerciali (identità della specie, contaminanti, standardizzazione) non sono garantite."
   },
   "termini": [
     "qi",

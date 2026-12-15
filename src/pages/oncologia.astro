@@ -1,0 +1,166 @@
+---
+import Base from '../layouts/Base.astro';
+import Citazioni from '../components/Citazioni.astro';
+import Evidenza from '../components/Evidenza.astro';
+import { tutteLeSpecie, fontePerId, vocab, base } from '../lib/dati';
+import type { Specie } from '../lib/tipi';
+
+const rango = (k: string) => (vocab.evidenza as Record<string, { rango: number }>)[k]?.rango ?? 0;
+const etichetteStudio = { revisione: 'Revisione', umano: 'Studio sull’uomo', animale: 'Modello animale', 'in-vitro': 'In vitro' } as const;
+const ordineStudio = ['revisione', 'umano', 'animale', 'in-vitro'];
+
+interface Blocco {
+  s: Specie;
+  evidenza?: { livello: string; sintesi: string; fonti: string[] };
+  studi: Specie['ricerca']['studi'];
+  meccanismi: { testo: string; fonti: string[] }[];
+  cautele: { genere: string; testo: string; fonti: string[] }[];
+  usiTradizionali: { uso: string; fonti: string[]; tradizione: string }[];
+  lacune: string[];
+}
+
+const trad = vocab.tradizioni as Record<string, string>;
+const blocchi: Blocco[] = tutteLeSpecie.map((s) => {
+  const e = s.ricerca.evidenzePerArea.find((x) => x.area === 'oncologico');
+  const meccanismi = [
+    ...s.ricerca.composti.filter((c) => c.onco).map((c) => ({ testo: `${c.nome} (${c.classe}). ${c.note}`, fonti: c.fonti ?? [] })),
+    ...s.ricerca.meccanismi.filter((m) => m.onco).map((m) => ({ testo: m.testo, fonti: m.fonti })),
+  ];
+  const sic = s.sicurezza;
+  const cautele = [
+    ...sic.controindicazioni.filter((v) => v.onco).map((v) => ({ genere: 'Controindicazione', testo: v.testo, fonti: v.fonti })),
+    ...sic.interazioni.filter((v) => v.onco).map((v) => ({ genere: v.tipo === 'documentata' ? 'Interazione documentata' : 'Interazione ipotetica', testo: v.testo, fonti: v.fonti })),
+    ...sic.effettiAvversi.filter((v) => v.onco).map((v) => ({ genere: 'Effetto avverso o segnalazione', testo: v.testo, fonti: v.fonti })),
+  ];
+  return {
+    s,
+    evidenza: e,
+    studi: s.ricerca.studi.filter((m) => m.onco).sort((a, b) => ordineStudio.indexOf(a.tipo) - ordineStudio.indexOf(b.tipo)),
+    meccanismi,
+    cautele,
+    usiTradizionali: s.tradizioni.flatMap((t) => t.usi.filter((u) => u.aree.includes('oncologico')).map((u) => ({ uso: u.uso, fonti: u.fonti, tradizione: trad[t.tradizione] }))),
+    lacune: (s.lacune ?? []).filter((l) => l.startsWith('Oncologia:')).map((l) => l.replace(/^Oncologia:\s*/, '')),
+  };
+});
+
+const conDati = blocchi.filter((b) => b.evidenza).sort((a, b) => rango(b.evidenza!.livello) - rango(a.evidenza!.livello) || a.s.nomeScientifico.localeCompare(b.s.nomeScientifico, 'it'));
+const senzaDati = blocchi.filter((b) => !b.evidenza);
+
+// Numerazione unica delle fonti, nell'ordine di comparsa nella pagina.
+const ids: string[] = [];
+const registra = (l: string[]) => l.forEach((i) => ids.includes(i) || ids.push(i));
+registra(['narayanan2023']);
+for (const b of conDati) {
+  registra(b.evidenza!.fonti);
+  b.usiTradizionali.forEach((u) => registra(u.fonti));
+  b.studi.forEach((m) => registra(m.fonti));
+  b.meccanismi.forEach((m) => registra(m.fonti));
+  b.cautele.forEach((m) => registra(m.fonti));
+}
+for (const b of senzaDati) b.cautele.forEach((m) => registra(m.fonti));
+const numeri = new Map(ids.map((id, i) => [id, i + 1]));
+const fonti = ids.map((id) => fontePerId.get(id)!);
+const area = (vocab.aree as Record<string, { nome: string; definizione: string }>).oncologico;
+---
+<Base titolo="Oncologia" descrizione="Che cosa dicono le fonti sui funghi medicinali in oncologia: livelli di evidenza, studi, cautele e lacune, specie per specie." sezione="oncologia">
+  <h1>Oncologia</h1>
+  <p class="sottotitolo">Tutto ciò che il manuale riporta, specie per specie, sui tumori e sui pazienti oncologici: che cosa è stato studiato, con quale certezza, quali cautele e che cosa manca.</p>
+  <div class="riquadro attenzione" role="note">
+    <strong>Mai al posto delle cure.</strong> {area.definizione} Nessuna scheda del manuale riporta prove che un fungo curi un tumore. Chi è in terapia (chemioterapia, radioterapia, terapie mirate, anticoagulanti) deve parlarne prima con l'oncologo: alcuni prodotti possono interferire con le cure o con gli esami.
+  </div>
+
+  <h2>Come leggere queste prove</h2>
+  <ul class="voci">
+    <li><strong>Farmaco o estratto standardizzato, non fungo intero.</strong> Le prove cliniche più solide riguardano prodotti precisi (il PSK da <i>Trametes versicolor</i>, il lentinano iniettabile da <i>Lentinula edodes</i>, la frazione D del maitake), usati in Asia sotto controllo medico. Non valgono per la polvere o l'integratore generico.</li>
+    <li><strong>Adiuvante, non terapia.</strong> Gli studi valutano l'aggiunta del prodotto alla chemioterapia o alla radioterapia. Gli esiti più frequenti sono immunità, qualità di vita e tollerabilità; per la sopravvivenza i risultati sono incerti o assenti.</li>
+    <li><strong>Prodotti misti e altre specie.</strong> Molti studi usano miscele di funghi o di erbe, e non si può attribuire l'effetto a una sola specie. Il «Huaier» (<i>Trametes robiniophila</i>), citato nelle rassegne cliniche, è un'altra specie e non ha una scheda in questo manuale <Citazioni ids={['narayanan2023']} numeri={numeri} />.</li>
+    <li><strong>Cellule e animali non sono pazienti.</strong> Quasi tutte le attività «antitumorali» descritte sono state osservate in laboratorio o nel topo. Il livello di evidenza di ogni specie dice a che punto si è arrivati.</li>
+  </ul>
+
+  <h2>Quadro riassuntivo</h2>
+  <div style="overflow-x:auto">
+  <table class="tab">
+    <thead><tr><th scope="col">Specie</th><th scope="col">Evidenza in oncologia</th><th scope="col">Dati sull'uomo</th><th scope="col">Cautele segnalate</th></tr></thead>
+    <tbody>
+      {conDati.map((b) => (
+        <tr>
+          <th scope="row"><a href={`#${b.s.slug}`}><i class="nome-sci">{b.s.nomeScientifico}</i></a></th>
+          <td><Evidenza livello={b.evidenza!.livello} /></td>
+          <td>{rango(b.evidenza!.livello) >= 2 ? 'Sì, con limiti' : 'No'}</td>
+          <td>{b.cautele.length ? `${b.cautele.length} (vedi scheda)` : '—'}</td>
+        </tr>
+      ))}
+      {senzaDati.map((b) => (
+        <tr>
+          <th scope="row"><a href={`#${b.s.slug}`}><i class="nome-sci">{b.s.nomeScientifico}</i></a></th>
+          <td>Nessun dato incluso</td><td>No</td><td>{b.cautele.length ? `${b.cautele.length} (vedi scheda)` : '—'}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  </div>
+  <p class="sottotitolo" style="font-size:.9rem">«Dati sull'uomo»: almeno uno studio su pazienti (livello clinico preliminare o superiore). I livelli sono spiegati nel <a href={base('metodo/')}>Metodo</a>.</p>
+
+  <h2>Specie con dati oncologici</h2>
+  {conDati.map((b) => (
+    <section id={b.s.slug} class="specie-onco">
+      <h3><a href={base(`specie/${b.s.slug}/`)}><i class="nome-sci">{b.s.nomeScientifico}</i></a> <Evidenza livello={b.evidenza!.livello} /></h3>
+      <p>{b.evidenza!.sintesi} <Citazioni ids={b.evidenza!.fonti} numeri={numeri} /></p>
+      {b.usiTradizionali.length > 0 && (
+        <>
+          <h4>Uso tradizionale o popolare</h4>
+          <ul class="voci">{b.usiTradizionali.map((u) => <li>{u.uso} <em>({u.tradizione})</em> <Citazioni ids={u.fonti} numeri={numeri} /></li>)}</ul>
+        </>
+      )}
+      {b.studi.length > 0 && (
+        <>
+          <h4>Studi</h4>
+          <ul class="voci">{b.studi.map((m) => <li><strong>{etichetteStudio[m.tipo]}.</strong> {m.sintesi} <Citazioni ids={m.fonti} numeri={numeri} /></li>)}</ul>
+        </>
+      )}
+      {b.meccanismi.length > 0 && (
+        <>
+          <h4>Composti e meccanismi proposti</h4>
+          <ul class="voci">{b.meccanismi.map((m) => <li>{m.testo} <Citazioni ids={m.fonti} numeri={numeri} /></li>)}</ul>
+        </>
+      )}
+      {b.cautele.length > 0 && (
+        <div class="riquadro attenzione">
+          <strong>Cautele per chi è in cura oncologica</strong>
+          <ul class="voci">{b.cautele.map((c) => <li><em>{c.genere}.</em> {c.testo} <Citazioni ids={c.fonti} numeri={numeri} /></li>)}</ul>
+        </div>
+      )}
+      {b.lacune.length > 0 && <p><strong>Lacune.</strong> {b.lacune.join(' ')}</p>}
+      <p><a href={base(`specie/${b.s.slug}/`)}>Scheda completa →</a></p>
+    </section>
+  ))}
+
+  <h2>Specie senza dati oncologici</h2>
+  <p>Per queste specie il manuale non include studi in ambito oncologico. L'assenza di dati non significa assenza di effetti né di rischi.</p>
+  {senzaDati.map((b) => (
+    <section id={b.s.slug} class="specie-onco">
+      <h3><a href={base(`specie/${b.s.slug}/`)}><i class="nome-sci">{b.s.nomeScientifico}</i></a></h3>
+      <p>{b.lacune.join(' ')}</p>
+      {b.cautele.length > 0 && (
+        <div class="riquadro attenzione">
+          <strong>Cautele per chi è in cura oncologica</strong>
+          <ul class="voci">{b.cautele.map((c) => <li><em>{c.genere}.</em> {c.testo} <Citazioni ids={c.fonti} numeri={numeri} /></li>)}</ul>
+        </div>
+      )}
+    </section>
+  ))}
+
+  <h2>Fonti citate in questa pagina</h2>
+  <ol class="bibliografia" role="list">
+    {fonti.map((f) => (
+      <li id={`fonte-${f.id}`}>
+        <strong>[{numeri.get(f.id)}]</strong> {f.citazione}
+        {f.doi && <> <a href={`https://doi.org/${f.doi}`} rel="noopener">DOI</a></>}
+        {f.url && <> <a href={f.url} rel="noopener">Pagina web</a></>}
+        {f.pmid && <> <a href={`https://pubmed.ncbi.nlm.nih.gov/${f.pmid}/`} rel="noopener">PMID {f.pmid}</a></>}
+        {' '}<span class={`badge-verifica ${f.verifica === 'pubmed' ? '' : 'dv'}`}>{f.verifica === 'pubmed' ? 'verificata su PubMed' : 'da verificare'}</span>
+        {f.nota && <div class="sottotitolo" style="font-size:.88rem">{f.nota}</div>}
+      </li>
+    ))}
+  </ol>
+</Base>

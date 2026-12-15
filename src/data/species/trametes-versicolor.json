@@ -81,13 +81,15 @@
         "slug": "psk-psp",
         "nome": "PSK e PSP",
         "classe": "Polisaccaridi legati a proteine",
-        "note": "PSK (krestin) è approvato in Giappone come adiuvante in oncologia; PSP è l'estratto cinese equivalente."
+        "note": "PSK (krestin) è approvato in Giappone come adiuvante in oncologia; PSP è l'estratto cinese equivalente.",
+        "onco": true
       },
       {
         "slug": "beta-glucani",
         "nome": "Beta-glucani",
         "classe": "Polisaccaridi",
-        "note": "Polisaccaridi (PSK e PSP) legati alla proteina; i dati clinici sul loro uso come adiuvanti sono riassunti nella sezione degli studi, con certezza bassa."
+        "note": "Polisaccaridi (PSK e PSP) legati alla proteina; i dati clinici sul loro uso come adiuvanti sono riassunti nella sezione degli studi, con certezza bassa.",
+        "onco": true
       }
     ],
     "meccanismi": [
@@ -105,28 +107,32 @@
         "sintesi": "Revisione Cochrane 2022 in tumori del colon-retto durante chemioterapia o radioterapia: 7 studi (1569 partecipanti, 6 giapponesi con PSK). Sopravvivenza a 5 anni RR 1,08 (IC 95% 1,01-1,15), certezza bassa; per gli eventi avversi la certezza è molto bassa.",
         "fonti": [
           "pilkington2022"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "revisione",
         "sintesi": "Revisione sistematica di PSK ed estratti di T. versicolor nel tumore del polmone: 31 articoli (6 studi randomizzati). Benefici su immunità, stato funzionale, sintomi e sopravvivenza nella maggior parte degli studi, con risultati contrastanti e qualità limitata.",
         "fonti": [
           "fritz2015"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "revisione",
         "sintesi": "Meta-analisi di 23 studi (4246 pazienti) su prodotti di T. versicolor e Ganoderma lucidum in oncologia: mortalità HR 0,82 (IC 0,72-0,94). Prodotti misti: l'effetto non è attribuibile a una sola specie.",
         "fonti": [
           "zhong2019"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
         "sintesi": "Studio randomizzato su 15 pazienti con carcinoma epatocellulare avanzato: nessuna differenza significativa in sopravvivenza o tempo alla progressione; migliore qualità di vita nel gruppo trattato. Campione molto piccolo.",
         "fonti": [
           "chay2017"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "umano",
@@ -203,7 +209,8 @@
     "controindicazioni": [
       {
         "testo": "Pazienti oncologici: l'integrazione va concordata con l'oncologo e non sostituisce le terapie.",
-        "fonti": []
+        "fonti": [],
+        "onco": true
       },
       {
         "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso.",
@@ -228,7 +235,8 @@
         "testo": "Revisione di integratori fungini in oncologia: eventi avversi per lo più di grado 2 o inferiore (nausea, vomito, diarrea, dolore muscolare); studi per lo più piccoli e osservazionali.",
         "fonti": [
           "narayanan2023"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Biomassa di T. versicolor nel ratto fino a 7,5 g/kg: nessun effetto avverso né lesione all'autopsia (studio animale).",
@@ -240,7 +248,8 @@
         "testo": "Rari: feci scure non dovute a sangue, scurimento delle unghie, lievi tossicità ematologiche e gastrointestinali in associazione alla chemioterapia (che potrebbero dipendere dai chemioterapici stessi). Estratti da banco non standardizzati: potenza non confrontabile tra marche (MSK).",
         "fonti": [
           "msk-coriolus"
-        ]
+        ],
+        "onco": true
       }
     ],
     "note": "Gel vaginale: sette eventi avversi possibili o probabili, per lo più lievi o moderati, nello studio randomizzato."

@@ -78,7 +78,8 @@
   ],
   "lacune": [
     "Testi classici: non verificati. La specie compare nella farmacopea moderna cinese, ma non è stata consultata.",
-    "Nomi giapponese e cinese: forme standard, da confermare su una fonte primaria."
+    "Nomi giapponese e cinese: forme standard, da confermare su una fonte primaria.",
+    "Oncologia: nessuno studio clinico in pazienti oncologici incluso. Una ricerca PubMed mirata (Cordyceps, tumori, studi randomizzati) non ha restituito studi randomizzati su C. militaris; la cordicepina è studiata soprattutto in laboratorio. La ricerca non è stata esaustiva."
   ],
   "ricerca": {
     "composti": [
@@ -199,7 +200,8 @@
         "testo": "La scheda MSK riguarda Cordyceps sinensis; per C. militaris il dato non è stato verificato. Tumori del sangue di tipo mieloide: MSK sconsiglia l'uso perché negli animali ha stimolato la proliferazione dei progenitori dei globuli rossi (dato animale).",
         "fonti": [
           "msk-cordyceps"
-        ]
+        ],
+        "onco": true
       }
     ],
     "interazioni": [
@@ -215,7 +217,8 @@
         "testo": "La scheda MSK riguarda Cordyceps sinensis; per C. militaris il dato non è stato verificato. Anticoagulanti e antiaggreganti: in laboratorio inibisce l'aggregazione piastrinica; un caso di sanguinamento eccessivo dopo estrazione dentaria in chi lo usava ogni giorno come tonico (MSK).",
         "fonti": [
           "msk-cordyceps"
-        ]
+        ],
+        "onco": true
       }
     ],
     "effettiAvversi": [

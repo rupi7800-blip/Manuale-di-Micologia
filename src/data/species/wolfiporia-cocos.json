@@ -141,13 +141,15 @@
         "slug": "acido-pachimico",
         "nome": "Acido pachimico",
         "classe": "Triterpenoide lanostanico",
-        "note": "Componente triterpenico principale; in vitro e negli animali ha mostrato effetti antitumorali, renoprotettivi e neuroprotettivi."
+        "note": "Componente triterpenico principale; in vitro e negli animali ha mostrato effetti antitumorali, renoprotettivi e neuroprotettivi.",
+        "onco": true
       },
       {
         "slug": "triterpenoidi",
         "nome": "Triterpenoidi (acido poricoico A e altri)",
         "classe": "Triterpenoidi",
-        "note": "120 triterpenoidi riportati; l'acido poricoico A inibisce la crescita tumorale in xenotrapianti nel topo."
+        "note": "120 triterpenoidi riportati; l'acido poricoico A inibisce la crescita tumorale in xenotrapianti nel topo.",
+        "onco": true
       },
       {
         "slug": "beta-glucani",
@@ -164,7 +166,8 @@
           "guo2025",
           "nie2020",
           "lai2025"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "L'acido pachimico attenua nel topo la nefropatia da fruttosio attivando Nrf2/GPX-4 e inibendo la ferroptosi; nel ratto riduce il volume di infarto cerebrale dopo riperfusione con tPA.",

@@ -95,7 +95,8 @@
           "chen2026",
           "yamamoto2009",
           "kiyama2018"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "ergosterolo",
@@ -113,13 +114,15 @@
         "fonti": [
           "nishioka2020",
           "adachi2023"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Una frazione non acquosa riduce nelle cellule RAW264.7 stimolate con LPS NO, PGE2, TNF-alfa, IL-6 e IL-1beta, inibendo NF-kB e MAPK, senza citotossicità (solo in vitro).",
         "fonti": [
           "han2019"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Rassegne descrivono attività immunomodulante, antitumorale, antinfiammatoria, antidiabetica e di guarigione delle ferite, ma quasi esclusivamente in modelli sperimentali.",
@@ -127,7 +130,8 @@
           "sharma2022",
           "kimura2013",
           "chen2026"
-        ]
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -157,21 +161,24 @@
         "sintesi": "Topi: il beta-1,3-D-glucano purificato per via orale sopprime l'angiogenesi, la crescita tumorale e le metastasi polmonari. Dosi non riportate nel riassunto.",
         "fonti": [
           "yamamoto2009"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "animale",
         "sintesi": "Ratti: riduzione delle lesioni precancerose del colon indotte da azossimetano; i composti hanabiratakelidi inibiscono la crescita di cellule tumorali del colon in vitro.",
         "fonti": [
           "yoshikawa2010"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "in-vitro",
         "sintesi": "Polisaccaridi grezzi su linee di cancro del colon (Caco-2, LS180, HT-29): inibiscono la proliferazione senza tossicità sulle cellule normali; inibiscono COX-2 e LOX.",
         "fonti": [
           "nowacka2021"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "animale",
@@ -185,7 +192,8 @@
         "sintesi": "Topi con cancro del colon: polisaccaridi di Sparassis latifolia (specie diversa secondo gli autori) riducono le citochine infiammatorie e modulano il microbiota. Non applicabile direttamente a S. crispa.",
         "fonti": [
           "wei2023-36649865"
-        ]
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [

@@ -128,7 +128,8 @@
         "testo": "Gli effetti antitumorali dei polisaccaridi su stomaco, fegato, colon, mammella e prostata sono descritti soprattutto in vitro.",
         "fonti": [
           "liang2025"
-        ]
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -212,7 +213,8 @@
       {
         "tipo": "teorica",
         "testo": "Nelle fonti consultate non risultano interazioni documentate. L'assenza di segnalazioni non equivale a sicurezza: chiedere al medico, soprattutto in terapia oncologica o con anticoagulanti.",
-        "fonti": []
+        "fonti": [],
+        "onco": true
       }
     ],
     "effettiAvversi": [

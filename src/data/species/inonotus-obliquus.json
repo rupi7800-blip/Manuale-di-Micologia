@@ -103,7 +103,8 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaridi",
         "classe": "Polisaccaridi",
-        "note": "Attività antitumorali, antivirali e ipoglicemizzanti riportate nelle rassegne su dati in vitro e animali."
+        "note": "Attività antitumorali, antivirali e ipoglicemizzanti riportate nelle rassegne su dati in vitro e animali.",
+        "onco": true
       },
       {
         "slug": "ossalati",
@@ -182,8 +183,8 @@
       },
       {
         "area": "oncologico",
-        "livello": "tradizionale",
-        "sintesi": "Uso popolare nei tumori gastrointestinali; le rassegne riportano effetti antitumorali solo in vitro o negli animali.",
+        "livello": "preclinica",
+        "sintesi": "Uso popolare russo nei tumori gastrointestinali, riportato da rassegne di raccolte di medicina popolare; le stesse rassegne descrivono effetti antitumorali solo in cellule e animali. Nessuno studio clinico incluso.",
         "fonti": [
           "ern2024",
           "lu2021"
