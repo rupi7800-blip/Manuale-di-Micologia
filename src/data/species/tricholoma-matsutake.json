@@ -2,7 +2,12 @@
   "nomeScientifico": "Tricholoma matsutake",
   "autoreTassonomico": "(S. Ito & S. Imai) Singer",
   "famiglia": "Tricholomataceae",
-  "sinonimi": [],
+  "sinonimi": [
+    {
+      "nome": "Tricholoma nauseosum",
+      "nota": "Il «matsutake svedese»: nelle fonti lette è trattato come entità distinta, ma altri lavori lo considerano conspecifico di T. matsutake. Sinonimia da verificare su Species Fungorum; i dati europei non sono attribuiti qui."
+    }
+  ],
   "nomiComuni": {
     "it": [],
     "en": [
@@ -22,31 +27,27 @@
       }
     ]
   },
-  "notaTassonomica": "T. matsutake è descritto in Asia orientale. Il matsutake europeo (T. nauseosum, «matsutake svedese») e quelli nordamericani (T. magnivelare, T. murrillianum, T. mesoamericanum) sono trattati come specie distinte: i loro dati non sono attribuiti a T. matsutake. In Yunnan vivono specie affini (T. bakamatsutake, T. fulvocastaneum), per cui l'identificazione al mercato richiede test molecolari. Famiglia, sinonimia e nomi cinese e giapponese in caratteri sono da verificare.",
+  "notaTassonomica": "T. matsutake è descritto in Asia orientale; il matsutake europeo (T. nauseosum, «matsutake svedese») è di status da verificare (vedi sinonimi). Le specie nordamericane (T. magnivelare, T. murrillianum, T. mesoamericanum) sono distinte e i loro dati non sono attribuiti a T. matsutake. In Yunnan vivono specie affini (T. bakamatsutake, T. fulvocastaneum), per cui l'identificazione al mercato richiede test molecolari. Famiglia e nomi cinese e giapponese in caratteri sono da verificare.",
   "fontiNota": [
     "trudell2017",
     "herrera2022",
     "lian2003"
   ],
-  "sintesi": "Fungo ectomicorrizico, simbionte soprattutto del pino rosso giapponese, molto apprezzato come alimento in Giappone, Corea e Cina. Gli studi moderni sono di laboratorio e sul topo: polisaccaridi, peptidi e proteine con effetti antiossidanti, antinfiammatori e sulla glicemia, e due studi con effetto sul tumore nel topo. Non esistono studi clinici di efficacia. Per la sicurezza sono documentati casi di anafilassi alimentare; sono stati misurati i metalli in un solo studio (ferro), mentre per radiocesio e cadmio specifici della specie non sono stati trovati dati.",
+  "sintesi": "Fungo ectomicorrizico, molto apprezzato come alimento in Giappone, Corea e Cina. Gli studi moderni sono di laboratorio e sul topo: polisaccaridi, peptidi e proteine con effetti antiossidanti, antinfiammatori e sulla glicemia, e due studi con effetto sul tumore nel topo. Non esistono studi clinici di efficacia. Per la sicurezza sono documentati casi di anafilassi alimentare; i metalli (ferro, manganese, zinco, rame) sono stati misurati in un solo studio dello Yunnan, in aree ad alto fondo geochimico, mentre per radiocesio e cadmio specifici della specie non sono stati trovati dati.",
   "ecologia": {
-    "habitat": "Fungo ectomicorrizico con Pinaceae, in particolare Pinus densiflora; forma cerchi («fairy rings») e la struttura «shiro» nel suolo.",
-    "substrato": "Suolo forestale, in simbiosi con le radici; non cresce su legno morto.",
-    "distribuzione": "Giappone, Corea e Cina (Yunnan); in Nordamerica specie diverse.",
-    "coltivazione": "Non è coltivabile in modo ordinario: proviene dalla foresta; sono in studio la micorrizazione in vitro e i batteri associati alle radici."
+    "habitat": "Fungo ectomicorrizico: in Giappone soprattutto con Pinus densiflora; in Cina con ospiti autoctoni diversi (da verificare).",
+    "substrato": "Suolo forestale, in simbiosi con le radici; non cresce su legno morto (dato non esplicito nelle fonti lette).",
+    "distribuzione": "Giappone, Corea e Cina (Yunnan); l'Europa (T. nauseosum) è di status da verificare; in Nordamerica specie diverse.",
+    "coltivazione": "Non è coltivabile in modo ordinario (dato non esplicito nelle fonti lette: da verificare); sono in studio la micorrizazione in vitro e i batteri associati alle radici."
   },
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
-      "nota": "Alimento; estratti acquosi, alcolici e metanolici nei laboratori."
+      "nota": "Alimento; estratti acquosi, alcolici e metanolici; fonte di polisaccaridi, peptidi e proteine purificati nei modelli animali."
     },
     {
       "parte": "Micelio",
       "nota": "Polisaccaridi, anche selenizzati, in uno studio."
-    },
-    {
-      "parte": "Peptidi e proteine",
-      "nota": "Frazioni purificate nei modelli animali."
     }
   ],
   "forme": [
@@ -69,7 +70,6 @@
     "Studi sull'uomo di efficacia: nessuno trovato (né studi randomizzati, né revisioni sistematiche).",
     "Radiocesio, cadmio, piombo e arsenico specifici per T. matsutake: non trovati; solo ferro, manganese, zinco e rame in uno studio dello Yunnan.",
     "Sicurezza: nessun dato su gravidanza, allattamento, bambini piccoli, malattie di fegato e rene; nessuno studio di tossicità formale.",
-    "Matsutakeolo: trovata solo la sintesi chimica, non la presenza nel fungo.",
     "Circa 65 record su 214 letti; molte fonti lette solo come riassunto, senza dosi."
   ],
   "ricerca": {
@@ -111,7 +111,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Composti volatili (1-ottene-3-olo, cinnamato di metile, 1-ottanolo, 2-pentilfurano)",
         "classe": "Volatili",
-        "note": "Sono fra i composti chiave dell'aroma; 1-ottene-3-olo e cinnamato di metile respingono un collembolo. La sintesi dell'enantiomero (R) del matsutakeolo è descritta, ma non la sua presenza nel fungo.",
+        "note": "Sono fra i composti chiave dell'aroma; 1-ottene-3-olo e cinnamato di metile respingono un collembolo. Il matsutakeolo è l'enantiomero (R) dell'1-ottene-3-olo; è descritta la sua sintesi chimica.",
         "fonti": [
           "yan2025",
           "sawahata2008",
@@ -170,15 +170,6 @@
           "byeon2009"
         ],
         "onco": true
-      },
-      {
-        "tipo": "revisione",
-        "sintesi": "Revisioni sulla tossicità dei funghi che includono Tricholoma equestre (rabdomiolisi) e un lavoro sulle strategie di alimenti funzionali per la prevenzione del cancro.",
-        "fonti": [
-          "karlson2003",
-          "white2019",
-          "zeng2013"
-        ]
       }
     ],
     "evidenzePerArea": [
@@ -220,7 +211,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo alimentare consumato da secoli in Asia orientale. Documentata l'allergia alimentare con anafilassi. Nessuno studio di tossicità formale e nessun dato di interazione sull'uomo.",
+    "sintesi": "Fungo alimentare molto apprezzato in Asia orientale. Documentata l'allergia alimentare con anafilassi. Nessuno studio di tossicità formale e nessun dato di interazione sull'uomo.",
     "controindicazioni": [
       {
         "testo": "Allergia: sono descritte anafilassi dopo ingestione (un bambino e una donna asmatica) con test cutanei e IgE positivi; chi ha avuto reazioni non deve consumarlo.",
@@ -242,7 +233,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione con farmaci documentata sull'uomo. Nel ratto un polipeptide non ha ridotto l'effetto della doxorubicina su cellule MCF-7 in vitro (dato di laboratorio, non clinico). L'assenza di dati non equivale a sicurezza.",
+        "testo": "Nessuna interazione documentata sull'uomo. In uno studio sperimentale il polipeptide ha attenuato la cardiotossicità da doxorubicina nel ratto e, secondo il riassunto, non ha ridotto l'effetto della doxorubicina su cellule MCF-7 in vitro: dato di laboratorio, che non indica sicurezza clinica.",
         "fonti": [
           "ye2026"
         ],
@@ -263,13 +254,13 @@
         ]
       },
       {
-        "testo": "Metalli in 54 campioni dello Yunnan: il ferro è il metallo che si accumula di più (0,24-18,8 g/kg nel fungo); l'indice di rischio del ferro nel gambo arriva a 1,28-26,9 e quello del rame nel cappello a 1,01-2,33; gli autori ritengono possibili effetti tossici del ferro con il consumo da aree ad alto fondo geochimico (soglia dell'indice da verificare nel testo completo). Manganese e zinco a rischio nullo nel 98-100% dei casi.",
+        "testo": "Stima del rischio (non casi osservati): in 54 campioni dello Yunnan il ferro è il metallo che si accumula di più (0,24-18,8 g/kg nel fungo); l'indice di rischio del ferro nel gambo arriva a 1,28-26,9 e quello del rame nel cappello a 1,01-2,33; gli autori ritengono possibili effetti tossici del ferro con il consumo da aree ad alto fondo geochimico (soglia dell'indice da verificare nel testo completo). Manganese e zinco sono a rischio nullo nel 98-100% dei casi.",
         "fonti": [
           "wang2024-39330368"
         ]
       }
     ],
-    "note": "Rischio di scambio: Tricholoma equestre è tossico (rabdomiolisi, anche mortale) ma nessuna fonte letta documenta uno scambio con T. matsutake; il riconoscimento da parte di un esperto resta necessario. Specie affini e prodotti contraffatti sono segnalati nel mercato. Cadmio, piombo, arsenico e radiocesio specifici di T. matsutake non sono stati trovati."
+    "note": "Rischio di scambio: Tricholoma equestre è tossico (rabdomiolisi, anche mortale; revisioni sulla tossicità dei funghi e una serie di casi) ma nessuna fonte letta documenta uno scambio con T. matsutake; il riconoscimento da parte di un esperto resta necessario. Specie affini e prodotti contraffatti sono segnalati nel mercato. Cadmio, piombo, arsenico e radiocesio specifici di T. matsutake non sono stati trovati. Fonti sul rischio di scambio: Karlson-Stiber 2003, Laubner 2016, White 2019."
   },
   "termini": [
     "polisaccaridi",

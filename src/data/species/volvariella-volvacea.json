@@ -17,26 +17,22 @@
     ],
     "ja": []
   },
-  "notaTassonomica": "L'autore completo, i sinonimi e la famiglia (Pluteaceae in una fonte) sono da verificare su MycoBank o Index Fungorum. Non va confuso con Volvopluteus gloiocephalus: i dati sui metalli di quella specie non sono attribuiti a V. volvacea. Il nome cinese «caoguo» indica una pianta diversa (Fructus Tsaoko, un'Amomum) e non è usato qui.",
+  "notaTassonomica": "L'autore completo, i sinonimi e la famiglia (Pluteaceae in una fonte) sono da verificare su MycoBank o Index Fungorum. Non va confuso con Volvopluteus gloiocephalus: i dati sui metalli di quella specie non sono attribuiti a V. volvacea. Il nome cinese del fungo di paglia è probabilmente «caogu» (草菇), da verificare; «caoguo» (草果) indica una pianta diversa (Fructus Tsaoko, un'Amomum) ed è stata esclusa.",
   "fontiNota": [
     "ali2024-39524889",
     "manucdoc2026"
   ],
-  "sintesi": "Fungo commestibile coltivato nelle regioni tropicali e subtropicali dell'Asia, soprattutto nel sud della Cina; si conserva male dopo la raccolta perché si autolizza. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi e polipeptidi con effetti antiossidanti, immunomodulanti, epatoprotettivi e sulla resistenza all'insulina, e composti citotossici su cellule tumorali in vitro. Non esistono studi clinici di efficacia. Il dato di sicurezza più importante riguarda i pazienti immunodepressi: sono descritti casi di infezione fungina invasiva causata da V. volvacea, spesso fatali, soprattutto in persone con tumori del sangue o trapiantate.",
+  "sintesi": "Fungo commestibile coltivato nelle regioni tropicali e subtropicali dell'Asia, soprattutto nel sud della Cina. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi e polipeptidi con effetti antiossidanti, immunomodulanti, epatoprotettivi e sulla resistenza all'insulina, e composti citotossici su cellule tumorali in vitro. Non esistono studi clinici di efficacia. Il dato di sicurezza più importante riguarda i pazienti immunodepressi: sono descritti casi di infezione fungina invasiva causata da V. volvacea, spesso fatali, soprattutto in persone con tumori del sangue o trapiantate.",
   "ecologia": {
     "habitat": "Regioni tropicali e subtropicali.",
     "substrato": "Non documentato nelle fonti lette.",
     "distribuzione": "Asia tropicale e subtropicale; coltivato soprattutto nel sud della Cina.",
-    "coltivazione": "Coltivato; dopo la raccolta si autolizza anche a bassa temperatura e perde valore commerciale in circa due giorni; le sottocolture ripetute degenerano i ceppi con accumulo di specie reattive dell'ossigeno."
+    "coltivazione": "Coltivato (dati su autolisi dopo la raccolta e su degenerazione dei ceppi non verificati con fonti qui citate)."
   },
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
       "nota": "Alimento; fonte di polisaccaridi, polipeptidi e composti isolati."
-    },
-    {
-      "parte": "Micelio",
-      "nota": "Studiato soprattutto per la degenerazione dei ceppi."
     }
   ],
   "forme": [
@@ -45,7 +41,7 @@
   ],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: nessun uso medicinale tradizionale (cinese, coreano, giapponese, ayurvedico o europeo) confermato dalle fonti lette; il nome cinese cercato ha restituito solo una pianta diversa.",
+    "Uso tradizionale: nessun uso medicinale tradizionale (cinese, coreano, giapponese, ayurvedico o europeo) confermato dalle fonti lette; la ricerca con «caoguo» ha restituito solo una pianta diversa: da ripetere con «caogu».",
     "Nomi italiano, cinese e giapponese: non confermati dalle fonti lette.",
     "Oncologia: solo dati in vitro; nessuno studio su pazienti oncologici.",
     "Studi sull'uomo di efficacia: nessuno. Un solo dato su persone: una crema con polisaccaridi (0,2%) valutata sulla pelle per 8 settimane, con numero di partecipanti non riportato nel riassunto.",
@@ -53,7 +49,8 @@
     "Allergie a V. volvacea: nessun caso trovato.",
     "Rischio di scambio con Amanita (specie con volva): non documentato da alcuna fonte letta; da verificare con fonti micologiche. Il riconoscimento da parte di un esperto resta necessario.",
     "Due casi clinici di infezione hanno il riassunto non disponibile e non sono stati usati per i dettagli.",
-    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati."
+    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati.",
+    "Rischio di scambio: in letteratura possono esistere intossicazioni da specie con volva (Amanita) scambiate per fungo di paglia; nessuna fonte letta le documenta: ricerca mirata da fare prima di dare indicazioni."
   ],
   "ricerca": {
     "composti": [
@@ -147,7 +144,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti proteici con apoptosi in cellule SW480 e THP-1; composti isolati citotossici su linee tumorali; polisaccaridi su macrofagi, cellule sotto stress ossidativo e cellule HepG2 insulino-resistenti.",
+        "sintesi": "Estratti proteici (lo studio ne confronta tre specie): la vitalità di SW480 e THP-1 cala per tutti, e per l'estratto di V. volvacea l'apoptosi è documentata in SW480; composti isolati citotossici su linee tumorali; polisaccaridi su macrofagi, cellule sotto stress ossidativo e cellule HepG2 insulino-resistenti.",
         "fonti": [
           "wu2011",
           "chen2020",
@@ -252,7 +249,7 @@
         ]
       }
     ],
-    "note": "Una varietà transgenica con gene antigelo ha composizione equivalente a quella convenzionale (dato su una varietà specifica). Per i funghi con volva il riconoscimento da parte di un esperto è necessario: lo scambio con specie tossiche non è documentato nelle fonti lette. Un caso di endocardite ha una correzione pubblicata successivamente."
+    "note": "Per i funghi con volva il riconoscimento da parte di un esperto è necessario: lo scambio con specie tossiche non è documentato nelle fonti lette. Per il caso di endocardite è stata pubblicata una correzione (PMID 41377922)."
   },
   "termini": [
     "polisaccaridi",

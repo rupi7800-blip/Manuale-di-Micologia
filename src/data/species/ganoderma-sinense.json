@@ -17,7 +17,7 @@
     ],
     "ja": []
   },
-  "notaTassonomica": "Nella Farmacopea cinese (edizione 2015) il «Lingzhi» è un complesso che comprende Ganoderma lucidum (Chizhi) e G. sinense (Zizhi); la scheda di G. lucidum è separata. Le due specie differiscono nella chimica e un'identificazione con il codice a barre ITS2 le distingue. L'autore e la famiglia sono riportati in modo discordante dalle fonti (Ganodermataceae in una, Polyporaceae in un'altra): da verificare su MycoBank o Index Fungorum. Ganoderma formosanum di Taiwan è descritto in un riassunto come «sottospecie» di G. sinense: non attribuito qui, sinonimia da verificare. Gli studi su formulazioni miste con G. lucidum o su altri funghi non sono stati attribuiti a G. sinense.",
+  "notaTassonomica": "Nella Farmacopea cinese il «Lingzhi» è un complesso che comprende Ganoderma lucidum (Chizhi) e G. sinense (Zizhi); la scheda di G. lucidum è separata. Le due specie differiscono nella chimica e un'identificazione con il codice a barre ITS2 le distingue. L'autore e la famiglia sono riportati in modo discordante dalle fonti (Ganodermataceae in una, Polyporaceae in un'altra): da verificare su MycoBank o Index Fungorum. Ganoderma formosanum di Taiwan è descritto in un riassunto come «sottospecie» di G. sinense: non attribuito qui, sinonimia da verificare. Gli studi su formulazioni miste con G. lucidum o su altri funghi non sono stati attribuiti a G. sinense.",
   "fontiNota": [
     "liao2015",
     "da2012",
@@ -28,7 +28,7 @@
     "habitat": "Non documentato per la specie nelle fonti lette.",
     "substrato": "Non documentato nelle fonti lette.",
     "distribuzione": "Non documentata nelle fonti lette; usata in Cina e studiata anche in Vietnam.",
-    "coltivazione": "Coltivato (cultivar «Zizhi» con genoma descritto); un ceppo selvatico è stato coltivato in laboratorio, con crescita miceliare migliore con fruttosio 15 g/L ed estratto di lievito 1 g/L."
+    "coltivazione": "Coltivato (cultivar «Zizhi» con genoma descritto); un ceppo selvatico è stato coltivato in laboratorio, con crescita miceliare migliore con fruttosio 15 g/L ed estratto di lievito 1 g/L. Studi su genoma e cultivar sono elencati nelle fonti di nota."
   },
   "partiUsate": [
     {
@@ -52,7 +52,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Le revisioni lo descrivono come fungo medicinale noto in Cina da oltre 2000 anni; la Farmacopea cinese 2015 comprende G. sinense nel complesso «Ganoderma (Lingzhi)». Le compresse di polisaccaridi sono state approvate come coadiuvante nel 2010. Dosi e preparazioni tradizionali non sono riportate nelle fonti lette. Certezza media.",
+      "sintesi": "Le revisioni lo descrivono come fungo medicinale noto in Cina da oltre 2000 anni; la Farmacopea cinese (edizione 2015, secondo uno studio) comprende G. sinense nel complesso «Ganoderma (Lingzhi)». Le compresse di polisaccaridi sono state approvate come coadiuvante nel 2010. Dosi e preparazioni tradizionali non sono riportate nelle fonti lette. Certezza media.",
       "usi": [
         {
           "uso": "Fungo medicinale cinese (Zizhi); compresse di polisaccaridi come coadiuvante per leucopenia e danno emopoietico da chemio e radioterapia (approvazione 2010).",
@@ -100,7 +100,7 @@
         "slug": "triterpenoidi",
         "nome": "Triterpenoidi lanostanici",
         "classe": "Triterpenoidi",
-        "note": "In 12 lotti commerciali di G. sinense non sono stati trovati acidi ganoderici né ganoderenici, presenti invece in 20 lotti di G. lucidum. Nuovi lanostani isolati da G. sinense inibiscono la proteasi dell'HIV-1 in vitro (IC50 20-40 µM).",
+        "note": "In 12 lotti commerciali di G. sinense non sono stati trovati acidi ganoderici né ganoderenici, presenti invece in 20 lotti di G. lucidum. Nuovi lanostani isolati da G. sinense inibiscono la proteasi dell'HIV-1 in vitro (IC50 20-40 µM). Lanostani isolati dal micelio hanno mostrato attività antinfiammatoria in vitro (riassunto troncato).",
         "fonti": [
           "da2012",
           "sato2009",
@@ -111,7 +111,7 @@
         "slug": "steroli",
         "nome": "Steroidi e fenoli farnesilici",
         "classe": "Steroidi e fenoli",
-        "note": "Inibitori in vitro di enzimi legati ai tumori (IDH1 mutante, esochinasi 2, MTH1) identificati da composti isolati; nessun dato sull'uomo. Cinque composti citotossici sono stati correlati all'attività del gambo su cellule 4T1.",
+        "note": "Inibitori in vitro di enzimi legati ai tumori (IDH1 mutante, esochinasi 2, MTH1) identificati da composti isolati; nessun dato sull'uomo.",
         "fonti": [
           "zheng2018",
           "bao2018",
@@ -154,7 +154,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con tumore mammario 4T1: il polisaccaride GS70 riduce la crescita del tumore e induce apoptosi (esiti numerici non letti); topi nudi con cellule H1299 trattati con polisaccaridi da fermentazione su crusca di riso; topi con modello di Alzheimer trattati con polisaccaridi (miglioramento cognitivo secondo il titolo). Una formulazione mista con G. lucidum ha inibito i tumori 4T1 del 35,31 ± 9,51%, ma non è attribuibile a G. sinense.",
+        "sintesi": "Topi con tumore mammario 4T1: il polisaccaride GSP70-2 riduce la crescita del tumore e induce apoptosi (esiti numerici non letti); topi nudi con cellule H1299 trattati con polisaccaridi da fermentazione su crusca di riso; topi con modello di Alzheimer trattati con polisaccaridi (miglioramento cognitivo secondo il titolo).",
         "fonti": [
           "feng2025",
           "han2021",
@@ -178,16 +178,6 @@
           "gao2018"
         ],
         "onco": true
-      },
-      {
-        "tipo": "in-vitro",
-        "sintesi": "Studio genomico per la ricerca di peptidi anticancro (solo in silico) e studi su genoma, cultivar e coltivazione.",
-        "fonti": [
-          "zheng2020",
-          "zhu2015",
-          "chen2024-39178996",
-          "nguyen2023"
-        ]
       }
     ],
     "evidenzePerArea": [
@@ -251,7 +241,7 @@
         ]
       }
     ],
-    "note": "Rischio di scambio con G. lucidum: le due specie sono distinguibili con il codice a barre ITS2 e per la presenza di acidi ganoderici (assenti nei 12 lotti di G. sinense studiati). Un effetto di «detossificazione dai veleni dei funghi» è riportato da una revisione solo come dato preclinico."
+    "note": "Rischio di scambio con G. lucidum: le due specie sono distinguibili con il codice a barre ITS2 e per la presenza di acidi ganoderici (assenti nei 12 lotti di G. sinense studiati). Una revisione sul polisaccaride GSP riporta anche una «detossificazione dai veleni dei funghi» solo come dato preclinico."
   },
   "termini": [
     "polisaccaridi",
