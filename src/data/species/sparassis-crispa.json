@@ -32,12 +32,12 @@
       }
     ]
   },
-  "sintesi": "Fungo a forma di cavolfiore, molto ricco di beta-glucani (fino al 43,6% del peso secco secondo una rassegna), coltivato in Giappone con il nome di hanabiratake. La ricerca è quasi tutta su cellule e animali: immunità, ferite, tumori, glicemia. Le prove sull'uomo sono pochissime: un piccolo studio randomizzato sulla pelle. Molti studi sono di un gruppo giapponese legato a un'azienda produttrice. Il nome «Sparassis crispa» nella letteratura asiatica può riferirsi a un'altra specie.",
+  "sintesi": "Fungo a forma di cavolfiore, molto ricco di beta-glucani (fino al 43,6% del peso secco secondo una rassegna), coltivato in Giappone con il nome di hanabiratake. La ricerca è quasi tutta su cellule e animali: immunità, ferite, tumori, glicemia. Le prove sull'uomo sono pochissime: un piccolo studio randomizzato sulla pelle tra quelli letti. Alcuni studi vengono da un gruppo giapponese con possibili legami con un'azienda produttrice (da verificare). Il nome «Sparassis crispa» nella letteratura asiatica può riferirsi a un'altra specie.",
   "ecologia": {
-    "habitat": "Raccolto spontaneamente anche in Asia occidentale (Kashmir); l'habitat naturale non è stato verificato nelle fonti consultate.",
+    "habitat": "Raccolto spontaneamente anche in Asia occidentale (Kashmir, secondo un'indagine etnomicologica); l'habitat naturale non è stato verificato.",
     "substrato": "Forma selvatica non verificata; in coltivazione segatura di conifere.",
     "distribuzione": "Zona temperata settentrionale (Asia, Europa, Nord America), secondo le fonti consultate.",
-    "coltivazione": "Coltivabile su segatura di conifere; coltivazione diffusa in Giappone da circa dieci anni, secondo una rassegna del 2013."
+    "coltivazione": "Coltivabile su segatura di conifere; coltivazione diffusa in Giappone."
   },
   "partiUsate": [
     {
@@ -57,10 +57,10 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Un abstract genomico afferma che il fungo è impiegato nella medicina cinese, senza citare una fonte primaria: l'uso tradizionale non è verificato (da una farmacopea o da un testo classico).",
+      "sintesi": "Un riassunto genomico afferma che il fungo è impiegato nella medicina cinese, senza citare una fonte primaria: l'uso tradizionale non è verificato (da una farmacopea o da un testo classico).",
       "usi": [
         {
-          "uso": "Fungo medicinale della MTC, secondo un abstract genomico, senza fonte primaria (certezza bassa).",
+          "uso": "Fungo medicinale della MTC, secondo un riassunto di studio genomico, senza fonte primaria (certezza bassa).",
           "aree": [
             "immunita"
           ],
@@ -89,9 +89,9 @@
   "lacune": [
     "Uso tradizionale cinese (绣球菌), coreano e giapponese (ハナビラタケ): nessuna fonte primaria o di farmacopea verificata. I nomi cinese e giapponese sono forme standard, da confermare.",
     "Studio clinico giapponese sui tumori: non trovato su PubMed; potrebbe esistere in fonti non indicizzate.",
-    "Sparassan: il termine non compare nei dati consultati; la percentuale di beta-glucano deriva da abstract e rassegne.",
+    "Sparassan: il termine non compare nei dati consultati; la percentuale di beta-glucano deriva da riassunto e rassegne.",
     "Allergia e dermatite: nessun caso clinico o studio dedicato trovato.",
-    "Dosi umane: non riportate negli abstract letti.",
+    "Dosi umane: non riportate negli riassunto letti.",
     "Tassonomia (S. crispa, S. latifolia, S. radicata): non risolta nelle fonti consultate."
   ],
   "ricerca": {
@@ -100,7 +100,7 @@
         "slug": "beta-glucani",
         "nome": "Beta-glucano (beta-1,3 ramificato)",
         "classe": "Polisaccaridi",
-        "note": "Fino al 43,6% del peso secco secondo una rassegna del 2026; il beta-1,3-D-glucano purificato ha soppresso l'angiogenesi e la crescita tumorale nel topo.",
+        "note": "Fino al 43,6% del peso secco secondo una rassegna del 2026 su «S. crispa» in senso lato (più specie); il beta-1,3-D-glucano purificato ha soppresso l'angiogenesi e la crescita tumorale nel topo.",
         "fonti": [
           "chen2026",
           "yamamoto2009"
@@ -118,7 +118,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Nel topo il beta-glucano orale potenzia macrofagi, cellule NK e neutrofili nella mucosa intestinale e nella milza; l'effetto si riduce con la beta-glucanasi. In vitro, su cellule umane del sangue, il glucano aumenta la citotossicità anticorpo-dipendente contro un linfoma, scomparendo senza cellule NK.",
+        "testo": "Nel topo il beta-glucano orale potenzia macrofagi, cellule NK e neutrofili nella mucosa intestinale e nella milza; l'effetto si riduce con la beta-glucanasi. In vitro, su cellule umane del sangue, un beta-glucano di S. crispa (secondo il riassunto) aumenta la citotossicità anticorpo-dipendente contro un linfoma, scomparendo senza cellule NK.",
         "fonti": [
           "nishioka2020",
           "adachi2023"
@@ -142,14 +142,14 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato in doppio cieco con placebo: dopo 4 settimane la perdita d'acqua transepidermica alla guancia è più bassa con S. crispa. Numero dei partecipanti non indicato nell'abstract. Gli autori sono legati a un'azienda produttrice (da verificare).",
+        "sintesi": "Studio randomizzato in doppio cieco con placebo: dopo 4 settimane la perdita d'acqua transepidermica alla guancia è più bassa con S. crispa. Numero dei partecipanti non indicato nel riassunto. Gli autori sono legati a un'azienda produttrice (da verificare).",
         "fonti": [
           "kimura2013b"
         ]
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisione sistematica con meta-analisi di 33 «esperimenti controllati randomizzati» (623 articoli): riduzione dell'insulina sierica (SMD 1,92) e guarigione delle ferite (SMD 3,55). L'abstract non chiarisce quanti studi siano sull'uomo: i dati sono prevalentemente sperimentali.",
+        "sintesi": "Revisione sistematica con meta-analisi di 33 «esperimenti controllati randomizzati» (623 articoli): riduzione dell'insulina sierica (SMD 1,92) e guarigione delle ferite (SMD 3,55). Il riassunto non chiarisce quanti studi siano sull'uomo: i dati sono prevalentemente sperimentali.",
         "fonti": [
           "thinhungoc2018"
         ]
@@ -163,7 +163,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi: il beta-1,3-D-glucano purificato per via orale sopprime l'angiogenesi, la crescita tumorale e le metastasi polmonari. Dosi non riportate nell'abstract.",
+        "sintesi": "Topi: il beta-1,3-D-glucano purificato per via orale sopprime l'angiogenesi, la crescita tumorale e le metastasi polmonari. Dosi non riportate nel riassunto.",
         "fonti": [
           "yamamoto2009"
         ]
@@ -211,7 +211,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Effetti antitumorali e antimetastatici del beta-glucano in topi e ratti e in cellule; nessun trial umano trovato.",
+        "sintesi": "Effetti antitumorali e antimetastatici del beta-glucano in topi e ratti e in cellule; nessuno studio umano trovato.",
         "fonti": [
           "yamamoto2009",
           "yoshikawa2010",
@@ -232,7 +232,7 @@
       {
         "area": "metabolico",
         "livello": "preclinica",
-        "sintesi": "Meta-analisi di esperimenti prevalentemente sperimentali su insulina e glicemia; nessun trial su diabete umano trovato.",
+        "sintesi": "Meta-analisi di esperimenti prevalentemente sperimentali su insulina e glicemia; nessuno studio su diabete umano trovato.",
         "fonti": [
           "thinhungoc2018",
           "sharma2022"
@@ -248,24 +248,28 @@
       }
     ],
     "limiti": [
-      "Un solo studio umano randomizzato (pelle, 4 settimane); nessun trial su diabete o tumori.",
+      "Un solo studio umano randomizzato tra quelli letti (pelle, 4 settimane); nessuno studio clinico su diabete o tumori trovato. La meta-analisi citata potrebbe includere altri studi controllati: il conteggio non è stato verificato sui testi completi.",
       "Le prove sono quasi tutte su cellule e animali, con dosi spesso non riportate.",
-      "Molti studi vengono da un gruppo giapponese legato a un'azienda produttrice (da verificare).",
+      "Alcuni studi vengono da un gruppo giapponese con possibili legami con un'azienda produttrice (da verificare).",
       "Confusione tassonomica tra S. crispa, S. latifolia e S. radicata.",
-      "Tutte le sintesi si basano su abstract e metadati di PubMed."
+      "Tutte le sintesi si basano su riassunti e metadati di PubMed."
     ]
   },
   "sicurezza": {
-    "sintesi": "Non sono stati trovati studi dedicati di tossicità, allergia o interazione. Un'analisi alimentare giapponese ha rilevato tiramina nel fungo hanabiratake (fino a 132 microgrammi per grammo): una cautela teorica per chi assume inibitori delle MAO. Nell'unico studio umano l'abstract non riporta dati di sicurezza.",
+    "sintesi": "Non sono stati trovati studi dedicati di tossicità, allergia o interazione. Un'analisi alimentare giapponese ha rilevato tiramina nel fungo hanabiratake (fino a 132 microgrammi per grammo): una cautela teorica per chi assume inibitori delle MAO. Nell'unico studio umano il riassunto non riporta dati di sicurezza.",
     "controindicazioni": [
       {
-        "testo": "Chi assume inibitori delle monoamino ossidasi (MAO): cautela teorica per la tiramina riscontrata nel fungo; chiedere al medico.",
+        "testo": "Chi assume inibitori delle monoamino ossidasi (MAO): la tiramina riscontrata nel fungo può, in generale, associarsi ad aumenti della pressione in chi li assume (nota farmacologica generale; nessuno studio sul fungo). Chiedere al medico.",
         "fonti": [
           "ueda2025"
         ]
       },
       {
         "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso terapeutico.",
+        "fonti": []
+      },
+      {
+        "testo": "Allergia ai funghi: nessuno studio o caso clinico su allergia o sensibilizzazione professionale a questo fungo è stato trovato (lacuna, non assenza di rischio); chi è allergico ai funghi dovrebbe chiedere al medico.",
         "fonti": []
       }
     ],
@@ -285,14 +289,14 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Nello studio umano sulla pelle l'abstract non riporta eventi avversi né dati di sicurezza; nel topo l'ergosterolo non ha mostrato tossicità epatica.",
+        "testo": "Nello studio umano sulla pelle il riassunto non riporta eventi avversi né dati di sicurezza; nel topo l'ergosterolo non ha mostrato tossicità epatica.",
         "fonti": [
           "kimura2013b",
           "park2026"
         ]
       }
     ],
-    "note": "Valutazioni di sicurezza ricavate solo da abstract di studi di efficacia."
+    "note": "Valutazioni di sicurezza ricavate solo dai riassunti di studi di efficacia."
   },
   "termini": [
     "beta-glucani",

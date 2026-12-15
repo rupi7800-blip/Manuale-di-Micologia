@@ -14,7 +14,7 @@
     "zh": [
       {
         "hanzi": "平菇",
-        "pinyin": "píngɡū"
+        "pinyin": "píngǔ"
       }
     ],
     "ja": [
@@ -29,7 +29,7 @@
     "habitat": "Fungo saprofita che degrada il legno e i residui vegetali.",
     "substrato": "Materiali lignocellulosici; in coltivazione paglia, segatura e altri residui agricoli.",
     "distribuzione": "Coltivato in tutto il mondo; la distribuzione selvatica non è stata verificata nelle fonti consultate.",
-    "coltivazione": "Coltivato su larga scala; la scelta del ceppo cambia molto il contenuto di glucani, ergotioneina e lovastatina."
+    "coltivazione": "Coltivato su larga scala in molti paesi; la scelta del ceppo cambia molto il contenuto di glucani, ergotioneina e lovastatina."
   },
   "partiUsate": [
     {
@@ -49,7 +49,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Fungo alimentare diffuso in Asia, in Europa e altrove. Non è stata trovata nessuna fonte verificabile su un uso tradizionale medicinale (né nella medicina cinese né in quella europea): le schede dei prodotti riportano indicazioni moderne, non storiche.",
+      "sintesi": "Fungo alimentare diffuso in Asia, in Europa e altrove. Non è stata trovata nessuna fonte verificabile su un uso tradizionale medicinale (né nella medicina cinese né in quella europea).",
       "usi": []
     }
   ],
@@ -66,7 +66,7 @@
         "slug": "beta-glucani",
         "nome": "Pleuran (beta-glucano insolubile)",
         "classe": "Polisaccaridi",
-        "note": "Composto più studiato nei trial clinici; in un'analisi del fungo crudo i beta-glucani erano il 23,9% del peso secco. La struttura e la solubilità del glucano influenzano l'effetto.",
+        "note": "Composto più studiato negli studi clinici; in un'analisi del fungo crudo i beta-glucani erano il 23,9% del peso secco. La struttura e la solubilità del glucano influenzano l'effetto.",
         "fonti": [
           "lam2015",
           "bergendiova2011",
@@ -87,7 +87,7 @@
         "slug": "ergotioneina",
         "nome": "Ergotioneina",
         "classe": "Amminoacido solforato antiossidante",
-        "note": "Estratta dal fungo in un lavoro sul ratto (1,916 mg/g di peso secco); un piccolo trial cutaneo ha usato un ceppo di Pleurotus non precisato.",
+        "note": "Estratta dal fungo in un lavoro sul ratto (1,916 mg/g di peso secco); un piccolo studio randomizzato sulla pelle ha usato un ceppo di Pleurotus non precisato.",
         "fonti": [
           "pang2022",
           "hanayama2024"
@@ -113,7 +113,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato in doppio cieco su 249 bambini con infezioni respiratorie ricorrenti: 3 mesi di integratore masticabile con pleuran, vitamina D e zinco contro placebo attivo con vitamina D e zinco. Infezioni totali 2,35 contro 2,77 (P=0,042), riduzione del 15,2%. Il disegno non isola l'effetto del solo pleuran. Alcuni autori risultano affiliati a un'azienda produttrice (da verificare).",
+        "sintesi": "Studio randomizzato in doppio cieco su 249 bambini con infezioni respiratorie ricorrenti: 3 mesi di integratore masticabile con pleuran, vitamina D e zinco contro controllo attivo con vitamina D e zinco. Infezioni totali 2,35 contro 2,77 (P=0,042), riduzione del 15,2%. Il disegno non isola l'effetto del solo pleuran. Alcuni autori risultano affiliati a un'azienda produttrice (da verificare).",
         "fonti": [
           "jesenak2025a"
         ]
@@ -155,7 +155,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio crossover su 22 adulti con ridotta tolleranza al glucosio, con 20 g di polvere di P. ostreatus (8,1 g di beta-glucani) nel pasto: l'esito primario (area glicemica) NON è cambiato; ridotti gli acidi grassi liberi (-14%) e la fame (-22%), aumentato il GLP-1 (+17%).",
+        "sintesi": "Studio a incrocio su 22 adulti con ridotta tolleranza al glucosio, con 20 g di polvere di P. ostreatus (8,1 g di beta-glucani) nel pasto: l'esito primario (area glicemica) NON è cambiato; ridotti gli acidi grassi liberi (-14%) e la fame (-22%), aumentato il GLP-1 (+17%).",
         "fonti": [
           "dicks2022"
         ]
@@ -177,7 +177,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato su 80 donne sane per 12 settimane con 25 mg/die di ergotioneina da un ceppo di Pleurotus (specie non precisata nell'abstract): migliore idratazione cutanea a 8 settimane. Non attribuibile con certezza a P. ostreatus.",
+        "sintesi": "Studio randomizzato su 80 donne sane per 12 settimane con 25 mg/die di ergotioneina da un ceppo di Pleurotus (specie non precisata nel riassunto): migliore idratazione cutanea a 8 settimane. Non attribuibile con certezza a P. ostreatus.",
         "fonti": [
           "hanayama2024"
         ]
@@ -239,7 +239,7 @@
       {
         "area": "metabolico",
         "livello": "clinica-preliminare",
-        "sintesi": "Risultati misti: esito primario negativo in uno studio crossover, glicemia a digiuno migliore in un altro, revisione sistematica con evidenza bassa.",
+        "sintesi": "Risultati misti: esito primario negativo in uno studio a incrocio, glicemia a digiuno migliore in un altro, revisione sistematica con evidenza bassa.",
         "fonti": [
           "dicks2020",
           "dicks2022",
@@ -258,14 +258,14 @@
     ],
     "limiti": [
       "Gli studi sul pleuran usano un prodotto commerciale specifico e spesso formulazioni con vitamina D, zinco o vitamina C: non si può attribuire l'effetto al solo fungo.",
-      "Molti trial vengono dallo stesso gruppo di ricerca, con possibili legami con il produttore (da verificare).",
+      "Molti studi vengono dallo stesso gruppo di ricerca, con possibili legami con il produttore (da verificare).",
       "Sul metabolismo e sulla cognizione i risultati sono in gran parte misti o inconcludenti.",
-      "Tutte le sintesi si basano su abstract e metadati di PubMed, non sui testi completi.",
+      "Tutte le sintesi si basano su riassunti e metadati di PubMed, non sui testi completi.",
       "Il contenuto di composti bioattivi varia molto tra ceppi e preparazioni."
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo alimentare di consumo comune. Nei trial sul pleuran gli eventi avversi sono lievi o assenti. Il rischio più documentato è l'ipersensibilità alle spore in chi lo coltiva o lo maneggia: alveolite, asma professionale e un caso di anafilassi da inalazione. Il contenuto di lovastatina è variabile e non standardizzato.",
+    "sintesi": "Fungo alimentare di consumo comune. Negli studi sul pleuran gli eventi avversi sono lievi o assenti. Il rischio più documentato è l'ipersensibilità alle spore in chi lo coltiva o lo maneggia: alveolite, asma professionale e un caso di anafilassi da inalazione. Il contenuto di lovastatina è variabile e non standardizzato.",
     "controindicazioni": [
       {
         "testo": "Allergia nota ai funghi o asma allergico: cautela, perché sono descritti casi di ipersensibilità da inalazione di spore (nel contesto professionale).",
@@ -296,7 +296,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Nei trial sul pleuran in bambini, atleti e pazienti con BPCO gli eventi avversi sono stati lievi o assenti.",
+        "testo": "Negli studi sul pleuran in bambini, atleti e pazienti con BPCO gli eventi avversi sono stati lievi o assenti.",
         "fonti": [
           "jesenak2025a",
           "jesenak2025b",
@@ -311,7 +311,7 @@
         ]
       }
     ],
-    "note": "Gli studi di sicurezza sono tratti da abstract. Un caso di polmonite da ipersensibilità da spore riguarda P. eryngii e non è attribuito a questa specie."
+    "note": "Gli studi di sicurezza sono tratti dai riassunti."
   },
   "termini": [
     "beta-glucani",

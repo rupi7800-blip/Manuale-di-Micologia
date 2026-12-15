@@ -92,7 +92,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
             {t.concettiMtc.note && <><dt>Nota</dt><dd>{t.concettiMtc.note}</dd></>}
           </dl>
         )}
-        <h3>Usi tradizionali</h3>
+        {t.usi.length > 0 && <h3>Usi tradizionali</h3>}
         <ul class="voci">
           {t.usi.map((u) => (
             <li>{u.uso} <Citazioni ids={u.fonti} numeri={numeri} />

@@ -14,7 +14,7 @@
   ],
   "nomiComuni": {
     "it": [
-      "Chiodino invernale"
+      "Enoki"
     ],
     "en": [
       "Enoki",
@@ -35,11 +35,11 @@
       }
     ]
   },
-  "sintesi": "Il fungo enoki è un alimento molto diffuso in Asia. Non esiste nessun trial clinico: le prove sono su cellule e animali (polisaccaridi, proteina FIP-fve, effetti sui lipidi nel criceto). Per chi lo mangia il rischio concreto non è la tossicità del fungo ma la contaminazione da Listeria monocytogenes nella filiera di produzione, con focolai di listeriosi documentati in Nord America. Un uso medicinale tradizionale non è verificato.",
+  "sintesi": "Il fungo enoki è un alimento molto diffuso in Asia. Non esiste nessuno studio clinico sull'uomo: le prove sono su cellule e animali (polisaccaridi, proteina FIP-fve, effetti sui lipidi nel criceto). Per chi lo mangia il rischio concreto non è la tossicità del fungo ma la contaminazione da Listeria monocytogenes nella filiera di produzione, con focolai di listeriosi documentati in Nord America. Un uso medicinale tradizionale non è verificato.",
   "ecologia": {
     "habitat": "Non documentato nelle fonti consultate; uno studio sul topo usa un fungo selvatico invernale.",
     "substrato": "Coltivato su substrati con residui vegetali; i residui di coltivazione sono studiati come fonte di polisaccaridi.",
-    "distribuzione": "Coltivato su larga scala in Cina; in Corea circa 26.000 t/anno (17% dei funghi coltivati); esportato verso Stati Uniti e Canada.",
+    "distribuzione": "Coltivato su larga scala in Asia orientale; il prodotto fresco viene esportato anche in Nord America (i focolai di listeriosi nordamericani sono stati legati a enoki importato).",
     "coltivazione": "Coltivazione industriale in ambienti chiusi; la raschiatura del micelio è un punto critico per la contaminazione da Listeria."
   },
   "partiUsate": [
@@ -60,7 +60,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Per l'uso medicinale tradizionale (cinese 金针菇, giapponese enokitake) non è stata trovata alcuna fonte verificabile. L'unica menzione è un'indagine etnomicologica nello Swat (Pakistan), dove il fungo è citato tra i più usati.",
+      "sintesi": "Per l'uso medicinale tradizionale cinese (金针菇) e giapponese (enokitake) non è stata trovata alcuna fonte verificabile. L'unica menzione è un'indagine etnomicologica nello Swat (Pakistan), dove il fungo è citato tra i più usati come alimento e rimedio locale: un dato locale, non una tradizione asiatica documentata.",
       "usi": [
         {
           "uso": "Uso alimentare e medicinale locale nelle comunità dello Swat, Pakistan (certezza bassa, un solo studio).",
@@ -76,7 +76,7 @@
   ],
   "lacune": [
     "Uso tradizionale cinese, giapponese e Kampo: nessuna fonte verificata.",
-    "Nessun trial clinico umano trovato su PubMed; un piccolo trial cutaneo citato da una rassegna non è stato identificato.",
+    "Nessuno studio clinico sull'uomo trovato su PubMed.",
     "Scambio con Galerina marginata nei raccolti selvatici: una fonte conferma le amatossine in Galerina, ma nessuna documenta la confusione con questa specie; da confermare con fonti micologiche.",
     "Richiami alimentari e dati CDC/FDA aggiornati: non verificati direttamente.",
     "Ergotioneina, velutina e proflamina: non verificate per questa specie.",
@@ -129,7 +129,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con dieta grassa e sensibilizzati ad acaro della polvere: FIP-fve per bocca riduce peso, iperreattività bronchiale, IL-6, IL-33, colesterolo e glicemia. Dose e numero non riportati nell'abstract.",
+        "sintesi": "Topi con dieta grassa e sensibilizzati ad acaro della polvere: FIP-fve per bocca riduce peso, iperreattività bronchiale, IL-6, IL-33, colesterolo e glicemia. Dose e numero non riportati nel riassunto.",
         "fonti": [
           "hsiao2025"
         ]
@@ -150,10 +150,9 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisioni sistematiche e narrative su F. velutipes (attività antiossidante, antinfiammatoria, antitumorale, immunomodulante e microbiota): nessun dato clinico controllato sull'uomo; una rassegna dei funghi edibili sulla pelle cita piccoli trial su idratazione cutanea senza biomarcatori di esposizione.",
+        "sintesi": "Revisioni sistematiche e narrative su F. velutipes (attività antiossidante, antinfiammatoria, antitumorale, immunomodulante e microbiota): nessun dato clinico controllato sull'uomo.",
         "fonti": [
-          "ozgen2026",
-          "wang2026"
+          "ozgen2026"
         ]
       }
     ],
@@ -178,11 +177,11 @@
       }
     ],
     "limiti": [
-      "Nessun trial clinico umano controllato trovato.",
-      "Prove su cellule e animali, spesso con dosi non riportate nell'abstract.",
+      "Nessuno studio clinico controllato sull'uomo trovato.",
+      "Prove su cellule e animali, spesso con dosi non riportate nel riassunto.",
       "Molti dati sui polisaccaridi vengono da estratti non standardizzati o da residui di coltivazione.",
       "Nomenclatura confusa tra F. velutipes, F. filiformis e F. rossica nelle fonti.",
-      "Tutte le sintesi si basano su abstract e metadati di PubMed."
+      "Tutte le sintesi si basano su riassunti e metadati di PubMed."
     ]
   },
   "sicurezza": {
@@ -225,7 +224,7 @@
         ]
       },
       {
-        "testo": "Sul fungo fresco Listeria non cresce a 5 °C, cresce moderatamente a 10 °C e prolifera a 25 °C: la conservazione al freddo è la misura documentata.",
+        "testo": "In un modello sperimentale sull'enoki fresco la crescita di Listeria è risultata assente a 5 °C, moderata a 10 °C e rapida a 25 °C. Nelle condizioni di quello studio il freddo rallenta la crescita ma non elimina il batterio, che è capace di crescere lentamente anche in frigorifero: consumare il prodotto in fretta e ben cotto è prudente (indicazione generale di sicurezza alimentare).",
         "fonti": [
           "fay2023"
         ]
@@ -237,7 +236,7 @@
         ]
       },
       {
-        "testo": "In vitro la flammutossina è citotossica; effetti in vivo sull'uomo non documentati.",
+        "testo": "In vitro la flammutossina (descritta in F. filiformis, forma coltivata asiatica, e non necessariamente identica in F. velutipes) è citotossica; effetti in vivo sull'uomo non documentati.",
         "fonti": [
           "wu2023"
         ]
@@ -249,7 +248,7 @@
         ]
       }
     ],
-    "note": "Il fungo selvatico non va raccolto senza l'identificazione di un esperto micologo (indicazione generale di prudenza; la confusione con funghi tossici non è documentata nelle fonti di questa scheda). La cottura accurata è la misura comune di sicurezza alimentare, ma la scheda non la verifica su una fonte dedicata."
+    "note": "ATTENZIONE alla raccolta selvatica: questo fungo cresce su legno in inverno e può essere scambiato con funghi lignicoli velenosi; una fonte consultata conferma amatossine nel gruppo di Galerina marginata (potenzialmente mortale), ma nessuna fonte consultata documenta lo scambio con questa specie. Non raccogliere né consumare funghi selvatici senza l'identificazione di un micologo esperto; l'enoki del commercio è un prodotto coltivato. La cottura accurata è la misura comune di sicurezza alimentare, ma la scheda non la verifica su una fonte dedicata."
   },
   "termini": [
     "polisaccaridi",
