@@ -107,7 +107,8 @@
     "Il passo originale del Ben Cao Bei Yao e le indicazioni tibetane primarie non sono stati verificati.",
     "Non risulta in fonti verificate che il Shennong Bencao Jing registri questo fungo: non va attribuito a quel testo.",
     "Nomi e uso in Kampo e nella tradizione coreana: da raccogliere.",
-    "Sicurezza: contaminazione da metalli pesanti (arsenico, piombo) nel prodotto commerciale non documentata con fonti verificate in questa scheda; è una lacuna, non un'assenza di rischio. Il prodotto «Cordyceps sinensis» in commercio è spesso micelio fermentato (es. Cs-4), non O. sinensis naturale."
+    "Sicurezza: contaminazione da metalli pesanti (arsenico, piombo) nel prodotto commerciale non documentata con fonti verificate in questa scheda; è una lacuna, non un'assenza di rischio. Il prodotto «Cordyceps sinensis» in commercio è spesso micelio fermentato (es. Cs-4), non O. sinensis naturale.",
+    "Oncologia: i dati clinici vengono da una meta-analisi di cui non è nota la qualità né la natura dei preparati; non vanno estesi al fungo selvatico né ad altri tumori."
   ],
   "ricerca": {
     "composti": [
@@ -121,8 +122,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaridi (inclusi beta-glucani)",
         "classe": "Polisaccaridi",
-        "note": "Nel cordyceps fermentato sono stati identificati 34 polisaccaridi, tra cui glucani ed eteropolisaccaridi; attività immunomodulante, antiossidante e antitumorale in modelli sperimentali.",
-        "onco": true
+        "note": "Nel cordyceps fermentato sono stati identificati 34 polisaccaridi, tra cui glucani ed eteropolisaccaridi; attività immunomodulante e antiossidante in modelli sperimentali."
       }
     ],
     "meccanismi": [
@@ -199,7 +199,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Meta-analisi di 12 studi randomizzati (928 pazienti) su «Cordyceps sinensis» come adiuvante nel tumore del polmone: risposta tumorale RR 1,17 (IC 95% 1,05-1,29); aumento di CD4, CD8 e cellule NK; migliore punteggio di Karnofsky; meno mielosoppressione, leucopenia, trombocitopenia e polmonite da radiazioni. Nessuna differenza significativa per danno epatico o renale e disturbi gastrointestinali. Qualità dei singoli studi e natura dei preparati (selvatico o micelio coltivato) non indicate nel riassunto letto; la sopravvivenza non è riportata.",
+        "sintesi": "Meta-analisi di 12 studi randomizzati (928 pazienti) su «Cordyceps sinensis» come adiuvante nel tumore del polmone: risposta tumorale RR 1,17 (IC 95% 1,05-1,29); aumento di CD4, CD8 e cellule NK; migliore stato funzionale (indice di Karnofsky); meno mielosoppressione, leucopenia, trombocitopenia e polmonite da radiazioni. Nessuna differenza significativa per danno epatico o renale e disturbi gastrointestinali. Qualità dei singoli studi e natura dei preparati (selvatico o micelio coltivato) non indicate nel riassunto letto; la sopravvivenza non è riportata.",
         "fonti": [
           "wang2024-cs"
         ],
@@ -256,7 +256,7 @@
       {
         "area": "oncologico",
         "livello": "clinica-preliminare",
-        "sintesi": "Una meta-analisi di 12 studi randomizzati come adiuvante nel tumore del polmone riporta migliore risposta tumorale, immunità e qualità di vita e meno effetti avversi della terapia; sopravvivenza non riportata, qualità degli studi e preparati da verificare. In senso opposto, MSK sconsiglia l'uso nei tumori del sangue di tipo mieloide (dato animale).",
+        "sintesi": "Una meta-analisi di 12 studi randomizzati come adiuvante nel tumore del polmone riporta migliore risposta tumorale, immunità e stato funzionale (indice di Karnofsky) e meno effetti avversi della terapia; sopravvivenza non riportata, qualità degli studi e preparati da verificare. Per cautela, MSK sconsiglia l'uso nei tumori del sangue di tipo mieloide (dato animale).",
         "fonti": [
           "wang2024-cs",
           "msk-cordyceps"
@@ -267,8 +267,7 @@
       "Molti studi sono cinesi, piccoli e con rischio di bias alto o non chiaro; la certezza delle prove è spesso bassa o molto bassa.",
       "I prodotti fermentati (Bailing, Jinshuibao, Zhiling) non coincidono con il fungo selvatico: i risultati non si trasferiscono automaticamente.",
       "Mancano studi con esiti clinici duri (progressione renale, mortalità, eventi cardiovascolari).",
-      "La nomenclatura «Cordyceps» comprende organismi diversi e rende ambigua la lettura di parte della letteratura.",
-      "Oncologia: i dati clinici vengono da una meta-analisi di cui non è nota la qualità né la natura dei preparati; non vanno estesi al fungo selvatico né ad altri tumori."
+      "La nomenclatura «Cordyceps» comprende organismi diversi e rende ambigua la lettura di parte della letteratura."
     ]
   },
   "sicurezza": {

@@ -113,7 +113,7 @@
         ]
       },
       {
-        "testo": "Il 4-acetilantroquinonolo B riduce la crescita del tumore del colon nel topo in un modello sperimentale (dettagli degli esiti non letti).",
+        "testo": "Secondo la fonte, il 4-acetilantroquinonolo B ha ridotto la crescita del tumore del colon nel topo in un modello sperimentale; i dettagli degli esiti non sono stati letti.",
         "fonti": [
           "chang2015"
         ],
@@ -144,7 +144,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato su 72 pazienti con tumore colorettale metastatico: un prodotto di 5 ingredienti, di cui A. camphorata, più chemioterapia. Nessuna differenza di risposta o di sopravvivenza globale; non attribuibile alla sola Antrodia.",
+        "sintesi": "Studio randomizzato su 72 pazienti con tumore colorettale metastatico: un preparato di sei componenti (soia fermentata, tè verde, micelio di A. camphorata, spirulina, estratto di semi d'uva, curcuma) più chemioterapia (leucovorin, fluorouracile, oxaliplatino) contro placebo per 16 settimane. Nessuna differenza significativa nella risposta migliore né nella sopravvivenza globale (esiti principali). Esiti secondari favorevoli al preparato: progressione di malattia durante lo studio 0% contro 15,8%; eventi avversi di grado 4 o superiore 2,9% contro 28,9%. Poiché il preparato è una miscela, i risultati non sono attribuibili alla sola Antrodia.",
         "fonti": [
           "chen2014"
         ],
@@ -180,8 +180,8 @@
       },
       {
         "area": "oncologico",
-        "livello": "clinica-preliminare",
-        "sintesi": "Effetti antitumorali in cellule e topi, anche per l'antroquinonolo. L'unico studio oncologico sull'uomo usa un prodotto di cinque ingredienti e non mostra benefici significativi: non è attribuibile alla sola Antrodia, e il risultato non sostiene alcuna efficacia.",
+        "livello": "preclinica",
+        "sintesi": "Effetti antitumorali in cellule e topi, anche per l'antroquinonolo. L'unico studio oncologico sull'uomo usa un preparato di sei componenti: nessuna differenza negli esiti principali, qualche vantaggio negli esiti secondari (meno progressioni, meno eventi avversi gravi); non attribuibile alla sola Antrodia, perciò il livello resta preclinico.",
         "fonti": [
           "chang2015",
           "chen2014",

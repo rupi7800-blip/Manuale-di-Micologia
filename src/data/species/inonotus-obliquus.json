@@ -104,7 +104,11 @@
         "nome": "Polisaccaridi",
         "classe": "Polisaccaridi",
         "note": "Attività antitumorali, antivirali e ipoglicemizzanti riportate nelle rassegne su dati in vitro e animali.",
-        "onco": true
+        "onco": true,
+        "fonti": [
+          "ern2024",
+          "lu2021"
+        ]
       },
       {
         "slug": "ossalati",
@@ -214,7 +218,8 @@
         "fonti": [
           "kwon2022",
           "lee2020-32419395"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Gravidanza e allattamento: non esistono dati; per precauzione se ne sconsiglia l'uso.",

@@ -29,7 +29,7 @@ const blocchi: Blocco[] = tutteLeSpecie.map((s) => {
   const sic = s.sicurezza;
   const cautele = [
     ...sic.controindicazioni.filter((v) => v.onco).map((v) => ({ genere: 'Controindicazione', testo: v.testo, fonti: v.fonti })),
-    ...sic.interazioni.filter((v) => v.onco).map((v) => ({ genere: v.tipo === 'documentata' ? 'Interazione documentata' : 'Interazione ipotetica', testo: v.testo, fonti: v.fonti })),
+    ...sic.interazioni.filter((v) => v.onco).map((v) => ({ genere: v.tipo === 'documentata' ? 'Interazione documentata' : 'Interazioni: dati assenti o solo ipotesi', testo: v.testo, fonti: v.fonti })),
     ...sic.effettiAvversi.filter((v) => v.onco).map((v) => ({ genere: 'Effetto avverso o segnalazione', testo: v.testo, fonti: v.fonti })),
   ];
   return {
@@ -66,7 +66,7 @@ const area = (vocab.aree as Record<string, { nome: string; definizione: string }
   <h1>Oncologia</h1>
   <p class="sottotitolo">Tutto ciò che il manuale riporta, specie per specie, sui tumori e sui pazienti oncologici: che cosa è stato studiato, con quale certezza, quali cautele e che cosa manca.</p>
   <div class="riquadro attenzione" role="note">
-    <strong>Mai al posto delle cure.</strong> {area.definizione} Nessuna scheda del manuale riporta prove che un fungo curi un tumore. Chi è in terapia (chemioterapia, radioterapia, terapie mirate) deve parlarne prima con l'oncologo: alcuni prodotti possono interferire con le cure o con gli esami.
+    <strong>Mai al posto delle cure.</strong> {area.definizione} Nessuna scheda del manuale riporta prove che un fungo curi un tumore. Non sospendere, rimandare né sostituire le cure. Chi è in terapia (chemioterapia, radioterapia, terapie mirate) deve parlarne prima con l'oncologo: alcuni prodotti possono interferire con le cure o con gli esami.
   </div>
 
   <h2>Come leggere queste prove</h2>
@@ -87,19 +87,19 @@ const area = (vocab.aree as Record<string, { nome: string; definizione: string }
           <th scope="row"><a href={`#${b.s.slug}`}><i class="nome-sci">{b.s.nomeScientifico}</i></a></th>
           <td><Evidenza livello={b.evidenza!.livello} /></td>
           <td>{rango(b.evidenza!.livello) >= 2 ? 'Sì, con limiti' : 'No'}</td>
-          <td>{b.cautele.length ? `${b.cautele.length} (vedi scheda)` : '—'}</td>
+          <td>{b.cautele.length ? `${b.cautele.length} (vedi sotto)` : 'Nessuna specifica'}</td>
         </tr>
       ))}
       {senzaDati.map((b) => (
         <tr>
           <th scope="row"><a href={`#${b.s.slug}`}><i class="nome-sci">{b.s.nomeScientifico}</i></a></th>
-          <td>Nessun dato incluso</td><td>No</td><td>{b.cautele.length ? `${b.cautele.length} (vedi scheda)` : '—'}</td>
+          <td>Nessun dato incluso</td><td>No</td><td>{b.cautele.length ? `${b.cautele.length} (vedi sotto)` : 'Nessuna specifica'}</td>
         </tr>
       ))}
     </tbody>
   </table>
   </div>
-  <p class="sottotitolo" style="font-size:.9rem">«Dati sull'uomo»: almeno uno studio su pazienti (livello clinico preliminare o superiore). I livelli sono spiegati nel <a href={base('metodo/')}>Metodo</a>.</p>
+  <p class="sottotitolo" style="font-size:.9rem">«Dati sull'uomo»: almeno uno studio su pazienti (livello clinico preliminare o superiore). «Cautele segnalate»: solo quelle legate alle cure oncologiche; le altre (gravidanza, fegato, altri farmaci) sono nella sezione Sicurezza di ogni scheda. I livelli sono spiegati nel <a href={base('metodo/')}>Metodo</a>.</p>
 
   <h2>Specie con dati oncologici</h2>
   {conDati.map((b) => (

@@ -189,7 +189,7 @@
       {
         "area": "oncologico",
         "livello": "clinica-preliminare",
-        "sintesi": "Un solo studio randomizzato (40 pazienti con mieloma multiplo in chemioterapia ad alte dosi) con l'estratto AndoSan: cambiamenti di cellule immunitarie, senza differenze di risposta o sopravvivenza. Il resto sono dati su cellule e animali. In pazienti oncologici sono stati segnalati gravi danni epatici con estratti di Agaricus, con due decessi: vedi la sezione Sicurezza.",
+        "sintesi": "Un solo studio randomizzato (40 pazienti con mieloma multiplo in chemioterapia ad alte dosi) con l'estratto AndoSan: cambiamenti di cellule immunitarie, senza differenze di risposta o sopravvivenza. Il resto sono dati su cellule e animali. In pazienti oncologici sono stati segnalati gravi danni epatici con estratti di Agaricus, con due decessi (nesso causale probabile ma non certo): vedi la sezione Sicurezza.",
         "fonti": [
           "tangen2015",
           "hetland2020",
@@ -201,11 +201,11 @@
       "Identità tassonomica contestata: i risultati vanno riferiti al preparato specifico.",
       "Quasi tutti gli studi clinici usano formulazioni commerciali (AndoSan), non il fungo intero.",
       "La sicurezza epatica è discordante tra studi animali e revisioni cliniche.",
-      "Nessuna meta-analisi e nessun caso clinico dettagliato di epatotossicità trovati."
+      "Nessuna meta-analisi; casi clinici di epatotossicità solo in una piccola serie di 3 pazienti oncologici (mukai2006), con nesso causale probabile ma non certo."
     ]
   },
   "sicurezza": {
-    "sintesi": "Una revisione clinica sulla medicina tradizionale cinese lo cita tra i prodotti noti o potenzialmente epatotossici: per le sostanze di quella rassegna sono descritti casi gravi, ma nulla di specifico su A. blazei è stato letto nel dettaglio. I dati sono misti per adulterazioni e identificazioni errate; gli studi animali mostrano invece protezione del fegato.",
+    "sintesi": "Una revisione clinica sulla medicina tradizionale cinese lo cita tra i prodotti noti o potenzialmente epatotossici: per le sostanze di quella rassegna sono descritti casi gravi, ma per A. blazei una serie di tre pazienti oncologici con grave danno epatico (due decessi) ha un nesso causale giudicato probabile ma non certo (mukai2006). I dati sono misti per adulterazioni e identificazioni errate; gli studi animali mostrano invece protezione del fegato.",
     "controindicazioni": [
       {
         "testo": "Malattie del fegato, tumori in terapia o uso di farmaci epatotossici: evitare senza parere medico, per il rischio di danno epatico segnalato in casi clinici.",
