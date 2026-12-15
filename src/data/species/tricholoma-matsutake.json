@@ -1,0 +1,279 @@
+{
+  "nomeScientifico": "Tricholoma matsutake",
+  "autoreTassonomico": "(S. Ito & S. Imai) Singer",
+  "famiglia": "Tricholomataceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Matsutake",
+      "Pine mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "da verificare"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "da verificare",
+        "romaji": "matsutake"
+      }
+    ]
+  },
+  "notaTassonomica": "T. matsutake è descritto in Asia orientale. Il matsutake europeo (T. nauseosum, «matsutake svedese») e quelli nordamericani (T. magnivelare, T. murrillianum, T. mesoamericanum) sono trattati come specie distinte: i loro dati non sono attribuiti a T. matsutake. In Yunnan vivono specie affini (T. bakamatsutake, T. fulvocastaneum), per cui l'identificazione al mercato richiede test molecolari. Famiglia, sinonimia e nomi cinese e giapponese in caratteri sono da verificare.",
+  "fontiNota": [
+    "trudell2017",
+    "herrera2022",
+    "lian2003"
+  ],
+  "sintesi": "Fungo ectomicorrizico, simbionte soprattutto del pino rosso giapponese, molto apprezzato come alimento in Giappone, Corea e Cina. Gli studi moderni sono di laboratorio e sul topo: polisaccaridi, peptidi e proteine con effetti antiossidanti, antinfiammatori e sulla glicemia, e due studi con effetto sul tumore nel topo. Non esistono studi clinici di efficacia. Per la sicurezza sono documentati casi di anafilassi alimentare; sono stati misurati i metalli in un solo studio (ferro), mentre per radiocesio e cadmio specifici della specie non sono stati trovati dati.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico con Pinaceae, in particolare Pinus densiflora; forma cerchi («fairy rings») e la struttura «shiro» nel suolo.",
+    "substrato": "Suolo forestale, in simbiosi con le radici; non cresce su legno morto.",
+    "distribuzione": "Giappone, Corea e Cina (Yunnan); in Nordamerica specie diverse.",
+    "coltivazione": "Non è coltivabile in modo ordinario: proviene dalla foresta; sono in studio la micorrizazione in vitro e i batteri associati alle radici."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; estratti acquosi, alcolici e metanolici nei laboratori."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi, anche selenizzati, in uno studio."
+    },
+    {
+      "parte": "Peptidi e proteine",
+      "nota": "Frazioni purificate nei modelli animali."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Le fonti lette documentano soprattutto l'uso alimentare e culturale in Giappone (alimento autunnale di grande valore commerciale). Alcuni studi lo definiscono «culinario-medicinale» in Asia orientale, senza dettagli su forma, dose o indicazione. Non è documentata nelle fonti lette una formula della medicina tradizionale cinese né un uso medicinale giapponese dettagliato. Certezza bassa.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso medicinale tradizionale: non documentato in dettaglio nelle fonti lette (kampo, coreana, mtc, ayurveda, tibetana, sciamanica, russa, taiwanese: nessun riscontro).",
+    "Nomi cinese e giapponese in caratteri e nome italiano: non verificati; «marutake» non trovato.",
+    "Oncologia: solo studi su cellule e topi; nessuno studio su pazienti.",
+    "Studi sull'uomo di efficacia: nessuno trovato (né studi randomizzati, né revisioni sistematiche).",
+    "Radiocesio, cadmio, piombo e arsenico specifici per T. matsutake: non trovati; solo ferro, manganese, zinco e rame in uno studio dello Yunnan.",
+    "Sicurezza: nessun dato su gravidanza, allattamento, bambini piccoli, malattie di fegato e rene; nessuno studio di tossicità formale.",
+    "Matsutakeolo: trovata solo la sintesi chimica, non la presenza nel fungo.",
+    "Circa 65 record su 214 letti; molte fonti lette solo come riassunto, senza dosi."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi del corpo fruttifero (TMP e altre frazioni)",
+        "classe": "Polisaccaridi",
+        "note": "Frazioni diverse per composizione: una (circa 28 kDa) con effetto antiossidante e protettivo verso l'aggregazione di α-sinucleina nel verme C. elegans; una (72 kDa) antiossidante e ipoglicemizzante su cellule IR-HepG2; TMP-B (12 kDa, glucosio e galattosio) con effetto antitumorale sul sarcoma S180 nel topo; TmC-2 attiva macrofagi, monociti e linfociti in vitro.",
+        "fonti": [
+          "gao2024",
+          "yang2021",
+          "hou2017",
+          "byeon2009",
+          "ding2010"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Peptide WFNNAGP e proteine",
+        "classe": "Peptidi e proteine",
+        "note": "Il peptide WFNNAGP protegge topi con colite da DSS; le proteine (TPT) migliorano la memoria in topi con neuroinfiammazione da LPS, più dei polisaccaridi.",
+        "fonti": [
+          "li2021-34738612",
+          "lv2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Matsutakone e acido matsutoico",
+        "classe": "Nor-steroidi",
+        "note": "Il matsutakone inibisce l'acetilcolinesterasi in vitro (IC50 20,9 µM).",
+        "fonti": [
+          "zhao2017-28691489"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti volatili (1-ottene-3-olo, cinnamato di metile, 1-ottanolo, 2-pentilfurano)",
+        "classe": "Volatili",
+        "note": "Sono fra i composti chiave dell'aroma; 1-ottene-3-olo e cinnamato di metile respingono un collembolo. La sintesi dell'enantiomero (R) del matsutakeolo è descritta, ma non la sua presenza nel fungo.",
+        "fonti": [
+          "yan2025",
+          "sawahata2008",
+          "liu2017"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Un estratto acquoso riduce la crescita di xenotrapianti di epatocarcinoma nel topo nudo; un estratto metanolico induce apoptosi in cellule di carcinoma orale con aumento della proteina Bak; un polisaccaride inibisce il sarcoma S180.",
+        "fonti": [
+          "wang2016",
+          "shin2012",
+          "hou2017"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Due casi clinici di anafilassi dopo ingestione (un bambino con IgE specifiche e aumento di istamina e triptasi durante l'episodio; una donna asmatica con due episodi e test cutanei e dei basofili positivi) e un'indagine per questionario su 878 famiglie giapponesi, in cui l'associazione «matsutake-latte» ha il valore più alto fra gli allergeni alimentari (associazione statistica, non causale). Non sono studi di efficacia.",
+        "fonti": [
+          "ichikawa2006",
+          "toda2010",
+          "kanagawa2009"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con lesione del midollo spinale (polisaccaride 100 mg/kg, 36 topi): migliore punteggio motorio e rigenerazione nervosa; topi con colite da DSS (peptide, dose non riportata); topi con neuroinfiammazione da LPS (proteine per via orale, dose non riportata); topi con diabete di tipo 2 (polisaccaridi del micelio anche selenizzati, dose non riportata); topi con danno da UV (estratto 50-100 mg/mL); topi con danno epatico alcolico (estratto).",
+        "fonti": [
+          "liu2020",
+          "li2021-34738612",
+          "lv2025",
+          "liu2025-41293643",
+          "hu2025",
+          "yuan2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi nudi con xenotrapianto di epatocarcinoma: estratto acquoso per 14 giorni riduce il tumore senza variazione del peso né della funzione epatica (dose non riportata); topi con sarcoma S180: il polisaccaride TMP-B inibisce il tumore; ratti con cardiotossicità da doxorubicina (20 mg/kg): il polipeptide a 200-400 mg/kg/die per 7 giorni migliora la funzione cardiaca e, secondo il riassunto, non compromette l'effetto della doxorubicina su cellule MCF-7.",
+        "fonti": [
+          "wang2016",
+          "hou2017",
+          "ye2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HSC-2 di carcinoma orale: apoptosi con estratto metanolico (via Bak); attivazione di macrofagi, monociti e linfociti da una frazione polisaccaridica.",
+        "fonti": [
+          "shin2012",
+          "byeon2009"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sulla tossicità dei funghi che includono Tricholoma equestre (rabdomiolisi) e un lavoro sulle strategie di alimenti funzionali per la prevenzione del cancro.",
+        "fonti": [
+          "karlson2003",
+          "white2019",
+          "zeng2013"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetto antitumorale di estratto e polisaccaride in topi e su cellule; nessun dato su pazienti.",
+        "fonti": [
+          "wang2016",
+          "hou2017",
+          "shin2012"
+        ],
+        "onco": true
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Miglioramento della memoria in topi con neuroinfiammazione e recupero motorio in topi con lesione del midollo spinale.",
+        "fonti": [
+          "lv2025",
+          "liu2020"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della glicemia in topi diabetici (polisaccaridi del micelio) e effetto ipoglicemizzante su cellule IR-HepG2.",
+        "fonti": [
+          "liu2025-41293643",
+          "yang2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico di efficacia né revisione sistematica.",
+      "Estratti diversi (acquosi, metanolici, alcolici, peptidi, polisaccaridi), con dosi e numero di animali spesso non riportati.",
+      "Identità della specie non sempre definita negli studi cinesi e giapponesi (specie affini).",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare consumato da secoli in Asia orientale. Documentata l'allergia alimentare con anafilassi. Nessuno studio di tossicità formale e nessun dato di interazione sull'uomo.",
+    "controindicazioni": [
+      {
+        "testo": "Allergia: sono descritte anafilassi dopo ingestione (un bambino e una donna asmatica) con test cutanei e IgE positivi; chi ha avuto reazioni non deve consumarlo.",
+        "fonti": [
+          "ichikawa2006",
+          "toda2010"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini piccoli, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio. Non usare estratti al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata sull'uomo. Nel ratto un polipeptide non ha ridotto l'effetto della doxorubicina su cellule MCF-7 in vitro (dato di laboratorio, non clinico). L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "ye2026"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Anafilassi alimentare in un bambino giapponese con IgE specifiche e aumento di istamina, triptasi, ECP e IL-6 durante l'episodio.",
+        "fonti": [
+          "ichikawa2006"
+        ]
+      },
+      {
+        "testo": "Anafilassi in una donna asmatica con due episodi, con prick-to-prick e test di rilascio dell'istamina dei basofili positivi.",
+        "fonti": [
+          "toda2010"
+        ]
+      },
+      {
+        "testo": "Metalli in 54 campioni dello Yunnan: il ferro è il metallo che si accumula di più (0,24-18,8 g/kg nel fungo); l'indice di rischio del ferro nel gambo arriva a 1,28-26,9 e quello del rame nel cappello a 1,01-2,33; gli autori ritengono possibili effetti tossici del ferro con il consumo da aree ad alto fondo geochimico (soglia dell'indice da verificare nel testo completo). Manganese e zinco a rischio nullo nel 98-100% dei casi.",
+        "fonti": [
+          "wang2024-39330368"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio: Tricholoma equestre è tossico (rabdomiolisi, anche mortale) ma nessuna fonte letta documenta uno scambio con T. matsutake; il riconoscimento da parte di un esperto resta necessario. Specie affini e prodotti contraffatti sono segnalati nel mercato. Cadmio, piombo, arsenico e radiocesio specifici di T. matsutake non sono stati trovati."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "tricholoma-matsutake"
+}

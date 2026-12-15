@@ -7254,5 +7254,795 @@
     "pmid": "34574498",
     "verifica": "pubmed",
     "id": "struminska2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Liao B, Chen X, Han J, Dan Y, Wang L, Jiao W, et al. Identification of commercial Ganoderma (Lingzhi) species by ITS2 sequences. Chin Med. 2015;10:22.",
+    "anno": "2015",
+    "doi": "10.1186/s13020-015-0056-7",
+    "pmid": "26300957",
+    "verifica": "pubmed",
+    "id": "liao2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Da J, Wu WY, Hou JJ, Long HL, Yao S, Yang Z, et al. Comparison of two officinal Chinese pharmacopoeia species of Ganoderma based on chemical research with multiple technologies and chemometrics analysis. J Chromatogr A. 2012;1222:59-70.",
+    "anno": "2012",
+    "doi": "10.1016/j.chroma.2011.12.017",
+    "pmid": "22226558",
+    "verifica": "pubmed",
+    "id": "da2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Sun SJ, Gao W, Lin SQ, Zhu J, Xie BG, Lin ZB. Analysis of genetic diversity in Ganoderma population with a novel molecular marker SRAP. Appl Microbiol Biotechnol. 2006;72(3):537-543.",
+    "anno": "2006",
+    "doi": "10.1007/s00253-005-0299-9",
+    "pmid": "16411085",
+    "verifica": "pubmed",
+    "id": "sun2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Jiang Y, Chang Y, Liu Y, Zhang M, et al. Overview of Ganoderma sinense polysaccharide-an adjunctive drug used during concurrent Chemo/Radiation therapy for cancer treatment in China. Biomed Pharmacother. 2017;96:865-870.",
+    "anno": "2017",
+    "doi": "10.1016/j.biopha.2017.09.060",
+    "pmid": "29078264",
+    "verifica": "pubmed",
+    "id": "jiang2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zhang Y, Jiang Y, Zhang M, Zhang L. Ganoderma sinense polysaccharide: An adjunctive drug used for cancer treatment. Prog Mol Biol Transl Sci. 2019;163:165-177.",
+    "anno": "2019",
+    "doi": "10.1016/bs.pmbts.2019.02.008",
+    "pmid": "31030747",
+    "verifica": "pubmed",
+    "id": "zhang2019-31030747"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chan KM, Yue GG, Li P, Wong EC, et al. Screening and analysis of potential anti-tumor components from the stipe of Ganoderma sinense using high-performance liquid chromatography/time-of-flight mass spectrometry with multivariate statistical tool. J Chromatogr A. 2017;1487:162-167.",
+    "anno": "2017",
+    "doi": "10.1016/j.chroma.2017.01.044",
+    "pmid": "28143662",
+    "verifica": "pubmed",
+    "id": "chan2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han XQ, Yue GL, Yue RQ, Dong CX, et al. Structure elucidation and immunomodulatory activity of a beta glucan from the fruiting bodies of Ganoderma sinense. PLoS One. 2014;9(7):e100380.",
+    "anno": "2014",
+    "doi": "10.1371/journal.pone.0100380",
+    "pmid": "25014571",
+    "verifica": "pubmed",
+    "id": "han2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han XQ, Chung Lap Chan B, Dong CX, Yang YH, et al. Isolation, structure characterization, and immunomodulating activity of a hyperbranched polysaccharide from the fruiting bodies of Ganoderma sinense. J Agric Food Chem. 2012;60(17):4276-81.",
+    "anno": "2012",
+    "doi": "10.1021/jf205056u",
+    "pmid": "22500548",
+    "verifica": "pubmed",
+    "id": "han2012a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han XQ, Chan BC, Yu H, Yang YH, et al. Structural characterization and immuno-modulating activities of a polysaccharide from Ganoderma sinense. Int J Biol Macromol. 2012;51(4):597-603.",
+    "anno": "2012",
+    "doi": "10.1016/j.ijbiomac.2012.06.029",
+    "pmid": "22750578",
+    "verifica": "pubmed",
+    "id": "han2012b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Feng M, Fu F, Lei M, Luo W, et al. Structural feature and antitumor activity of a N-acetylglucosamine containing polysaccharide from Ganoderma sinense. Carbohydr Polym. 2025;366:123838.",
+    "anno": "2025",
+    "doi": "10.1016/j.carbpol.2025.123838",
+    "pmid": "40733790",
+    "verifica": "pubmed",
+    "id": "feng2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xie Y, Su Y, Wang Y, Zhang D, et al. Structural clarification of mannoglucan GSBP-2 from Ganoderma sinense and its effects on triple-negative breast cancer migration and invasion. Int J Biol Macromol. 2024;269(Pt 1):131903.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.131903",
+    "pmid": "38688342",
+    "verifica": "pubmed",
+    "id": "xie2024-38688342"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sato N, Zhang Q, Ma CM, Hattori M. Anti-human immunodeficiency virus-1 protease activity of new lanostane-type triterpenoids from Ganoderma sinense. Chem Pharm Bull (Tokyo). 2009;57(10):1076-80.",
+    "anno": "2009",
+    "doi": "10.1248/cpb.57.1076",
+    "pmid": "19801861",
+    "verifica": "pubmed",
+    "id": "sato2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Teng L, Wang C, Cui B, Zhang J, et al. Lanostane triterpenoids from mycelia-associated Ganoderma sinense and their anti-inflammatory activity. Phytochemistry. 2023;215:113870.",
+    "anno": "2023",
+    "doi": "10.1016/j.phytochem.2023.113870",
+    "pmid": "37734511",
+    "verifica": "pubmed",
+    "id": "teng2023-37734511"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng M, Tang R, Deng Y, Yang K, et al. Steroids from Ganoderma sinense as new natural inhibitors of cancer-associated mutant IDH1. Bioorg Chem. 2018;79:89-97.",
+    "anno": "2018",
+    "doi": "10.1016/j.bioorg.2018.04.016",
+    "pmid": "29738972",
+    "verifica": "pubmed",
+    "id": "zheng2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bao F, Yang K, Wu C, Gao S, et al. New natural inhibitors of hexokinase 2 (HK2): Steroids from Ganoderma sinense. Fitoterapia. 2018;125:123-129.",
+    "anno": "2018",
+    "doi": "10.1016/j.fitote.2018.01.001",
+    "pmid": "29305912",
+    "verifica": "pubmed",
+    "id": "bao2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao Y, Zhu L, Guo J, Yuan T, et al. Farnesyl phenolic enantiomers as natural MTH1 inhibitors from Ganoderma sinense. Oncotarget. 2017;8(56):95865-95879.",
+    "anno": "2017",
+    "doi": "10.18632/oncotarget.21430",
+    "pmid": "29221173",
+    "verifica": "pubmed",
+    "id": "gao2017-29221173"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han F, Liu Y, Guo LQ, Zeng XL, et al. Heterologous expression of the immunomodulatory protein gene from Ganoderma sinense in the basidiomycete Coprinopsis cinerea. J Appl Microbiol. 2010;109(5):1838-44.",
+    "anno": "2010",
+    "doi": "10.1111/j.1365-2672.2010.04811.x",
+    "pmid": "20659187",
+    "verifica": "pubmed",
+    "id": "han2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu KS, Zhang C, Dong HL, Li KK, et al. GSP-2, a polysaccharide extracted from Ganoderma sinense, is a novel toll-like receptor 4 agonist. PLoS One. 2019;14(8):e0221636.",
+    "anno": "2019",
+    "doi": "10.1371/journal.pone.0221636",
+    "pmid": "31442262",
+    "verifica": "pubmed",
+    "id": "liu2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yue GG, Chan BC, Han XQ, Cheng L, et al. Immunomodulatory activities of Ganoderma sinense polysaccharides in human immune cells. Nutr Cancer. 2013;65(5):765-74.",
+    "anno": "2013",
+    "doi": "10.1080/01635581.2013.788725",
+    "pmid": "23859044",
+    "verifica": "pubmed",
+    "id": "yue2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han W, Chen H, Zhou L, Zou H, et al. Polysaccharides from Ganoderma Sinense - rice bran fermentation products and their anti-tumor activities on non-small-cell lung cancer. BMC Complement Med Ther. 2021;21(1):169.",
+    "anno": "2021",
+    "doi": "10.1186/s12906-021-03346-7",
+    "pmid": "34112172",
+    "verifica": "pubmed",
+    "id": "han2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li W, Guo C, Jin Y, Ji H, et al. Ganoderma sinense Polysaccharides Improve Cognition in a Mouse Model of Alzheimer's Disease by Modulating Gut Microbiota and Short-Chain Fatty Acid Metabolism. Curr Alzheimer Res. 2026; volume e pagine null (da verificare).",
+    "anno": "2026",
+    "doi": "10.2174/0115672050473800260622054102",
+    "pmid": "42483925",
+    "verifica": "pubmed",
+    "id": "li2026-42483925"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao S, Zhang P, Zhang C, Bao F, et al. Meroterpenoids from Ganoderma sinense protect hepatocytes and cardiomyocytes from oxidative stress induced injuries. Fitoterapia. 2018;131:73-79.",
+    "anno": "2018",
+    "doi": "10.1016/j.fitote.2018.10.009",
+    "pmid": "30308230",
+    "verifica": "pubmed",
+    "id": "gao2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng S, Zhu N, Shi C, Zheng H. Genomic data mining approaches for the discovery of anticancer peptides from Ganoderma sinense. Phytochemistry. 2020;179:112466.",
+    "anno": "2020",
+    "doi": "10.1016/j.phytochem.2020.112466",
+    "pmid": "32823212",
+    "verifica": "pubmed",
+    "id": "zheng2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zhu Y, Xu J, Sun C, Zhou S, et al. Chromosome-level genome map provides insights into diverse defense mechanisms in the medicinal fungus Ganoderma sinense. Sci Rep. 2015;5:11087.",
+    "anno": "2015",
+    "doi": "10.1038/srep11087",
+    "pmid": "26046933",
+    "verifica": "pubmed",
+    "id": "zhu2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Chen TQ, Xu XL, Yang C, Yang L, et al. Comparative genomics reveals ample evidence to Ganoderma sinense cultivars for molecular identification and new FIP exploration. Genomics. 2024;116(5):110924.",
+    "anno": "2024",
+    "doi": "10.1016/j.ygeno.2024.110924",
+    "pmid": "39178996",
+    "verifica": "pubmed",
+    "id": "chen2024-39178996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Nguyen LT, Van Le V, Nguyen BTT, Nguyen HTT, et al. Optimization of mycelial growth and cultivation of wild Ganoderma sinense. Biotechnologia. 2023;104(1):65-74.",
+    "anno": "2023",
+    "doi": "10.5114/bta.2023.125087",
+    "pmid": "37064273",
+    "verifica": "pubmed",
+    "id": "nguyen2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Trudell SA, Xu J, Saar I, Justo A, Cifuentes J. North American matsutake: names clarified and a new species described. Mycologia. 2017;109(3):379-90.",
+    "anno": "2017",
+    "doi": "10.1080/00275514.2017.1326780",
+    "pmid": "28609221",
+    "verifica": "pubmed",
+    "id": "trudell2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Herrera M, Wang R, Zhang P, Yu FQ. The ectomycorrhizal association of Tricholoma matsutake and two allied species, T. bakamatsutake and T. fulvocastaneum, with native hosts in subtropical China. Mycologia. 2022;114(2):303-18.",
+    "anno": "2022",
+    "doi": "10.1080/00275514.2022.2025563",
+    "pmid": "35358019",
+    "verifica": "pubmed",
+    "id": "herrera2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Lian C, Hogetsu T, Matsushita N, Guerin-Laguette A, Suzuki K, Yamada A. Development of microsatellite markers from an ectomycorrhizal fungus, Tricholoma matsutake, by an ISSR-suppression-PCR method. Mycorrhiza. 2003;13(1):27-31.",
+    "anno": "2003",
+    "doi": "10.1007/s00572-002-0193-6",
+    "pmid": "12634916",
+    "verifica": "pubmed",
+    "id": "lian2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao W, Wang Y, Lu F, Liu F. Ultrasound-Assisted Enzymatic Extraction of Polysaccharides from Tricholoma matsutake: Optimization, Structural Characterization, and Inhibition of α-Synuclein Aggregation. Foods. 2024;13(24):4150.",
+    "anno": "2024",
+    "doi": "10.3390/foods13244150",
+    "pmid": "39767092",
+    "verifica": "pubmed",
+    "id": "gao2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang HR, Chen LH, Zeng YJ. Structure, Antioxidant Activity and In Vitro Hypoglycemic Activity of a Polysaccharide Purified from Tricholoma matsutake. Foods. 2021;10(9):2184.",
+    "anno": "2021",
+    "doi": "10.3390/foods10092184",
+    "pmid": "34574294",
+    "verifica": "pubmed",
+    "id": "yang2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hou Y, Ding X, Hou W, Song B, Yan X. Structure elucidation and antitumor activity of a new polysaccharide from Maerkang Tricholoma matsutake. Int J Biol Sci. 2017;13(7):935-48.",
+    "anno": "2017",
+    "doi": "10.7150/ijbs.18953",
+    "pmid": "28808425",
+    "verifica": "pubmed",
+    "id": "hou2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Byeon SE, Lee J, Lee E, Lee SY, Hong EK, Kim YE, Cho JY. Functional activation of macrophages, monocytes and splenic lymphocytes by polysaccharide fraction from Tricholoma matsutake. Arch Pharm Res. 2009;32(11):1565-72.",
+    "anno": "2009",
+    "doi": "10.1007/s12272-009-2108-y",
+    "pmid": "20091269",
+    "verifica": "pubmed",
+    "id": "byeon2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ding X, Tang J, Cao M, Guo CX, Zhang X, Zhong J, Zhang J, Sun Q, Feng S, Yang ZR, Zhao J. Structure elucidation and antioxidant activity of a novel polysaccharide isolated from Tricholoma matsutake. Int J Biol Macromol. 2010;47(2):271-5.",
+    "anno": "2010",
+    "doi": "10.1016/j.ijbiomac.2010.04.010",
+    "pmid": "20430053",
+    "verifica": "pubmed",
+    "id": "ding2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li M, Lv R, Wang C, Ge Q, Du H, Lin S. Tricholoma matsutake-derived peptide WFNNAGP protects against DSS-induced colitis by ameliorating oxidative stress and intestinal barrier dysfunction. Food Funct. 2021;12(23):11883-97.",
+    "anno": "2021",
+    "doi": "10.1039/d1fo02806e",
+    "pmid": "34738612",
+    "verifica": "pubmed",
+    "id": "li2021-34738612"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lv R, Wang Y, Chen D, Bao Z, Lin S. Protection of Tricholoma matsutake and Its Bioactive Components against Cognitive Impairment: Modulating Oxidative Stress, Alleviating Neuroinflammation, and Preserving Synaptic Plasticity. J Agric Food Chem. 2025;73(23):14393-407.",
+    "anno": "2025",
+    "doi": "10.1021/acs.jafc.5c04473",
+    "pmid": "40445038",
+    "verifica": "pubmed",
+    "id": "lv2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao ZZ, Chen HP, Wu B, Zhang L, Li ZH, Feng T, Liu JK. Matsutakone and Matsutoic Acid, Two (Nor)steroids with Unusual Skeletons from the Edible Mushroom Tricholoma matsutake. J Org Chem. 2017;82(15):7974-9.",
+    "anno": "2017",
+    "doi": "10.1021/acs.joc.7b01230",
+    "pmid": "28691489",
+    "verifica": "pubmed",
+    "id": "zhao2017-28691489"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yan NN, Xu CJ, Xiong SL, Li X, Gu SY, Zhu ZY, Liu Y, Zhu N, Zhou Y, Xiao H. Comprehensive Characterization and Comparison of Aroma Profiles of Tricholoma matsutake Soup During the Cooking Process by HS-GC-IMS and HS-SPME-GC-MS. Foods. 2025;14(9):1478.",
+    "anno": "2025",
+    "doi": "10.3390/foods14091478",
+    "pmid": "40361561",
+    "verifica": "pubmed",
+    "id": "yan2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sawahata T, Shimano S, Suzuki M. Tricholoma matsutake 1-Ocen-3-ol and methyl cinnamate repel mycophagous Proisotoma minuta (Collembola: Insecta). Mycorrhiza. 2008;18(2):111-4.",
+    "anno": "2008",
+    "doi": "10.1007/s00572-007-0158-x",
+    "pmid": "18066606",
+    "verifica": "pubmed",
+    "id": "sawahata2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Liu J, Li H, Zheng C, Lu S, Guo X, Yin X, Na R, Yu B, Wang M. A General Asymmetric Synthesis of (R)-Matsutakeol and Flavored Analogs. Molecules. 2017;22(3):364.",
+    "anno": "2017",
+    "doi": "10.3390/molecules22030364",
+    "pmid": "28264452",
+    "verifica": "pubmed",
+    "id": "liu2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Chen Y, Zhang X, Cai G, An S, Wang X, Teng L, Wang D. Tricholoma matsutake Aqueous Extract Induces Hepatocellular Carcinoma Cell Apoptosis via Caspase-Dependent Mitochondrial Pathway. Biomed Res Int. 2016;2016:9014364.",
+    "anno": "2016",
+    "doi": "10.1155/2016/9014364",
+    "pmid": "28018916",
+    "verifica": "pubmed",
+    "id": "wang2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shin JA, Kim JS, Hong IS, Cho SD. Bak is a key molecule in apoptosis induced by methanol extracts of Codonopsis lanceolata and Tricholoma matsutake in HSC-2 human oral cancer cells. Oncol Lett. 2012;4(6):1379-83.",
+    "anno": "2012",
+    "doi": "10.3892/ol.2012.898",
+    "pmid": "23205139",
+    "verifica": "pubmed",
+    "id": "shin2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Ichikawa K, Ito R, Kobayashi Y, Aihara M, Osuna H, Aihara Y. A pediatric case of anaphylaxis caused by matsutake mushroom (Tricholoma matsutake) ingestion. Allergol Int. 2006;55(1):85-8.",
+    "anno": "2006",
+    "doi": "10.2332/allergolint.55.85",
+    "pmid": "17075291",
+    "verifica": "pubmed",
+    "id": "ichikawa2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Toda T, Yamaguchi M, Nakase Y, Sugimoto N, Suzukawa M, Nagase H, Ohta K. A case of anaphylactic reaction following matsutake mushroom ingestion: demonstration of histamine release reaction of basophils. Allergol Int. 2010;59(4):417-9.",
+    "anno": "2010",
+    "doi": "10.2332/allergolint.10-CR-0205",
+    "pmid": "20864796",
+    "verifica": "pubmed",
+    "id": "toda2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Kanagawa Y, Matsumoto S, Koike S, Imamura T. Association analysis of food allergens. Pediatr Allergy Immunol. 2009;20(4):347-52.",
+    "anno": "2009",
+    "doi": "10.1111/j.1399-3038.2008.00791.x",
+    "pmid": "19538355",
+    "verifica": "pubmed",
+    "id": "kanagawa2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu J, Yang F, Cheng M, Zhang Y. Spinal cord injury can be relieved by the polysaccharides of Tricholoma matsutake by promoting axon regeneration and reducing neuroinflammation. Neuroreport. 2020;31(14):1024-9.",
+    "anno": "2020",
+    "doi": "10.1097/WNR.0000000000001514",
+    "pmid": "32833882",
+    "verifica": "pubmed",
+    "id": "liu2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu J, Wang Y, Zhong Z, Yu M, Zhou X, Luo H, Xiang Y, Xu M, Yi Z, Zhu X, Liu X, Jiang N. Selenium-Enriched Submerged Fermentation of Tricholoma matsutake and Antioxidant and Hypoglycemic Activities of Its Mycelial Polysaccharide. Food Sci Nutr. 2025;13(11):e71224.",
+    "anno": "2025",
+    "doi": "10.1002/fsn3.71224",
+    "pmid": "41293643",
+    "verifica": "pubmed",
+    "id": "liu2025-41293643"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu L, Huang Z, Weng J, Huang C, Zhang L. Effect and Mechanism of Tricholoma matsutake Extract on UVA and UVB Radiation-Induced Skin Aging. J Microbiol Biotechnol. 2025;35:e2411085.",
+    "anno": "2025",
+    "doi": "10.4014/jmb.2411.11085",
+    "pmid": "40147922",
+    "verifica": "pubmed",
+    "id": "hu2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yuan PZ, Tang CL, Zhang Q, Zhang TY, Chen JX, Yang L, He ZY, Cao XN, Sun Y. [Integrating network pharmacology and metabolomics to explore mechanism of Tricholoma matsutake extracts on alcoholic liver injury in mice]. Zhongguo Zhong Yao Za Zhi. 2026;51(3):782-90. Lingua: cinese, con riassunto in inglese.",
+    "anno": "2026",
+    "doi": "10.19540/j.cnki.cjcmm.20251113.704",
+    "pmid": "41814802",
+    "verifica": "pubmed",
+    "id": "yuan2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ye T, Wang QS, Ge QW, Li MJ, Yuan Y, Sun WS, Xing DM. Tricholoma matsutake polypeptide modulates cardiac metabolism and restores autophagic flux to mitigate doxorubicin-induced senescence. Front Pharmacol. 2026;17:1842003.",
+    "anno": "2026",
+    "doi": "10.3389/fphar.2026.1842003",
+    "pmid": "42676526",
+    "verifica": "pubmed",
+    "id": "ye2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Karlson-Stiber C, Persson H. Cytotoxic fungi--an overview. Toxicon. 2003;42(4):339-49.",
+    "anno": "2003",
+    "doi": "10.1016/s0041-0101(03)00238-1",
+    "pmid": "14505933",
+    "verifica": "pubmed",
+    "id": "karlson2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "White J, Weinstein SA, De Haro L, Bédry R, Schaper A, Rumack BH, Zilker T. Mushroom poisoning: A proposed new clinical classification. Toxicon. 2019;157:53-65.",
+    "anno": "2019",
+    "doi": "10.1016/j.toxicon.2018.11.007",
+    "pmid": "30439442",
+    "verifica": "pubmed",
+    "id": "white2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zeng YW, Yang JZ, Pu XY, Du J, Yang T, Yang SM, Zhu WH. Strategies of functional food for cancer prevention in human beings. Asian Pac J Cancer Prev. 2013;14(3):1585-92.",
+    "anno": "2013",
+    "doi": "10.7314/apjcp.2013.14.3.1585",
+    "pmid": "23679240",
+    "verifica": "pubmed",
+    "id": "zeng2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Wang C, Bi J, Zhang Y, Zhang Y, Liu X. Metals Transfer in Mushroom Tricholoma matsutake from Regional High Geochemical Background Areas: Environmental Influences and Human Health Risk. J Fungi (Basel). 2024;10(9):608.",
+    "anno": "2024",
+    "doi": "10.3390/jof10090608",
+    "pmid": "39330368",
+    "verifica": "pubmed",
+    "id": "wang2024-39330368"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ali S, Yousaf N, Usman M, Javed MA, Nawaz M, Ali B, et al. Volvariella volvacea (paddy straw mushroom): a mushroom with exceptional medicinal and nutritional properties. Heliyon. 2024;10(21):e39747.",
+    "anno": "2024",
+    "doi": "10.1016/j.heliyon.2024.e39747",
+    "pmid": "39524889",
+    "verifica": "pubmed",
+    "id": "ali2024-39524889"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Manucdoc RRB, Dulay RMR. Biological activities and compounds of Volvariella volvacea: a review of their dual roles in health and infection. Curr Med Mycol. 2026;12(pagine: da-verificare).",
+    "anno": "2026",
+    "doi": "10.22034/cmm.2026.345482.1712",
+    "pmid": "42984653",
+    "verifica": "pubmed",
+    "id": "manucdoc2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Q, Wang J, Li M, Liu Y, Gao L. Structural characterization and anti-oxidant activity of polysaccharide HVP-1 from Volvariella volvacea. Int J Biol Macromol. 2024;261(Pt 1):129672.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.129672",
+    "pmid": "38278397",
+    "verifica": "pubmed",
+    "id": "wang2024-38278397"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Du X, Li M, Liu Y, Gao L, Wang J. Structural characterization and protective effect against oxidative stress of Volvariella volvacea polysaccharide. Int J Biol Macromol. 2025;285:138202.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2024.138202",
+    "pmid": "39617234",
+    "verifica": "pubmed",
+    "id": "du2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cui F, Jiang L, Qian L, Sun W, Tao T, Zan X, et al. A macromolecular alpha-glucan from fruiting bodies of Volvariella volvacea activating RAW264.7 macrophages through MAPKs pathway. Carbohydr Polym. 2020;230:115674.",
+    "anno": "2020",
+    "doi": "10.1016/j.carbpol.2019.115674",
+    "pmid": "31887864",
+    "verifica": "pubmed",
+    "id": "cui2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo L, Chen S, Liu J, Zhang Y, Ma C, Kang W. Structural characterization and insulin resistance-improving activity of glucomannogalactan from Volvariella volvacea. Int J Biol Macromol. 2026;383(Pt 2):154727.",
+    "anno": "2026",
+    "doi": "10.1016/j.ijbiomac.2026.154727",
+    "pmid": "42826778",
+    "verifica": "pubmed",
+    "id": "guo2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hu W, Di Q, Liang T, Zhou N, Chen H, Zeng Z, et al. Effects of in vitro simulated digestion and fecal fermentation of polysaccharides from straw mushroom (Volvariella volvacea) on its physicochemical properties and human gut microbiota. Int J Biol Macromol. 2023;239:124188.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.124188",
+    "pmid": "36996950",
+    "verifica": "pubmed",
+    "id": "hu2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen B, Chen J, Wu H, Zhang F, Chen L, Zhang W, et al. Volvariella volvacea polypeptide mitigates alcohol-induced liver injury: a multi-omics study. Foods. 2025;14(9):1557.",
+    "anno": "2025",
+    "doi": "10.3390/foods14091557",
+    "pmid": "40361639",
+    "verifica": "pubmed",
+    "id": "chen2025-40361639"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hsu HC, Hsu CI, Lin RH, Kao CL, Lin JY. Fip-vvo, a new fungal immunomodulatory protein isolated from Volvariella volvacea. Biochem J. 1997;323(Pt 2):557-565.",
+    "anno": "1997",
+    "doi": "10.1042/bj3230557",
+    "pmid": "9163352",
+    "verifica": "pubmed",
+    "id": "hsu1997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun X, Huang W, Xiao S, Liang C, Zhang S, Liu Z, et al. Extracellular expression and efficient purification of a functional recombinant Volvariella volvacea immunomodulatory protein (FIP-vvo) using Pichia pastoris system. Protein Expr Purif. 2014;94:95-100.",
+    "anno": "2014",
+    "doi": "10.1016/j.pep.2013.10.022",
+    "pmid": "24262209",
+    "verifica": "pubmed",
+    "id": "sun2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Weng YP, Lin YP, Hsu CI, Lin JY. Functional domains of a pore-forming cardiotoxic protein, volvatoxin A2. J Biol Chem. 2004;279(8):6805-6814.",
+    "anno": "2004",
+    "doi": "10.1074/jbc.M308675200",
+    "pmid": "14645370",
+    "verifica": "pubmed",
+    "id": "weng2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu PT, Lin SC, Hsu CI, Liaw YC, Lin JY. Inhibitory effects of nontoxic protein volvatoxin A1 on pore-forming cardiotoxic protein volvatoxin A2 by interaction with amphipathic alpha-helix. FEBS J. 2006;273(14):3160-3171.",
+    "anno": "2006",
+    "doi": "10.1111/j.1742-4658.2006.05325.x",
+    "pmid": "16792702",
+    "verifica": "pubmed",
+    "id": "wu2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lin SC, Lo YC, Lin JY, Liaw YC. Crystal structures and electron micrographs of fungal volvatoxin A2. J Mol Biol. 2004;343(2):477-491.",
+    "anno": "2004",
+    "doi": "10.1016/j.jmb.2004.08.045",
+    "pmid": "15451675",
+    "verifica": "pubmed",
+    "id": "lin2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lu JQ, Shou JW, Lo KC, Tang YS, Shi WW, Shaw PC. Pore-Forming Cardiotoxin VVA2 (Volvatoxin A2) Variant I82E/L86K Is an Atypical Duplex-Specific Nuclease. Toxins (Basel). 2022;14(6):392.",
+    "anno": "2022",
+    "doi": "10.3390/toxins14060392",
+    "pmid": "35737053",
+    "verifica": "pubmed",
+    "id": "lu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen P, Qin HJ, Li YW, Ma GX, Yang JS, Wang Q. Study on chemical constituents of an edible mushroom Volvariella volvacea and their antitumor activity in vitro. Nat Prod Res. 2020;34(10):1417-1422.",
+    "anno": "2020",
+    "doi": "10.1080/14786419.2018.1509324",
+    "pmid": "30453781",
+    "verifica": "pubmed",
+    "id": "chen2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu JY, Chen CH, Chang WH, Chung KT, Liu YW, Lu FJ, et al. Anti-cancer effects of protein extracts from Calvatia lilacina, Pleurotus ostreatus and Volvariella volvacea. Evid Based Complement Alternat Med. 2011;2011:982368.",
+    "anno": "2011",
+    "doi": "10.1093/ecam/neq057",
+    "pmid": "21792367",
+    "verifica": "pubmed",
+    "id": "wu2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Zhang F, Li Y, Cai J, Cai L, Ren Q, et al. Volvariella volvacea polysaccharides alleviate acute liver injury by modulating Nrf2/NF-kB pathway in a dual manner. NPJ Sci Food. 2025;9(1):278.",
+    "anno": "2025",
+    "doi": "10.1038/s41538-025-00641-2",
+    "pmid": "41388032",
+    "verifica": "pubmed",
+    "id": "li2025a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Salit RB, Shea YR, Gea-Banacloche J, Fahle GA, Abu-Asab M, Sugui JA, et al. Death by edible mushroom: first report of Volvariella volvacea as an etiologic agent of invasive disease in a patient following double umbilical cord blood transplantation. J Clin Microbiol. 2010;48(11):4329-4332.",
+    "anno": "2010",
+    "doi": "10.1128/JCM.01222-10",
+    "pmid": "20826647",
+    "verifica": "pubmed",
+    "id": "salit2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Alagha R, Tham SM, Chew KL, Cheng JWS, Lian DWQ, Vathsala A, Lum LHW. Volvariella volvacea brain abscess in an immunocompromised host - An emerging fungal pathogen in Asia. J Mycol Med. 2022;32(3):101272.",
+    "anno": "2022",
+    "doi": "10.1016/j.mycmed.2022.101272",
+    "pmid": "35279454",
+    "verifica": "pubmed",
+    "id": "alagha2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Mao Y, Liu X, Zhang C, Zheng J. Mushroom in the heart: a Volvariella volvacea infective endocarditis case report. Front Cardiovasc Med. 2025;12:1643975.",
+    "anno": "2025",
+    "doi": "10.3389/fcvm.2025.1643975",
+    "pmid": "41030479",
+    "verifica": "pubmed",
+    "id": "mao2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Li FZ, Jia M, Chen AJ, Fang S. Increase in the incidence of invasive fungal infections due to Volvariella volvacea. Eur J Clin Microbiol Infect Dis. 2024;43(5):1031-1036.",
+    "anno": "2024",
+    "doi": "10.1007/s10096-024-04800-3",
+    "pmid": "38472521",
+    "verifica": "pubmed",
+    "id": "li2024-38472521"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cheung PC. Plasma and hepatic cholesterol levels and fecal neutral sterol excretion are altered in hamsters fed straw mushroom diets. J Nutr. 1998;128(9):1512-1516.",
+    "anno": "1998",
+    "doi": "10.1093/jn/128.9.1512",
+    "pmid": "9732312",
+    "verifica": "pubmed",
+    "id": "cheung1998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bai J, Li J, Pan R, Zhu Y, Xiao X, Li Y, et al. Polysaccharides from Volvariella volvacea inhibit fat accumulation in Caenorhabditis elegans dependent on the aak-2/nhr-49-mediated pathway. J Food Biochem. 2021;45(11):e13912.",
+    "anno": "2021",
+    "doi": "10.1111/jfbc.13912",
+    "pmid": "34561881",
+    "verifica": "pubmed",
+    "id": "bai2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Breene WM. Nutritional and medicinal value of specialty mushrooms. J Food Prot. 1990;53(10):883-894.",
+    "anno": "1990",
+    "doi": "10.4315/0362-028X-53.10.883",
+    "pmid": "31018285",
+    "verifica": "pubmed",
+    "id": "breene1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sangthong S, Pintathong P, Pongsua P, Jirarat A, Chaiwut P. Polysaccharides from Volvariella volvacea mushroom: extraction, biological activities and cosmetic efficacy. J Fungi (Basel). 2022;8(6):572.",
+    "anno": "2022",
+    "doi": "10.3390/jof8060572",
+    "pmid": "35736055",
+    "verifica": "pubmed",
+    "id": "sangthong2022"
   }
 ]

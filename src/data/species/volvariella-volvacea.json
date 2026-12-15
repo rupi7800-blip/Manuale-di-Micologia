@@ -1,0 +1,263 @@
+{
+  "nomeScientifico": "Volvariella volvacea",
+  "autoreTassonomico": "(Bull.) Singer",
+  "famiglia": "Pluteaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Paddy straw mushroom",
+      "Straw mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "da verificare"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "L'autore completo, i sinonimi e la famiglia (Pluteaceae in una fonte) sono da verificare su MycoBank o Index Fungorum. Non va confuso con Volvopluteus gloiocephalus: i dati sui metalli di quella specie non sono attribuiti a V. volvacea. Il nome cinese «caoguo» indica una pianta diversa (Fructus Tsaoko, un'Amomum) e non è usato qui.",
+  "fontiNota": [
+    "ali2024-39524889",
+    "manucdoc2026"
+  ],
+  "sintesi": "Fungo commestibile coltivato nelle regioni tropicali e subtropicali dell'Asia, soprattutto nel sud della Cina; si conserva male dopo la raccolta perché si autolizza. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi e polipeptidi con effetti antiossidanti, immunomodulanti, epatoprotettivi e sulla resistenza all'insulina, e composti citotossici su cellule tumorali in vitro. Non esistono studi clinici di efficacia. Il dato di sicurezza più importante riguarda i pazienti immunodepressi: sono descritti casi di infezione fungina invasiva causata da V. volvacea, spesso fatali, soprattutto in persone con tumori del sangue o trapiantate.",
+  "ecologia": {
+    "habitat": "Regioni tropicali e subtropicali.",
+    "substrato": "Non documentato nelle fonti lette.",
+    "distribuzione": "Asia tropicale e subtropicale; coltivato soprattutto nel sud della Cina.",
+    "coltivazione": "Coltivato; dopo la raccolta si autolizza anche a bassa temperatura e perde valore commerciale in circa due giorni; le sottocolture ripetute degenerano i ceppi con accumulo di specie reattive dell'ossigeno."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; fonte di polisaccaridi, polipeptidi e composti isolati."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Studiato soprattutto per la degenerazione dei ceppi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale tradizionale (cinese, coreano, giapponese, ayurvedico o europeo) confermato dalle fonti lette; il nome cinese cercato ha restituito solo una pianta diversa.",
+    "Nomi italiano, cinese e giapponese: non confermati dalle fonti lette.",
+    "Oncologia: solo dati in vitro; nessuno studio su pazienti oncologici.",
+    "Studi sull'uomo di efficacia: nessuno. Un solo dato su persone: una crema con polisaccaridi (0,2%) valutata sulla pelle per 8 settimane, con numero di partecipanti non riportato nel riassunto.",
+    "Metalli pesanti specifici di V. volvacea: non trovati; i dati letti riguardano altre specie.",
+    "Allergie a V. volvacea: nessun caso trovato.",
+    "Rischio di scambio con Amanita (specie con volva): non documentato da alcuna fonte letta; da verificare con fonti micologiche. Il riconoscimento da parte di un esperto resta necessario.",
+    "Due casi clinici di infezione hanno il riassunto non disponibile e non sono stati usati per i dettagli.",
+    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (HVP-1, HVP-2, VVPI-3a, VGPI-a, SMP)",
+        "classe": "Polisaccaridi",
+        "note": "HVP-1 e HVP-2 (mannosio, glucosio, galattosio, arabinosio) riducono in vitro le specie reattive e attivano la via Nrf2/HO-1; l'α-glucano VGPI-a (1435,6 kDa) attiva i macrofagi RAW264.7; il glucomannogalattano VVPI-3a (21,8 kDa) migliora la resistenza insulinica in cellule HepG2. In digestione simulata i polisaccaridi non sono digeriti in saliva e stomaco e la fermentazione fecale ne riduce il peso molecolare del 40,4%.",
+        "fonti": [
+          "wang2024-38278397",
+          "du2025",
+          "cui2020",
+          "guo2026",
+          "hu2023"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Polipeptide VVFP (1-3 kDa)",
+        "classe": "Peptidi",
+        "note": "Ottenuto dal corpo fruttifero; testato a 100-400 mg/kg nel topo con intossicazione alcolica.",
+        "fonti": [
+          "chen2025-40361639"
+        ]
+      },
+      {
+        "slug": "fip-fve",
+        "nome": "Fip-vvo",
+        "classe": "Proteina immunomodulante",
+        "note": "Proteina di 15 kDa (112 residui) che stimola in vitro la proliferazione di linfociti umani e riduce nel topo la reazione di Arthus, con poco effetto sull'anafilassi sistemica; prodotta in forma ricombinante in Pichia pastoris.",
+        "fonti": [
+          "hsu1997",
+          "sun2014"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Volvatossina A2 (VVA2)",
+        "classe": "Proteina formatrice di pori",
+        "note": "Proteina emolitica e cardiotossica che forma pori nelle membrane; la volvatossina A1 ne inibisce l'emolisi; strutture note. Dati di laboratorio (in vitro e sperimentali), non casi umani di intossicazione alimentare.",
+        "fonti": [
+          "weng2004",
+          "wu2006",
+          "lin2004",
+          "lu2022"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Volvafuranone A e altri composti citotossici",
+        "classe": "Furanoni e altri",
+        "note": "Volvafuranone A è un nuovo furanone del corpo fruttifero; quattro altri composti sono citotossici in vitro su linee tumorali umane (IC50 5,90-27,98 µM).",
+        "fonti": [
+          "chen2020"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Estratti proteici e composti isolati inducono apoptosi o citotossicità su cellule tumorali in vitro; i polisaccaridi attivano la via Nrf2 e riducono le specie reattive in cellule e nel fegato del topo.",
+        "fonti": [
+          "wu2011",
+          "chen2020",
+          "li2025a"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Casi clinici di infezione fungina invasiva da V. volvacea in persone immunodepresse: dopo trapianto di sangue del cordone ombelicale (primo caso riportato, esito fatale); ascesso cerebrale in una donna di 50 anni trapiantata di rene (trattata con antimicotici senza chirurgia, stabile); endocardite in un uomo di 38 anni dopo trapianto allogenico di cellule staminali (resezione chirurgica e antimicotici, senza febbre a 5 mesi). Una revisione conta otto pazienti (con quello degli autori), tutti con immunodepressione acquisita, con polmone e cervello più colpiti: tutti trattati con antimicotici, cinque sono morti da uno a sette mesi dopo l'infezione. Un riassunto ipotizza che il consumo di funghi di paglia possa essere un fattore di rischio in Asia (non dimostrato).",
+        "fonti": [
+          "salit2010",
+          "alagha2022",
+          "mao2025",
+          "li2024-38472521"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno epatico da alcol: il polipeptide VVFP a 100-400 mg/kg allunga la tolleranza all'alcol e accelera il recupero; topi con danno epatico acuto da CCl4: il polisaccaride SMP riduce ALT, TNF-α, IL-6 e MDA e attiva Nrf2; criceti alimentati con corpo fruttifero e micelio: variazioni del colesterolo plasmatico ed epatico (direzione non letta); topi con reazione di Arthus: effetto ridotto con Fip-vvo; il verme C. elegans accumula meno grasso con i polisaccaridi.",
+        "fonti": [
+          "chen2025-40361639",
+          "li2025a",
+          "cheung1998",
+          "hsu1997",
+          "bai2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti proteici con apoptosi in cellule SW480 e THP-1; composti isolati citotossici su linee tumorali; polisaccaridi su macrofagi, cellule sotto stress ossidativo e cellule HepG2 insulino-resistenti.",
+        "fonti": [
+          "wu2011",
+          "chen2020",
+          "cui2020",
+          "wang2024-38278397",
+          "guo2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione del 2024 riporta attività antitumorale, antimicrobica, antiossidante e antiinfiammatoria, ma con fonti soprattutto in vitro e animali; una del 2026 (non sistematica) discute insieme benefici e infezioni; una del 1990 descrive la volvatossina come proteina cardiotossica termolabile (non verificata in studi primari).",
+        "fonti": [
+          "ali2024-39524889",
+          "manucdoc2026",
+          "breene1990"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione del fegato nel topo da alcol e da CCl4 con polipeptide e polisaccaridi.",
+        "fonti": [
+          "chen2025-40361639",
+          "li2025a"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi che migliorano la sensibilità all'insulina in cellule e riducono l'accumulo di grasso nel verme C. elegans; effetti sul colesterolo nel criceto.",
+        "fonti": [
+          "guo2026",
+          "bai2021",
+          "cheung1998"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e apoptosi su cellule tumorali in vitro; nessun dato su animali con tumore né su pazienti.",
+        "fonti": [
+          "wu2011",
+          "chen2020"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico di efficacia.",
+      "Quasi tutte le prove sono in vitro o su animali, con dosi spesso non riportate.",
+      "La termolabilità della volvatossina viene solo da una revisione del 1990.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare molto consumato in Asia, ma sono descritti casi di infezione invasiva da V. volvacea, spesso fatali, in persone immunodepresse, soprattutto con tumori del sangue o dopo trapianto. Il legame con il consumo alimentare non è dimostrato. Non sono stati trovati casi di intossicazione alimentare né di allergia.",
+    "controindicazioni": [
+      {
+        "testo": "Persone immunodepresse (trapianto di cellule staminali o d'organo, tumori del sangue, terapie immunosoppressive): sono descritte infezioni fungine invasive da V. volvacea con mortalità elevata. Nessuna fonte letta dà una raccomandazione formale; il nesso con l'ingestione del fungo non è dimostrato, quindi la prudenza va concordata con l'ematologo o il medico curante.",
+        "fonti": [
+          "li2024-38472521",
+          "salit2010",
+          "alagha2022",
+          "mao2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette; l'assenza di dati non equivale a sicurezza. Per i pazienti oncologici in terapia vale la prudenza indicata nelle controindicazioni.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Infezioni invasive in pazienti immunodepressi: polmone e cervello gli organi più colpiti nella revisione di otto casi; cinque decessi da uno a sette mesi dopo l'infezione nonostante gli antimicotici.",
+        "fonti": [
+          "li2024-38472521"
+        ]
+      },
+      {
+        "testo": "Tossicità da volvatossina: effetti cardiaci ed emolitici solo in sistemi di laboratorio; nessun caso umano di intossicazione alimentare da V. volvacea trovato nelle ricerche fatte.",
+        "fonti": [
+          "weng2004",
+          "breene1990"
+        ]
+      },
+      {
+        "testo": "Una crema con polisaccaridi (0,2%) è stata valutata sulla pelle per 8 settimane con un test di irritazione a cerotto singolo (numero di partecipanti non riportato): dato su uso cutaneo, non sull'ingestione.",
+        "fonti": [
+          "sangthong2022"
+        ]
+      }
+    ],
+    "note": "Una varietà transgenica con gene antigelo ha composizione equivalente a quella convenzionale (dato su una varietà specifica). Per i funghi con volva il riconoscimento da parte di un esperto è necessario: lo scambio con specie tossiche non è documentato nelle fonti lette. Un caso di endocardite ha una correzione pubblicata successivamente."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "fip-fve"
+  ],
+  "slug": "volvariella-volvacea"
+}

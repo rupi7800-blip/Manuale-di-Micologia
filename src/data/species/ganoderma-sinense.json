@@ -1,0 +1,262 @@
+{
+  "nomeScientifico": "Ganoderma sinense",
+  "autoreTassonomico": "J.D. Zhao, L.W. Hsu & X.Q. Zhang",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Purple Lingzhi",
+      "Chinese Lingzhi"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Zizhi"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Nella Farmacopea cinese (edizione 2015) il «Lingzhi» è un complesso che comprende Ganoderma lucidum (Chizhi) e G. sinense (Zizhi); la scheda di G. lucidum è separata. Le due specie differiscono nella chimica e un'identificazione con il codice a barre ITS2 le distingue. L'autore e la famiglia sono riportati in modo discordante dalle fonti (Ganodermataceae in una, Polyporaceae in un'altra): da verificare su MycoBank o Index Fungorum. Ganoderma formosanum di Taiwan è descritto in un riassunto come «sottospecie» di G. sinense: non attribuito qui, sinonimia da verificare. Gli studi su formulazioni miste con G. lucidum o su altri funghi non sono stati attribuiti a G. sinense.",
+  "fontiNota": [
+    "liao2015",
+    "da2012",
+    "sun2006"
+  ],
+  "sintesi": "Il «Lingzhi viola» (Zizhi) è una delle due specie di Ganoderma ammesse nella Farmacopea cinese. Le revisioni cinesi riferiscono un uso medicinale in Cina da circa 2000 anni e un preparato di polisaccaridi (compresse GSP) approvato nel 2010 come coadiuvante durante chemio e radioterapia, per leucopenia e danno emopoietico. Le revisioni dichiarano però di non aver trovato né ottenuto dai produttori alcuno studio clinico sulle compresse. Le ricerche moderne sono di laboratorio e sul topo: polisaccaridi immunomodulanti, steroidi e fenoli con effetti su enzimi tumorali in vitro. Diversamente da G. lucidum, in 12 lotti commerciali di G. sinense non sono stati trovati acidi ganoderici.",
+  "ecologia": {
+    "habitat": "Non documentato per la specie nelle fonti lette.",
+    "substrato": "Non documentato nelle fonti lette.",
+    "distribuzione": "Non documentata nelle fonti lette; usata in Cina e studiata anche in Vietnam.",
+    "coltivazione": "Coltivato (cultivar «Zizhi» con genoma descritto); un ceppo selvatico è stato coltivato in laboratorio, con crescita miceliare migliore con fruttosio 15 g/L ed estratto di lievito 1 g/L."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Polisaccaridi e triterpenoidi isolati."
+    },
+    {
+      "parte": "Gambo",
+      "nota": "Frazione polisaccaridica più immunostimolante su cellule umane in vitro; il gambo ha mostrato attività antitumorale maggiore del cappello su cellule 4T1."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Fonte di triterpenoidi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Le revisioni lo descrivono come fungo medicinale noto in Cina da oltre 2000 anni; la Farmacopea cinese 2015 comprende G. sinense nel complesso «Ganoderma (Lingzhi)». Le compresse di polisaccaridi sono state approvate come coadiuvante nel 2010. Dosi e preparazioni tradizionali non sono riportate nelle fonti lette. Certezza media.",
+      "usi": [
+        {
+          "uso": "Fungo medicinale cinese (Zizhi); compresse di polisaccaridi come coadiuvante per leucopenia e danno emopoietico da chemio e radioterapia (approvazione 2010).",
+          "aree": [
+            "immunita",
+            "oncologico"
+          ],
+          "fonti": [
+            "jiang2017",
+            "zhang2019-31030747",
+            "chan2017"
+          ],
+          "onco": true
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Studi sull'uomo: nessuno trovato su PubMed (né studi randomizzati, né osservazionali, né casi); le revisioni riferiscono che gli studi clinici sulle compresse GSP non sono reperibili. Da cercare in banche dati cinesi (CNKI, Wanfang) e nei registri di studi.",
+    "Oncologia: solo dati su cellule e topi; nessuno studio su pazienti.",
+    "Interazioni, controindicazioni, gravidanza, bambini, insufficienza epatica o renale: nessun dato specifico per G. sinense.",
+    "Nomi italiano, giapponese e hanzi cinese: non confermati dalle fonti lette.",
+    "Autore, famiglia e sinonimia con G. formosanum: da verificare.",
+    "Uso in kampo, coreana, ayurveda, tibetana, sciamanica o locale: non trovato.",
+    "Molti riassunti non riportano dosi o numero di animali; molte fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi GSP (frazioni GSP-2, GSP-4, GSP-6B, GSP70-2, GSBP-2)",
+        "classe": "Polisaccaridi",
+        "note": "Il polisaccaride è indicato nelle revisioni come principale componente immunomodulante e antitumorale; contiene β-glucano. GSP-2 (32 kDa, glucano con legami 1→4 e 1→6) stimola in vitro splenociti di topo, cellule mononucleate umane e cellule dendritiche; GSP-6B (1,86 × 10^6 Da) induce IL-1β e TNF-α senza tossicità su cellule umane; GSP-4 stimola citochine in cellule umane e di topo; GSP70-2 ha attività antitumorale nel topo e GSBP-2 su cellule di tumore mammario triplo negativo in vitro. Dati di laboratorio.",
+        "fonti": [
+          "jiang2017",
+          "han2014",
+          "han2012a",
+          "han2012b",
+          "feng2025",
+          "xie2024-38688342"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici",
+        "classe": "Triterpenoidi",
+        "note": "In 12 lotti commerciali di G. sinense non sono stati trovati acidi ganoderici né ganoderenici, presenti invece in 20 lotti di G. lucidum. Nuovi lanostani isolati da G. sinense inibiscono la proteasi dell'HIV-1 in vitro (IC50 20-40 µM).",
+        "fonti": [
+          "da2012",
+          "sato2009",
+          "teng2023-37734511"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Steroidi e fenoli farnesilici",
+        "classe": "Steroidi e fenoli",
+        "note": "Inibitori in vitro di enzimi legati ai tumori (IDH1 mutante, esochinasi 2, MTH1) identificati da composti isolati; nessun dato sull'uomo. Cinque composti citotossici sono stati correlati all'attività del gambo su cellule 4T1.",
+        "fonti": [
+          "zheng2018",
+          "bao2018",
+          "gao2017-29221173",
+          "chan2017"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fip-fve",
+        "nome": "Proteina immunomodulante FIP-gsi",
+        "classe": "Proteine",
+        "note": "Proteina immunomodulante di G. sinense espressa in forma ricombinante.",
+        "fonti": [
+          "han2010"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I polisaccaridi attivano cellule immunitarie in vitro (citochine, recettore TLR4 per GSP-2) e, nel modello 4T1 del topo, un polisaccaride riduce la crescita del tumore con apoptosi e via PI3K/AKT.",
+        "fonti": [
+          "liu2019",
+          "feng2025",
+          "yue2013"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Due revisioni sul polisaccaride GSP e sulle compresse approvate in Cina nel 2010 come coadiuvante di chemio e radioterapia: studi di base e preclinici con effetti antitumorali, antiossidanti e sulle citopenie; tutti gli studi clinici sulle compresse non sono stati trovati né ottenuti dai produttori. Una revisione multi-specie sui funghi con effetto sul tumore della mammella include G. sinense.",
+        "fonti": [
+          "jiang2017",
+          "zhang2019-31030747",
+          "wong2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore mammario 4T1: il polisaccaride GS70 riduce la crescita del tumore e induce apoptosi (esiti numerici non letti); topi nudi con cellule H1299 trattati con polisaccaridi da fermentazione su crusca di riso; topi con modello di Alzheimer trattati con polisaccaridi (miglioramento cognitivo secondo il titolo). Una formulazione mista con G. lucidum ha inibito i tumori 4T1 del 35,31 ± 9,51%, ma non è attribuibile a G. sinense.",
+        "fonti": [
+          "feng2025",
+          "han2021",
+          "li2026-42483925"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali: MDA-MB-231 (GSBP-2), HT1080 (steroide con EC50 35,97 µM), esochinasi 2 e MTH1 come bersagli. Cellule immunitarie umane e di topo (PBMC, RAW 264.7, macrofagi, cellule con TLR4) stimolate dai polisaccaridi. Meroterpenoidi con protezione di epatociti e cardiomiociti.",
+        "fonti": [
+          "xie2024-38688342",
+          "zheng2018",
+          "bao2018",
+          "gao2017-29221173",
+          "yue2013",
+          "han2012a",
+          "han2014",
+          "han2012b",
+          "liu2019",
+          "gao2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Studio genomico per la ricerca di peptidi anticancro (solo in silico) e studi su genoma, cultivar e coltivazione.",
+        "fonti": [
+          "zheng2020",
+          "zhu2015",
+          "chen2024-39178996",
+          "nguyen2023"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi con effetto antitumorale nel topo e su cellule in vitro; nessuno studio su pazienti pur essendo approvate in Cina compresse come coadiuvante.",
+        "fonti": [
+          "jiang2017",
+          "zhang2019-31030747",
+          "feng2025"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attivazione di cellule immunitarie umane e di topo in vitro da parte dei polisaccaridi.",
+        "fonti": [
+          "yue2013",
+          "han2012a",
+          "liu2019"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico su PubMed; i dati sulle compresse GSP approvate in Cina non sono accessibili.",
+      "Prove quasi tutte di laboratorio o sul topo, con estrazioni di composizione variabile.",
+      "Molti lavori usano formulazioni miste o più specie: non attribuiti a G. sinense.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono dati di sicurezza sull'uomo specifici per G. sinense. In vitro il polisaccaride GSP-6B non ha mostrato tossicità su cellule umane. La differenza chimica e genetica rispetto a G. lucidum impone di non estendere i dati dell'una all'altra.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato specifico.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sono solo di laboratorio e sul topo; le compresse approvate in Cina sono coadiuvanti per chemio e radioterapia, ma i dati clinici non sono accessibili. Non usare senza parlarne con l'oncologo.",
+        "fonti": [
+          "jiang2017"
+        ],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con chemioterapia, radioterapia o altri farmaci è documentata per G. sinense nelle fonti lette; l'assenza di dati non equivale a sicurezza.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso umano documentato nelle fonti lette; in vitro GSP-6B non è tossico su PBMC e THP-1.",
+        "fonti": [
+          "han2012a"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con G. lucidum: le due specie sono distinguibili con il codice a barre ITS2 e per la presenza di acidi ganoderici (assenti nei 12 lotti di G. sinense studiati). Un effetto di «detossificazione dai veleni dei funghi» è riportato da una revisione solo come dato preclinico."
+  },
+  "termini": [
+    "polisaccaridi",
+    "triterpenoidi",
+    "fip-fve"
+  ],
+  "slug": "ganoderma-sinense"
+}
