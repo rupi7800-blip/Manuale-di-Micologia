@@ -1,0 +1,48 @@
+---
+import '../styles/global.css';
+import { base } from '../lib/dati';
+interface Props { titolo?: string; descrizione?: string; sezione?: string }
+const { titolo, descrizione = 'Manuale di consultazione sui funghi medicinali: tradizioni orientali e ricerca moderna, con fonti tracciabili.', sezione = '' } = Astro.props;
+const titoloPagina = titolo ? `${titolo} · Manuale di Micologia` : 'Manuale di Micologia — Funghi Medicinali, Tradizioni Orientali e Ricerca Moderna';
+const voci = [
+  ['specie', 'Specie', base()],
+  ['glossario', 'Glossario', base('glossario/')],
+  ['fonti', 'Fonti', base('fonti/')],
+  ['metodo', 'Metodo e avvertenze', base('metodo/')],
+];
+---
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titoloPagina}</title>
+    <meta name="description" content={descrizione} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#2f4a37" />
+    <meta property="og:title" content={titoloPagina} />
+    <meta property="og:description" content={descrizione} />
+    <meta property="og:locale" content="it_IT" />
+    <link rel="icon" href={base('favicon.svg')} type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="vai-contenuto" href="#contenuto">Vai al contenuto</a>
+    <header class="testata">
+      <div class="contenitore">
+        <a class="marchio" href={base()}>🍄 Manuale di Micologia</a>
+        <nav aria-label="Principale">
+          {voci.map(([k, nome, href]) => <a href={href} aria-current={sezione === k ? 'page' : undefined}>{nome}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main id="contenuto" class="contenitore">
+      <slot />
+    </main>
+    <footer class="piede">
+      <div class="contenitore">
+        <p><strong>Uso informativo.</strong> Questo manuale non sostituisce il parere del medico né di un professionista sanitario. Non indica terapie. Prima di assumere un fungo o un estratto, soprattutto in presenza di patologie, gravidanza o terapie farmacologiche, consulta il medico.</p>
+        <p>Le fonti segnate «da verificare» non sono state controllate su una banca dati o sull'originale: leggi <a href={base('metodo/')}>Metodo e avvertenze</a>.</p>
+      </div>
+    </footer>
+  </body>
+</html>

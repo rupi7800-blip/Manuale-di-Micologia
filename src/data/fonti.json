@@ -1,0 +1,205 @@
+[
+  {
+    "id": "shennong-bencao-jing",
+    "tipo": "antica",
+    "categoria": "classico",
+    "citazione": "Shennong Bencao Jing 神農本草經 (Classico della Materia Medica del Divino Agricoltore). Compilazione attribuita ai primi secoli d.C.; il testo originale è perduto e si ricostruisce da citazioni successive. La voce sui zhi (芝) lo colloca tra le sostanze di 'grado superiore'.",
+    "anno": "I–II sec. d.C. (compilazione)",
+    "verifica": "da-verificare",
+    "nota": "Citato in forma di sintesi. Verificare passo e traduzione su un'edizione critica (es. ricostruzioni di Sun Xingyan o Ma Jiheng) prima di ogni citazione testuale."
+  },
+  {
+    "id": "bencao-gangmu",
+    "tipo": "antica",
+    "categoria": "classico",
+    "citazione": "Li Shizhen 李時珍, Bencao Gangmu 本草綱目 (Compendio di Materia Medica), 1596. Contiene una voce dedicata ai zhi (芝) con la classificazione per colore.",
+    "anno": "1596",
+    "verifica": "da-verificare",
+    "nota": "Capitolo e traduzione da precisare su un'edizione di riferimento."
+  },
+  {
+    "id": "farmacopea-rpc-lingzhi",
+    "tipo": "antica",
+    "categoria": "farmacopea",
+    "citazione": "Farmacopea della Repubblica Popolare Cinese (中华人民共和国药典), voce Lingzhi 灵芝 (Ganoderma): sapore dolce, natura neutra, entra nei meridiani di Cuore, Polmone, Fegato e Rene; 'tonifica il Qi, calma lo Shen, ferma la tosse, allevia l'affanno'.",
+    "anno": "edizione da precisare",
+    "verifica": "da-verificare",
+    "nota": "Non è una fonte storica ma testo normativo moderno della medicina cinese. Precisare l'edizione consultata."
+  },
+  {
+    "id": "zhonghua-bencao-houtougu",
+    "tipo": "antica",
+    "categoria": "classico",
+    "citazione": "Zhonghua Bencao 中华本草 (Materia Medica della Cina), 1999, voce sul Houtougu 猴头菌 (Hericium erinaceus): natura dolce e neutra; usato per debolezza dello stomaco, indigestione e stanchezza.",
+    "anno": "1999",
+    "verifica": "da-verificare",
+    "nota": "Compendio moderno, non fonte classica. Indicazioni da verificare sul testo originale."
+  },
+  {
+    "id": "jin2016",
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Jin X, Ruiz Beguerie J, Sze DM, Chan GC. Ganoderma lucidum (Reishi mushroom) for cancer treatment. Cochrane Database Syst Rev. 2016;4:CD007731.",
+    "anno": "2016",
+    "doi": "10.1002/14651858.CD007731.pub3",
+    "pmid": "27045603",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "paterson2006",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Paterson RRM. Ganoderma - a therapeutic fungal biofactory. Phytochemistry. 2006;67(18):1985-2001.",
+    "anno": "2006",
+    "doi": "10.1016/j.phytochem.2006.07.004",
+    "pmid": "16905165",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sanodiya2009",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sanodiya BS, Thakur GS, Baghel RK, Prasad GBKS, Bisen PS. Ganoderma lucidum: a potent pharmacological macrofungus. Curr Pharm Biotechnol. 2009;10(8):717-742.",
+    "anno": "2009",
+    "doi": "10.2174/138920109789978757",
+    "pmid": "19939212",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "xu2011",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Xu Z, Chen X, Zhong Z, Chen L, Wang Y. Ganoderma lucidum polysaccharides: immunomodulation and potential anti-tumor activities. Am J Chin Med. 2011;39(1):15-27.",
+    "anno": "2011",
+    "doi": "10.1142/S0192415X11008610",
+    "pmid": "21213395",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wachtel2004",
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Wachtel-Galor S, Tomlinson B, Benzie IFF. Ganoderma lucidum ('Lingzhi'), a Chinese medicinal mushroom: biomarker responses in a controlled human supplementation study. Br J Nutr. 2004;91(2):263-269.",
+    "anno": "2004",
+    "doi": "10.1079/BJN20041039",
+    "pmid": "14756912",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yuen2004",
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Yuen MF, Ip P, Ng WK, Lai CL. Hepatotoxicity due to a formulation of Ganoderma lucidum (lingzhi). J Hepatol. 2004;41(4):686-687.",
+    "anno": "2004",
+    "doi": "10.1016/j.jhep.2004.06.016",
+    "pmid": "15464254",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wanmuang2007",
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Wanmuang H, Leopairut J, Kositchaiwat C, Wananukul W, Bunyaratvej S. Fatal fulminant hepatitis associated with Ganoderma lucidum (Lingzhi) mushroom powder. J Med Assoc Thai. 2007;90(1):179-181.",
+    "anno": "2007",
+    "pmid": "17621752",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "guedikian2023",
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Guedikian R, Kim B, Singh G, Alexander R. Ganoderma lingzhi (Reishi Mushroom)-Induced Acute Liver Injury in the Setting of Alcohol Use: A Case Report and Review of the Literature. Cureus. 2023;15(9):e45953.",
+    "anno": "2023",
+    "doi": "10.7759/cureus.45953",
+    "pmid": "37885515",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "cao2012",
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Cao Y, Wu SH, Dai YC. Species clarification of the prize medicinal Ganoderma mushroom 'Lingzhi'. Fungal Diversity. 2012;56:49-62.",
+    "anno": "2012",
+    "doi": "10.1007/s13225-012-0178-5",
+    "verifica": "da-verificare",
+    "nota": "Rivista non indicizzata in PubMed: verificare DOI e dati bibliografici all'origine."
+  },
+  {
+    "id": "mori2009",
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Mori K, Inatomi S, Ouchi K, Azumi Y, Tuchida T. Improving effects of the mushroom Yamabushitake (Hericium erinaceus) on mild cognitive impairment: a double-blind placebo-controlled clinical trial. Phytother Res. 2009;23(3):367-372.",
+    "anno": "2009",
+    "doi": "10.1002/ptr.2634",
+    "pmid": "18844328",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "mori2008",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mori K, Obara Y, Hirota M, Azumi Y, Kinugasa S, Inatomi S, Nakahata N. Nerve growth factor-inducing activity of Hericium erinaceus in 1321N1 human astrocytoma cells. Biol Pharm Bull. 2008;31(9):1727-1732.",
+    "anno": "2008",
+    "doi": "10.1248/bpb.31.1727",
+    "pmid": "18758067",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2020",
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Li IC, Chang HH, Lin CH, Chen WP, Lu TH, Lee LY, Chen YW, Chen YP, Chen CC, Lin DP. Prevention of Early Alzheimer's Disease by Erinacine A-Enriched Hericium erinaceus Mycelia Pilot Double-Blind Placebo-Controlled Study. Front Aging Neurosci. 2020;12:155.",
+    "anno": "2020",
+    "doi": "10.3389/fnagi.2020.00155",
+    "pmid": "32581767",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "docherty2023",
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Docherty S, Doughty FL, Smith EF. The Acute and Chronic Effects of Lion's Mane Mushroom Supplementation on Cognitive Function, Stress and Mood in Young Adults: A Double-Blind, Parallel Groups, Pilot Study. Nutrients. 2023;15(22):4842.",
+    "anno": "2023",
+    "doi": "10.3390/nu15224842",
+    "pmid": "38004235",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "friedman2015",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Friedman M. Chemistry, Nutrition, and Health-Promoting Properties of Hericium erinaceus (Lion's Mane) Mushroom Fruiting Bodies and Mycelia and Their Bioactive Compounds. J Agric Food Chem. 2015;63(32):7108-7123.",
+    "anno": "2015",
+    "doi": "10.1021/acs.jafc.5b02914",
+    "pmid": "26244378",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "szucko2023",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Szućko-Kociuba I, Trzeciak-Ryczek A, Kupnicka P, Chlubek D. Neurotrophic and Neuroprotective Effects of Hericium erinaceus. Int J Mol Sci. 2023;24(21):15960.",
+    "anno": "2023",
+    "doi": "10.3390/ijms242115960",
+    "pmid": "37958943",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kawagishi1991",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kawagishi H, Ando M, Sakamoto H, Yoshida S, Ojima F, Ishiguro Y, Ukai N, Furukawa S. Hericenones C, D and E, stimulators of nerve growth factor (NGF)-synthesis, from the mushroom Hericium erinaceum. Tetrahedron Lett. 1991;32(35):4561-4564.",
+    "anno": "1991",
+    "verifica": "da-verificare",
+    "nota": "Rivista di chimica non indicizzata in PubMed: verificare i dati bibliografici all'origine."
+  },
+  {
+    "id": "kawagishi1994",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kawagishi H, Shimada A, Shirai R, Okamoto K, Ojima F, Sakamoto H, Ishiguro Y, Furukawa S. Erinacines A, B and C, strong stimulators of nerve growth factor (NGF)-synthesis, from the mycelia of Hericium erinaceum. Tetrahedron Lett. 1994;35(10):1569-1572.",
+    "anno": "1994",
+    "verifica": "da-verificare",
+    "nota": "Rivista di chimica non indicizzata in PubMed: verificare i dati bibliografici all'origine."
+  }
+]

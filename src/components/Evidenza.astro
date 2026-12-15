@@ -1,0 +1,7 @@
+---
+import { vocab } from '../lib/dati';
+interface Props { livello: string }
+const { livello } = Astro.props;
+const e = (vocab.evidenza as Record<string, { nome: string; rango: number; descrizione: string }>)[livello];
+---
+<span class={`pillola ev ev-${e.rango}`} title={e.descrizione}>{e.nome}</span>

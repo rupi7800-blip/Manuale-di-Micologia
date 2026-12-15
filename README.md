@@ -1,0 +1,59 @@
+# Manuale di Micologia
+### Funghi Medicinali, Tradizioni Orientali e Ricerca Moderna
+
+Sito statico di consultazione sui funghi medicinali. Ogni scheda separa la **tradizione** (MTC, Kampo, ecc.) dalla **ricerca moderna** e rimanda a fonti tracciabili: testi classici da una parte, letteratura scientifica con DOI e PMID dall'altra.
+
+> Uso informativo. Il manuale non sostituisce il parere del medico.
+
+Stack: [Astro](https://astro.build) + TypeScript, CSS semplice (chiaro/scuro), ricerca locale con MiniSearch. Nessun backend.
+
+## Avvio in locale
+
+```bash
+npm install
+npm run dev          # http://localhost:4321
+npm run verifica     # controlla i dati (fonti, glossario, vocabolari)
+npm run typecheck    # astro check
+npm run build        # verifica dati + build statica in dist/
+npm run preview
+```
+
+Richiede Node 22 o superiore.
+
+## Struttura
+
+| Percorso | Contenuto |
+|---|---|
+| `src/data/species/*.json` | Una scheda per specie (il nome file è lo `slug`) |
+| `src/data/fonti.json` | Bibliografia: fonti antiche e moderne, con stato di verifica |
+| `src/data/glossario.json` | Termini MTC, composti, concetti |
+| `src/data/vocabolari.json` | Tradizioni, aree d'applicazione, forme, livelli di evidenza |
+| `src/lib/` | Tipi TypeScript e funzioni di accesso ai dati |
+| `src/components/` | Citazioni numerate, etichetta di evidenza |
+| `src/pages/` | Elenco con ricerca e filtri, scheda specie (a tab), glossario, fonti, metodo |
+| `scripts/verifica-dati.mjs` | Validazione dei dati a build-time |
+| `.github/workflows/deploy.yml` | Deploy su GitHub Pages |
+
+## Aggiungere una specie
+
+1. **Prima le fonti.** Aggiungi in `src/data/fonti.json` ogni riferimento che userai.
+   - Fonte moderna: cerca l'articolo su PubMed, copia autori, titolo, rivista, DOI e PMID e metti `"verifica": "pubmed"`.
+   - Fonte non indicizzata o antica: usa `"verifica": "da-verificare"` e una `nota` su cosa controllare. **Non inventare mai citazioni, capitoli o DOI.**
+2. Crea `src/data/species/<slug>.json` copiando una scheda esistente (vedi il tipo `Specie` in `src/lib/tipi.ts`).
+3. Ogni uso tradizionale, meccanismo, studio e livello di evidenza deve avere almeno una fonte (`fonti: [...]`). Solo in *Sicurezza* si può omettere, e la scheda mostra «principio di precauzione».
+4. Se la fonte non c'è, scrivilo in `lacune` (appare come «Da completare»).
+5. Aggiungi i termini nuovi in `glossario.json`: la scheda e l'indice incrociato si aggiornano da soli.
+6. Esegui `npm run build`: se un dato è incoerente la build si ferma e indica dove.
+
+### Livelli di evidenza
+`tradizionale` · `preclinica` · `clinica-preliminare` · `clinica-moderata` · `clinica-solida` (definizioni in `vocabolari.json` e nella pagina *Metodo*).
+
+## Deploy su GitHub Pages
+
+1. Su GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+2. Fai push sul branch `main`: il workflow esegue verifica dati, typecheck e build, poi pubblica.
+3. L'indirizzo sarà `https://<utente>.github.io/<repository>/`. `SITE_URL` e `BASE_PATH` sono impostati dal workflow, quindi non serve configurare nulla.
+
+## Stato dei contenuti
+
+Catalogo iniziale: *Ganoderma lucidum* e *Hericium erinaceus*. Le citazioni moderne con PMID sono state controllate su PubMed; i testi classici e i compendi sono marcati «da verificare» finché non si confrontano con un'edizione di riferimento. Le lacune note sono elencate in ciascuna scheda.

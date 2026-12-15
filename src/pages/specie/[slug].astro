@@ -1,0 +1,202 @@
+---
+import Base from '../../layouts/Base.astro';
+import Citazioni from '../../components/Citazioni.astro';
+import Evidenza from '../../components/Evidenza.astro';
+import { tutteLeSpecie, fontePerId, fontiCitate, terminiDi, terminePerSlug, vocab, base } from '../../lib/dati';
+import type { Specie } from '../../lib/tipi';
+
+export function getStaticPaths() {
+  return tutteLeSpecie.map((s) => ({ params: { slug: s.slug }, props: { s } }));
+}
+const { s } = Astro.props as { s: Specie };
+
+const ids = fontiCitate(s);
+const numeri = new Map(ids.map((id, i) => [id, i + 1]));
+const fonti = ids.map((id) => fontePerId.get(id)!);
+const antiche = fonti.filter((f) => f.tipo === 'antica');
+const moderne = fonti.filter((f) => f.tipo === 'moderna');
+const trad = vocab.tradizioni as Record<string, string>;
+const aree = vocab.aree as Record<string, { nome: string }>;
+const forme = vocab.forme as Record<string, string>;
+const etichetteStudio = { 'in-vitro': 'In vitro', animale: 'Modello animale', umano: 'Studio sull’uomo', revisione: 'Revisione' } as const;
+
+const tab = [
+  ['panoramica', 'Panoramica'],
+  ['tradizione', 'Tradizione cinese e orientale'],
+  ['ricerca', 'Ricerca moderna'],
+  ['fonti', 'Fonti antiche e studi'],
+  ['sicurezza', 'Sicurezza'],
+];
+const biblio = (f: (typeof fonti)[number]) => f;
+---
+<Base titolo={s.nomeScientifico} descrizione={s.sintesi.split('. ')[0] + '.'} sezione="specie">
+  <nav aria-label="Percorso"><a href={base()}>← Tutte le specie</a></nav>
+  <div class="testa-specie">
+    <h1><i class="nome-sci">{s.nomeScientifico}</i> <span class="autore">{s.autoreTassonomico}</span></h1>
+    <p class="sottotitolo">{s.nomiComuni.it.join(' · ')} — {s.nomiComuni.zh.map((z) => `${z.hanzi} (${z.pinyin})`).join(', ')} — {s.nomiComuni.ja.map((j) => `${j.scrittura}`).join(', ')}</p>
+    <div class="avviso" role="note"><strong>Uso informativo.</strong> Le informazioni non sostituiscono il parere medico. Consulta la sezione <a href="#sicurezza">Sicurezza</a> prima di qualsiasi uso.</div>
+  </div>
+
+  <div class="tab-lista" role="tablist" aria-label="Sezioni della scheda">
+    {tab.map(([id, nome], i) => <button role="tab" id={`tab-${id}`} aria-controls={id} aria-selected={i === 0 ? 'true' : 'false'} data-tab={id}>{nome}</button>)}
+  </div>
+
+  <section id="panoramica" class="pannello" role="tabpanel" aria-labelledby="tab-panoramica">
+    <h2>Panoramica</h2>
+    <p>{s.sintesi}</p>
+    <dl class="dati">
+      <dt>Famiglia</dt><dd>{s.famiglia}</dd>
+      <dt>Nomi in italiano</dt><dd>{s.nomiComuni.it.join(', ')}</dd>
+      <dt>Nomi in inglese</dt><dd>{s.nomiComuni.en.join(', ')}</dd>
+      <dt>Cinese</dt><dd>{s.nomiComuni.zh.map((z) => `${z.hanzi} — ${z.pinyin}`).join('; ')}</dd>
+      <dt>Giapponese</dt><dd>{s.nomiComuni.ja.map((j) => `${j.scrittura} — ${j.romaji}`).join('; ')}</dd>
+      <dt>Habitat</dt><dd>{s.ecologia.habitat}</dd>
+      <dt>Substrato</dt><dd>{s.ecologia.substrato}</dd>
+      <dt>Distribuzione</dt><dd>{s.ecologia.distribuzione}</dd>
+      {s.ecologia.coltivazione && <><dt>Coltivazione</dt><dd>{s.ecologia.coltivazione}</dd></>}
+    </dl>
+    <h3>Sinonimi tassonomici</h3>
+    <ul class="voci">
+      {s.sinonimi.map((x) => <li><i>{x.nome}</i>{x.nota && <> — {x.nota}</>}</li>)}
+    </ul>
+    {s.notaTassonomica && <div class="riquadro"><strong>Nota tassonomica.</strong> {s.notaTassonomica} <Citazioni ids={s.fontiNota ?? []} numeri={numeri} /></div>}
+    <h3>Parti usate e preparazioni</h3>
+    <ul class="voci">
+      {s.partiUsate.map((p) => <li><strong>{p.parte}.</strong> {p.nota}</li>)}
+    </ul>
+    <p>Forme in commercio e in uso: {s.forme.map((f) => forme[f]).join(', ')}.</p>
+    <h3>Concetti e composti chiave</h3>
+    <ul class="pillole">
+      {terminiDi(s).map((t) => <li><a class="pillola" href={base(`glossario/${t}/`)}>{terminePerSlug.get(t)?.termine}</a></li>)}
+    </ul>
+    {s.lacune?.length ? (
+      <div class="riquadro"><strong>Da completare.</strong>
+        <ul class="voci">{s.lacune.map((l) => <li>{l}</li>)}</ul>
+      </div>
+    ) : null}
+  </section>
+
+  <section id="tradizione" class="pannello" role="tabpanel" aria-labelledby="tab-tradizione">
+    <h2>Tradizione cinese e orientale</h2>
+    {s.tradizioni.map((t) => (
+      <>
+        <h3>{trad[t.tradizione]}</h3>
+        <p>{t.sintesi}</p>
+        {t.concettiMtc && (
+          <dl class="dati riquadro">
+            <dt>Natura</dt><dd>{t.concettiMtc.natura}</dd>
+            <dt>Sapore</dt><dd>{t.concettiMtc.sapore}</dd>
+            <dt>Meridiani / organi</dt><dd>{t.concettiMtc.meridiani.length ? t.concettiMtc.meridiani.join(', ') : 'non indicati in modo univoco nelle fonti consultate'}</dd>
+            <dt>Azioni</dt><dd>{t.concettiMtc.azioni.join('; ')}</dd>
+            {t.concettiMtc.note && <><dt>Nota</dt><dd>{t.concettiMtc.note}</dd></>}
+          </dl>
+        )}
+        <h3>Usi tradizionali</h3>
+        <ul class="voci">
+          {t.usi.map((u) => (
+            <li>{u.uso} <Citazioni ids={u.fonti} numeri={numeri} />
+              <ul class="pillole">{u.aree.map((a) => <li><a class="pillola" href={base(`glossario/${a}/`)}>{aree[a].nome}</a></li>)}</ul>
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
+    <div class="avviso">I testi tradizionali descrivono concetti (Qi, Shen, organi-funzione) diversi dalla biomedicina: non vanno letti come diagnosi o indicazioni terapeutiche moderne.</div>
+  </section>
+
+  <section id="ricerca" class="pannello" role="tabpanel" aria-labelledby="tab-ricerca">
+    <h2>Ricerca moderna</h2>
+    <h3>Composti bioattivi</h3>
+    <ul class="voci">
+      {s.ricerca.composti.map((c) => <li><a href={base(`glossario/${c.slug}/`)}><strong>{c.nome}</strong></a> ({c.classe}). {c.note}</li>)}
+    </ul>
+    <h3>Meccanismi d'azione proposti</h3>
+    <ul class="voci">
+      {s.ricerca.meccanismi.map((m) => <li>{m.testo} <Citazioni ids={m.fonti} numeri={numeri} /></li>)}
+    </ul>
+    <h3>Studi</h3>
+    <ul class="voci">
+      {s.ricerca.studi.map((m) => <li><strong>{etichetteStudio[m.tipo]}.</strong> {m.sintesi} <Citazioni ids={m.fonti} numeri={numeri} /></li>)}
+    </ul>
+    <h3>Livello di evidenza per area</h3>
+    <table class="tab">
+      <thead><tr><th scope="col">Area</th><th scope="col">Evidenza</th><th scope="col">Sintesi</th></tr></thead>
+      <tbody>
+        {s.ricerca.evidenzePerArea.map((e) => (
+          <tr><th scope="row"><a href={base(`glossario/${e.area}/`)}>{aree[e.area].nome}</a></th><td><Evidenza livello={e.livello} /></td><td>{e.sintesi} <Citazioni ids={e.fonti} numeri={numeri} /></td></tr>
+        ))}
+      </tbody>
+    </table>
+    <h3>Limiti delle evidenze</h3>
+    <ul class="voci">{s.ricerca.limiti.map((l) => <li>{l}</li>)}</ul>
+  </section>
+
+  <section id="fonti" class="pannello" role="tabpanel" aria-labelledby="tab-fonti">
+    <h2>Fonti antiche e studi</h2>
+    <p>Le sigle «da verificare» indicano riferimenti non controllati su PubMed o sull'originale. Non vanno citati senza un controllo.</p>
+    {[['Fonti antiche e testi della tradizione', antiche], ['Letteratura scientifica moderna', moderne]].map(([titolo, elenco]) => (
+      (elenco as typeof fonti).length > 0 && (
+        <>
+          <h3>{titolo}</h3>
+          <ol class="bibliografia" style="list-style:none;padding-left:0">
+            {(elenco as typeof fonti).map((f) => (
+              <li id={`fonte-${f.id}`}>
+                <strong>[{numeri.get(f.id)}]</strong> {biblio(f).citazione}
+                {f.doi && <> <a href={`https://doi.org/${f.doi}`} rel="noopener">DOI</a></>}
+                {f.pmid && <> <a href={`https://pubmed.ncbi.nlm.nih.gov/${f.pmid}/`} rel="noopener">PMID {f.pmid}</a></>}
+                {' '}<span class={`badge-verifica ${f.verifica === 'pubmed' ? '' : 'dv'}`}>{f.verifica === 'pubmed' ? 'verificata su PubMed' : 'da verificare'}</span>
+                {f.nota && <div class="sottotitolo" style="font-size:.88rem">{f.nota}</div>}
+              </li>
+            ))}
+          </ol>
+        </>
+      )
+    ))}
+  </section>
+
+  <section id="sicurezza" class="pannello" role="tabpanel" aria-labelledby="tab-sicurezza">
+    <h2>Sicurezza</h2>
+    <div class="riquadro attenzione"><strong>In sintesi.</strong> {s.sicurezza.sintesi}</div>
+    <h3>Effetti avversi</h3>
+    <ul class="voci">{s.sicurezza.effettiAvversi.map((v) => <li>{v.testo} <Citazioni ids={v.fonti} numeri={numeri} /></li>)}</ul>
+    <h3>Controindicazioni e cautele</h3>
+    <ul class="voci">{s.sicurezza.controindicazioni.map((v) => <li>{v.testo} {v.fonti.length ? <Citazioni ids={v.fonti} numeri={numeri} /> : <em>(principio di precauzione: nessuna fonte specifica)</em>}</li>)}</ul>
+    <h3>Interazioni farmacologiche</h3>
+    <ul class="voci">{s.sicurezza.interazioni.map((v) => <li><strong>{v.tipo === 'documentata' ? 'Documentata' : 'Ipotesi'}:</strong> {v.testo} {v.fonti.length > 0 && <Citazioni ids={v.fonti} numeri={numeri} />}</li>)}</ul>
+    {s.sicurezza.note && <p>{s.sicurezza.note}</p>}
+  </section>
+
+  <script>
+    // Schede a tab: senza JavaScript tutte le sezioni restano visibili in sequenza.
+    const radice = document.documentElement;
+    const bottoni = [...document.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+    const pannelli = [...document.querySelectorAll<HTMLElement>('[role=tabpanel]')];
+    function mostra(id: string, aggiornaHash = true) {
+      if (!pannelli.some((p) => p.id === id)) id = 'panoramica';
+      bottoni.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
+      pannelli.forEach((p) => (p.hidden = p.id !== id));
+      if (aggiornaHash) history.replaceState(null, '', `#${id}`);
+    }
+    radice.classList.add('js-tabs');
+    bottoni.forEach((b, i) => {
+      b.addEventListener('click', () => mostra(b.dataset.tab!));
+      b.addEventListener('keydown', (e) => {
+        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!d) return;
+        const n = bottoni[(i + d + bottoni.length) % bottoni.length];
+        n.focus(); mostra(n.dataset.tab!);
+      });
+    });
+    // Un link a #fonte-xxx o #sicurezza deve aprire il pannello giusto.
+    function daHash() {
+      const h = location.hash.slice(1);
+      if (!h) return mostra('panoramica', false);
+      const el = document.getElementById(h);
+      const pannello = el?.closest('[role=tabpanel]') as HTMLElement | null;
+      mostra(pannello?.id ?? h, false);
+      el?.scrollIntoView();
+    }
+    window.addEventListener('hashchange', daHash);
+    daHash();
+  </script>
+</Base>

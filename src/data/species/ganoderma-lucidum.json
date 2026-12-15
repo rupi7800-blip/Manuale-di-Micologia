@@ -1,0 +1,129 @@
+{
+  "slug": "ganoderma-lucidum",
+  "nomeScientifico": "Ganoderma lucidum",
+  "autoreTassonomico": "(Curtis) P. Karst.",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [
+    { "nome": "Ganoderma lingzhi", "nota": "Specie proposta nel 2012 per il 'Lingzhi' asiatico, distinta dal G. lucidum europeo in senso stretto. Nella letteratura e nel commercio i due nomi sono spesso usati come equivalenti." },
+    { "nome": "Boletus lucidus Curtis", "nota": "Basionimo." }
+  ],
+  "nomiComuni": {
+    "it": ["Reishi", "Lingzhi", "Ganoderma lucido", "Fungo dell'immortalità"],
+    "en": ["Reishi", "Lingzhi", "Varnished conk"],
+    "zh": [
+      { "hanzi": "灵芝 / 靈芝", "pinyin": "língzhī" },
+      { "hanzi": "赤芝", "pinyin": "chìzhī (zhi rosso)" }
+    ],
+    "ja": [
+      { "scrittura": "霊芝 (レイシ)", "romaji": "reishi" },
+      { "scrittura": "万年茸 (マンネンタケ)", "romaji": "mannentake" }
+    ]
+  },
+  "notaTassonomica": "Studi di filogenesi molecolare hanno mostrato che il 'Lingzhi' coltivato e commercializzato in Asia appartiene probabilmente a una specie diversa dal Ganoderma lucidum europeo, proposta come G. lingzhi. Gran parte della letteratura clinica e farmacologica usa però il nome G. lucidum: in questo manuale si segue tale uso, avvertendo che l'identità esatta del materiale studiato va controllata nei singoli lavori.",
+  "fontiNota": ["cao2012"],
+  "sintesi": "Fungo lignicolo dalla superficie laccata, rossastra e lucida, è il simbolo della longevità nella cultura cinese e giapponese. Per la MTC è un tonico di 'grado superiore'. La ricerca moderna ne ha studiato soprattutto polisaccaridi e triterpenoidi, con effetti immunomodulanti dimostrati in vitro e nell'animale; sull'uomo le prove sono ancora limitate e di qualità modesta.",
+  "ecologia": {
+    "habitat": "Boschi di latifoglie; ceppaie, base di tronchi vivi indeboliti o legno morto.",
+    "substrato": "Legno di latifoglie (in Europa soprattutto querce e castagno); in coltivazione, segatura arricchita o tronchetti.",
+    "distribuzione": "Zone temperate e subtropicali dell'emisfero nord. In Europa il G. lucidum è raro; il Lingzhi usato come rimedio è quasi sempre di coltivazione asiatica.",
+    "coltivazione": "Coltivato industrialmente in Cina, Giappone e Corea su tronchetti o substrati di segatura."
+  },
+  "partiUsate": [
+    { "parte": "Corpo fruttifero", "nota": "Parte usata nella tradizione, in fette secche per decotto." },
+    { "parte": "Micelio", "nota": "Usato in molti integratori moderni; composizione diversa dal corpo fruttifero." },
+    { "parte": "Spore", "nota": "Spore spesso con parete frantumata; le evidenze sono ancora più scarse." }
+  ],
+  "forme": ["corpo-fruttifero", "estratto-acquoso", "estratto-duale", "polvere", "micelio", "spore"],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Il Lingzhi appartiene ai zhi (芝), i funghi di lunga vita. Nei classici è un tonico che si assume a lungo, non un rimedio sintomatico. La farmacopea cinese moderna ne ha fissato le indicazioni in senso clinico.",
+      "usi": [
+        {
+          "uso": "Giovare al Qi del Cuore, rinforzare il Centro e accrescere saggezza e memoria. Questo è il contenuto della voce sul zhi rosso (chizhi), che la tradizione successiva identifica con il Lingzhi.",
+          "aree": ["neurocognitivo", "vitalita"],
+          "fonti": ["shennong-bencao-jing"]
+        },
+        {
+          "uso": "L'assunzione prolungata alleggerisce il corpo e ritarda l'invecchiamento (funzione di tonico di longevità).",
+          "aree": ["vitalita"],
+          "fonti": ["shennong-bencao-jing", "bencao-gangmu"]
+        },
+        {
+          "uso": "Calmare lo Shen: agitazione, insonnia, palpitazioni e irrequietezza.",
+          "aree": ["sonno-stress"],
+          "fonti": ["farmacopea-rpc-lingzhi"]
+        },
+        {
+          "uso": "Tosse e affanno cronici da debolezza del Polmone.",
+          "aree": ["respiratorio"],
+          "fonti": ["farmacopea-rpc-lingzhi"]
+        },
+        {
+          "uso": "Stanchezza da logoramento, respiro corto e scarso appetito.",
+          "aree": ["vitalita", "digestivo"],
+          "fonti": ["farmacopea-rpc-lingzhi"]
+        }
+      ],
+      "concettiMtc": {
+        "natura": "Neutra (平)",
+        "sapore": "Dolce (甘)",
+        "meridiani": ["Cuore", "Polmone", "Fegato", "Rene"],
+        "azioni": ["Tonificare il Qi", "Calmare lo Shen", "Fermare la tosse", "Alleviare l'affanno"],
+        "note": "Sapore, natura e meridiani sono quelli della farmacopea cinese moderna; i classici descrivono invece ogni colore di zhi con sapori e usi propri."
+      }
+    }
+  ],
+  "lacune": [
+    "Usi nella tradizione giapponese (reishi) e coreana (yeongji): attestazioni testuali primarie da raccogliere e verificare.",
+    "Passi puntuali del Shennong Bencao Jing e del Bencao Gangmu: da controllare su edizioni critiche con numero di capitolo.",
+    "Altre specie di Ganoderma storicamente impiegate (per esempio il zhi viola, G. sinense) non sono ancora schedate."
+  ],
+  "ricerca": {
+    "composti": [
+      { "slug": "polisaccaridi", "nome": "Polisaccaridi (inclusi beta-glucani)", "classe": "Polisaccaridi", "note": "Estratti in acqua calda. Sono i principali candidati dell'effetto immunomodulante osservato in vitro e nell'animale." },
+      { "slug": "triterpenoidi", "nome": "Triterpenoidi (acidi ganoderici)", "classe": "Triterpenoidi", "note": "Frazione lipofila e amara, da estratti alcolici. Le attività descritte (antinfiammatoria, citotossica, epatoprotettiva) vengono soprattutto da saggi in vitro." }
+    ],
+    "meccanismi": [
+      { "testo": "I polisaccaridi agiscono su linfociti B e T, cellule dendritiche, macrofagi e cellule NK; a questi effetti immunitari si aggiungono, nei modelli, azioni antiangiogeniche e citotossiche dirette.", "fonti": ["xu2011"] },
+      { "testo": "Il fungo contiene circa 400 composti bioattivi, tra cui triterpenoidi, polisaccaridi, nucleotidi e steroli. Le prove più convincenti si riferiscono a saggi con composti puri, non agli estratti grezzi.", "fonti": ["sanodiya2009", "paterson2006"] }
+    ],
+    "studi": [
+      { "tipo": "revisione", "sintesi": "Revisione Cochrane in pazienti oncologici: 5 studi randomizzati, di qualità metodologica scadente. Rispetto alla sola chemio-radioterapia, l'aggiunta di G. lucidum si associa a una percentuale lievemente maggiore di CD3, CD4 e CD8 e, in 4 studi, a una migliore qualità di vita. Non è dimostrato alcun effetto sulla sopravvivenza.", "fonti": ["jin2016"] },
+      { "tipo": "umano", "sintesi": "Studio crossover in doppio cieco su 18 adulti sani (4 settimane, 1,44 g/die di Lingzhi): nessuna variazione significativa dei biomarcatori antiossidanti, lipidici, immunitari e infiammatori. Nessun segno di tossicità epatica, renale o sul DNA.", "fonti": ["wachtel2004"] },
+      { "tipo": "animale", "sintesi": "Studi in vitro e in vivo sui polisaccaridi indicano effetti antitumorali mediati da immunomodulazione, azione antiangiogenica e citotossicità diretta; molte domande restano aperte.", "fonti": ["xu2011"] }
+    ],
+    "evidenzePerArea": [
+      { "area": "immunita", "livello": "clinica-preliminare", "sintesi": "Modesto aumento dei linfociti T in pazienti oncologici in studi di qualità scarsa; nessun effetto significativo in volontari sani sull'insieme dei marcatori misurati.", "fonti": ["jin2016", "wachtel2004"] },
+      { "area": "oncologico", "livello": "clinica-preliminare", "sintesi": "Gli autori della revisione Cochrane non ravvisano prove sufficienti per un uso come trattamento di prima linea. Come adiuvante resta un'ipotesi incerta, da valutare con l'oncologo.", "fonti": ["jin2016"] },
+      { "area": "metabolico", "livello": "preclinica", "sintesi": "Effetti ipoglicemizzanti e ipolipemizzanti descritti nelle rassegne di dati sperimentali, non confermati da studi clinici adeguati.", "fonti": ["sanodiya2009", "paterson2006"] },
+      { "area": "cardiovascolare", "livello": "preclinica", "sintesi": "Attività antiaterosclerotica e ipolipemizzante descritte in modelli sperimentali. Nel piccolo studio sull'uomo la tendenza a ridurre i lipidi non è risultata significativa.", "fonti": ["sanodiya2009", "wachtel2004"] },
+      { "area": "epatico", "livello": "preclinica", "sintesi": "Azione epatoprotettiva descritta in modelli sperimentali, in contrasto con i casi clinici di danno epatico associati ad alcune preparazioni (vedi Sicurezza).", "fonti": ["sanodiya2009"] },
+      { "area": "sonno-stress", "livello": "tradizionale", "sintesi": "Effetto sedativo e 'calmante dello Shen' sostenuto dalla tradizione; il manuale non riporta ancora studi clinici verificati su questo punto.", "fonti": ["farmacopea-rpc-lingzhi"] },
+      { "area": "respiratorio", "livello": "tradizionale", "sintesi": "Indicazione per tosse e affanno cronici documentata dalla farmacopea cinese; non si riportano qui studi clinici verificati.", "fonti": ["farmacopea-rpc-lingzhi"] }
+    ],
+    "limiti": [
+      "Prodotti molto eterogenei (corpo fruttifero, micelio, spore, estratti): i risultati non sono intercambiabili.",
+      "Incertezza tassonomica tra G. lucidum e G. lingzhi: il materiale studiato non è sempre identificato in modo univoco.",
+      "Gli studi clinici disponibili sono pochi, piccoli e di qualità metodologica limitata.",
+      "Una parte rilevante dei dati sui composti proviene da saggi in vitro, la cui trasferibilità all'uomo non è dimostrata."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei brevi studi controllati è risultato in genere ben tollerato, con eventi avversi lievi. Esistono però casi clinici di danno epatico, anche grave, associati a preparazioni in polvere. Il consumo prolungato richiede cautela e il parere del medico.",
+    "controindicazioni": [
+      { "testo": "Epatopatie preesistenti e consumo di alcol: cautela, per i casi di epatite tossica descritti dopo l'assunzione di polvere di Lingzhi.", "fonti": ["yuen2004", "wanmuang2007", "guedikian2023"] },
+      { "testo": "Gravidanza e allattamento: non esistono dati sufficienti; per precauzione se ne sconsiglia l'uso.", "fonti": [] }
+    ],
+    "interazioni": [
+      { "tipo": "teorica", "testo": "Farmaci anticoagulanti e antiaggreganti: possibile effetto additivo, un'ipotesi che non è stata verificata su fonti incluse in questo manuale. Chiedere al medico.", "fonti": [] },
+      { "tipo": "teorica", "testo": "Immunosoppressori (per esempio dopo trapianto): possibile antagonismo teorico con l'effetto immunostimolante; ipotesi non verificata su fonti incluse in questo manuale.", "fonti": [] }
+    ],
+    "effettiAvversi": [
+      { "testo": "Lievi: nausea e insonnia, riportate in uno degli studi inclusi nella revisione Cochrane; nessuna tossicità ematologica o epatica significativa negli studi analizzati.", "fonti": ["jin2016"] },
+      { "testo": "Epatite acuta dopo assunzione di preparazioni in polvere: caso a Hong Kong (2004), caso fatale in Thailandia (2007, con altri farmaci e dopo passaggio dal decotto alla polvere) e caso in un uomo che consumava anche alcol (2023, risolto con terapia di supporto).", "fonti": ["yuen2004", "wanmuang2007", "guedikian2023"] }
+    ],
+    "note": "La sicurezza a lungo termine e la qualità dei prodotti commerciali (identità della specie, contaminanti, standardizzazione) non sono garantite."
+  },
+  "termini": ["qi", "shen", "meridiano-cuore", "meridiano-polmone", "meridiano-fegato", "meridiano-rene", "natura-neutra", "sapore-dolce", "zhi", "beta-glucani"]
+}

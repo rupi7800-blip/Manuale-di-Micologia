@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { tuttiITermini, specieDelTermine, etichettaCategoria, base } from '../../lib/dati';
+const ordine = ['mtc', 'composto', 'concetto', 'area'];
+const gruppi = ordine.map((c) => ({ chiave: c, nome: etichettaCategoria[c], termini: tuttiITermini.filter((t) => t.categoria === c) })).filter((g) => g.termini.length);
+---
+<Base titolo="Glossario e indice incrociato" sezione="glossario" descrizione="Termini di Medicina Tradizionale Cinese, composti bioattivi e aree d'applicazione, con le specie correlate.">
+  <h1>Glossario e indice incrociato</h1>
+  <p class="sottotitolo">Seleziona un termine per leggerne la definizione e vedere tutte le specie in cui compare.</p>
+  {gruppi.map((g) => (
+    <section class="glossario-gruppo" aria-labelledby={`g-${g.chiave}`}>
+      <h2 id={`g-${g.chiave}`}>{g.nome}</h2>
+      {g.termini.map((t) => (
+        <div class="voce-glossario">
+          <h3><a href={base(`glossario/${t.slug}/`)}>{t.termine}</a> {t.scritto && <small>{t.scritto}</small>}</h3>
+          <p>{t.definizione}</p>
+          <p class="sottotitolo" style="font-size:.88rem">{specieDelTermine(t.slug).length} {specieDelTermine(t.slug).length === 1 ? 'specie' : 'specie'}</p>
+        </div>
+      ))}
+    </section>
+  ))}
+</Base>

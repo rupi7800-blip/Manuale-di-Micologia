@@ -1,0 +1,7 @@
+---
+interface Props { ids: string[]; numeri: Map<string, number> }
+const { ids, numeri } = Astro.props;
+---
+{ids.length > 0 && (
+  <span class="cit"><sup>[{ids.map((id, i) => <>{i > 0 && ', '}<a href={`#fonte-${id}`} aria-label={`Fonte ${numeri.get(id)}`}>{numeri.get(id)}</a></>)}]</sup></span>
+)}

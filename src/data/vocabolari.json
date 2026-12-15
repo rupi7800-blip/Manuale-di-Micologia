@@ -1,0 +1,43 @@
+{
+  "tradizioni": {
+    "mtc": "Medicina Tradizionale Cinese",
+    "kampo": "Kampo (Giappone)",
+    "coreana": "Medicina tradizionale coreana",
+    "ayurveda": "Ayurveda",
+    "europea": "Tradizione popolare europea",
+    "sciamanica": "Sciamanica / etnomicologica"
+  },
+  "aree": {
+    "immunita": { "nome": "Immunità", "definizione": "Modulazione della risposta immunitaria (cellule NK, linfociti T, macrofagi). Nella ricerca moderna è l'area più studiata per i beta-glucani fungini." },
+    "neurocognitivo": { "nome": "Neurocognitivo", "definizione": "Memoria, attenzione, umore e protezione del sistema nervoso. Include gli studi sui fattori neurotrofici come l'NGF." },
+    "metabolico": { "nome": "Metabolico", "definizione": "Glicemia, profilo lipidico e peso corporeo." },
+    "respiratorio": { "nome": "Respiratorio", "definizione": "Tosse cronica, dispnea e affezioni dell'apparato respiratorio, ambito classico della tradizione cinese." },
+    "digestivo": { "nome": "Digestivo", "definizione": "Stomaco, digestione e mucosa gastrointestinale." },
+    "cardiovascolare": { "nome": "Cardiovascolare", "definizione": "Pressione arteriosa, lipidi, aggregazione piastrinica e funzione cardiaca." },
+    "oncologico": { "nome": "Supporto oncologico", "definizione": "Uso come adiuvante, mai sostitutivo, delle terapie oncologiche convenzionali. Le evidenze sono limitate e di qualità bassa." },
+    "sonno-stress": { "nome": "Sonno e stress", "definizione": "Insonnia, ansia, irritabilità e stanchezza mentale; in MTC si parla di 'calmare lo Shen'." },
+    "epatico": { "nome": "Epatico", "definizione": "Funzione e protezione del fegato." },
+    "vitalita": { "nome": "Vitalità generale", "definizione": "Tonico generale, resistenza alla fatica e recupero; categoria tipica dei 'tonici' delle tradizioni orientali." }
+  },
+  "forme": {
+    "corpo-fruttifero": "Corpo fruttifero",
+    "micelio": "Micelio",
+    "estratto-acquoso": "Estratto acquoso (decotto)",
+    "estratto-alcolico": "Estratto alcolico",
+    "estratto-duale": "Estratto duale (acqua + alcol)",
+    "polvere": "Polvere",
+    "spore": "Spore"
+  },
+  "evidenza": {
+    "tradizionale": { "nome": "Solo uso tradizionale", "rango": 0, "descrizione": "Documentato solo da fonti storiche o dalla pratica tradizionale." },
+    "preclinica": { "nome": "Studi preclinici", "rango": 1, "descrizione": "Dati in vitro o su modelli animali; non dimostrano un effetto nell'uomo." },
+    "clinica-preliminare": { "nome": "Evidenza clinica preliminare", "rango": 2, "descrizione": "Studi sull'uomo piccoli, brevi o di qualità limitata; risultati da confermare." },
+    "clinica-moderata": { "nome": "Evidenza clinica moderata", "rango": 3, "descrizione": "Più studi controllati sull'uomo, con limiti noti." },
+    "clinica-solida": { "nome": "Evidenza clinica solida", "rango": 4, "descrizione": "Risultati coerenti in studi controllati ampi e di buona qualità." }
+  },
+  "categorieGlossario": {
+    "mtc": "Termini di Medicina Tradizionale Cinese",
+    "composto": "Composti bioattivi",
+    "concetto": "Concetti scientifici"
+  }
+}

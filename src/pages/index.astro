@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import { tutteLeSpecie, areeDi, evidenzaMassima, vocab, terminiDi, terminePerSlug, base } from '../lib/dati';
+import Evidenza from '../components/Evidenza.astro';
+
+const usati = {
+  tradizioni: new Set(tutteLeSpecie.flatMap((s) => s.tradizioni.map((t) => t.tradizione))),
+  aree: new Set(tutteLeSpecie.flatMap(areeDi)),
+  forme: new Set(tutteLeSpecie.flatMap((s) => s.forme)),
+  evidenze: new Set(tutteLeSpecie.map(evidenzaMassima)),
+};
+const opzioni = <T extends Record<string, unknown>>(oggetto: T, usate: Set<string>, nome: (k: string) => string) =>
+  Object.keys(oggetto).filter((k) => usate.has(k)).map((k) => ({ valore: k, nome: nome(k) }));
+
+const filtri = [
+  { id: 'tradizione', etichetta: 'Tradizione medica', opzioni: opzioni(vocab.tradizioni, usati.tradizioni, (k) => (vocab.tradizioni as Record<string, string>)[k]) },
+  { id: 'area', etichetta: "Area d'applicazione", opzioni: opzioni(vocab.aree, usati.aree, (k) => (vocab.aree as Record<string, { nome: string }>)[k].nome) },
+  { id: 'forma', etichetta: 'Forma / estrazione', opzioni: opzioni(vocab.forme, usati.forme, (k) => (vocab.forme as Record<string, string>)[k]) },
+  { id: 'evidenza', etichetta: 'Livello di evidenza (massimo)', opzioni: opzioni(vocab.evidenza, usati.evidenze, (k) => (vocab.evidenza as Record<string, { nome: string }>)[k].nome) },
+];
+
+// Documenti per la ricerca full-text (solo testo, il rendering resta statico).
+const documenti = tutteLeSpecie.map((s) => ({
+  id: s.slug,
+  nomi: [s.nomeScientifico, ...s.sinonimi.map((x) => x.nome), ...s.nomiComuni.it, ...s.nomiComuni.en,
+    ...s.nomiComuni.zh.flatMap((z) => [z.hanzi, z.pinyin]), ...s.nomiComuni.ja.flatMap((j) => [j.scrittura, j.romaji])].join(' '),
+  composti: s.ricerca.composti.map((c) => `${c.nome} ${c.classe}`).join(' '),
+  termini: terminiDi(s).map((t) => terminePerSlug.get(t)).filter(Boolean).map((t) => `${t!.termine} ${t!.scritto ?? ''}`).join(' '),
+  usi: s.tradizioni.flatMap((t) => t.usi.map((u) => u.uso)).join(' '),
+  testo: [s.sintesi, ...s.ricerca.evidenzePerArea.map((e) => e.sintesi), ...s.ricerca.meccanismi.map((m) => m.testo)].join(' '),
+}));
+---
+<Base sezione="specie">
+  <h1>Funghi medicinali: tradizione e ricerca</h1>
+  <p class="sottotitolo">Schede su specie riconosciute o storicamente documentate. Per ogni uso e proprietà sono indicate le fonti: i testi classici da una parte, la letteratura scientifica moderna dall'altra.</p>
+  <div class="avviso" role="note"><strong>Uso informativo.</strong> Questo manuale non è un consiglio medico e non sostituisce il parere di un professionista sanitario.</div>
+
+  <form class="ricerca" role="search" onsubmit="return false">
+    <label class="sr" for="q">Cerca nel manuale</label>
+    <input id="q" class="campo-ricerca" type="search" placeholder="Cerca: reishi, ganoderma, erinacine, tosse, 灵芝, beta-glucani…" autocomplete="off" />
+    <div class="filtri">
+      {filtri.map((f) => (
+        <label>{f.etichetta}
+          <select data-filtro={f.id}>
+            <option value="">Tutte</option>
+            {f.opzioni.map((o) => <option value={o.valore}>{o.nome}</option>)}
+          </select>
+        </label>
+      ))}
+    </div>
+    <div class="conteggio">
+      <span id="conteggio" aria-live="polite">{tutteLeSpecie.length} specie</span>
+      <button type="button" class="btn-reset" id="reset" hidden>Azzera ricerca e filtri</button>
+    </div>
+  </form>
+
+  <ul class="griglia" id="elenco">
+    {tutteLeSpecie.map((s) => (
+      <li class="scheda"
+        data-slug={s.slug}
+        data-tradizione={s.tradizioni.map((t) => t.tradizione).join(' ')}
+        data-area={areeDi(s).join(' ')}
+        data-forma={s.forme.join(' ')}
+        data-evidenza={evidenzaMassima(s)}>
+        <h2><a href={base(`specie/${s.slug}/`)}><i class="nome-sci">{s.nomeScientifico}</i></a></h2>
+        <div class="nome-comune">{s.nomiComuni.it.slice(0, 3).join(' · ')}{s.nomiComuni.zh[0] ? ` · ${s.nomiComuni.zh[0].hanzi}` : ''}</div>
+        <p>{s.sintesi.split('. ')[0]}.</p>
+        <ul class="pillole" aria-label="Aree d'applicazione">
+          {areeDi(s).map((a) => <li class="pillola">{(vocab.aree as Record<string, { nome: string }>)[a].nome}</li>)}
+        </ul>
+        <div><Evidenza livello={evidenzaMassima(s)} /></div>
+      </li>
+    ))}
+  </ul>
+  <p id="vuoto" class="nessun-risultato" hidden>Nessuna specie corrisponde alla ricerca. Prova con un altro termine o azzera i filtri.</p>
+
+  <script type="application/json" id="indice-dati" set:html={JSON.stringify(documenti)}></script>
+  <script>
+    import MiniSearch from 'minisearch';
+
+    const normalizza = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    const documenti = JSON.parse(document.getElementById('indice-dati')!.textContent!);
+    const ms = new MiniSearch({
+      fields: ['nomi', 'composti', 'termini', 'usi', 'testo'],
+      storeFields: [],
+      processTerm: (t) => normalizza(t),
+      searchOptions: { boost: { nomi: 4, composti: 3, termini: 2 }, prefix: true, fuzzy: 0.15, combineWith: 'AND' },
+    });
+    ms.addAll(documenti);
+
+    const campo = document.getElementById('q') as HTMLInputElement;
+    const selezioni = [...document.querySelectorAll<HTMLSelectElement>('select[data-filtro]')];
+    const schede = [...document.querySelectorAll<HTMLElement>('#elenco > li')];
+    const conteggio = document.getElementById('conteggio')!;
+    const vuoto = document.getElementById('vuoto')!;
+    const reset = document.getElementById('reset')!;
+    const totale = schede.length;
+
+    function aggiorna() {
+      const q = campo.value.trim();
+      const trovati = q ? new Set(ms.search(q).map((r) => String(r.id))) : null;
+      let visibili = 0;
+      for (const s of schede) {
+        let ok = !trovati || trovati.has(s.dataset.slug!);
+        for (const sel of selezioni) {
+          if (sel.value && !(s.dataset[sel.dataset.filtro!] ?? '').split(' ').includes(sel.value)) ok = false;
+        }
+        s.hidden = !ok;
+        if (ok) visibili++;
+      }
+      conteggio.textContent = visibili === totale ? `${totale} specie` : `${visibili} di ${totale} specie`;
+      vuoto.hidden = visibili !== 0;
+      reset.hidden = !q && selezioni.every((s) => !s.value);
+    }
+    campo.addEventListener('input', aggiorna);
+    selezioni.forEach((s) => s.addEventListener('change', aggiorna));
+    reset.addEventListener('click', () => { campo.value = ''; selezioni.forEach((s) => (s.value = '')); aggiorna(); campo.focus(); });
+
+    // Permette link come /?q=erinacine dal glossario.
+    const p = new URLSearchParams(location.search);
+    if (p.get('q')) campo.value = p.get('q')!;
+    for (const sel of selezioni) { const val = p.get(sel.dataset.filtro!); if (val) sel.value = val; }
+    aggiorna();
+  </script>
+</Base>

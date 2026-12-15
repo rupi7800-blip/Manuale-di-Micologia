@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { tuttiITermini, specieDelTermine, etichettaCategoria, evidenzaMassima, base } from '../../lib/dati';
+import Evidenza from '../../components/Evidenza.astro';
+import type { Termine } from '../../lib/tipi';
+export function getStaticPaths() {
+  return tuttiITermini.map((t) => ({ params: { slug: t.slug }, props: { t } }));
+}
+const { t } = Astro.props as { t: Termine };
+const specie = specieDelTermine(t.slug);
+---
+<Base titolo={t.termine} sezione="glossario" descrizione={t.definizione}>
+  <nav aria-label="Percorso"><a href={base('glossario/')}>← Glossario</a></nav>
+  <h1>{t.termine}</h1>
+  <p class="sottotitolo">{etichettaCategoria[t.categoria]}{t.scritto && <> · {t.scritto}</>}</p>
+  <p>{t.definizione}</p>
+  <h2>Specie correlate</h2>
+  {specie.length === 0 ? <p>Nessuna specie schedata al momento.</p> : (
+    <ul class="griglia">
+      {specie.map((s) => (
+        <li class="scheda">
+          <h3><a href={base(`specie/${s.slug}/`)}><i class="nome-sci">{s.nomeScientifico}</i></a></h3>
+          <div class="nome-comune">{s.nomiComuni.it.slice(0, 3).join(' · ')}</div>
+          <div><Evidenza livello={evidenzaMassima(s)} /></div>
+        </li>
+      ))}
+    </ul>
+  )}
+</Base>

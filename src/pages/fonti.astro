@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { tutteLeFonti, tutteLeSpecie, fontiCitate, base } from '../lib/dati';
+const citataDa = (id: string) => tutteLeSpecie.filter((s) => fontiCitate(s).includes(id));
+const gruppi = [['Fonti antiche e testi della tradizione', 'antica'], ['Letteratura scientifica moderna', 'moderna']] as const;
+const daVerificare = tutteLeFonti.filter((f) => f.verifica === 'da-verificare').length;
+---
+<Base titolo="Fonti" sezione="fonti" descrizione="Bibliografia completa del manuale, con lo stato di verifica di ogni riferimento.">
+  <h1>Fonti</h1>
+  <p class="sottotitolo">{tutteLeFonti.length} riferimenti, di cui {daVerificare} ancora da verificare. Ogni citazione moderna con PMID è stata controllata su PubMed (autori, titolo, rivista, DOI).</p>
+  {gruppi.map(([titolo, tipo]) => (
+    <>
+      <h2>{titolo}</h2>
+      <ul class="voci">
+        {tutteLeFonti.filter((f) => f.tipo === tipo).map((f) => (
+          <li>
+            {f.citazione}
+            {f.doi && <> <a href={`https://doi.org/${f.doi}`} rel="noopener">DOI</a></>}
+            {f.pmid && <> <a href={`https://pubmed.ncbi.nlm.nih.gov/${f.pmid}/`} rel="noopener">PMID {f.pmid}</a></>}
+            {' '}<span class={`badge-verifica ${f.verifica === 'pubmed' ? '' : 'dv'}`}>{f.verifica === 'pubmed' ? 'verificata su PubMed' : 'da verificare'}</span>
+            {f.nota && <div class="sottotitolo" style="font-size:.88rem">{f.nota}</div>}
+            <div class="sottotitolo" style="font-size:.88rem">Citata in: {citataDa(f.id).map((s, i) => <>{i > 0 && ', '}<a href={base(`specie/${s.slug}/`)}><i>{s.nomeScientifico}</i></a></>)}</div>
+          </li>
+        ))}
+      </ul>
+    </>
+  ))}
+</Base>

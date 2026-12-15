@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import { vocab } from '../lib/dati';
+const ev = Object.values(vocab.evidenza).sort((a, b) => a.rango - b.rango);
+---
+<Base titolo="Metodo e avvertenze" sezione="metodo" descrizione="Come sono costruite le schede, come leggere i livelli di evidenza e quali limiti ha il manuale.">
+  <h1>Metodo e avvertenze</h1>
+  <div class="avviso" role="note"><strong>Avvertenza medico-scientifica.</strong> Il manuale ha scopo informativo e culturale. Non diagnostica, non prescrive e non sostituisce il parere del medico. Le sostanze descritte possono avere effetti avversi e interazioni con i farmaci.</div>
+  <h2>Due piani distinti</h2>
+  <p>Ogni scheda tiene separati il <strong>sapere tradizionale</strong> (Medicina Tradizionale Cinese, Kampo, tradizioni coreane, ayurvediche, europee ed etnomicologiche) e la <strong>ricerca moderna</strong>. Un uso tradizionale non è una prova di efficacia, e una ricerca moderna non cancella il valore storico e culturale di una tradizione.</p>
+  <h2>Come si leggono le fonti</h2>
+  <ul class="voci">
+    <li>Ogni uso, meccanismo, studio e livello di evidenza rimanda a una o più fonti numerate.</li>
+    <li>Le fonti moderne con PMID sono state verificate su PubMed (autori, titolo, rivista, anno, DOI).</li>
+    <li>Le fonti segnate <span class="badge-verifica dv">da verificare</span> sono riportate in sintesi e vanno controllate sull'originale prima di essere citate.</li>
+    <li>Nessuna citazione è inventata: quando non si trova una fonte, la lacuna è dichiarata nella scheda («Da completare»).</li>
+  </ul>
+  <h2>Livelli di evidenza</h2>
+  <table class="tab">
+    <thead><tr><th scope="col">Livello</th><th scope="col">Significato</th></tr></thead>
+    <tbody>{ev.map((e) => <tr><th scope="row">{e.nome}</th><td>{e.descrizione}</td></tr>)}</tbody>
+  </table>
+  <h2>Limiti</h2>
+  <ul class="voci">
+    <li>Il catalogo è in costruzione: ogni nuova specie va aggiunta con le sue fonti.</li>
+    <li>Le traduzioni dei termini cinesi e giapponesi sono di servizio. Per i passi classici fa fede l'edizione critica.</li>
+    <li>La sicurezza di un preparato dipende dall'identità della specie, dalla parte usata e dalla qualità del prodotto.</li>
+  </ul>
+</Base>
