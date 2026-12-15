@@ -1,0 +1,316 @@
+{
+  "nomeScientifico": "Phellinus igniarius",
+  "autoreTassonomico": "(L.) Quél.",
+  "famiglia": "da verificare (Hymenochaetaceae; le fonti lette indicano solo l'ordine Hymenochaetales)",
+  "sinonimi": [
+    {
+      "nome": "Phellinus pseudoigniarius",
+      "nota": "Trattato come sinonimo posteriore di P. igniarius in una revisione filogenetica."
+    },
+    {
+      "nome": "Fomes igniarius",
+      "nota": "Nome storico, presente in un titolo del 1921."
+    },
+    {
+      "nome": "«Sanghuang» (桑黄)",
+      "nota": "AMBIGUO: in due studi P. igniarius è chiamato «Sanghuang» (traslitterazione), ma questo termine indica in cinese anche Sanghuangporus (per esempio S. sanghuang) e Phellinus linteus. Non mescolare."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Willow bracket"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un complesso di specie: una revisione filogenetica descrive diverse specie nello stesso complesso (collezioni da Cina, Repubblica Ceca e USA). Molti studi cinesi non specificano quale specie o ceppo hanno usato (ceppi selvatici, coltivati e di micelio). Phellinus linteus e Sanghuangporus sanghuang hanno schede proprie nel manuale e i loro dati non vanno attribuiti a questa specie. I nomi cinese (hanzi), giapponese e italiano non sono confermati da fonti PubMed.",
+  "fontiNota": [
+    "zhou2016",
+    "zhang2026-42698582"
+  ],
+  "sintesi": "Poliporo legnoso usato nella medicina cinese come fungo medicinale, anche nel cancro, di cui le fonti dicono però poco di preciso. Esiste un solo studio randomizzato sull'uomo (2026, 198 pazienti con tumore del colon-retto dopo chemioterapia): un decotto per 8 settimane ha migliorato indici immunitari e qualità di vita rispetto al controllo, senza esiti su sopravvivenza né recidiva e con eventi avversi descritti come comparabili al controllo; le informazioni sulla sicurezza sono limitate. Tutto il resto è su cellule e animali: polisaccaridi, polifenoli (hispidina) e altri composti con effetti antitumorali, antinfiammatori e sull'acido urico. Mancano dati di tossicità e interazioni.",
+  "ecologia": {
+    "habitat": "Non descritto dai riassunti letti.",
+    "substrato": "Legno; un nome inglese («willow bracket») suggerisce il salice, non confermato. Degrada la lignina con lacasi.",
+    "distribuzione": "Collezioni del complesso da Cina, Repubblica Ceca e USA; un ceppo selvatico dall'altopiano del Loess (Cina).",
+    "coltivazione": "Micelio coltivato in fermentazione in laboratorio; esistono ceppi cinesi selvatici e coltivati."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Decotto, estratti acquosi ed etanolici."
+    },
+    {
+      "parte": "Micelio in fermentazione",
+      "nota": "Fonte di polisaccaridi studiati in laboratorio."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Gli studi lo descrivono come fungo medicinale ed edibile usato da secoli in Cina e in Asia orientale per diverse malattie, tra cui il cancro (come trattamento adiuvante), per il mal di stomaco e le infiammazioni. Sono dichiarazioni di introduzione, senza dettagli di preparazione: certezza media o bassa. Alcune fonti usano il nome «Sanghuang», ambiguo.",
+      "usi": [
+        {
+          "uso": "Trattamento adiuvante del cancro in Asia orientale (dichiarazione di studi moderni, senza dettagli).",
+          "aree": [
+            "oncologico"
+          ],
+          "fonti": [
+            "wang2017-29199565",
+            "dong2019"
+          ],
+          "onco": true
+        },
+        {
+          "uso": "Mal di stomaco, infiammazione e tumori nella medicina tradizionale cinese (riassunto di studio sulla colite nel topo; lo chiama «Sanghuang»).",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "sun2018"
+          ]
+        },
+        {
+          "uso": "Fungo alimentare e di salute in Cina da secoli.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "gan2025"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso in kampo, medicina coreana, ayurveda, tradizione sciamanica, tibetana, russa, siberiana o europea (esca): non trovato in PubMed.",
+    "Nomi italiano, giapponese e cinese (hanzi): non confermati; famiglia da verificare.",
+    "Identità di molti ceppi usati negli studi cinesi: non chiarita (complesso di specie; ambiguità con Sanghuang).",
+    "Oncologia: un solo studio randomizzato, con esiti immunitari e non di sopravvivenza né recidiva; nessun dato su tossicità o interazioni con la chemioterapia.",
+    "Sicurezza: nessuno studio di tossicità acuta, subcronica o di genotossicità; interazioni non documentate.",
+    "Hispolon e hispidina: molti dati vengono da revisioni e da altre specie; non sono attribuiti alla sola specie.",
+    "Fonti lette solo come riassunto; alcuni riassunti sono troncati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (IPSW-1…4, PIP, PI)",
+        "classe": "Polisaccaridi",
+        "note": "Dal micelio: quattro frazioni (IPSW) di 15-34 kDa, tre composte da solo glucosio, che inibiscono in modo dose-dipendente cellule SW480 (colon) e HepG2 (fegato) in vitro; PIP: attività antitumorale e apoptosi mitocondriale su HepG2 in vitro; in topi con tumore H22 un polisaccaride ha mostrato efficacia antitumorale superiore al controllo.",
+        "fonti": [
+          "li2015",
+          "boateng2024",
+          "yuan2018",
+          "jin2024",
+          "gao2017"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Polifenoli e flavonoidi",
+        "classe": "Fenoli",
+        "note": "Polifenoli di esemplari selvatici e coltivati: inibizione in vitro della xantina ossidasi (IC50 88-108 µg/mL). Un estratto standardizzato contiene polisaccaridi 33,4%, flavonoidi 9,1% e triterpenoidi 3,5%.",
+        "fonti": [
+          "zhou2022",
+          "wang2024"
+        ]
+      },
+      {
+        "slug": "hispidina",
+        "nome": "Hispidina e hispolon (idrossipironi)",
+        "classe": "Pironi / polifenoli",
+        "note": "L'hispolon è stato isolato dal fungo; la via biosintetica dell'hispidina è studiata con proteomica e con l'enzima PheG. I dati farmacologici sull'hispolon vengono in gran parte da revisioni non specifiche della specie.",
+        "fonti": [
+          "mo2004",
+          "guo2021",
+          "zhang2025-39874205",
+          "aanniz2024"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti inibiscono in vitro la proliferazione, la migrazione e l'invasione di linee tumorali (fegato, stomaco, cervice, mammella, colon) con apoptosi e blocco del ciclo cellulare; negli animali modulano linfociti T, cellule NK e citochine.",
+        "fonti": [
+          "song2008",
+          "wang2017-29199565",
+          "zhou2014",
+          "jin2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei modelli di iperuricemia e gotta i polifenoli e un polisaccaride riducono l'attività della xantina ossidasi e l'infiammazione (NLRP3, IL-1β) in vitro e nel ratto.",
+        "fonti": [
+          "zhou2022",
+          "li2021-35087407",
+          "gan2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "RCT prospettico su 198 pazienti con tumore del colon-retto che avevano completato la chemioterapia, randomizzati 1:4:1 a placebo (33), decotto di P. igniarius 15 g/die per via orale (132) o timalfasina (33) per 8 settimane. Esiti primari: rapporto CD4/CD8, cellule NK e citochine. Nel gruppo del decotto aumentano le cellule CD4+ (p<0,001) e le NK (p<0,05), le citochine IL-2 e IFN-γ, e calano IL-4, IL-10 e TNF-α; la qualità di vita migliora (p<0,05) con eventi avversi comparabili al controllo. Studio singolo, esiti immunitari e non di sopravvivenza; cecità non specificata nel riassunto.",
+        "fonti": [
+          "zhang2026-42698582"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico del corpo fruttifero: IC50 a 48 h di 72 µg/mL (SK-Hep-1) e 103 µg/mL (RHE), con inibizione di migrazione e invasione a 25-100 µg/mL; frazioni etanoliche citotossiche su cinque linee tumorali umane; 11 composti su 41 linee tumorali.",
+        "fonti": [
+          "song2008",
+          "wang2017-29199565",
+          "ding2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con epatocarcinoma H22 e melanoma B16 trattati per via orale per 36 giorni: effetti dose-dipendenti sulla crescita tumorale e sull'immunità; topi Kunming con H22 e sei polisaccaridi; modelli in topi nudi con leucemia (HL60).",
+        "fonti": [
+          "zhou2014",
+          "gao2017",
+          "li2026-42142634"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con iperuricemia (polisaccaride a 2,2-8,8 mg/kg per 14 giorni) e ratti con artrite gottosa: effetto antiiperuricemico; topi diabetici di tipo 2 e ratti con polisaccaridi o estratti: riduzione di glicemia, colesterolo e trigliceridi (numero di animali e dosi spesso non riportati).",
+        "fonti": [
+          "gan2025",
+          "li2021-35087407",
+          "ni2023",
+          "xia2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS (estratto a 250 e 400 mg/kg per 8 settimane): riduzione di LPS, IL-6, IL-1β e TNF-α; altri studi con nanoparticelle e Clostridium butyricum; idrogel con polisaccaride su ferite diabetiche del topo.",
+        "fonti": [
+          "sun2018",
+          "zhao2024",
+          "bai2022",
+          "zhang2023-37517765"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sull'hispolon (attività antitumorale, antinfiammatoria, antiossidante), con dati in vitro e animali; non esiste una revisione sistematica specifica su P. igniarius nei record letti.",
+        "fonti": [
+          "aanniz2024"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo RCT in pazienti con tumore del colon-retto dopo chemioterapia: miglioramento di indici immunitari e della qualità di vita con il decotto; nessun esito su sopravvivenza o recidiva. In laboratorio effetti antiproliferativi.",
+        "fonti": [
+          "zhang2026-42698582",
+          "song2008",
+          "zhou2014"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione dell'acido urico e della glicemia in modelli di iperuricemia e diabete nei roditori.",
+        "fonti": [
+          "gan2025",
+          "li2021-35087407",
+          "ni2023"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Riduzione dell'infiammazione nella colite da DSS nel topo.",
+        "fonti": [
+          "sun2018",
+          "zhao2024"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Immunostimolazione di polisaccaridi e flavonoidi in vitro e nel topo.",
+        "fonti": [
+          "zhu2023",
+          "zhou2014"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio clinico, con esiti immunitari e senza dati su sopravvivenza; testo completo non letto.",
+      "Identità dei ceppi incerta: complesso di specie e ambiguità con Sanghuang.",
+      "Molti studi animali non riportano numero di animali o dosi nel riassunto.",
+      "Quasi tutte le fonti sono state lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono studi di tossicità, di genotossicità né di interazioni specifici per la specie. Lo studio sull'uomo descrive eventi avversi comparabili al controllo, senza dettagli. Il rischio più concreto è di tipo tassonomico (confusione con Sanghuangporus e Phellinus linteus) e la scarsità di prove per l'uso in oncologia.",
+    "controindicazioni": [
+      {
+        "testo": "Pazienti oncologici in terapia: l'unico studio clinico riguarda il decotto dopo la chemioterapia, con aumento di CD4+ e citochine Th1; l'effetto su terapie immunomodulanti non è stato studiato. Non usare al posto delle cure e discuterne con l'oncologo.",
+        "fonti": [
+          "zhang2026-42698582"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Scambio di specie: prodotti e studi chiamati «Sanghuang» o «P. igniarius» possono riguardare P. linteus o Sanghuangporus.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata: le ricerche su anticoagulanti e chemioterapici non hanno dato risultati pertinenti. Per un effetto immunostimolante sono teoricamente possibili interazioni con immunosoppressori e immunoterapia (ipotesi, non dimostrata).",
+        "fonti": [
+          "zhang2026-42698582"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nello studio sull'uomo gli eventi avversi sono descritti come comparabili al controllo (nel riassunto non c'è l'elenco).",
+        "fonti": [
+          "zhang2026-42698582"
+        ]
+      },
+      {
+        "testo": "Tossicità acuta, genotossicità e dose letale: non trovate.",
+        "fonti": []
+      }
+    ],
+    "note": "Un lavoro che riporta «meno effetti tossici» su cellule di cancro gastrico riguarda in realtà Phellinus linteus nel riassunto e non è stato attribuito a questa specie."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli",
+    "hispidina"
+  ],
+  "slug": "phellinus-igniarius"
+}

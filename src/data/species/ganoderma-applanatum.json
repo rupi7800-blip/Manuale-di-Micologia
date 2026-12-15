@@ -1,0 +1,247 @@
+{
+  "nomeScientifico": "Ganoderma applanatum",
+  "autoreTassonomico": "(Pers.) Pat.",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [
+    {
+      "nome": "Ganoderma lipsiense",
+      "nota": "Spesso indicato come sinonimo, ma le fonti lette lo trattano anche come specie a sé: sinonimia da verificare su MycoBank o Index Fungorum. Gli studi con «G. lipsiense» non sono attribuiti a G. applanatum in questa scheda."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Artist's conk",
+      "Flat-ling Ganoderma"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "biǎn língzhī"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Non va confuso con Ganoderma lucidum (scheda separata) né con G. lipsiense e G. adspersum, specie vicine. Alcuni studi chiamano «G. lucidum» o «G. applanatum» ceppi diversi: i dati vanno letti con cautela. Il nome «fungo dell'artista» non è confermato dalle fonti PubMed.",
+  "fontiNota": [
+    "cheng2024",
+    "shnyreva2025"
+  ],
+  "sintesi": "Poliporo legnoso a mensola, che degrada il legno, usato nella medicina cinese per disturbi vari e in Cina e Giappone come rimedio antitumorale (citazioni senza fonti primarie). Le ricerche moderne sono tutte di laboratorio o sull'animale: polisaccaridi con effetto su cellule di mammella, cervice e fegato, triterpenoidi e meroterpenoidi, effetti su fegato, reni e metabolismo nei roditori. Non esiste alcuno studio clinico sull'uomo. Mancano dati di tossicità e interazioni.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo, comune e molto diffuso.",
+    "substrato": "Legno.",
+    "distribuzione": "Specie molto diffusa; studi di genetica di popolazione nella regione di Mosca; usi in Cina e Giappone.",
+    "coltivazione": "Micelio coltivato in sommersione o su substrato solido (riso rosso); nessun dato di resa su tronchi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di triterpenoidi, meroterpenoidi e polisaccaridi."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Estratto alcolico o coltura sommersa."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una revisione narrativa lo descrive come erba cinese per vari disturbi (dolore, emorragie, espettorazione, malattie reumatiche) e come rimedio antitumorale in Cina e Giappone; sono indicazioni elencate senza fonti primarie: certezza bassa o media.",
+      "usi": [
+        {
+          "uso": "Disturbi vari (dolore, emorragie, espettorazione) nella medicina cinese, elencati in una revisione senza fonti primarie.",
+          "aree": [
+            "respiratorio"
+          ],
+          "fonti": [
+            "cheng2024"
+          ]
+        },
+        {
+          "uso": "Uso anticancro in Cina e Giappone, citato senza fonti primarie.",
+          "aree": [
+            "oncologico"
+          ],
+          "fonti": [
+            "cheng2024"
+          ],
+          "onco": true
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso in kampo, medicina coreana, ayurveda, tradizione sciamanica, nativi americani o locale: non trovato.",
+    "Nomi italiano, cinese (hanzi) e giapponese: non confermati.",
+    "Oncologia: solo studi su cellule e animali; nessuno studio clinico.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Sicurezza: nessun dato clinico, di epatotossicità o di interazioni (anticoagulanti); l'assenza di dati non equivale a sicurezza.",
+    "Studi su «G. lipsiense»: non attribuiti a G. applanatum finché la sinonimia non è verificata.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici e B-seco-lanostanici",
+        "classe": "Triterpenoidi",
+        "note": "Acidi ganoderici e ganoderenici isolati dal corpo fruttifero; alcuni applanoidi B-seco mostrano in vitro un'attività antifibrotica epatica (TGF-β1). Una revisione elenca 324 composti, con prevalenza di triterpenoidi.",
+        "fonti": [
+          "wang2008",
+          "tian2025",
+          "cheng2024"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Meroterpenoidi spiro (spiroapplanatumine)",
+        "classe": "Meroterpenoidi",
+        "note": "17 composti nuovi isolati dal corpo fruttifero; dati chimici.",
+        "fonti": [
+          "luo2017"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (GAP)",
+        "classe": "Polisaccaridi",
+        "note": "Tre frazioni (253-636 kDa; ramnosio, glucosio, arabinosio, fucosio) che riducono la proliferazione e la migrazione di cellule MCF-7 con apoptosi e autofagia in vitro.",
+        "fonti": [
+          "hanyu2020"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I polisaccaridi inducono in vitro apoptosi e autofagia in cellule di tumore della mammella, citochine infiammatorie e caspasi in cellule HeLa; un estratto metanolico è citotossico su cellule A549 e HepG2.",
+        "fonti": [
+          "hanyu2020",
+          "ayun2023",
+          "rijia2025"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule MCF-7: inibizione massima del 50,2% a 500 µg/mL in 48 h; HepG2: IC50 95,65 µg/mL con estratto metanolico; cellule HeLa con polisaccaride grezzo.",
+        "fonti": [
+          "hanyu2020",
+          "rijia2025",
+          "ayun2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore del seno 4T1: gel termosensibile di polisaccaride con paclitaxel con minore crescita tumorale in combinazione (2,25 e 1,125 mg per topo, due somministrazioni); ratti con epatocarcinoma da dietilnitrosammina: estratto di cui il riassunto riporta un profilo di sicurezza favorevole (unità di misura da verificare); topi con fibrosi renale da CCl4 (25-100 mg/kg per 4 settimane).",
+        "fonti": [
+          "tang2020",
+          "rijia2025",
+          "susilo2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule PC12: effetti antiossidanti e citoprotettivi (studio su G. applanatum e Fomitopsis pinicola insieme: effetto non attribuibile alla sola specie); cellule adipose 3T3-L1: l'estratto di micelio inibisce l'adipogenesi in vitro.",
+        "fonti": [
+          "li2022-36374827",
+          "kim2014-25140758"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su composizione e attività (antitumorale, epatoprotettiva, ipoglicemizzante, antiobesità, antiossidante e antibatterica) e sui polisaccaridi e il metabolismo epatico: evidenza «limitata e prevalentemente preclinica».",
+        "fonti": [
+          "cheng2024",
+          "mfopa2026",
+          "gong2019"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetto antiproliferativo e pro-apoptotico su linee di mammella, cervice e fegato; un modello murino di tumore del seno in combinazione con paclitaxel; nessun dato clinico.",
+        "fonti": [
+          "hanyu2020",
+          "tang2020",
+          "rijia2025"
+        ],
+        "onco": true
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di fibrosi epatica in vitro (triterpenoidi) e nel ratto con epatocarcinoma.",
+        "fonti": [
+          "tian2025",
+          "rijia2025"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Topi con fibrosi renale da CCl4 trattati per 4 settimane.",
+        "fonti": [
+          "susilo2022"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico.",
+      "Estratti grezzi con dosi e concentrazioni non uniformi; molti riassunti non riportano numero di animali o dosi.",
+      "La provenienza del materiale (Cina, Russia) non è sempre dichiarata.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono dati di sicurezza sull'uomo. Nel ratto un estratto non ha alterato peso e dati ematologici, con lieve infiammazione epatica a dose più alta. Interazioni e tossicità cliniche non sono state studiate.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata; nessuno studio su anticoagulanti o chemioterapici. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Ratti Wistar: l'estratto non altera in modo significativo peso corporeo ed ematologia; a dose più alta lieve infiammazione epatica (unità di misura nel riassunto da verificare).",
+        "fonti": [
+          "rijia2025"
+        ]
+      }
+    ],
+    "note": "Mutagenicità, tossicità acuta ed epatotossicità clinica non sono state trovate per questa specie."
+  },
+  "termini": [
+    "triterpenoidi",
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "ganoderma-applanatum"
+}

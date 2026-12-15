@@ -1,0 +1,276 @@
+{
+  "nomeScientifico": "Ganoderma tsugae",
+  "autoreTassonomico": "Murrill",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [
+    {
+      "nome": "Songshan lingzhi",
+      "nota": "Nome locale del G. tsugae coltivato a Taiwan; non è un sinonimo tassonomico confermato."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Hemlock reishi"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Sōngshān língzhī"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Non va confuso con Ganoderma lucidum (scheda separata): molti studi taiwanesi e cinesi confrontano le due specie e alcuni dati attribuiti a G. tsugae possono derivare da miscele. Il nome «reishi della tsuga» non è confermato dalle fonti PubMed.",
+  "fontiNota": [
+    "cheng2024",
+    "chen2010-20302086"
+  ],
+  "sintesi": "Specie di Ganoderma coltivata a Taiwan su tronchi, usata nella medicina cinese per nutrire, scaldare e favorire la circolazione. Non esiste alcuno studio clinico sull'uomo trovato (una segnalazione di uno studio clinico non è stata confermata). Gli studi sono su cellule e roditori: effetti antitumorali (colon, leucemia, endometrio, prostata, sinergia con la doxorubicina), epatoprotettivi, cardioprotettivi, immunomodulanti e sul declino cognitivo. L'unico dato di sicurezza è preclinico: estratti non mutageni in un saggio batterico.",
+  "ecologia": {
+    "habitat": "Non documentato per la forma selvatica nei riassunti letti.",
+    "substrato": "Tronchi corti in coltivazione; fungo lignicolo.",
+    "distribuzione": "Coltivato a Taiwan, in boschi di pino e miscele pino-quercia (campo sperimentale).",
+    "coltivazione": "Ombreggiatura e tipo di bosco influenzano resa e composti dei corpi fruttiferi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratto etanolico, triterpenoidi e polisaccaridi."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi studiati su cellule immunitarie."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Uno studio analitico lo descrive nella medicina cinese per nutrire, contrastare il freddo, favorire la circolazione del sangue e trattare l'artrite reumatoide: riassunto di fonte secondaria, certezza media.",
+      "usi": [
+        {
+          "uso": "Nutrire, scaldare, favorire la circolazione del sangue e trattare l'artrite reumatoide (fonte secondaria).",
+          "aree": [
+            "cardiovascolare",
+            "vitalita"
+          ],
+          "fonti": [
+            "luo2026",
+            "lin2006b"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso in kampo, medicina coreana, ayurveda, tibetana, nativi americani o locale: non trovato.",
+    "Nomi italiano, cinese (hanzi) e giapponese: non confermati.",
+    "Oncologia: solo studi su cellule e animali; nessuno studio clinico.",
+    "Studi sull'uomo: nessuno trovato; una segnalazione di uno studio clinico su G. tsugae non è stata confermata.",
+    "Sicurezza: nessun dato clinico, di epatotossicità o di interazioni.",
+    "Alcuni studi mescolano G. tsugae e G. lucidum: i dati di questi studi non sono attribuiti.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici (acidi tsugarici, ganoderici)",
+        "classe": "Triterpenoidi",
+        "note": "93 componenti identificati nel corpo fruttifero, di cui 47 triterpenoidi; una frazione con nove acidi ganoderici è cardioprotettiva e antiossidante in vitro su cellule H9c2.",
+        "fonti": [
+          "luo2026",
+          "su2000",
+          "kuok2013",
+          "lin2013",
+          "hu2024"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (GTP-2, GTP-a2)",
+        "classe": "Polisaccaridi",
+        "note": "GTP-2: glucano acido di 13,06 kDa con legami β-1,3 e β-1,4; GTP-a2: fucogalattano di 7,06 kDa. Il glucano β-1,3 è 3,5 volte più abbondante nei prodotti nano/submicrometrici che nell'estratto ad acqua calda.",
+        "fonti": [
+          "zhang2025b",
+          "zhang2025-39843104",
+          "chiang2014"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "In cellule tumorali l'estratto induce apoptosi e autofagia, arresto in fase S e sinergia con la doxorubicina; negli animali modula l'equilibrio Th1/Th2 e i macrofagi.",
+        "fonti": [
+          "hseu2019",
+          "yu2012",
+          "lin2006",
+          "lin2006b"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi nudi con tumore del colon: riduzione del tumore con estratto, senza effetti collaterali significativi nel modello; linea resistente alla doxorubicina (H23/0.3) in vitro e in vivo: sinergia con doxorubicina e arresto in fase S.",
+        "fonti": [
+          "hsu2008",
+          "yu2012"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Leucemia mieloide cronica K562 (200-400 µg/mL): apoptosi e autofagia; carcinoma endometriale: via Akt; cancro della prostata metastatico: estratto etanolico.",
+        "fonti": [
+          "hseu2019",
+          "tsai2021",
+          "huang2019"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi ApoE-/- con dieta ricca di grassi: riduzione dei lipidi e delle placche con un polisaccaride; topi con danno miocardico da isoproterenolo: protezione cardiaca da una frazione triterpenica; ratti con danno epatico da CCl4: meno GOT e GPT e fibrosi; ratti con invecchiamento da D-galattosio: prevenzione del declino cognitivo.",
+        "fonti": [
+          "zhang2025b",
+          "kuok2013",
+          "wu2004",
+          "kuo2022"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi: l'estratto modula Th1/Th2 e macrofagi e allevia l'allergia; il micelio aumenta l'attività delle cellule NK della milza.",
+        "fonti": [
+          "lin2006",
+          "lin2006b",
+          "won1992"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti ad acqua calda e particelle nano/submicrometriche: nessun potenziale mutageno su Salmonella e nessuna citotossicità significativa nel saggio. Il sacchachitin dal residuo del fungo (biomateriale) a concentrazioni ≥0,1% riduce la crescita di fibroblasti e nel ratto non è immunogeno ma causa infiammazione locale: dato su una membrana per la pelle, non sull'assunzione orale.",
+        "fonti": [
+          "chiang2014",
+          "hung2001"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Nessuna revisione dedicata esclusivamente a G. tsugae; revisioni sul genere mescolano le specie.",
+        "fonti": [
+          "cheng2024",
+          "gong2019"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antiproliferativi e pro-apoptotici su linee di colon, leucemia, endometrio e prostata; un modello murino con riduzione del tumore del colon e sinergia con la doxorubicina; nessun dato clinico.",
+        "fonti": [
+          "hsu2008",
+          "yu2012",
+          "hseu2019",
+          "tsai2021"
+        ],
+        "onco": true
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di lipidi e placche nel topo ApoE-/- e protezione miocardica nel topo.",
+        "fonti": [
+          "zhang2025b",
+          "kuok2013"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione del danno e della fibrosi epatica da CCl4 nel ratto.",
+        "fonti": [
+          "wu2004"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Prevenzione del declino cognitivo nel ratto con invecchiamento indotto.",
+        "fonti": [
+          "kuo2022"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Modulazione di Th1/Th2, macrofagi e cellule NK nei roditori.",
+        "fonti": [
+          "lin2006",
+          "lin2006b",
+          "won1992"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sull'uomo.",
+      "Molti studi sono in vitro o su roditori, con dosi e numeri non sempre riportati.",
+      "Alcuni studi mescolano G. tsugae e G. lucidum; i prodotti taiwanesi non sono sempre estratti standardizzati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono dati di sicurezza sull'uomo. Gli estratti non sono risultati mutageni nel saggio batterico e nei modelli animali non sono segnalati effetti collaterali significativi; sono dati preclinici. Epatotossicità e interazioni non sono state studiate.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata; in laboratorio l'estratto agisce in sinergia con la doxorubicina su cellule tumorali: un effetto sulle terapie antitumorali non è escluso. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "yu2012"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun potenziale mutageno e nessuna citotossicità significativa per l'estratto ad acqua calda e per le particelle nanometriche nel saggio.",
+        "fonti": [
+          "chiang2014"
+        ]
+      },
+      {
+        "testo": "Nel ratto con danno epatico da CCl4 l'estratto è epatoprotettivo; nessuna tossicità epatica segnalata nel riassunto.",
+        "fonti": [
+          "wu2004"
+        ]
+      }
+    ],
+    "note": "Non sono stati trovati casi clinici di effetti avversi né di epatotossicità. Per i reishi in generale vedere la scheda di Ganoderma lucidum, senza attribuirne i dati a G. tsugae."
+  },
+  "termini": [
+    "triterpenoidi",
+    "polisaccaridi"
+  ],
+  "slug": "ganoderma-tsugae"
+}

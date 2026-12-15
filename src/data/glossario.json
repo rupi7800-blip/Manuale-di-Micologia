@@ -297,5 +297,11 @@
     "termine": "Ribotossine",
     "categoria": "composto",
     "definizione": "Proteine che tagliano l'RNA dei ribosomi e bloccano la sintesi proteica; in laboratorio sono citotossiche. Nei funghi sono studiate come composti di interesse farmacologico, senza dati sull'uomo."
+  },
+  {
+    "slug": "hispidina",
+    "termine": "Hispidina e hispolon",
+    "categoria": "composto",
+    "definizione": "Pironi (polifenoli) prodotti da funghi del gruppo Phellinus/Inonotus e affini. In laboratorio mostrano effetti antiossidanti, antinfiammatori e antitumorali; i dati sull'uomo sono assenti."
   }
 ]
