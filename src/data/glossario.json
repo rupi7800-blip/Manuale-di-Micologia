@@ -231,5 +231,17 @@
     "termine": "Composti fenolici",
     "categoria": "composto",
     "definizione": "Ampia famiglia di molecole con anelli aromatici (acido gallico, flavonoidi, acidi fenolici) presenti in piante e funghi. In laboratorio hanno attività antiossidante; l'effetto di un estratto sull'uomo non si deduce dal contenuto di fenoli."
+  },
+  {
+    "slug": "steroli",
+    "termine": "Steroli",
+    "categoria": "composto",
+    "definizione": "Molecole lipidiche con scheletro a quattro anelli, come l'ergosterolo. Nei funghi se ne conoscono molte varianti (per esempio i fomentaroli di Fomes fomentarius); in laboratorio alcune mostrano citotossicità su cellule tumorali, senza dati sull'uomo."
+  },
+  {
+    "slug": "metaboliti-microbici",
+    "termine": "Metaboliti del microbiota",
+    "categoria": "composto",
+    "definizione": "Molecole prodotte dai batteri intestinali a partire da ciò che si assume, come l'equolo o gli acidi biliari secondari. Negli studi sul topo mediano in parte l'effetto di alcuni estratti di funghi; sull'uomo non sono dimostrati."
   }
 ]

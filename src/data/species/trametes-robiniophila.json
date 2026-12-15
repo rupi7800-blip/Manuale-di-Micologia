@@ -21,12 +21,12 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il nome comune Huaier (trascrizione cinese) indica questo fungo. Non va confuso con Trametes versicolor (coda di tacchino) né con Auricularia: una meta-analisi sul Huaier nei tumori gastrointestinali ne parla nel titolo come «Auricularia auricula (Huaier)», ma gli indici bibliografici la collocano sotto Trametes; è un'incongruenza dei titoli, non una prova che sia un'altra specie. I prodotti studiati sono estratti acquosi industriali (il «granulato di Huaier»), non il fungo come alimento.",
+  "notaTassonomica": "Il nome comune Huaier (trascrizione cinese) indica questo fungo. Non va confuso con Trametes versicolor (coda di tacchino) né con Auricularia: una meta-analisi sul Huaier nei tumori gastrointestinali ne parla nel titolo come «Auricularia auricula (Huaier)», ma nella letteratura consultata è catalogata sotto Trametes; è un'incongruenza dei titoli, non una prova che sia un'altra specie. I prodotti studiati sono estratti acquosi industriali (il «granulato di Huaier»), non il fungo come alimento.",
   "fontiNota": [
     "ma2018",
     "li2022-35991644"
   ],
-  "sintesi": "Fungo della medicina tradizionale cinese, usato in oncologia come adiuvante sotto forma di granulato di estratto acquoso. È la specie con più prove cliniche di tutto il manuale per un'indicazione oncologica: un grande studio randomizzato (1044 pazienti) su carcinoma epatico dopo intervento, con meno recidive rispetto a nessun trattamento, e molti studi osservazionali e meta-analisi cinesi. Le prove restano limitate: gli studi sono quasi tutti cinesi, in aperto o retrospettivi, la qualità delle meta-analisi è bassa, e una meta-analisi di rete degli studi randomizzati non ha mostrato un beneficio significativo. Per tumori del colon-retto, del polmone e del seno triplo negativo non esistono studi randomizzati nelle fonti consultate.",
+  "sintesi": "Fungo della medicina tradizionale cinese, usato in oncologia come adiuvante sotto forma di granulato di estratto acquoso. È la specie con il maggior numero di studi clinici oncologici del manuale: un grande studio randomizzato (1044 pazienti) su carcinoma epatico dopo intervento, con meno recidive rispetto a nessun trattamento, e molti studi osservazionali e meta-analisi cinesi. Le prove restano limitate: gli studi sono quasi tutti cinesi, in aperto o retrospettivi, la qualità delle meta-analisi è bassa, e una meta-analisi di rete degli studi randomizzati non ha mostrato un beneficio significativo. Per tumori del colon-retto, del polmone e del seno triplo negativo non esistono studi randomizzati nelle fonti consultate.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti consultati.",
     "substrato": "Non documentato; la parte usata è il corpo fruttifero essiccato.",
@@ -71,7 +71,7 @@
   ],
   "lacune": [
     "Nome cinese: nelle fonti compare solo la trascrizione «Huaier»; i caratteri cinesi e il nome giapponese non sono verificati.",
-    "Identità: il titolo della meta-analisi ma2018 parla di Auricularia; qui è usata come studio sul Huaier perché gli indici bibliografici la collocano sotto Trametes e il termine è «Huaier», ma l'identità del materiale studiato va confermata con il testo completo.",
+    "Identità: il titolo della meta-analisi ma2018 parla di Auricularia; qui è usata come studio sul Huaier perché nella letteratura consultata è catalogata sotto Trametes e il termine è «Huaier», ma l'identità del materiale studiato va confermata con il testo completo.",
     "Oncologia: nessuno studio randomizzato trovato per tumori del colon-retto, del polmone, del seno triplo negativo e del rene; per il colon-retto e il polmone ci sono solo dati di laboratorio e rassegne; per il rene nessun risultato. Alcuni studi clinici citati da fonti non sono stati letti.",
     "Conflitti di interesse e finanziamenti degli studi clinici: non verificati (i riassunti non li riportano). Il granulato è un prodotto commerciale cinese.",
     "Dosi cliniche, durata e composizione standardizzata del granulato: non riportate nei riassunti letti; le dosi disponibili sono di topi e ratti.",
@@ -105,7 +105,7 @@
         "onco": true
       },
       {
-        "slug": "polisaccaridi",
+        "slug": "metaboliti-microbici",
         "nome": "Equolo e acido chenodesossicolico (metaboliti del microbiota)",
         "classe": "Metaboliti microbici",
         "note": "Nel topo l'equolo, prodotto da batteri intestinali del genere Adlercreutzia, risulta mediatore dell'effetto del granulato contro il carcinoma epatico; un altro metabolita, l'acido chenodesossicolico, è indicato come possibile mediatore per i polisaccaridi. Solo dati preclinici.",
@@ -134,7 +134,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato multicentrico di fase IV (39 centri): 1044 pazienti dopo asportazione di carcinoma epatocellulare, assegnati 2 a 1 al granulato di Huaier (686) o a nessun ulteriore trattamento (316) per massimo 96 settimane. Sopravvivenza libera da recidiva media 75,5 contro 68,5 settimane (rapporto di rischio 0,67; intervallo di confidenza al 95% 0,55-0,81); sopravvivenza globale 95,19% contro 91,46% (p=0,0207); recidiva extraepatica 8,60% contro 13,61%. Il confronto è con nessun trattamento (nessun placebo); registro NCT01770431.",
+        "sintesi": "Studio randomizzato multicentrico di fase IV (39 centri): 1044 pazienti randomizzati dopo asportazione di carcinoma epatocellulare, assegnati 2 a 1 al granulato di Huaier o a nessun ulteriore trattamento; i gruppi riportati sono 686 e 316 pazienti (la differenza con 1044 non è spiegata nel riassunto) per massimo 96 settimane. Sopravvivenza libera da recidiva media 75,5 contro 68,5 settimane (rapporto di rischio 0,67; intervallo di confidenza al 95% 0,55-0,81); sopravvivenza globale 95,19% contro 91,46% (p=0,0207); recidiva extraepatica 8,60% contro 13,61%. Il confronto è con nessun trattamento (nessun placebo); registro NCT01770431.",
         "fonti": [
           "chen2018"
         ],
@@ -288,11 +288,12 @@
       {
         "area": "immunita",
         "livello": "clinica-preliminare",
-        "sintesi": "In pazienti oncologici una meta-analisi di studi randomizzati riporta aumento di cellule T helper, NK e immunoglobuline; sono indicatori di laboratorio, non esiti clinici, e gli studi hanno difetti metodologici.",
+        "sintesi": "In pazienti oncologici una meta-analisi di studi randomizzati riporta aumento di cellule T helper, NK e immunoglobuline; sono marcatori di laboratorio, non esiti clinici, e gli studi hanno difetti metodologici.",
         "fonti": [
           "zang2024",
           "wang2026-42064805"
-        ]
+        ],
+        "onco": true
       },
       {
         "area": "cutaneo",
@@ -363,6 +364,7 @@
     "note": "I dati di sicurezza riguardano il granulato commerciale negli studi clinici; i dati sul ratto riguardano il solo polisaccaride purificato. Non vale per estratti non standardizzati."
   },
   "termini": [
+    "metaboliti-microbici",
     "polisaccaridi",
     "proteoglicani"
   ],

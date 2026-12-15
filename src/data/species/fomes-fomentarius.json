@@ -86,8 +86,7 @@
           "kalitukha2023",
           "chen2008",
           "kalitukha2021a"
-        ],
-        "onco": true
+        ]
       },
       {
         "slug": "melanine",
@@ -112,7 +111,7 @@
         "onco": true
       },
       {
-        "slug": "ergosterolo",
+        "slug": "steroli",
         "nome": "Steroli (fomentaroli A-D)",
         "classe": "Steroli",
         "note": "Quattro steroli nuovi, i fomentaroli, hanno mostrato citotossicità moderata su alcune linee di tumore umano (senza valori di concentrazione nel riassunto).",
@@ -247,8 +246,8 @@
       },
       {
         "area": "cutaneo",
-        "livello": "tradizionale",
-        "sintesi": "Uso come emostatico e per le ferite secondo rassegne; in laboratorio filtro per l'ultravioletto e attività antibatterica sulla cute, senza studi sull'uomo.",
+        "livello": "preclinica",
+        "sintesi": "Uso tradizionale come emostatico e per le ferite secondo rassegne; in laboratorio filtro per l'ultravioletto e attività antibatterica sulla cute, senza studi sull'uomo.",
         "fonti": [
           "raseta2025",
           "le2023",
@@ -306,10 +305,10 @@
   },
   "termini": [
     "beta-glucani",
+    "fenoli",
     "melanine",
     "polisaccaridi",
-    "ergosterolo",
-    "fenoli"
+    "steroli"
   ],
   "slug": "fomes-fomentarius"
 }

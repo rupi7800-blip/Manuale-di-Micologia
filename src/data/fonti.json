@@ -3619,7 +3619,7 @@
   {
     "tipo": "moderna",
     "categoria": "revisione-sistematica",
-    "citazione": "Zhou T, Zhang Y, Lu Y, Sun Z, Wang D, Zhang X, et al. The Efficacy of Combined Use of Huaier Granules in the Treatment of Primary Liver Cancer: An Updated Systematic Review and Meta-Analysis. Pharmaceuticals (Basel). 2025;18(6):pagine da-verificare.",
+    "citazione": "Zhou T, Zhang Y, Lu Y, Sun Z, Wang D, Zhang X, et al. The Efficacy of Combined Use of Huaier Granules in the Treatment of Primary Liver Cancer: An Updated Systematic Review and Meta-Analysis. Pharmaceuticals (Basel). 2025;18(6):884.",
     "anno": "2025",
     "doi": "10.3390/ph18060884",
     "pmid": "40573279",
@@ -3729,20 +3729,22 @@
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Antioxidant Potential of Several Polypores Mushrooms from the South of France. Int J Med Mushrooms. 2023; volume e pagine da verificare (autori non letti in questa sessione).",
+    "citazione": "Maaloul A, Portillo-Lemus L, Vitou M, Rapior S, Morel S, Fons F. Antioxidant Potential of Several Polypores Mushrooms from the South of France. Int J Med Mushrooms. 2023;25(11):1-10.",
     "anno": "2023",
     "pmid": "37831508",
     "verifica": "pubmed",
-    "id": "polyporiFrancia2023"
+    "id": "polyporiFrancia2023",
+    "doi": "10.1615/IntJMedMushrooms.2023050126"
   },
   {
     "tipo": "moderna",
     "categoria": "altro",
-    "citazione": "Aflatoxin B1 (AFB1) biodegradation by a lignolytic phenoloxidase of Trametes hirsuta. Sci Rep. 2025 (autori, volume, pagine e DOI da verificare: non letti in questa sessione).",
+    "citazione": "Söylemez T, Berger RG, Krings U, Yamaç M. Aflatoxin B1 (AFB1) biodegradation by a lignolytic phenoloxidase of Trametes hirsuta. Sci Rep. 2025;15(1):6330.",
     "anno": "2025",
     "pmid": "39984639",
     "verifica": "pubmed",
-    "id": "afb1_2025"
+    "id": "afb1_2025",
+    "doi": "10.1038/s41598-025-90711-y"
   },
   {
     "tipo": "moderna",

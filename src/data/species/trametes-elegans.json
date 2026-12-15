@@ -32,8 +32,6 @@
     }
   ],
   "forme": [
-    "corpo-fruttifero",
-    "micelio",
     "estratto-alcolico"
   ],
   "tradizioni": [],
@@ -42,7 +40,8 @@
     "Nomi comuni non trovati; autorità e famiglia da confermare; il nome Lenzites elegans richiede verifica.",
     "Oncologia: nessuno studio clinico; solo dati di laboratorio.",
     "Poche fonti utili (4), una solo di chimica.",
-    "Studi sull'uomo: nessuno trovato nelle fonti consultate."
+    "Studi sull'uomo: nessuno trovato nelle fonti consultate.",
+    "Attività antibatterica, antibiofilm e antiparassitaria: il manuale non ha un'area per le infezioni, perciò non è inserita tra le aree di evidenza; resta descritta negli studi."
   ],
   "ricerca": {
     "composti": [
@@ -50,11 +49,11 @@
         "slug": "fenoli",
         "nome": "Fenoli, flavonoidi e saponine",
         "classe": "Fenoli",
-        "note": "Più abbondanti nei dosaggi; l'estratto in cloroformio è ricco di acidi grassi.",
         "fonti": [
           "gebreyohannes2023b",
           "gebreyohannes2023a"
-        ]
+        ],
+        "note": "Nei dosaggi di laboratorio gli estratti contengono fenoli, flavonoidi, polifenoli e saponine; l'estratto in cloroformio è ricco di acidi grassi (analisi per gascromatografia)."
       }
     ],
     "meccanismi": [],
@@ -70,17 +69,7 @@
         ]
       }
     ],
-    "evidenzePerArea": [
-      {
-        "area": "immunita",
-        "livello": "preclinica",
-        "sintesi": "Attività antibatterica, antibiofilm e antiparassitaria in provetta, senza dati sull'uomo.",
-        "fonti": [
-          "gebreyohannes2024",
-          "buba2026"
-        ]
-      }
-    ],
+    "evidenzePerArea": [],
     "limiti": [
       "Nessuno studio sull'uomo.",
       "Pochi dati, solo in provetta."

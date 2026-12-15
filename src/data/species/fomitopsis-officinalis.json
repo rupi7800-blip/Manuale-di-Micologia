@@ -13,9 +13,7 @@
     }
   ],
   "nomiComuni": {
-    "it": [
-      "Agarico del larice"
-    ],
+    "it": [],
     "en": [
       "Agarikon",
       "Quinine conk"
@@ -29,7 +27,7 @@
     "muszynska2020",
     "bennett2026"
   ],
-  "sintesi": "Grande fungo perenne legnoso, a forma di zoccolo, che cresce soprattutto sul larice nelle foreste vecchie. Nella farmacia europea dei secoli passati era una droga molto raccolta; oggi è una specie minacciata. Non esiste alcuno studio sull'uomo: tutto ciò che si sa viene da laboratorio, da topi e ratti e dal pesce zebra, con risultati preliminari su tumori, infezioni e infiammazione. Le tossicità storiche (purga violenta) attribuite all'acido agarico non sono confermate dalle fonti consultate.",
+  "sintesi": "Grande fungo perenne legnoso, a forma di zoccolo, che cresce soprattutto sul larice nelle foreste vecchie. Secondo le rassegne, nella farmacia europea dei secoli passati era una droga molto raccolta; oggi è una specie minacciata. Non esiste alcuno studio sull'uomo: tutto ciò che si sa viene da laboratorio, da topi e ratti e dal pesce zebra, con risultati preliminari su tumori, infezioni e infiammazione. Le tossicità storiche (purga violenta) attribuite all'acido agarico non sono confermate dalle fonti consultate.",
   "ecologia": {
     "habitat": "Fungo arboricolo che forma grandi corpi fruttiferi su alberi vivi o morti, tronchi caduti e ceppi; legato a foreste vecchie e ad alberi secolari.",
     "substrato": "Associato soprattutto al larice (Larix); fungo della carie bruna del legno.",
@@ -55,7 +53,7 @@
   "tradizioni": [
     {
       "tradizione": "europea",
-      "sintesi": "Droga della farmacia e della medicina popolare europea del Settecento e dell'Ottocento, raccolta in grandi quantità. Le fonti consultate sono rassegne moderne: gli impieghi precisi (purgante, contro i sudori notturni, contro la tubercolosi, citazioni di Dioscoride) non sono stati confermati da fonti verificabili.",
+      "sintesi": "Secondo una rassegna, droga della farmacia e della medicina popolare europea del Settecento e dell'Ottocento, oggetto di raccolta di massa. Le fonti consultate sono rassegne moderne: gli impieghi precisi (purgante, contro i sudori notturni, contro la tubercolosi, citazioni di Dioscoride) non sono stati confermati da fonti verificabili.",
       "usi": [
         {
           "uso": "Uso nella farmacia e nella medicina popolare europea, con raccolta di massa (impiego per malattie polmonari in generale secondo una rassegna).",
@@ -137,7 +135,7 @@
         "onco": true
       },
       {
-        "slug": "ergosterolo",
+        "slug": "fenoli",
         "nome": "Steroli e composti fenolici",
         "classe": "Steroli, fenoli",
         "note": "Nel corpo fruttifero e nel micelio sono presenti ergosterolo, acido gallico, catechina, melatonina e altri; i fenoli sono più abbondanti nella parte apicale del cappello.",
@@ -315,9 +313,10 @@
     "note": "Specie minacciata, legata a foreste vecchie: non raccoglierla in natura. Prodotti commerciali a base di micelio hanno composizione diversa dal corpo fruttifero."
   },
   "termini": [
+    "cumarine",
+    "fenoli",
     "polisaccaridi",
-    "triterpenoidi",
-    "ergosterolo"
+    "triterpenoidi"
   ],
   "slug": "fomitopsis-officinalis"
 }

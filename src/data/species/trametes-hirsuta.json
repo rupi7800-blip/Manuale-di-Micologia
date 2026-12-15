@@ -38,9 +38,8 @@
     }
   ],
   "forme": [
-    "corpo-fruttifero",
     "micelio",
-    "estratto-alcolico"
+    "estratto-acquoso"
   ],
   "tradizioni": [],
   "lacune": [
@@ -129,8 +128,12 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Non esistono dati di sicurezza sull'uomo né studi di tossicità sull'animale. La degradazione enzimatica dell'aflatossina non prova la sicurezza del consumo.",
+    "sintesi": "Non esistono dati di sicurezza sull'uomo né studi di tossicità sull'animale. La degradazione enzimatica dell'aflatossina non prova la sicurezza del consumo. Un ceppo endofita attribuito alla specie produce in laboratorio lignani del tipo podofillotossina, sostanza tossica: non esistono dati che permettano di consumare il fungo o i suoi estratti.",
     "controindicazioni": [
+      {
+        "testo": "Non assumere il fungo né estratti: i lignani della podofillotossina trovati in un ceppo endofita sono tossici e non esiste alcuna indicazione d'uso sull'uomo.",
+        "fonti": []
+      },
       {
         "testo": "Gravidanza, allattamento, bambini, malattie del fegato o del rene: nessun dato; evitare senza indicazione medica.",
         "fonti": []
