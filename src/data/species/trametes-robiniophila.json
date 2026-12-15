@@ -26,7 +26,7 @@
     "ma2018",
     "li2022-35991644"
   ],
-  "sintesi": "Fungo della medicina tradizionale cinese, usato in oncologia come adiuvante sotto forma di granulato di estratto acquoso. È la specie con il maggior numero di studi clinici oncologici del manuale: un grande studio randomizzato (1044 pazienti) su carcinoma epatico dopo intervento, con meno recidive rispetto a nessun trattamento, e molti studi osservazionali e meta-analisi cinesi. Le prove restano limitate: gli studi sono quasi tutti cinesi, in aperto o retrospettivi, la qualità delle meta-analisi è bassa, e una meta-analisi di rete degli studi randomizzati non ha mostrato un beneficio significativo. Per tumori del colon-retto, del polmone e del seno triplo negativo non esistono studi randomizzati nelle fonti consultate.",
+  "sintesi": "Fungo della medicina tradizionale cinese, usato in oncologia come adiuvante sotto forma di granulato di estratto acquoso. Ha un grande studio randomizzato (1044 pazienti) su carcinoma epatico dopo intervento, con meno recidive rispetto a nessun trattamento, e molti studi osservazionali e meta-analisi cinesi. Le prove restano limitate: gli studi sono quasi tutti cinesi, in aperto o retrospettivi, la qualità delle meta-analisi è bassa, e una meta-analisi di rete degli studi randomizzati non ha mostrato un beneficio significativo. Per tumori del colon-retto, del polmone e del seno triplo negativo non esistono studi randomizzati nelle fonti consultate.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti consultati.",
     "substrato": "Non documentato; la parte usata è il corpo fruttifero essiccato.",
@@ -74,11 +74,13 @@
     "Identità: il titolo della meta-analisi ma2018 parla di Auricularia; qui è usata come studio sul Huaier perché nella letteratura consultata è catalogata sotto Trametes e il termine è «Huaier», ma l'identità del materiale studiato va confermata con il testo completo.",
     "Oncologia: nessuno studio randomizzato trovato per tumori del colon-retto, del polmone, del seno triplo negativo e del rene; per il colon-retto e il polmone ci sono solo dati di laboratorio e rassegne; per il rene nessun risultato. Alcuni studi clinici citati da fonti non sono stati letti.",
     "Conflitti di interesse e finanziamenti degli studi clinici: non verificati (i riassunti non li riportano). Il granulato è un prodotto commerciale cinese.",
-    "Dosi cliniche, durata e composizione standardizzata del granulato: non riportate nei riassunti letti; le dosi disponibili sono di topi e ratti.",
+    "Dosi cliniche, durata e composizione standardizzata del granulato: non riportate in modo sistematico nei riassunti letti. L'unica dose per l'uomo è quella di un singolo caso clinico (20 g tre volte al giorno) e non è un'indicazione d'uso; le altre dosi sono di topi e ratti.",
     "Stato regolatorio: una fonte lo definisce farmaco antitumorale «di classe I» in Cina; non è una fonte regolatoria e non è verificato.",
     "Numeri non confermati nei riassunti: gli intervalli di fiducia di alcune coorti, la direzione di un rapporto di rischio in uno studio sul seno (zhang2019) e il confronto di sopravvivenza a un anno di una meta-analisi (zhou2025) non sono riportati con chiarezza e non sono riportati qui.",
     "Interazioni farmacocinetiche: nessuno studio trovato; si conoscono solo associazioni testate negli studi.",
-    "Una correzione è stata pubblicata per lo studio di tossicità sui polisaccaridi (shi2026): il contenuto della correzione non è stato letto."
+    "Una correzione è stata pubblicata per lo studio di tossicità sui polisaccaridi (shi2026): il contenuto della correzione non è stato letto.",
+    "Psoriasi: lo studio di su2018 usa granuli chiamati Huaiqihuang; che siano il solo Huaier non è verificato (potrebbero essere una formula composta), per cui non è stata inserita un'area di evidenza cutanea.",
+    "Per i tumori diversi dal carcinoma epatocellulare dopo intervento l'evidenza è più debole (coorti retrospettive e meta-analisi di qualità bassa)."
   ],
   "ricerca": {
     "composti": [
@@ -150,7 +152,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato in doppio cieco in 4 settimane, con granulato di Huaier (nome Huaiqihuang nel riassunto) o placebo in aggiunta a un rimedio cinese per la psoriasi lieve-moderata: miglioramento significativo di PASI 50, 75 e 90, della superficie interessata, del giudizio medico e della qualità di vita dermatologica; il riassunto parla di effetto preliminare. Numero di partecipanti non riportato nel riassunto.",
+        "sintesi": "Studio randomizzato in doppio cieco di 4 settimane: granuli chiamati Huaiqihuang (HQH, che il riassunto identifica con Huaier) o placebo, in aggiunta a un rimedio cinese per la psoriasi lieve-moderata. L'identità e la composizione esatta del prodotto non sono verificate e potrebbe trattarsi di una formula composta: miglioramento significativo di PASI 50, 75 e 90, della superficie interessata, del giudizio medico e della qualità di vita dermatologica; il riassunto parla di effetto preliminare. Numero di partecipanti non riportato nel riassunto.",
         "fonti": [
           "su2018"
         ]
@@ -294,14 +296,6 @@
           "wang2026-42064805"
         ],
         "onco": true
-      },
-      {
-        "area": "cutaneo",
-        "livello": "clinica-preliminare",
-        "sintesi": "Un solo studio randomizzato in doppio cieco di 4 settimane nella psoriasi lieve-moderata, descritto come preliminare; il prodotto è un granulato di Huaier in associazione a un rimedio cinese.",
-        "fonti": [
-          "su2018"
-        ]
       }
     ],
     "limiti": [
@@ -361,7 +355,7 @@
         ]
       }
     ],
-    "note": "I dati di sicurezza riguardano il granulato commerciale negli studi clinici; i dati sul ratto riguardano il solo polisaccaride purificato. Non vale per estratti non standardizzati."
+    "note": "Prodotti acquistati online o importati possono avere composizione diversa dal granulato studiato. I dati di sicurezza riguardano il granulato commerciale negli studi clinici; i dati sul ratto riguardano il solo polisaccaride purificato. Non vale per estratti non standardizzati."
   },
   "termini": [
     "metaboliti-microbici",

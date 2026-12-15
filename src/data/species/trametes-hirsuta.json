@@ -128,11 +128,13 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Non esistono dati di sicurezza sull'uomo né studi di tossicità sull'animale. La degradazione enzimatica dell'aflatossina non prova la sicurezza del consumo. Un ceppo endofita attribuito alla specie produce in laboratorio lignani del tipo podofillotossina, sostanza tossica: non esistono dati che permettano di consumare il fungo o i suoi estratti.",
+    "sintesi": "Non esistono dati di sicurezza sull'uomo né studi di tossicità sull'animale. La degradazione enzimatica dell'aflatossina non prova la sicurezza del consumo. Non esistono dati che permettano di consumare il fungo o i suoi estratti. Un ceppo endofita (isolato da una pianta e coltivato) produce in laboratorio lignani del tipo podofillotossina, sostanza tossica; il fungo stesso non è stato analizzato per questo.",
     "controindicazioni": [
       {
-        "testo": "Non assumere il fungo né estratti: i lignani della podofillotossina trovati in un ceppo endofita sono tossici e non esiste alcuna indicazione d'uso sull'uomo.",
-        "fonti": []
+        "testo": "Non assumere il fungo né estratti: non esiste alcuna indicazione d'uso né dato di sicurezza sull'uomo. Per prudenza: in un ceppo endofita coltivato sono stati trovati lignani del tipo podofillotossina (tossici); non si sa se il fungo li contenga.",
+        "fonti": [
+          "puri2006"
+        ]
       },
       {
         "testo": "Gravidanza, allattamento, bambini, malattie del fegato o del rene: nessun dato; evitare senza indicazione medica.",

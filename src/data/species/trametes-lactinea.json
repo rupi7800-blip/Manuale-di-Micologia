@@ -152,8 +152,11 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione documentata. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare per terapie oncologiche.",
-        "fonti": [],
+        "testo": "L'acido trametenolico B isolato inibisce in laboratorio la glicoproteina P, la pompa che espelle alcuni farmaci (per esempio il paclitaxel), e ha ridotto la resistenza al paclitaxel in cellule di tumore della mammella. È un dato di provetta sul composto isolato, non sul fungo, e non è dimostrato sull'uomo: chi è in cura oncologica o assume farmaci espulsi da questa pompa deve parlarne con il medico.",
+        "fonti": [
+          "zhang2014-25289403",
+          "zhang2013"
+        ],
         "onco": true
       }
     ],

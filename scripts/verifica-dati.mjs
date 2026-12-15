@@ -69,7 +69,7 @@ for (const { file, dati: s } of specie) {
   };
 
   // Una specie senza uso tradizionale documentato è ammessa solo se la lacuna è dichiarata («Uso tradizionale: …»).
-  if (!s.tradizioni?.length && !(s.lacune ?? []).some((l) => l.startsWith('Uso tradizionale:')))
+  if (!s.tradizioni?.length && !(s.lacune ?? []).some((l) => l.trim().startsWith('Uso tradizionale:') && l.trim().length > 30))
     err(d, 'nessuna tradizione e nessuna lacuna «Uso tradizionale:»');
   for (const t of s.tradizioni ?? []) {
     if (!(t.tradizione in vocab.tradizioni)) err(d, `tradizione sconosciuta: ${t.tradizione}`);
