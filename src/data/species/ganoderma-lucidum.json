@@ -25,7 +25,7 @@
   "ecologia": {
     "habitat": "Boschi di latifoglie; ceppaie, base di tronchi vivi indeboliti o legno morto.",
     "substrato": "Legno di latifoglie (in Europa soprattutto querce e castagno); in coltivazione, segatura arricchita o tronchetti.",
-    "distribuzione": "Zone temperate e subtropicali dell'emisfero nord. In Europa il G. lucidum è raro; il Lingzhi usato come rimedio è quasi sempre di coltivazione asiatica.",
+    "distribuzione": "Zone temperate e subtropicali dell'emisfero nord. In Europa il G. lucidum non è comune; il Lingzhi usato come rimedio è quasi sempre di coltivazione asiatica.",
     "coltivazione": "Coltivato industrialmente in Cina, Giappone e Corea su tronchetti o substrati di segatura."
   },
   "partiUsate": [
@@ -86,12 +86,13 @@
     ],
     "meccanismi": [
       { "testo": "I polisaccaridi agiscono su linfociti B e T, cellule dendritiche, macrofagi e cellule NK; a questi effetti immunitari si aggiungono, nei modelli, azioni antiangiogeniche e citotossiche dirette.", "fonti": ["xu2011"] },
-      { "testo": "Il fungo contiene circa 400 composti bioattivi, tra cui triterpenoidi, polisaccaridi, nucleotidi e steroli. Le prove più convincenti si riferiscono a saggi con composti puri, non agli estratti grezzi.", "fonti": ["sanodiya2009", "paterson2006"] }
+      { "testo": "Il fungo contiene circa 400 composti bioattivi, tra cui triterpenoidi, polisaccaridi, nucleotidi e steroli.", "fonti": ["sanodiya2009"] },
+      { "testo": "Secondo la rassegna di Paterson, molti effetti attribuiti al fungo non sono stati verificati scientificamente: le prove più convincenti riguardano saggi con composti puri, non gli estratti grezzi.", "fonti": ["paterson2006"] }
     ],
     "studi": [
       { "tipo": "revisione", "sintesi": "Revisione Cochrane in pazienti oncologici: 5 studi randomizzati, di qualità metodologica scadente. Rispetto alla sola chemio-radioterapia, l'aggiunta di G. lucidum si associa a una percentuale lievemente maggiore di CD3, CD4 e CD8 e, in 4 studi, a una migliore qualità di vita. Non è dimostrato alcun effetto sulla sopravvivenza.", "fonti": ["jin2016"] },
       { "tipo": "umano", "sintesi": "Studio crossover in doppio cieco su 18 adulti sani (4 settimane, 1,44 g/die di Lingzhi): nessuna variazione significativa dei biomarcatori antiossidanti, lipidici, immunitari e infiammatori. Nessun segno di tossicità epatica, renale o sul DNA.", "fonti": ["wachtel2004"] },
-      { "tipo": "animale", "sintesi": "Studi in vitro e in vivo sui polisaccaridi indicano effetti antitumorali mediati da immunomodulazione, azione antiangiogenica e citotossicità diretta; molte domande restano aperte.", "fonti": ["xu2011"] }
+      { "tipo": "revisione", "sintesi": "Rassegna di studi in vitro e in vivo sui polisaccaridi indicano effetti antitumorali mediati da immunomodulazione, azione antiangiogenica e citotossicità diretta; molte domande restano aperte.", "fonti": ["xu2011"] }
     ],
     "evidenzePerArea": [
       { "area": "immunita", "livello": "clinica-preliminare", "sintesi": "Modesto aumento dei linfociti T in pazienti oncologici in studi di qualità scarsa; nessun effetto significativo in volontari sani sull'insieme dei marcatori misurati.", "fonti": ["jin2016", "wachtel2004"] },
@@ -123,7 +124,7 @@
       { "testo": "Lievi: nausea e insonnia, riportate in uno degli studi inclusi nella revisione Cochrane; nessuna tossicità ematologica o epatica significativa negli studi analizzati.", "fonti": ["jin2016"] },
       { "testo": "Epatite acuta dopo assunzione di preparazioni in polvere: caso a Hong Kong (2004), caso fatale in Thailandia (2007; secondo gli autori anche con altri farmaci e dopo passaggio dal decotto alla polvere) e caso in un uomo che consumava anche alcol (2023, risolto con terapia di supporto).", "fonti": ["yuen2004", "wanmuang2007", "guedikian2023"] }
     ],
-    "note": "La sicurezza a lungo termine e la qualità dei prodotti commerciali (identità della specie, contaminanti, standardizzazione) non sono garantite."
+    "note": "Se compaiono ittero, urine scure, dolore addominale o forte nausea durante l'assunzione, sospendi il prodotto e rivolgiti subito al medico. La sicurezza a lungo termine e la qualità dei prodotti commerciali (identità della specie, contaminanti, standardizzazione) non sono garantite."
   },
   "termini": ["qi", "shen", "meridiano-cuore", "meridiano-polmone", "meridiano-fegato", "meridiano-rene", "natura-neutra", "sapore-dolce", "zhi", "beta-glucani"]
 }

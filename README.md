@@ -52,7 +52,7 @@ Richiede Node 22 o superiore.
 
 1. Su GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 2. Fai push sul branch `main`: il workflow esegue verifica dati, typecheck e build, poi pubblica.
-3. L'indirizzo sarà `https://<utente>.github.io/<repository>/`. `SITE_URL` e `BASE_PATH` sono impostati dal workflow, quindi non serve configurare nulla.
+3. L'indirizzo sarà `https://<utente>.github.io/<repository>/`. `SITE_URL` e `BASE_PATH` sono impostati dal workflow, quindi non serve configurare nulla. Se il repository si chiamasse `<utente>.github.io`, il sito starebbe alla radice: in quel caso imposta `BASE_PATH: /` nel workflow.
 
 ## Stato dei contenuti
 

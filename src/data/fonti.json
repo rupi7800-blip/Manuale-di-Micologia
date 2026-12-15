@@ -24,12 +24,12 @@
     "citazione": "Farmacopea della Repubblica Popolare Cinese (中华人民共和国药典), voce Lingzhi 灵芝 (Ganoderma): sapore dolce, natura neutra, entra nei meridiani di Cuore, Polmone, Fegato e Rene; 'tonifica il Qi, calma lo Shen, ferma la tosse, allevia l'affanno'.",
     "anno": "edizione da precisare",
     "verifica": "da-verificare",
-    "nota": "Non è una fonte storica ma testo normativo moderno della medicina cinese. Precisare l'edizione consultata."
+    "nota": "Non è una fonte storica ma testo normativo moderno della medicina cinese. Precisare l'edizione consultata. La voce Lingzhi può comprendere anche Ganoderma sinense."
   },
   {
     "id": "zhonghua-bencao-houtougu",
     "tipo": "antica",
-    "categoria": "classico",
+    "categoria": "compendio",
     "citazione": "Zhonghua Bencao 中华本草 (Materia Medica della Cina), 1999, voce sul Houtougu 猴头菌 (Hericium erinaceus): natura dolce e neutra; usato per debolezza dello stomaco, indigestione e stanchezza.",
     "anno": "1999",
     "verifica": "da-verificare",

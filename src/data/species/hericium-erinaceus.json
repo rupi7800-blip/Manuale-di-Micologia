@@ -66,7 +66,8 @@
       { "testo": "Le rassegne descrivono effetti neuroprotettivi, antinfiammatori e antiossidanti nei modelli cellulari e animali, e raccomandano standardizzazione dei preparati e ulteriori studi clinici.", "fonti": ["szucko2023", "friedman2015"] }
     ],
     "studi": [
-      { "tipo": "in-vitro", "sintesi": "Estratto etanolico di H. erinaceus: aumento dell'NGF in cellule 1321N1 e dell'mRNA di NGF nell'ippocampo di topi nutriti con polvere al 5% per 7 giorni.", "fonti": ["mori2008"] },
+      { "tipo": "in-vitro", "sintesi": "Estratto etanolico di H. erinaceus: aumento di espressione e secrezione di NGF in cellule 1321N1 (astrocitoma umano).", "fonti": ["mori2008"] },
+      { "tipo": "animale", "sintesi": "Topi nutriti per 7 giorni con mangime al 5% di polvere di H. erinaceus: aumento dell'mRNA di NGF nell'ippocampo.", "fonti": ["mori2008"] },
       { "tipo": "umano", "sintesi": "Studio in doppio cieco su 30 adulti di 50-80 anni con lieve deficit cognitivo: 3 g/die di polvere per 16 settimane. Il gruppo trattato ha ottenuto punteggi cognitivi più alti alle settimane 8, 12 e 16; quattro settimane dopo la sospensione i punteggi sono calati significativamente. Nessun effetto avverso negli esami di laboratorio.", "fonti": ["mori2009"] },
       { "tipo": "umano", "sintesi": "Studio pilota in doppio cieco in pazienti con Alzheimer lieve: 49 settimane di micelio arricchito in erinacina A. Miglioramento di MMSE, CASI e IADL rispetto al placebo; quattro ritiri per disturbi addominali, nausea ed eruzione cutanea.", "fonti": ["li2020"] },
       { "tipo": "umano", "sintesi": "Studio pilota su 41 adulti sani di 18-45 anni (1,8 g/die): risposta più rapida al test di Stroop un'ora dopo la dose; dopo 28 giorni una tendenza non significativa (p = 0,051) a minor stress percepito. Campione piccolo, risultati da prendere con cautela.", "fonti": ["docherty2023"] }
@@ -77,7 +78,7 @@
       { "area": "vitalita", "livello": "tradizionale", "sintesi": "Uso tradizionale come tonico generale; nessuno studio verificato incluso.", "fonti": ["zhonghua-bencao-houtougu"] }
     ],
     "limiti": [
-      "Numeri ridotti (da 30 a 41 partecipanti negli studi sul corpo fruttifero) e durata breve.",
+      "Campioni piccoli (30 e 41 partecipanti nei due studi che riportano il dato nell'abstract) e durata breve.",
       "Alcuni autori sono affiliati ai produttori dei preparati testati: serve una replicazione indipendente.",
       "Gli studi usano preparati diversi (polvere di corpo fruttifero, micelio arricchito in erinacina A) e non sono sovrapponibili.",
       "L'aumento dell'NGF in coltura o nel topo non dimostra un beneficio cognitivo nell'uomo.",
