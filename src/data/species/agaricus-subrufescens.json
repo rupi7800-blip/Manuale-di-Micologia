@@ -55,7 +55,7 @@
   ],
   "tradizioni": [
     {
-      "tradizione": "europea",
+      "tradizione": "brasiliana",
       "sintesi": "Nessun uso tradizionale ben documentato. Le rassegne parlano genericamente di medicina brasiliana e orientale, ma una fonte web afferma che non esiste uso tradizionale documentato nella pratica brasiliana: il conflitto non è risolto.",
       "usi": [
         {
@@ -73,7 +73,8 @@
   "lacune": [
     "Nessun uso tradizionale verificato: la tradizione attribuita al fungo è in gran parte commerciale e recente.",
     "Famiglia e nome giapponese sono forme standard da confermare su fonti primarie.",
-    "Nessuna revisione sistematica o meta-analisi dedicata."
+    "Nessuna revisione sistematica o meta-analisi dedicata.",
+    "Sicurezza: non sono stati verificati su PubMed i dati sull'agaritina (composto con dubbi di genotossicità) né gli avvisi regolatori giapponesi sui prodotti a base di A. blazei; vanno cercati in fonti primarie prima di dichiarare il profilo di sicurezza."
   ],
   "ricerca": {
     "composti": [
@@ -195,6 +196,12 @@
     "sintesi": "Una revisione clinica sulla medicina tradizionale cinese lo cita tra i prodotti noti o potenzialmente epatotossici: per le sostanze di quella rassegna sono descritti casi gravi, ma nulla di specifico su A. blazei è stato letto nel dettaglio. I dati sono misti per adulterazioni e identificazioni errate; gli studi animali mostrano invece protezione del fegato.",
     "controindicazioni": [
       {
+        "testo": "Malattie del fegato, tumori in terapia o uso di farmaci epatotossici: evitare senza parere medico, per il rischio di danno epatico segnalato in casi clinici.",
+        "fonti": [
+          "mukai2006"
+        ]
+      },
+      {
         "testo": "Per prudenza (dati incerti): malattie del fegato o uso di farmaci epatotossici, cautela e parere medico. La fonte è una rassegna generale; nulla di specifico su A. blazei è stato letto nel dettaglio.",
         "fonti": [
           "teschke2014"
@@ -223,6 +230,12 @@
         "testo": "Revisione clinica sulla medicina tradizionale cinese: A. blazei tra gli elementi noti o potenzialmente epatotossici; qualità dei dati mista, nessun caso specifico letto nel dettaglio.",
         "fonti": [
           "teschke2014"
+        ]
+      },
+      {
+        "testo": "Tre pazienti oncologici con grave danno epatico durante l'assunzione di estratto di Agaricus blazei, due deceduti per epatite fulminante; in una paziente il danno è ricomparso alla ripresa. Il nesso causale è stato giudicato probabile ma non certo (case report).",
+        "fonti": [
+          "mukai2006"
         ]
       }
     ],

@@ -161,7 +161,7 @@
       {
         "area": "oncologico",
         "livello": "clinica-preliminare",
-        "sintesi": "Effetti antitumorali dimostrati nel modello animale; negli studi umani la frazione D ha ridotto effetti avversi e migliorato qualità di vita senza prove di maggiore sopravvivenza.",
+        "sintesi": "Effetti antitumorali osservati nel modello animale; negli studi umani la frazione D ha ridotto effetti avversi e migliorato qualità di vita senza prove di maggiore sopravvivenza.",
         "fonti": [
           "zhaof2021",
           "hu2022",
@@ -194,9 +194,11 @@
     ],
     "interazioni": [
       {
-        "tipo": "teorica",
-        "testo": "Nessuna interazione documentata nelle fonti consultate. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare con antidiabetici e anticoagulanti.",
-        "fonti": []
+        "tipo": "documentata",
+        "testo": "Segnalazione di un caso: aumento dell'INR in un paziente che assumeva estratto di maitake insieme a warfarin. Evitare l'associazione senza controllo medico degli esami della coagulazione; cautela anche con antidiabetici.",
+        "fonti": [
+          "hanselin2010"
+        ]
       }
     ],
     "effettiAvversi": [

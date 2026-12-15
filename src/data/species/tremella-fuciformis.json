@@ -156,7 +156,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo alimentare comune; nell'unico studio umano non sono stati riportati eventi avversi. Non esistono studi dedicati su allergie, tossicità o interazioni.",
+    "sintesi": "Fungo alimentare comune; nell'unico studio umano non sono stati riportati eventi avversi. Attenzione però alla conservazione: l'esemplare reidratato o conservato male può contenere acido bongkrekico, tossina prodotta da un batterio (Burkholderia gladioli pv. cocovenenans), con casi di intossicazione grave descritti in Cina. Non esistono studi dedicati su allergie o interazioni.",
     "controindicazioni": [
       {
         "testo": "Gravidanza e allattamento a dosi terapeutiche: dati assenti; per precauzione se ne sconsiglia l'uso.",
@@ -175,6 +175,13 @@
         "testo": "Nello studio su 56 persone (12 settimane) non sono stati riportati eventi avversi.",
         "fonti": [
           "gitsomboon2024"
+        ]
+      },
+      {
+        "testo": "Intossicazione da acido bongkrekico in funghi essiccati (tremella, orecchie di Giuda) ammollati troppo a lungo o conservati male: il batterio produttore è stato rilevato in campioni commerciali; gli autori consigliano di non consumare funghi ammollati per 24 ore o più. Mortalità riportata come alta e senza antidoto specifico.",
+        "fonti": [
+          "chen2025-bongkrekico",
+          "xiao2025-bgc"
         ]
       }
     ],

@@ -106,7 +106,8 @@
   "lacune": [
     "Il passo originale del Ben Cao Bei Yao e le indicazioni tibetane primarie non sono stati verificati.",
     "Non risulta in fonti verificate che il Shennong Bencao Jing registri questo fungo: non va attribuito a quel testo.",
-    "Nomi e uso in Kampo e nella tradizione coreana: da raccogliere."
+    "Nomi e uso in Kampo e nella tradizione coreana: da raccogliere.",
+    "Sicurezza: contaminazione da metalli pesanti (arsenico, piombo) nel prodotto commerciale non documentata con fonti verificate in questa scheda; è una lacuna, non un'assenza di rischio. Il prodotto «Cordyceps sinensis» in commercio è spesso micelio fermentato (es. Cs-4), non O. sinensis naturale."
   ],
   "ricerca": {
     "composti": [
@@ -265,8 +266,8 @@
     ],
     "interazioni": [
       {
-        "tipo": "documentata",
-        "testo": "Segnalazioni di sanguinamento gastrointestinale superiore con sertralina e Cordyceps sinensis in una revisione di segnalazioni su adattogeni e antidepressivi (1816 segnalazioni, 30 casi causali).",
+        "tipo": "teorica",
+        "testo": "Segnalazione da farmacovigilanza (revisione retrospettiva di cartelle cliniche): segnalazioni di sanguinamento gastrointestinale superiore con sertralina e Cordyceps sinensis in una revisione di segnalazioni su adattogeni e antidepressivi (1816 segnalazioni, 30 casi causali).",
         "fonti": [
           "siwek2023"
         ]

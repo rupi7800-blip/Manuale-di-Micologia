@@ -563,12 +563,13 @@
   {
     "id": "frontiers-chaga-2023",
     "tipo": "moderna",
-    "categoria": "altro",
-    "citazione": "Articolo di rassegna su Inonotus obliquus (Chaga), Frontiers in Pharmacology 2023, DOI 10.3389/fphar.2023.1273786. Citato dalla tradizione popolare russo-siberiana per vermi intestinali, tubercolosi e malattie epatiche.",
+    "categoria": "revisione",
+    "citazione": "Fordjour E, Manful CF, Javed R, Galagedara LW, Cuss CW, Cheema M, Thomas R. Chaga mushroom: a super-fungus with countless facets and untapped potential. Front Pharmacol. 2023;14:1273786.",
     "anno": "2023",
     "doi": "10.3389/fphar.2023.1273786",
-    "verifica": "da-verificare",
-    "nota": "Letto solo come estratto di ricerca web, non tramite PubMed: autori, titolo e passaggio sulla tradizione popolare vanno verificati."
+    "verifica": "pubmed",
+    "nota": null,
+    "pmid": "38116085"
   },
   {
     "tipo": "moderna",
@@ -1523,5 +1524,49 @@
     "pmid": "38244583",
     "verifica": "pubmed",
     "id": "kong2024"
+  },
+  {
+    "id": "hanselin2010",
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Hanselin MR, Vande Griend JP, Linnebur SA. INR elevation with maitake extract in combination with warfarin. Ann Pharmacother. 2010;44(1):223-4.",
+    "pmid": "20040699",
+    "doi": "10.1345/aph.1M510",
+    "anno": "2010",
+    "verifica": "pubmed",
+    "nota": null
+  },
+  {
+    "id": "mukai2006",
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Mukai H, Watanabe T, Ando M, Katsumata N. An alternative medicine, Agaricus blazei, may have induced severe hepatic dysfunction in cancer patients. Jpn J Clin Oncol. 2006;36(12):808-10.",
+    "pmid": "17105737",
+    "doi": "10.1093/jjco/hyl108",
+    "anno": "2006",
+    "verifica": "pubmed",
+    "nota": null
+  },
+  {
+    "id": "chen2025-bongkrekico",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Chen XL, Yuan Q, Sun Y, Zhang D, Fu JB, Li LL. Forensic Research Progress on Bongkrekic Acid Poisoning. Fa Yi Xue Za Zhi. 2025;41(2):111-119.",
+    "pmid": "40813078",
+    "doi": "10.12116/j.issn.1004-5619.2024.440206",
+    "anno": "2025",
+    "verifica": "pubmed",
+    "nota": null
+  },
+  {
+    "id": "xiao2025-bgc",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Xiao Q, Dai C, Hong X, et al. Isolation and Identification of Burkholderia gladioli pathovar cocovenenans from Black Fungus and Characteristics of the Bon Gene Cluster - Shanghai Municipality, China, 2023. China CDC Wkly. 2025;7(25):869-873.",
+    "pmid": "40620660",
+    "doi": "10.46234/ccdcw2025.143",
+    "anno": "2025",
+    "verifica": "pubmed",
+    "nota": null
   }
 ]

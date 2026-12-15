@@ -87,7 +87,7 @@
         "slug": "beta-glucani",
         "nome": "Beta-glucani",
         "classe": "Polisaccaridi",
-        "note": "Secondo una revisione dei polisaccaridi alimentari, i glucani di T. versicolor hanno migliorato sopravvivenza e immunità in studi su pazienti oncologici (la rassegna ha autori legati a un'azienda di integratori)."
+        "note": "Polisaccaridi (PSK e PSP) legati alla proteina; i dati clinici sul loro uso come adiuvanti sono riassunti nella sezione degli studi, con certezza bassa."
       }
     ],
     "meccanismi": [
@@ -194,7 +194,7 @@
     "limiti": [
       "La maggior parte delle prove riguarda prodotti specifici (PSK giapponese, gel vaginale), non il fungo intero.",
       "Le prove oncologiche sono di certezza bassa o molto bassa (Cochrane 2022).",
-      "Possibili conflitti di interesse: autori con legami con aziende in alcune rassegne; la dichiarazione FIGO critica la promozione commerciale dei gel.",
+      "Possibili conflitti di interesse: possibili legami di alcuni autori con aziende (da verificare); la dichiarazione FIGO critica la promozione commerciale dei gel.",
       "Nessuna prova di efficacia dell'uso tradizionale nelle fonti consultate."
     ]
   },
