@@ -1,0 +1,273 @@
+{
+  "nomeScientifico": "Amanita muscaria",
+  "autoreTassonomico": "(L.) Lam.",
+  "famiglia": "Amanitaceae",
+  "sinonimi": [
+    {
+      "nome": "Amanita muscaria sensu lato",
+      "nota": "Complesso di specie: una filogeografia distingue tre cladi geografici (eurasiatico, eurasiatico-alpino, nordamericano) e speciazione criptica. Amanita pantherina NON è un sinonimo: è una specie distinta con una sindrome tossica diversa."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Fly agaric"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Per questa specie il manuale non offre indicazioni d'uso: la scheda è una nota di sicurezza e di normativa. I nomi italiano (ovolo malefico), cinese e giapponese non sono confermati dalle fonti PubMed consultate. La distinzione da Amanita regalis non è stata documentata da fonti lette.",
+  "fontiNota": [
+    "geml2006",
+    "michelot2003"
+  ],
+  "sintesi": "Fungo velenoso dal cappello rosso con puntini bianchi, che contiene acido ibotenico e muscimolo (psicoattivi, neurotossici) e muscarina in quantità variabile. Il manuale lo tratta solo come nota di sicurezza: nei casi clinici l'intossicazione può dare confusione, agitazione, depressione del sistema nervoso, vomito e, nei casi più gravi, insufficienza respiratoria; è documentato almeno un decesso. Non esistono studi clinici sull'uomo né usi medicinali dimostrati. Gli studi preclinici (glucani, muscimolo) sono di laboratorio. I prodotti commerciali (gommose, cioccolatini) hanno spesso un contenuto diverso dall'etichetta e sono stati associati a intossicazioni.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico: vive in simbiosi con le radici di alberi (in esperimenti di laboratorio abete e pioppo).",
+    "substrato": "Suolo forestale, in simbiosi con le radici.",
+    "distribuzione": "Nei cladi studiati: Europa, Asia, Africa, Australia, Nuova Zelanda, Nord, Centro e Sud America (in alcune aree come specie introdotta).",
+    "coltivazione": "Non coltivato per uso medicinale; le fonti trattano raccolte spontanee e prodotti commerciali."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Base di preparazioni tradizionali locali (cattura di mosche in Slovenia) e di prodotti commerciali. Non è un'indicazione d'uso."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico",
+    "polvere"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale documentato con dettagli nelle fonti lette. Sono documentati un uso locale per catturare le mosche (interviste in Slovenia) e un'ipotesi storica non confermata sul «soma» vedico; l'uso sciamanico siberiano non è documentato in PubMed.",
+    "Nomi italiano (ovolo malefico), cinese e giapponese: non confermati.",
+    "Oncologia: solo studi su cellule e topi; nessuno studio clinico su pazienti oncologici.",
+    "Studi sull'uomo: solo casi clinici e serie di casi di intossicazione; nessuna sperimentazione clinica.",
+    "Normativa in Italia: non descritta da fonti PubMed; da verificare presso le autorità sanitarie.",
+    "Interazioni farmacologiche, gravidanza, allattamento, insufficienza renale o epatica: nessun dato.",
+    "Distinzione da Amanita regalis e confusione con Amanita phalloides: non documentate dalle fonti lette.",
+    "Citazioni: per molte fonti nei metadati letti compare il primo autore con «et al.»: elenco completo degli autori da verificare in PubMed."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "isossazoli",
+        "nome": "Acido ibotenico e muscimolo",
+        "classe": "Isossazoli neuroattivi",
+        "note": "L'acido ibotenico agisce sui recettori del glutammato (NMDA) e si converte in muscimolo con essiccazione o riscaldamento; il muscimolo è un potente agonista GABAergico. Dallo studio del muscimolo derivano inibitori della ricaptazione del GABA (acido nipecotico, base della tiagabina, antiepilettico).",
+        "fonti": [
+          "gunther2026",
+          "krogsgaard2000",
+          "savickaite2025"
+        ]
+      },
+      {
+        "slug": "muscarina",
+        "nome": "Muscarina",
+        "classe": "Alcaloide colinergico",
+        "note": "0,004-0,043% nei campioni analizzati contro lo 0,0003% del valore storico di riferimento; sintomi colinergici da lievi a moderati con 1-20 g di fungo secco in un'indagine su 53 persone.",
+        "fonti": [
+          "feeney2025"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Glucani e galattani",
+        "classe": "Polisaccaridi",
+        "note": "Un β-glucano ramificato (1→3) ha mostrato attività antitumorale in topi con sarcoma 180; un α-galattano e un β-glucano hanno ridotto in vitro la vitalità di cellule di melanoma B16-F10.",
+        "fonti": [
+          "kiho1992",
+          "zavadinack2021"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I sintomi si spiegano con l'azione dell'acido ibotenico (eccitazione glutammatergica) e del muscimolo (inibizione GABAergica): confusione e agitazione, ma anche depressione del sistema nervoso centrale; la muscarina può aggiungere sintomi colinergici.",
+        "fonti": [
+          "gunther2026",
+          "vendramin2014",
+          "feeney2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Serie osservazionale di 32 pazienti con A. muscaria e 17 con A. pantherina: con A. muscaria più confusione (26/32) e agitazione (20/32) che con A. pantherina (8/17 e 5/17).",
+        "fonti": [
+          "vendramin2014"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Revisione di 34 casi di un centro antiveleni statunitense (2002-2016): 25 sintomatici, nessun decesso, 5 intubati; sintomi gastrointestinali nel 35% con A. muscaria e depressione del sistema nervoso nel 35%.",
+        "fonti": [
+          "moss2019"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "362 esposizioni a edibili psicoattivi a base di funghi (2023-2024, centri antiveleni statunitensi): 58% intenzionali; confusione e depressione del sistema nervoso associate al ricovero; nessun decesso.",
+        "fonti": [
+          "jorgenson2026"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Casi gravi: un uomo di 44 anni con arresto cardiopolmonare circa 10 ore dopo aver mangiato 4-5 cappelli secchi, morto dopo 9 giorni; un uomo di 75 anni intubato e guarito. Una coppia di anziani con sintomi colinergici trattata con atropina e guarita.",
+        "fonti": [
+          "meisel2022",
+          "stoevagrigorova2025"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Quattro casi in Lituania (2023) con tremori, insufficienza respiratoria, vertigini e paranoia, tutti dimessi stabili; una diciassettenne con un prodotto commerciale contaminato da muscimolo ha avuto mioclonie resistenti alle benzodiazepine e intubazione, con recupero in 8 ore.",
+        "fonti": [
+          "savickaite2025",
+          "ebbens2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Cinque giovani con allucinazioni (una ragazza con perdita di coscienza, dimessa dopo 4 giorni); un uomo di 48 anni con psicosi paranoide di 5 giorni dopo aver scambiato il fungo per Amanita caesarea.",
+        "fonti": [
+          "satora2005",
+          "brvar2006"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "9 bambini (8 con A. pantherina, 1 con A. muscaria): sintomi dopo 30-180 minuti, convulsioni o mioclonie in 4, recupero completo in tutti.",
+        "fonti": [
+          "benjamin1992"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Analisi qualitativa di 998 post e 9.542 commenti online: più esperienze positive che avverse; sono racconti non verificati, senza studi clinici, e non indicano sicurezza.",
+        "fonti": [
+          "hartwig2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con endotossiemia: il muscimolo riduce TNF-α, IL-1β, IL-12 e NO, aumenta IL-10 e la sopravvivenza (dose non letta nel riassunto).",
+        "fonti": [
+          "li2022-35856422"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con sarcoma 180: un β-glucano ramificato con attività antitumorale (1992).",
+        "fonti": [
+          "kiho1992"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su chimica, biologia, tossicologia e sul quadro clinico dell'intossicazione; i dati umani robusti sono solo per la psilocibina, non per Amanita muscaria.",
+        "fonti": [
+          "michelot2003",
+          "stoevagrigorova2025",
+          "gunther2026",
+          "gawlowska2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi con attività antitumorale in topi (sarcoma 180) e su cellule di melanoma in vitro; nessun dato clinico.",
+        "fonti": [
+          "kiho1992",
+          "zavadinack2021"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico: le evidenze umane sono casi e serie retrospettive di intossicazione, con dosi non standardizzate.",
+      "Le quantità sono riferite in cappelli o grammi secchi, con grande variabilità tra raccolte: non sono soglie di sicurezza.",
+      "Il contenuto dei prodotti commerciali non corrisponde spesso all'etichetta.",
+      "Solo studi preclinici in oncologia.",
+      "Molti riassunti sono stati letti in forma parziale."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo tossico: il manuale non ne raccomanda l'uso, né come alimento né come rimedio né come psicoattivo. Dopo l'ingestione i sintomi compaiono in genere entro 30 minuti-3 ore: confusione, agitazione o depressione del sistema nervoso, vomito, convulsioni nei bambini, insufficienza respiratoria nei casi gravi; è documentato un decesso. In caso di ingestione chiamare subito un centro antiveleni (in Italia il numero di emergenza è il 112) o andare al pronto soccorso portando un campione del fungo.",
+    "controindicazioni": [
+      {
+        "testo": "Non consumare: nessuna dose è dimostrata sicura. Le quantità riportate nei casi (1-20 g secchi con sintomi lievi-moderati; 4-5 cappelli secchi nel caso letale) non sono soglie di sicurezza.",
+        "fonti": [
+          "feeney2025",
+          "meisel2022"
+        ]
+      },
+      {
+        "testo": "Bambini, persone con disturbi psichiatrici o neurologici, gravidanza e allattamento: rischio maggiore o dati assenti; evitare. Una psicosi di 5 giorni è stata descritta dopo l'ingestione.",
+        "fonti": [
+          "brvar2006",
+          "benjamin1992"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato sull'uomo; non usare al posto delle cure né in aggiunta.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata: ricerca specifica non eseguita. Plausibili interazioni con farmaci sedativi, anticolinergici, benzodiazepine e serotoninergici (non verificate). Una revisione segnala interazioni con il citocromo P450 per i funghi psicoattivi in generale.",
+        "fonti": [
+          "gawlowska2026"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Sintomi gastrointestinali, depressione ed eccitazione del sistema nervoso, confusione e agitazione.",
+        "fonti": [
+          "moss2019",
+          "vendramin2014",
+          "jorgenson2026"
+        ]
+      },
+      {
+        "testo": "Sintomi colinergici e insufficienza respiratoria acuta, la complicanza più pericolosa.",
+        "fonti": [
+          "stoevagrigorova2025",
+          "lukasik2011"
+        ]
+      },
+      {
+        "testo": "Decesso documentato dopo arresto cardiopolmonare.",
+        "fonti": [
+          "meisel2022"
+        ]
+      },
+      {
+        "testo": "Convulsioni o mioclonie in 4 bambini su 9.",
+        "fonti": [
+          "benjamin1992"
+        ]
+      }
+    ],
+    "note": "Scambio con commestibili: un uomo ha mangiato Amanita muscaria credendola Amanita caesarea; Amanita pantherina può essere scambiata con specie commestibili. Prodotti commerciali (gommose, cioccolatini): in due prodotti che dichiaravano Amanita muscaria non sono stati rilevati acido ibotenico né muscimolo, ma psilocina e triptamine; un prodotto «medicinale» ritirato per contaminazione da muscimolo ha causato intossicazione in una diciassettenne. Normativa: secondo i riassunti, negli Stati Uniti la FDA considera il fungo e i suoi componenti additivi non approvati; nell'Unione Europea è largamente non regolato e segnalato come rischio emergente da EFSA. La normativa italiana non è descritta nelle fonti: da verificare con le autorità sanitarie. Il trattamento in ospedale è sintomatico (sostegno respiratorio, benzodiazepine per agitazione o mioclonie, atropina nei casi colinergici)."
+  },
+  "termini": [
+    "isossazoli",
+    "muscarina",
+    "polisaccaridi"
+  ],
+  "slug": "amanita-muscaria"
+}

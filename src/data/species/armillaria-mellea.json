@@ -1,0 +1,316 @@
+{
+  "nomeScientifico": "Armillaria mellea",
+  "autoreTassonomico": "(Vahl) P. Kumm.",
+  "famiglia": "da confermare",
+  "sinonimi": [
+    {
+      "nome": "Armillaria mellea sensu lato",
+      "nota": "Complesso di specie: molti isolati storici erano indicati solo come A. mellea prima della distinzione molecolare. Armillaria gallica e Armillaria ostoyae sono specie distinte: i dati su di esse non vanno attribuiti ad A. mellea."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Honey mushroom",
+      "Honey fungus"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Molti studi cinesi chiamano «A. mellea» isolati che potrebbero appartenere ad altre specie del complesso (A. gallica, A. ostoyae). I risultati vanno letti come riferiti al complesso, non alla sola specie in senso stretto. I nomi italiani «chiodino» e «famigliola gialla» non sono confermati dalle fonti consultate.",
+  "fontiNota": [
+    "zhang2026-42554878"
+  ],
+  "sintesi": "Fungo che cresce in gruppi sul legno, parassita di molti alberi e partner simbiotico dell'orchidea cinese Gastrodia elata. È raccolto come alimento, ma in una serie di 18 casi di un centro antiveleni americano ha causato disturbi gastrointestinali (vomito, diarrea) nell'83% dei casi, anche quando era stato cotto. Va inoltre distinto da specie velenose simili (Galerina, Gymnopilus, Cortinarius, Inocybe). Non esistono studi clinici sull'uomo: gli effetti studiati (antitumorali, sul sonno, sulla memoria, sull'acido urico) sono su cellule, topi e ratti. Le compresse di micelio per vertigini ed emicrania non sono confermate da PubMed.",
+  "ecologia": {
+    "habitat": "Fungo del legno, saprofita e parassita di alberi e piante legnose; il micelio penetra il legno con cordoni (rizomorfi).",
+    "substrato": "Legno di piante legnose, anche come patogeno delle radici (marciume radicale; descritto nei frutteti di pero).",
+    "distribuzione": "Il genere Armillaria è diffuso in tutto il mondo; la distribuzione precisa di A. mellea in senso stretto non è confermata dalle fonti.",
+    "coltivazione": "Il micelio si coltiva in fermentazione liquida per ottenere polisaccaridi e liquidi di coltura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento raccolto; fonte di polisaccaridi e indoli studiati."
+    },
+    {
+      "parte": "Micelio e liquido di fermentazione",
+      "nota": "Usati negli studi su roditori e in prodotti cinesi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "In Cina è descritto come fungo medicinale e alimentare; secondo un testo antico citato in uno studio sarebbe usato per «disperdere il vento, rimuovere le ostruzioni dei meridiani, rafforzare tendini e ossa e calmare il vento del fegato», e come rimedio popolare per l'insonnia da secoli. Sono citazioni di introduzioni di studi moderni, senza dettagli di preparazione: certezza bassa o media.",
+      "usi": [
+        {
+          "uso": "Vento, ostruzione dei meridiani, tendini e ossa; insonnia; vertigini ed epilessia (rimedio popolare cinese e asiatico, senza dettagli).",
+          "aree": [
+            "sonno-stress",
+            "neurocognitivo"
+          ],
+          "fonti": [
+            "li2016",
+            "yao2022",
+            "zhang2021-31135223"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Compresse di micelio di A. mellea per vertigini ed emicrania (uso cinese): nessuna fonte PubMed trovata; non confermate.",
+    "Nomi: italiano (chiodino, famigliola gialla), cinese (蜜环菌) e giapponese non confermati da fonti consultate; famiglia e sinonimo Armillariella mellea da confermare.",
+    "Uso in altre tradizioni (kampo, coreana, ayurveda, sciamanica, tibetana, russa, brasiliana): non trovato.",
+    "Oncologia: solo studi su cellule e animali; nessuno studio clinico su pazienti oncologici.",
+    "Sicurezza: la frequenza di scambio con Galerina e altre specie velenose non è documentata da studi; nessun dato sulla tossicità cronica o sul micelio.",
+    "Studi sull'uomo: nessuno sperimentale; solo casi di intossicazione.",
+    "Un lavoro del 2026 su una «hazel mushroom» (saponine) non specifica la specie di Armillaria: non attribuito."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (AMP)",
+        "classe": "Polisaccaridi",
+        "note": "Polisaccaridi idrosolubili dal corpo fruttifero (per esempio 4,6×10^5 Da, carboidrati 94,8%) e dal micelio; nei topi glucosio 83,7%, galattosio 9,2%, mannosio 3,4%. Studiati su stanchezza, memoria, sistema immunitario e cellule tumorali; dati solo preclinici.",
+        "fonti": [
+          "wu2012",
+          "li2022-35924065",
+          "wang2026-41619881",
+          "li2023b",
+          "ren2023"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "melleolidi",
+        "nome": "Esteri sesquiterpenici arilici (melleolidi)",
+        "classe": "Sesquiterpeni arilici",
+        "note": "Armillaridina IC50 3,0 µM su cellule Jurkat; 4-O-metilarmillaridina 4,1 µM; armillarikin induce apoptosi in linee di carcinoma epatico (Huh7, HA22T, HepG2); le melleolidi inibiscono la 5-lipossigenasi umana in vitro. Dati di laboratorio.",
+        "fonti": [
+          "bohnert2011",
+          "chen2016",
+          "liu2015",
+          "konig2019",
+          "misiek2009"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli esteri sesquiterpenici arilici (armillaridina, armillarikin) inducono in cellule di tumore epatico e di esofago apoptosi o morte per autofagia e, per l'armillaridina, un effetto radiosensibilizzante in vitro. Sono dati su cellule: non provano nulla sul fungo mangiato.",
+        "fonti": [
+          "chen2016",
+          "leu2019",
+          "chi2013"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I polisaccaridi riducono nel topo stanchezza, depressione sperimentale e deficit di memoria da invecchiamento indotto, e proteggono cellule nervose HT22 dall'apoptosi da glutammato; l'estratto di micelio aumenta il sonno REM e NREM nel ratto.",
+        "fonti": [
+          "wang2026-41619881",
+          "han2026-43062613",
+          "li2022-35924065",
+          "an2017",
+          "li2021-34068650"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Nessuno studio sperimentale (randomizzato, coorte) sull'uomo trovato. I soli dati sull'uomo sono casi di intossicazione.",
+        "fonti": [
+          "feldman2026"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie di 18 casi di avvelenamento da Armillaria raccolti da un centro antiveleni del Wisconsin (2000-2025): 15 (83%) con disturbi gastrointestinali; esordio mediano 3,5 ore (0,25-7,5), risoluzione mediana 8,75 ore (2-41); 5 visite al pronto soccorso, un breve ricovero; nessun decesso; i disturbi comparvero nonostante la cottura; solo metà dei casi era confermata da un micologo; alcuni casi indicati come Armillaria erano in realtà Gymnopilus con psilocibina.",
+        "fonti": [
+          "feldman2026"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico di intossicazione colinergica (pupille ristrette, bradicardia, sudorazione, pressione bassa) in un uomo di 64 anni dopo un misto di funghi con A. mellea e Inocybe fastigiata, specie tossica con muscarina e facile da scambiare con Armillaria: i sintomi sono attribuiti a Inocybe; risoluzione con atropina.",
+        "fonti": [
+          "comelli2014"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi iperuricemici: estratti etanolico e acquoso a 30-120 mg/kg riducono l'acido urico (da 351 a circa 115-136 µmol/L con l'estratto etanolico); effetto sulle proteine di trasporto renali OAT1 e CNT2. Altri lavori con prodotti di fermentazione confermano riduzione di acido urico e creatinina.",
+        "fonti": [
+          "yong2018",
+          "li2023a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti: estratto acquoso ed etanolico di micelio a 75 e 150 mg/kg (36 animali) aumentano il sonno REM e NREM; liquido di fermentazione riduce la latenza del sonno in ratti con insonnia da p-clorofenilalanina. Topi: 50 animali in 5 gruppi con polisaccaride a 50 e 100 mg/kg per 21 giorni con effetto antidepressivo-simile, interpretazione complicata dalle differenze di locomozione.",
+        "fonti": [
+          "li2021-34068650",
+          "yao2022",
+          "han2026-43062613"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con affaticamento cronico (polisaccaride 100-400 mg/kg): meno interleuchina-6, più superossido dismutasi e più batteri lattici intestinali; topi con invecchiamento da D-galattosio: miglior apprendimento e memoria; topi immunosoppressi da ciclofosfamide: effetto immunitario della frazione acida.",
+        "fonti": [
+          "wang2026-41619881",
+          "li2022-35924065",
+          "li2023b"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con sarcoma 180: una frazione peptido-glucano del 1976 con attività antitumorale; dati quantitativi non riportati nel riassunto.",
+        "fonti": [
+          "amar1976"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linee tumorali: i polisaccaridi inducono apoptosi; melleolidi e armillaridina con IC50 di 3,0-15,4 µM secondo la linea (Jurkat, epatoma HepG2 e altre); armillaridina anche contro carcinoma esofageo e con effetto radiosensibilizzante.",
+        "fonti": [
+          "wu2012",
+          "bohnert2011",
+          "misiek2009",
+          "chi2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegne su composizione chimica, attività farmacologiche e applicazioni dei polisaccaridi; una rassegna recente segnala che molti studi usano il nome A. mellea per specie diverse del complesso.",
+        "fonti": [
+          "muszynska2011",
+          "zhang2026-42554878",
+          "ren2023",
+          "chen2024",
+          "ai2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e apoptosi in cellule tumorali con melleolidi, armillaridina e polisaccaridi; un modello animale del 1976; nessun dato clinico.",
+        "fonti": [
+          "bohnert2011",
+          "chen2016",
+          "leu2019",
+          "wu2012",
+          "amar1976"
+        ],
+        "onco": true
+      },
+      {
+        "area": "sonno-stress",
+        "livello": "preclinica",
+        "sintesi": "Aumento del sonno nel ratto e effetto antidepressivo-simile nel topo; l'uso cinese per l'insonnia è citato come tradizionale.",
+        "fonti": [
+          "li2021-34068650",
+          "yao2022",
+          "han2026-43062613"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Protezione di cellule nervose e miglioramento di apprendimento e memoria nel topo con invecchiamento indotto.",
+        "fonti": [
+          "an2017",
+          "li2022-35924065"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione dell'acido urico nel topo iperuricemico.",
+        "fonti": [
+          "yong2018",
+          "li2023a"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attivazione dei macrofagi e effetto in topi immunosoppressi; riduzione dell'infiammazione polmonare da polveri fini nel topo.",
+        "fonti": [
+          "li2023b",
+          "huang2024"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sperimentale sull'uomo.",
+      "Quasi tutti i dati sono su cellule, topi e ratti; molti riassunti non riportano dosi o numero di animali.",
+      "La tassonomia del complesso è incerta: molti studi chiamano A. mellea isolati di altre specie.",
+      "Alcune formule associano altri funghi (Cordyceps militaris) e non si attribuiscono ad A. mellea.",
+      "Quasi tutte le fonti sono state lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato non è una tossicità intrinseca grave ma la reazione gastrointestinale al consumo come alimento, anche cotto, e lo scambio con specie velenose simili. Non consumare funghi raccolti senza identificazione da parte di un esperto; chi sta male dopo un pasto di funghi deve contattare subito un centro antiveleni.",
+    "controindicazioni": [
+      {
+        "testo": "Non mangiare funghi non identificati con certezza da un esperto: Armillaria può essere confusa con Galerina (amatossine, potenzialmente mortali), Gymnopilus (psilocibina), Cortinarius, Inocybe e altre specie con muscarina.",
+        "fonti": [
+          "feldman2026",
+          "comelli2014"
+        ]
+      },
+      {
+        "testo": "Nessun dato su gravidanza, allattamento, bambini, malattie del fegato o del rene: evitare senza indicazione medica.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato sull'uomo. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata nelle fonti consultate; non sono stati trovati studi con anticoagulanti o ipoglicemizzanti. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare per terapie oncologiche.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Intossicazione gastrointestinale autolimitata (vomito, diarrea, dolori addominali, nausea): in 18 casi del Wisconsin l'83% sintomatico, esordio mediano 3,5 ore, risoluzione mediana 8,75 ore, nessun decesso; la cottura non è stata protettiva nei casi riportati.",
+        "fonti": [
+          "feldman2026"
+        ]
+      },
+      {
+        "testo": "Un caso di sindrome colinergica dopo un misto di funghi con A. mellea e Inocybe fastigiata: la causa è attribuita a Inocybe, specie con muscarina scambiabile con Armillaria; guarigione con atropina.",
+        "fonti": [
+          "comelli2014"
+        ]
+      }
+    ],
+    "note": "La frequenza di scambio con Galerina non è documentata da studi. Il quadro gastrointestinale dell'Armillaria può comparire dopo più di 6 ore e può essere difficile da distinguere da quello delle amatossine: in caso di dubbio rivolgersi subito a un centro antiveleni o al pronto soccorso."
+  },
+  "termini": [
+    "polisaccaridi",
+    "melleolidi"
+  ],
+  "slug": "armillaria-mellea"
+}

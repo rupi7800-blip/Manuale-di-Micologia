@@ -249,5 +249,35 @@
     "termine": "Pigmenti fungini",
     "categoria": "composto",
     "definizione": "Molecole colorate prodotte dai funghi, come la cinnabarina del rosso-arancio di Pycnoporus. In laboratorio alcune hanno mostrato attività antimicrobica o antivirale; dati sull'uomo mancano."
+  },
+  {
+    "slug": "melleolidi",
+    "termine": "Melleolidi",
+    "categoria": "composto",
+    "definizione": "Esteri sesquiterpenici arilici prodotti da Armillaria mellea e specie vicine (per esempio armillaridina, armillarikin). In laboratorio mostrano citotossicità su cellule tumorali e inibizione di enzimi dell'infiammazione; non esistono dati sull'uomo."
+  },
+  {
+    "slug": "lectine",
+    "termine": "Lectine",
+    "categoria": "composto",
+    "definizione": "Proteine che si legano a zuccheri sulla superficie delle cellule. Nei funghi sono studiate per effetti immunitari e antiproliferativi in laboratorio; alcune sono emolitiche o tossiche."
+  },
+  {
+    "slug": "isossazoli",
+    "termine": "Isossazoli (acido ibotenico, muscimolo)",
+    "categoria": "composto",
+    "definizione": "Composti neuroattivi di Amanita muscaria e A. pantherina. L'acido ibotenico eccita i recettori del glutammato; il muscimolo agisce sui recettori GABA. Causano confusione, agitazione e depressione del sistema nervoso: sono tossici, non farmaci."
+  },
+  {
+    "slug": "muscarina",
+    "termine": "Muscarina",
+    "categoria": "composto",
+    "definizione": "Alcaloide che stimola i recettori colinergici muscarinici: salivazione, sudorazione, lacrimazione, vomito, rallentamento del battito. Presente in Inocybe e Clitocybe e in tracce in Amanita muscaria."
+  },
+  {
+    "slug": "psilocibina",
+    "termine": "Psilocibina e psilocina",
+    "categoria": "composto",
+    "definizione": "Triptamine psicoattive di alcuni funghi (Psilocybe e altri). Nell'organismo la psilocibina diventa psilocina, che agisce sui recettori della serotonina. Gli studi clinici usano psilocibina purificata in ambiente controllato: non equivalgono al consumo dei funghi."
   }
 ]

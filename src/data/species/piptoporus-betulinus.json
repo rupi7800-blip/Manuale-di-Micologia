@@ -1,0 +1,344 @@
+{
+  "nomeScientifico": "Fomitopsis betulina",
+  "autoreTassonomico": "(Bull.) B.K. Cui, M.L. Han & Y.C. Dai",
+  "famiglia": "Fomitopsidaceae (da confermare: altre fonti indicano Coriolaceae)",
+  "sinonimi": [
+    {
+      "nome": "Piptoporus betulinus",
+      "nota": "Nome storico, presente nei titoli degli studi dal 1974 al 2018; una analisi filogenetica mostra che il genere Piptoporus è eterogeneo e la sua separazione da Fomitopsis è discussa."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Birch polypore",
+      "Birch bracket"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome attuale è Fomitopsis betulina, ma quasi tutta la letteratura più vecchia usa Piptoporus betulinus: i due nomi indicano lo stesso fungo. Il nome italiano «poliporo della betulla» non è confermato dalle fonti consultate. Non confonderlo con Fomitopsis pinicola, specie distinta.",
+  "fontiNota": [
+    "pleszczynska2017",
+    "kim2005"
+  ],
+  "sintesi": "Poliporo annuale che cresce sulla betulla e ne causa il marciume bruno. È noto soprattutto perché frammenti sono stati trovati tra gli oggetti di Ötzi, l'uomo del Neolitico recuperato sulle Alpi: gli autori ipotizzano un uso medicinale o rituale, in particolare contro i parassiti intestinali, ma è un'interpretazione archeologica. Nella medicina popolare europea gli si attribuivano usi antimicrobici, antitumorali e antinfiammatori. Le ricerche moderne sono tutte di laboratorio: estratti e triterpeni attivi su cellule tumorali e immunitarie, su batteri e sul topo. Non esiste alcuno studio clinico sull'uomo.",
+  "ecologia": {
+    "habitat": "Corpi fruttiferi annuali, bianchi o brunastri, su betulle nell'emisfero boreale.",
+    "substrato": "Legno di betulla (Betula): causa il marciume bruno.",
+    "distribuzione": "Emisfero settentrionale; raccolte documentate in Polonia, Regno Unito e Quebec.",
+    "coltivazione": "Coltivabile su segatura di betulla con supplementi organici (efficienza biologica 12-16%, corpi fruttiferi di 50-120 g); il micelio si coltiva anche in coltura sommersa."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Materiale degli studi e dei reperti archeologici."
+    },
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Usato in studi su cellule di colon e antiossidanti."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Una revisione sui poliporacei europei riferisce, per i cinque poliporacei considerati insieme, usi popolari per dismenorrea, emorroidi, disturbi della vescica, stati febbrili, tosse, cancro e reumatismi. Per Ötzi si ipotizza un uso medicinale o rituale e un possibile rimedio antielmintico (ipotesi degli autori, certezza bassa). Altri usi non medicinali (materiale per giochi tradizionali Sámi) non rientrano nella medicina.",
+      "usi": [
+        {
+          "uso": "Antimicrobico, antitumorale e antinfiammatorio nella medicina popolare europea (riassunto di una revisione).",
+          "aree": [
+            "oncologico",
+            "immunita"
+          ],
+          "fonti": [
+            "pleszczynska2017",
+            "grienke2014"
+          ],
+          "onco": true
+        },
+        {
+          "uso": "Dismenorrea, tosse, febbre e reumatismi nella medicina popolare dell'Europa centrale (revisione che considera cinque poliporacei insieme, non solo questo).",
+          "aree": [
+            "ginecologico",
+            "respiratorio"
+          ],
+          "fonti": [
+            "grienke2014"
+          ]
+        },
+        {
+          "uso": "Frammenti trovati tra gli oggetti di Ötzi: uso medicinale o rituale ipotizzato; ipotesi di rimedio antielmintico, senza prova di efficacia.",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "pleszczynska2017",
+            "vunduk2015",
+            "zink2019",
+            "nerlich2021"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Nomi italiano, cinese e giapponese: non trovati in fonti PubMed; la famiglia è incerta.",
+    "Usi come strumento (cuoio per rasoi) o emostatico: non trovati nelle fonti PubMed consultate.",
+    "Uso in altre tradizioni (mtc, kampo, ayurveda, sciamanica, russa, ecc.): non trovato.",
+    "Oncologia: solo studi su cellule e animali; nessuno studio clinico su pazienti oncologici.",
+    "Studi sull'uomo: nessuno (RCT, osservazionali o casi clinici) trovato.",
+    "Attività antivirale moderna: solo induzione di interferone in studi del 1974-1982; nessuno studio su un virus specifico.",
+    "Attività antiparassitaria: citata da una revisione, studio primario non letto.",
+    "Tre riassunti mancano (11099232 piptamina; 4838508; 15712671): dati quantitativi non estratti.",
+    "Sicurezza e interazioni: ricerca specifica non eseguita; l'assenza di casi non è dimostrata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Acidi poliporenici, piptolinici e fomitosidi (lanostani)",
+        "classe": "Triterpenoidi lanostanici",
+        "note": "Acidi poliporenici A e C: riduzione dell'edema da TPA sull'orecchio di topo del 49-86% a 400 nmol per orecchio. Acido piptolinico A: IC50 1,77 µM su HL-60 e 8,21 µM su THP-1 (fluorouracile di controllo 6,38 e 4,41 µM). Fomitosidi L e N: IC50 15,8 e 23,7 µM su HL-60. Tutti dati di laboratorio.",
+        "fonti": [
+          "kamo2003",
+          "tohtahon2017",
+          "khalilov2019",
+          "sofrenic2021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Betulina e acido betulinico",
+        "classe": "Triterpeni",
+        "note": "La betulina isolata dall'estratto etanolico è indicata come composto attivo su cellule di melanoma; l'acido betulinico è stato quantificato in altro lavoro senza valori nel riassunto.",
+        "fonti": [
+          "bozek2022",
+          "sulkowska2018"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-glucano idrosolubile e α-(1→3)-glucani",
+        "classe": "Polisaccaridi",
+        "note": "β-glucano ramificato di circa 2,5×10^5 Da, non tossico su cellule Caco-2 fino a 1000 µg/mL; i glucooligosaccaridi α-(1→3) hanno effetto antiproliferativo e proapoptotico su cellule di colon senza tossicità su cellule normali (in vitro).",
+        "fonti": [
+          "dejesus2018",
+          "czerwonka2019",
+          "wiater2011"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "steroli",
+        "nome": "Stigmasterolo",
+        "classe": "Steroli",
+        "note": "Metabolita maggiore isolato; nei ratti non altera pressione né flusso.",
+        "fonti": [
+          "fajemiroye2017"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli e poliammine",
+        "classe": "Fenoli e poliammine",
+        "note": "Spermidina 60,21 mg/kg di peso secco, spermina 41,71; acido gallico 14.415 ng/g; estratto metanolico con inibizione in vitro dell'acetilcolinesterasi del 99,03% (concentrazione non riportata).",
+        "fonti": [
+          "rasata2025",
+          "sulkowskaziaja2012"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti aumentano in vitro il rilascio di interferone gamma dai linfociti T e di interleuchina-8 dai monociti e inducono la maturazione di cellule dendritiche umane; i composti lanostanici riducono l'infiammazione sull'orecchio di topo.",
+        "fonti": [
+          "grunewald2018",
+          "kamo2003"
+        ]
+      },
+      {
+        "testo": "Gli estratti riducono la vitalità di diverse linee tumorali (melanoma, colon, polmone, mammella, prostata, leucemia) con effetti più contenuti su cellule normali; la selettività dipende da estratto, linea e concentrazione.",
+        "fonti": [
+          "bozek2022",
+          "pleszczynska2016",
+          "nowotarska2024",
+          "nowotarska2024b",
+          "sulkowska2018"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule immunitarie umane primarie: l'estratto acquoso aumenta il rilascio di interferone gamma e interleuchina-8 e la maturazione delle cellule dendritiche.",
+        "fonti": [
+          "grunewald2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Neutrofili umani: l'estratto aumenta la fagocitosi del 158% (27 poliporacei testati).",
+        "fonti": [
+          "doskocil2016"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Melanoma WM115 e A375 e fibroblasti Hs27: l'estratto etanolico riduce la proliferazione dei melanomi con bassa citotossicità sui fibroblasti.",
+        "fonti": [
+          "bozek2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Colon, polmone e mammella: estratti di corpi fruttiferi naturali e coltivati antiproliferativi e antimigratori; gli etanolici sono i più attivi. Micelio su cellule LS180 di colon: effetto citotossico, con danno su cellule normali solo alla concentrazione più alta.",
+        "fonti": [
+          "pleszczynska2016",
+          "cyranka2011"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Nove linee tumorali e quattro normali: l'estratto acquoso mostra citotossicità selettiva. Cellule di prostata: il micelio è citotossico; corpi fruttiferi con effetto moderato su melanoma e prostata.",
+        "fonti": [
+          "nowotarska2024b",
+          "sulkowska2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Batteri Gram-positivi: MIC 31-125 µg/mL (Bacillus subtilis, Staphylococcus aureus); attività antifungina molto variabile fra i ceppi.",
+        "fonti": [
+          "dresch2015",
+          "lysakova2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con edema da TPA all'orecchio: riduzione dell'edema del 49-86% (numero di animali non riportato nel riassunto).",
+        "fonti": [
+          "kamo2003"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar normotesi: estratto etanolico per via orale (acuto e per 14 giorni) senza alterazione di pressione, frequenza cardiaca o flusso.",
+        "fonti": [
+          "fajemiroye2017"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi: l'RNA del fungo induce interferone in milza e fegato (dati del 1978-1982, datati).",
+        "fonti": [
+          "kandefer1982",
+          "kawecki1978"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sui metaboliti (oltre 100 composti) e sulla citotossicità (revisione sistematica: 5 articoli su 450 soddisfano i criteri, effetti più forti su prostata e melanoma): tutto preclinico.",
+        "fonti": [
+          "li2024-39330376",
+          "nowotarska2024",
+          "pleszczynska2017",
+          "grienke2014"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetto antiproliferativo e citotossico su linee di melanoma, colon, polmone, mammella, prostata e leucemia; nessun dato clinico.",
+        "fonti": [
+          "bozek2022",
+          "pleszczynska2016",
+          "tohtahon2017",
+          "nowotarska2024"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attivazione in vitro di linfociti, monociti, cellule dendritiche e neutrofili umani; riduzione dell'edema nel topo.",
+        "fonti": [
+          "grunewald2018",
+          "doskocil2016",
+          "kamo2003"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sull'uomo; gli unici dati su cellule umane sono in vitro.",
+      "Estratti grezzi e variabili fra ceppi e substrati; nessuna dose per l'uomo.",
+      "Studi del 1974-1987 datati, con metodi non confrontabili; tre riassunti mancano.",
+      "L'ipotesi sull'uso antielmintico di Ötzi è un'interpretazione degli autori, non una prova di efficacia.",
+      "Quasi tutte le fonti sono state lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non risultano casi di intossicazione né reazioni allergiche nei riassunti letti, ma una ricerca mirata sui casi clinici non è stata eseguita e non esistono dati sull'uomo: l'assenza di casi non dimostra sicurezza. Come tutti i funghi raccolti in natura può accumulare metalli e radiocesio.",
+    "controindicazioni": [
+      {
+        "testo": "Nessuna controindicazione documentata, ma nessun dato su gravidanza, allattamento, bambini, malattie di fegato o rene, né su allergie: evitare senza indicazione medica.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato clinico; la citotossicità in vitro non dimostra né efficacia né sicurezza. Non usare al posto delle cure.",
+        "onco": true,
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione farmacologica verificata: ricerca dedicata non eseguita. Con terapie oncologiche chiedere all'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Radiocesio (dopo Černobyl, 1986): rapporto Cs-137:Cs-134 pari a 11,8 in un campione su betulla; livelli sotto 600 Bq/kg, tranne un campione di un'altra specie (dato storico).",
+        "fonti": [
+          "ruckert1987"
+        ]
+      },
+      {
+        "testo": "Arsenico: accumulo fino a 1,6 mg/kg in un sito contaminato, circa dieci volte il sito non contaminato, considerato basso rispetto ad altri funghi.",
+        "fonti": [
+          "button2020"
+        ]
+      },
+      {
+        "testo": "A concentrazioni elevate l'estratto di micelio ha colpito anche cellule di colon normali in vitro.",
+        "fonti": [
+          "cyranka2011"
+        ]
+      }
+    ],
+    "note": "Non raccogliere per uso medicinale senza identificazione sicura. Fomitopsis pinicola è una specie distinta con profilo diverso."
+  },
+  "termini": [
+    "triterpenoidi",
+    "beta-glucani",
+    "steroli",
+    "fenoli"
+  ],
+  "slug": "piptoporus-betulinus"
+}

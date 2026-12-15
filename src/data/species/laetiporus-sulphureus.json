@@ -1,0 +1,282 @@
+{
+  "nomeScientifico": "Laetiporus sulphureus",
+  "autoreTassonomico": "(Bull.) Murrill",
+  "famiglia": "Laetiporaceae",
+  "sinonimi": [
+    {
+      "nome": "Laetiporus sulphureus var. miniatus",
+      "nota": "Varietà citata come origine di composti; il rapporto tassonomico con la specie non è chiarito."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Chicken of the woods",
+      "Sulphur shelf fungus",
+      "Sulfur polypore"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un complesso di specie: la filogenesi molecolare distingue più cladi (L. sulphureus s.l., L. conifericola e L. montanus su conifere, L. cincinnatus, L. cremeiporus; L. persicinus è stato spostato nel genere Kusaghiporia). I dati di specie diverse non vanno attribuiti a L. sulphureus. I nomi italiani «pollo del bosco» e «fungo zolfo» non sono confermati dalle fonti PubMed.",
+  "fontiNota": [
+    "lindner2008",
+    "ota2009",
+    "lindner2011",
+    "paez2023"
+  ],
+  "sintesi": "Fungo a mensole di colore giallo-arancio che causa la carie bruna di latifoglie. È considerato commestibile e funzionale, ma l'unico dato di sicurezza sull'uomo trovato è un caso pediatrico del 1988 (allucinazioni visive e atassia in una bambina) di cui non è disponibile il riassunto. Gli studi sull'attività biologica sono tutti di laboratorio o sull'animale: polisaccaridi solfati e triterpeni (acido eburicoico) con effetti antiproliferativi su cellule tumorali e antinfiammatori; nessun dato clinico. Non va confuso con specie vicine né con le altre specie del genere.",
+  "ecologia": {
+    "habitat": "Parassita o saprofita che causa carie bruna del legno, in foresta.",
+    "substrato": "Latifoglie. I dati su conifere riguardano altre specie del genere (L. conifericola e L. montanus).",
+    "distribuzione": "Cosmopolita come complesso di specie.",
+    "coltivazione": "Micelio coltivato in fermentazione sommersa; genoma sequenziato."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi, triterpeni e lectine."
+    },
+    {
+      "parte": "Micelio e brodo di coltura",
+      "nota": "Usati in studi di laboratorio."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Una revisione sui poliporacei europei cita L. sulphureus tra cinque specie dell'etnofarmacologia europea (usi popolari per dismenorrea, emorroidi, vescica, febbre, tosse, cancro e reumatismi, riferiti ai cinque funghi insieme). Le introduzioni di alcuni studi lo descrivono come fungo commestibile e medicinale in Asia, America ed Europa, senza dettagli: certezza bassa.",
+      "usi": [
+        {
+          "uso": "Medicina popolare europea (cancro, tosse, reumatismi, disturbi gastrici; dichiarazioni generiche di revisioni).",
+          "aree": [
+            "oncologico",
+            "respiratorio",
+            "digestivo"
+          ],
+          "fonti": [
+            "grienke2014"
+          ],
+          "onco": true
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Nomi italiano, cinese e giapponese: non confermati da fonti PubMed.",
+    "Uso in altre tradizioni (mtc, kampo, coreana, ayurveda, sciamanica, tibetana, russa): non trovato. In un'indagine etnomicologica in Camerun è elencato tra i funghi commestibili, non tra i medicinali.",
+    "Oncologia: solo studi su cellule e animali; nessuno studio clinico su pazienti oncologici.",
+    "Studi sull'uomo: nessuno (RCT, osservazionali) trovato.",
+    "Sicurezza: reazioni gastrointestinali e allergiche non cercate con query specifica efficace; differenze legate al substrato (eucalipto, tasso, conifere, robinia) non documentate in PubMed.",
+    "Il caso pediatrico del 1988 è senza riassunto: dose, preparazione, decorso e diagnosi non verificati.",
+    "Antimicrobico: i valori dei riassunti riguardano in parte altre specie (Agrocybe aegerita, L. conifericola): non attribuiti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi solfati (SPS) e glucani",
+        "classe": "Polisaccaridi",
+        "note": "SPS dal corpo fruttifero (fucosio, galattosio, glucosio, mannosio); la frazione F2 (23,8 kDa, solfato 2,1%) blocca il ciclo cellulare in G0/G1 e riduce migrazione e invasione di cellule di tumore mammario triplo negativo in vitro. LSPS2 (glucosio 88,1%) riduce la vitalità di cellule A549. Dati di laboratorio.",
+        "fonti": [
+          "jen2024",
+          "jen2025",
+          "lu2023",
+          "qu2025",
+          "ali2026"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Acido eburicoico e acetil-eburicoico",
+        "classe": "Triterpeni lanostani",
+        "note": "Riduzione di NO, iNOS e COX-2 in macrofagi RAW 264.7; l'acido eburicoico inibisce la via PI3K/Akt/mTOR/NF-κB; l'acetil-eburicoico induce apoptosi su cellule HL-60. In vitro.",
+        "fonti": [
+          "saba2015",
+          "wang2017",
+          "leon2004"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina LSL",
+        "classe": "Lectine",
+        "note": "Lectina esamerica emolitica con dominio formante pori; non è chiaro se l'emolisi sia rilevante alla dose alimentare.",
+        "fonti": [
+          "mancheno2005",
+          "toumi2021",
+          "petrovic2020"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti riducono mediatori infiammatori (TNF-α, IκB, NO, COX-2) in macrofagi in vitro e nel topo con colite indotta; sulle cellule tumorali agiscono su ciclo cellulare, apoptosi ed EGFR in laboratorio.",
+        "fonti": [
+          "lu2023",
+          "saba2015",
+          "jen2025",
+          "ali2026"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Bambina con allucinazioni visive e atassia dopo aver mangiato L. sulphureus (CMAJ 1988). Riassunto non disponibile: dose, preparazione e decorso non verificati.",
+        "fonti": [
+          "appleton1988"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi BALB/c con colite da DSS: il polisaccaride LSP a 200 o 400 mg/kg riduce l'indice di attività della malattia di circa il 60% e riequilibra il microbiota.",
+        "fonti": [
+          "ali2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Pesce zebra: estratto etanolico e lectina non tossici fino a 400-500 µg/mL; la lectina ha effetto antiangiogenico e antitumorale su xenotrapianti di carcinoma colorettale e melanoma.",
+        "fonti": [
+          "petrovic2020",
+          "pavic2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule MDA-MB-231 (mammella triplo negativo): SPS selettivo sulle cellule tumorali; cellule A549: LSPS2 riduce la vitalità in modo dipendente da dose e tempo; epatocarcinoma HepG2 e Huh7: l'estratto etanolico di micelio a 15 µg/mL induce apoptosi.",
+        "fonti": [
+          "jen2024",
+          "jen2025",
+          "qu2025",
+          "demattheis2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HCT-116 e HeLa: estratto etanolico senza citotossicità significativa, con effetti prossidanti e antimigratori.",
+        "fonti": [
+          "jovanovic2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Antiossidante in vitro (EC50 in mg/mL, estratti caldi e alcalini) e confronto con Pleurotus ostreatus; effetti sulla melanogenesi in cellule B16F10.",
+        "fonti": [
+          "klaus2013",
+          "petrovic2014",
+          "cilerdzic2019",
+          "pavic2021"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sull'uso alimentare e funzionale del fungo e rassegna sui poliporacei europei: tutto preclinico.",
+        "fonti": [
+          "adamska2023",
+          "grienke2014"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e apoptosi di SPS, glucani e triterpeni su linee di mammella, polmone, fegato, leucemia; modelli di pesce zebra; nessun dato clinico.",
+        "fonti": [
+          "jen2024",
+          "jen2025",
+          "qu2025",
+          "demattheis2025",
+          "petrovic2020"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di mediatori infiammatori in macrofagi e nel topo con colite.",
+        "fonti": [
+          "lu2023",
+          "saba2015",
+          "ali2026"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sull'uomo; un solo caso clinico tossico, senza riassunto.",
+      "Complesso di specie non risolto: i dati di altre specie del genere non vanno attribuiti a L. sulphureus.",
+      "Molti riassunti non riportano dosi né numero di animali.",
+      "Quasi tutte le fonti sono state lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il solo dato di tossicità sull'uomo è un caso pediatrico del 1988 con disturbi neurologici (allucinazioni visive e atassia), di cui non si conosce la causa. Non si può quindi escludere un rischio di effetti neurologici o di altro tipo nel consumo come alimento: consumare solo esemplari ben identificati, giovani e in piccole quantità, e sospendere in caso di disturbi, non è un consiglio basato su studi ma una cautela. Non usare come rimedio.",
+    "controindicazioni": [
+      {
+        "testo": "Persone con disturbi neurologici o già in terapia con farmaci che agiscono sul sistema nervoso: nessun dato; evitare senza parere medico.",
+        "fonti": []
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini: nessun dato; il solo caso tossico riguarda una bambina.",
+        "fonti": [
+          "appleton1988"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato sull'uomo. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata: non esiste letteratura specifica. L'assenza di dati non equivale a sicurezza; con terapie oncologiche chiedere all'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Allucinazioni visive e atassia in una bambina dopo consumo (caso del 1988, senza riassunto).",
+        "fonti": [
+          "appleton1988"
+        ]
+      },
+      {
+        "testo": "La lectina LSL ha attività emolitica in vitro; non è chiaro se sia rilevante alla dose alimentare.",
+        "fonti": [
+          "mancheno2005"
+        ]
+      },
+      {
+        "testo": "Estratti non tossici nel pesce zebra alle dosi attive.",
+        "fonti": [
+          "petrovic2020",
+          "pavic2021"
+        ]
+      }
+    ],
+    "note": "Una ricerca specifica su reazioni gastrointestinali e allergiche non ha dato risultati utilizzabili: l'assenza di casi non è dimostrata. Evitare il consumo di esemplari su substrati insoliti (conifere, tasso, eucalipto, robinia): i dati PubMed non documentano differenze di composizione o tossicità."
+  },
+  "termini": [
+    "polisaccaridi",
+    "triterpenoidi",
+    "lectine"
+  ],
+  "slug": "laetiporus-sulphureus"
+}

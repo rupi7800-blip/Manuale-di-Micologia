@@ -1,15 +1,15 @@
 {
   "nomeScientifico": "Pycnoporus sanguineus",
-  "autoreTassonomico": "(L.) Murrill (da confermare; una fonte riporta (Fr.) Murr.)",
+  "autoreTassonomico": "(L.) Murrill",
   "famiglia": "Polyporaceae",
   "sinonimi": [
     {
       "nome": "Pycnoporus cinnabarinus",
-      "nota": "Compare in alcune fonti con la stessa specie o con una specie vicina; il nome valido va confermato con Index Fungorum o MycoBank."
+      "nota": "Usato da alcuni studi; potrebbe essere il nome accettato per un fungo molto vicino o coincidente: da verificare su Index Fungorum o MycoBank, non confermato dalle fonti lette."
     },
     {
       "nome": "Trametes sanguinea",
-      "nota": "Nome talvolta indicato in letteratura; non trovato nei riassunti letti, sinonimia non verificata."
+      "nota": "Nome indicato nella richiesta; non compare nei riassunti letti."
     }
   ],
   "nomiComuni": {
@@ -18,81 +18,109 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Fungo del legno a carie bianca dal corpo fruttifero rosso-arancio vivo, per il pigmento cinnabarina. Il nome valido e la separazione da Pycnoporus cinnabarinus non sono risolti nelle fonti consultate: i risultati su una specie non vanno estesi all'altra senza conferma. Non è una Trametes in senso stretto.",
+  "notaTassonomica": "La separazione tra Pycnoporus sanguineus e P. cinnabarinus è incerta nella letteratura: alcuni studi li usano come nomi diversi, altri come equivalenti. I dati vanno letti come riferiti a «Pycnoporus» e non attribuiti con certezza a una sola delle due specie.",
   "fontiNota": [
     "smania2003"
   ],
-  "sintesi": "Poliporo dal vivace colore rosso-arancio. I dati medici sono pochi e solo di laboratorio: la cinnabarina, il pigmento, ha ridotto in provetta il virus della rabbia e non è risultata tossica nel topo a 1000 mg/kg; estratti hanno bloccato la crescita di cellule tumorali; la lambertellina ha mostrato effetto antinfiammatorio in cellule. Nessuno studio sull'uomo.",
+  "sintesi": "Poliporo di colore rosso-arancio che cresce sul legno (carie bianca) e produce pigmenti fenossazinici (cinnabarina). Le fonti trovate sono tutte di laboratorio: la cinnabarina ha ridotto in vitro il virus della rabbia e non è risultata tossica nel topo fino a 1000 mg/kg; la lambertellina è antinfiammatoria su macrofagi in vitro; estratti e frazioni di polisaccaridi sono antiproliferativi su linee tumorali del colon e altre. Non esistono studi clinici né dati di sicurezza sull'uomo, e le fonti consultate non descrivono un uso tradizionale con dettagli.",
   "ecologia": {
-    "habitat": "Non descritto nelle fonti consultate.",
-    "substrato": "Legno (carie bianca).",
-    "distribuzione": "Non riportata; esemplari studiati in Messico, Camerun e Brasile.",
-    "coltivazione": "Si coltiva su segatura per ottenere corpi fruttiferi e cinnabarina."
+    "habitat": "Fungo della carie bianca del legno.",
+    "substrato": "Legno; in coltura su segatura di eucalipto con crusca di riso.",
+    "distribuzione": "Non riportata nelle fonti lette.",
+    "coltivazione": "Corpi fruttiferi e cinnabarina ottenuti su segatura di eucalipto con crusca di riso; fermentazione liquida per pigmenti e antiossidanti."
   },
   "partiUsate": [
     {
-      "parte": "Corpo fruttifero (estratti)",
-      "nota": "Estratti studiati su cellule tumorali e batteri."
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di pigmenti (cinnabarina)."
     },
     {
-      "parte": "Pigmento (cinnabarina)",
-      "nota": "Studiato come composto isolato."
+      "parte": "Micelio in fermentazione liquida",
+      "nota": "Pigmenti, antiossidanti e polisaccaridi studiati in laboratorio."
     }
   ],
   "forme": [
     "corpo-fruttifero",
+    "micelio",
     "estratto-alcolico"
   ],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: nessun uso specifico documentato nelle fonti consultate.",
-    "Nome valido, sinonimi, nomi comuni e famiglia da confermare con fonti tassonomiche.",
-    "Oncologia: solo dati su cellule; nessun dato su animali con tumore né sull'uomo.",
+    "Uso tradizionale: nessuna tradizione documentata con dettagli; un solo studio lo cita genericamente come «medicina tradizionale» senza indicare dove né come.",
+    "Nomi italiano, cinese e giapponese: non trovati.",
+    "Nome valido (P. sanguineus o P. cinnabarinus) e sinonimo Trametes sanguinea: da verificare.",
+    "Oncologia: solo studi su cellule; nessuno studio sull'animale oncologico né clinico.",
     "Studi sull'uomo: nessuno trovato.",
-    "Studi con nanoparticelle e composti d'argento (ulcere diabetiche nel topo) non sono stati usati: non sono attribuibili al fungo."
+    "Sicurezza: nessun dato sull'uomo; interazioni non cercate con query mirata.",
+    "Attività dell'acido clavarico: previsto dal genoma, non misurato."
   ],
   "ricerca": {
     "composti": [
       {
         "slug": "pigmenti-fungini",
-        "nome": "Cinnabarina e lambertellina",
-        "classe": "Pigmenti fenossazinici e composti spiro",
-        "note": "La cinnabarina è un pigmento rosso; la lambertellina e l'ergosta-5,7,22-trien-3-olo sono stati isolati da una coltura su riso e hanno mostrato effetto antinfiammatorio in cellule (IC50 3,19 µM per la produzione di ossido nitrico).",
+        "nome": "Cinnabarina e acido cinnabarinico",
+        "classe": "Pigmenti fenossazinici",
+        "note": "La cinnabarina ha ridotto di circa 4 volte il titolo del virus della rabbia in vitro a 0,31 mg/mL e non è risultata tossica nel topo fino a 1000 mg/kg.",
         "fonti": [
-          "smania2003",
+          "smania2003"
+        ]
+      },
+      {
+        "slug": "metaboliti-microbici",
+        "nome": "Lambertellina",
+        "classe": "Composto spiro",
+        "note": "Riduce l'ossido nitrico e l'espressione di iNOS e COX-2 in macrofagi RAW264.7 (IC50 3,19 µM) tramite MAPK e NF-κB; in vitro.",
+        "fonti": [
           "jouda2018"
         ]
       },
       {
         "slug": "polisaccaridi",
-        "nome": "Frazioni di coltura su terreno con latte (PS4-II)",
-        "classe": "Estratti e frazioni",
-        "note": "Frazioni ottenute da colture su terreni con latte hanno ridotto la vitalità di cellule di tumore del colon HT-29 e SW948, con effetto minore su cellule normali.",
+        "nome": "Polisaccaridi (frazioni fungine di coltura)",
+        "classe": "Polisaccaridi",
+        "note": "Frazioni da coltura antiproliferative su cellule di colon HT-29 e SW948 con apoptosi e minor effetto sulle cellule normali CCD 841; in composito con argento hanno ridotto ROS e batteri in un modello di ulcera diabetica del topo.",
         "fonti": [
-          "piet2021"
+          "piet2021",
+          "huang2023"
         ],
         "onco": true
       }
     ],
     "meccanismi": [
       {
-        "testo": "La lambertellina modula in cellule RAW 264.7 le vie MAPK e NF-κB e riduce ossido nitrico, iNOS, COX-2 e le citochine IL-6 e IL-1β. Dati di laboratorio su un composto isolato.",
+        "testo": "La lambertellina agisce sulle vie MAPK e NF-κB riducendo mediatori infiammatori nei macrofagi; le frazioni di polisaccaridi inducono apoptosi in linee del colon (laboratorio).",
         "fonti": [
-          "jouda2018"
-        ]
+          "jouda2018",
+          "piet2021"
+        ],
+        "onco": true
       }
     ],
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi: la cinnabarina non ha causato effetti tossici a 1000 mg/kg. In cellule di neuroblastoma non ha avuto effetto a 0,31 mg/mL; in vitro ha ridotto di quattro volte il titolo del virus della rabbia a 0,31 mg/mL.",
+        "sintesi": "Topi: cinnabarina senza tossicità fino a 1000 mg/kg.",
+        "fonti": [
+          "smania2003"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con ulcere diabetiche: composito di polisaccaridi e argento con riduzione di ROS e batteri e aumento di enzimi antiossidanti (SOD e CAT). Dato su un composito, non sul fungo.",
+        "fonti": [
+          "huang2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cinnabarina: riduzione del titolo del virus della rabbia di 4 volte a 0,31 mg/mL.",
         "fonti": [
           "smania2003"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti di corpi fruttiferi (tre campioni del Messico identificati come P. sanguineus) con attività antiproliferativa forte (GI50 ≤ 10 µg/mL) su linee di tumore solido A549, SW1573, HeLa, HBL-100, T-47D e WiDr e attività antibatterica lieve o moderata su Escherichia coli, Staphylococcus aureus e Xanthomonas albilineas. Estratto metanolico: citotossicità su HeLa e SMMC-7721 e attività antibatterica e antifungina.",
+        "sintesi": "Estratti con forte effetto antiproliferativo (GI50 ≤ 10 µg/mL) su linee tumorali solide e attività antibatterica lieve o moderata; estratto metanolico citotossico su HeLa e SMMC-7721; attività antibatterica, antifungina e antiossidante di estratti metanolici.",
         "fonti": [
           "gonzalez2024",
           "ren2006",
@@ -102,17 +130,9 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Frazioni da colture su terreni con latte: a 200 µg/mL riducono la vitalità di HT-29 e SW948 e inducono apoptosi anche in LS 180; effetto più lieve su cellule normali CCD 841.",
+        "sintesi": "La luce LED usata nella fermentazione modula attività antiossidante e produzione di NO e TNF-α in macrofagi.",
         "fonti": [
-          "piet2021"
-        ],
-        "onco": true
-      },
-      {
-        "tipo": "in-vitro",
-        "sintesi": "Lambertellina: IC50 di 3,19 µM sulla produzione di ossido nitrico in macrofagi stimolati con lipopolisaccaride.",
-        "fonti": [
-          "jouda2018"
+          "lim2024"
         ]
       }
     ],
@@ -120,40 +140,32 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Effetto antiproliferativo di estratti su linee di tumore solido e del colon, con minor effetto su cellule normali; nessun dato su animali con tumore né sull'uomo.",
+        "sintesi": "Effetto antiproliferativo su linee tumorali di colon, cervice e fegato in vitro; nessun dato clinico.",
         "fonti": [
-          "gonzalez2024",
           "piet2021",
+          "gonzalez2024",
           "ren2006"
         ],
         "onco": true
-      },
-      {
-        "area": "immunita",
-        "livello": "preclinica",
-        "sintesi": "Effetto antinfiammatorio della lambertellina in cellule e attività antivirale della cinnabarina su virus della rabbia in vitro; nessun dato sull'uomo.",
-        "fonti": [
-          "jouda2018",
-          "smania2003"
-        ]
       }
     ],
     "limiti": [
       "Nessuno studio sull'uomo.",
-      "Dati quasi tutti su cellule e su composti isolati.",
-      "Identità della specie e del nome valido da confermare.",
+      "Quasi tutti i dati sono in vitro; i dati in vivo sono pochi e quasi sempre su composti isolati.",
+      "L'attività antivirale è su un solo virus in coltura.",
+      "Il nome della specie è incerto (P. sanguineus o P. cinnabarinus).",
       "Fonti lette solo come riassunto."
     ]
   },
   "sicurezza": {
-    "sintesi": "Non esistono dati sull'uomo. La cinnabarina isolata non ha dato tossicità nel topo a 1000 mg/kg, ma gli estratti metanolici sono citotossici in vitro. Non va usato come rimedio.",
+    "sintesi": "Non esistono dati di sicurezza sull'uomo. L'unico dato in vivo è l'assenza di tossicità acuta della cinnabarina nel topo fino a 1000 mg/kg; gli estratti metanolici sono citotossici in vitro. Il fungo non va usato come rimedio.",
     "controindicazioni": [
       {
-        "testo": "Gravidanza, allattamento, bambini, malattie del fegato o del rene: nessun dato; evitare senza indicazione medica.",
+        "testo": "Nessun dato su gravidanza, allattamento, bambini o malattie di fegato e rene: non usare senza indicazione medica.",
         "fonti": []
       },
       {
-        "testo": "Pazienti oncologici: nessun dato sull'uomo; non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "testo": "Pazienti oncologici: solo dati di laboratorio. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
         "fonti": [],
         "onco": true
       }
@@ -161,24 +173,25 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione documentata. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare per terapie oncologiche.",
+        "testo": "Nessuna interazione documentata: ricerca specifica non eseguita. L'assenza di dati non equivale a sicurezza.",
         "fonti": [],
         "onco": true
       }
     ],
     "effettiAvversi": [
       {
-        "testo": "Cinnabarina isolata: nessuna tossicità nel topo fino a 1000 mg/kg. Estratti metanolici: citotossicità in vitro su cellule tumorali.",
+        "testo": "Cinnabarina: nessuna tossicità nei topi fino a 1000 mg/kg; estratti metanolici citotossici in vitro su cellule tumorali.",
         "fonti": [
           "smania2003",
           "ren2006"
         ]
       }
     ],
-    "note": "I dati riguardano composti isolati o estratti di laboratorio, non il fungo come alimento o rimedio."
+    "note": "Studi su metaboliti di Pycnoporus nel trattamento ambientale di antibiotici non sono stati inclusi: non riguardano l'uso medicinale."
   },
   "termini": [
     "pigmenti-fungini",
+    "metaboliti-microbici",
     "polisaccaridi"
   ],
   "slug": "pycnoporus-sanguineus"

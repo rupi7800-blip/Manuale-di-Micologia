@@ -1,0 +1,229 @@
+{
+  "nomeScientifico": "Psilocybe cubensis",
+  "autoreTassonomico": "da verificare",
+  "famiglia": "da verificare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Magic mushroom (nome generico dei funghi con psilocibina)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Scheda di sicurezza e di normativa, non un'indicazione d'uso. Contiene anche dati su Psilocybe semilanceata (prati del Nord Europa) e Psilocybe zapotecorum (Messico sudorientale), che hanno fonti proprie e non vanno confuse. Autore, famiglia e sinonimia formale non sono stati letti in una fonte tassonomica. I nomi italiano, cinese e giapponese non sono confermati.",
+  "fontiNota": [
+    "bradshaw2022",
+    "zhang2022",
+    "miller2024"
+  ],
+  "sintesi": "Funghi che contengono psilocibina e psilocina, sostanze psicoattive. Gli studi clinici sull'uomo (depressione, alcol, ansia nei pazienti oncologici) riguardano la psilocibina purificata, somministrata a dosi controllate in ambito clinico con supporto psicologico, e non il consumo del fungo raccolto o coltivato: non se ne può dedurre un uso del fungo. I rischi documentati comprendono episodi psicotici, disturbo percettivo persistente, effetti cardiaci (un caso di cardiomiopatia takotsubo dopo ingestione di P. semilanceata) e il pericolo di scambiare questi funghi con specie mortali o tossiche. Il manuale non ne raccomanda l'uso e non fornisce dosi.",
+  "ecologia": {
+    "habitat": "P. semilanceata cresce in prati erbosi (Nord Europa); per P. cubensis le fonti descrivono la coltivazione, non l'habitat naturale.",
+    "substrato": "Da verificare nel dettaglio.",
+    "distribuzione": "P. semilanceata diffusa in Finlandia e in gran parte della Norvegia; P. zapotecorum nel Messico sudorientale.",
+    "coltivazione": "P. cubensis è coltivato in ceppi diversi; il micelio può essere prodotto in coltura sommersa."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di psilocibina e psilocina: il contenuto varia molto fra campioni."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "polvere"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: l'uso cerimoniale è citato per gruppi indigeni del Messico sudorientale (P. zapotecorum); la tradizione mazateca e l'uso sciamanico di P. cubensis e P. semilanceata non sono confermati da fonti PubMed.",
+    "Oncologia: nessuno studio su tumori o interazioni con terapie antitumorali; tre RCT con psilocibina purificata riguardano ansia e depressione in pazienti oncologici, non il tumore.",
+    "Interazioni con SSRI, litio, tramadolo e altri farmaci: non trovate in fonti lette (una revisione tratta la tossicità serotoninergica in generale).",
+    "Finanziamenti e conflitti di interesse degli studi clinici: non verificati.",
+    "Quadro normativo: non descritto dalle fonti PubMed; da verificare con le autorità. Il manuale non presenta questi funghi come leciti.",
+    "Dati su P. cubensis: pochi studi sull'uomo sul fungo intero; dimensioni dell'effetto di un RCT di microdosaggio non lette.",
+    "Nomi italiano, cinese e giapponese; autore e famiglia: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "psilocibina",
+        "nome": "Psilocibina e psilocina",
+        "classe": "Triptamine",
+        "note": "La psilocibina è il composto principale e la psilocina il metabolita attivo. In P. semilanceata essiccata la psilocibina è 0,62-2,37% del peso secco in campioni finlandesi (media 1,42%) e 0,17-1,96% in campioni norvegesi: il contenuto è molto variabile. Presente anche baeocistina.",
+        "fonti": [
+          "thaoboonruang2025",
+          "kurzbaum2025",
+          "christiansen1981",
+          "repke1977"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La psilocibina induce nell'uomo effetti psicoattivi, in alcuni esperimenti simili a uno stato psicotico, attraverso l'azione sui recettori serotoninergici; la revisione sulla tossicità serotoninergica degli psichedelici considera il rischio in generale.",
+        "fonti": [
+          "vollenweider1998",
+          "malcolm2022"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "RCT di psilocibina purificata in ambito clinico per la depressione maggiore: Davis 2021, Raison 2023, Goodwin 2022 (depressione resistente), von Rotz 2023, Rosenblat 2024 e un confronto con escitalopram (Carhart-Harris 2021). Revisioni sistematiche ne valutano l'efficacia e le sospensioni. Non riguardano il consumo dei funghi.",
+        "fonti": [
+          "davis2021",
+          "raison2023",
+          "goodwin2022",
+          "vonrotz2023",
+          "rosenblat2024",
+          "carhartharris2021",
+          "perez2023",
+          "metaxa2024",
+          "hojlund2025"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "RCT di psilocibina purificata in pazienti oncologici con ansia e depressione (Griffiths 2016, Ross 2016, Ross 2025): riguardano l'ansia e la depressione, non il tumore.",
+        "fonti": [
+          "griffiths2016",
+          "ross2016",
+          "ross2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "RCT di psilocibina assistita da psicoterapia per il disturbo da uso di alcol (Bogenschutz 2022).",
+        "fonti": [
+          "bogenschutz2022"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio in doppio cieco con placebo su 34 persone che iniziavano il microdosaggio con funghi P. cubensis; l'esito non è stato letto nel riassunto.",
+        "fonti": [
+          "cavanna2022"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico di cardiomiopatia takotsubo con edema polmonare dopo ingestione ricreativa di P. semilanceata (gli autori lo definiscono il secondo caso in letteratura).",
+        "fonti": [
+          "kotts2022"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Esposizioni a cioccolato con funghi psichedelici (serie di casi): età mediana 17 anni, 64% di uso intenzionale.",
+        "fonti": [
+          "gartner2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con modello di PTSD: l'estratto di P. cubensis riduce nel breve termine il richiamo della memoria di paura, non nel lungo termine (dosi e numero di animali non letti).",
+        "fonti": [
+          "ghofranijahromi2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sistematiche su eventi avversi acuti a dosi terapeutiche, eventi avversi degli psichedelici classici e rischio di peggioramento dei sintomi nella terapia assistita.",
+        "fonti": [
+          "yerubandi2024",
+          "hinkle2024",
+          "simonsson2023"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Per il fungo in sé solo un dato sul ratto (memoria di paura); i risultati clinici riguardano la psilocibina purificata in ambito clinico e non sono attribuibili al fungo.",
+        "fonti": [
+          "ghofranijahromi2024"
+        ]
+      }
+    ],
+    "limiti": [
+      "Quasi tutti gli studi clinici riguardano la psilocibina purificata, a dosi e con supporto psicologico controllati: non sono prove sull'uso dei funghi.",
+      "Finanziamenti e conflitti di interesse non verificati.",
+      "Il contenuto di psilocibina varia molto fra specie, ceppi e campioni.",
+      "Fonti lette in gran parte come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il manuale non raccomanda l'uso e non indica dosi. Rischi documentati: episodi psicotici e disturbo percettivo persistente, effetti cardiovascolari, confusione con funghi mortali e scambio con altre specie psicoattive o tossiche. Gli studi clinici escludono le persone con storia di psicosi. In caso di malessere dopo l'ingestione chiamare il 112 o rivolgersi a un centro antiveleni.",
+    "controindicazioni": [
+      {
+        "testo": "Storia di psicosi o disturbi psichiatrici gravi: criterio di esclusione negli studi clinici; rischio di episodi psicotici.",
+        "fonti": [
+          "vollenweider1998",
+          "simonsson2023",
+          "hinkle2024"
+        ]
+      },
+      {
+        "testo": "Malattie cardiovascolari: descritto un caso di cardiomiopatia takotsubo; revisioni segnalano effetti su pressione e frequenza.",
+        "fonti": [
+          "kotts2022",
+          "yerubandi2024"
+        ]
+      },
+      {
+        "testo": "Guida di veicoli e attività pericolose durante gli effetti; adolescenti e gravidanza: nessun dato clinico, evitare.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati clinici riguardano la psilocibina purificata e solo il sintomo psicologico; nessun dato sull'interazione con le terapie antitumorali.",
+        "fonti": [
+          "griffiths2016",
+          "ross2016",
+          "ross2025"
+        ],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Rischio di tossicità serotoninergica con farmaci serotoninergici (SSRI, MAO-inibitori e altri): le fonti lo trattano solo in termini generali. Interazioni con litio e tramadolo non trovate nelle fonti: non si può escludere il rischio. Parlarne con il medico.",
+        "fonti": [
+          "malcolm2022"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Disturbo percettivo persistente da allucinogeni (HPPD) descritto in revisioni e casi; frequenza non quantificata nei riassunti letti.",
+        "fonti": [
+          "martinotti2018",
+          "hermle2012"
+        ]
+      },
+      {
+        "testo": "Cardiomiopatia takotsubo con edema polmonare dopo ingestione ricreativa (caso singolo).",
+        "fonti": [
+          "kotts2022"
+        ]
+      },
+      {
+        "testo": "Eventi avversi acuti negli studi clinici: revisioni sistematiche (dettagli non riportati qui).",
+        "fonti": [
+          "yerubandi2024",
+          "hinkle2024"
+        ]
+      }
+    ],
+    "note": "Scambio con specie pericolose: Galerina marginata (amatossine, potenzialmente mortale), Cortinarius orellanus e specie vicine (orellanina, insufficienza renale), Panaeolus subbalteatus (avvelenamenti con triptamine) e Inocybe: i dati sono sui singoli avvelenamenti, non sul confronto morfologico con Psilocybe. Un prodotto a base di cioccolato con funghi ha causato esposizioni soprattutto in giovani. Il contenuto di psilocibina nei prodotti non è stato verificato. Normativa: non descritta dalle fonti; da verificare."
+  },
+  "termini": [
+    "psilocibina"
+  ],
+  "slug": "psilocybe-cubensis"
+}
