@@ -1,0 +1,324 @@
+{
+  "nomeScientifico": "Coprinus comatus",
+  "autoreTassonomico": "(O.F. Müll.) Pers.",
+  "famiglia": "Agaricaceae",
+  "sinonimi": [
+    {
+      "nome": "Coprinellus truncorum",
+      "nota": "Non è un sinonimo: gli studi lo trattano come specie distinta e lo confrontano con C. comatus."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Shaggy mane",
+      "Shaggy ink cap",
+      "Lawyer's wig"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Jītuǐgū"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "La famiglia è riportata in modo discordante dalle fonti lette (Agaricaceae in una, Psathyrellaceae in un'altra): da verificare su MycoBank o Index Fungorum. Non va confuso con Coprinopsis atramentaria (coprino dell'inchiostro, già Coprinus atramentarius), che contiene coprina ed è l'unico per cui l'effetto con l'alcol è documentato nelle fonti lette; non va confuso nemmeno con Coprinellus truncorum.",
+  "fontiNota": [
+    "nowakowski2020",
+    "cao2020"
+  ],
+  "sintesi": "Fungo commestibile, coltivato in Cina e consumato in Asia, che ha la caratteristica di decomporsi rapidamente dopo la raccolta (deliquescenza). Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi, estratti e micelio arricchito in vanadio riducono la glicemia in roditori diabetici; polisaccaridi e proteine proteggono il fegato da alcol e CCl4; alcuni estratti sono citotossici su cellule tumorali in vitro. Sull'uomo l'unico dato è uno studio di allergia con spore e cappello. Non esistono studi clinici di efficacia.",
+  "ecologia": {
+    "habitat": "Non descritto nelle fonti lette.",
+    "substrato": "Non documentato nelle fonti lette (coltivato in micelio o fermentazione).",
+    "distribuzione": "Coltivato e consumato in Asia; una revisione indica che in molti altri paesi non è riconosciuto né usato; cresce anche su suoli salino-alcalini della Cina (Qinghai).",
+    "coltivazione": "Coltivato in Cina; coltura sommersa del micelio per polisaccaridi e arricchimento in vanadio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti etanolici e in acetato di etile."
+    },
+    {
+      "parte": "Micelio e filtrato colturale",
+      "nota": "Polisaccaridi, laccasi, micelio arricchito in vanadio."
+    },
+    {
+      "parte": "Spore",
+      "nota": "Allergene nello studio di patch test."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Le fonti lette lo indicano come fungo edibile e commerciale in Cina («Jituigu») e riferiscono un uso «da lungo tempo» nelle malattie metaboliche, come affermazione introduttiva senza descrizione della pratica. Certezza bassa.",
+      "usi": [
+        {
+          "uso": "Alimento e fungo medicinale in Cina; uso nelle malattie metaboliche (affermazione generica, senza dettagli di preparazione).",
+          "aree": [
+            "metabolico"
+          ],
+          "fonti": [
+            "stilinovic2025"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso in kampo, medicina coreana, ayurveda, tradizione europea, tibetana, sciamanica o russa: non trovato nelle fonti lette.",
+    "Nomi italiano e giapponese e hanzi cinese: non confermati dalle fonti lette.",
+    "Oncologia: solo studi su cellule in vitro; nessun dato in vivo né clinico.",
+    "Studi sull'uomo: nessun RCT né studio clinico su glicemia, lipidi o tumori; un test sensoriale su 20 volontari con una barretta riguarda gusto e accettabilità, non gli effetti.",
+    "Comatina (citata come componente attivo) ed ergotioneina: nessun dato nelle fonti lette; non inserite come composti.",
+    "Commestibilità solo da giovane: non trovata come indicazione nelle fonti lette; esse descrivono la rapida autolisi dopo la raccolta.",
+    "Tossicità subcronica e cronica nei roditori: non trovata; un solo controllo a 24 ore.",
+    "Uno studio sulla nefropatia diabetica con polisaccaride, segnalato come ritrattato, non è stato usato.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (ALPS, MPCC, CPa e altri)",
+        "classe": "Polisaccaridi",
+        "note": "Classe più studiata, con composizione variabile secondo l'estrazione (ad esempio ALPS con 90,73% di glucosio). Riducono lipidi e danno epatico in modelli animali; in vitro riducono di circa il 60% la vitalità di cellule HepG2 a 450 µg/mL dopo 72 h.",
+        "fonti": [
+          "zhao2018",
+          "zhao2022",
+          "atlagic2023",
+          "cao2019"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli e flavonoidi (quercetina, rutina)",
+        "classe": "Polifenoli",
+        "note": "Quercetina 28,1 µg/g di sostanza secca nel filtrato colturale; l'estratto in acetato di etile del corpo fruttifero contiene flavonoidi, rutina e alcaloidi.",
+        "fonti": [
+          "karaman2020",
+          "husen2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi purificata da micelio",
+        "classe": "Enzimi",
+        "note": "Effetto antiproliferativo su HepG2 (IC50 3,46 µM) e MCF-7 (4,95 µM) e inibizione della trascrittasi inversa dell'HIV-1 in vitro; dato di laboratorio.",
+        "fonti": [
+          "zhao2014"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Vanadio accumulato dal micelio coltivato",
+        "classe": "Elemento (non composto naturale)",
+        "note": "Il micelio coltivato in terreno con vanadio ne accumula circa 3.500-3.800 µg/g. Non è un componente del fungo naturale né selvatico né commerciale: gli studi non vanno estesi ad essi.",
+        "fonti": [
+          "han2008",
+          "zhang2012"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Negli studi su cellule i polisaccaridi riducono la vitalità; gli estratti in acetato di etile inducono apoptosi in cellule ovariche ES-2 (via estrinseca e intrinseca, caspasi 3, 8 e 9); estratti etanolici riducono il PSA e fermano le cellule LNCaP in G1. Nel fegato di topo il polisaccaride CPa riduce infiammazione e apoptosi (via TLR4/NF-κB).",
+        "fonti": [
+          "rouhanaToubi2015",
+          "zaidman2008",
+          "zhao2022"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "66 soggetti con dermatite atopica o allergia respiratoria: patch test con estratto di spore e cappello positivo in 12 su 38 con dermatite atopica (in 8 anche al prick test), nessuna reazione nei 20 controlli non atopici. Studio sulla sensibilizzazione, non sugli effetti terapeutici.",
+        "fonti": [
+          "fischer1999"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar diabetici da streptozotocina, 14 giorni, estratto etanolico a 250, 500 e 750 mg/kg: con 750 mg/kg glicemia a digiuno -26,69% e HbA1c in calo del 4-4,3%; con 500 mg/kg GLP-1 +71,09%; nessuna tossicità a 24 h secondo il riassunto. Con l'estratto in acetato di etile (250 mg/kg): glicemia -23,92%. Ratti con diabete da alloxano: effetto dose-dipendente su lipidi e glicemia e più cellule beta pancreatiche.",
+        "fonti": [
+          "ratnaningtyas2022",
+          "husen2021",
+          "stilinovic2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Micelio arricchito in vanadio in roditori diabetici: nei ratti con streptozotocina per 12 settimane la glicemia è calata fino al 52,2% con maggior peso corporeo e miglior microstruttura ossea rispetto al vanadio inorganico; nei topi con alloxano glicemia e glicoemoglobina sono calate. Si tratta di micelio coltivato con vanadio, non del fungo naturale.",
+        "fonti": [
+          "wangG2012",
+          "lv2009",
+          "han2008"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Protezione del fegato in modelli di danno: polisaccaridi e proteine in topi con danno da alcol (lipidi e transaminasi ridotti, flora intestinale migliorata); topi con fibrosi epatica da CCl4 (CPa); ratti con danno da CCl4 per 42 giorni (calo delle transaminasi, più glutatione).",
+        "fonti": [
+          "zhao2018",
+          "li2021-34347998",
+          "zhao2022",
+          "stilinovic2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali umane: HepG2 (vitalità circa -60% a 450 µg/mL per 72 h), ES-2 (apoptosi con estratto in acetato di etile), HepG2 e MCF-7 con laccasi, LNCaP (estratti etanolici). Studi solo in vitro.",
+        "fonti": [
+          "atlagic2023",
+          "rouhanaToubi2015",
+          "zhao2014",
+          "zaidman2008"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi da fermentazione che inibiscono l'α-amilasi; estratti polisaccaridici e filtrato colturale che inibiscono l'acetilcolinesterasi (filtrato 73%, donepezil 80,6%).",
+        "fonti": [
+          "cao2019",
+          "pejin2019",
+          "karaman2020"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su composizione e attività: effetti ipoglicemizzanti, antiossidanti, antitumorali e immunomodulanti descritti soprattutto in vitro e nell'animale; una revisione ricorda i rischi di contaminazione e di confusione con funghi velenosi.",
+        "fonti": [
+          "nowakowski2020",
+          "cao2020",
+          "shamim2023"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della glicemia in ratti e topi diabetici con estratti, polisaccaridi e micelio arricchito in vanadio; nessuno studio clinico sull'uomo.",
+        "fonti": [
+          "ratnaningtyas2022",
+          "husen2021",
+          "stilinovic2025",
+          "wangG2012"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione del fegato in modelli di danno da alcol e CCl4 nel roditore.",
+        "fonti": [
+          "zhao2018",
+          "zhao2022",
+          "stilinovic2020"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e apoptosi su linee tumorali di fegato, mammella, ovaio e prostata in vitro; nessun dato in vivo.",
+        "fonti": [
+          "atlagic2023",
+          "rouhanaToubi2015",
+          "zhao2014",
+          "zaidman2008"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico di efficacia.",
+      "Dosi nei ratti di 250-750 mg/kg di estratto, non convertibili per l'uomo.",
+      "Estratti non standardizzati e gruppi di ricerca concentrati (Cina e Serbia).",
+      "Gli studi sul vanadio riguardano micelio arricchito, non il fungo naturale.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo edibile che si decompone rapidamente dopo la raccolta. Sull'uomo l'unico dato di sicurezza è lo studio di allergia: reazioni al patch test in soggetti atopici. Nessun effetto avverso umano è stato trovato nelle fonti lette. L'effetto con l'alcol è documentato per Coprinopsis atramentaria, non per C. comatus.",
+    "controindicazioni": [
+      {
+        "testo": "Soggetti atopici o allergici: spore e cappello hanno dato positività al patch test in 12 su 38 pazienti con dermatite atopica.",
+        "fonti": [
+          "fischer1999"
+        ]
+      },
+      {
+        "testo": "Rischio di confusione con funghi velenosi e di contaminazione da elementi tossici, segnalati da una revisione; senza elenco di specie né casi clinici nei riassunti letti. Riconoscimento da parte di un esperto prima del consumo.",
+        "fonti": [
+          "nowakowski2020"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi in vitro. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "documentata",
+        "testo": "Alcol: l'effetto simile al disulfiram (coprina) è documentato per Coprinopsis atramentaria (già Coprinus atramentarius), per cui un ratto e una revisione clinica descrivono l'inibizione dell'aldeide deidrogenasi e una sindrome da coprino. Per C. comatus nessuna fonte letta documenta un effetto simile; gli studi con alcol su C. comatus sono modelli animali di protezione del fegato, non di interazione. Poiché le specie sono vicine e spesso confuse, per prudenza si evita l'alcol con funghi non identificati con certezza.",
+        "fonti": [
+          "carlsson1978",
+          "michelot1992"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Antidiabetici: per l'effetto ipoglicemizzante visto nel roditore non è escluso un effetto additivo con gli antidiabetici (ipotesi, nessun dato sull'uomo).",
+        "fonti": [
+          "ratnaningtyas2022"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Ratto: nessuna tossicità a 24 h con estratto etanolico fino a 750 mg/kg (riassunto); mancano studi subcronici.",
+        "fonti": [
+          "ratnaningtyas2022"
+        ]
+      },
+      {
+        "testo": "Nella dieta di Drosophila gli estratti di C. comatus hanno ridotto durata di vita e fertilità; dato su insetti, non trasferibile all'uomo.",
+        "fonti": [
+          "li2023"
+        ]
+      },
+      {
+        "testo": "Metalli: in funghi selvatici della Repubblica Ceca sono state trovate concentrazioni di Ag, Cd, Cu, Se e Rb con fattori di bioconcentrazione tra 1,1 e 12 e nessun effetto negativo considerevole se consumati come prelibatezza; un altro studio riporta elementi tossicologicamente rilevanti entro i limiti proposti. Il micelio coltivato su vanadio ne accumula molto e il rischio per l'uomo di un prodotto arricchito non è stato valutato.",
+        "fonti": [
+          "vondruska2022",
+          "stilinovic2020",
+          "han2008"
+        ]
+      }
+    ],
+    "note": "Deliquescenza: dopo la raccolta il cappello si apre e si trasforma in liquido nero (descritto dopo 10 giorni a 4 °C); è una perdita di qualità, non un dato di tossicità. Le fonti lette non riportano un limite di età per il consumo."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "coprinus-comatus"
+}

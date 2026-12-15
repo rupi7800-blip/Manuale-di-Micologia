@@ -1,0 +1,314 @@
+{
+  "nomeScientifico": "Boletus edulis",
+  "autoreTassonomico": "Bull.",
+  "famiglia": "Boletaceae",
+  "sinonimi": [
+    {
+      "nome": "Complesso Boletus edulis",
+      "nota": "Uno studio genetico descrive B. edulis come complesso di specie a distribuzione globale. Le specie vicine (B. aereus, B. pinophilus, B. reticulatus) compaiono in alcuni studi: i loro dati non sono attribuiti a B. edulis. Famiglia e sinonimi formali da verificare su MycoBank o Index Fungorum."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Porcino",
+      "Boleto"
+    ],
+    "en": [
+      "Porcini",
+      "King bolete",
+      "Penny bun",
+      "Cep"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "da verificare"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "I «porcini» venduti e raccolti comprendono più specie vicine; gli studi sono spesso su raccolte di una sola area. Non va confuso con Boletus satanas e Tylopilus felleus, che sono specie diverse e compaiono qui solo come termini di confronto per la sicurezza.",
+  "fontiNota": [
+    "tan2022-35597089",
+    "deroman2006"
+  ],
+  "sintesi": "Il porcino è uno dei funghi selvatici commestibili più apprezzati in Europa. Come fungo medicinale ha poche prove: l'uso nella medicina cinese è riportato solo come componente di una formula, e le ricerche moderne sono di laboratorio (polisaccaridi, proteine e RNA con effetto su cellule tumorali in vitro, un effetto antiglicemico su animali). Non esistono studi randomizzati sull'uomo. Per la sicurezza contano soprattutto le allergie (anche gravi), l'accumulo di cadmio, mercurio e radiocesio secondo l'area di raccolta, e il rischio di confusione con specie tossiche.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico: vive in simbiosi con le radici degli alberi; descritto in boschi di quercia (Quercus robur) in Galizia.",
+    "substrato": "Suolo, in simbiosi con le radici degli alberi (non cresce su legno morto: dato non esplicito nelle fonti lette).",
+    "distribuzione": "Emisfero boreale; campioni studiati da Polonia, Italia, Repubblica Ceca, Cina (Yunnan) e Spagna.",
+    "coltivazione": "Dato non trovato nelle fonti lette: gli studi riguardano esemplari raccolti in natura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Uso alimentare e fonte di polisaccaridi e proteine; cappello e gambo hanno contenuti di metalli diversi (nel cappello più Hg e Cd)."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Uno studio recente lo indica come fungo medicinale ed edule cinese e componente della formula «Shujin Pill», usata per alleviare la distrofia muscolare, senza dettagli di dose o preparazione. Certezza media.",
+      "usi": [
+        {
+          "uso": "Componente di una formula (Shujin Pill) per alleviare la distrofia muscolare, secondo uno studio su modello animale.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "zhang2025-40139578"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "europea",
+      "sintesi": "Una revisione sui funghi selvatici per la salute e i mezzi di sussistenza lo cita tra i funghi edibili molto apprezzati in Europa, con tradizione di raccolta forte nell'Europa orientale: è un uso alimentare, non medicinale. Certezza media.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso in kampo, coreana, ayurveda, tibetana, sciamanica o russa: non trovato nelle fonti lette.",
+    "Nomi cinese e giapponese: non confermati; famiglia e sinonimi da verificare.",
+    "Oncologia: solo studi su cellule e un modello animale non quantificato; nessun dato clinico.",
+    "Studi sull'uomo: nessuno studio randomizzato trovato (verificare su Cochrane e ClinicalTrials.gov prima di affermare l'assenza); solo casi di allergia e uno studio osservazionale sulle intossicazioni.",
+    "Sicurezza: nessun dato su gravidanza, bambini, insufficienza renale o epatica, né su interazioni con farmaci.",
+    "Alcuni riassunti sono troncati (metalli, radiocesio) e tre articoli sull'allergia senza riassunto non sono inclusi; i valori di metalli e radioattività non sono estendibili ad altre aree.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride acido BEP",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare circa 6,0 × 10^6 Da; contiene galattosio, glucosio, xilosio, mannosio, acido glucuronico e galatturonico. In vitro inibisce la proliferazione di cellule MDA-MB-231 (mammella) e Ca761 con apoptosi.",
+        "fonti": [
+          "meng2021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ribotossine",
+        "nome": "Proteine tipo ribotossina (edulitine 1 e 2)",
+        "classe": "Ribonucleasi",
+        "note": "16 e 14 kDa; l'edulitina 2 è tossica in vitro, in modo dose- e tempo-dipendente, sia per cellule umane normali sia tumorali: non è quindi selettiva.",
+        "fonti": [
+          "landi2021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteina BEAP, RNA e altre molecole bioattive",
+        "classe": "Proteine e acidi nucleici",
+        "note": "BEAP (16,7 kDa) mostra attività contro cellule A549 in vitro e in un modello animale (dettagli quantitativi non letti); una frazione di RNA induce apoptosi in cellule LS180 di colon in vitro; una nitrito riduttasi (90 kDa) riduce i nitriti nei sottaceti e prolunga la sopravvivenza di topi intossicati da nitriti.",
+        "fonti": [
+          "zhang2021-33508361",
+          "lemieszek2016",
+          "zhang2015"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli (taxifolina, rutina, acido ellagico) e trealosio",
+        "classe": "Fenoli e zuccheri",
+        "note": "Componenti principali di un estratto idroalcolico saggiato su cellule Caco-2; il trealosio è lo zucchero principale.",
+        "fonti": [
+          "quero2024"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Selenoneina e selenio",
+        "classe": "Composti del selenio",
+        "note": "Selenoneina circa 860 µg di Se per kg di peso umido (81% del selenio totale) in un campione composito di due esemplari, più alta che nel tonno e nello sgombro (dato preliminare); selenio totale in media circa 20 µg/g di peso secco nei funghi (revisione su molte specie).",
+        "fonti": [
+          "peer2024",
+          "falandysz2008"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "In vitro l'estratto induce arresto del ciclo cellulare e apoptosi con effetti sull'equilibrio redox in cellule Caco-2; i biopolimeri arrestano in G0/G1 le cellule LS180.",
+        "fonti": [
+          "quero2024",
+          "lemieszek2013"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Quattro casi clinici di allergia da inalazione e da ingestione (due con anafilassi grave dopo ingestione, uno lavorativo); in tutti il prick-to-prick con porcino crudo fortemente positivo, IgE specifiche in tre, sintomi riproducibili con test di inalazione. Un secondo studio su due soggetti con anafilassi ricorrente o sindrome allergica orale e quattro controlli ha trovato una proteina di 75 kDa resistente alla digestione simulata. Casi e piccole serie, non studi di efficacia.",
+        "fonti": [
+          "torricelli1997",
+          "helbling2002",
+          "baruffini2005"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio retrospettivo di 21 anni (1996-2016) nel Pronto soccorso della provincia di Parma: su 443 intossicazioni da funghi, 108 (24,4%) per funghi commestibili, con B. edulis la specie più rappresentata (63 casi); nel complesso il 92% con sintomi gastrointestinali (dato generale). Lo studio non spiega se i casi dipendano da errore di identificazione, conservazione o altro.",
+        "fonti": [
+          "cervellin2018"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Metabiotici da B. edulis: effetto antiiperglicemico in vivo (specie e dosi non letti nel riassunto) e modulazione del microbiota di pazienti diabetici in simulazione in vitro. Topi con intossicazione da nitriti: la nitrito riduttasi prolunga la sopravvivenza.",
+        "fonti": [
+          "zanfirescu2024",
+          "zhang2015"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto su cellule Caco-2 di carcinoma del colon: meno proliferazione, arresto del ciclo e apoptosi; polisaccaride BEP su cellule di mammella; RNA e biopolimeri su cellule LS180; proteina BEAP su cellule A549 (in vitro e in vivo, dettagli non letti); edulitina 2 tossica anche per cellule normali.",
+        "fonti": [
+          "quero2024",
+          "meng2021",
+          "lemieszek2016",
+          "lemieszek2013",
+          "zhang2021-33508361",
+          "landi2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione sulla composizione chimica e sugli effetti sulla salute del porcino e una revisione sui funghi selvatici per salute e mezzi di sussistenza.",
+        "fonti": [
+          "tan2022-35597089",
+          "deroman2006"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti antiproliferativi e pro-apoptotici di estratti, polisaccaridi, proteine e RNA su linee tumorali; nessun dato clinico e tossicità anche su cellule normali per l'edulitina 2.",
+        "fonti": [
+          "quero2024",
+          "meng2021",
+          "landi2021",
+          "lemieszek2016"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Effetto antiiperglicemico di metabiotici in animali (dati quantitativi non letti).",
+        "fonti": [
+          "zanfirescu2024"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio randomizzato sull'uomo.",
+      "Evidenza clinica limitata a casi di allergia e a uno studio osservazionale sulle intossicazioni.",
+      "Studi di laboratorio su estratti e molecole isolate, non sul fungo come alimento.",
+      "Identità della specie nel complesso B. edulis non sempre verificata.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo commestibile molto consumato, ma con rischi documentati: allergia (anche con anafilassi), accumulo di metalli e radiocesio secondo la zona, e confusione con specie tossiche. Il rischio dipende molto dall'area di raccolta.",
+    "controindicazioni": [
+      {
+        "testo": "Allergia nota al porcino: evitarlo; sono descritte anafilassi e sindrome allergica orale, e un allergene resistente alla digestione. L'esposizione professionale a polveri di funghi secchi ha causato allergia respiratoria e cutanea in un caso.",
+        "fonti": [
+          "torricelli1997",
+          "helbling2002",
+          "baruffini2005"
+        ]
+      },
+      {
+        "testo": "Aree inquinate: gli autori sconsigliano il consumo di porcini raccolti vicino a una fonderia di piombo (Slovenia) e di funghi di siti inquinati da mercurio.",
+        "fonti": [
+          "petkovsek2013",
+          "kavcic2019"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio. Non usare estratti al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci verificata nelle fonti lette. L'assenza di dati non equivale a sicurezza.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Intossicazione gastrointestinale: tra i funghi commestibili è la causa più frequente nello studio di Parma (63 casi in 21 anni), senza che sia chiarita la causa.",
+        "fonti": [
+          "cervellin2018"
+        ]
+      },
+      {
+        "testo": "Un caso discusso in un articolo di diagnosi a distanza riguarda due persone gravemente intossicate (esito tragico) dopo aver mangiato funghi ritenuti del gruppo Leccinum e del complesso B. edulis: l'identificazione era incerta e il riassunto non dà numeri.",
+        "fonti": [
+          "bakaitis2025"
+        ]
+      },
+      {
+        "testo": "Cadmio: tra i funghi del nordest della Polonia B. edulis aveva il Cd più alto e un'esposizione stimata pari al 30,87% della dose settimanale tollerabile; piombo 0,243-0,424 mg/kg di peso secco nei funghi studiati. In un altro studio B. edulis raccolto in Polonia aveva Cd e Pb sotto i limiti UE fissati per i funghi coltivati crudi.",
+        "fonti": [
+          "galgowska2021",
+          "falandysz2021"
+        ]
+      },
+      {
+        "testo": "Metalli in campioni di supermercato cinese: per B. edulis l'indice di pericolo supera 1 per adulti e bambini; il rischio cancerogeno da arsenico inorganico è basso.",
+        "fonti": [
+          "chen2024-37526876"
+        ]
+      },
+      {
+        "testo": "Mercurio: nello Yunnan valori fino a 22 mg/kg di peso secco nei cappelli di Boletus, con avvertimento sui consumi elevati; in Polonia 1,1-7,6 µg/g nei cappelli; dopo braciatura 0,27-0,54 mg/kg di peso umido con metilmercurio 1,4-1,9% del totale e assunzione da un pasto giudicata piccola; in siti inquinati oltre 100 µg/g nei giovani esemplari (studio su più specie), con più del 50% eliminato togliendo l'imenio.",
+        "fonti": [
+          "falandysz2015",
+          "falandysz2007",
+          "falandysz2022",
+          "kavcic2019"
+        ]
+      },
+      {
+        "testo": "Radiocesio: cesio-137 in Polonia da 25 a 10.000 Bq/kg di peso secco nei 33 siti (1995-2019), più alto negli anni precedenti; in Italia 330 ± 220 e 370 ± 180 Bq/kg nel 1993-94. La sbollentatura del fungo fresco riduce il 137Cs del 55%. Polonio-210 e piombo-210: dose stimata non significativa.",
+        "fonti": [
+          "falandysz2021b",
+          "cocchi2017",
+          "saba2021",
+          "struminska2021"
+        ]
+      }
+    ],
+    "note": "Specie di confronto: Boletus satanas è tossico e contiene bolesatina, che a dosi alte inibisce la sintesi proteica (studi di laboratorio); Tylopilus felleus ha estratti citotossici in vitro. Il riconoscimento certo da parte di un esperto è necessario prima del consumo. Limiti UE per Cd e Pb: da verificare nella normativa attuale."
+  },
+  "termini": [
+    "polisaccaridi",
+    "ribotossine",
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "boletus-edulis"
+}

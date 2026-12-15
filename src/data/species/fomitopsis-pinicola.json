@@ -1,0 +1,285 @@
+{
+  "nomeScientifico": "Fomitopsis pinicola",
+  "autoreTassonomico": "(Sw.) P. Karst.",
+  "famiglia": "Fomitopsidaceae",
+  "sinonimi": [
+    {
+      "nome": "Fomes pinicola",
+      "nota": "Sinonimo storico: compare nelle ricerche PubMed ma non nei riassunti letti; da confermare su Index Fungorum o MycoBank. Non è Fomitopsis officinalis."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Red belt conk",
+      "Red-belted bracket"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il complesso è stato rivisto con la genetica: F. pinicola in senso stretto è limitata all'Eurasia e non si trova in Nord America, dove le raccolte appartengono ad altre specie. Gli studi su raccolte nordamericane non sono attribuiti con certezza a questa specie. Non va confusa con Fomitopsis betulina e F. officinalis, che hanno schede proprie.",
+  "fontiNota": [
+    "haight2019",
+    "haight2016",
+    "liu2021-33841369"
+  ],
+  "sintesi": "Poliporo legnoso a mensola, con una fascia rossa sul bordo, che causa la carie bruna di conifere e latifoglie in Eurasia. Nella medicina popolare europea e cinese gli sono attribuiti usi (tumori, febbre, reumatismi), ma le revisioni li riferiscono a gruppi di funghi e senza dettagli. Gli studi moderni sono tutti di laboratorio o sull'animale: triterpenoidi (acido pinicolico, pinicolasine) con effetti antinfiammatori e citotossici, estratti con effetto su glicemia e colite nel roditore. Su due modelli di tumore nel topo l'effetto è positivo, su un terzo assente. Non esiste alcuno studio clinico e mancano dati di sicurezza sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo saprotrofo su tronchi in decomposizione, nelle regioni temperate dell'emisfero boreale; foreste di conifere di Europa e Asia temperata.",
+    "substrato": "Legno di conifere e latifoglie (betulla, abete rosso, abete, pino nero), con preferenza per le conifere.",
+    "distribuzione": "F. pinicola in senso stretto è eurasiatica; le raccolte nordamericane sono altre specie.",
+    "coltivazione": "Micelio coltivato in sommersione in laboratorio (polisaccaridi e antimicrobici)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti in cloroformio, etanolici e metanolici."
+    },
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Polisaccaridi intra- ed extracellulari."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Una revisione sui poliporacei europei riferisce, per cinque specie insieme, usi popolari per dismenorrea, emorroidi, disturbi della vescica, febbre, tosse, reumatismi e cancro: non sono separati per F. pinicola. Certezza media (revisione di fonti etnomicologiche).",
+      "usi": [
+        {
+          "uso": "Dismenorrea, tosse, febbre, reumatismi e cancro nella medicina popolare dell'Europa centrale (riferiti a cinque poliporacei insieme).",
+          "aree": [
+            "ginecologico",
+            "respiratorio",
+            "oncologico"
+          ],
+          "fonti": [
+            "grienke2014"
+          ],
+          "onco": true
+        }
+      ]
+    },
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una mini-revisione lo indica come fungo medicinale della medicina cinese e coreana, senza dosi né preparazioni; uno studio lo descrive come molto usato in Cina per cancro, malattie cardiache e diabete (affermazione introduttiva). Certezza bassa o media.",
+      "usi": [
+        {
+          "uso": "Fungo medicinale cinese e coreano; uso per cancro, malattie cardiache e diabete (dichiarazione di studi moderni, senza dettagli).",
+          "aree": [
+            "oncologico",
+            "cardiovascolare",
+            "metabolico"
+          ],
+          "fonti": [
+            "bishop2020",
+            "wang2014"
+          ],
+          "onco": true
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso in kampo, ayurveda, tradizione tibetana, sciamanica o russa come uso medicinale: non trovato.",
+    "Nomi italiano, cinese, giapponese: non confermati.",
+    "Oncologia: solo studi su cellule e topi (due in vivo con esito positivo, uno senza effetto); nessun dato clinico.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Sicurezza: nessun dato clinico, su allergie, gravidanza, bambini, insufficienza renale o epatica; nessun caso di intossicazione trovato.",
+    "Interazioni con anticoagulanti, antidiabetici, chemioterapici: non documentate.",
+    "Radionuclidi: valori specifici per la specie non estratti.",
+    "Fonti lette solo come riassunto; molte non riportano dosi o numero di animali."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Lanostani (acidi pinicolici, pinicolasine)",
+        "classe": "Triterpenoidi",
+        "note": "Classe dominante del corpo fruttifero: 51 composti in uno studio, 16 nuovi. Pinicolasin J: IC50 1,81 µM sulla produzione di anione superossido nei neutrofili (il più potente tra 32 triterpeni saggiati). Tre lanostani inibiscono la steroide solfatasi (IC50 10-16 µM). Alcuni lanostani sono citotossici su cellule MCF-7 (IC50 11-32 µM). Tutti dati di laboratorio. «Acido pinicolico» indica un gruppo di composti (A, B, E), non uno solo.",
+        "fonti": [
+          "yu2025",
+          "kuo2021",
+          "grienke2020",
+          "peng2019",
+          "shi2017",
+          "rosecke2000"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Fomitopine A-L (sesquiterpenoidi)",
+        "classe": "Sesquiterpenoidi",
+        "note": "12 composti nuovi con attività antinfiammatoria in vitro.",
+        "fonti": [
+          "tai2019"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi da coltura sommersa",
+        "classe": "Polisaccaridi",
+        "note": "Attività antiossidante in vitro.",
+        "fonti": [
+          "hao2016"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto in cloroformio induce in vitro apoptosi mediata da ROS, arresto in G1 e aumento di p53 in cellule di colon; i lanostani inibiscono mediatori infiammatori nei neutrofili.",
+        "fonti": [
+          "wang2014",
+          "kuo2021"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con sarcoma S180: l'estratto ha inibito la crescita del tumore solido e prolungato la sopravvivenza con poco danno ai tessuti normali; topi con epatoma H22: tre lanostani hanno inibito il tumore del 56,7-65,3% a 20 mg/L (controllo positivo con ciclofosfamide: 69,2%). In topi xenotrapiantati un estratto alcolico non ha mostrato differenze nella crescita del tumore (dosi e numero di animali non riportati).",
+        "fonti": [
+          "gao2017-29241162",
+          "shi2017",
+          "kao2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS: estratto a 35 mg per via orale per 3 settimane con miglioramento degli indici di attività e del danno alla mucosa; ratti con diabete da streptozotocina: effetto ipoglicemizzante più forte con l'estratto alcalino; altri ratti diabetici in confronto con metformina (dettagli quantitativi non letti).",
+        "fonti": [
+          "cheng2023",
+          "lee2008",
+          "zahid2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule SW-480 di colon: IC50 190 µg/mL, inibizione della migrazione, apoptosi, arresto in G1; estratti metanolici di linee leucemiche e solide attivi sotto 70 µg/mL, meno efficaci di Trametes versicolor; estratti metanolici debolmente citotossici su HeLa e SMMC-7721.",
+        "fonti": [
+          "wang2014",
+          "shnyreva2018",
+          "ren2006"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti antimicrobici di ceppi europei e russi: attività contro batteri e dermatofiti; cellule PC12: effetto antiossidante e citoprotettivo (studio su F. pinicola e G. applanatum).",
+        "fonti": [
+          "badalyan2024",
+          "li2022-36374827"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Lanostani di raccolte nordamericane: inibizione di PTP1B e captazione di glucosio in cellule HepG2 resistenti all'insulina. L'identità della specie è da verificare perché F. pinicola in senso stretto non è nordamericana.",
+        "fonti": [
+          "zhang2020-32840371",
+          "haight2019"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sull'uso anticanceroso: in vitro effetti proapoptotici, antiossidanti e antinfiammatori; due dei tre studi in vivo riportano inibizione del tumore e sopravvivenza più lunga. Revisione dei poliporacei europei: attività in vitro e animali, nessun dato clinico.",
+        "fonti": [
+          "bishop2020",
+          "grienke2014"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e apoptosi su linee tumorali; due modelli murini con inibizione del tumore e uno senza effetto; nessun dato clinico.",
+        "fonti": [
+          "gao2017-29241162",
+          "shi2017",
+          "kao2020",
+          "wang2014"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Effetto ipoglicemizzante in ratti diabetici; inibizione di PTP1B in vitro (materiale nordamericano da verificare).",
+        "fonti": [
+          "lee2008",
+          "zahid2020",
+          "zhang2020-32840371"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Miglioramento della colite da DSS nel topo.",
+        "fonti": [
+          "cheng2023"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico.",
+      "Identità della specie non sempre documentata con la genetica; i dati nordamericani sono da verificare.",
+      "Molti riassunti non riportano dosi o numero di animali.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono dati di sicurezza sull'uomo né casi di intossicazione trovati. Gli studi di laboratorio mostrano poco danno alle cellule normali, ma in un test su Drosophila gli estratti di quattro specie, compreso F. pinicola, hanno aumentato il danno al DNA. Il fungo è legnoso e non è un alimento.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio e sul topo, con concentrazioni non confrontabili con dosi umane. Non usare al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione documentata con anticoagulanti, antidiabetici o chemioterapici; per un effetto ipoglicemizzante visto nel ratto non è escluso un effetto additivo con antidiabetici (ipotesi). L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "lee2008"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Genotossicità: in Drosophila tutti gli estratti di quattro specie, compreso quello di F. pinicola, hanno aumentato il danno al DNA, senza variazioni della letalità con lo 0,5% nel cibo.",
+        "fonti": [
+          "antosyuk2024"
+        ]
+      },
+      {
+        "testo": "Estratti con danno lieve alle cellule normali in vitro; nessun dato di tossicità acuta o cronica.",
+        "fonti": [
+          "gao2017-29241162",
+          "wang2014"
+        ]
+      }
+    ],
+    "note": "Il lavoro sul metabolismo dell'arsenico da parte di funghi in laboratorio non è un dato di esposizione alimentare e non è stato usato. Specie simili: Fomitopsis betulina e F. officinalis sono specie distinte."
+  },
+  "termini": [
+    "triterpenoidi",
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "fomitopsis-pinicola"
+}

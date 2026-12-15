@@ -6475,5 +6475,784 @@
     "pmid": "11309795",
     "verifica": "pubmed",
     "id": "hung2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Haight JE, Nakasone KK, Laursen GA, Redhead SA, Taylor DL, Glaeser JA. Fomitopsis mounceae and F. schrenkii-two new species from North America in the F. pinicola complex. Mycologia. 2019;111(2):339-357.",
+    "anno": "2019",
+    "doi": "10.1080/00275514.2018.1564449",
+    "pmid": "30908115",
+    "verifica": "pubmed",
+    "id": "haight2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Haight JE, Laursen GA, Glaeser JA, Taylor DL. Phylogeny of Fomitopsis pinicola: a species complex. Mycologia. 2016;108(5):925-938.",
+    "anno": "2016",
+    "doi": "10.3852/14-225R1",
+    "pmid": "27738199",
+    "verifica": "pubmed",
+    "id": "haight2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Liu S, Han ML, Xu TM, Wang Y, Wu DM, Cui BK. Taxonomy and Phylogeny of the Fomitopsis pinicola Complex With Descriptions of Six New Species From East Asia. Front Microbiol. 2021;12:644979.",
+    "anno": "2021",
+    "doi": "10.3389/fmicb.2021.644979",
+    "pmid": "33841369",
+    "verifica": "pubmed",
+    "id": "liu2021-33841369"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Bishop KS. Characterisation of Extracts and Anti-Cancer Activities of Fomitopsis pinicola. Nutrients. 2020;12(3).",
+    "anno": "2020",
+    "doi": "10.3390/nu12030609",
+    "pmid": "32110892",
+    "verifica": "pubmed",
+    "id": "bishop2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Cheng X, Wang P, Wang L, Fan J, Wang X, Liu Q. Investigating migration inhibition and apoptotic effects of Fomitopsis pinicola chloroform extract on human colorectal cancer SW-480 cells. PLoS One. 2014;9(7):e101303.",
+    "anno": "2014",
+    "doi": "10.1371/journal.pone.0101303",
+    "pmid": "24992193",
+    "verifica": "pubmed",
+    "id": "wang2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu H, Chen Q, Xu TC, Wang Y, Xu WF, Li M, et al.. Bioactive terpenoids and sterols from the fruiting bodies of Fomitopsis pinicola. Phytochemistry. 2025;236:114510.",
+    "anno": "2025",
+    "doi": "10.1016/j.phytochem.2025.114510",
+    "pmid": "40258453",
+    "verifica": "pubmed",
+    "id": "yu2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kuo PC, Tai SH, Hung CC, Hwang TL, Kuo LM, Lam SH, et al.. Antiinflammatory triterpenoids from the fruiting bodies of Fomitopsis pinicola. Bioorg Chem. 2021;108:104562.",
+    "anno": "2021",
+    "doi": "10.1016/j.bioorg.2020.104562",
+    "pmid": "33358389",
+    "verifica": "pubmed",
+    "id": "kuo2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Grienke U, Kaserer T, Kirchweger B, Lambrinidis G, Kandel RT, Foster PA, Schuster D, Mikros E, Rollinger JM. Steroid sulfatase inhibiting lanostane triterpenes - Structure activity relationship and in silico insights. Bioorg Chem. 2020;95:103495.",
+    "anno": "2020",
+    "doi": "10.1016/j.bioorg.2019.103495",
+    "pmid": "31855822",
+    "verifica": "pubmed",
+    "id": "grienke2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng XR, Su HG, Liu JH, Huang YJ, Yang XZ, Li ZR, et al.. C30 and C31 Triterpenoids and Triterpene Sugar Esters with Cytotoxic Activities from Edible Mushroom Fomitopsis pinicola (Sw. Ex Fr.) Krast. J Agric Food Chem. 2019;67(37):10330-10341.",
+    "anno": "2019",
+    "doi": "10.1021/acs.jafc.9b04530",
+    "pmid": "31469960",
+    "verifica": "pubmed",
+    "id": "peng2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shi ZT, Bao HY, Feng S. [Antitumor activity and structure-activity relationship of seven lanostane-type triterpenes from Fomitopsis pinicola and F. officinalis]. Zhongguo Zhong Yao Za Zhi. 2017;42(5):915-922. (articolo in cinese)",
+    "anno": "2017",
+    "doi": "10.19540/j.cnki.cjcmm.20170121.017",
+    "pmid": "28994535",
+    "verifica": "pubmed",
+    "id": "shi2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rösecke J, König WA. Constituents of various wood-rotting basidiomycetes. Phytochemistry. 2000;54(6):603-10.",
+    "anno": "2000",
+    "doi": "10.1016/s0031-9422(00)00165-5",
+    "pmid": "10963454",
+    "verifica": "pubmed",
+    "id": "rosecke2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tai SH, Kuo PC, Hung CC, Lin YH, Hwang TL, Lam SH, et al.. Bioassay-guided purification of sesquiterpenoids from the fruiting bodies of Fomitopsis pinicola and their anti-inflammatory activity. RSC Adv. 2019;9(59):34184-34195.",
+    "anno": "2019",
+    "doi": "10.1039/c9ra05899k",
+    "pmid": "35530004",
+    "verifica": "pubmed",
+    "id": "tai2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hao L, Sheng Z, Lu J, Tao R, Jia S. Characterization and antioxidant activities of extracellular and intracellular polysaccharides from Fomitopsis pinicola. Carbohydr Polym. 2016;141:54-9.",
+    "anno": "2016",
+    "doi": "10.1016/j.carbpol.2015.11.048",
+    "pmid": "26876995",
+    "verifica": "pubmed",
+    "id": "hao2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao Y, Wang P, Wang Y, Wu L, Wang X, Zhang K, Liu Q. In Vitro and In Vivo Activity of Fomitopsis Pinicola (Sw. Ex Fr.) Karst Chloroform (Fpkc) Extract Against S180 Tumor Cells. Cell Physiol Biochem. 2017;44(5):2042-2056.",
+    "anno": "2017",
+    "doi": "10.1159/000485944",
+    "pmid": "29241162",
+    "verifica": "pubmed",
+    "id": "gao2017-29241162"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kao CHJ, Greenwood DR, Jamieson SMF, Coe ME, Murray PM, Ferguson LR, et al.. Anticancer Characteristics of Fomitopsis pinicola Extract in a Xenograft Mouse Model-a Preliminary Study. Nutr Cancer. 2020;72(4):645-652.",
+    "anno": "2020",
+    "doi": "10.1080/01635581.2019.1648693",
+    "pmid": "31387396",
+    "verifica": "pubmed",
+    "id": "kao2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cheng X, Ji Y, Li X, Wang Z, Wang B, He F, et al.. The beneficial effects of Fomitopsis pinicola chloroform extract on a dextran sulfate sodium-induced ulcerative colitis mice model. Ann Transl Med. 2023;11(2):35.",
+    "anno": "2023",
+    "doi": "10.21037/atm-22-5143",
+    "pmid": "36819509",
+    "verifica": "pubmed",
+    "id": "cheng2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee SI, Kim JS, Oh SH, Park KY, Lee HG, Kim SD. Antihyperglycemic effect of Fomitopsis pinicola extracts in streptozotocin-induced diabetic rats. J Med Food. 2008;11(3):518-24.",
+    "anno": "2008",
+    "doi": "10.1089/jmf.2007.0155",
+    "pmid": "18800901",
+    "verifica": "pubmed",
+    "id": "lee2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zahid MT, Idrees M, Abdullah I, Ying W, Zaki AH, Bao H. Antidiabetic Properties of the Red Belt Conk Medicinal Mushroom Fomitopsis pinicola (Agaricomycetes) Extracts on Streptozotocin-Induced Diabetic Rats. Int J Med Mushrooms. 2020;22(8):731-741.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020035472",
+    "pmid": "33389867",
+    "verifica": "pubmed",
+    "id": "zahid2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shnyreva AV, Shnyreva AA, Espinoza C, Padrón JM, Trigos Á. Antiproliferative Activity and Cytotoxicity of Some Medicinal Wood-Destroying Mushrooms from Russia. Int J Med Mushrooms. 2018;20(1):1-11.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018025250",
+    "pmid": "29604909",
+    "verifica": "pubmed",
+    "id": "shnyreva2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Badalyan SM, Shnyreva AV, Barkhudaryan A. Antimicrobial Activity of Different Collections of Medicinal Polypore Fungus Fomitopsis pinicola (Agaricomycetes). Int J Med Mushrooms. 2024;26(12):33-48.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024055590",
+    "pmid": "39704618",
+    "verifica": "pubmed",
+    "id": "badalyan2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Chen B, Liang J, Han J, Zhou L, Zhao R, Liu H, Dai H. Lanostane Triterpenoids with PTP1B Inhibitory and Glucose-Uptake Stimulatory Activities from Mushroom Fomitopsis pinicola Collected in North America. J Agric Food Chem. 2020;68(37):10036-10049.",
+    "anno": "2020",
+    "doi": "10.1021/acs.jafc.0c04460",
+    "pmid": "32840371",
+    "verifica": "pubmed",
+    "id": "zhang2020-32840371"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antosyuk ON, Kostenko VV, Ermoshin AA, Kiseleva IS. Extracts from Four Species of Xylotrophic Basidiomycetes Growing in the Middle Urals (Russia) Revealed Cytotoxic Effects on Model Object Drosophila melanogaster. Int J Med Mushrooms. 2024;26(12):49-61.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024055598",
+    "pmid": "39704619",
+    "verifica": "pubmed",
+    "id": "antosyuk2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Nowakowski P, Naliwajko SK, Markiewicz-Żukowska R, Borawska MH, Socha K. The two faces of Coprinus comatus-Functional properties and potential hazards. Phytother Res. 2020;34(11):2932-2944.",
+    "anno": "2020",
+    "doi": "10.1002/ptr.6741",
+    "pmid": "32462723",
+    "verifica": "pubmed",
+    "id": "nowakowski2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Cao H, et al. The Shaggy Ink Cap Medicinal Mushroom, Coprinus comatus (Agaricomycetes), a Versatile Functional Species: A Review. Int J Med Mushrooms. 2020;22(3):245-255.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020033988",
+    "pmid": "32479019",
+    "verifica": "pubmed",
+    "id": "cao2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Stilinović N, Tomas A, Vukmirović S, Kladar N, Čanković M, Đanić M, et al. In Vivo Regenerative Potential of Coprinus comatus in Pancreatic Tissue After Acute Stress with Chronic Consequences. Molecules. 2025;30(11):2261.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30112261",
+    "pmid": "40509159",
+    "verifica": "pubmed",
+    "id": "stilinovic2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao H, et al. The antioxidant activities of alkalic-extractable polysaccharides from Coprinus comatus on alcohol-induced liver injury in mice. Sci Rep. 2018;8:11695.",
+    "anno": "2018",
+    "doi": "10.1038/s41598-018-30104-6",
+    "pmid": "30076364",
+    "verifica": "pubmed",
+    "id": "zhao2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao H, Li D, Li M, Liu L, Deng B, Jia L, Yang F. Coprinus comatus polysaccharides ameliorated carbon tetrachloride-induced liver fibrosis through modulating inflammation and apoptosis. Food Funct. 2022;13(21):11125-11141.",
+    "anno": "2022",
+    "doi": "10.1039/d2fo01349e",
+    "pmid": "36205351",
+    "verifica": "pubmed",
+    "id": "zhao2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Atlagić K, Živić M, Jakovljević D, Marković Filipović J, Šibul F, Pejin B, et al. Cytotoxic activity of the crude polysaccharides/exopolysaccharides of Coprinus comatus and Coprinellus truncorum. Nat Prod Res. 2023;37(11):1838-1843.",
+    "anno": "2023",
+    "doi": "10.1080/14786419.2022.2118743",
+    "pmid": "36054821",
+    "verifica": "pubmed",
+    "id": "atlagic2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cao H, et al. Comparative study on the monosaccharide compositions, antioxidant and hypoglycemic activities in vitro of intracellular and extracellular polysaccharides of liquid fermented Coprinus comatus. Int J Biol Macromol. 2019;139:543-549.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.08.017",
+    "pmid": "31381912",
+    "verifica": "pubmed",
+    "id": "cao2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Karaman M, Tešanović K, Novaković A, Jakovljević D, Janjušević L, Šibul F, et al. Coprinus comatus filtrate extract, a novel neuroprotective agent of natural origin. Nat Prod Res. 2020;34(16):2346-2350.",
+    "anno": "2020",
+    "doi": "10.1080/14786419.2018.1533831",
+    "pmid": "30450967",
+    "verifica": "pubmed",
+    "id": "karaman2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Husen F, Hernayanti H, Ekowati N, Sukmawati D, Ratnaningtyas NI. Antidiabetic Effects and Antioxidant Properties of the Saggy Ink Cap Medicinal Mushroom, Coprinus comatus (Agaricomycetes), in Streptozotocin-Induced Hyperglycemic Rats. Int J Med Mushrooms. 2021;23(10):9-21.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021040020",
+    "pmid": "34595888",
+    "verifica": "pubmed",
+    "id": "husen2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao S, Rong CB, Kong C, Liu Y, Xu F, Miao QJ, et al. A novel laccase with potent antiproliferative and HIV-1 reverse transcriptase inhibitory activities from mycelia of mushroom Coprinus comatus. Biomed Res Int. 2014;2014:417461.",
+    "anno": "2014",
+    "doi": "10.1155/2014/417461",
+    "pmid": "25540778",
+    "verifica": "pubmed",
+    "id": "zhao2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han C, Cui B, Wang Y. Vanadium uptake by biomass of Coprinus comatus and their effect on hyperglycemic mice. Biol Trace Elem Res. 2008;124(1):35-39.",
+    "anno": "2008",
+    "doi": "10.1007/s12011-008-8120-0",
+    "pmid": "18347758",
+    "verifica": "pubmed",
+    "id": "han2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang C, Qi X, Shi Y, Sun Y, Li S, Gao X, et al. Optimization of cultivation conditions of fermented shaggy ink cap culinary-medicinal mushroom, Coprinus comatus (O.Mull.:Fr.) Pers. (higher Basidiomycetes) rich in Vanadium. Int J Med Mushrooms. 2012;14(2):189-195.",
+    "anno": "2012",
+    "doi": "10.1615/intjmedmushr.v14.i2.70",
+    "pmid": "22506579",
+    "verifica": "pubmed",
+    "id": "zhang2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rouhana-Toubi A, Wasser SP, Fares F. The Shaggy Ink Cap Medicinal Mushroom, Coprinus comatus (Higher Basidiomycetes) Extract Induces Apoptosis in Ovarian Cancer Cells via Extrinsic and Intrinsic Apoptotic Pathways. Int J Med Mushrooms. 2015;17(12):1127-1136.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i12.20",
+    "pmid": "26854099",
+    "verifica": "pubmed",
+    "id": "rouhanaToubi2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zaidman BZ, et al. Coprinus comatus and Ganoderma lucidum interfere with androgen receptor function in LNCaP prostate cancer cells. Mol Biol Rep. 2008;35(2):107-117.",
+    "anno": "2008",
+    "doi": "10.1007/s11033-007-9059-5",
+    "pmid": "17431821",
+    "verifica": "pubmed",
+    "id": "zaidman2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Fischer B, Yawalkar N, Brander KA, Pichler WJ, Helbling A. Coprinus comatus (shaggy cap) is a potential source of aeroallergen that may provoke atopic dermatitis. J Allergy Clin Immunol. 1999;104(4 Pt 1):836-41.",
+    "anno": "1999",
+    "doi": "10.1016/s0091-6749(99)70295-2",
+    "pmid": "10518829",
+    "verifica": "pubmed",
+    "id": "fischer1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ratnaningtyas NI, et al. Ethanol extract of the mushroom Coprinus comatus exhibits antidiabetic and antioxidant activities in streptozotocin-induced diabetic rats. Pharm Biol. 2022;60(1):1126-1136.",
+    "anno": "2022",
+    "doi": "10.1080/13880209.2022.2074054",
+    "pmid": "35675226",
+    "verifica": "pubmed",
+    "id": "ratnaningtyas2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang G, He M, Yi P, Wang J, Li B, Li J, et al. Comparison of effects of vanadium absorbed by Coprinus comatus with those of inorganic vanadium on bone in streptozotocin-diabetic rats. Biol Trace Elem Res. 2012;149(3):391-398.",
+    "anno": "2012",
+    "doi": "10.1007/s12011-012-9437-2",
+    "pmid": "22549703",
+    "verifica": "pubmed",
+    "id": "wangG2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lv Y, Han L, Yuan C, Guo J. Comparison of hypoglycemic activity of trace elements absorbed in fermented mushroom of Coprinus comatus. Biol Trace Elem Res. 2009;131(2):177-185.",
+    "anno": "2009",
+    "doi": "10.1007/s12011-009-8352-7",
+    "pmid": "19283342",
+    "verifica": "pubmed",
+    "id": "lv2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li W, et al. The Saggy Ink Cap Medicinal Mushroom, Coprinus comatus (Agaricomycetes), Protein Attenuates Acute Alcoholic Liver Injury in Association with Changes in the Gut Microbiota of Mice. Int J Med Mushrooms. 2021;23(5):91-100.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021038229",
+    "pmid": "34347998",
+    "verifica": "pubmed",
+    "id": "li2021-34347998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Stilinović N, Čapo I, Vukmirović S, Rašković A, Tomas A, et al. Chemical composition, nutritional profile and in vivo antioxidant properties of the cultivated mushroom Coprinus comatus. R Soc Open Sci. 2020;7(9):200900.",
+    "anno": "2020",
+    "doi": "10.1098/rsos.200900",
+    "pmid": "33047050",
+    "verifica": "pubmed",
+    "id": "stilinovic2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pejin B, et al. The polysaccharide extracts from the fungi Coprinus comatus and Coprinellus truncorum do exhibit AChE inhibitory activity. Nat Prod Res. 2019;33(5):750-754.",
+    "anno": "2019",
+    "doi": "10.1080/14786419.2017.1405417",
+    "pmid": "29166776",
+    "verifica": "pubmed",
+    "id": "pejin2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Shamim MZ, Mishra AK, Kausar T, Mahanta S, Sarma B, Kumar V, et al. Exploring Edible Mushrooms for Diabetes: Unveiling Their Role in Prevention and Treatment. Molecules. 2023;28(6):2837.",
+    "anno": "2023",
+    "doi": "10.3390/molecules28062837",
+    "pmid": "36985818",
+    "verifica": "pubmed",
+    "id": "shamim2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Carlsson A, Henning M, Lindberg P, Martinson P, Trolin G, et al. On the disulfiram-like effect of coprine, the pharmacologically active principle of Coprinus atramentarius. Acta Pharmacol Toxicol (Copenh). 1978;42(4):292-297.",
+    "anno": "1978",
+    "doi": "10.1111/j.1600-0773.1978.tb02204.x",
+    "pmid": "350009",
+    "verifica": "pubmed",
+    "id": "carlsson1978"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Michelot D. Poisoning by Coprinus atramentarius. Nat Toxins. 1992;1(2):73-80.",
+    "anno": "1992",
+    "doi": "10.1002/nt.2620010203",
+    "pmid": "1344910",
+    "verifica": "pubmed",
+    "id": "michelot1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li J, Huang Y, Wang D, Zhu N, Qiao X. Comparison of toxic effects of 5 macrofungi against Drosophila melanogaster. J Insect Sci. 2023;23(3).",
+    "anno": "2023",
+    "doi": "10.1093/jisesa/iead042",
+    "pmid": "37352434",
+    "verifica": "pubmed",
+    "id": "li2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Vondruška J, Šíma J, Kobera M, Rokos L, Šeda M, Svoboda L. Detrimental and essential elements in fruiting bodies of wild-growing fungi Coprinus comatus, Flammulina velutipes, and Armillaria ostoyae. J Environ Sci Health B. 2022;57(4):243-251.",
+    "anno": "2022",
+    "doi": "10.1080/03601234.2022.2046994",
+    "pmid": "35240938",
+    "verifica": "pubmed",
+    "id": "vondruska2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Tan Y, Zeng NK, Xu B. Chemical profiles and health-promoting effects of porcini mushroom (Boletus edulis): A narrative review. Food Chem. 2022;390:133199.",
+    "anno": "2022",
+    "doi": "10.1016/j.foodchem.2022.133199",
+    "pmid": "35597089",
+    "verifica": "pubmed",
+    "id": "tan2022-35597089"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "de Román M, Boa E, Woodward S. Wild-gathered fungi for health and rural livelihoods. Proc Nutr Soc. 2006;65(2):190-7.",
+    "anno": "2006",
+    "doi": "10.1079/pns2006491",
+    "pmid": "16672080",
+    "verifica": "pubmed",
+    "id": "deroman2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang M, Chen M, Yan Y, et al. Comprehensive characterisation of bioactive compounds in Boletus edulis as functional foods to improve muscle atrophy; through whole plant targeted metabolomics, network pharmacology, in vivo and in vitro experiments, molecular docking and molecular dynamics analysis. J Ethnopharmacol. 2025;346:119685.",
+    "anno": "2025",
+    "doi": "10.1016/j.jep.2025.119685",
+    "pmid": "40139578",
+    "verifica": "pubmed",
+    "id": "zhang2025-40139578"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meng T, Yu SS, Ji HY, et al. A novel acid polysaccharide from Boletus edulis: extraction, characteristics and antitumor activities in vitro. Glycoconj J. 2021;38(1):13-24.",
+    "anno": "2021",
+    "doi": "10.1007/s10719-021-09972-0",
+    "pmid": "33507460",
+    "verifica": "pubmed",
+    "id": "meng2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Landi N, Ragucci S, Culurciello R, et al. Ribotoxin-like proteins from Boletus edulis: structural properties, cytotoxicity and in vitro digestibility. Food Chem. 2021;359:129931.",
+    "anno": "2021",
+    "doi": "10.1016/j.foodchem.2021.129931",
+    "pmid": "33940474",
+    "verifica": "pubmed",
+    "id": "landi2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Y, Zhou R, Liu F, et al. Purification and characterization of a novel protein with activity against non-small-cell lung cancer in vitro and in vivo from the edible mushroom Boletus edulis. Int J Biol Macromol. 2021;174:77-88.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2021.01.149",
+    "pmid": "33508361",
+    "verifica": "pubmed",
+    "id": "zhang2021-33508361"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lemieszek MK, Ribeiro M, Guichard Alves H, et al. Boletus edulis ribonucleic acid - a potent apoptosis inducer in human colon adenocarcinoma cells. Food Funct. 2016;7(7):3163-75.",
+    "anno": "2016",
+    "doi": "10.1039/c6fo00132g",
+    "pmid": "27302173",
+    "verifica": "pubmed",
+    "id": "lemieszek2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang W, Tian G, Feng S, Wong JH, et al. Boletus edulis Nitrite Reductase Reduces Nitrite Content of Pickles and Mitigates Intoxication in Nitrite-intoxicated Mice. Sci Rep. 2015;5:14907.",
+    "anno": "2015",
+    "doi": "10.1038/srep14907",
+    "pmid": "26446494",
+    "verifica": "pubmed",
+    "id": "zhang2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Quero J, Paesa M, Morales C, et al. Biological Properties of Boletus edulis Extract on Caco-2 Cells: Antioxidant, Anticancer, and Anti-Inflammatory Effects. Antioxidants (Basel). 2024;13(8):908.",
+    "anno": "2024",
+    "doi": "10.3390/antiox13080908",
+    "pmid": "39199154",
+    "verifica": "pubmed",
+    "id": "quero2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Peer F, Kuehnelt D. High levels of the health-relevant antioxidant selenoneine identified in the edible mushroom Boletus edulis. J Trace Elem Med Biol. 2024;86:127536.",
+    "anno": "2024",
+    "doi": "10.1016/j.jtemb.2024.127536",
+    "pmid": "39321647",
+    "verifica": "pubmed",
+    "id": "peer2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Falandysz J. Selenium in edible mushrooms. J Environ Sci Health C Environ Carcinog Ecotoxicol Rev. 2008;26(3):256-99.",
+    "anno": "2008",
+    "doi": "10.1080/10590500802350086",
+    "pmid": "18781538",
+    "verifica": "pubmed",
+    "id": "falandysz2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lemieszek MK, Cardoso C, Ferreira Milheiro Nunes FH, et al. Boletus edulis biologically active biopolymers induce cell cycle arrest in human colon adenocarcinoma cells. Food Funct. 2013;4(4):575-85.",
+    "anno": "2013",
+    "doi": "10.1039/c2fo30324h",
+    "pmid": "23370594",
+    "verifica": "pubmed",
+    "id": "lemieszek2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Torricelli R, Johansson SG, Wüthrich B. Ingestive and inhalative allergy to the mushroom Boletus edulis. Allergy. 1997 jul; volume e pagine da-verificare (non presenti nei metadati).",
+    "anno": "1997",
+    "doi": "10.1111/j.1398-9995.1997.tb01232.x",
+    "pmid": "9265990",
+    "verifica": "pubmed",
+    "id": "torricelli1997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Helbling A, Bonadies N, Brander KA, Pichler WJ. Boletus edulis: a digestion-resistant allergen may be relevant for food allergy. Clin Exp Allergy. 2002;32(5):771-5.",
+    "anno": "2002",
+    "doi": "10.1046/j.1365-2222.2002.01400.x",
+    "pmid": "11994104",
+    "verifica": "pubmed",
+    "id": "helbling2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Baruffini A, Pisati G, Russello M, Falagiani P. [Occupational allergic IgE-mediated disease from Boletus edulis: case report]. Med Lav. 2005;96(6):507-12. (in italiano)",
+    "anno": "2005",
+    "pmid": "16983976",
+    "verifica": "pubmed",
+    "id": "baruffini2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Cervellin G, Comelli I, Rastelli G, Sanchis-Gomar F, Negri F, De Luca C, et al. Epidemiology and clinics of mushroom poisoning in Northern Italy: A 21-year retrospective analysis. Hum Exp Toxicol. 2018;37(7):697-703.",
+    "anno": "2018",
+    "doi": "10.1177/0960327117730882",
+    "pmid": "28905663",
+    "verifica": "pubmed",
+    "id": "cervellin2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zanfirescu A, Avram I, Gatea F, et al. In Vitro and In Vivo Antihyperglycemic Effects of New Metabiotics from Boletus edulis. Life (Basel). 2024;14(1):68.",
+    "anno": "2024",
+    "doi": "10.3390/life14010068",
+    "pmid": "38255683",
+    "verifica": "pubmed",
+    "id": "zanfirescu2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Petkovšek SA, Pokorny B. Lead and cadmium in mushrooms from the vicinity of two large emission sources in Slovenia. Sci Total Environ. 2013;443:944-54.",
+    "anno": "2013",
+    "doi": "10.1016/j.scitotenv.2012.11.007",
+    "pmid": "23253939",
+    "verifica": "pubmed",
+    "id": "petkovsek2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kavčič A, Mikuš K, Debeljak M, et al. Localization, ligand environment, bioavailability and toxicity of mercury in Boletus spp. and Scutiger pes-caprae mushrooms. Ecotoxicol Environ Saf. 2019;184:109623.",
+    "anno": "2019",
+    "doi": "10.1016/j.ecoenv.2019.109623",
+    "pmid": "31518823",
+    "verifica": "pubmed",
+    "id": "kavcic2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Bakaitis B. Diagnosis at a Distance: The Challenges Involved in Mushroom Identification. Top Cogn Sci. 2025 feb 27; volume e pagine da-verificare.",
+    "anno": "2025",
+    "doi": "10.1111/tops.70000",
+    "pmid": "40013857",
+    "verifica": "pubmed",
+    "id": "bakaitis2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Gałgowska M, Pietrzak-Fiećko R. Cadmium and Lead Content in Selected Fungi from Poland and Their Edible Safety Assessment. Molecules. 2021;26(23):7289 (numero articolo dal DOI; pagine da-verificare).",
+    "anno": "2021",
+    "doi": "10.3390/molecules26237289",
+    "pmid": "34885869",
+    "verifica": "pubmed",
+    "id": "galgowska2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J. Nutritional and Other Trace Elements and Their Associations in Raw King Bolete Mushrooms, Boletus edulis. Int J Environ Res Public Health. 2021;19(1):417. (nei metadati ricevuti compare un solo autore)",
+    "anno": "2021",
+    "doi": "10.3390/ijerph19010417",
+    "pmid": "35010677",
+    "verifica": "pubmed",
+    "id": "falandysz2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Chen S, Guo Q, Zhou T, Liu L. Levels and Health Risk Assessment of Inorganic Arsenic, Methylmercury, and Heavy Metals in Edible Mushrooms Collected from Online Supermarket in China. Biol Trace Elem Res. 2024;202(4):1802-15.",
+    "anno": "2024",
+    "doi": "10.1007/s12011-023-03779-w",
+    "pmid": "37526876",
+    "verifica": "pubmed",
+    "id": "chen2024-37526876"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Zhang J, Wang YZ, et al. Evaluation of Mercury Contamination in Fungi Boletus Species from Latosols, Lateritic Red Earths, and Red and Yellow Earths in the Circum-Pacific Mercuriferous Belt of Southwestern China. PLoS One. 2015;10(11):e0143608.",
+    "anno": "2015",
+    "doi": "10.1371/journal.pone.0143608",
+    "pmid": "26606425",
+    "verifica": "pubmed",
+    "id": "falandysz2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Frankowska A, Mazur A. Mercury and its bioconcentration factors in King Bolete (Boletus edulis) Bull. Fr. J Environ Sci Health A Tox Hazard Subst Environ Eng. 2007;42(14):2089-95.",
+    "anno": "2007",
+    "doi": "10.1080/10934520701627058",
+    "pmid": "18074279",
+    "verifica": "pubmed",
+    "id": "falandysz2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Saba M, Rutkowska M, Konieczka P. Total mercury and methylmercury (MeHg) in braised and crude Boletus edulis carpophores during various developmental stages. Environ Sci Pollut Res Int. 2022;29(2):3107-15.",
+    "anno": "2022",
+    "doi": "10.1007/s11356-021-15884-1",
+    "pmid": "34386922",
+    "verifica": "pubmed",
+    "id": "falandysz2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Zalewska T, Saniewski M, et al. An evaluation of the occurrence and trends in 137Cs and 40K radioactivity in King Bolete Boletus edulis mushrooms in Poland during 1995-2019. Environ Sci Pollut Res Int. 2021;28(25):32405-15.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-021-12433-8",
+    "pmid": "33625702",
+    "verifica": "pubmed",
+    "id": "falandysz2021b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Cocchi L, Kluza K, Zalewska T, et al. Radioactive caesium (134Cs and 137Cs) in mushrooms of the genus Boletus from the Reggio Emilia in Italy and Pomerania in Poland. Isot Environ Health Stud. 2017;53(6):620-7.",
+    "anno": "2017",
+    "doi": "10.1080/10256016.2017.1337761",
+    "pmid": "28612628",
+    "verifica": "pubmed",
+    "id": "cocchi2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Saba M, Falandysz J. The effects of different cooking modes on the 137Cs, 40K, and total K content in Boletus edulis (King Bolete) mushrooms. Environ Sci Pollut Res Int. 2021;28(10):12441-6.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-020-11147-7",
+    "pmid": "33074434",
+    "verifica": "pubmed",
+    "id": "saba2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Strumińska-Parulska D, Moniakowska A, Olszewski G, Falandysz J. 210Po and 210Pb in King Bolete (Boletus edulis) and Related Mushroom Species: Estimated Effective Radiation Dose and Geospatial Distribution in Central and Eastern Europe. Int J Environ Res Public Health. 2021;18(18):9573.",
+    "anno": "2021",
+    "doi": "10.3390/ijerph18189573",
+    "pmid": "34574498",
+    "verifica": "pubmed",
+    "id": "struminska2021"
   }
 ]
