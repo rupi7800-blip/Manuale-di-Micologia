@@ -1,0 +1,298 @@
+{
+  "nomeScientifico": "Evernia prunastri",
+  "autoreTassonomico": "(L.) Ach.",
+  "famiglia": "Parmeliaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Oakmoss"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. «Oakmoss» è il nome del lichene e dell'estratto di profumeria (oakmoss absolute). Il nome italiano «muschio di quercia» è comune ma non confermato da fonti lette; nomi cinesi e giapponesi non confermati. Un presunto sinonimo (Evernia furfuracea) non è stato verificato e non è registrato.",
+  "fontiNota": [
+    "glucani2023",
+    "belhouala2024b",
+    "bossi2004",
+    "geier2020",
+    "guin1988",
+    "kiec2006",
+    "lopeznogueroles2014",
+    "loppi2020",
+    "nardelli2009",
+    "sujetoviene2025",
+    "shcherbakova2021",
+    "stojkovic2025",
+    "studzinska2023",
+    "uter2001",
+    "wohrl2001",
+    "devkota2017",
+    "vannini2021-33507507",
+    "kwong2020",
+    "chen2025-38904414",
+    "degroot2020",
+    "geier2024",
+    "bonefeld2014",
+    "placzek2007"
+  ],
+  "sintesi": "Lichene diffuso nell'emisfero nord, noto soprattutto per l'«oakmoss absolute», estratto molto usato in profumeria e tra i sensibilizzanti per contatto più frequenti. Gli studi su estratti sono preclinici (ratti, cellule) su pressione, glicemia e cellule tumorali; nessuno studio clinico di efficacia. Usi tradizionali medicinali per questa specie non documentati: restano solo il pane degli egiziani, la spezia in Algeria e un uso generico dei licheni in Marocco. La sicurezza è dominata dall'allergia da contatto (atranolo e cloroatranolo), oggi vietati nei cosmetici UE.",
+  "ecologia": {
+    "habitat": "Lichene epifita; habitat specifico non descritto nei riassunti letti.",
+    "substrato": "Corteccia di alberi.",
+    "distribuzione": "Ampiamente diffuso nell'emisfero nord.",
+    "coltivazione": "Non applicabile: raccolto in natura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo",
+      "nota": "Estratti acquosi, metanolici e in acetato di etile; «oakmoss absolute» come estratto commerciale per profumeria."
+    }
+  ],
+  "forme": [
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Uso nella profumeria europea: l'oakmoss absolute è molto usato nei profumi (Johansen 2006). Non è un uso medicinale: è documentato qui solo perché è la fonte dell'allergia da contatto. Certezza alta come fatto commerciale, nessuna come indicazione.",
+      "usi": []
+    },
+    {
+      "tradizione": "locale",
+      "sintesi": "Il lichene era usato dagli egiziani per fare il pane (Stojković 2025, riassunto che riporta la tradizione senza fonti storiche) ed è una spezia comune in Algeria (Belhouala 2024). Nessuna indicazione medicinale per la specie. Certezza media.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale medicinale: per E. prunastri nessun riscontro specifico. Un lavoro algerino la elenca, con altre tre specie, tra quelle «ampiamente usate nella medicina tradizionale per diverse malattie, tra cui il cancro» (Belhouala 2024), senza dettagli; due lavori marocchini citano l'uso dei licheni in generale per pelle, diabete e ipertensione. Testi classici europei, cinesi e ayurvedici non cercati né confermati.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Oncologia: solo studi in vitro (estratti, acido evernico e una miscela con altre piante); nessun dato clinico, nessuna interazione con i farmaci antitumorali valutata nell'uomo.",
+    "Studi sull'uomo: solo test cutanei per allergia da contatto e un caso di fotosensibilità; nessuno studio terapeutico.",
+    "Tossicità sistemica del lichene intero, dose di sicurezza per l'uso alimentare, gravidanza, bambini, fegato e rene: non documentate.",
+    "Fonti lette solo come riassunto; numero di animali e dosi spesso non riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido evernico",
+        "classe": "Depside",
+        "note": "Composto attivo principale contro S. aureus in un estratto; con atranorina tra i composti principali di un estratto in acetato di etile. In cellule di glioblastoma resistenti alla temozolomide ha IC50 di 30 µg/mL, con effetto additivo con la temozolomide (dato in vitro).",
+        "fonti": [
+          "shcherbakova2021",
+          "stojkovic2025",
+          "shcherbakova2025"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Atranorina",
+        "classe": "Depside",
+        "note": "Composto principale dell'estratto; studiato in vitro e in simulazione al computer. Da essa e dalla cloroatranorina derivano per degradazione atranolo e cloroatranolo.",
+        "fonti": [
+          "studzinska2023",
+          "stojkovic2025",
+          "nardelli2009"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Atranolo e cloroatranolo",
+        "classe": "Derivati fenolici",
+        "note": "Allergeni principali dell'oakmoss absolute: provocano reazioni a livelli di esposizione molto bassi; la differenza di potenza elicitante del cloroatranolo rispetto all'atranolo è stimata al 217% (intervallo di confidenza 116-409%, in 10 pazienti).",
+        "fonti": [
+          "johansen2006",
+          "nardelli2009"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido usnico",
+        "classe": "Dibenzofurano",
+        "note": "Presente negli estratti; l'epatotossicità riguarda gli integratori di acido usnico per dimagrire e non è dimostrata per il lichene intero.",
+        "fonti": [
+          "shcherbakova2021",
+          "chen2025-38904414",
+          "kwong2020"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenilpropanoidi e flavonoidi",
+        "classe": "Fenoli",
+        "note": "In estratti acquosi e metanolici algerini il principale è l'acido rosmarinico (79,17 mg/g), poi acido caffeico, trans-cinnamico e clorogenico; sei flavonoidi (1,98-11,34 mg/g).",
+        "fonti": [
+          "belhouala2024a"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Glucani e galattomannani",
+        "classe": "Polisaccaridi",
+        "note": "Estratti per via idrotermale a microonde, con attività antiossidante, antitirosinasi e anti-COX in vitro.",
+        "fonti": [
+          "glucani2023"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Antipertensivo nel ratto: l'estratto acquoso riduce la pressione nei ratti ipertesi da L-NAME ma non nei normotesi, con effetto vasorilassante attraverso la via sGC-cGMP (dato preclinico).",
+        "fonti": [
+          "amssayef2021"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Test cutanei (patch test) di oakmoss e dei suoi allergeni: dieci pazienti con eczema sensibilizzati (dose-risposta di atranolo e cloroatranolo); quattordici soggetti con un estratto a basso contenuto di allergeni (atranolo sotto 75 ppm e cloroatranolo sotto 25 ppm), che ha ancora provocato reazioni in otto; dati di sorveglianza tedeschi 2012-2021 con calo della sensibilizzazione. Nessuno studio clinico terapeutico.",
+        "fonti": [
+          "johansen2006",
+          "nardelli2009",
+          "geier2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Un caso di fotosensibilità da oakmoss in un paziente allergico alla ambrosia (1988; riassunto non disponibile).",
+        "fonti": [
+          "guin1988"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti diabetici da streptozotocina: estratto acquoso 60 mg/kg per bocca, in dose singola o ripetuta per 7 giorni, riduce glicemia, trigliceridi e VLDL e migliora il glicogeno epatico. Ratti ipertesi da L-NAME: l'estratto acquoso riduce la pressione (dose non riportata). Topi sensibilizzati: l'oakmoss è più potente dei singoli allergeni nel provocare sensibilizzazione.",
+        "fonti": [
+          "amssayef2022",
+          "amssayef2021",
+          "bonefeld2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici su cellule di tumore del colon, della prostata e del polmone (HT-29, PC-3, A549): crescita ridotta del 63-76% con IC50 di 100-146 µg/mL, senza effetto sulle cellule non tumorali. Miscela con tre altre piante: effetto citotossico a 200 µg/mL, senza tossicità sull'embrione di pernice in 21 giorni. Estratti e acido evernico su cellule di glioblastoma e di carcinoma mammario: effetto additivo con la temozolomide, nessun beneficio con il paclitaxel. Dati di laboratorio, nessuna indicazione d'uso.",
+        "fonti": [
+          "belhouala2024a",
+          "belhouala2024b",
+          "shcherbakova2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antimicrobica (S. aureus e Candida), antiossidante e inibizione di enzimi (amilasi, glucosidasi, colinesterasi, tirosinasi). Fotoemolisi su globuli rossi umani esposti ai raggi UVA, fino al 100%.",
+        "fonti": [
+          "shcherbakova2021",
+          "stojkovic2025",
+          "placzek2007"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sui profumi e sull'allergia da contatto: oakmoss absolute tra i sensibilizzanti più frequenti.",
+        "fonti": [
+          "degroot2020"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della pressione nei ratti ipertesi da L-NAME con estratto acquoso; nessun dato nell'uomo.",
+        "fonti": [
+          "amssayef2021"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di glicemia e trigliceridi in ratti diabetici da streptozotocina con 60 mg/kg; nessun dato nell'uomo.",
+        "fonti": [
+          "amssayef2022"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo studi in vitro, anche in combinazione con farmaci; nessuna indicazione d'uso.",
+        "fonti": [
+          "belhouala2024a",
+          "shcherbakova2025"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico terapeutico: i dati umani riguardano l'allergia da contatto.",
+      "Studi sugli animali con dosi o numeri spesso non riportati.",
+      "Dati oncologici solo in vitro.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è la dermatite allergica da contatto da oakmoss absolute (atranolo e cloroatranolo, vietati nei cosmetici UE dal regolamento 2017/1410). Per l'uso alimentare o medicinale del lichene intero non ci sono studi di sicurezza sull'uomo.",
+    "controindicazioni": [
+      {
+        "testo": "Allergia nota all'oakmoss o ai profumi: evitare contatto cutaneo con estratti; nei soggetti sensibilizzati anche livelli molto bassi di atranolo e cloroatranolo provocano reazioni, e un estratto con contenuto ridotto di allergeni è risultato ancora non sicuro.",
+        "fonti": [
+          "johansen2006",
+          "nardelli2009"
+        ]
+      },
+      {
+        "testo": "Fotosensibilità: fotoemolisi dipendente dai raggi UVA in vitro (fino al 100% con l'oakmoss) e un caso di fotosensibilità descritto nel 1988.",
+        "fonti": [
+          "placzek2007",
+          "guin1988"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono solo in vitro e su composti isolati o miscele sperimentali; non indicano alcun uso e non vanno interpretati come tale.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Con temozolomide e paclitaxel solo dati in vitro; con farmaci antipertensivi o antidiabetici non studiata (dati solo nel ratto). Nessuna interazione documentata nell'uomo.",
+        "fonti": [
+          "shcherbakova2025"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Dermatite allergica da contatto: oakmoss absolute è tra i sensibilizzanti più comuni; in dati tedeschi la positività al mix di fragranze I è calata dal 9,1% nel 2012 al 4,6% nel 2021 e per l'oakmoss absolute da 1,9% a 0,8%, dopo il divieto UE.",
+        "fonti": [
+          "degroot2020",
+          "geier2024"
+        ]
+      },
+      {
+        "testo": "Epatotossicità: documentata per gli integratori di acido usnico per dimagrire; non è dimostrato un effetto simile per E. prunastri.",
+        "fonti": [
+          "chen2025-38904414",
+          "kwong2020"
+        ]
+      }
+    ],
+    "note": "I dati di tossicità sistemica del lichene intero mancano; nei due studi sui ratti con estratti acquosi i riassunti non riportano tossicità, ma la dose di sicurezza non è specificata."
+  },
+  "termini": [
+    "lichene",
+    "acidi-lichenici",
+    "fenoli",
+    "polisaccaridi"
+  ],
+  "slug": "evernia-prunastri"
+}

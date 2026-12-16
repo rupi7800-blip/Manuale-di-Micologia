@@ -1,0 +1,226 @@
+{
+  "nomeScientifico": "Cladonia rangiferina",
+  "autoreTassonomico": "(L.) Weber ex F.H. Wigg. (un riassunto riporta «(L.) F.H. Wigg.»: da confermare)",
+  "famiglia": "Cladoniaceae",
+  "sinonimi": [
+    {
+      "nome": "Lichen rangiferinus",
+      "nota": "Indicato come sinonimo nel riassunto di uno studio indiano."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Reindeer lichen",
+      "Grey reindeer lichen"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. Cladonia mitis e C. uncialis sono specie distinte, studiate insieme a C. rangiferina in alcuni lavori: i loro dati non vanno attribuiti a questa scheda. «Lichene delle renne» è il nome comune italiano, non confermato da fonti lette. Nomi cinese, giapponese, russo e sami non confermati. Non va confusa con Cetraria islandica (lichene d'Islanda): lo studio di tossicità sul ratto del 1986 riguardava Cladonia e non è attribuito a questa scheda.",
+  "fontiNota": [
+    "elshobary2018",
+    "egbert2022",
+    "elshobary2016",
+    "johnson2011",
+    "maass1975",
+    "anderson2022",
+    "chen2024-39233415",
+    "morillas2022",
+    "persson2018",
+    "persson2011",
+    "paatero2020",
+    "jones1989",
+    "skuterud2012",
+    "garner1991",
+    "thakur2023",
+    "kwong2020",
+    "croce2022",
+    "araujo2015",
+    "chen2025-38904414",
+    "goring2018",
+    "athukorala2014",
+    "junttila2013",
+    "sandstrom2016"
+  ],
+  "sintesi": "Lichene terricolo delle terre fredde, pascolo invernale delle renne. Le fonti lette non danno un uso tradizionale documentato per area; restano due riassunti generici (un elenco di disturbi in un lavoro indiano e un uso in India, Cina e Sri Lanka). La ricerca è preclinica: protezione del fegato nel ratto con alcol e degradazione della proteina prionica in provetta. La sicurezza riguarda soprattutto l'accumulo di radionuclidi (cesio-137, polonio-210) lungo la catena lichene-renna-uomo.",
+  "ecologia": {
+    "habitat": "Lichene terricolo di terre fredde e di aree aride; presente nei boschi boreali di pino e negli ambienti di pascolo delle renne.",
+    "substrato": "Suolo.",
+    "distribuzione": "Aree di studio in Canada (Ontario), Svezia settentrionale, Finlandia e Norvegia (Lapponia); distribuzione complessiva non verificata.",
+    "coltivazione": "Non applicabile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo (l'organismo intero)",
+      "nota": "Estratti etanolici e acetonici negli studi preclinici; nessuna parte specifica nelle fonti."
+    }
+  ],
+  "forme": [
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: un riassunto indiano riferisce un uso «tradizionale» per febbre, raffreddori, artrite, convulsioni, infezioni epatiche, tosse, stitichezza e tubercolosi (Shukla 2019), e un altro un uso «nei tempi antichi in India, Cina e Sri Lanka» come antimicrobico, antitumorale, antiossidante e antinfiammatorio (Shukla 2020): entrambi generici, senza area, testo o preparazione. Cibo di emergenza e usi artici, siberiani, russi, sciamanici, coreani: nessun riscontro in PubMed. Testi classici non letti.",
+    "Nomi italiano, cinese, giapponese, russo e sami: non confermati.",
+    "Oncologia: nessuno studio su C. rangiferina; i dati antitumorali sull'acido usnico riguardano il composto in generale.",
+    "Studi sull'uomo: nessuno studio clinico; dati umani solo sulla contaminazione radioattiva.",
+    "Radionuclidi: i dati riguardano «licheni» in genere o l'intera catena lichene-renna-uomo, non la sola C. rangiferina.",
+    "Acido usnico: la TLC non lo rilevava, ma con LC-MS è stato trovato (a bassa abbondanza); non sono noti dati di tossicità epatica per questa specie.",
+    "Fonti lette solo come riassunto; numero di animali e dosi spesso non riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Atranorina e acido fumarprotocetrarico",
+        "classe": "Depside e depsidone",
+        "note": "Prodotti dal fungo (geni di polichetide sintasi); misurati in un estratto con attività antiossidante in vitro.",
+        "fonti": [
+          "elshobary2018",
+          "shukla2019"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido usnico",
+        "classe": "Dibenzofurano",
+        "note": "Per anni ritenuto assente con la TLC, è stato rilevato in C. rangiferina con LC-MS (bassa abbondanza) e con cluster genico funzionale. I dati di tossicità dell'acido usnico di altri licheni non vanno attribuiti alla specie.",
+        "fonti": [
+          "egbert2022"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Diterpenoidi abietani (hanagokenol) e composti aromatici",
+        "classe": "Terpenoidi",
+        "note": "Isolati dal lichene, con attività antimicrobica in vitro contro batteri resistenti agli antibiotici (MRSA, VRE); dati di concentrazione non letti.",
+        "fonti": [
+          "yoshikawa2008"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "7-deidrocolesterolo ed ergosterolo",
+        "classe": "Steroli",
+        "note": "Precursori della vitamina D, convertita a basse temperature nei licheni, secondo una revisione.",
+        "fonti": [
+          "goring2018"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar con etanolo al 10% (sei animali per gruppo, con controllo positivo con silimarina): l'estratto di C. rangiferina riporta i marcatori di danno epatico verso la norma e riduce il danno istologico del fegato. Un estratto etanolico arricchito di depsidoni ha mostrato protezione contro il danno epatico da alcol, con meno stress ossidativo e apoptosi (specie animale e numeri non indicati nel riassunto).",
+        "fonti": [
+          "shukla2019",
+          "shukla2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Renne al pascolo dopo Chernobyl, spostate in un'area poco contaminata: il cesio-137 nella carne è passato da circa 12 a circa 3 kBq/kg con un tempo di dimezzamento effettivo di circa 1 mese; frazione di trasferimento 0,65 d/kg d'inverno (pascolo soprattutto a licheni) e 0,30 d/kg d'estate. Il lichene non è identificato come sola C. rangiferina.",
+        "fonti": [
+          "jones1989"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acetonici di C. rangiferina, Parmelia sulcata e Lobaria pulmonaria hanno ridotto di almeno due logaritmi la proteina prionica anomala (PrP-TSE) di criceto, topo e cervo in provetta; gli estratti di specie vicine non avevano questa attività. Dato di laboratorio, nessuna indicazione d'uso.",
+        "fonti": [
+          "johnson2011"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Diterpenoidi abietani isolati dal lichene con attività antimicrobica contro MRSA e VRE; il lichene converte il 4-clorobifenile in un metabolita idrossilato (1975).",
+        "fonti": [
+          "yoshikawa2008",
+          "maass1975"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su polonio-210 e piombo-210 e sui transuranici nella catena lichene-renna-uomo, sulle dosi evitate in pastori sami norvegesi dopo Chernobyl e sulla tossicità dell'acido usnico (dati di altri licheni).",
+        "fonti": [
+          "persson2011",
+          "paatero2020",
+          "skuterud2012",
+          "croce2022"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione del fegato in ratti con danno da alcol con estratti etanolici; nessun dato nell'uomo.",
+        "fonti": [
+          "shukla2019",
+          "shukla2020"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico.",
+      "Gli studi animali non riportano sempre numeri o dosi nel riassunto.",
+      "Molti dati ambientali riguardano licheni in generale o Cladonia spp., non solo C. rangiferina.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessuna controindicazione o tossicità di C. rangiferina nell'uomo è stabilita dalle fonti lette. Il rischio documentato è ambientale: il lichene accumula cesio-137, polonio-210, piombo-210 e transuranici, che passano alla carne di renna e a chi ne consuma molta.",
+    "controindicazioni": [
+      {
+        "testo": "Chi consuma molta carne di renna (allevatori, Sami) ha un'esposizione più alta a radionuclidi derivati dai licheni; il contenuto dipende da area, deposizione e stagione e non è generalizzabile.",
+        "fonti": [
+          "persson2011",
+          "skuterud2012",
+          "paatero2020"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato su questa specie; i dati antitumorali sull'acido usnico di altri licheni non indicano alcun uso.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Acido usnico in integratori dimagranti: epatotossicità grave con oltre venti segnalazioni all'FDA e ritiro del prodotto LipoKinetix nel 2001 (dato sull'acido usnico di altri licheni; non verificato per C. rangiferina).",
+        "fonti": [
+          "kwong2020",
+          "chen2025-38904414",
+          "croce2022"
+        ]
+      },
+      {
+        "testo": "Negli studi preclinici su C. rangiferina i riassunti non riportano effetti avversi; sono studi a breve termine.",
+        "fonti": [
+          "shukla2019",
+          "shukla2020"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio: Cladonia mitis e C. uncialis sono specie distinte, con dati mescolati in due lavori. Il test di tossicità sul ratto del 1986 con Cladonia (reni con alterazioni da lieve intossicazione da metalli) non è attribuito a questa scheda perché la specie non era indicata."
+  },
+  "termini": [
+    "lichene",
+    "acidi-lichenici",
+    "steroli"
+  ],
+  "slug": "cladonia-rangiferina"
+}
