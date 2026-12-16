@@ -1,0 +1,265 @@
+{
+  "nomeScientifico": "Cantharellus cibarius",
+  "autoreTassonomico": "Fr.",
+  "famiglia": "Cantharellaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Golden chanterelle",
+      "Common chanterelle",
+      "Yellow chanterelle"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "da verificare"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "C. cibarius è un complesso di specie vicine: studi recenti trattano C. chicagoensis e altre specie come taxa separati. Un lavoro riporta «C. pallens» con il nome attuale C. cibarius tra parentesi, da confermare con una fonte tassonomica. I dati su altre specie del genere (C. minor, C. tubaeformis, C. albovenosus e altre) non sono attribuiti a C. cibarius. Nomi italiano («gallinaccio», «finferlo») e cinese non sono confermati dalle fonti lette.",
+  "fontiNota": [
+    "swenie2023",
+    "leacock2016",
+    "muszynska2016"
+  ],
+  "sintesi": "Il gallinaccio è un fungo ectomicorrizico commestibile molto raccolto e apprezzato in Europa (in Svezia è la specie più popolare). Non sono documentati usi medicinali tradizionali specifici. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi (galattani e mannani) con effetti su macrofagi, cellule NK e modelli di colite e di malattia di Alzheimer nel topo, piccoli RNA e estratti con azione su cellule tumorali in vitro. Non esistono studi clinici. Per la sicurezza contano soprattutto metalli e radiocesio, che variano molto con l'area di raccolta.",
+  "ecologia": {
+    "habitat": "Bosco; fungo ectomicorrizico con pino, abete, quercia e carpino.",
+    "substrato": "Simbionte ectomicorrizico, non saprotrofo.",
+    "distribuzione": "Ampiamente diffuso in Europa, Asia e America centrale; molto raccolto in Polonia.",
+    "coltivazione": "Non coltivabile artificialmente; una fonte ipotizza il ruolo dei batteri associati."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento e fonte dei composti studiati."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "È un alimento tradizionale europeo molto raccolto, in Svezia surgelato dalla fine degli anni Cinquanta e specie più popolare. L'uso medicinale è citato solo in modo generico per i funghi edibili, senza dettagli per C. cibarius. Certezza alta per l'uso alimentare, bassa per quello medicinale.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso medicinale tradizionale: non documentato nelle fonti lette per C. cibarius (mtc, kampo, coreana, ayurveda, tibetana: nessun riscontro).",
+    "Nomi italiano, cinese e giapponese: non confermati; sinonimia da verificare.",
+    "Oncologia: solo studi su cellule in vitro; nessun dato in vivo sul tumore né clinico.",
+    "Studi sull'uomo: nessuno studio clinico, di coorte o nutrizionale su volontari; solo test cutanei di allergia del 1986-1987.",
+    "Vitamina D2 e chinomannosio: nessun dato specifico nelle fonti lette; l'ergosterolo è presente come precursore.",
+    "Rischio di scambio con Omphalotus olearius: solo un confronto analitico con un'altra specie di Cantharellus, nessun caso clinico documentato per C. cibarius.",
+    "Interazioni con farmaci: nessuna ricerca dedicata; gravidanza, bambini, malattie di fegato e rene: nessun dato.",
+    "Fonti lette solo come riassunto; alcune senza dose o numero di animali."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Galattani e mannani ramificati",
+        "classe": "Polisaccaridi",
+        "note": "Un galattano α-1,6 (anche ridotto a 5 kDa) mostra neuroprotezione nei topi APP/PS1 e effetto antinfiammatorio nel colon da DSS; il galattano WCCP-N-b (18 kDa) attiva macrofagi via TLR2 e converte macrofagi tumorali M2 in M1 in vitro; i mannani ramificati potenziano la citotossicità delle cellule NK verso cellule A549 e LS180 in vitro.",
+        "fonti": [
+          "zhou2023",
+          "meng2019-31582086",
+          "lemieszek2019a"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Piccoli RNA",
+        "classe": "Acidi nucleici",
+        "note": "Antiproliferativi in vitro su cellule LS180 e HT-29 (IC50 11,1 e 12,6 µg/mL per C. cibarius).",
+        "fonti": [
+          "lemieszek2019b"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Indoli (serotonina, kynurenina solfato, triptofano, melatonina)",
+        "classe": "Indoli",
+        "note": "Serotonina 17,61 mg/100 g di sostanza secca e kynurenina solfato 3,62 nel corpo fruttifero; melatonina sotto 1 mg/100 g.",
+        "fonti": [
+          "muszynska2013"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo",
+        "classe": "Steroli",
+        "note": "Sterolo dominante negli estratti con CO2 supercritica; la vitamina D2 non è stata misurata.",
+        "fonti": [
+          "krivosija2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido acetilenico",
+        "classe": "Acidi grassi",
+        "note": "Un analogo nuovo è agonista di PPAR-γ in vitro (EC50 1,88 µM).",
+        "fonti": [
+          "hong2012"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti e i polisaccaridi agiscono in vitro su macrofagi (TLR2) e cellule NK; piccoli RNA bloccano la proliferazione di cellule del colon.",
+        "fonti": [
+          "meng2019-31582086",
+          "lemieszek2019a",
+          "lemieszek2019b"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Nessuno studio clinico di efficacia. Gli unici dati sull'uomo sono test cutanei di allergia del 1986-1987: spore di C. cibarius reattive nel 5% di 150 adulti, e scarsa correlazione fra estratti di cappello e di spore in un secondo studio.",
+        "fonti": [
+          "lehrer1986",
+          "weissman1987"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi APP/PS1 con galattano a basso peso molecolare: miglioramento della memoria; topi con colite da DSS: migliore integrità intestinale; ratti con unguento al 2%: guarigione delle ferite; topi in modelli di ipossia (300 e 600 mg/kg): sopravvivenza prolungata.",
+        "fonti": [
+          "zhou2023",
+          "alioui2024",
+          "nasiry2017",
+          "khalili2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule NK e linee polmonari e del colon; cellule LS180 e HT-29; leucemia MV4-11; Helicobacter pylori, HeLa e N87; glioblastoma U87MG e LN-18 (confronto fra funghi); macrofagi e melanoma B16; saggio CAM con estratti.",
+        "fonti": [
+          "lemieszek2019a",
+          "lemieszek2019b",
+          "shall2024",
+          "kolundzic2017",
+          "nowakowski2021",
+          "meng2019-31582086",
+          "marathe2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni recenti sulla composizione chimica, sugli effetti antiossidanti, antitumorali e antidiabetici descritti in vitro e nell'animale; una revisione generale sui funghi selvatici per salute e mezzi di sussistenza.",
+        "fonti": [
+          "kumar2025-39803245",
+          "chen2024-38967456",
+          "muszynska2016",
+          "deroman2006"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e effetti immunitari su linee tumorali in vitro; nessun dato in vivo sul tumore né clinico.",
+        "fonti": [
+          "lemieszek2019a",
+          "lemieszek2019b",
+          "shall2024"
+        ],
+        "onco": true
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Miglioramento della memoria nel topo APP/PS1 con un galattano a basso peso molecolare.",
+        "fonti": [
+          "zhou2023"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Migliore integrità intestinale nella colite da DSS nel topo.",
+        "fonti": [
+          "alioui2024"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico.",
+      "Complesso di specie: alcuni lavori usano «chanterelle» o «Cantharellus» senza specie, non attribuiti.",
+      "Molti studi animali non riportano dose o numero di animali nel riassunto.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare molto consumato. Il rischio principale documentato è la contaminazione da metalli e radionuclidi, che dipende dall'area di raccolta. Non sono stati trovati casi di intossicazione da C. cibarius né studi clinici di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Allergia: nei test cutanei del 1986-1987 le spore sono risultate reattive nel 5% di 150 adulti allergici; non sono stati trovati casi clinici di allergia alimentare.",
+        "fonti": [
+          "lehrer1986"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio. Non usare estratti al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Metalli: in uno studio polacco sul gallinaccio mercurio e piombo risultano sotto i limiti di tolleranza; in un confronto fra tre funghi (Cd 0,370-2,151 mg/kg di peso secco) C. cibarius ha il piombo più alto; un altro lavoro riporta superamenti dei limiti di consumo per Cd, Cu e 137Cs nell'insieme dei funghi raccolti. Secondo uno studio, la salamoia riduce il cadmio del 77-91% e la sbollentatura dell'11-36%.",
+        "fonti": [
+          "falandysz2015-25826106",
+          "galgowska2021",
+          "ronda2022",
+          "drewnowska2017"
+        ]
+      },
+      {
+        "testo": "Radionuclidi: 137Cs in gallinacci polacchi da 4,2 a 1600 Bq/kg di peso secco in uno studio e da 118 a 1647 in un altro; 210Po e 137Cs danno il rischio maggiore; un lavoro ucraino riporta anche plutonio.",
+        "fonti": [
+          "falandysz2016",
+          "struminska2025",
+          "gao2026"
+        ]
+      },
+      {
+        "testo": "Cromo: uno studio sul Messico stima un rischio cancerogeno per consumo di C. cibarius contaminato.",
+        "fonti": [
+          "delucio2025"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio: un lavoro mostra che C. albovenosus e Omphalotus olearius si distinguono con la lipidomica (adulterazione del 5% rilevabile) e un altro riporta vittime per confusione fra Cortinarius e Cantharellus tubaeformis; nessuna fonte letta descrive un caso di intossicazione da C. cibarius scambiato con O. olearius. Il riconoscimento da parte di un esperto è necessario."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "ergosterolo"
+  ],
+  "slug": "cantharellus-cibarius"
+}

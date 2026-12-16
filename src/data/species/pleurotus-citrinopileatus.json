@@ -1,0 +1,277 @@
+{
+  "nomeScientifico": "Pleurotus citrinopileatus",
+  "autoreTassonomico": "Singer",
+  "famiglia": "Pleurotaceae",
+  "sinonimi": [
+    {
+      "nome": "Pleurotus cornucopiae var. citrinopileatus",
+      "nota": "Nome varietale usato in vari studi giapponesi per il «Tamogitake». Lo stato tassonomico non è risolto: una fonte dice che il marcatore EF-1α non distingue P. citrinopileatus da P. cornucopiae, un'altra li tratta come entità che si incrociano. Sinonimia da verificare su MycoBank o Index Fungorum; gli studi su «P. cornucopiae» senza la varietà non sono attribuiti."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Golden oyster mushroom",
+      "Yellow oyster mushroom"
+    ],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "da verificare",
+        "romaji": "Tamogitake"
+      }
+    ]
+  },
+  "notaTassonomica": "Il nome giapponese «Tamogitake» è usato negli studi per P. cornucopiae var. citrinopileatus; gli studi su «Tamogitake» o P. cornucopiae che non nominano la varietà non sono attribuiti a questa specie. Famiglia e nomi italiano e cinese da verificare. Non va confuso con le altre specie di Pleurotus (P. ostreatus, P. pulmonarius, P. eryngii), che hanno schede proprie o dati separati, in particolare per l'allergia.",
+  "fontiNota": [
+    "tao2023",
+    "liu2025-40649332",
+    "zhao2021"
+  ],
+  "sintesi": "Fungo commestibile a cappello giallo, coltivato di recente su scala industriale soprattutto in Asia orientale. Non sono documentati usi medicinali tradizionali. Gli studi moderni sono di laboratorio e sul topo: polisaccaridi con effetti immunomodulanti, sul grasso e sulla glicemia, estratti con effetto su tumori trapiantati, ed è notevole il contenuto di ergotioneina. Sull'uomo c'è un solo studio, un intervento alimentare su 231 anziani giapponesi con «Tamogitake», che non permette di concludere sull'efficacia. Non esistono dati di sicurezza umani specifici.",
+  "ecologia": {
+    "habitat": "Saprofita su legno di latifoglie; descritto su olmo.",
+    "substrato": "Legno e residui lignocellulosici; coltivato su canna, trucioli di gelso, vinacce e sansa di olive, paglia di quinoa.",
+    "distribuzione": "Diffuso soprattutto in Asia orientale.",
+    "coltivazione": "Coltivato industrialmente; la resa biologica indicata è 69,01% su canna (35,63% in un ceppo parentale usato per ibridi)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; estratti metanolici, polisaccaridi, lectine e ergotioneina."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi da coltura."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico",
+    "polvere"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale tradizionale (giapponese, cinese o altro) documentato nelle fonti lette; una revisione lo definisce fungo edule di recente industrializzazione.",
+    "Nomi italiano e cinese: non confermati; famiglia e sinonimia da verificare.",
+    "Oncologia: solo studi su cellule e topi; nessun dato su pazienti.",
+    "Studi sull'uomo: un solo intervento alimentare con «Tamogitake» (231 anziani, tre gruppi alimentari) senza conclusioni di efficacia; un protocollo di studio ancora senza esiti. Un altro studio umano a doppio cieco su estratto di Tamogitake non è attribuito perché non nomina la varietà.",
+    "Sicurezza: nessun dato di tossicità acuta o cronica, né su gravidanza, bambini, malattie di fegato e rene, né sulle interazioni.",
+    "Allergia da spore: gli studi riguardano altre specie di Pleurotus e non sono attribuiti; una sola fonte la cita in generale per i lavoratori della coltivazione.",
+    "Lovastatina e metalli pesanti: nessun valore specifico per questa specie nelle fonti lette.",
+    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina",
+        "classe": "Amminoacido solforato antiossidante",
+        "note": "822,1 ± 20,6 mg/kg di sostanza secca nei corpi fruttifero, il valore più alto fra tre specie confrontate (insieme ad Agaricus bisporus e P. ostreatus); estrazione fino a 4,03 mg/g; in coltura fino a 641,76 mg/L.",
+        "fonti": [
+          "tsiantas2021",
+          "zhang2024",
+          "li2025b-40348064"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (PCP, PCPS, CP-2-2, PCP40/80, PCP-g)",
+        "classe": "Polisaccaridi",
+        "note": "Classe più studiata, con strutture diverse (ad esempio un β-1,3-glucano ramificato con β-1,6, PCPS). Effetti nel topo su immunità, grasso, colite e stitichezza; dati prevalentemente preclinici.",
+        "fonti": [
+          "liu2025-40649332",
+          "minato2016",
+          "meng2023",
+          "tao2025",
+          "li2025a-40914366",
+          "gao2025-40727692"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina (omodimero 32,4 kDa)",
+        "classe": "Lectine",
+        "note": "Isolata da corpi fruttiferi freschi: nel topo con sarcoma 180 ha dato circa l'80% di inibizione a 5 mg/kg/die per 20 giorni, e inibisce in vitro la trascrittasi inversa dell'HIV-1 (IC50 0,93 µM).",
+        "fonti": [
+          "li2008"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Glicoproteina PCP-3A",
+        "classe": "Glicoproteine",
+        "note": "10 subunità di circa 45 kDa; non è una lectina; in vitro blocca cellule U937 in fase S con apoptosi.",
+        "fonti": [
+          "chen2009"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride PCPS attiva in vitro cellule dendritiche umane (recettori Dectin-1, TLR2 e TLR4) e riduce TNF e IL-6 nei macrofagi derivati da monociti, ma un altro studio riporta un effetto proinfiammatorio dello stesso tipo di β-glucano in vitro: l'effetto dipende dal contesto sperimentale.",
+        "fonti": [
+          "minato2016",
+          "minato2019",
+          "minato2017"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Intervento alimentare di 8 settimane su 231 giapponesi di 60-79 anni (144 uomini, 87 donne) assegnati a tre alimenti: «Tamogitake» (P. cornucopiae var. citrinopileatus), foglie di moringa o crusca di riso. Cognizione e microbiota intestinale misurati ogni 4 settimane: i partecipanti sono stati divisi in responder e non responder, con differenze di alcuni batteri intestinali. Lo studio non dichiara un controllo né un risultato di efficacia del solo fungo. Il protocollo di uno studio più grande (circa 600 adulti di 45-74 anni, polvere per 24 mesi) è pubblicato senza esiti.",
+        "fonti": [
+          "hatayama2025",
+          "shan2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore: un polisaccaride (50 mg/kg/die per 12 giorni) con più cellule immunitarie e crescita tumorale rallentata nelle metastasi polmonari; tumore H22 con minore crescita e apoptosi; sarcoma 180 con la lectina e con frazioni polisaccaridiche (dosi non lette).",
+        "fonti": [
+          "wang2005",
+          "wang2021-33309662",
+          "li2008",
+          "zhang1994"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi immunosoppressi da ciclofosfamide (polisaccaride da micelio 50-200 mg/kg): migliore risposta immunitaria; topi con dieta ricca di grassi (PCP40 e PCP80): meno peso e lipidi e migliore sensibilità a insulina e leptina; steatosi alcolica: ALT, AST e trigliceridi ridotti; colite da DSS e stitichezza da sucralfato: miglioramento della barriera e della motilità; atrofia muscolare da desametasone con estratto; topi diabetici con compresse buccali combinate con Hericium (glicemia -29,1% a 6 g/kg per 3 settimane: effetto combinato, non attribuibile al solo fungo).",
+        "fonti": [
+          "meng2023",
+          "tao2025",
+          "li2018",
+          "li2025a-40914366",
+          "gao2025-40727692",
+          "wang2026-43176504",
+          "yang2025-41300379"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico antiossidante, antilipasi e citotossico su cellule HepG2 e HeLa; su substrati turchi anche antimicrobico, protettivo sul DNA e citotossico su A-549; frazioni su macrofagi RAW264.7 con riduzione di NO e iNOS; PSI e PSII su cellule HepG2 e microbiota umano in fermentazione; aminotioneina (derivato dell'ergotioneina) con aumento di Bdnf in neuroni di ratto.",
+        "fonti": [
+          "younis2019",
+          "inci2022",
+          "choi2025",
+          "huang2022",
+          "fukuchi2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su coltivazione, degradazione e effetti sulla salute del fungo e sulle proprietà dei polisaccaridi: evidenza prevalentemente preclinica.",
+        "fonti": [
+          "tao2023",
+          "liu2025-40649332"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Inibizione di tumori trapiantati nel topo con polisaccaridi e lectina; citotossicità su linee tumorali in vitro; nessun dato clinico.",
+        "fonti": [
+          "wang2005",
+          "wang2021-33309662",
+          "li2008",
+          "younis2019"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di peso e lipidi nel topo con dieta ricca di grassi; effetto ipoglicemizzante solo in una formulazione combinata.",
+        "fonti": [
+          "tao2025",
+          "yang2025-41300379"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi che attivano cellule dendritiche e ripristinano la risposta immunitaria nel topo immunosoppresso.",
+        "fonti": [
+          "minato2016",
+          "meng2023"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Miglioramento della colite da DSS e della stitichezza nel topo.",
+        "fonti": [
+          "li2025a-40914366",
+          "gao2025-40727692"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio umano, con un intervento alimentare senza esito di efficacia del solo fungo.",
+      "Quasi tutte le prove sono su topi, con numero di animali e dosi spesso non riportati.",
+      "Sinonimia con P. cornucopiae non risolta: studi sul «Tamogitake» senza varietà non attribuiti.",
+      "Estratti e polisaccaridi molto diversi fra studi.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare. Non sono stati trovati dati di tossicità o di effetti avversi sull'uomo né studi di sicurezza: l'assenza di segnalazioni nei riassunti non equivale a sicurezza. Le specie di Pleurotus possono causare allergia da spore nei lavoratori della coltivazione.",
+    "controindicazioni": [
+      {
+        "testo": "Allergia da spore: una fonte afferma in generale che le basidiospore di funghi coltivati causano reazioni allergiche nei lavoratori; per P. citrinopileatus non ci sono dati specifici (gli studi di allergia riguardano altre specie di Pleurotus).",
+        "fonti": [
+          "yoneyama2020"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio e sul topo. Non usare estratti al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata; per l'effetto sulla glicemia visto nel topo (formulazione combinata) non è escluso un effetto additivo con gli antidiabetici (ipotesi, nessun dato sull'uomo).",
+        "fonti": [
+          "yang2025-41300379"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso umano riportato nei riassunti letti; le sole indicazioni di tossicità sono in vitro (citotossicità su cellule tumorali con estratti). Nei topi non è descritta tossicità a dosi fino a 200 mg/kg di polisaccaride e 6 g/kg di compresse combinate, ma non sono studi di sicurezza.",
+        "fonti": [
+          "younis2019",
+          "inci2022",
+          "meng2023",
+          "yang2025-41300379"
+        ]
+      }
+    ],
+    "note": "Per i metalli pesanti nelle fonti lette c'è solo un dato qualitativo per un substrato di canna. Un lavoro sulle nanoparticelle di rame ottenute con l'estratto non riguarda la sicurezza del fungo."
+  },
+  "termini": [
+    "ergotioneina",
+    "polisaccaridi",
+    "lectine",
+    "metaboliti-fungini"
+  ],
+  "slug": "pleurotus-citrinopileatus"
+}

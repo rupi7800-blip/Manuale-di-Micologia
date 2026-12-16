@@ -8044,5 +8044,814 @@
     "pmid": "35736055",
     "verifica": "pubmed",
     "id": "sangthong2022"
+  },
+  {
+    "id": "keller2018",
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Keller SA, Klukowska-Rötzler J, Schenk-Jaeger KM, Kupferschmidt H, Exadaktylos AK, Lehmann B, Liakoni E. Mushroom Poisoning-A 17 Year Retrospective Study at a Level I University Emergency Department in Switzerland. Int J Environ Res Public Health. 2018;15(12).",
+    "anno": "2018",
+    "doi": "10.3390/ijerph15122855",
+    "pmid": "30558129",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "karahan2016",
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Karahan S, Erden A, Cetinkaya A, Avci D, Ortakoyluoglu AI, Karagoz H, Bulut K, Basak M. Acute Pancreatitis Caused By Mushroom Poisoning: A Report of Two Cases. J Investig Med High Impact Case Rep. 2016;4(1):2324709615627474.",
+    "anno": "2016",
+    "doi": "10.1177/2324709615627474",
+    "pmid": "26835473",
+    "verifica": "pubmed"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Guerin-Laguette A, Cummings N, Butler RC, et al. Lactarius deliciosus and Pinus radiata in New Zealand: towards the development of innovative gourmet mushroom orchards. Mycorrhiza. 2014;24(7):511-523.",
+    "anno": "2014",
+    "doi": "10.1007/s00572-014-0570-y",
+    "pmid": "24676792",
+    "verifica": "pubmed",
+    "id": "guerin2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cedano Giraldo D, Mumcu Kucuker D. Ecological niche modeling of Lactarius deliciosus using kuenm R package: insights into habitat preferences. Fungal Biol. 2024;128(6):2022-2031.",
+    "anno": "2024",
+    "doi": "10.1016/j.funbio.2024.07.010",
+    "pmid": "39174237",
+    "verifica": "pubmed",
+    "id": "cedano2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong X, Sun S, Wang X, et al. Structural characteristics and intestinal flora metabolism mediated immunoregulatory effects of Lactarius deliciosus polysaccharide. Int J Biol Macromol. 2024;278(Pt 4):135063.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.135063",
+    "pmid": "39187112",
+    "verifica": "pubmed",
+    "id": "dong2024-39187112"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ding X, Hou Y, Hou W. Structure feature and antitumor activity of a novel polysaccharide isolated from Lactarius deliciosus Gray. Carbohydr Polym. 2012;89(2):397-402.",
+    "anno": "2012",
+    "doi": "10.1016/j.carbpol.2012.03.020",
+    "pmid": "24750736",
+    "verifica": "pubmed",
+    "id": "ding2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hou Y, Wang M, Zhao D, et al. Effect on macrophage proliferation of a novel polysaccharide from Lactarius deliciosus (L. ex Fr.) Gray. Oncol Lett. 2019;17(2):2507-2515.",
+    "anno": "2019",
+    "doi": "10.3892/ol.2018.9879",
+    "pmid": "30719119",
+    "verifica": "pubmed",
+    "id": "hou2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cheng XD, Wu QX, Zhao J, et al. Immunomodulatory effect of a polysaccharide fraction on RAW 264.7 macrophages extracted from the wild Lactarius deliciosus. Int J Biol Macromol. 2019;128:732-739.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.01.201",
+    "pmid": "30710593",
+    "verifica": "pubmed",
+    "id": "cheng2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li K, Wang L, Hu Y, et al. Structural characterization and protective effect on PC12 cells against H2O2-induced oxidative damage of a polysaccharide extracted from mycelia of Lactarius deliciosus Gray. Int J Biol Macromol. 2022;209(Pt B):1815-1825.",
+    "anno": "2022",
+    "doi": "10.1016/j.ijbiomac.2022.04.154",
+    "pmid": "35487375",
+    "verifica": "pubmed",
+    "id": "li2022-35487375"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Feussi Tala M, Qin J, Ndongo JT, et al. New azulene-type sesquiterpenoids from the fruiting bodies of Lactarius deliciosus. Nat Prod Bioprospect. 2017;7(3):269-273.",
+    "anno": "2017",
+    "doi": "10.1007/s13659-017-0130-1",
+    "pmid": "28493207",
+    "verifica": "pubmed",
+    "id": "feussi2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tian CK, Yuan RY, Wang YX, et al. Two new guaiane sesquiterpenes from the fruiting bodies of Lactarius deliciosus. J Asian Nat Prod Res. 2021;23(1):20-25.",
+    "anno": "2021",
+    "doi": "10.1080/10286020.2019.1695781",
+    "pmid": "31793831",
+    "verifica": "pubmed",
+    "id": "tian2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cheong CB, Peh G, Wei Y, et al. A spirobicyclo[3.1.0]terpene from the investigation of sesquiterpene synthases from Lactarius deliciosus. ACS Chem Biol. 2023;18(1):134-140.",
+    "anno": "2023",
+    "doi": "10.1021/acschembio.2c00760",
+    "pmid": "36594743",
+    "verifica": "pubmed",
+    "id": "cheong2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Guillot J, Giollant M, Damez M, et al. Isolation and characterization of a lectin from the mushroom, Lactarius deliciosus. J Biochem. 1991;109(6):840-845.",
+    "anno": "1991",
+    "doi": "10.1093/oxfordjournals.jbchem.a123468",
+    "pmid": "1939003",
+    "verifica": "pubmed",
+    "id": "guillot1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Esseddik TM, Redouane R, Farouk KF, et al. In vivo immunomodulatory potential of partial purified lectin from the saffron milk cap mushroom, Lactarius deliciosus (Agaricomycetes), against colloidal carbon particles. Int J Med Mushrooms. 2020;22(11):1043-1055.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020036384",
+    "pmid": "33426836",
+    "verifica": "pubmed",
+    "id": "esseddik2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bidooki SH, Rodríguez-Martínez B, Quero J, et al. Lactarius deliciosus extract from green microwave-assisted eutectic solvent extraction as a therapeutic candidate against colon cancer. Antioxidants. 2025;14(12):[pagine non riportate nei metadati; DOI 10.3390/antiox14121452].",
+    "anno": "2025",
+    "doi": "10.3390/antiox14121452",
+    "pmid": "41462652",
+    "verifica": "pubmed",
+    "id": "bidooki2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gülüm L, Güler E, Çapkınoğlu E, et al. From phytochemical characterization to energy metabolism-driven molecular responses: the anticancer potential of Lactarius deliciosus (L.) Gray in breast cancer cells. Nutrients. 2026;18(6):[pagine non riportate nei metadati].",
+    "anno": "2026",
+    "doi": "10.3390/nu18061008",
+    "pmid": "41901183",
+    "verifica": "pubmed",
+    "id": "gulum2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dogan A, Uyar A, Hasar S, et al. The protective effects of the Lactarius deliciosus and Agrocybe cylindracea mushrooms on histopathology of carbon tetrachloride induced oxidative stress in rats. Biotech Histochem. 2022;97(2):143-151.",
+    "anno": "2022",
+    "doi": "10.1080/10520295.2021.1918349",
+    "pmid": "33970727",
+    "verifica": "pubmed",
+    "id": "dogan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu Q, Wang X, Hao S, et al. Synergetic effects and inhibition mechanisms of the polysaccharide-selenium nanoparticle complex in human hepatocarcinoma cell proliferation. J Sci Food Agric. 2024;104(9):5124-5138.",
+    "anno": "2024",
+    "doi": "10.1002/jsfa.13335",
+    "pmid": "38284440",
+    "verifica": "pubmed",
+    "id": "wu2024-38284440"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nowakowski P, Markiewicz-Żukowska R, Gromkowska-Kępka K, et al. Mushrooms as potential therapeutic agents in the treatment of cancer: evaluation of anti-glioma effects of Coprinus comatus, Cantharellus cibarius, Lycoperdon perlatum and Lactarius deliciosus extracts. Biomed Pharmacother. 2021;133:111090.",
+    "anno": "2021",
+    "doi": "10.1016/j.biopha.2020.111090",
+    "pmid": "33378984",
+    "verifica": "pubmed",
+    "id": "nowakowski2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kosanić M, Ranković B, Rančić A, et al. Evaluation of metal concentration and antioxidant, antimicrobial, and anticancer potentials of two edible mushrooms Lactarius deliciosus and Macrolepiota procera. J Food Drug Anal. 2016;24(3):477-484.",
+    "anno": "2016",
+    "doi": "10.1016/j.jfda.2016.01.008",
+    "pmid": "28911552",
+    "verifica": "pubmed",
+    "id": "kosanic2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Volcão LM, Halicki PCB, Christ-Ribeiro A, et al. Mushroom extract of Lactarius deliciosus (L.) Sf. Gray as biopesticide: antifungal activity and toxicological analysis. J Toxicol Environ Health A. 2022;85(2):43-55.",
+    "anno": "2022",
+    "doi": "10.1080/15287394.2021.1970065",
+    "pmid": "34459359",
+    "verifica": "pubmed",
+    "id": "volcao2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu Z, Fu L, Feng S, et al. Chemical composition, antioxidant and antihyperglycemic activities of the wild Lactarius deliciosus from China. Molecules. 2019;24(7):[pagine non riportate nei metadati; DOI 10.3390/molecules24071357].",
+    "anno": "2019",
+    "doi": "10.3390/molecules24071357",
+    "pmid": "30959889",
+    "verifica": "pubmed",
+    "id": "xu2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Morales P, Bermúdez E, Sanz B, et al. A study of the mutagenicity of some commercially canned Spanish mushrooms. Food Chem Toxicol. 1990;28(9):607-611.",
+    "anno": "1990",
+    "doi": "10.1016/0278-6915(90)90167-l",
+    "pmid": "2272557",
+    "verifica": "pubmed",
+    "id": "morales1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cayir A, Coşkun M, Coşkun M. The heavy metal content of wild edible mushroom samples collected in Canakkale province, Turkey. Biol Trace Elem Res. 2010;134(2):212-219.",
+    "anno": "2010",
+    "doi": "10.1007/s12011-009-8464-0",
+    "pmid": "19618133",
+    "verifica": "pubmed",
+    "id": "cayir2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J. Mercury accumulation of three Lactarius mushroom species. Food Chem. 2017;214:96-101.",
+    "anno": "2017",
+    "doi": "10.1016/j.foodchem.2016.07.062",
+    "pmid": "27507453",
+    "verifica": "pubmed",
+    "id": "falandysz2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Tao Z, Zheng Q. Examining the Cultivation, Degradation Characteristics and Health Effects of the Golden Oyster Mushroom Pleurotus citrinopileatus (Agaricomycetes): A Review. Int J Med Mushrooms. 2023;25(4):17-26.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023047581",
+    "pmid": "37075081",
+    "verifica": "pubmed",
+    "id": "tao2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Liu Z, Wang H. Research Progress on the Isolation, Purification, Structural Characteristics and Biological Activity Mechanism of Pleurotus citrinopileatus Polysaccharides. Molecules. 2025;30(13). Pagine da verificare.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30132816",
+    "pmid": "40649332",
+    "verifica": "pubmed",
+    "id": "liu2025-40649332"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhao P, Ji SP, Cheng XH, Bau T, Dong HX, Gao XX. DNA Barcoding Mushroom Spawn Using EF-1α Barcodes: A Case Study in Oyster Mushrooms (Pleurotus). Front Microbiol. 2021;12:624347.",
+    "anno": "2021",
+    "doi": "10.3389/fmicb.2021.624347",
+    "pmid": "34093459",
+    "verifica": "pubmed",
+    "id": "zhao2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tsiantas K, Tsiaka T, Koutrotsios G, Siapi E, Zervakis GI, Kalogeropoulos N, Zoumpoulakis P. On the Identification and Quantification of Ergothioneine and Lovastatin in Various Mushroom Species: Assets and Challenges of Different Analytical Approaches. Molecules. 2021;26(7):1832.",
+    "anno": "2021",
+    "doi": "10.3390/molecules26071832",
+    "pmid": "33805096",
+    "verifica": "pubmed",
+    "id": "tsiantas2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang C, Xie Y, Liu D, Liu R, Han J. Effects of Drying Process and High Hydrostatic Pressure on Extraction of Antioxidant Ergothioneine from Pleurotus citrinopileatus Singer. Foods. 2024;13(6):878.",
+    "anno": "2024",
+    "doi": "10.3390/foods13060878",
+    "pmid": "38540867",
+    "verifica": "pubmed",
+    "id": "zhang2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li W, Weng Y, Ma H, Hu X, Ren L. Improving ergothioneine content in Pleurotus citrinopileatus through two-stage oxidative stimulus strategy. Bioresour Technol. 2025;431:132630.",
+    "anno": "2025",
+    "doi": "10.1016/j.biortech.2025.132630",
+    "pmid": "40348064",
+    "verifica": "pubmed",
+    "id": "li2025b-40348064"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Minato KI, Laan LC, Ohara A, van Die I. Pleurotus citrinopileatus polysaccharide induces activation of human dendritic cells through multiple pathways. Int Immunopharmacol. 2016;40:156-163.",
+    "anno": "2016",
+    "doi": "10.1016/j.intimp.2016.08.034",
+    "pmid": "27592080",
+    "verifica": "pubmed",
+    "id": "minato2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meng M, Sun Y, Bai Y, Xu J, Sun J, Han L, Sun H, Han R. A polysaccharide from Pleurotus citrinopileatus mycelia enhances the immune response in cyclophosphamide-induced immunosuppressed mice via p62/Keap1/Nrf2 signal transduction pathway. Int J Biol Macromol. 2023;228:165-177.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2022.12.142",
+    "pmid": "36543297",
+    "verifica": "pubmed",
+    "id": "meng2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tao Z, Zou Y, Ye Z, Lin J, Zheng Q. The intervention effects of Pleurotus citrinopileatus polysaccharides with different molecular weights on high-fat diet mice. Int J Biol Macromol. 2025;310(Pt 1):143085.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.143085",
+    "pmid": "40250684",
+    "verifica": "pubmed",
+    "id": "tao2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li C, Zhao L, Yu S, Jiang X, Xie F, Ma C, Meng Z. Pleurotus citrinopileatus polysaccharides ameliorate DSS-induced ulcerative colitis by improving intestinal barrier and inflammation modulation via NF-κB pathway. Int J Biol Macromol. 2025;327(Pt 2):147256.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.147256",
+    "pmid": "40914366",
+    "verifica": "pubmed",
+    "id": "li2025a-40914366"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao Y, Deng L, Chen Y, Qin P, Zhao Y, Zhao X, Liu W, Wang D, Zhao S. Therapeutic efficacy of a galactoglucan from Pleurotus citrinopileatus in constipation: modulation of aquaporin signaling and intestinal barrier. Front Nutr. 2025;12:1635487.",
+    "anno": "2025",
+    "doi": "10.3389/fnut.2025.1635487",
+    "pmid": "40727692",
+    "verifica": "pubmed",
+    "id": "gao2025-40727692"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li YR, Liu QH, Wang HX, Ng TB. A novel lectin with potent antitumor, mitogenic and HIV-1 reverse transcriptase inhibitory activities from the edible mushroom Pleurotus citrinopileatus. Biochim Biophys Acta. 2008;1780(1):51-57.",
+    "anno": "2008",
+    "doi": "10.1016/j.bbagen.2007.09.004",
+    "pmid": "17961926",
+    "verifica": "pubmed",
+    "id": "li2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen JN, Wang YT, Wu JS. A glycoprotein extracted from golden oyster mushroom Pleurotus citrinopileatus exhibiting growth inhibitory effect against U937 leukemia cells. J Agric Food Chem. 2009;57(15):6706-6711.",
+    "anno": "2009",
+    "doi": "10.1021/jf901284s",
+    "pmid": "19606865",
+    "verifica": "pubmed",
+    "id": "chen2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Minato KI, Laan LC, van Die I, Mizuno M. Pleurotus citrinopileatus polysaccharide stimulates anti-inflammatory properties during monocyte-to-macrophage differentiation. Int J Biol Macromol. 2019;122:705-712.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2018.10.157",
+    "pmid": "30392853",
+    "verifica": "pubmed",
+    "id": "minato2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Minato KI, Ohara A, Mizuno M. A Proinflammatory Effect of the β-Glucan from Pleurotus cornucopiae Mushroom on Macrophage Action. Mediators Inflamm. 2017;2017:8402405.",
+    "anno": "2017",
+    "doi": "10.1155/2017/8402405",
+    "pmid": "28611507",
+    "verifica": "pubmed",
+    "id": "minato2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hatayama K, Kono K, Okuma K, Masuyama H. Effect of a specific food intervention with Tamogitake mushroom, Moringa leaves, or rice bran on intestinal microbiota and cognitive function in elderly Japanese. Front Nutr. 2025;12:1585111.",
+    "anno": "2025",
+    "doi": "10.3389/fnut.2025.1585111",
+    "pmid": "40761356",
+    "verifica": "pubmed",
+    "id": "hatayama2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shan J, Cao L, Guo J, et al. Study protocol: The efficacy of mushroom to prevent cognitive decline in at-risk middle-aged adults and young-olds living in the community. Front Aging Neurosci. 2025;17:1588493.",
+    "anno": "2025",
+    "doi": "10.3389/fnagi.2025.1588493",
+    "pmid": "40552321",
+    "verifica": "pubmed",
+    "id": "shan2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang JC, Hu SH, Liang ZC, Yeh CJ. Optimization for the production of water-soluble polysaccharide from Pleurotus citrinopileatus in submerged culture and its antitumor effect. Appl Microbiol Biotechnol. 2005;67(6):759-766.",
+    "anno": "2005",
+    "doi": "10.1007/s00253-004-1833-x",
+    "pmid": "15703910",
+    "verifica": "pubmed",
+    "id": "wang2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Q, Niu LL, Liu HP, Wu YR, Li MY, Jia Q. Structural characterization of a novel polysaccharide from Pleurotus citrinopileatus and its antitumor activity on H22 tumor-bearing mice. Int J Biol Macromol. 2021;168:251-260.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2020.12.053",
+    "pmid": "33309662",
+    "verifica": "pubmed",
+    "id": "wang2021-33309662"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Wang G, Li H, Zhuang C, Mizuno T, Ito H, Suzuki C, Okamoto H, Li J. Antitumor polysaccharides from a Chinese mushroom, «yuhuangmo,» the fruiting body of Pleurotus citrinopileatus. Biosci Biotechnol Biochem. 1994;58(7):1195-1201.",
+    "anno": "1994",
+    "doi": "10.1271/bbb.58.1195",
+    "pmid": "7765244",
+    "verifica": "pubmed",
+    "id": "zhang1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Jin Q, Zhang Y, Wu YL, Jin CM, Cui BW, Li Y, Jin MJ, Shang Y, Jiang M, et al. Inhibition of P2X7R-NLRP3 Inflammasome Activation by Pleurotus citrinopileatus: A Possible Protective Role in Alcoholic Hepatosteatosis. J Agric Food Chem. 2018;66(50):13183-13190.",
+    "anno": "2018",
+    "doi": "10.1021/acs.jafc.8b05756",
+    "pmid": "30497264",
+    "verifica": "pubmed",
+    "id": "li2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Ma W. Pleurotus Citrinopileatus Extract Ameliorates Dexamethasone-Induced Skeletal Muscle Atrophy in Mice. Int J Mol Sci. 2026;27(23).",
+    "anno": "2026",
+    "doi": "10.3390/ijms272311067",
+    "pmid": "43176504",
+    "verifica": "pubmed",
+    "id": "wang2026-43176504"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang Z, Zhang K, Liang Y, Shi K, Ma J, Yu J, Lu C, Liu A, Zhu X. Hypoglycemic Effect of Pleurotus citrinopileatus and Hericium erinaceus Buccal Tablets on Diabetic Mice. Biology (Basel). 2025;14(11).",
+    "anno": "2025",
+    "doi": "10.3390/biology14111591",
+    "pmid": "41300379",
+    "verifica": "pubmed",
+    "id": "yang2025-41300379"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Younis AM, Abdel-Aziz MM, Yosri M. Evaluation of Some Biological Applications of Pleurotus citrinopileatus and Boletus edulis Fruiting Bodies. Curr Pharm Biotechnol. 2019;20(15):1309-1320.",
+    "anno": "2019",
+    "doi": "10.2174/1389201020666190904162403",
+    "pmid": "31483226",
+    "verifica": "pubmed",
+    "id": "younis2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "İnci Ş, Kirbag S, Akyüz M. Medicinal Properties of the Golden Oyster Mushroom, Pleurotus citrinopileatus (Agaricomycetes), Grown on Local Agricultural Wastes in Turkey. Int J Med Mushrooms. 2022;24(5):33-43.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022043513",
+    "pmid": "35695587",
+    "verifica": "pubmed",
+    "id": "inci2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Choi HJ, Choi JW, Park SJ, Lee SH, Hwang JH, Park Y, Lee KT, Jeong JB. Anti-Inflammatory Mechanisms of Pleurotus citrinopileatus: Inhibition of MAPK and NF-κB Signaling Pathways, and Activation of ROS/PI3K/Nrf2/HO-1 Signaling Pathway in LPS-Stimulated RAW264.7 Cells. J Microbiol Biotechnol. 2025;35:e2501012.",
+    "anno": "2025",
+    "doi": "10.4014/jmb.2501.01012",
+    "pmid": "40374537",
+    "verifica": "pubmed",
+    "id": "choi2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang Y, Gao Y, Pi X, Zhao S, Liu W. In Vitro Hepatoprotective and Human Gut Microbiota Modulation of Polysaccharide-Peptides in Pleurotus citrinopileatus. Front Cell Infect Microbiol. 2022;12:892049.",
+    "anno": "2022",
+    "doi": "10.3389/fcimb.2022.892049",
+    "pmid": "35669115",
+    "verifica": "pubmed",
+    "id": "huang2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fukuchi M, Watanabe K, Mitazaki S, Fukuda M, Matsumoto S. Aminothioneine, a product derived from golden oyster mushrooms (Pleurotus cornucopiae var. citrinopileatus), activates Ca2+ signal-mediated brain-derived neurotrophic factor expression in cultured cortical neurons. Biochem Biophys Rep. 2021;28:101185.",
+    "anno": "2021",
+    "doi": "10.1016/j.bbrep.2021.101185",
+    "pmid": "34977362",
+    "verifica": "pubmed",
+    "id": "fukuchi2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yoneyama S, Shirai N, Ando N, Azuma T, Tsuda M, Matsumoto T. Identification of a SNP and development of a PCR-based allele-specific marker of the sporulation-deficient (sporeless) trait of the Tamogitake 108Y2D mutant using next-generation sequencing. Breed Sci. 2020;70(5):530-539.",
+    "anno": "2020",
+    "doi": "10.1270/jsbbs.20039",
+    "pmid": "33603548",
+    "verifica": "pubmed",
+    "id": "yoneyama2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Swenie RA, Matheny PB. New reports, new species, and high diversity of Cantharellus in the southern Appalachians. Mycologia. 2023;115(1):44-68.",
+    "anno": "2023",
+    "doi": "10.1080/00275514.2022.2141558",
+    "pmid": "36469755",
+    "verifica": "pubmed",
+    "id": "swenie2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Leacock PR, Riddell J, Wilson AW, Zhang R, Ning C, Mueller GM. Cantharellus chicagoensis sp. nov. is supported by molecular and morphological analysis as a new yellow chanterelle in midwestern United States. Mycologia. 2016;108(4):765-72.",
+    "anno": "2016",
+    "doi": "10.3852/15-230",
+    "pmid": "27153882",
+    "verifica": "pubmed",
+    "id": "leacock2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Muszyńska B, Kała K, Firlej A, Sułkowska-Ziaja K. Cantharellus cibarius - culinary-medicinal mushroom content and biological activity. Acta Pol Pharm. 2016;73(3):589-98.",
+    "anno": "2016",
+    "pmid": "27476275",
+    "verifica": "pubmed",
+    "id": "muszynska2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou A, Cheng H, Liu H, Li L, Chen Z, Chen S, Wang C, Wang D. Neuroprotection of low-molecular-weight galactan obtained from Cantharellus cibarius Fr. against Alzheimer's disease. Carbohydr Polym. 2023;316:121033.",
+    "anno": "2023",
+    "doi": "10.1016/j.carbpol.2023.121033",
+    "pmid": "37321728",
+    "verifica": "pubmed",
+    "id": "zhou2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meng Y, Qu Y, Wu W, Chen L, Sun L, Tai G, Zhou Y, Cheng H. Galactan isolated from Cantharellus cibarius modulates antitumor immune response by converting tumor-associated macrophages toward M1-like phenotype. Carbohydr Polym. 2019;226:115295.",
+    "anno": "2019",
+    "doi": "10.1016/j.carbpol.2019.115295",
+    "pmid": "31582086",
+    "verifica": "pubmed",
+    "id": "meng2019-31582086"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lemieszek MK, Nunes FM, Rzeski W. Branched mannans from the mushroom Cantharellus cibarius enhance the anticancer activity of natural killer cells against human cancers of lung and colon. Food Funct. 2019;10(9):5816-26.",
+    "anno": "2019",
+    "doi": "10.1039/c9fo00510b",
+    "pmid": "31463494",
+    "verifica": "pubmed",
+    "id": "lemieszek2019a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lemieszek MK, Marques PS, Ribeiro M, Ferreira D, Marques G, Chaves R, Pożarowski P, Nunes FM, Rzeski W. Mushroom small RNAs as potential anticancer agents: a closer look at Cantharellus cibarius proapoptotic and antiproliferative effects in colon cancer cells. Food Funct. 2019;10(5):2739-51.",
+    "anno": "2019",
+    "doi": "10.1039/c8fo02378f",
+    "pmid": "31038490",
+    "verifica": "pubmed",
+    "id": "lemieszek2019b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Muszyńska B, Sułkowska-Ziaja K, Ekiert H. Analysis of indole compounds in methanolic extracts from the fruiting bodies of Cantharellus cibarius (the chanterelle) and from the mycelium of this species cultured in vitro. J Food Sci Technol. 2013;50(6):1233-7.",
+    "anno": "2013",
+    "doi": "10.1007/s13197-013-1009-8",
+    "pmid": "24426041",
+    "verifica": "pubmed",
+    "id": "muszynska2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Krivošija S, Nastić N, Karadžić Banjac M, Kovačević S, Podunavac-Kuzmanović S, Vidović S. Supercritical extraction and compound profiling of diverse edible mushroom species. Foods. 2025;14(1):107.",
+    "anno": "2025",
+    "doi": "10.3390/foods14010107",
+    "pmid": "39796397",
+    "verifica": "pubmed",
+    "id": "krivosija2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hong SS, Lee JH, Jeong W, Kim N, Jin HZ, Hwang BY, et al. Acetylenic acid analogues from the edible mushroom Chanterelle (Cantharellus cibarius) and their effects on the gene expression of peroxisome proliferator-activated receptor-γ target genes. Bioorg Med Chem Lett. 2012;22(6):2347-9.",
+    "anno": "2012",
+    "doi": "10.1016/j.bmcl.2012.01.070",
+    "pmid": "22342624",
+    "verifica": "pubmed",
+    "id": "hong2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Lehrer SB, Lopez M, Butcher BT, Olson J, Reed M, Salvaggio JE. Basidiomycete mycelia and spore-allergen extracts: skin test reactivity in adults with symptoms of respiratory allergy. J Allergy Clin Immunol. 1986;78(3 Pt 1):478-85.",
+    "anno": "1986",
+    "doi": "10.1016/0091-6749(86)90036-9",
+    "pmid": "3760405",
+    "verifica": "pubmed",
+    "id": "lehrer1986"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Weissman DN, Halmepuro L, Salvaggio JE, Lehrer SB. Antigenic/allergenic analysis of basidiomycete cap, mycelia, and spore extracts. Int Arch Allergy Appl Immunol. 1987;84(1):56-61.",
+    "anno": "1987",
+    "doi": "10.1159/000234398",
+    "pmid": "3623711",
+    "verifica": "pubmed",
+    "id": "weissman1987"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alioui Y, Ullah H, Ali S, Rahman MU, Elkharti M, Farooqui NA, et al. Polysaccharides derived from golden mushroom (Cantharellus cibarius Fr.) modulate gut microbiota and enhance intestinal barrier function to ameliorate dextran sulfate sodium-induced colitis in mice. Front Pharmacol. 2024;15:1498625.",
+    "anno": "2024",
+    "doi": "10.3389/fphar.2024.1498625",
+    "pmid": "39744127",
+    "verifica": "pubmed",
+    "id": "alioui2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nasiry D, Khalatbary AR, Ebrahimzadeh MA. Anti-inflammatory and wound-healing potential of golden chanterelle mushroom, Cantharellus cibarius (Agaricomycetes). Int J Med Mushrooms. 2017;19(10):893-903.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.2017024674",
+    "pmid": "29256843",
+    "verifica": "pubmed",
+    "id": "nasiry2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Khalili M, Ebrahimzadeh MA, Omrani F, Karami M. Antihypoxic activities of the golden chanterelle mushroom, Cantharellus cibarius (higher Basidiomycetes). Int J Med Mushrooms. 2014;16(4):339-44.",
+    "anno": "2014",
+    "doi": "10.1615/intjmedmushrooms.v16.i4.40",
+    "pmid": "25271862",
+    "verifica": "pubmed",
+    "id": "khalili2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shall A, Dadey E, Wu Q, Qian Z, Xu Z. Inhibitory effects of the methanol extract of the golden chanterelle mushroom, Cantharellus cibarius (Agaricomycetes) in treating a human acute myeloid leukemia cell line. Int J Med Mushrooms. 2024;26(12):11-19.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024055328",
+    "pmid": "39704616",
+    "verifica": "pubmed",
+    "id": "shall2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kolundžić M, Stanojković T, Radović J, Tačić A, Dodevska M, Milenković M, et al. Cytotoxic and antimicrobial activities of Cantharellus cibarius Fr. (Cantarellaceae). J Med Food. 2017;20(8):790-6.",
+    "anno": "2017",
+    "doi": "10.1089/jmf.2016.0176",
+    "pmid": "28613963",
+    "verifica": "pubmed",
+    "id": "kolundzic2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Marathe SJ, Hamzi W, Bashein AM, Deska J, Seppänen-Laakso T, Singhal RS, Shamekh S. Anti-angiogenic effect of Cantharellus cibarius extracts, its correlation with lipoxygenase inhibition, and role of the bioactives therein. Nutr Cancer. 2022;74(2):724-34.",
+    "anno": "2022",
+    "doi": "10.1080/01635581.2021.1909739",
+    "pmid": "33840317",
+    "verifica": "pubmed",
+    "id": "marathe2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kumar A, Devi R, Dhalaria R, et al. Nutritional, nutraceutical, and medicinal potential of Cantharellus cibarius Fr.: a comprehensive review. Food Sci Nutr. 2025;13(1):e4641.",
+    "anno": "2025",
+    "doi": "10.1002/fsn3.4641",
+    "pmid": "39803245",
+    "verifica": "pubmed",
+    "id": "kumar2025-39803245"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Chen X, Xu B. Insights into chemical components, health-promoting effects, and processing impact of golden chanterelle mushroom Cantharellus cibarius. Food Funct. 2024;15(15):7696-7732.",
+    "anno": "2024",
+    "doi": "10.1039/d4fo00891j",
+    "pmid": "38967456",
+    "verifica": "pubmed",
+    "id": "chen2024-38967456"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Drewnowska M. Macro and trace elements in common chanterelle (Cantharellus cibarius) mushroom from the European background areas in Poland: composition, accumulation, dietary exposure and data review for species. J Environ Sci Health B. 2015;50(5):374-87.",
+    "anno": "2015",
+    "doi": "10.1080/03601234.2015.1000190",
+    "pmid": "25826106",
+    "verifica": "pubmed",
+    "id": "falandysz2015-25826106"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ronda O, Grządka E, Ostolska I, Orzeł J, Cieślik BM. Accumulation of radioisotopes and heavy metals in selected species of mushrooms. Food Chem. 2022;367:130670.",
+    "anno": "2022",
+    "doi": "10.1016/j.foodchem.2021.130670",
+    "pmid": "34359008",
+    "verifica": "pubmed",
+    "id": "ronda2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Drewnowska M, Hanć A, Barałkiewicz D, Falandysz J. Pickling of chanterelle Cantharellus cibarius mushrooms highly reduce cadmium contamination. Environ Sci Pollut Res Int. 2017;24(27):21733-8.",
+    "anno": "2017",
+    "doi": "10.1007/s11356-017-9819-2",
+    "pmid": "28766143",
+    "verifica": "pubmed",
+    "id": "drewnowska2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Zalewska T, Apanel A, Drewnowska M, Kluza K. Evaluation of the activity concentrations of 137Cs and 40K in some chanterelle mushrooms from Poland and China. Environ Sci Pollut Res Int. 2016;23(19):20039-48.",
+    "anno": "2016",
+    "doi": "10.1007/s11356-016-7205-0",
+    "pmid": "27438876",
+    "verifica": "pubmed",
+    "id": "falandysz2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Strumińska-Parulska D, Moniakowska A, Szymańska K, Falandysz J. Evaluation of radioactivity in chanterelle (Cantharellus cibarius) and health implications. Environ Geochem Health. 2025;47(7):258.",
+    "anno": "2025",
+    "doi": "10.1007/s10653-025-02576-9",
+    "pmid": "40493290",
+    "verifica": "pubmed",
+    "id": "struminska2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Gao Y, Cao L, Liu M, Zhou Z, Wang N. Level, accumulation, transfer of radiocesium and plutonium in soil-mushroom systems and their health implications: a review. J Hazard Mater. 2026;501:140870.",
+    "anno": "2026",
+    "doi": "10.1016/j.jhazmat.2025.140870",
+    "pmid": "41448089",
+    "verifica": "pubmed",
+    "id": "gao2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "de Lucio-Flores SA, Gaytan-Oyarzun JC, Garibay-Orijel R, Pulido-Flores G. Health risk assessment for ingestion of edible mushrooms contaminated by chromium. Int J Med Mushrooms. 2025;27(1):41-9.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2024055570",
+    "pmid": "39717917",
+    "verifica": "pubmed",
+    "id": "delucio2025"
   }
 ]

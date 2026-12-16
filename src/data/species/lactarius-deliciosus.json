@@ -1,0 +1,242 @@
+{
+  "nomeScientifico": "Lactarius deliciosus",
+  "autoreTassonomico": "(L.) Gray",
+  "famiglia": "Russulaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Saffron milk cap"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il gruppo «deliciosus» comprende specie vicine e distinte: L. sanguifluus, L. semisanguifluus, L. deterrimus (e L. salmonicolor, L. volemus in studi collegati). Gli studi che le trattano insieme o le nominano separatamente non sono attribuiti a L. deliciosus, salvo per i valori che il riassunto lega espressamente a questa specie. Famiglia, autore e nomi italiani («sanguinello», «lattario delizioso») e in cinese e giapponese sono da verificare.",
+  "fontiNota": [
+    "guerin2014",
+    "cedano2024",
+    "keller2018",
+    "karahan2016"
+  ],
+  "sintesi": "Fungo ectomicorrizico commestibile, simbionte dei pini, coltivabile in impianti con piante micorrizate. Non risultano usi medicinali tradizionali e non esistono studi clinici. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi con effetto immunomodulante e, nel topo con tumore, inibizione del tumore solido del 51,61% a 100 mg/kg; un estratto che attenua il danno epatorenale da CCl4 nel ratto; azuleni e lectine isolati. Per la sicurezza contano soprattutto i metalli (cadmio, mercurio) e il rischio di confusione con specie affini che hanno causato intossicazioni.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico con pini (Pinus radiata, P. pinea, P. sylvestris); micorrize ottenute in laboratorio anche con Arbutus unedo.",
+    "substrato": "Suolo, in simbiosi con le radici.",
+    "distribuzione": "Europa; studiato anche in Turchia, Cina, Brasile e, in coltivazione sperimentale, in Nuova Zelanda. Un modello di nicchia indica la temperatura media come principale determinante dell'habitat.",
+    "coltivazione": "Coltivabile in impianti con Pinus radiata micorrizato."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; fonte di polisaccaridi, sesquiterpeni e lectine."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaride da coltura sommersa e brodo fermentato."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale tradizionale documentato nelle fonti lette; sono descritti solo l'uso alimentare e le ricerche scientifiche.",
+    "Nomi italiano, cinese e giapponese: non confermati dalle fonti lette; famiglia da verificare.",
+    "Oncologia: solo studi su cellule e topi; nessun dato su pazienti.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Lattaroviolina ed ergosterolo: non trovati nei riassunti letti, quindi non inseriti come composti.",
+    "Radiocesio: nessuno studio specifico per L. deliciosus trovato.",
+    "Mercurio specifico per L. deliciosus: valore non presente nel riassunto letto.",
+    "Allergia a L. deliciosus: nessuna fonte trovata; interazioni con farmaci non cercate né documentate.",
+    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (LDP, LDG-A, LDP-1, LDP-CP)",
+        "classe": "Polisaccaridi",
+        "note": "LDP dal corpo fruttifero: eteropolisaccaride (1,44 × 10^7 Da) con scheletro di α-(1→6)-mannosio, che nel topo con tumore protegge gli organi immunitari e inibisce il tumore solido del 51,61% a 100 mg/kg, con più lattobacilli intestinali. LDG-A (11 kDa, mannosio e xilosio) è stato studiato per il meccanismo antitumorale; LDP-1 stimola in vitro i macrofagi RAW 264.7; LDP-CP dal micelio protegge cellule PC12 dallo stress ossidativo.",
+        "fonti": [
+          "dong2024-39187112",
+          "ding2012",
+          "hou2019",
+          "cheng2019",
+          "li2022-35487375"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Azuleni e sesquiterpeni",
+        "classe": "Sesquiterpenoidi",
+        "note": "Nuovi azuleni e sesquiterpeni guaianici isolati dal corpo fruttifero; geni di sesquiterpene sintasi identificati dal genoma. La lattaroviolina non è nominata nei riassunti letti.",
+        "fonti": [
+          "feussi2017",
+          "tian2021",
+          "cheong2023"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina LDL",
+        "classe": "Lectine",
+        "note": "Dimero di circa 37 kDa; la lectina parzialmente purificata ha aumentato l'attività fagocitaria nel topo.",
+        "fonti": [
+          "guillot1991",
+          "esseddik2020"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acidi fenolici",
+        "classe": "Fenoli",
+        "note": "Acidi 4-idrossibenzoico e vanillico elevati in un estratto ottenuto con microonde e solventi eutettici; acido gallico, vanillico e succinico quantificati in un altro studio.",
+        "fonti": [
+          "bidooki2025",
+          "gulum2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Un estratto induce in cellule Caco-2 (colon) arresto in G0/G1 e apoptosi con riduzione delle specie reattive dell'ossigeno; i polisaccaridi potenziano nel topo l'immunità (cellule T CD4+ e CD8+) attraverso il microbiota intestinale.",
+        "fonti": [
+          "bidooki2025",
+          "dong2024-39187112"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore trapiantato: il polisaccaride LDP a 100 mg/kg inibisce il tumore solido del 51,61% e protegge gli organi immunitari; 36 ratti in 6 gruppi: l'estratto attenua le lesioni epatorenali da CCl4 (il riassunto lo propone come antiossidante dietetico); topi: la lectina parzialmente purificata aumenta la fagocitosi.",
+        "fonti": [
+          "dong2024-39187112",
+          "dogan2022",
+          "esseddik2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule Caco-2: meno colonie, arresto in G0/G1, apoptosi; cellule MCF-7: estratti con effetti su 46 geni del metabolismo energetico; cellule HepG2: complesso polisaccaride-nanoparticelle di selenio da micelio (non è il corpo fruttifero); un confronto su glioblastoma tra quattro funghi (esito per L. deliciosus non letto); estratti con attività antiossidante e antimicrobica; cellule PC12 protette da H2O2.",
+        "fonti": [
+          "bidooki2025",
+          "gulum2026",
+          "wu2024-38284440",
+          "nowakowski2021",
+          "kosanic2016",
+          "li2022-35487375"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto idroalcolico contro il fungo Monilinia fructicola (1,25 mg/mL inibisce crescita e micelio), con fitotossicità e citotossicità su cellule J774A.1 (esiti non letti, riassunto troncato); polisaccaridi con effetto antiossidante e ipoglicemizzante da un'altra fonte cinese.",
+        "fonti": [
+          "volcao2022",
+          "xu2019"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Inibizione del tumore solido nel topo con un polisaccaride; effetti pro-apoptotici di estratti su linee tumorali; nessun dato clinico.",
+        "fonti": [
+          "dong2024-39187112",
+          "bidooki2025",
+          "gulum2026"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attivazione di macrofagi in vitro e aumento della fagocitosi nel topo con polisaccaridi e lectina.",
+        "fonti": [
+          "cheng2019",
+          "hou2019",
+          "esseddik2020"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Attenuazione delle lesioni epatorenali da CCl4 nel ratto (36 animali).",
+        "fonti": [
+          "dogan2022"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti riassunti non riportano dosi, numero di animali o esiti quantitativi.",
+      "Studi su più specie del gruppo: attribuiti solo per i dati espliciti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare. Nessun dato clinico di sicurezza; nel ratto un estratto non ha aggravato il danno epatorenale e gli estratti in scatola sono risultati negativi al test di Ames. Contano i metalli e la confusione con specie affini.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio e sul topo. Non usare estratti al posto delle cure né in aggiunta senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette; non sono state cercate in modo specifico. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Test di Ames negativo per estratti di L. deliciosus in scatola (mutagenicità non rilevata in quel saggio).",
+        "fonti": [
+          "morales1990"
+        ]
+      },
+      {
+        "testo": "Cadmio: in tre specie di funghi della provincia di Çanakkale (compreso L. deliciosus) il Cd medio è 0,72 mg/kg e, secondo i limiti FAO/OMS, è il fattore che limita il consumo; i valori più alti di Cd erano in Russula delica e non in L. deliciosus.",
+        "fonti": [
+          "cayir2010"
+        ]
+      },
+      {
+        "testo": "Mercurio: in Pomerania (Polonia) le concentrazioni sono basse per la maggior parte dei siti; il valore più alto è in L. volemus; il consumo di funghi raccolti vicino a una fonderia potrebbe superare i limiti. Il valore per L. deliciosus non è nel riassunto letto.",
+        "fonti": [
+          "falandysz2017"
+        ]
+      },
+      {
+        "testo": "Specie affini del gruppo (non L. deliciosus) sono coinvolte in intossicazioni descritte da una serie svizzera e da un caso di pancreatite: vedi note.",
+        "fonti": [
+          "keller2018",
+          "karahan2016"
+        ]
+      }
+    ],
+    "note": "Specie affini, non attribuite a L. deliciosus: in una serie svizzera di 17 anni e 51 casi di intossicazione, L. semisanguifluus compare in 5 casi (4 in un cluster) e i disturbi gastrointestinali riguardano l'86% dei casi complessivi; due persone hanno avuto pancreatite acuta dopo L. volemus (guarigione senza esiti). Il riconoscimento da parte di un esperto è necessario. Fonti: Keller 2018, Karahan 2016."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "lectine",
+    "fenoli"
+  ],
+  "slug": "lactarius-deliciosus"
+}
