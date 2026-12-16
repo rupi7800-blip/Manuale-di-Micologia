@@ -1,0 +1,231 @@
+{
+  "nomeScientifico": "Amanita phalloides",
+  "autoreTassonomico": "Da verificare (non riportato nei riassunti letti)",
+  "famiglia": "Da verificare (Amanitaceae non riportata nei riassunti letti)",
+  "sinonimi": [
+    {
+      "nome": "Amanita porrinensis",
+      "nota": "Indicato come sinonimo eterotipico posteriore in uno studio tassonomico del 2022 sulla sezione Phalloideae."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Death cap"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "«Death cap» è confermato dai riassunti; nomi italiano, cinese e giapponese non sono stati trovati. Amanita decipiens è indicata nello stesso studio come sinonimo di A. verna, non di A. phalloides; A. vidua è proposta come nuova specie mediterranea: i dati su A. virosa, A. verna e sulla sezione non sono attribuiti a questa scheda, salvo dove indicato.",
+  "fontiNota": [
+    "wennig2020",
+    "care2024",
+    "smith2016",
+    "kayes2024",
+    "karlson2003",
+    "mcpartland1997",
+    "abenavoli2010",
+    "rudbaek2014",
+    "vanasten2020",
+    "golan2024",
+    "alvarado2022",
+    "abbott2018",
+    "elmoghazy2023",
+    "erden2013",
+    "pertile1990",
+    "french2011",
+    "iskander2023",
+    "ponnam2026",
+    "erguven2007",
+    "jander2000",
+    "dluholucky2022",
+    "enjalbert2002"
+  ],
+  "sintesi": "SCHEDA DI SICUREZZA: nessuna indicazione d'uso. Fungo mortale, responsabile della maggior parte dei decessi da funghi nel mondo. Contiene amatossine, che danneggiano fegato e rene dopo una latenza di diverse ore: i primi sintomi gastrointestinali compaiono dopo 6-24 ore e possono sembrare una gastroenterite. Non esiste un antidoto convalidato da studi randomizzati: il trattamento è di supporto, con terapie che nelle serie osservazionali sono associate a minore mortalità e, nei casi più gravi, il trapianto di fegato. Ogni sospetta ingestione è un'emergenza: recarsi subito al pronto soccorso o contattare un centro antiveleni.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico, simbionte di alberi nelle foreste.",
+    "substrato": "Suolo sotto gli alberi ospiti.",
+    "distribuzione": "Originario dell'Europa e invasivo in Nord America (foreste invase in California); diffuso nel bacino del Mediterraneo; intossicazioni segnalate anche in Australia e Nord America.",
+    "coltivazione": "Nessuna coltivazione documentata nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Contiene amatossine e fallotossine. Nessuna parte è descritta come usata a scopo alimentare o medico."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; specie velenosa non usata come alimento o medicinale in nessuna delle tradizioni cercate (cinese, giapponese, coreana, ayurvedica, tibetana, europea antica, russa, sciamanica, locale). La menzione di un avvelenamento antico in una revisione non è stata verificata nei testi classici originali.",
+    "Autore, famiglia, nomi italiano, cinese e giapponese: da confermare con fonte tassonomica.",
+    "Studi sull'uomo: nessuno studio randomizzato sul trattamento; solo serie retrospettive, casi clinici e revisioni, con possibile distorsione di selezione e forti differenze di mortalità tra le serie.",
+    "Oncologia: nessun uso oncologico del fungo; gli studi sui coniugati anticorpo-amanitina riguardano derivati di laboratorio, non il fungo, e sono preclinici.",
+    "Dati su fallotossine e viratossine: solo citati, non letti nel dettaglio.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "amatossine",
+        "nome": "α-amanitina",
+        "classe": "Amatossine (ottapeptidi biciclici)",
+        "note": "Inibisce la RNA polimerasi II causando deficit proteico e morte cellulare; principale responsabile degli effetti tossici nell'uomo; il fegato è l'organo bersaglio principale, poi il rene. In uno studio sono state rilevate nelle urine anche β- e γ-amanitina.",
+        "fonti": [
+          "garcia2015",
+          "abbott2018"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Fallotossine e viratossine",
+        "classe": "Peptidi",
+        "note": "Citate come altre due famiglie di tossine accanto alle amatossine; struttura e dati clinici non letti nel dettaglio.",
+        "fonti": [
+          "garcia2015"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'α-amanitina inibisce la RNA polimerasi II con deficit di proteine e morte cellulare; sono ipotizzati altri meccanismi. La silibinina interagirebbe con trasportatori epatici bloccando la riassunzione cellulare della tossina (ipotesi riportata dagli autori di una revisione di parte).",
+        "fonti": [
+          "garcia2015",
+          "mengs2012"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Serie di 111 pazienti a Firenze (1988-2002) trattati con un protocollo che comprendeva penicillina G: 2 decessi, entrambi ricoverati dopo oltre 60 ore; tutti i pazienti trattati entro 36 ore guarirono senza esiti (l'efficacia della sola penicillina non è separabile).",
+        "fonti": [
+          "giannini2007"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie australiana (1999-2012): 12 pazienti con sospetto avvelenamento, 10 probabili, di cui 8 con epatotossicità significativa e 4 decessi; silibinina a 9 pazienti; mortalità alta nonostante le cure correnti.",
+        "fonti": [
+          "roberts2013"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie svizzera (1995-2009, 5638 esposizioni a funghi): mortalità alta per le intossicazioni confermate da amatossine, 5 su 32.",
+        "fonti": [
+          "schenk2012"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Revisione retrospettiva di 2108 ricoveri da amatossine in Nord America ed Europa in 20 anni: la penicillina G da sola o associata ha avuto poca efficacia; silibina e N-acetilcisteina sono risultate le modalità associate a maggior sopravvivenza in confronti statistici non randomizzati. Un'altra revisione, scritta da autori legati al produttore di silibinina, riporta mortalità inferiore al 10% con silibinina contro oltre il 20% con penicillina (casi non controllati).",
+        "fonti": [
+          "enjalbert2002",
+          "mengs2012"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Casi clinici e serie minori: uomo di 71 anni con epatite e megacolon tossico, guarito; donna di 34 anni con insufficienza epatica acuta nei Paesi Bassi; bambina di 2 anni guarita; famiglia con un decesso; uomo di 63 anni morto dopo aver mangiato funghi conservati; serie pediatrica turca con 7 decessi in 39 pazienti (casi con amatossina sospetta o confermata).",
+        "fonti": [
+          "eyer2004",
+          "vanasten2020",
+          "pertile1990",
+          "french2011",
+          "erden2013",
+          "erguven2007"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni cliniche: con l'eccezione del trapianto di fegato le strategie sono di supporto e non sono state valutate in studi randomizzati; nessun antidoto efficace è stato scoperto; da una revisione del 2018, circa metà dei pazienti con insufficienza epatica acuta da amatossine richiede il trapianto.",
+        "fonti": [
+          "garcia2015",
+          "diaz2018",
+          "rudbaek2014",
+          "wennig2020",
+          "care2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con xenotrapianti di tumore del colon con delezione di TP53: un anticorpo anti-EpCAM coniugato ad α-amanitina a basse dosi ha prodotto regressione completa del tumore (derivato di laboratorio, non il fungo). Altri coniugati anticorpo-amanitina (HDP-101 contro BCMA) sono studiati in cellule e in modelli animali.",
+        "fonti": [
+          "liu2015-25901683",
+          "figueroa2021"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio randomizzato sul trattamento: serie retrospettive e casi clinici, con distorsioni di selezione.",
+      "Mortalità molto diversa tra le serie, per età, tempi di ricovero e criteri diagnostici.",
+      "Dati oncologici solo su derivati di amanitina coniugati ad anticorpi, non sul fungo.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo mortale. Nessun uso alimentare o terapeutico sicuro. L'ingestione è un'emergenza clinica anche senza sintomi: la latenza di 6-24 ore e una possibile fase di falsa guarigione non escludono il danno al fegato.",
+    "controindicazioni": [
+      {
+        "testo": "Non va consumato in nessuna forma. Dopo una sospetta ingestione rivolgersi subito a un pronto soccorso o a un centro antiveleni, portando un campione del fungo se possibile; non attendere la comparsa dei sintomi.",
+        "fonti": [
+          "garcia2015",
+          "wennig2020"
+        ]
+      },
+      {
+        "testo": "Rischio di scambio con funghi commestibili e con altre specie dello stesso gruppo (A. virosa, A. verna); in Argentina e in Australia è stato scambiato con Agaricus campestris e con altri funghi commestibili. Il controllo di un esperto micologo riduce il rischio.",
+        "fonti": [
+          "diaz2018",
+          "alvarado2022",
+          "schenk2012"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette. Le amatossine sono tossine e non vanno mai associate a terapie.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Latenza di 6-24 ore con sintomi gastrointestinali (spesso scambiati per gastroenterite), poi epatotossicità, ittero, insufficienza renale, convulsioni e coma, fino alla morte; rene colpito oltre al fegato.",
+        "fonti": [
+          "garcia2015",
+          "wennig2020"
+        ]
+      },
+      {
+        "testo": "Decessi: in Germania, 2000-2018, 4412 ricoveri per intossicazione da funghi e 22 decessi, il 90% dovuto a amatossine; Svizzera 5 su 32 intossicazioni confermate; Australia 4 su 12; Firenze 2 su 111 (ricoverati oltre 60 ore dopo l'ingestione).",
+        "fonti": [
+          "wennig2020",
+          "schenk2012",
+          "roberts2013",
+          "giannini2007"
+        ]
+      },
+      {
+        "testo": "Complicazioni rare: megacolon tossico con danno epatico grave in un uomo di 71 anni, guarito dopo 30 giorni.",
+        "fonti": [
+          "eyer2004"
+        ]
+      }
+    ],
+    "note": "Scheda di sicurezza clinica, non di consulenza medica: sulle terapie gli articoli concordano che il trattamento è di supporto (liquidi ed elettroliti, decontaminazione, farmaci come silibinina e N-acetilcisteina in serie osservazionali, trapianto di fegato nei casi gravi) senza antidoto convalidato. Il dosaggio urinario delle amatossine è un test diagnostico. Gli anticorpi coniugati ad amanitina sono derivati di laboratorio in studio e non hanno relazione con il consumo del fungo."
+  },
+  "termini": [
+    "amatossine",
+    "metaboliti-fungini"
+  ],
+  "slug": "amanita-phalloides"
+}

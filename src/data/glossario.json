@@ -303,5 +303,11 @@
     "termine": "Hispidina e hispolon",
     "categoria": "composto",
     "definizione": "Polifenoli fungini: l'hispidina è uno stirilpirone, l'hispolon un composto fenolico affine; prodotti da funghi del gruppo Phellinus/Inonotus e affini. In laboratorio mostrano effetti antiossidanti, antinfiammatori e antitumorali; mancano dati sull'uomo."
+  },
+  {
+    "slug": "amatossine",
+    "termine": "Amatossine (α-, β-, γ-amanitina)",
+    "categoria": "composto",
+    "definizione": "Ottapeptidi biciclici prodotti da alcuni funghi (generi Amanita, Galerina, Lepiota). L'α-amanitina inibisce la RNA polimerasi II e danneggia soprattutto fegato e rene; i sintomi compaiono dopo ore di latenza. È una tossina, non un principio d'uso."
   }
 ]

@@ -1,0 +1,259 @@
+{
+  "nomeScientifico": "Agaricus campestris",
+  "autoreTassonomico": "L. ex Fr. (dal titolo di uno studio del 1959 senza riassunto: da confermare)",
+  "famiglia": "Da verificare (non confermata dai riassunti letti)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Meadow mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "«Meadow mushroom» compare nei riassunti. Il nome italiano «prataiolo» non è stato trovato nelle fonti lette: non confermato. Nel titolo di uno studio del 1961 il fungo coltivato (A. bisporus) è chiamato «A. campestris var. bisporus»: forma storica che non si adotta senza fonte tassonomica; i riassunti recenti trattano A. bisporus come specie distinta. Nomi cinesi e giapponesi non trovati. Alcuni studi su metalli e antiossidanti riportano valori di più funghi insieme: non attribuiti a questa scheda.",
+  "fontiNota": [
+    "hender2000",
+    "eyer2004",
+    "cole1993",
+    "larosa2024",
+    "boxshall2021",
+    "gill1984",
+    "siric2017",
+    "siric2016",
+    "bucurica2024",
+    "garcia2009",
+    "falandysz1994",
+    "barnett1999",
+    "campos2011",
+    "sarikurkcu2012",
+    "dogan2006",
+    "nearing2016",
+    "jennemann1999",
+    "novaes1981",
+    "may1982",
+    "wu2026a",
+    "wu2026b",
+    "soylemez2024",
+    "ndifon2023",
+    "quinonez2014",
+    "alonso2014",
+    "haro2022",
+    "krstin2024",
+    "khan2023-37004043",
+    "ullah2017",
+    "schaffer2004"
+  ],
+  "sintesi": "Fungo di prato, commestibile e molto raccolto nelle indagini etnomicologiche di Messico, Croazia e Pakistan. Non risultano testi classici. Un abstract del 1998 lo cita come «trattamento tradizionale del diabete» senza indicare tradizione o preparazione, e in Nigeria compare tra i funghi usati come medicina. La ricerca è preclinica: effetti sulla glicemia nel topo diabetico e secrezione di insulina in vitro, estratti citotossici su linee tumorali in vitro. Nessuno studio clinico. I rischi documentati sono lo scambio con Amanita phalloides (mortale) e con Agaricus xanthodermus (irritante) e l'accumulo di metalli, in particolare il cadmio.",
+  "ecologia": {
+    "habitat": "Prati e ambienti aperti; in Messico raccolto soprattutto in pascoli e arbusteti subtropicali; nei prati alpini del Tibet è il fungo che forma gli anelli di fata di tipo II, che favoriscono la vegetazione; esemplari maturi trovati anche su terreni minerari contaminati da arsenico.",
+    "substrato": "Suolo.",
+    "distribuzione": "Segnalato in Turchia, Croazia, Polonia, Spagna nord-occidentale, Gran Bretagna, Messico, Nigeria, Pakistan e Tibet.",
+    "coltivazione": "Non descritta per il corpo fruttifero nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (cappello e gambo)",
+      "nota": "Consumato come alimento; il cappello accumula più metalli del gambo."
+    },
+    {
+      "parte": "Estratti non specificati quanto alla parte del fungo",
+      "nota": "Usati negli studi su glicemia e antiossidanti."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Indagini etnomicologiche moderne riferiscono un uso alimentare: tra i funghi più apprezzati e di maggior valore culturale in comunità di Tlaxcala, della Sierra Tarahumara e di Zacatecas (Messico), unico fungo commercializzato a Zacatecas, tra i più usati in Croazia nord-occidentale, raccolto nell'Hindukush pakistano. Un'indagine in Nigeria cita A. campestris tra i funghi medicinali principali, in un elenco riferito ai funghi in genere (per pelle, pressione alta, febbre e morbillo, diabete), senza dettagli per la specie. Certezza media per l'uso alimentare, bassa per quello medicinale.",
+      "usi": [
+        {
+          "uso": "Funghi medicinali per disturbi della pelle, pressione alta, febbre e morbillo, diabete (elenco riferito ai funghi in genere; A. campestris tra i principali citati, senza preparazione né dose).",
+          "aree": [
+            "cutaneo",
+            "cardiovascolare",
+            "metabolico"
+          ],
+          "fonti": [
+            "ndifon2023"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi, giapponesi, coreani, ayurvedici, europei antichi (Dioscoride, Plinio, erbari), russi o sciamanici; questi testi non sono stati cercati in modo specifico e nessun testo originale è stato letto.",
+    "Un abstract del 1998 definisce il fungo «trattamento tradizionale del diabete» senza tradizione, preparazione né dose; uno studio sul Kashmir pakistano attribuisce valore medicinale ai funghi raccolti senza dettagli per la specie: usi non inseriti tra le tradizioni.",
+    "Nomi comuni italiano, cinese e giapponese, famiglia, autore completo e sinonimia: da confermare con fonte tassonomica.",
+    "Studi sull'uomo: nessuno studio clinico; i dati umani sono di consumo, etnomicologia, esposizione ai metalli e casi di scambio con altri funghi.",
+    "Oncologia: solo studi in vitro su estratti non standardizzati di funghi diversi; nessun dato su animali con tumore né su pazienti.",
+    "Interazioni con antidiabetici e chemioterapici: nessuna fonte umana trovata.",
+    "Riassunti assenti per diversi studi del 1816-1968 (titolo soltanto): non inclusi. Alcuni dati su metalli e antiossidanti riguardano più funghi insieme.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "lectine",
+        "nome": "Lectine",
+        "classe": "Proteine",
+        "note": "Stimolano il rilascio di insulina e glucagone da isole pancreatiche di ratto isolate in vitro; il riassunto attribuisce l'effetto alle lectine di A. bisporus e A. campestris, con i dettagli riferiti alla lectina di A. bisporus. Uno studio sul topo non ha trovato attività emoagglutinante nell'estratto attivo, per cui l'effetto non sarebbe dovuto a una lectina.",
+        "fonti": [
+          "ewart1975",
+          "gray1998"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Chitina, glucani e componenti delle pareti cellulari",
+        "classe": "Polisaccaridi strutturali",
+        "note": "Nelle ife i carboidrati sono il 78-79% della parete, con glucani α-1,3 e β-1,3/1,6.",
+        "fonti": [
+          "novaes1981"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Basidiolipidi (glicoinositolfosfosfingolipidi)",
+        "classe": "Sfingolipidi",
+        "note": "Quattro glicolipidi isolati da A. bisporus e A. campestris, con ceramide di fitosfingosina.",
+        "fonti": [
+          "jennemann1999"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Arsenobetaina",
+        "classe": "Composto organoarsenico",
+        "note": "Forma principale dell'arsenico nei corpi fruttiferi di esemplari cresciuti su terreni minerari; descritta come non tossica.",
+        "fonti": [
+          "nearing2016"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo diabetico (streptozotocina) il fungo nella dieta (62,5 g/kg) e in acqua (2,5 g/L) contrasta l'iperglicemia; l'estratto acquoso (1 mg/mL) aumenta il trasporto del glucosio nel muscolo e in vitro stimola la secrezione di insulina da cellule BRIN-BD11, con attività termostabile e non attribuibile a una lectina. Dati preclinici.",
+        "fonti": [
+          "gray1998"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi diabetici da streptozotocina: fungo nella dieta (62,5 g/kg) e nell'acqua (2,5 g/L) contrastano l'iperglicemia; estratto acquoso 1 mg/mL stimola trasporto e ossidazione del glucosio e sintesi di glicogeno nel muscolo isolato; 0,25-1 mg/mL stimolano di 3,5-4,6 volte la secrezione di insulina da cellule BRIN-BD11. Numero di animali non riportato nel riassunto.",
+        "fonti": [
+          "gray1998"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Isole pancreatiche di ratto: le lectine di A. campestris e A. bisporus stimolano insulina e glucagone. Cellule tumorali: tra i funghi medicinali testati, un estratto in esano ha IC50 di 2,2 ± 1,34 µg/mL su cellule HEp-2 (riassunto con più linee e solventi); estratti ottimizzati con metodi di intelligenza artificiale riducono la proliferazione delle cellule A549 (studio su più specie di Agaricus). Eliminazione dell'acido ipocloroso e protezione delle LDL con estratti etanolici. Il surnatante di coltura degrada l'ocratossina A del 46,67% in 1 ora (dato di biodegradazione, non di sicurezza alimentare).",
+        "fonti": [
+          "ewart1975",
+          "elbatrawy2015",
+          "gurgen2025",
+          "schaffer2004",
+          "soylemez2024"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Minore iperglicemia nel topo diabetico e stimolo della secrezione di insulina in vitro; nessun dato sull'uomo.",
+        "fonti": [
+          "gray1998",
+          "ewart1975"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della vitalità di cellule tumorali in vitro con estratti non standardizzati; nessun dato sull'animale né sull'uomo.",
+        "fonti": [
+          "elbatrawy2015",
+          "gurgen2025"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico: prove solo sul topo, su cellule e di composizione.",
+      "Estratti non standardizzati, parti del fungo non specificate, dosi umane non stimabili.",
+      "Parte dei dati riguarda più specie di Agaricus.",
+      "Nessun testo classico letto.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato non è una tossicità del fungo, ma lo scambio con specie tossiche (Amanita phalloides, mortale; Agaricus xanthodermus, irritante per l'intestino) e l'accumulo di metalli, soprattutto cadmio nel cappello. Non esistono dati su gravidanza, bambini o interazioni con farmaci.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con Amanita phalloides: nel 2004 un uomo di 71 anni mangiò A. phalloides credendola A. campestris; ebbe epatite grave (transaminasi aumentate di 100 volte) e megacolon tossico e guarì dopo 30 giorni senza esiti. Un riassunto australiano afferma che A. phalloides può essere scambiata con Agaricus commestibili.",
+        "fonti": [
+          "eyer2004",
+          "cole1993"
+        ]
+      },
+      {
+        "testo": "Rischio di scambio con Agaricus xanthodermus: in uno studio nello stato di Victoria (Australia) 41 delle 47 ingestioni volontarie come cibo erano di A. xanthodermus o di altri Agaricus, con malattia probabile o possibile in 40 su 47; irritazione gastrointestinale lieve e di breve durata. Dato non attribuibile ad A. campestris. In Sardegna A. xanthodermus è il secondo fungo tossico più frequente.",
+        "fonti": [
+          "hender2000",
+          "larosa2024"
+        ]
+      },
+      {
+        "testo": "Metalli: in Croazia, tra dieci specie, A. campestris aveva le concentrazioni più alte di cadmio (3,23 mg/kg nei cappelli e 2,24 nei gambi) ed è un bioaccumulatore di cadmio e mercurio; in uno studio turco il consumo di 30 g di peso secco al giorno non poneva rischio per il consumatore tranne che per due altre specie. Evitare luoghi inquinati.",
+        "fonti": [
+          "siric2017",
+          "sarikurkcu2012"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato specifico nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata. L'effetto ipoglicemizzante nel topo diabetico e lo stimolo dell'insulina in vitro rendono ipotizzabile, ma non studiata nell'uomo, un'interazione con antidiabetici. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "gray1998",
+          "ewart1975"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nei riassunti letti non sono riportati effetti avversi del consumo di A. campestris; dosi umane e sicurezza a lungo termine non sono state valutate.",
+        "fonti": []
+      },
+      {
+        "testo": "Nel Regno Unito 425 campioni di 37 specie: il 60% dei rispondenti consumava soprattutto A. campestris, con una dose efficace annua da radiocesio inferiore a 1 µSv per il 95% di loro (dato di esposizione, non di efficacia).",
+        "fonti": [
+          "barnett1999"
+        ]
+      }
+    ],
+    "note": "Il rischio principale è l'identificazione errata. Non raccogliere né mangiare funghi senza il controllo di un esperto. I dati sul prataiolo coltivato (A. bisporus) non sono inclusi in questa scheda."
+  },
+  "termini": [
+    "lectine",
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "agaricus-campestris"
+}

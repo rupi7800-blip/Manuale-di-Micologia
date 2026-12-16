@@ -14176,5 +14176,590 @@
     "doi": "10.3389/fmicb.2021.682679",
     "pmid": "34163456",
     "verifica": "pubmed"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Hender E, May T, Beulke S. Poisoning due to eating fungi in Victoria. Aust Fam Physician. 2000;29(10):1000-4.",
+    "anno": "2000",
+    "pmid": "11059094",
+    "verifica": "pubmed",
+    "id": "hender2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Eyer F, Felgenhauer N, Zilker T. [The development of a toxic megacolon due to Amanita phalloides poisoning. A rare complication] (articolo in tedesco). Dtsch Med Wochenschr. 2004;129(4):137-40.",
+    "anno": "2004",
+    "doi": "10.1055/s-2004-817606",
+    "pmid": "14724774",
+    "verifica": "pubmed",
+    "id": "eyer2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cole FM. Amanita phalloides in Victoria. Med J Aust. 1993;158(12):849-50.",
+    "anno": "1993",
+    "doi": "10.5694/j.1326-5377.1993.tb137675.x",
+    "pmid": "8326898",
+    "verifica": "pubmed",
+    "id": "cole1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gill M, Strauch RJ. Constituents of Agaricus xanthodermus Genevier: the first naturally endogenous azo compound and toxic phenolic metabolites. Z Naturforsch C Biosci. 1984;39(11-12):1027-9.",
+    "anno": "1984",
+    "doi": "10.1515/znc-1984-11-1203",
+    "pmid": "6543409",
+    "verifica": "pubmed",
+    "id": "gill1984"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Širić I, Kasap A, Bedeković D, Falandysz J. Lead, cadmium and mercury contents and bioaccumulation potential of wild edible saprophytic and ectomycorrhizal mushrooms, Croatia. J Environ Sci Health B. 2017;52(3):156-65.",
+    "anno": "2017",
+    "doi": "10.1080/03601234.2017.1261538",
+    "pmid": "28121267",
+    "verifica": "pubmed",
+    "id": "siric2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Širić I, Humar M, Kasap A, Kos I, Mioč B, Pohleven F. Heavy metal bioaccumulation by wild edible saprophytic and ectomycorrhizal mushrooms. Environ Sci Pollut Res Int. 2016;23(18):18239-52.",
+    "anno": "2016",
+    "doi": "10.1007/s11356-016-7027-0",
+    "pmid": "27272918",
+    "verifica": "pubmed",
+    "id": "siric2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "García MA, Alonso J, Melgar MJ. Lead in edible mushrooms: levels and bioaccumulation factors. J Hazard Mater. 2009;167(1-3):777-83.",
+    "anno": "2009",
+    "doi": "10.1016/j.jhazmat.2009.01.058",
+    "pmid": "19217716",
+    "verifica": "pubmed",
+    "id": "garcia2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Bona H, Danisiewicz D. Silver content of wild-grown mushrooms from northern Poland. Z Lebensm Unters Forsch. 1994;199(3):222-4.",
+    "anno": "1994",
+    "doi": "10.1007/BF01193449",
+    "pmid": "7975911",
+    "verifica": "pubmed",
+    "id": "falandysz1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Barnett CL, Beresford NA, Self PL, Howard BJ, Frankland JC, Fulker MJ, et al. Radiocaesium activity concentrations in the fruit-bodies of macrofungi in Great Britain and an assessment of dietary intake habits. Sci Total Environ. 1999;231(1):67-83.",
+    "anno": "1999",
+    "doi": "10.1016/s0048-9697(99)00085-6",
+    "pmid": "10466232",
+    "verifica": "pubmed",
+    "id": "barnett1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Campos JA, Tejera NA. Bioconcentration factors and trace elements bioaccumulation in sporocarps of fungi collected from quartzite acidic soils. Biol Trace Elem Res. 2011;143(1):540-54.",
+    "anno": "2011",
+    "doi": "10.1007/s12011-010-8853-4",
+    "pmid": "20859702",
+    "verifica": "pubmed",
+    "id": "campos2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sarikurkcu C, Tepe B, Solak MH, Cetinkaya S. Metal concentrations of wild edible mushrooms from Turkey. Ecol Food Nutr. 2012;51(4):346-63.",
+    "anno": "2012",
+    "doi": "10.1080/03670244.2012.674448",
+    "pmid": "22794131",
+    "verifica": "pubmed",
+    "id": "sarikurkcu2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Doğan HH, Sanda MA, Uyanöz R, Oztürk C, Cetin U. Contents of metals in some wild mushrooms: its impact in human health. Biol Trace Elem Res. 2006;110(1):79-94.",
+    "anno": "2006",
+    "doi": "10.1385/BTER:110:1:79",
+    "pmid": "16679550",
+    "verifica": "pubmed",
+    "id": "dogan2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Nearing MM, Koch I, Reimer KJ. Uptake and transformation of arsenic during the reproductive life stage of Agaricus bisporus and Agaricus campestris. J Environ Sci (China). 2016;49:140-149.",
+    "anno": "2016",
+    "doi": "10.1016/j.jes.2016.06.021",
+    "pmid": "28007169",
+    "verifica": "pubmed",
+    "id": "nearing2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jennemann R, Bauer BL, Bertalanffy H, Geyer R, Gschwind RM, Selmer T, et al. Novel glycoinositolphosphosphingolipids, basidiolipids, from Agaricus. Eur J Biochem. 1999;259(1-2):331-8.",
+    "anno": "1999",
+    "doi": "10.1046/j.1432-1327.1999.00040.x",
+    "pmid": "9914511",
+    "verifica": "pubmed",
+    "id": "jennemann1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Novaes-Ledieu M, Garcia Mendoza C. The cell walls of Agaricus bisporus and Agaricus campestris fruiting body hyphae. Can J Microbiol. 1981;27(8):779-87.",
+    "anno": "1981",
+    "doi": "10.1139/m81-121",
+    "pmid": "7197579",
+    "verifica": "pubmed",
+    "id": "novaes1981"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "May B, Royse DJ. Genetic variation and joint segregation of biochemical loci in the common meadow mushroom, Agaricus campestris. Biochem Genet. 1982;20(11-12):1165-73.",
+    "anno": "1982",
+    "doi": "10.1007/BF00498940",
+    "pmid": "6962735",
+    "verifica": "pubmed",
+    "id": "may1982"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wu Z, Cao S, Tu S, Zhang Y, Wang M, Ren H, et al. Microbial interactions mediate the fairy ring type effects on alpine meadow plant communities on the Tibetan plateau. Environ Microbiome. 2026;21(1).",
+    "anno": "2026",
+    "doi": "10.1186/s40793-026-00873-z",
+    "pmid": "41807986",
+    "verifica": "pubmed",
+    "id": "wu2026a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wu C, Wu Z, Cao S, Tu S, Zhang Y, Li N, et al. Structural and Functional Responses of Root Endophytic Fungi to Fairy Ring Expansion in Alpine Meadows on the Tibetan Plateau. Ecol Evol. 2026;16(9):e74301.",
+    "anno": "2026",
+    "doi": "10.1002/ece3.74301",
+    "pmid": "42751434",
+    "verifica": "pubmed",
+    "id": "wu2026b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Söylemez T, Yamaç M, Eninanç AB, Yıldız Z. Ochratoxin A biodegradation by Agaricus campestris and statistical optimization of cultural variables. Food Sci Biotechnol. 2024;33(5):1221-31.",
+    "anno": "2024",
+    "doi": "10.1007/s10068-023-01417-8",
+    "pmid": "38440684",
+    "verifica": "pubmed",
+    "id": "soylemez2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Ndifon EM, Emeka CPO, Inyang P. Mushroom-Related Ethnomycological, Ethnomedical, and Socio-Economic Practices in Nigeria. Int J Med Mushrooms. 2023;25(8):33-42.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023049043",
+    "pmid": "37560888",
+    "verifica": "pubmed",
+    "id": "ndifon2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Quiñónez-Martínez M, Ruan-Soto F, Aguilar-Moreno IE, Garza-Ocañas F, Lebgue-Keleng T, Lavín-Murcio PA, et al. Knowledge and use of edible mushrooms in two municipalities of the Sierra Tarahumara, Chihuahua, Mexico. J Ethnobiol Ethnomed. 2014;10:67.",
+    "anno": "2014",
+    "doi": "10.1186/1746-4269-10-67",
+    "pmid": "25230891",
+    "verifica": "pubmed",
+    "id": "quinonez2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Alonso-Aguilar LE, Montoya A, Kong A, Estrada-Torres A, Garibay-Orijel R. The cultural significance of wild mushrooms in San Mateo Huexoyucan, Tlaxcala, Mexico. J Ethnobiol Ethnomed. 2014;10:27.",
+    "anno": "2014",
+    "doi": "10.1186/1746-4269-10-27",
+    "pmid": "24597704",
+    "verifica": "pubmed",
+    "id": "alonso2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Haro-Luna MX, Ruan-Soto F, Blancas J, Guzmán-Dávalos L. The cultural role played by the ethnomycological knowledge of wild mushrooms for the peoples of highlands and lowlands in Tlaltenango, Zacatecas, Mexico. Mycologia. 2022;114(4):645-660.",
+    "anno": "2022",
+    "doi": "10.1080/00275514.2022.2068114",
+    "pmid": "35679162",
+    "verifica": "pubmed",
+    "id": "haro2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Khan AH, Adil M, Aziz MA, Sõukand R, Pieroni A. Traditional foraging for ecological transition? Wild food ethnobotany among three ethnic groups in the highlands of the eastern Hindukush, North Pakistan. J Ethnobiol Ethnomed. 2023;19:9.",
+    "anno": "2023",
+    "doi": "10.1186/s13002-023-00581-9",
+    "pmid": "37004043",
+    "verifica": "pubmed",
+    "id": "khan2023-37004043"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Ullah TS, Firdous SS, Mehmood A, Shaheen H, Dar MEUI. Ethnomycological and Nutritional Analyses of Some Wild Edible Mushrooms from Western Himalayas, Azad Jammu and Kashmir (Pakistan). Int J Med Mushrooms. 2017;19(10):949-55.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.2017024383",
+    "pmid": "29256848",
+    "verifica": "pubmed",
+    "id": "ullah2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Schaffer S, Eckert GP, Müller WE, Llorach R, Rivera D, Grande S, et al. Hypochlorous acid scavenging properties of local Mediterranean plant foods. Lipids. 2004;39(12):1239-47.",
+    "anno": "2004",
+    "doi": "10.1007/s11745-004-1353-9",
+    "pmid": "15736921",
+    "verifica": "pubmed",
+    "id": "schaffer2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ewart RB, Kornfeld S, Kipnis DM. Effect of lectins on hormone release from isolated rat islets of langerhans. Diabetes. 1975;24(8):705-14.",
+    "anno": "1975",
+    "doi": "10.2337/diab.24.8.705",
+    "pmid": "1098948",
+    "verifica": "pubmed",
+    "id": "ewart1975"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gray AM, Flatt PR. Insulin-releasing and insulin-like activity of Agaricus campestris (mushroom). J Endocrinol. 1998;157(2):259-66.",
+    "anno": "1998",
+    "doi": "10.1677/joe.0.1570259",
+    "pmid": "9659289",
+    "verifica": "pubmed",
+    "id": "gray1998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Elbatrawy EN, Ghonimy EA, Alassar MM, Wu FS. Medicinal Mushroom Extracts Possess Differential Antioxidant Activity and Cytotoxicity to Cancer Cells. Int J Med Mushrooms. 2015;17(5):471-9.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i5.70",
+    "pmid": "26082986",
+    "verifica": "pubmed",
+    "id": "elbatrawy2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gürgen A, Sevindik M. Optimization of biological activities of Agaricus species: an artificial intelligence-assisted approach. Sci Rep. 2025;15(1):23147.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-08118-8",
+    "pmid": "40603525",
+    "verifica": "pubmed",
+    "id": "gurgen2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wennig R, Eyer F, Schaper A, Zilker T, Andresen-Streichert H. Mushroom Poisoning. Dtsch Arztebl Int. 2020;117(42):701-708.",
+    "anno": "2020",
+    "doi": "10.3238/arztebl.2020.0701",
+    "pmid": "33559585",
+    "verifica": "pubmed",
+    "id": "wennig2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Caré W, Bruneau C, Rapior S, Langrand J, Le Roux G, Vodovar D. [Amatoxin-containing mushroom poisoning: An update] (titolo in francese). Rev Med Interne. 2024;45(7):423-430.",
+    "anno": "2024",
+    "doi": "10.1016/j.revmed.2023.10.459",
+    "pmid": "37949692",
+    "verifica": "pubmed",
+    "id": "care2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Smith MR, Davis RL. Mycetismus: a review. Gastroenterol Rep (Oxf). 2016;4(2):107-112.",
+    "anno": "2016",
+    "doi": "10.1093/gastro/gov062",
+    "pmid": "26637206",
+    "verifica": "pubmed",
+    "id": "smith2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kayes T, Ho V. Amanita phalloides-Associated Liver Failure: Molecular Mechanisms and Management. Int J Mol Sci. 2024;25(23):da-verificare.",
+    "anno": "2024",
+    "doi": "10.3390/ijms252313028",
+    "pmid": "39684738",
+    "verifica": "pubmed",
+    "id": "kayes2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "McPartland JM, Vilgalys RJ, Cubeta MA. Mushroom poisoning. Am Fam Physician. 1997;55(5):1797-1800, 1805-1809, 1811-1812.",
+    "anno": "1997",
+    "pmid": "9105206",
+    "verifica": "pubmed",
+    "id": "mcpartland1997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Abenavoli L, Capasso R, Milic N, Capasso F. Milk thistle in liver diseases: past, present, future. Phytother Res. 2010;24(10):1423-1432.",
+    "anno": "2010",
+    "doi": "10.1002/ptr.3207",
+    "pmid": "20564545",
+    "verifica": "pubmed",
+    "id": "abenavoli2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Rudbæk TR, Kofoed P, Bove J, Haastrup P, Ebbehøj N. [Management of poisoning with Amanita phalloides] (titolo in danese). Ugeskr Laeger. 2014;176(7):da-verificare.",
+    "anno": "2014",
+    "pmid": "25096353",
+    "verifica": "pubmed",
+    "id": "rudbaek2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "van Asten SAV, van Hemel-Rintjap TD, de Lange DW, Mulder-Spijkerboer HN, Kuijper EJ. [Emergence of amatoxin poisoning in the Netherlands] (titolo in olandese). Ned Tijdschr Geneeskd. 2020;164.",
+    "anno": "2020",
+    "pmid": "33201635",
+    "verifica": "pubmed",
+    "id": "vanasten2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Golan J, Wang YW, Adams CA, Cross H, Elmore H, Gardes M, Gonçalves SC, Hess J, Richard F, Wolfe B, Pringle A. Death caps (Amanita phalloides) frequently establish from sexual spores, but individuals can grow large and live for more than a decade in invaded forests. New Phytol. 2024;242(4):1753-1770.",
+    "anno": "2024",
+    "doi": "10.1111/nph.19483",
+    "pmid": "38146206",
+    "verifica": "pubmed",
+    "id": "golan2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Alvarado P, Gasch-Illescas A, Morel S, Dagher-Kharrat MB, Moreno G, Manjón JL, Carteret X, Bellanger JM, Rapior S, Gelardi M, Moreau PA. Amanita Section Phalloideae Species in the Mediterranean Basin: Destroying Angels Reviewed. Biology (Basel). 2022;11(5):770.",
+    "anno": "2022",
+    "doi": "10.3390/biology11050770",
+    "pmid": "35625498",
+    "verifica": "pubmed",
+    "id": "alvarado2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Abbott NL, Hill KL, Garrett A, Carter MD, Hamelin EI, Johnson RC. Detection of α-, β-, and γ-amanitin in urine by LC-MS/MS using 15N10-α-amanitin as the internal standard. Toxicon. 2018;152:71-77.",
+    "anno": "2018",
+    "doi": "10.1016/j.toxicon.2018.07.025",
+    "pmid": "30071219",
+    "verifica": "pubmed",
+    "id": "abbott2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "El-Moghazy AY, Amaly N, Nitin N, Sun G. A label-free electrochemical immunosensor based on decorated cellulose nanofibrous membrane for point-of-care diagnosis of amanitin poisoning via human urine. Lab Chip. 2023;23(23):5009-5017.",
+    "anno": "2023",
+    "doi": "10.1039/d3lc00508a",
+    "pmid": "37905598",
+    "verifica": "pubmed",
+    "id": "elmoghazy2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Erden A, Esmeray K, Karagöz H, Karahan S, Gümüşçü HH, Başak M, Cetinkaya A, Avcı D, Poyrazoğlu OK. Acute liver failure caused by mushroom poisoning: a case report and review of the literature. Int Med Case Rep J. 2013;6:85-90.",
+    "anno": "2013",
+    "doi": "10.2147/IMCRJ.S53773",
+    "pmid": "24294010",
+    "verifica": "pubmed",
+    "id": "erden2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Pertile N, Galliani E, Vergerio A, Turrin A, Caddia V. [The Amanita phalloides syndrome. Case of a 2-year-old girl] (titolo in italiano nell'originale inglese del riassunto). Pediatr Med Chir. 1990;12(4):411-414.",
+    "anno": "1990",
+    "pmid": "2075109",
+    "verifica": "pubmed",
+    "id": "pertile1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "French LK, Hendrickson RG, Horowitz BZ. Amanita phalloides poisoning. Clin Toxicol (Phila). 2011;49(2):128-129.",
+    "anno": "2011",
+    "doi": "10.3109/15563650.2011.557663",
+    "pmid": "21370953",
+    "verifica": "pubmed",
+    "id": "french2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Iskander P, Marzouk D, Iskander A, Oza F. Malicious Mushrooms. Gastro Hep Adv. 2023;2(4):544-546.",
+    "anno": "2023",
+    "doi": "10.1016/j.gastha.2023.01.012",
+    "pmid": "39132040",
+    "verifica": "pubmed",
+    "id": "iskander2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Ponnam HC, Gopagoni R, Parsi S, Sakamuri L, Ravakhah K. Mushrooms: The Good, the Bad, and the Deadly. Cureus. 2026;18(1):e102089.",
+    "anno": "2026",
+    "doi": "10.7759/cureus.102089",
+    "pmid": "41728395",
+    "verifica": "pubmed",
+    "id": "ponnam2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Erguven M, Yilmaz O, Deveci M, Aksu N, Dursun F, Pelit M, Cebeci N. Mushroom poisoning. Indian J Pediatr. 2007;74(9):847-852.",
+    "anno": "2007",
+    "doi": "10.1007/s12098-007-0151-6",
+    "pmid": "17901672",
+    "verifica": "pubmed",
+    "id": "erguven2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Jander S, Bischoff J. Treatment of Amanita phalloides poisoning: I. Retrospective evaluation of plasmapheresis in 21 patients. Ther Apher. 2000;4(4):303-307.",
+    "anno": "2000",
+    "doi": "10.1046/j.1526-0968.2000.004004303.x",
+    "pmid": "10975478",
+    "verifica": "pubmed",
+    "id": "jander2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Dluholucký S, Snitková M, Knapková M, Cibirová M, Mydlová Z. Results of diagnostics and treatment of amanita phalloides poisoning in Slovakia (2004-2020). Toxicon. 2022;219:106927.",
+    "anno": "2022",
+    "doi": "10.1016/j.toxicon.2022.09.013",
+    "pmid": "36150415",
+    "verifica": "pubmed",
+    "id": "dluholucky2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Enjalbert F, Rapior S, Nouguier-Soulé J, Guillon S, Amouroux N, Cabot C. Treatment of amatoxin poisoning: 20-year retrospective analysis. J Toxicol Clin Toxicol. 2002;40(6):715-757.",
+    "anno": "2002",
+    "doi": "10.1081/clt-120014646",
+    "pmid": "12475187",
+    "verifica": "pubmed",
+    "id": "enjalbert2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Garcia J, Costa VM, Carvalho A, Baptista P, de Pinho PG, de Lourdes Bastos M, Carvalho F. Amanita phalloides poisoning: Mechanisms of toxicity and treatment. Food Chem Toxicol. 2015;86:41-55.",
+    "anno": "2015",
+    "doi": "10.1016/j.fct.2015.09.008",
+    "pmid": "26375431",
+    "verifica": "pubmed",
+    "id": "garcia2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Mengs U, Pohl RT, Mitchell T. Legalon® SIL: the antidote of choice in patients with acute hepatotoxicity from amatoxin poisoning. Curr Pharm Biotechnol. 2012;13(10):1964-1970.",
+    "anno": "2012",
+    "doi": "10.2174/138920112802273353",
+    "pmid": "22352731",
+    "verifica": "pubmed",
+    "id": "mengs2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Giannini L, Vannacci A, Missanelli A, Mastroianni R, Mannaioni PF, Moroni F, Masini E. Amatoxin poisoning: a 15-year retrospective analysis and follow-up evaluation of 105 patients. Clin Toxicol (Phila). 2007;45(5):539-542.",
+    "anno": "2007",
+    "doi": "10.1080/15563650701365834",
+    "pmid": "17503263",
+    "verifica": "pubmed",
+    "id": "giannini2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Roberts DM, Hall MJ, Falkland MM, Strasser SI, Buckley NA. Amanita phalloides poisoning and treatment with silibinin in the Australian Capital Territory and New South Wales. Med J Aust. 2013;198(1):43-47.",
+    "anno": "2013",
+    "doi": "10.5694/mja12.11180",
+    "pmid": "23330770",
+    "verifica": "pubmed",
+    "id": "roberts2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Schenk-Jaeger KM, Rauber-Lüthy C, Bodmer M, Kupferschmidt H, Kullak-Ublick GA, Ceschi A. Mushroom poisoning: a study on circumstances of exposure and patterns of toxicity. Eur J Intern Med. 2012;23(4):e85-e91.",
+    "anno": "2012",
+    "doi": "10.1016/j.ejim.2012.03.014",
+    "pmid": "22560399",
+    "verifica": "pubmed",
+    "id": "schenk2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Diaz JH. Amatoxin-Containing Mushroom Poisonings: Species, Toxidromes, Treatments, and Outcomes. Wilderness Environ Med. 2018;29(1):111-118.",
+    "anno": "2018",
+    "doi": "10.1016/j.wem.2017.10.002",
+    "pmid": "29325729",
+    "verifica": "pubmed",
+    "id": "diaz2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Zhang X, Han C, Wan G, Huang X, Ivan C, Jiang D, Rodriguez-Aguayo C, Lopez-Berestein G, Rao PH, Maru DM, Pahl A, He X, Sood AK, Ellis LM, Anderl J, Lu X. TP53 loss creates therapeutic vulnerability in colorectal cancer. Nature. 2015;520(7549):697-701.",
+    "anno": "2015",
+    "doi": "10.1038/nature14418",
+    "pmid": "25901683",
+    "verifica": "pubmed",
+    "id": "liu2015-25901683"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Figueroa-Vazquez V, Ko J, Breunig C, Baumann A, Giesen N, Pálfi A, Müller C, Lutz C, Hechler T, Kulke M, Müller-Tidow C, Krämer A, Goldschmidt H, Pahl A, Raab MS. HDP-101, an Anti-BCMA Antibody-Drug Conjugate, Safely Delivers Amanitin to Induce Cell Death in Proliferating and Resting Multiple Myeloma Cells. Mol Cancer Ther. 2021;20(2):367-378.",
+    "anno": "2021",
+    "doi": "10.1158/1535-7163.MCT-20-0287",
+    "pmid": "33298585",
+    "verifica": "pubmed",
+    "id": "figueroa2021"
   }
 ]
