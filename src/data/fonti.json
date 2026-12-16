@@ -17299,5 +17299,63 @@
     "pmid": "34595894",
     "verifica": "pubmed",
     "id": "udeh2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hatfield GM, Schaumberg JP. Isolation and structural studies of coprine, the disulfiram-like constituent of Coprinus atramentarius. Lloydia. 1975;38(6):489-96.",
+    "anno": "1975",
+    "pmid": "1241098",
+    "verifica": "pubmed",
+    "id": "hatfield1975"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tottmar O, Lindberg P. Effects on rat liver acetaldehyde dehydrogenases in vitro and in vivo by coprine, the disulfiram-like constituent of Coprinus atramentarius. Acta Pharmacol Toxicol (Copenh). 1977;40(4):476-81.",
+    "anno": "1977",
+    "pmid": "577107",
+    "verifica": "pubmed",
+    "id": "tottmar1977"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Helander A, Tottmar O. Effects of disulfiram, cyanamide and 1-aminocyclopropanol on the aldehyde dehydrogenase activity in human erythrocytes and leukocytes. Pharmacol Toxicol. 1988;63(4):262-5.",
+    "anno": "1988",
+    "doi": "10.1111/j.1600-0773.1988.tb00951.x",
+    "pmid": "2848231",
+    "verifica": "pubmed",
+    "id": "helander1988"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Soltaninejad K. Outbreak of Mushroom Poisoning in Iran: April-May, 2018. Int J Occup Environ Med. 2018;9(3):152-156.",
+    "anno": "2018",
+    "doi": "10.15171/ijoem.2018.1380",
+    "pmid": "29995021",
+    "verifica": "pubmed",
+    "id": "soltaninejad2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Sanchez-Fernandez S, Lasarte GG, Garófalo CD, Paredes-Gutierrez E, Alonso AC, Bodero-Sánchez J, et al. Food-Associated Kounis Syndrome: Clinical Spectrum and Diagnostic Considerations from a Case Report and Systematic Qualitative Synthesis of Published Cases. Clin Rev Allergy Immunol. 2026;69(1).",
+    "anno": "2026",
+    "doi": "10.1007/s12016-026-09210-1",
+    "pmid": "42859290",
+    "verifica": "pubmed",
+    "id": "sanchezfernandez2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jönsson M, Lindquist NG, Plöen L, Ekvärn S, Kronevi T. Testicular lesions of coprine and benzcoprine. Toxicology. 1979;12(2):89-100.",
+    "anno": "1979",
+    "doi": "10.1016/0300-483x(79)90035-0",
+    "pmid": "473235",
+    "verifica": "pubmed",
+    "id": "jonsson1979"
   }
 ]

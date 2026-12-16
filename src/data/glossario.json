@@ -333,5 +333,11 @@
     "termine": "Antrachinoni",
     "categoria": "composto",
     "definizione": "Pigmenti gialli, arancioni o rossi con uno scheletro a tre anelli (antracene). Nei licheni della famiglia Teloschistaceae il principale è la parietina (fisione), che dà il colore giallo-arancio e filtra la luce intensa. In laboratorio mostra attività antiossidante, antibatterica e antiproliferativa in vitro; per la parietina mancano dati sull'uomo (altri antrachinoni, come quelli della senna, sono usati come lassativi)."
+  },
+  {
+    "slug": "coprina",
+    "termine": "Coprina",
+    "categoria": "composto",
+    "definizione": "Amminoacido (N5-(1-idrossiciclopropil)-L-glutammina) del coprino atramentario. Nell'organismo si trasforma in 1-amminociclopropanolo, che blocca l'aldeide deidrogenasi, l'enzima che smaltisce l'acetaldeide dell'alcol: bevendo alcol dopo il pasto compare una reazione simile a quella del disolfiram. Nei ratti ha danneggiato i testicoli."
   }
 ]
