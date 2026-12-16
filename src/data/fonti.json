@@ -17477,5 +17477,15 @@
     "pmid": "29599841",
     "verifica": "pubmed",
     "id": "jiang2018b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Rosa-Gruszecka A, Hilszczańska D, Gil W, Kosel B. Truffle renaissance in Poland - history, present and prospects. J Ethnobiol Ethnomed. 2017;13(1):36.",
+    "anno": "2017",
+    "doi": "10.1186/s13002-017-0163-x",
+    "pmid": "28619090",
+    "verifica": "pubmed",
+    "id": "rosagruszecka2017"
   }
 ]
