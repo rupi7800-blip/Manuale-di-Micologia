@@ -15794,7 +15794,7 @@
     "anno": "2008",
     "pmid": "19143423",
     "verifica": "pubmed",
-    "id": "romińska2008"
+    "id": "rominska2008"
   },
   {
     "tipo": "moderna",
@@ -16272,5 +16272,14 @@
     "pmid": "41424068",
     "verifica": "pubmed",
     "id": "derici2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Laxinamu J, Tang YX, Bao HY, Bau T. [Chemical constituents from Usnea longgisima, a traditional mongolian medicine]. Zhongguo Zhong Yao Za Zhi. 2013;38(13):2125-8. (in cinese; solo abstract letto)",
+    "anno": "2013",
+    "pmid": "24079239",
+    "verifica": "pubmed",
+    "id": "laxinamu2013"
   }
 ]

@@ -4,16 +4,14 @@
   "famiglia": "da-verificare (Agaricaceae o Lycoperdaceae secondo le fonti)",
   "sinonimi": [],
   "nomiComuni": {
-    "it": [
-      "Vescia perlata"
-    ],
+    "it": [],
     "en": [
       "Common puffball"
     ],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "La famiglia non è chiara: un riassunto parla di Lycoperdaceae. «Ma Bo» (polvere emostatica cinese) riguarda Lasiosphaera calvatia o specie non precisate, non L. perlatum. Il nome italiano è dal repertorio comune e non è confermato da una fonte PubMed.",
+  "notaTassonomica": "La famiglia non è chiara: un riassunto parla di Lycoperdaceae. «Ma Bo» (polvere emostatica cinese) riguarda Lasiosphaera calvatia e altre vesce non precisate, non L. perlatum. Il nome italiano non è confermato da una fonte PubMed.",
   "fontiNota": [
     "cdc1994",
     "henriksen1976",
@@ -28,7 +26,7 @@
     "svoboda2000",
     "svoboda2008",
     "jorhem1995",
-    "romińska2008",
+    "rominska2008",
     "ramesh2010",
     "nowakowski2021",
     "makarevich2024",
@@ -46,7 +44,7 @@
     "pei2025",
     "he2022-36120443"
   ],
-  "sintesi": "Vescia comune, analizzata come fungo da consumo nelle fonti sui metalli. Le fonti lette ne descrivono soprattutto i rischi: la licoperdonosi (polmonite da ipersensibilità per inalazione di spore, nell'uomo e nel cane), l'accumulo di mercurio e di altri metalli dal suolo e la sensibilizzazione allergica. Non esiste un uso medicinale documentato per la specie: l'uso emostatico delle spore della tradizione cinese riguarda altri generi. Poche prove preclinicali, per lo più in vitro.",
+  "sintesi": "Vescia comune, analizzata come fungo da consumo nelle fonti sui metalli. Le fonti lette ne descrivono soprattutto i rischi: la licoperdonosi (polmonite da ipersensibilità per inalazione di spore di Lycoperdon, nell'uomo e nel cane; specie non sempre precisata), l'accumulo di mercurio e di altri metalli dal suolo e la sensibilizzazione allergica. Non esiste un uso medicinale documentato per la specie: l'uso emostatico delle spore della tradizione cinese riguarda Lasiosphaera calvatia e altre vesce non precisate. Poche prove precliniche, per lo più in vitro.",
   "ecologia": {
     "habitat": "Bosco (siti forestali nei campionamenti polacchi).",
     "substrato": "Terricolo (suolo).",
@@ -64,12 +62,11 @@
     }
   ],
   "forme": [
-    "corpo-fruttifero",
-    "spore"
+    "corpo-fruttifero"
   ],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: per L. perlatum nessun riscontro specifico. Un riassunto del 1976 parla di spore di Lycoperdon «largamente usate nella medicina popolare» e una fonte sull'ex URSS cita il genere nei prontuari sovietici; entrambe non precisano la specie. L'uso emostatico (Ma Bo) riguarda Lasiosphaera calvatia e Bovistella. Nel villaggio messicano di San Mateo Huexoyucan ha uno dei valori più bassi di importanza culturale. Testi classici (Mingyi Bielu, Bencao Gangmu, Dioscoride, Plinio) non letti.",
+    "Uso tradizionale: per L. perlatum nessun riscontro specifico. Un riassunto del 1976 parla di spore di Lycoperdon «largamente usate nella medicina popolare» e una fonte sull'ex URSS cita il genere nei prontuari sovietici; entrambe non precisano la specie. L'uso emostatico (Ma Bo) riguarda Lasiosphaera calvatia e altre vesce non precisate. Un'indagine etnomicologica del Kashmir elenca L. perlatum tra le specie principali, ma gli usi medicinali sono attribuiti ad altri funghi. Nel villaggio messicano di San Mateo Huexoyucan ha uno dei valori più bassi di importanza culturale. Testi classici (Mingyi Bielu, Bencao Gangmu, Dioscoride, Plinio) non letti.",
     "Oncologia: un solo studio in vitro su glioblastoma, con riassunto troncato, in cui non è chiaro il risultato per la specie; nessun dato clinico.",
     "Studi sull'uomo: solo test cutanei su 200 pazienti, casi di inalazione e dati ambientali; nessuno studio clinico.",
     "Scambio con Scleroderma e Amanita: nessun articolo PubMed trovato.",
@@ -101,14 +98,14 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Test cutanei intradermici con estratti di spore (con altre spore) su 200 pazienti, 100 con asma e 100 con rinite allergica: nell'asma più reazioni immediate (4,4 contro 1,3 per paziente), nella rinite più reazioni tardive (3,8 contro 0,7). Significato clinico non determinato; studio solo nell'est degli Stati Uniti.",
+        "sintesi": "Test cutanei intradermici con estratti di spore di sette funghi e muffe (tra cui L. perlatum; risultati non separati per specie) su 200 pazienti, 100 con asma e 100 con rinite allergica. Reazioni immediate per paziente: 4,4 nell'asma e 1,3 nella rinite. Reazioni tardive per paziente: 0,7 nell'asma e 3,8 nella rinite. Significato clinico non determinato; studio solo nell'est degli Stati Uniti.",
         "fonti": [
           "santilli1985"
         ]
       },
       {
         "tipo": "umano",
-        "sintesi": "Otto persone di 16-19 anni nel Wisconsin con malattia respiratoria dopo inalazione di spore (aprile 1994); caso del 1976 di polmonite da inalazione di grandi quantità di spore, decorso lungo ma favorevole.",
+        "sintesi": "Otto persone di 16-19 anni nel Wisconsin con malattia respiratoria dopo inalazione di spore di L. perlatum (aprile 1994); caso del 1976 di una bambina in età prescolare con polmonite da inalazione di grandi quantità di spore di vescia (Lycoperdon, specie non precisata), decorso lungo ma favorevole.",
         "fonti": [
           "cdc1994",
           "henriksen1976"
@@ -116,21 +113,15 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti su linee di glioblastoma: riduzione della vitalità e apoptosi con estratti vari, ma il riassunto è troncato e il risultato per L. perlatum non è completo. Filtrati di coltura con attività antifungina su Candida e funghi patogeni delle piante; attività antiossidante di estratti, spesso senza valori separati per la specie.",
+        "sintesi": "Estratti su linee di glioblastoma: riduzione della vitalità e apoptosi con estratti vari, ma il riassunto è troncato e il risultato per L. perlatum non è completo. Filtrati di coltura con attività antifungina su Candida e funghi patogeni delle piante; attività antiossidante di estratti, spesso senza valori separati per la specie. Estratti acquosi ed etanolici di corpi fruttiferi (con L. pyriforme e Phallus impudicus) su cellule MDCK: attività antivirale contro influenza A H3N2 e H5N1 per tutti i gasteromiceti testati, valori non separati per specie.",
         "fonti": [
           "nowakowski2021",
           "pujol1990",
           "barros2008",
-          "ramesh2010"
+          "ramesh2010",
+          "makarevich2024"
         ],
         "onco": true
-      },
-      {
-        "tipo": "revisione",
-        "sintesi": "Revisione su Lasiosphaera calvatia (Ma Bo): non riguarda L. perlatum.",
-        "fonti": [
-          "wang2026-41900048"
-        ]
       }
     ],
     "evidenzePerArea": [],
@@ -144,7 +135,7 @@
     "sintesi": "Il rischio principale è respiratorio (inalazione di spore da esemplari maturi) e ambientale (accumulo di mercurio e altri metalli); un'identificazione sicura è indispensabile.",
     "controindicazioni": [
       {
-        "testo": "Non inalare le spore di esemplari maturi: causano licoperdonosi, polmonite da ipersensibilità, descritta nell'uomo e nel cane (casi anche mortali negli animali).",
+        "testo": "Non inalare le spore di esemplari maturi: le spore di Lycoperdon causano licoperdonosi, polmonite da ipersensibilità, descritta nell'uomo (caso del Wisconsin con L. perlatum) e nel cane (specie spesso non precisata; in un caso più vicina a L. pyriforme).",
         "fonti": [
           "cdc1994",
           "henriksen1976",
@@ -153,7 +144,7 @@
         ]
       },
       {
-        "testo": "Asma e rinite allergica: sensibilizzazione immediata e tardiva agli estratti di spore nei test cutanei.",
+        "testo": "Asma e rinite allergica: sensibilizzazione immediata e tardiva a estratti di spore di basidiomiceti, tra cui L. perlatum, nei test cutanei (risultati non separati per specie).",
         "fonti": [
           "santilli1985"
         ]
@@ -177,7 +168,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Licoperdonosi nell'uomo: malattia respiratoria in otto giovani del Wisconsin dopo inalazione di spore; nel cane casi con ipersensibilità polmonare, alcuni con eutanasia o morte, uno trattato con immunosoppressori con esito favorevole.",
+        "testo": "Licoperdonosi nell'uomo: malattia respiratoria in otto giovani del Wisconsin dopo inalazione di spore di L. perlatum; nel cane casi con ipersensibilità polmonare da spore di Lycoperdon (specie non sempre precisata), alcuni con eutanasia, uno trattato con immunosoppressori con esito favorevole.",
         "fonti": [
           "cdc1994",
           "alenghat2010",
@@ -201,7 +192,7 @@
         ]
       }
     ],
-    "note": "Scambio con altri funghi (Scleroderma, Amanita giovani) non studiato nelle fonti lette: l'identificazione richiede un esperto. Un'analisi su 16 specie indica un consumo non rischioso sotto 70 e 210 g al giorno di fresco, dato generale non specifico di questa specie."
+    "note": "Scambio con altri funghi (Scleroderma, Amanita giovani) non studiato nelle fonti lette: l'identificazione richiede un esperto."
   },
   "termini": [
     "metaboliti-fungini",

@@ -43,6 +43,8 @@ export function areeDi(s: Specie): string[] {
 /** Livello massimo di evidenza tra le aree della specie. */
 export function evidenzaMassima(s: Specie): string {
   const rango = (k: string) => (vocabolari.evidenza as Record<string, { rango: number }>)[k]?.rango ?? 0;
+  const haUsi = s.tradizioni.some((t) => t.usi.length > 0);
+  if (s.ricerca.evidenzePerArea.length === 0 && !haUsi) return 'nessuna';
   return s.ricerca.evidenzePerArea.reduce((m, e) => (rango(e.livello) > rango(m) ? e.livello : m), 'tradizionale');
 }
 

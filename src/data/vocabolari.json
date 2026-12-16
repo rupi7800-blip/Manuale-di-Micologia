@@ -76,6 +76,11 @@
     "spore": "Spore"
   },
   "evidenza": {
+    "nessuna": {
+      "nome": "Nessun dato d'uso",
+      "rango": 0,
+      "descrizione": "Nessun uso né studio di efficacia documentato nelle fonti lette: scheda di sicurezza o con dati insufficienti."
+    },
     "tradizionale": {
       "nome": "Solo uso tradizionale",
       "rango": 0,

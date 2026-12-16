@@ -6,13 +6,12 @@
   "nomiComuni": {
     "it": [],
     "en": [
-      "Lungwort lichen (da titoli)",
       "Oak lung (Lungs of Oak)"
     ],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga, con cianobatteri), non un fungo in senso stretto. Non va confuso con Pulmonaria, una pianta vascolare con nome affine, citata nella ricerca etnobotanica italiana per altri usi. Il nome italiano e i nomi cinese e giapponese non sono confermati da fonti lette; «Oak Lung» compare in un riassunto riferito alla tradizione per la tubercolosi.",
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un partner fotosintetico), non un fungo in senso stretto. Non va confuso con Pulmonaria, una pianta vascolare con nome affine, citata nella ricerca etnobotanica italiana per altri usi. Il nome italiano e i nomi cinese e giapponese non sono confermati da fonti lette; «Oak Lung» compare in un riassunto riferito alla tradizione per la tubercolosi.",
   "fontiNota": [
     "guarrera2008",
     "majewski2005",
@@ -57,8 +56,8 @@
   },
   "partiUsate": [
     {
-      "parte": "Tallo",
-      "nota": "Estratti metanolici, acetonici, acquosi e tè; la parte esatta non è precisata nei riassunti."
+      "parte": "Tallo (l'organismo intero)",
+      "nota": "Estratti metanolici, acetonici, acquosi e tè."
     }
   ],
   "forme": [
@@ -79,18 +78,14 @@
           ]
         }
       ]
-    },
-    {
-      "tradizione": "locale",
-      "sintesi": "Nella Turchia nord-orientale un tè del lichene è consumato come rimedio per diverse malattie, secondo due studi sperimentali che citano l'uso senza dettagli. Parte usata e dose non riportate. Certezza media.",
-      "usi": []
     }
   ],
   "lacune": [
     "Uso tradizionale: un riassunto cita l'uso per la tubercolosi «in più culture non specificate»; manca una fonte etnobotanica dedicata, quindi non è attribuito a una tradizione. Tradizioni cinese, giapponese, coreana, ayurvedica, tibetana, russa e sciamanica e i testi classici non cercati in modo dedicato; l'erbario di Syreniusz (1613) è citato solo da una fonte moderna.",
-    "Oncologia: solo studi in vitro; in cellule di carcinoma prostatico PC-3 la specie non ha ridotto la proliferazione. Nessun dato clinico, nessuna interazione con chemioterapia o radioterapia valutata.",
+    "Uso tradizionale in Turchia nord-orientale: un tè del lichene è consumato «come rimedio per diverse malattie» (Süleyman 2003), senza malattie specifiche, preparazione o dose; per questo non è registrato come uso con area. Certezza bassa.",
+    "Oncologia: solo studi in vitro; in cellule di carcinoma prostatico PC-3 la specie non ha ridotto la proliferazione. Nessun dato clinico, nessuna interazione con chemioterapia o radioterapia valutata; il polisaccaride PLP ha dati radioprotettivi solo su cellule di topo.",
     "Nomi italiano, cinese e giapponese: non confermati.",
-    "Studi sull'uomo: nessuno studio con la sola specie; l'unico studio (aperto, senza gruppo di controllo, 119 pazienti con sinusite) riguarda una combinazione omeopatica con altri due componenti e dicromato di potassio.",
+    "Studi sull'uomo: nessuno studio con la sola specie; l'unico studio (aperto, senza gruppo di controllo, 119 pazienti con sinusite) riguarda una combinazione omeopatica con Luffa operculata e dicromato di potassio.",
     "Tossicità: nessun dato di tossicità acuta o a dosi ripetute sulla specie; gravidanza, bambini, insufficienza epatica o renale non studiati.",
     "Dosi e numero di animali spesso non riportati nei riassunti; fonti lette solo come riassunto; di 144 record PubMed ne è stata letta una parte (i primi 40 più ricerche tematiche)."
   ],
@@ -100,11 +95,9 @@
         "slug": "acidi-lichenici",
         "nome": "Acido stictico",
         "classe": "Acido lichenico",
-        "note": "Composto principale del midollo del tallo; con il fukinanolide A, in un estratto con attività antimicobatterica in vitro.",
+        "note": "Isolato dall'estratto di L. pulmonaria insieme a fukinanolide A, acido pinastrico e scrobiculina; con il fukinanolide A attivo contro il micobatterio della tubercolosi in vitro.",
         "fonti": [
-          "nguyen2026-41704445",
-          "gauslaa2016",
-          "nybakken2010"
+          "nguyen2026-41704445"
         ]
       },
       {
@@ -121,7 +114,7 @@
       {
         "slug": "acidi-lichenici",
         "nome": "Rizonaldeide e alcol rizonilico",
-        "classe": "Metaboliti secondari",
+        "classe": "Metaboliti secondari del lichene",
         "note": "Isolati dall'estratto acetonico; l'alcol rizonilico riduce le lesioni gastriche nel ratto, la rizonaldeide le aumenta.",
         "fonti": [
           "atalay2015"
@@ -143,7 +136,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaride PLP",
         "classe": "Polisaccaride",
-        "note": "Effetto radioprotettivo sulle cellule stromali del midollo del topo, da un solo studio in cinese; nessun dato sull'uomo.",
+        "note": "Polisaccaride di L. pulmonaria con effetto radioprotettivo sulle cellule stromali del midollo del topo, da un solo studio in cinese. Dato su cellule animali: non indica un uso durante la radioterapia.",
         "fonti": [
           "liu1991"
         ],
@@ -187,7 +180,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio aperto, senza gruppo di controllo, su 119 pazienti di 12-57 anni con sinusite acuta, trattati con una combinazione omeopatica (Lobaria pulmonaria, Luffa operculata, dicromato di potassio): dopo in media 4,1 giorni più secrezioni e meno sintomi; a fine trattamento (circa 2 settimane) 81,5% senza sintomi o molto migliorati; effetti avversi non riportati. Non attribuibile alla sola Lobaria.",
+        "sintesi": "Studio aperto, senza gruppo di controllo, su 119 pazienti di 12-57 anni con sinusite acuta, trattati con una combinazione omeopatica (Lobaria pulmonaria, Luffa operculata, dicromato di potassio): dopo in media 4,1 giorni più secrezioni e meno sintomi; a fine trattamento (circa 2 settimane) 81,5% senza sintomi o molto migliorati; il lavoro dichiara che non sono stati riportati effetti avversi (senza altri dettagli di sicurezza nel riassunto). Non attribuibile alla sola Lobaria.",
         "fonti": [
           "adler1999"
         ]
@@ -278,15 +271,13 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione con farmaci documentata; il prodotto omeopatico dello studio sulla sinusite contiene dicromato di potassio, quindi un rischio o un effetto di quel componente non è attribuibile a Lobaria.",
-        "fonti": [
-          "adler1999"
-        ]
+        "testo": "Nessuna interazione con farmaci documentata per la specie.",
+        "fonti": []
       }
     ],
     "effettiAvversi": [
       {
-        "testo": "Nello studio aperto sulla combinazione omeopatica non sono stati riportati effetti avversi; nessun dato di tossicità acuta o ripetuta sulla specie.",
+        "testo": "Nello studio aperto sulla combinazione omeopatica gli autori dichiarano di non aver riportato effetti avversi; il prodotto contiene dicromato di potassio e Luffa operculata, quindi nulla è attribuibile alla sola Lobaria. Nessun dato di tossicità acuta o ripetuta sulla specie.",
         "fonti": [
           "adler1999"
         ]
