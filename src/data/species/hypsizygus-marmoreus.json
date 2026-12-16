@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Hypsizygus tessulatus",
-      "nota": "Compare come sinonimo nelle parole chiave di uno studio giapponese e come specie separata in altri titoli; la sinonimia non è confermata da una fonte tassonomica letta."
+      "nota": "Sinonimia non confermata: Compare come sinonimo nelle parole chiave di uno studio giapponese e come specie separata in altri titoli; la sinonimia non è confermata da una fonte tassonomica letta."
     }
   ],
   "nomiComuni": {
@@ -23,12 +23,13 @@
       }
     ]
   },
-  "notaTassonomica": "Hypsizygus ulmarius (fungo olmo) è una specie distinta: i suoi dati sono esclusi. Il nome «hon-shimeji» designa Lyophyllum shimeji, specie diversa, e non è attribuito a questa scheda. Alcuni studi su più specie non separano il risultato di H. marmoreus o H. tessulatus dagli altri funghi e non sono attribuiti alla specie. I nomi cinesi e italiani non sono confermati nelle fonti lette.",
+  "notaTassonomica": "Hypsizygus ulmarius (fungo olmo) è una specie distinta: i suoi dati sono esclusi. Il nome «hon-shimeji» non è attribuito a questa scheda. Alcuni studi su più specie non separano il risultato di H. marmoreus o H. tessulatus dagli altri funghi e non sono attribuiti alla specie. I nomi cinesi e italiani non sono confermati nelle fonti lette.",
   "fontiNota": [
     "kala2024",
-    "nakagoshi2026"
+    "nakagoshi2026",
+    "lee2012"
   ],
-  "sintesi": "Fungo alimentare coltivato su scala industriale in Giappone, Corea e Taiwan (shimeji faggio). Non esiste alcuna tradizione medicinale documentata nelle fonti lette. La ricerca è preclinica: polisaccaridi e estratti hanno attività antiossidante, antinfiammatoria e antitumorale su cellule (fegato, melanoma, leucemia) e nel topo (cripte aberranti del colon, danno intestinale da cisplatino, danno polmonare da LPS). Non ci sono studi clinici; i soli dati sull'uomo sono due casi clinici di reazioni avverse allergiche.",
+  "sintesi": "Fungo alimentare coltivato su scala industriale in Giappone, Corea e Taiwan (beech mushroom, bunashimeji). Non esiste alcuna tradizione medicinale documentata nelle fonti lette. La ricerca è preclinica: polisaccaridi e estratti hanno attività antiossidante, antinfiammatoria e antitumorale su cellule (fegato, melanoma, leucemia); nel topo la polvere del fungo riduce le cripte aberranti del colon e i polisaccaridi riducono il danno intestinale da cisplatino e il danno polmonare da LPS. Non ci sono studi clinici; i soli dati sull'uomo sono due casi clinici di reazioni avverse allergiche.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti; 71 isolati selvatici raccolti in diverse regioni del Giappone in uno studio sui fattori di incompatibilità.",
     "substrato": "Coltivazione su substrati a base di segatura (dato generale dei riassunti, non specifico della specie).",
@@ -286,7 +287,7 @@
         ]
       }
     ],
-    "note": "Il fungo faggio (H. marmoreus) e il fungo olmo (H. ulmarius) sono specie distinte commercializzate con nomi simili: i dati dell'uno non valgono per l'altro. L'assenza di effetti avversi nei modelli animali citati non permette di dedurre sicurezza."
+    "note": "H. marmoreus e H. ulmarius sono specie distinte: i dati dell'una non valgono per l'altra. L'assenza di effetti avversi nei modelli animali citati non permette di dedurre sicurezza."
   },
   "termini": [
     "polisaccaridi",

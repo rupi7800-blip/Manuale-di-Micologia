@@ -17,7 +17,11 @@
   "notaTassonomica": "Specie distinta da Auricularia auricula-judae (scheda a parte). Uno studio che le confronta tratta A. polytricha, A. cornea, A. auricula e A. heimuer come specie diverse, ma la sinonimia non è risolta nei riassunti letti: i dati di queste specie, dei prodotti «mu er» e di Huaier non sono attribuiti a questa scheda. Un articolo sul genoma mitocondriale è stato ritirato perché la specie era errata (era un Suillus), e uno studio sul carbofuran nel ratto è stato ritirato: nessuno dei due è usato come prova. Nomi cinesi, giapponesi e italiani non sono confermati in PubMed.",
   "fontiNota": [
     "du2011",
-    "li2019-33490581"
+    "li2019-33490581",
+    "teoh2018",
+    "peng2014",
+    "qin2025",
+    "shamaruddin2021"
   ],
   "sintesi": "Fungo gelatinoso lignicolo, consumato come alimento in Cina e coltivato su larga scala. L'uso come medicina è citato solo in studi moderni, senza testi classici: un'indagine etnomicologica in Camerun lo indica come edule e medicinale, e alcuni riassunti riferiscono usi tradizionali per asma, reumatismi, tumori, tosse, febbre ed epilessia senza indicare la tradizione. La ricerca è preclinica: polisaccaridi antitumorali in vitro e nel topo, protezione di fegato e reni e riduzione del colesterolo nel roditore. Non ci sono studi sull'uomo. Il rischio documentato è quello dei prodotti deteriorati o ammollati troppo a lungo (acido bongkrekico) e dei residui di pesticidi.",
   "ecologia": {
@@ -45,7 +49,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Un'indagine etnomicologica sul campo nella foresta di Kilum-Ijim (Camerun, 2014-2015, questionari e gruppi di discussione) indica A. polytricha come edule e come medicinale, senza indicare usi, preparazioni o dosi. Altri due riassunti moderni citano usi tradizionali (asma, reumatismi, tumori, tosse, febbre, epilessia; ulcera gastrica e regolarità intestinale) senza specificare la tradizione di origine: sono citazioni di premessa in studi sperimentali, non fonti storiche. Certezza media per l'uso locale in Camerun, bassa per gli altri.",
+      "sintesi": "Un'indagine etnomicologica sul campo nella foresta di Kilum-Ijim (Camerun, 2014-2015, questionari e gruppi di discussione) indica A. polytricha come edule e come medicinale, senza indicare usi, preparazioni o dosi. Certezza media.",
       "usi": [
         {
           "uso": "Fungo edule e medicinale nelle comunità del Kilum-Ijim (Camerun); usi specifici non descritti.",
@@ -55,37 +59,18 @@
           "fonti": [
             "teke2018"
           ]
-        },
-        {
-          "uso": "Usi tradizionali di tradizione non specificata: asma, reumatismi, tumori, tosse, febbre, epilessia, antimicrobico (citazione di premessa in uno studio sperimentale).",
-          "aree": [
-            "respiratorio",
-            "oncologico"
-          ],
-          "fonti": [
-            "gupta2019"
-          ],
-          "onco": true
-        },
-        {
-          "uso": "Ulcera gastrica e regolarità intestinale, tradizione non specificata (citazione di premessa in uno studio sperimentale).",
-          "aree": [
-            "digestivo"
-          ],
-          "fonti": [
-            "nguepi2023"
-          ]
         }
       ]
     }
   ],
   "lacune": [
     "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi (Shennong Bencao Jing, Mingyi Bielu, Xinxiu Bencao, Bencao Gangmu, Zhonghua Bencao, Farmacopea cinese: la ricerca su «Compendium of Materia Medica» non ha dato risultati), giapponesi (kampo, Honzo), coreani, ayurvedici, tibetani, unani, europei, russi o sciamanici. Il consumo come cibo tradizionale cinese è citato in uno studio sui metodi di cottura, senza dettagli. Il nome «mu er» designa più specie: non attribuire alla sola A. polytricha l'uso classico di «Mu Er»; da cercare in edizioni storiche.",
+    "Due studi sperimentali citano nell'introduzione usi tradizionali (asma, reumatismi, tumori, tosse, febbre, epilessia; ulcera gastrica e regolarità intestinale) senza indicare la tradizione di origine né una fonte storica: non sono trattati come usi documentati.",
     "Natura, sapore, meridiano, preparazione e dose tradizionali: non riportati nei riassunti letti.",
     "Nomi cinesi, giapponesi e italiano; famiglia: non confermati. Sinonimia con A. cornea e A. heimuer: non risolta.",
     "Studi sull'uomo: nessuno; nessuna revisione sistematica o meta-analisi su questa specie.",
     "Oncologia: nessuno studio su pazienti; solo cellule e topo.",
-    "Il dato anticoagulante e antitrombinico è riportato in letteratura per Auricularia auricula, non per questa specie: non attribuito.",
+    "Il dato anticoagulante e antitrombinico non è stato cercato in modo specifico per questa specie: non attribuito.",
     "Dosi: i riassunti riportano mg/kg di peso corporeo nell'animale, non equivalenti a dosi alimentari; una frase su 2000 mg/kg «tossico» in un riassunto è ambigua e va verificata nel testo completo.",
     "Fonti lette solo come riassunto."
   ],
@@ -107,7 +92,7 @@
         "onco": true
       },
       {
-        "slug": "proteoglicani",
+        "slug": "metaboliti-fungini",
         "nome": "Glicoproteina APL (252 kDa)",
         "classe": "Glicoproteine",
         "note": "Ha legato il piombo e ridotto il danno epatico nel ratto.",
@@ -119,7 +104,7 @@
         "slug": "ergosterolo",
         "nome": "Ergosterolo, acido linoleico e trigliceridi (frazione esanica)",
         "classe": "Lipidi e steroli",
-        "note": "La frazione esanica inibisce in vitro la proteasi di HIV-1; l'ergosterolo e l'acido linoleico hanno effetto neuroprotettivo in cellule (e l'acido linoleico in C. elegans).",
+        "note": "La frazione esanica inibisce in vitro la proteasi di HIV-1; l'ergosterolo, composto presente nella specie, ha effetto neuroprotettivo in cellule come sostanza pura, e l'acido linoleico in cellule e in C. elegans.",
         "fonti": [
           "sillapachaiyaporn2019",
           "sillapachaiyaporn2022",
@@ -234,6 +219,16 @@
         "fonti": [
           "song2021"
         ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della durata delle crisi nel topo e neuroprotezione in cellule HT-22.",
+        "fonti": [
+          "gupta2019",
+          "sillapachaiyaporn2021",
+          "sillapachaiyaporn2022"
+        ]
       }
     ],
     "limiti": [
@@ -266,7 +261,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione con farmaci (anticoagulanti, chemioterapici, antidiabetici) documentata per questa specie. Il dato anticoagulante e antitrombinico si riferisce ad Auricularia auricula, non a questa specie. L'assenza di dati non equivale a sicurezza.",
+        "testo": "Nessuna interazione con farmaci (anticoagulanti, chemioterapici, antidiabetici) documentata per questa specie. Il dato anticoagulante e antitrombinico non è stato cercato in modo specifico per questa specie. L'assenza di dati non equivale a sicurezza.",
         "fonti": []
       }
     ],
@@ -288,13 +283,19 @@
         "fonti": [
           "sangphech2021"
         ]
+      },
+      {
+        "testo": "Nel topo il riassunto di uno studio riporta tossicità dell'estratto acquoso fino a 2000 mg/kg; la frase è ambigua e va verificata nel testo completo.",
+        "fonti": [
+          "gupta2019"
+        ]
       }
     ],
     "note": "Non è chiaro quanti dei casi dei focolai descritti riguardino A. polytricha: la fonte letta è l'unica che la nomina e non attribuisce i casi alla specie. Il rischio indicato dalla fonte riguarda i prodotti deteriorati, non il fungo sano e ben conservato."
   },
   "termini": [
     "polisaccaridi",
-    "proteoglicani",
+    "metaboliti-fungini",
     "ergosterolo",
     "acido-bongkrekico"
   ],

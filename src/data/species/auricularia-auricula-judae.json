@@ -13,7 +13,7 @@
     },
     {
       "nome": "Auricularia cornea / A. polytricha",
-      "nota": "Compaiono nella letteratura asiatica come specie distinte o come nomi alternativi; la sinonimia non è risolta nelle fonti consultate."
+      "nota": "A. polytricha ha una scheda separata; la sinonimia con A. cornea non è risolta nelle fonti consultate."
     }
   ],
   "nomiComuni": {
@@ -118,10 +118,9 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con dieta ricca di grassi: l'estratto etanolico allo 0,1-1% riduce i lipidi plasmatici e la steatosi epatica; in cellule 3T3-L1 sono stati studiati i meccanismi. Un polisaccaride idrosolubile irraggiato mostra attività anti-ipercolesterolemica nel topo.",
+        "sintesi": "Topi con dieta ricca di grassi: l'estratto etanolico allo 0,1-1% riduce i lipidi plasmatici e la steatosi epatica; in cellule 3T3-L1 sono stati studiati i meccanismi.",
         "fonti": [
-          "reza2015",
-          "li2022-35164371"
+          "reza2015"
         ]
       },
       {
@@ -149,8 +148,7 @@
         "sintesi": "Un solo piccolo studio randomizzato non in cieco (n=50, 8 settimane) con calo di circonferenza vita e trigliceridi; per i lipidi il resto sono dati su topi.",
         "fonti": [
           "son2025",
-          "reza2015",
-          "li2022-35164371"
+          "reza2015"
         ]
       },
       {

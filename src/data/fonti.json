@@ -12421,5 +12421,85 @@
     "pmid": "30684184",
     "verifica": "pubmed",
     "id": "rasalanavho2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gong W, Zeng Y, Li X, Zhao Z, Shen N, Zhou Y, et al. Molecular Profiling of Rice Straw Degradability Discrepancy in Stropharia rugosoannulata Core Germplasm. J Agric Food Chem. 2024;72(45):25379-25390.",
+    "anno": "2024",
+    "doi": "10.1021/acs.jafc.4c05965",
+    "pmid": "39480020",
+    "verifica": "pubmed",
+    "id": "gong2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tang S, Fan T, Jin L, Lei P, Shao C, Wu S, et al. Soil microbial diversity and functional capacity associated with the production of edible mushroom Stropharia rugosoannulata in croplands. PeerJ. 2022;10:e14130.",
+    "anno": "2022",
+    "doi": "10.7717/peerj.14130",
+    "pmid": "36213510",
+    "verifica": "pubmed",
+    "id": "tang2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhao J, Liu M, Xu J, Yang Z, Li Q, Cai C. Soil meso- and micro-fauna community in response to bamboo-fungus agroforestry management. Sci Rep. 2022;12:16392.",
+    "anno": "2022",
+    "doi": "10.1038/s41598-022-20738-y",
+    "pmid": "36180535",
+    "verifica": "pubmed",
+    "id": "zhao2022-36180535"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Lee CY, Park JE, Lee J, Kim JK, Ro HS. Development of new strains and related SCAR markers for an edible mushroom, Hypsizygus marmoreus. FEMS Microbiol Lett. 2012;327(1):54-59.",
+    "anno": "2012",
+    "doi": "10.1111/j.1574-6968.2011.02458.x",
+    "pmid": "22093038",
+    "verifica": "pubmed",
+    "id": "lee2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Teoh HL, Ahmad IS, Johari NMK, Aminudin N, Abdullah N. Antioxidant Properties and Yield of Wood Ear Mushroom, Auricularia polytricha (Agaricomycetes), Cultivated on Rubberwood Sawdust. Int J Med Mushrooms. 2018;20(4):369-380.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018025986",
+    "pmid": "29953397",
+    "verifica": "pubmed",
+    "id": "teoh2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Peng W, He X, Wang Y, Zhang Y, Ye X, Jia D, et al. A new species of Scytalidium causing slippery scar on cultivated Auricularia polytricha in China. FEMS Microbiol Lett. 2014;359(1):72-80.",
+    "anno": "2014",
+    "doi": "10.1111/1574-6968.12564",
+    "pmid": "25091557",
+    "verifica": "pubmed",
+    "id": "peng2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Qin Z, Wu N, Tarafder E, Mei S, Xie J, Li C, et al. Enhancing the Nutritional Value and Antioxidant Activity of Auricularia polytricha Through Efficient Utilization of Agricultural Waste. Int J Food Sci. 2025;2025:7257263.",
+    "anno": "2025",
+    "doi": "10.1155/ijfo/7257263",
+    "pmid": "41378177",
+    "verifica": "pubmed",
+    "id": "qin2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shamaruddin N, Tan ETT, Shin TY, Razali RM, Siva R. Comparison of Cooking Methods on Physicochemical and Sensory Properties of the Black Jelly Mushroom, Auricularia polytricha (Heterobasidiomycetes). Int J Med Mushrooms. 2021;23(7):41-49.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021038812",
+    "pmid": "34375517",
+    "verifica": "pubmed",
+    "id": "shamaruddin2021"
   }
 ]

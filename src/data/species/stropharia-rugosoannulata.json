@@ -12,16 +12,19 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il nome compare nella letteratura anche nelle varianti di scrittura «rugoso-annulata» e «rugosa-annulata» (il ceppo DSM11372 è citato così in uno studio del 1997): non sono sinonimi veri e propri. «King stropharia» e «wine cap» non sono stati trovati nei riassunti letti; nomi italiani, cinesi e giapponesi non confermati. Il genere Stropharia comprende specie psilocibiniche: i dati su di esse, e su Agrocybe e Auricularia citate negli stessi studi, non sono attribuiti a questa scheda. Una revisione congiunta con Macrolepiota procera non separa i dati per specie.",
+  "notaTassonomica": "Il nome compare nella letteratura anche nelle varianti di scrittura «rugoso-annulata» e «rugosa-annulata» (il ceppo DSM11372 è citato così in uno studio del 1997): non sono sinonimi veri e propri. «King stropharia» non è stato trovato nei riassunti letti; «wine cap» compare nel titolo di uno studio del 2012; nomi italiani, cinesi e giapponesi non confermati. I dati su Agrocybe e Auricularia citate negli stessi studi non sono attribuiti a questa scheda. Una revisione congiunta con Macrolepiota procera non separa i dati per specie.",
   "fontiNota": [
     "huang2025",
-    "wangq2025"
+    "wangq2025",
+    "gong2024",
+    "tang2022",
+    "zhao2022-36180535"
   ],
-  "sintesi": "Fungo coltivato su scala industriale in Cina (introdotto negli anni Ottanta) e in Europa, di sapore gradevole. Secondo una revisione è originario della Germania e non ha alcuna storia d'uso nei testi medicinali cinesi: le revisioni moderne parlano genericamente di «lunga storia culinaria e medicinale» senza citare testi. La ricerca è preclinica e riguarda soprattutto i polisaccaridi: in vitro antitumorali (colon), nel topo immunomodulanti e protettivi del fegato; peptidi inibitori dell'enzima di conversione dell'angiotensina in vitro. Non ci sono studi sull'uomo.",
+  "sintesi": "Fungo coltivato su scala industriale in Cina, dove è stato introdotto negli anni Ottanta secondo una revisione; di sapore gradevole. Nessun testo medicinale classico è stato trovato nelle fonti lette; due revisioni moderne parlano genericamente di «lunga storia culinaria e medicinale» senza citare testi. La ricerca è preclinica e riguarda soprattutto i polisaccaridi: in vitro antitumorali (colon), nel topo immunomodulanti e protettivi del fegato; peptidi inibitori dell'enzima di conversione dell'angiotensina in vitro. Non ci sono studi sull'uomo.",
   "ecologia": {
     "habitat": "Zone temperate dell'emisfero nord; l'habitat selvatico non è descritto nei riassunti letti.",
     "substrato": "Residui agricoli e forestali, paglia di riso e altri materiali lignocellulosici.",
-    "distribuzione": "Originaria della Germania secondo una revisione; diffusa in Europa, Stati Uniti e Cina (introdotta in Cina negli anni Ottanta).",
+    "distribuzione": "Zone temperate dell'emisfero nord secondo una revisione; coltivata per la prima volta in Germania, poi diffusa in Europa e negli Stati Uniti e introdotta in Cina negli anni Ottanta.",
     "coltivazione": "Coltivazione artificiale facile, raccomandata dalla FAO per i paesi in via di sviluppo; produzione industriale in Cina anche su terreni agricoli e nei boschi di bambù."
   },
   "partiUsate": [
@@ -46,7 +49,7 @@
     "Studi sull'uomo: nessuno (nessuno studio randomizzato, osservazionale, caso clinico o meta-analisi).",
     "Oncologia: nessuno studio su pazienti; solo cellule e un modello murino di immunosoppressione da ciclofosfamide.",
     "Cadmio nel corpo fruttifero consumato: non verificato; i dati riguardano il micelio in coltura.",
-    "Rischio di scambio con specie psilocibiniche del genere Stropharia e con altre specie: non trattato nelle fonti lette, da verificare.",
+    "Rischio di scambio con altre specie, comprese eventuali specie tossiche o psicoattive: non trattato nelle fonti lette, da verificare.",
     "Dosi e numero di animali non riportati nei riassunti di molti studi.",
     "Fonti lette solo come riassunto."
   ],
@@ -56,7 +59,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaridi (SRP, SRF-3, CASP-0..3 e altri)",
         "classe": "Polisaccaridi",
-        "note": "Classe più studiata; masse molecolari da 9,6 a 97,8 kDa nei riassunti letti. Attività antiossidanti, ipolipemizzanti, immunomodulanti, inibizione della lipasi pancreatica e antitumorali in vitro (dati preclinici). Un glucano con legame alfa-1,6 (SRP-1) ha attività antiossidante in vitro.",
+        "note": "Classe più studiata; masse molecolari da 11,1 a 97,8 kDa per i quattro polisaccaridi CASP-0..3 (altri preparati con valori diversi nei riassunti). Attività antiossidanti, ipolipemizzanti, immunomodulanti, inibizione della lipasi pancreatica e antitumorali in vitro (dati preclinici). La sigla SRP-1 indica preparati diversi: un glucano con legame alfa-1,6 con attività antiossidante in vitro e un polisaccaride studiato nel danno epatico da D-galattosio nel topo.",
         "fonti": [
           "xiao2026",
           "wenc2026",
@@ -105,7 +108,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi con immunosoppressione da ciclofosfamide: il polisaccaride migliora peso, indice della milza, fagocitosi e citochine (TNF-α, IL-1β, IL-6) e riduce il danno epatico. Topi con danno epatico da D-galattosio: il polisaccaride SRP-1 migliora peso, danno epatico e stress ossidativo (via Nrf2-NF-κB). Dosi e numero di animali non nei riassunti. Un polisaccaride (SRF-3) ha effetto ipolipemizzante: il modello non è descritto nel riassunto.",
+        "sintesi": "Topi con immunosoppressione da ciclofosfamide: il polisaccaride migliora peso, indice della milza, fagocitosi e citochine (TNF-α, IL-1β, IL-6) e riduce il danno epatico. Topi con danno epatico da D-galattosio: il polisaccaride SRP-1 migliora peso, danno epatico e stress ossidativo (via Nrf2-NF-κB). Dosi e numero di animali non nei riassunti. Un polisaccaride (SRF-3) ha effetto ipolipemizzante in un modello non descritto nel riassunto (non è detto se animale).",
         "fonti": [
           "wangl2025",
           "wangm2025",
@@ -115,7 +118,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule tumorali: HT-29 (colon) con quattro polisaccaridi omogenei; HepG2 e L1210 con la lectina; esopolisaccaridi di un ceppo in coltura sommersa con attività antitumorale e antiossidante. Inibizione della lipasi pancreatica (oltre 60% a 2,5 mg/mL); attività antiossidante e immunomodulante di 21 estratti.",
+        "sintesi": "Cellule tumorali: HT-29 (colon) con quattro polisaccaridi omogenei; HepG2 e L1210 con la lectina; esopolisaccaridi di un ceppo in coltura sommersa con attività antitumorale e antiossidante. Inibizione della lipasi pancreatica (oltre 60% a 2,5 mg/mL); attività antiossidante e immunomodulante di frazioni ottenute con 21 metodi di estrazione.",
         "fonti": [
           "liu2025-40081691",
           "zhang2014-25460311",
@@ -219,7 +222,7 @@
         ]
       }
     ],
-    "note": "Il genere Stropharia comprende specie psilocibiniche: il rischio di scambio con altre specie non è trattato nelle fonti lette ed è da verificare; non raccogliere a scopo alimentare senza identificazione certa. Altri studi (biodegradazione di farmaci e antibiotici, biofiltri) riguardano l'uso ambientale e non l'uso alimentare."
+    "note": "Il rischio di scambio con altre specie, comprese eventuali specie tossiche o psicoattive, non è trattato nelle fonti lette ed è da verificare: non raccogliere a scopo alimentare senza identificazione certa. Altri studi (biodegradazione di farmaci e antibiotici, biofiltri) riguardano l'uso ambientale e non l'uso alimentare."
   },
   "termini": [
     "polisaccaridi",
