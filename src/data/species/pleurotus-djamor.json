@@ -15,14 +15,19 @@
   "fontiNota": [
     "zervakis2019",
     "zeng2025-41426200",
-    "haroluna2019"
+    "haroluna2019",
+    "sindhu2023",
+    "medeiros2024",
+    "jayaseelan2024",
+    "oropeza2018",
+    "guleria2024"
   ],
-  "sintesi": "Fungo rosa coltivato in zone tropicali e subtropicali, di cui l'unico uso tradizionale documentato è alimentare, in Messico. La ricerca è preclinica: polisaccaridi e steroli con attività antiossidante e citotossica su cellule tumorali in vitro, polisaccaridi del micelio protettivi per reni e invecchiamento nel topo, riduzione del colesterolo nel ratto con un materiale nominato P. salmoneostramineus. Non esistono studi clinici. I rischi documentati riguardano la contaminazione del substrato (metalli, fluoro, selenio).",
+  "sintesi": "Fungo rosa del complesso P. djamor, diffuso nelle regioni tropicali e subtropicali e coltivato, di cui l'unico uso tradizionale documentato è alimentare, in Messico. La ricerca è preclinica: polisaccaridi e steroli con attività antiossidante e citotossica su cellule tumorali in vitro, polisaccaridi del micelio protettivi per reni e invecchiamento nel topo, un'azione antiparassitaria in vitro su coccidi e larve di nematode. Non esistono studi clinici. I rischi documentati riguardano la contaminazione del substrato (metalli, fluoro, selenio).",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Legno morto per un ceppo selvatico; in coltivazione trucioli di segatura, bagassa di canna, foglie di banana, paglia di grano e di riso, cocco.",
     "distribuzione": "Complesso diffuso nelle regioni tropicali e subtropicali con distribuzione cosmopolita (materiale di Kenya e Nigeria citato); segnalazioni in India, Thailandia e Messico.",
-    "coltivazione": "Fruttificazione a 25-28 °C e umidità 70-80%, maturazione in 4-5 giorni su segatura; coltivazione su substrati agricoli di scarto."
+    "coltivazione": "Fruttificazione a 25-28 °C e umidità 70-80%, maturazione in 4-5 giorni su segatura (materiale nominato var. fuscopruinosus / var. roseus); coltivazione su substrati agricoli di scarto."
   },
   "partiUsate": [
     {
@@ -53,7 +58,7 @@
     "Studi sull'uomo: nessuno (nessuno studio randomizzato, osservazionale o revisione sistematica su P. djamor). I soli dati sull'uomo riguardano l'esposizione ambientale (metalli, fluoro, selenio).",
     "Oncologia: solo studi in vitro su linee cellulari; nessun dato clinico né sull'interazione con terapie oncologiche.",
     "Dosi e numero di animali non riportati in diversi riassunti; titoli e autori troncati in alcune fonti: da verificare su PubMed.",
-    "Fonti lette solo come riassunto; circa 100 record di PubMed per il nome, ne sono stati letti circa 40."
+    "Fonti lette solo come riassunto; 102 record PubMed per il nome: letti i metadati di circa 60 e il riassunto di quelli inclusi."
   ],
   "ricerca": {
     "composti": [
@@ -91,7 +96,7 @@
         "slug": "steroli",
         "nome": "Steroli (ergosta-5,7,22-trien-3β-olo, 5,8-epidiossi-ergosta-6,22-dien-3β-olo)",
         "classe": "Steroli",
-        "note": "Isolati dalla varietà roseus (rango da verificare); antiossidanti in vitro comparabili all'α-tocoferolo; inducono apoptosi in cellule MDA-MB-231 ed EL4.",
+        "note": "Isolati da materiale nominato var. roseus (rango da verificare); antiossidanti in vitro comparabili all'α-tocoferolo; inducono apoptosi in cellule MDA-MB-231 ed EL4.",
         "fonti": [
           "jagadeesh2020"
         ],
@@ -130,16 +135,22 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Mosche della frutta con dieta al 5 e 20% di funghi: il ceppo ECS-0142 ha il maggior potere antiossidante, ma alte concentrazioni riducono la durata della vita (modello insetto). Un estratto acquoso del micelio è attivo contro i coccidi del coniglio (ocisti vitali 30,3% contro 93% del controllo, 23,1% con toltrazuril, a 10 µg/mL). Estratti idroalcolici letali per le larve di Haemonchus contortus (98,7% a 320 mg/mL).",
+        "sintesi": "Mosche della frutta con dieta al 5 e 20% di funghi: il ceppo ECS-0142 ha il maggior potere antiossidante, ma alte concentrazioni riducono la durata della vita (modello insetto).",
         "fonti": [
-          "sanchez2015",
+          "sanchez2015"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Un estratto acquoso del micelio è attivo in vitro contro i coccidi del coniglio (oocisti vitali 30,3% contro 93% del controllo, 23,1% con toltrazuril, a 10 µg/mL; lo studio ha anche una parte in vivo i cui risultati non sono nel riassunto). Estratti idroalcolici letali per le larve di Haemonchus contortus (98,7% a 320 mg/mL), non attivi sulle uova.",
+        "fonti": [
           "dunstand2026",
           "pinedaalegria2017"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule tumorali (PA1, MDA-MB-231, EL4, MCF7, B16-F10, A549, SW480); attività antimicrobica, antiossidante e protettiva del DNA di estratti da substrati diversi; estratto con attività ipoglicemizzante su epatociti di pollo; polisaccaridi antiossidanti e antinfiammatori.",
+        "sintesi": "Cellule tumorali (PA1, MDA-MB-231, EL4, MCF7, B16-F10; per inci2023 le linee non sono riportate nel riassunto); attività antimicrobica, antiossidante e protettiva del DNA di estratti da substrati diversi; estratto con attività ipoglicemizzante su epatociti di pollo; polisaccaridi antiossidanti e antinfiammatori.",
         "fonti": [
           "illuri2022",
           "inci2023",
@@ -169,14 +180,6 @@
         "sintesi": "Minore danno renale e fibrosi nel topo con insufficienza da adenina (polisaccaride fosforilato).",
         "fonti": [
           "li2021-33359803"
-        ]
-      },
-      {
-        "area": "metabolico",
-        "livello": "preclinica",
-        "sintesi": "Riduzione di colesterolo e trigliceridi nel ratto con un materiale nominato P. salmoneostramineus.",
-        "fonti": [
-          "yoon2012"
         ]
       },
       {
@@ -223,6 +226,13 @@
           "li2021-33359803",
           "yoon2012",
           "govindan2026"
+        ]
+      },
+      {
+        "testo": "Nella mosca della frutta alte concentrazioni di fungo nella dieta riducono la durata della vita (modello insetto). Nel ratto ipercolesterolemico, un materiale nominato P. salmoneostramineus nel riassunto non ha dato effetti avversi sui parametri epatici e renali.",
+        "fonti": [
+          "sanchez2015",
+          "yoon2012"
         ]
       },
       {

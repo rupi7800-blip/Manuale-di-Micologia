@@ -13,7 +13,7 @@
     "en": [],
     "zh": [
       {
-        "hanzi": "桑黄",
+        "hanzi": "桑黄 (nome di gruppo, non specifico di questa specie)",
         "pinyin": "sāng huáng"
       }
     ],
@@ -23,13 +23,15 @@
   "fontiNota": [
     "shen2021",
     "wang2023-36836356",
-    "du2007"
+    "du2007",
+    "zhou2023-37896027",
+    "fu2023"
   ],
-  "sintesi": "Fungo legnoso dell'Asia orientale, indicato come uno dei «Sanghuang»: nome che copre più specie, con rischio di scambio alto. Gli usi tradizionali (cinese, coreano) sono citati solo in rassegne moderne, senza testi classici letti. La ricerca è preclinica: polifenoli (osmundacetone, hispidina) e polisaccaridi con attività antitumorale, immunomodulante, antinfiammatoria e metabolica in cellule e nel topo. Non ci sono studi sull'uomo.",
+  "sintesi": "Fungo legnoso indicato come uno dei «Sanghuang»: nome che copre più specie, con rischio di scambio alto. Gli usi tradizionali (cinese, coreano) sono citati solo in rassegne moderne, senza testi classici letti. La ricerca è preclinica: polifenoli (osmundacetone, hispidina) e polisaccaridi con attività antitumorale, immunomodulante, antinfiammatoria e metabolica in cellule e nel topo. Non ci sono studi sull'uomo.",
   "ecologia": {
-    "habitat": "Fungo legnoso; uno studio lo descrive su gelso; ceppo selvatico raccolto in una riserva naturale dello Heilongjiang.",
+    "habitat": "Fungo legnoso; uno studio lo descrive su gelso (un solo studio; identità della specie non verificata); ceppo selvatico raccolto in una riserva naturale dello Heilongjiang.",
     "substrato": "Legno; coltivato su segatura o su tronchi.",
-    "distribuzione": "Asia orientale; ceppi selvatici studiati in Cina.",
+    "distribuzione": "Non descritta nei riassunti letti; i ceppi selvatici studiati provengono dalla Cina (Heilongjiang).",
     "coltivazione": "Coltivazione su segatura o su tronchi; colture in fermentazione liquida e solida."
   },
   "partiUsate": [
@@ -66,10 +68,15 @@
     },
     {
       "tradizione": "mtc",
-      "sintesi": "Una fonte moderna cita genericamente l'uso nella medicina tradizionale cinese; un'altra riferisce l'uso in Asia per diabete, ipertensione, ipercolesterolemia e cancro, senza testo classico né dose; una terza cita l'uso in medicina popolare per diverse malattie e per malattia infiammatoria intestinale e gastroenterite, senza tradizione di origine. Il nome «Sanghuang» designa più specie: l'attribuzione alla sola S. baumii è da confermare. Certezza bassa.",
+      "sintesi": "Una fonte moderna (studio sul cancro del polmone) cita genericamente l'uso nella medicina tradizionale cinese, senza testo classico, preparazione né dose. Il nome «Sanghuang» designa più specie: attribuzione alla sola S. baumii da confermare. Certezza bassa.",
+      "usi": []
+    },
+    {
+      "tradizione": "locale",
+      "sintesi": "Fonti moderne riferiscono un uso tradizionale generico in Asia per diabete, ipertensione, ipercolesterolemia e cancro, e un uso in medicina popolare per malattia infiammatoria intestinale e gastroenterite, senza indicare tradizione, testo o dose. Certezza bassa.",
       "usi": [
         {
-          "uso": "Diabete, ipertensione, ipercolesterolemia e cancro (rassegna introduttiva moderna; senza testo classico né dose).",
+          "uso": "Diabete, ipertensione, ipercolesterolemia e cancro (rassegna introduttiva moderna; tradizione non indicata).",
           "aree": [
             "metabolico",
             "oncologico"
@@ -78,6 +85,15 @@
             "ullah2021"
           ],
           "onco": true
+        },
+        {
+          "uso": "Malattia infiammatoria intestinale e gastroenterite (tradizione non indicata).",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "sun2021-34127216"
+          ]
         }
       ]
     }
@@ -85,7 +101,7 @@
   "lacune": [
     "Uso tradizionale: nessun riscontro in PubMed per testi classici (Shennong Bencao Jing, Bencao Gangmu, Donguibogam, kampo, Honzo) né per tradizioni ayurvedica, tibetana, unani, europea, russa o sciamanica; i riscontri sono solo generici e di fonti moderne, e il nome «Sanghuang» designa più specie.",
     "Natura, sapore, meridiano, preparazione e dose tradizionali: non riportati nei riassunti letti.",
-    "Nomi giapponesi e coreani specifici non confermati; nome «Inonotus baumii» e sinonimia con Phellinus baumii: da verificare su Index Fungorum o MycoBank.",
+    "Nomi giapponesi e coreani specifici non confermati; «Inonotus baumii» come sinonimo: da verificare su Index Fungorum o MycoBank (Phellinus baumii è il basionimo).",
     "Identità della specie: gli studi anteriori al 2021 possono non distinguere S. baumii da S. subbaumii; il metodo di identificazione di ogni studio va letto.",
     "Studi sull'uomo: nessuno. Uno studio usa la flora intestinale di pazienti con diabete di tipo 2 in fermentazione in vitro: non è uno studio su persone che assumono il fungo.",
     "Oncologia: nessuno studio su pazienti; solo cellule e topo.",
@@ -98,7 +114,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaridi (PPB, PPB-2, SHPS-1, PBMP_1)",
         "classe": "Polisaccaridi",
-        "note": "Attività antitumorale e immunomodulante in vitro (PPB su cellule HeLa e SGC-7901, G0/G1 e S), ipoglicemizzante ed epatoprotettiva nel topo (PPB-2), antinfiammatoria in vitro. Struttura variabile tra lotti e fonti.",
+        "note": "Attività antitumorale e immunomodulante in vitro (PPB su cellule HeLa e SGC-7901, G0/G1 e S), ipoglicemizzante in vitro ed epatoprotettiva nel topo (PPB-2), antinfiammatoria in vitro. Struttura variabile tra lotti e fonti.",
         "fonti": [
           "liu2016",
           "zhang2019-30772409",
@@ -120,7 +136,7 @@
       },
       {
         "slug": "fenoli",
-        "nome": "Phellibaumine, phelligridina D, davallialattone",
+        "nome": "Phellibaumine, phelligridina D (origine da verificare), davallialattone",
         "classe": "Polifenoli",
         "note": "Phellibaumine e derivati dell'hispidina inibiscono NF-κB in vitro; phelligridina D antinfiammatoria; davallialattone antiossidante in vitro.",
         "fonti": [
@@ -131,12 +147,20 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Triterpenoidi, flavonoidi e sesquiterpeni (bauminene)",
+        "nome": "Triterpenoidi e flavonoidi",
         "classe": "Vari",
-        "note": "Triterpenoidi citati come attivi; flavonoidi in mezzo definito; bauminene e altri sesquiterpeni inibitori dell'alfa-glucosidasi in vitro.",
+        "note": "Triterpenoidi citati come attivi; flavonoidi in mezzo definito.",
         "fonti": [
           "tong2025",
-          "wangS2022",
+          "wangS2022"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Bauminene e altri sesquiterpeni",
+        "classe": "Sesquiterpeni",
+        "note": "Il bauminene è un inibitore dell'alfa-glucosidasi in vitro (hu2025); altri sesquiterpeni mostrano lieve attività antibatterica e antiossidante (zheng2025).",
+        "fonti": [
           "hu2025-38179617",
           "zheng2025-39952578"
         ]

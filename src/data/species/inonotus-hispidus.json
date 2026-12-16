@@ -21,13 +21,16 @@
     "ding2025",
     "tang2022-36147857",
     "wang2023-37519891",
-    "gafforov2025"
+    "gafforov2025",
+    "gao2024-39296298",
+    "li2022d",
+    "wang2025-41211921"
   ],
   "sintesi": "Fungo legnoso parassita o saprotrofo di latifoglie, usato in Cina come medicinale e commestibile, noto come «Sanghuang» (nome condiviso con altre specie). Gli studi moderni citano un uso tradizionale per tumori, malattie della mammella, melasma, diabete, gotta e artrite, senza testi classici letti (il Bencao Gangmu è citato da una fonte moderna per la melasma). La ricerca è preclinica: polisaccaridi, polifenoli (hispidina) e melanina in modelli di obesità, diabete, danno epatico da alcol, e estratti con effetto antitumorale in vitro e nel topo. L'unico dato clinico, sulla parodontite, riguarda un polipeptide e ha un disegno non riportato nel riassunto. Nessuno studio clinico oncologico.",
   "ecologia": {
     "habitat": "Parassita o saprotrofo del legno di latifoglie, a marciume bianco; patogeno di varie piante ospiti.",
     "substrato": "Legno di latifoglie; ospiti riportati: Morus alba (considerato autentico per il Sanghuang tradizionale), Ulmus macrocarpa, Fraxinus mandshurica, Acer truncatum, Ziziphus jujuba, Malus pumila.",
-    "distribuzione": "Cina (Jilin, Xinjiang, Shandong, Hebei), Asia centrale, dove è tra le specie più diffuse, e Grecia (segnalato su melo e gelso).",
+    "distribuzione": "Cina (Jilin, Xinjiang, Shandong, Hebei), Asia centrale, dove è tra le specie più diffuse; altre aree non descritte nei riassunti letti.",
     "coltivazione": "Coltivato su trucioli o in fermentazione liquida; una fonte lo indica come unica specie del suo genere coltivata con successo (da verificare)."
   },
   "partiUsate": [
@@ -97,6 +100,7 @@
     "Oncologia: nessuno studio su pazienti; solo cellule, topo e analisi in silico.",
     "Dosi e numero di animali non riportati in molti riassunti; gran parte degli studi viene da pochi gruppi cinesi.",
     "Metalli pesanti: uno studio misura metalli in 15 funghi selvatici, ma il dato non è separabile per I. hispidus.",
+    "Correzione (PMID 36421319) di wang2022-36009965 non letta.",
     "Fonti lette solo come riassunto; di 40 record ne sono stati letti i metadati e il riassunto, molti altri non sono stati inclusi."
   ],
   "ricerca": {
@@ -105,7 +109,7 @@
         "slug": "hispidina",
         "nome": "Hispidina",
         "classe": "Polifenoli (stirilpironi)",
-        "note": "Principale polifenolo dell'estratto etanolico (159,56 su 219,01 µg/g di peso secco in uno studio); attività antiossidante in vitro, inibizione della perossidasi tiroidea in vitro e in silico (IC50 23 µg/mL) e effetto antitumorale su cellule Saos2 in vitro e in silico.",
+        "note": "Principale polifenolo dell'estratto etanolico (159,56 su 219,01 µg/g di peso secco in uno studio); attività antiossidante in vitro, inibizione della perossidasi tiroidea in vitro e in silico (IC50 23 µg/mL) e effetto antitumorale su cellule Saos2 in vitro e in silico. Origine del composto e tipo di perossidasi da verificare.",
         "fonti": [
           "zan2011",
           "benarous2024",
@@ -129,7 +133,7 @@
         "slug": "metaboliti-fungini",
         "nome": "(4S,5S)-4-idrossi-3,5-dimetossicicloes-2-enone (HDE)",
         "classe": "Chetone ciclico",
-        "note": "Inibisce le cellule HepG2 (IC50 7,9 µg/mL) e la crescita tumorale nel topo H22 senza danno agli organi.",
+        "note": "Inibisce le cellule HepG2 (IC50 7,9 µg/mL) e la crescita tumorale nel topo H22 organi senza differenze di peso.",
         "fonti": [
           "yang2019-30606981"
         ],
@@ -161,7 +165,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Estratti di etere di petrolio e frazioni inibiscono la crescita tumorale nel topo H22 e inducono apoptosi in cellule; nel carcinoma colorettale (topi Apc Min/+) il fungo e le spore riducono l'infiammazione e la crescita; nel carcinoma renale su topi xenotrapiantati il meccanismo è studiato in silico e in vivo. Dati preclinici.",
+        "testo": "Estratti di etere di petrolio e frazioni inibiscono la crescita tumorale nel topo H22 e inducono apoptosi in cellule; nel carcinoma colorettale (topi Apc Min/+) la polvere di spore riduce l'infiammazione e la crescita; nel carcinoma renale su topi xenotrapiantati il meccanismo è studiato in silico e in vivo. Dati preclinici.",
         "fonti": [
           "yang2019-30606981",
           "li2022a",
@@ -172,7 +176,7 @@
         "onco": true
       },
       {
-        "testo": "Nel topo con dieta ricca di grassi i polisaccaridi riducono lipidi, danno epatico e infiammazione via Nrf2/NF-κB e modulano il microbiota.",
+        "testo": "Nel topo con dieta ricca di grassi I. hispidus (preparato non specificato nel riassunto) riduce lipidi, danno epatico e infiammazione via Nrf2/NF-κB; nel topo diabetico (dieta ricca di grassi più streptozotocina) un estratto etanolico migliora il metabolismo glucidico e modula il microbiota.",
         "fonti": [
           "zhang2022-36079733",
           "li2025-41033475"
@@ -218,7 +222,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule tumorali: HeLa (frazione di micelio), HepG2, MCF-7, 4T1, Saos2, cellule renali 769-P e ACHN; nanoparticelle di selenio; attività immunomodulante su macrofagi RAW264.7; attività antiossidante e neurotrofica su PC-12 e BV-2; digestione lipidica in vitro.",
+        "sintesi": "Cellule tumorali: HeLa (frazione di micelio), HepG2, MCF-7, 4T1, Saos2, cellule renali 769-P e ACHN; nanoparticelle di selenio (preparato sperimentale); attività immunomodulante su macrofagi RAW264.7; attività antiossidante e neurotrofica su PC-12 e BV-2; digestione lipidica in vitro.",
         "fonti": [
           "tang2023",
           "xu2025-40811888",
@@ -234,11 +238,10 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisione dei metaboliti e delle attività farmacologiche (polifenoli e triterpenoidi con attività anticancro, antinfiammatoria, antiossidante, antimicrobica e inibitoria di enzimi, quasi tutte in vitro o nell'animale) e revisione sull'ispolone da più specie (dati in vitro e sull'animale).",
+        "sintesi": "Revisione dei metaboliti e delle attività farmacologiche (polifenoli e triterpenoidi con attività anticancro, antinfiammatoria, antiossidante, antimicrobica e inibitoria di enzimi, quasi tutte in vitro o nell'animale) e revisione sull'ispolone, composto di più specie (dati in vitro e sull'animale).",
         "fonti": [
           "wang2022-36009965",
-          "aanniz2024",
-          "paul2019"
+          "aanniz2024"
         ],
         "onco": true
       }
@@ -328,11 +331,13 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Nei modelli animali citati nessun effetto avverso evidente; in uno studio sul carcinoma renale non risposte tossiche sistemiche; in uno studio sul topo H22 organi senza differenze di peso. Le previsioni di non tossicità in silico dell'idrospirone e della hispidina sono previsioni, non dati sperimentali.",
+        "testo": "In alcuni studi animali (H22, iperplasia mammaria, carcinoma renale) nessun effetto avverso riportato; gli altri riassunti non ne parlano. Le previsioni di non tossicità in silico dell'idrospirone e della hispidina sono previsioni, non dati sperimentali.",
         "fonti": [
           "wei2026-42206177",
           "yang2019-30606981",
-          "benarous2024"
+          "li2022b",
+          "han2024-37797875",
+          "benarous2021"
         ]
       },
       {

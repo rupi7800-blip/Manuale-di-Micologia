@@ -13319,5 +13319,105 @@
     "pmid": "26709257",
     "verifica": "pubmed",
     "id": "hong2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sindhu S, Theradimani M, Vellaikumar S, Paramasivam M, Ramamoorthy V. Development of novel rapid-growing and delicious Pleurotus djamor strains through hybridization. Arch Microbiol. 2023;206(1):13.",
+    "anno": "2023",
+    "doi": "10.1007/s00203-023-03739-x",
+    "pmid": "38070036",
+    "verifica": "pubmed",
+    "id": "sindhu2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Medeiros RL, Andrade GM, Crispim RB, Silva NNDS, Silva SAD, Souza HAN, et al. Nutritional and antioxidant potential of Pleurotus djamor (Rumph. ex Fr.) Boedijn produced on agronomic wastes banana leaves and sugarcane bagasse substrates. Braz J Microbiol. 2024;55(2):1117-1129.",
+    "anno": "2024",
+    "doi": "10.1007/s42770-024-01336-8",
+    "pmid": "38647869",
+    "verifica": "pubmed",
+    "id": "medeiros2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jayaseelan P, Rajan A, Banerjee R. An enhanced productivity of pink oyster mushroom with improved nutritional profile, characterization and attempt for commercial exploitation. J Sci Food Agric. 2024;104(9):5305-5314.",
+    "anno": "2024",
+    "doi": "10.1002/jsfa.13399",
+    "pmid": "38380983",
+    "verifica": "pubmed",
+    "id": "jayaseelan2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Oropeza-Guerrero MP, Santos-Sánchez NF, Salas-Coronado R, Valadez-Blanco R, Hernández-Carlos B, Guadarrama-Mendoza PC. Productivity and Antioxidant Activity of Wild, Reconstituted, and Hybrid Strains of the Pink Oyster Mushroom, Pleurotus djamor (Agaricomycetes), from Mexico. Int J Med Mushrooms. 2018;20(7):607-621.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018026382",
+    "pmid": "30055553",
+    "verifica": "pubmed",
+    "id": "oropeza2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Guleria S, Jandaik S, Thakur P. Taxonomic Identification and Nutritional Profiling of Wild Isolates of the Pink Oyster Mushroom Pleurotus djamor (Agaricomycetes) [titolo troncato nei metadati: da completare]. Int J Med Mushrooms. 2024;26(7):75-84.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024053282",
+    "pmid": "38884265",
+    "verifica": "pubmed",
+    "id": "guleria2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gao Y, Li X, Xu H, Sun H, Zhang J, Wu X, Fu J. Response surface methodology-based optimization of Inonotus hispidus' liquid fermentation medium and evaluation of its exopolysaccharide activities. Front Microbiol. 2024;15:1456461.",
+    "anno": "2024",
+    "doi": "10.3389/fmicb.2024.1456461",
+    "pmid": "39296298",
+    "verifica": "pubmed",
+    "id": "gao2024-39296298"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li Z, Bao H. Comparative Analysis of Metabolic Compositions and Trace Elements of Inonotus hispidus Mushroom Grown on Five Different Tree Species. ACS Omega. 2022;7(11):9343-9358.",
+    "anno": "2022",
+    "doi": "10.1021/acsomega.1c06226",
+    "pmid": "35350328",
+    "verifica": "pubmed",
+    "id": "li2022d"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang Q, Bao H. Integrated metagenomics and metabolomics reveal the dynamic mechanism in the rhizosphere soil of Morus alba L. and Fraxinus mandshurica Rupr. with Inonotus hispidus. Appl Environ Microbiol. 2025;91(12):e0125125.",
+    "anno": "2025",
+    "doi": "10.1128/aem.01251-25",
+    "pmid": "41211921",
+    "verifica": "pubmed",
+    "id": "wang2025-41211921"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhou Z, Liang S, Zou X, et al. Determination of Phenolic Acids Using Ultra-High-Performance Liquid Chromatography Coupled with Triple Quadrupole (UHPLC-QqQ) in Fruiting Bodies of Sanghuangporus baumii (Pilát) L.W. Zhou and Y.C. Dai. Plants (Basel). 2023;12(20):3565.",
+    "anno": "2023",
+    "doi": "10.3390/plants12203565",
+    "pmid": "37896027",
+    "verifica": "pubmed",
+    "id": "zhou2023-37896027"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Fu L, Song J, Lu N, Yan J, Lin J, Wang W. Effects of Cultivation Methods on the Nutritional Content, Active Component Content, and Antioxidant Activity of Fruiting Bodies of Sanghuangporus baumii (Agaricomycetes). Int J Med Mushrooms. 2023;25(7):45-54.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023048534",
+    "pmid": "37585315",
+    "verifica": "pubmed",
+    "id": "fu2023"
   }
 ]
