@@ -12,7 +12,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "È un lichene, cioè un'associazione simbiotica tra un fungo e un'alga verde, non un fungo in senso stretto: la scheda descrive il «tallo» intero. Cetraria ericetorum è una specie sorella difficile da distinguere (insieme formano il complesso C. islandica; il codice a barre del DNA RPB2 le distingue, nrITS no): un'etichetta commerciale può non corrispondere al contenuto. Il nome italiano «lichene islandico» e nomi cinesi e giapponesi non sono confermati da fonti lette; nessun sinonimo confermato. Il termine «liquenina» è reso nelle fonti come lichenan.",
+  "notaTassonomica": "È un lichene, cioè un'associazione simbiotica tra un fungo e un'alga verde, non un fungo in senso stretto: la scheda descrive il «tallo» intero. Cetraria ericetorum è una specie sorella difficile da distinguere (insieme formano il complesso C. islandica; il codice a barre del DNA RPB2 le distingue, nrITS no): un'etichetta commerciale può non corrispondere al contenuto. Il nome italiano «lichene islandico» e nomi cinesi e giapponesi non sono confermati da fonti lette; nessun sinonimo confermato. Il termine «lichenina» è reso nelle fonti come lichenan.",
   "fontiNota": [
     "sanchez2022",
     "xu2016",
@@ -39,7 +39,7 @@
     "lu2025",
     "puodziuniene2005"
   ],
-  "sintesi": "Lichene terricolo dei climi freddi, usato da secoli come demulcente (emolliente) per irritazione di bocca e gola e tosse secca e per la perdita temporanea di appetito, e in tempi antichi come cibo di emergenza dopo bollitura e ammollo con cenere. La ricerca moderna riguarda i polisaccaridi (lichenan, isolichenan, un galattomannano) e gli acidi lichenici, con effetti immunomodulanti in vitro e nel ratto. Non ho trovato studi clinici su pastiglie o sciroppi. L'isolichenan è un principio attivo di pastiglie per la tosse, ma senza dati di efficacia nel riassunto letto. Rischi: il tallo crudo è tossico nel topo, e accumula metalli e polonio-210.",
+  "sintesi": "Lichene terricolo dei climi freddi, usato da secoli come demulcente (emolliente) per irritazione di bocca e gola e tosse secca e per la perdita temporanea di appetito, e in tempi antichi come cibo di emergenza dopo bollitura e ammollo con cenere. La ricerca moderna riguarda i polisaccaridi (lichenan, isolichenan, un galattomannano) e gli acidi lichenici, con effetti immunomodulanti in vitro e nel ratto. Nessuno studio clinico su pastiglie o sciroppi nelle fonti lette. L'isolichenan è un principio attivo di pastiglie per la tosse, ma senza dati di efficacia nel riassunto letto. Rischi: il lichene non trattato (Cetraria e Cladonia insieme) è tossico nel topo, e accumula metalli e polonio-210.",
   "ecologia": {
     "habitat": "Lichene terricolo di suoli esposti al sole in ecosistemi boreali, subartici e alpini.",
     "substrato": "Suolo.",
@@ -88,8 +88,8 @@
     "Uso tradizionale: nessun passo di erbari rinascimentali, farmacopee o testi di Dioscoride, Plinio, islandesi o scandinavi è stato letto; la tradizione islandese e scandinava non è confermata dai riassunti (l'uso come cibo di emergenza non indica l'area).",
     "Nomi italiano, cinese e giapponese: non confermati.",
     "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato su pastiglie, sciroppi o tisane; l'efficacia sulla tosse non è documentata nelle fonti lette.",
-    "Oncologia: solo studi in vitro su singole sostanze (acido protolichesterinico); nessun dato su animali con tumore né su pazienti.",
-    "Epatotossicità: nessun dato specifico su C. islandica; i dati su altri licheni non vanno attribuiti. L'acido usnico è presente nel genere ma i suoi effetti non vanno attribuiti a C. islandica senza dati.",
+    "Oncologia: solo studi in vitro (acido protolichesterinico; estratti in uno screening di licheni); nessun dato su animali con tumore né su pazienti.",
+    "Epatotossicità: nessun dato specifico su C. islandica; i dati su acido usnico e altri licheni non vanno attribuiti a questa specie.",
     "Dosi e preparazioni tradizionali: nessuna fonte letta.",
     "Fonti lette solo come riassunto."
   ],
@@ -97,7 +97,7 @@
     "composti": [
       {
         "slug": "polisaccaridi",
-        "nome": "Lichenan (β-1,3/1,4-glucano, «liquenina»)",
+        "nome": "Lichenan (β-1,3/1,4-glucano, «lichenina»)",
         "classe": "Polisaccaridi",
         "note": "Peso molecolare 275 kDa, rapporto β-1,3/1,4 di 1:3; a 100 µg/mL induce la differenziazione dei cheratinociti umani in vitro; è il principale responsabile dell'aumento di IL-10 dell'estratto acquoso in cellule dendritiche umane.",
         "fonti": [
@@ -157,27 +157,31 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Ratti con artrite indotta da antigene: l'estratto acquoso, dato per via sottocutanea, riduce l'artrite rispetto alla soluzione salina (via non orale). Topi: il galattomannano stimola la clearance del carbone.",
+        "sintesi": "Ratti con artrite indotta da antigene: l'estratto acquoso, dato per via sottocutanea, riduce l'artrite. Ratti diabetici (streptozotocina): l'estratto acquoso a 250-500 mg/kg/die per 2 settimane, per via intraperitoneale, non ha mostrato effetti dannosi sui parametri studiati ma non ha protetto da danni diabetici al rene. Topi: il galattomannano stimola la clearance del carbone.",
         "fonti": [
           "freysdottir2008",
-          "ingolfsdottir1994"
+          "ingolfsdottir1994",
+          "bakir2015"
         ]
       },
       {
         "tipo": "animale",
-        "sintesi": "Studio di tossicità: il lichene crudo o solo brevemente bollito, in miscele al 50 e 25% nel mangime, è risultato letale per il topo; con l'ammollo in cenere dopo la bollitura il topo ha tollerato Cetraria discretamente per 3 settimane. Il test sul ratto di 3 mesi è stato fatto con Cladonia (non con C. islandica): reni con alterazioni da lieve intossicazione da metalli e proteine nelle urine.",
+        "sintesi": "Studio di tossicità su Cetraria e Cladonia: i licheni non trattati o solo brevemente bolliti, in miscele al 50 e 25% nel mangime, erano letali per il topo; con l'ammollo in cenere dopo la bollitura il topo ha tollerato Cetraria (non Cladonia) discretamente per 3 settimane. Il test sul ratto di 3 mesi era con Cladonia (reni con alterazioni da lieve intossicazione da metalli, piombo alto), non attribuibile a C. islandica.",
         "fonti": [
           "airaksinen1986"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule dendritiche, cheratinociti e cellule tumorali (A549) con estratti e singoli composti (lichenan, acido protolichesterinico, depsidoni); attività antibatterica di acidi lichenici verso MRSA in un vaglio di licheni alpini.",
+        "sintesi": "Cellule dendritiche, cheratinociti e cellule tumorali (A549) con estratti e singoli composti (lichenan, acido protolichesterinico, depsidoni); attività antibatterica di acidi lichenici verso MRSA in un vaglio di licheni alpini. Estratto di C. islandica tra quelli antiproliferativi su linee tumorali in uno screening in vitro (Kello 2023); sangue umano in vitro e attività anti-influenzale in altri studi.",
         "fonti": [
           "freysdottir2008",
           "zacharski2018",
           "thorsteinsdottir2016",
-          "lu2025"
+          "lu2025",
+          "kello2023",
+          "colak2013",
+          "makarevich2023"
         ],
         "onco": true
       },
@@ -212,17 +216,17 @@
     ],
     "limiti": [
       "Nessuno studio clinico: prove solo in vitro e sul ratto o sul topo.",
-      "L'estratto del ratto è stato dato per via sottocutanea, non per bocca.",
+      "Il lichenan e l'estratto acquoso sono stati dati per via sottocutanea (artrite) o intraperitoneale (ratti diabetici), non per bocca.",
       "Il complesso C. islandica / C. ericetorum rende incerta l'identità dei materiali.",
       "Nessun testo storico letto.",
       "Fonti lette solo come riassunto."
     ]
   },
   "sicurezza": {
-    "sintesi": "Il tallo crudo contiene acidi lichenici amari e potenzialmente tossici e accumula metalli e polonio-210: la preparazione tradizionale (bollitura e ammollo con cenere) riduce la tossicità nel topo e il decotto contiene molto meno metalli del lichene secco. Non esistono dati su gravidanza, bambini o interazioni.",
+    "sintesi": "Il lichene non trattato è risultato tossico nel topo (con Cladonia) e contiene acidi lichenici amari; accumula metalli e polonio-210. La bollitura con ammollo in cenere ha ridotto la tossicità nel topo, e nel decotto le concentrazioni di metalli sono inferiori a quelle del secco, con quota trasferita dal 2% (rame) al 95% (zinco). Nessun dato su gravidanza, bambini o interazioni.",
     "controindicazioni": [
       {
-        "testo": "Non consumare il lichene crudo o appena bollito: nel topo, miscele al 50 e 25% nel mangime sono state letali.",
+        "testo": "Non consumare il lichene non trattato: nel topo le miscele al 50 e 25% nel mangime (Cetraria e Cladonia testati insieme) sono state letali senza ammollo in cenere.",
         "fonti": [
           "airaksinen1986"
         ]
@@ -248,7 +252,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione con farmaci documentata. Il lichenan modula in vitro la secrezione di citochine: un'interazione con immunosoppressori è solo un'ipotesi, mai studiata nell'uomo. L'assenza di dati non equivale a sicurezza.",
+        "testo": "Nessuna interazione con farmaci documentata. Il lichenan modula in vitro la secrezione di citochine (Freysdottir 2008); un'interazione con immunosoppressori è solo un'ipotesi della redazione, mai studiata nell'uomo.",
         "fonti": [
           "freysdottir2008"
         ]

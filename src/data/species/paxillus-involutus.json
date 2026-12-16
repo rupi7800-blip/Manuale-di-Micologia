@@ -1,13 +1,13 @@
 {
   "nomeScientifico": "Paxillus involutus",
-  "autoreTassonomico": "Da verificare",
-  "famiglia": "Da verificare (non riportata nei riassunti letti)",
+  "autoreTassonomico": "da-verificare (un titolo bibliografico riporta «Batsch» e «Fr.»: da confermare)",
+  "famiglia": "da-verificare",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
     "en": [
-      
-      "Poison Pax"
+      "Poison Pax",
+      "Brown roll-rim mushroom"
     ],
     "zh": [],
     "ja": []
@@ -57,7 +57,7 @@
     "habitat": "Fungo ectomicorrizico (fonti sull'ecologia lette solo come riassunto); specie del complesso P. involutus.",
     "substrato": "Non descritto nei riassunti letti.",
     "distribuzione": "Raccolte documentate in Polonia e Serbia; casi clinici da Germania, Danimarca e Russia; un decesso in Mongolia Interna (Cina).",
-    "coltivazione": "Si mantiene con difficoltà in coltura pura."
+    "coltivazione": "Non descritta nelle fonti lette; il micelio è coltivato in laboratorio per gli studi."
   },
   "partiUsate": [
     {
@@ -73,7 +73,7 @@
   "tradizioni": [
     {
       "tradizione": "europea",
-      "sintesi": "Fonti moderne riferiscono che fino alla metà del Novecento la specie era considerata commestibile e che continua a essere mangiata regolarmente in Europa nonostante i casi mortali di sindrome di Paxillus. È storia dell'uso alimentare e dei cambi di giudizio, non un'indicazione: nessun uso medicinale. Certezza media.",
+      "sintesi": "Secondo le fonti moderne citate in questa scheda (Zmitrovich 2019, Stöver 2019), fino alla metà del Novecento la specie era considerata commestibile e che continua a essere mangiata regolarmente in Europa nonostante i casi mortali di sindrome di Paxillus. È storia dell'uso alimentare e dei cambi di giudizio, non un'indicazione: nessun uso medicinale. Certezza media.",
       "usi": []
     }
   ],
@@ -91,7 +91,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaride GIPinv",
         "classe": "Eteroglicano",
-        "note": "Eteroglicano di 229 kDa da un fungo della Columbia Britannica, membro del complesso P. involutus; inibisce la crescita di diverse linee tumorali e induce apoptosi in vitro. Composizione dei monosaccaridi non verificata.",
+        "note": "Eteroglicano di 229 kDa da un fungo della Columbia Britannica, membro del complesso P. involutus; inibisce la crescita di diverse linee tumorali e induce apoptosi in vitro. Composizione dei monosaccaridi non verificata. Dato di laboratorio, nessuna indicazione d'uso.",
         "fonti": [
           "barad2018"
         ],
@@ -99,7 +99,7 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Pigmenti diarilciclopentenonici (involutina, involutenoni) e atromentina",
+        "nome": "Pigmenti diarilciclopentenonici (involutina) e atromentina",
         "classe": "Pigmenti",
         "note": "Pigmenti e atromentina secreti dal fungo; l'involutina è un riducente del ferro (Fe3+) secreto dal fungo ectomicorrizico. Dettagli di biosintesi non verificati qui.",
         "fonti": [
@@ -140,7 +140,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Due casi mortali in Germania: pazienti che avevano mangiato il fungo più volte senza problemi; sintomi 2-3 ore dopo l'ultimo pasto, con collasso circolatorio e insufficienza multiorgano. Casi precedenti di anemia emolitica immunitaria mortale (anni 1980) e un caso danese. Sorveglianza cinese 2020: emolisi da P. involutus per la seconda volta in questo secolo, con un decesso in Mongolia Interna.",
+        "sintesi": "Due casi mortali in Germania: pazienti che avevano mangiato il fungo più volte senza problemi; sintomi 2-3 ore dopo l'ultimo pasto, con collasso circolatorio e insufficienza multiorgano. Un caso mortale di anemia emolitica immunitaria (1982) e un caso grave trattato con scambio plasmatico (1986, paziente di 37 anni, non mortale); un caso danese. Sorveglianza cinese 2020: emolisi da P. involutus per la seconda volta in questo secolo, con un decesso in Mongolia Interna.",
         "fonti": [
           "stover2019",
           "winkelmann1982",
@@ -188,7 +188,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo da non mangiare: la tossicità non dipende dalla dose né dalla cottura in modo noto e può comparire dopo molti pasti ben tollerati. Non esistono dati su dosi sicure.",
+    "sintesi": "Fungo da non mangiare: non è nota una dose sicura e la cottura non elimina il rischio della sindrome immunitaria; può comparire dopo molti pasti ben tollerati.",
     "controindicazioni": [
       {
         "testo": "Non va consumato in nessuna forma. Dopo una sospetta ingestione con sintomi (nausea, vomito, urine scure, pallore) rivolgersi subito a un pronto soccorso o a un centro antiveleni.",
@@ -198,13 +198,13 @@
         ]
       },
       {
-        "testo": "Rischio più alto in chi lo ha già mangiato più volte e in persone con predisposizione all'emolisi: la sindrome può comparire dopo anni di consumo senza problemi.",
+        "testo": "Rischio forse più alto in chi lo ha già mangiato più volte e in persone predisposte all'emolisi (ipotesi da due casi): la sindrome può comparire dopo anni di consumo senza problemi.",
         "fonti": [
           "stover2019"
         ]
       },
       {
-        "testo": "Pazienti oncologici: solo dati in vitro; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "testo": "Pazienti oncologici: i dati in vitro su composti isolati non indicano alcun uso; la specie è tossica e non va assunta in nessuna forma, neppure come estratto.",
         "fonti": [],
         "onco": true
       }
