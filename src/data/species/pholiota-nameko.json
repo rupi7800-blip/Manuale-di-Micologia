@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Pholiota microspora",
-      "nota": "(Berk.) Sacc. Usato come sinonimo in più fonti («commonly known as nameko»; «nameko in Japanese»); la sinonimia va confermata con una fonte tassonomica dedicata (Index Fungorum, MycoBank), non letta."
+      "nota": "(Berk.) Sacc. Usato come sinonimo in più fonti («commonly known as nameko»; «nameko in Japanese»); la sinonimia va confermata con una fonte tassonomica dedicata (Index Fungorum, MycoBank), non letta. Quale dei due sia il nome corretto è da verificare."
     }
   ],
   "nomiComuni": {
@@ -25,14 +25,15 @@
   "fontiNota": [
     "hirao2022",
     "he2025",
-    "kothattil2026"
+    "kothattil2026",
+    "meng2019-35515944"
   ],
-  "sintesi": "Fungo edule coltivato soprattutto in Giappone (circa il 99% della produzione giapponese è a segatura secondo uno studio) e in Asia orientale, descritto come alimentare e medicinale senza dettagli storici. Gli studi sono di laboratorio e sull'animale: polisaccaridi con effetto antiossidante, ipolipemizzante e antinfiammatorio, proteine con attività antitumorale su cellule di mammella e di cervice e su un xenotrapianto nel topo. Non esistono studi clinici. Il rischio documentato è professionale: polmonite da ipersensibilità da spore in chi lo coltiva in ambienti chiusi.",
+  "sintesi": "Fungo edule, descritto come prelibatezza giapponese e coltivato soprattutto in Giappone (circa il 99% della produzione giapponese è a segatura secondo uno studio) e in Asia orientale, descritto come alimentare e medicinale senza dettagli storici. Gli studi sono di laboratorio e sull'animale: polisaccaridi con effetto antiossidante, ipolipemizzante e antinfiammatorio, proteine con attività antitumorale su cellule di mammella e di cervice e su un xenotrapianto nel topo. Non sono stati trovati studi clinici nei riassunti letti. Il rischio documentato è professionale: polmonite da ipersensibilità da spore in chi lo coltiva in ambienti chiusi.",
   "ecologia": {
     "habitat": "Una fonte lo definisce «emerging wild mushroom species»; l'habitat naturale non è descritto nei riassunti letti.",
     "substrato": "Legno: segatura di quercia con crusca e cereali, trucioli di salice e panelli di cotone, trucioli di legno duro e segatura (con stocchi di mais in parte come sostituto).",
     "distribuzione": "Coltivato in Asia orientale; i ceppi giapponesi per coltivazione derivano da un ceppo selvatico di Fukushima.",
-    "coltivazione": "In Giappone la coltivazione a segatura è il metodo dominante (99% della produzione); un substrato con 38% di trucioli e 38% di stocchi di mais ha dato 275,66 ± 2,87 g per sacchetto, +6,60% rispetto al controllo."
+    "coltivazione": "In Giappone la coltivazione a segatura è il metodo dominante (99% della produzione); un substrato con 38% di trucioli e 38% di stocchi di mais ha dato 275,66 ± 2,87 g per sacchetto, +6,60% rispetto al controllo. (dato su P. microspora)"
   },
   "partiUsate": [
     {
@@ -57,7 +58,7 @@
   "lacune": [
     "Uso tradizionale: le fonti lette parlano solo genericamente di fungo edule e medicinale in Cina, Giappone e Asia orientale, senza dettagli; nessun riscontro su kampo, mtc, medicina coreana o altre tradizioni.",
     "Oncologia: solo studi su cellule MCF7 e HeLa e su un xenotrapianto nel topo; nessuno studio su pazienti.",
-    "Studi sull'uomo: nessuno studio clinico o di coorte. L'unico dato è su siero di volontari sani misurato ex vivo; i casi clinici riguardano l'inalazione di spore in coltivatori.",
+    "Studi sull'uomo: nessuno studio clinico o di coorte trovato nei riassunti letti. L'unico dato sugli effetti del polisaccaride è su siero di volontari sani misurato ex vivo; i casi clinici riguardano la polmonite da ipersensibilità dei coltivatori (attribuita alle spore, con un caso da verificare).",
     "Nomi italiano, cinese e giapponese in kana/kanji: non confermati; famiglia e sinonimia da verificare.",
     "Allergia alimentare, gravidanza, bambini, malattie di fegato e rene: nessun dato.",
     "Letteratura cinese e giapponese non indicizzata in PubMed non consultata.",
@@ -136,7 +137,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Le proteine PNAP e PNWSP inducono apoptosi in cellule MCF7 e HeLa in vitro (via mitocondriale, citocromo c e caspasi-9 e -3); i polisaccaridi riducono specie reattive dell'ossigeno e metalloproteinasi in fibroblasti umani esposti ai raggi UVA. Sono dati di laboratorio.",
+        "testo": "La proteina PNAP induce apoptosi in cellule MCF7 e HeLa in vitro per via mitocondriale (citocromo c, caspasi-9 e -3); la proteina PNWSP induce apoptosi in cellule MCF7. I polisaccaridi riducono specie reattive dell'ossigeno e metalloproteinasi in fibroblasti umani esposti ai raggi UVA. Sono dati di laboratorio.",
         "fonti": [
           "zhang2014-24189312",
           "qian2016",
@@ -148,7 +149,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Tre casi di polmonite da ipersensibilità in coltivatori in ambiente chiuso; fra 15 coltivatori al chiuso 6 avevano anticorpi precipitanti anti-spore e nessuno dei 17 coltivatori all'aperto era positivo; altri casi descritti dal 1989 al 1996, in uno dei quali l'antigene causale indicato è Trichosporon cutaneum e non le spore. L'esposizione è per inalazione, non per consumo alimentare.",
+        "sintesi": "Polmonite da ipersensibilità in coltivatori in ambiente chiuso, attribuita alle spore in quattro fonti: tre casi in una serie; fra 15 coltivatori al chiuso 6 avevano anticorpi precipitanti anti-spore e nessuno dei 17 coltivatori all'aperto era positivo. In una quinta fonte (kishimoto1993) l'antigene indicato è Trichosporon cutaneum (attribuzione da verificare nel testo completo). L'esposizione è per inalazione, non per consumo alimentare.",
         "fonti": [
           "konishi1994",
           "nakazawa1989",
@@ -179,7 +180,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi BALB/c con xenotrapianto di cellule MCF-7: la proteina PNAP inibisce la proliferazione del tumore solido; dosi e numero di animali non riportati.",
+        "sintesi": "Topi BALB/c con xenotrapianto di cellule MCF-7 (come nel riassunto): la proteina PNAP inibisce la proliferazione del tumore solido; dosi e numero di animali non riportati.",
         "fonti": [
           "zhang2020-32858105"
         ],
@@ -187,7 +188,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule MCF7 e HeLa (apoptosi con PNWSP e PNAP); fibroblasti dermici umani Hs68 con UVA (meno specie reattive dell'ossigeno e MMP-1, -3 e -9; TIMP-1 +41%, +42%, +56%) e con metilgliossale (meno glicazione); fibroblasti L929 con H2O2 (aumento di proliferazione e migrazione); cellule RAW 264.7 con LPS (azione antinfiammatoria superiore per il polisaccaride fosforilato); fermentazione dei glucani con il microbiota umano. Siero di volontari sani dopo PNPS-1: attività antinfiammatoria su 39 citochine misurata ex vivo (numero di volontari e dose non riportati).",
+        "sintesi": "Cellule MCF7 e HeLa (apoptosi con PNWSP e PNAP); fibroblasti dermici umani Hs68 con UVA (meno specie reattive dell'ossigeno e MMP-1, -3 e -9; TIMP-1 +41%, +42%, +56%) e con metilgliossale (meno glicazione); fibroblasti L929 con H2O2 (aumento di proliferazione e migrazione); cellule RAW 264.7 con LPS (azione antinfiammatoria superiore per il polisaccaride fosforilato); fermentazione dei glucani con il microbiota umano. PNPS-1 su siero di volontari sani, ex vivo: attività antinfiammatoria su 39 citochine (il riassunto non indica somministrazione ai volontari; numero e dose non riportati).",
         "fonti": [
           "qian2016",
           "zhang2014-24189312",
@@ -249,7 +250,7 @@
       }
     ],
     "limiti": [
-      "Nessuno studio clinico: l'unico dato umano è su siero di volontari sani, ex vivo.",
+      "Nessuno studio clinico: l'unico dato umano sugli effetti del polisaccaride è su siero di volontari sani, ex vivo; i casi clinici riguardano la polmonite da ipersensibilità dei coltivatori.",
       "Ceppi multipli (SW-01, SW-02, SW-03, PN-01, ZZ1): le proprietà variano e non sono sempre confrontabili.",
       "In molti studi animali dosi, numero di animali o specie non sono nel riassunto.",
       "Ricerca limitata a PubMed; letteratura cinese e giapponese non consultata.",
@@ -257,7 +258,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo alimentare molto consumato in Giappone. Il rischio documentato è professionale (inalazione di spore in ambienti di coltivazione chiusi). Per il consumo alimentare le fonti lette non segnalano tossicità diretta, ma non esistono studi di sicurezza nell'uomo.",
+    "sintesi": "Fungo alimentare descritto come prelibatezza giapponese. Il rischio documentato è professionale (inalazione di spore in ambienti di coltivazione chiusi). Per il consumo alimentare le fonti lette non segnalano tossicità diretta, ma non sono stati trovati studi di sicurezza nell'uomo.",
     "controindicazioni": [
       {
         "testo": "Chi coltiva il fungo in ambiente chiuso: rischio di polmonite da ipersensibilità da inalazione di spore. Non è un rischio documentato per il consumo alimentare.",
@@ -286,7 +287,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Polmonite da ipersensibilità da spore in coltivatori (casi dal 1989 al 1996); in un caso l'antigene causale indicato è Trichosporon cutaneum e non le spore del fungo.",
+        "testo": "Polmonite da ipersensibilità in coltivatori (casi dal 1989 al 1996), attribuita alle spore in quattro fonti; in kishimoto1993 l'antigene causale indicato è Trichosporon cutaneum (attribuzione da verificare nel testo completo).",
         "fonti": [
           "nakazawa1989",
           "ishii1994",
@@ -296,7 +297,7 @@
         ]
       },
       {
-        "testo": "Metalli: in una valutazione del rischio non cancerogeno (THQ) il valore per il fungo è inferiore a 1; in uno studio spagnolo il contributo percentuale di alluminio è 59,2%, indicato come vicino al massimo di assunzione; in un'indagine di mercato i metalli in tracce sono relativamente bassi e l'assunzione settimanale stimata è sotto il PTWI. Radiocesio: normalmente sotto 50 Bq/kg di peso secco in dati giapponesi del 1991. Sono indagini su più funghi, da verificare nei testi completi.",
+        "testo": "Metalli: in una valutazione del rischio non cancerogeno (THQ) il valore per il fungo è inferiore a 1; in uno studio spagnolo il contributo percentuale di alluminio è 59,2% (riferimento del dato da verificare), indicato come vicino al massimo di assunzione; in un'indagine di mercato i metalli in tracce sono relativamente bassi per il fungo e l'assunzione settimanale stimata, calcolata per l'insieme dei funghi, è sotto il PTWI. Radiocesio: normalmente sotto 50 Bq/kg di peso secco in dati giapponesi del 1991, anteriori al 2011 (dati recenti non cercati). Sono indagini su più funghi, da verificare nei testi completi.",
         "fonti": [
           "chen2024-37526876",
           "rubio2018",
@@ -305,7 +306,7 @@
         ]
       },
       {
-        "testo": "Nel ratto, PNPS-1 a 100-400 mg/kg non ha causato lesioni gastriche in somministrazione acuta e cronica.",
+        "testo": "Nei roditori (specie non precisata nel riassunto), PNPS-1 a 100-400 mg/kg non ha causato lesioni gastriche in somministrazione acuta e cronica.",
         "fonti": [
           "li2008-18620532"
         ]

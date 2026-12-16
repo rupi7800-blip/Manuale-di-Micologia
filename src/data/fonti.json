@@ -10409,5 +10409,15 @@
     "pmid": "1925522",
     "verifica": "pubmed",
     "id": "muramatsu1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Meng L, Fu Y, Li D, Sun X, Chen Y, Li X, et al. Effects of corn stalk cultivation substrate on the growth of the slippery mushroom (Pholiota microspora). RSC Adv. 2019;9(10):5347-5353.",
+    "anno": "2019",
+    "doi": "10.1039/c8ra10627d",
+    "pmid": "35515944",
+    "verifica": "pubmed",
+    "id": "meng2019-35515944"
   }
 ]
