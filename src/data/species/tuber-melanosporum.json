@@ -1,0 +1,192 @@
+{
+  "nomeScientifico": "Tuber melanosporum",
+  "autoreTassonomico": "Vittad.",
+  "famiglia": "Tuberaceae (non riportata nei metadati letti: da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Black truffle",
+      "Black Périgord truffle"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Ascomicete ipogeo (tartufo), in simbiosi con le radici di querce e nocciolo. Le altre specie di Tuber (T. magnatum, T. aestivum, T. borchii, T. brumale, T. indicum) sono distinte: i loro dati non vanno attribuiti a questa scheda. Tuber brumale, d'aspetto simile, è stato coltivato per errore al posto di T. melanosporum (Lemmond 2023). Il nome italiano «tartufo nero pregiato» e i nomi cinese e giapponese non sono confermati dalle fonti lette.",
+  "fontiNota": [
+    "lemmond2023",
+    "rosagruszecka2017"
+  ],
+  "sintesi": "Tartufo nero di grande pregio gastronomico. Le fonti lette non documentano un uso tradizionale medicinale specifico: due articoli lo definiscono genericamente «fungo medicinale» o «medicina tradizionale» senza dettagli. La ricerca è tutta su animali: l'estratto abbassa la glicemia nei ratti e nei topi diabetici e riduce segni di affaticamento nei topi. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Tartufaie naturali e coltivate in zone di querceto.",
+    "substrato": "Simbiosi ectomicorrizica con le radici di querce (Quercus pubescens, Q. ilex) e di nocciolo, con piantine micorrizate in vivaio.",
+    "distribuzione": "Tartufaie coltivate documentate in Italia centrale, Ungheria, Carolina del Nord (USA) e prove in Cina; l'areale naturale non è descritto nei riassunti letti.",
+    "coltivazione": "Piantine di ospiti inoculate con spore o micelio e trapiantate in tartufaie; in Ungheria un impianto di 6 anni ha dato 100 g di ascocarpi e uno di 18 anni 980 g."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (ascocarpo)",
+      "nota": "Alimento di pregio; fonte degli estratti usati negli studi."
+    },
+    {
+      "parte": "Micelio in fermentazione sommersa",
+      "nota": "Fonte di polisaccaridi e composti aromatici in laboratorio."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: due riassunti dicono che è «considerato da molto tempo un fungo medicinale» e «usato come medicina tradizionale», senza tradizione, forma, preparazione o dose. Una revisione ricorda in generale usi antitumorali, antimicrobici e afrodisiaci senza fonti primarie. Testi classici cinesi, kampo, europei antichi non cercati né confermati. Una revisione sulla storia dei tartufi in Polonia (1661-2017) li trova nei libri di cucina e nella letteratura scientifica, con aspetti di uso medicinale considerati, ma riguarda i tartufi in generale (Rosa-Gruszecka 2017).",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Oncologia: nessuno studio specifico su T. melanosporum; i dati antitumorali riguardano più specie di Tuber senza separarle.",
+    "Studi sull'uomo: nessuno.",
+    "Allergia alimentare: nessuna fonte trovata.",
+    "Numero di animali spesso non riportato nei riassunti.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti volatili dell'aroma",
+        "classe": "Composti organici volatili",
+        "note": "71 composti nel corpo fruttifero fresco, tra i più abbondanti 4-penten-2-olo, metantiolo e dimetilsolfuro; l'aroma cambia con la conservazione.",
+        "fonti": [
+          "marco2024"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride TMP",
+        "classe": "Polisaccaridi",
+        "note": "Mannosio e glucosio in rapporto molare 5,43:10,94; attività antiossidante in vitro su cellule intestinali di suino (IPEC-J2) a 20 µg/mL.",
+        "fonti": [
+          "guan2022"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli, flavonoidi e acidi grassi",
+        "classe": "Fenoli e lipidi",
+        "note": "Negli estratti da scarti di lavorazione: acidi linoleico, oleico e arachidico, fenoli e flavonoidi.",
+        "fonti": [
+          "sebastia2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nei ratti diabetici l'estratto acquoso riporta SOD, catalasi e vitamine E e C verso la norma e regola Nrf2 e NF-κB; nei topi db/db aumenta l'espressione di Nrf2 e di enzimi antiossidanti nei reni (dati preclinici).",
+        "fonti": [
+          "zhang2018",
+          "jiang2018"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar maschi con diabete da streptozotocina (40 mg/kg): estratto a 200, 400 e 600 mg/kg per 45 giorni, effetti su glicemia, insulina, enzimi del glucosio e geni della via insulinica, simili a quelli del glibenclamide. Un secondo studio con estratto acquoso nei ratti iperglicemici: glicemia ridotta e migliore stato antiossidante, con dose e numero non riportati nel riassunto.",
+        "fonti": [
+          "zhang2020-33426837",
+          "zhang2018"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi db/db trattati per 8 settimane con 0,2 e 0,4 g/kg (metformina 0,1 g/kg come confronto): riduzione di peso, glicemia, emoglobina glicata, trigliceridi e colesterolo totale, aumento del colesterolo HDL; miglioramento di marcatori nei reni.",
+        "fonti": [
+          "jiang2018"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi BALB/c trattati per 2 settimane: dopo 30 minuti di nuoto, più ATP e glicogeno nel fegato e nel muscolo, meno lattato e LDH sierico, meno specie reattive dell'ossigeno; livelli ormonali diversi nei maschi e nelle femmine. Dose e numero non riportati nel riassunto.",
+        "fonti": [
+          "jiang2018b"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti da scarti di lavorazione: nessuna citotossicità su cellule Caco-2 e basso contenuto di metalli pesanti.",
+        "fonti": [
+          "sebastia2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della glicemia e dei lipidi in ratti e topi diabetici; nessun dato nell'uomo.",
+        "fonti": [
+          "zhang2020-33426837",
+          "zhang2018",
+          "jiang2018"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "preclinica",
+        "sintesi": "Minore affaticamento nel nuoto nel topo, con più ATP e glicogeno; nessun dato nell'uomo.",
+        "fonti": [
+          "jiang2018b"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi nell'uomo non stabilite; i dosaggi dei ratti non sono trasferibili.",
+      "Numero di animali spesso non riportato.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Alimento di uso comune; non sono documentati effetti avversi, ma nemmeno studi di sicurezza sull'uomo per estratti o dosi medicinali.",
+    "controindicazioni": [
+      {
+        "testo": "Chi ha il diabete e assume ipoglicemizzanti: non usare estratti al posto dei farmaci; l'effetto ipoglicemizzante è documentato solo nell'animale.",
+        "fonti": [
+          "zhang2020-33426837",
+          "jiang2018"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato per estratti. In topi trattati si sono visti cambi dei livelli ormonali (estradiolo, progesterone, testosterone): prudenza.",
+        "fonti": [
+          "jiang2018b"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato oncologico specifico per questa specie e nessuna indicazione d'uso.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Con ipoglicemizzanti orali o insulina: ipotesi per l'effetto sulla glicemia osservato nell'animale; nessuna interazione documentata nell'uomo.",
+        "fonti": [
+          "zhang2020-33426837"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo riportato nei riassunti letti; estratti da scarti senza citotossicità su cellule Caco-2.",
+        "fonti": [
+          "sebastia2025"
+        ]
+      }
+    ],
+    "note": "Allergia alimentare: nessuna fonte letta. Tutti i dati sugli estratti sono su animali."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "polisaccaridi",
+    "fenoli"
+  ],
+  "slug": "tuber-melanosporum"
+}

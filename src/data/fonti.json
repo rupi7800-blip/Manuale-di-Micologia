@@ -17397,5 +17397,85 @@
     "pmid": "42994845",
     "verifica": "pubmed",
     "id": "byeon2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lemmond B, Sow A, Bonito G, Smith ME. Accidental cultivation of the European truffle Tuber brumale in North American truffle orchards. Mycorrhiza. 2023;33(4):221-228.",
+    "anno": "2023",
+    "doi": "10.1007/s00572-023-01114-8",
+    "pmid": "37330423",
+    "verifica": "pubmed",
+    "id": "lemmond2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Marco P, Ángeles Sanz M, Tejedor-Calvo E, Garcia-Barreda S, Caboni P, Reyna S, Sánchez S. Volatilome changes during black truffle (Tuber melanosporum) ontogeny. Food Res Int. 2024;194:114938.",
+    "anno": "2024",
+    "doi": "10.1016/j.foodres.2024.114938",
+    "pmid": "39232548",
+    "verifica": "pubmed",
+    "id": "marco2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guan T, Wei X, Xu P, Chen K, Zou Y, Chen M, Zhu Z. Comparison of structural and antioxidant activity of polysaccharide extracted from truffles. J Food Sci. 2022;87(7):2999-3012.",
+    "anno": "2022",
+    "doi": "10.1111/1750-3841.16207",
+    "pmid": "35674229",
+    "verifica": "pubmed",
+    "id": "guan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sebastià A, Dawidowicz K, Pallarés N, Ferrer E, Castagnini JM, Martí-Quijal FJ, Salgado-Ramos M. Chemical characterization and safety assessment of black truffle (tuber melanosporum) leftovers extracts obtained through non-conventional extraction techniques. Food Chem. 2025;495(Pt 1):146367.",
+    "anno": "2025",
+    "doi": "10.1016/j.foodchem.2025.146367",
+    "pmid": "40961528",
+    "verifica": "pubmed",
+    "id": "sebastia2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang T, Jayachandran M, Ganesan K, Xu B. Black Truffle Aqueous Extract Attenuates Oxidative Stress and Inflammation in STZ-Induced Hyperglycemic Rats via Nrf2 and NF-κB Pathways. Front Pharmacol. 2018;9:1257.",
+    "anno": "2018",
+    "doi": "10.3389/fphar.2018.01257",
+    "pmid": "30473664",
+    "verifica": "pubmed",
+    "id": "zhang2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang X, Teng S, Wang X, Li S, Zhang Y, Wang D. The Antidiabetic and Antinephritic Activities of Tuber melanosporum via Modulation of Nrf2-Mediated Oxidative Stress in the db/db Mouse. Oxid Med Cell Longev. 2018;2018:7453865.",
+    "anno": "2018",
+    "doi": "10.1155/2018/7453865",
+    "pmid": "30186548",
+    "verifica": "pubmed",
+    "id": "jiang2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang T, Jayachandran M, Ganesan K, Xu B. The Black Truffle, Tuber melanosporum (Ascomycetes), Ameliorates Hyperglycemia and Regulates Insulin Signaling Pathway in STZ-Induced Diabetic Rats. Int J Med Mushrooms. 2020;22(11):1057-1066.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020036355",
+    "pmid": "33426837",
+    "verifica": "pubmed",
+    "id": "zhang2020-33426837"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang X, Chu Q, Li L, Qin L, Hao J, Kou L, Lin F, Wang D. The anti-fatigue activities of Tuber melanosporum in a mouse model. Exp Ther Med. 2018;15(3):3066-3073.",
+    "anno": "2018",
+    "doi": "10.3892/etm.2018.5793",
+    "pmid": "29599841",
+    "verifica": "pubmed",
+    "id": "jiang2018b"
   }
 ]
