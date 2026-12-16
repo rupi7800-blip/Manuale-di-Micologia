@@ -2,7 +2,7 @@
 
 Data: 2026-12-16. Specie dell'elenco di lavoro (`elenco-specie-fungine.txt`) non presenti come scheda nel manuale: **466** (le schede sono 53). Per ogni specie: numero di risultati PubMed con il binomio nel titolo o nel riassunto (`[tiab]`), numero con parole di studio sull'uomo (sperimentazione clinica, randomizzato, pazienti, caso clinico, volontari), numero con parole oncologiche (solo se i risultati sono almeno 10).
 
-**Cautele.** I conteggi sono grezzi, non sono una misura di qualità e non sono studi sull'uomo verificati: la parola «patients» compare anche in studi su altro (per esempio la lectina di *Aleuria aurantia* è un reagente di laboratorio, *Aspergillus oryzae*, *Monascus*, *Saccharomyces boulardii*, *Rhizopus oligosporus* e il kombucha sono organismi da fermentazione, non funghi medicinali del manuale). Il lotto 6 ha elaborato 30 delle 40 voci previste: controllare. Il campo «tossica» si basa sulla riga dell'elenco e su conoscenze generali, non sui titoli. Ogni scheda richiederà comunque la lettura dei riassunti.
+**Cautele.** I conteggi sono grezzi, non sono una misura di qualità e non sono studi sull'uomo verificati: la parola «patients» compare anche in studi su altro (per esempio la lectina di *Aleuria aurantia* è un reagente di laboratorio, *Aspergillus oryzae*, *Monascus*, *Saccharomyces boulardii*, *Rhizopus oligosporus* e il kombucha sono organismi da fermentazione, non funghi medicinali del manuale). Il campo «tossica» si basa sulla riga dell'elenco e su conoscenze generali, non sui titoli. Ogni scheda richiederà comunque la lettura dei riassunti.
 
 | n | Specie | Totale | Uomo | Onco | Tossica | Gruppo | Note |
 |---|---|---|---|---|---|---|---|
