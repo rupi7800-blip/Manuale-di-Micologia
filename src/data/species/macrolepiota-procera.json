@@ -1,0 +1,287 @@
+{
+  "nomeScientifico": "Macrolepiota procera",
+  "autoreTassonomico": "(Scop.) Singer (dai titoli di due studi)",
+  "famiglia": "Da verificare (non riportata nei metadati letti)",
+  "sinonimi": [
+    {
+      "nome": "Lepiota procera",
+      "nota": "Compare nel titolo di uno studio del 1969 (senza riassunto); sinonimia da confermare con fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Parasol mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "«Mazza di tamburo» (nome italiano corrente) non è stato trovato nelle fonti PubMed lette: non confermato da fonte. Nomi cinesi e giapponesi non trovati. Alcuni studi trattano insieme più specie di Macrolepiota (M. mastoidea, M. rhacodes, M. excoriata): i loro dati non sono attribuiti a questa scheda.",
+  "fontiNota": [
+    "arvay2015",
+    "janco2021",
+    "mleczek2022",
+    "mleczek2021",
+    "bucurica2024",
+    "stefanovic2016",
+    "cho2019",
+    "krstin2024",
+    "luczaj2011",
+    "erbiai2021",
+    "siwulski2020",
+    "karkocha1969",
+    "ciric2019",
+    "lehmann1992",
+    "stenklyft1990",
+    "maillot2024",
+    "parnmen2025",
+    "kim2018-29471607"
+  ],
+  "sintesi": "Fungo commestibile molto noto in Europa, consumato soprattutto come alimento. Le fonti lette non riportano testi classici né uso medicinale tradizionale accertato. La ricerca è preclinica: polisaccaridi immunostimolanti in vitro, estratti citotossici su cellule tumorali in vitro, un polisaccaride del micelio protettivo nel topo. Nessuno studio clinico. I rischi documentati sono lo scambio con specie tossiche (Chlorophyllum molybdites, Lepiota aspera) e l'accumulo di metalli, soprattutto mercurio, cadmio e arsenico.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti; esemplari studiati in bosco e lungo le strade.",
+    "substrato": "Non descritto; i campioni sono stati analizzati insieme al suolo sottostante.",
+    "distribuzione": "Segnalato in Polonia, Slovacchia, Serbia, Croazia, Portogallo, Marocco e Corea.",
+    "coltivazione": "Nessun riscontro di coltivazione commerciale nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (cappello e gambo)",
+      "nota": "Analizzati separatamente negli studi sui metalli."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Fonte del polisaccaride degli studi sul topo."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fonti moderne riferiscono un uso alimentare popolare: raccolta e consumo domestico nella Polonia sud-orientale e tra i funghi più usati localmente in due zone della Croazia nord-occidentale (insieme a Boletus edulis e Agaricus campestris). Nessun uso medicinale tradizionale descritto da queste fonti. Certezza media per l'uso alimentare.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, unani, europei antichi (Dioscoride, Plinio, erbari), russi o sciamanici; per l'Europa solo l'uso alimentare popolare.",
+    "L'introduzione di uno studio afferma, senza fonte primaria, un uso contro diabete, ipertensione e infiammazione; tradizione e origine non indicate, quindi non inserito tra gli usi tradizionali (certezza bassa).",
+    "Nomi comuni («mazza di tamburo», cinese, giapponese), famiglia e sinonimia: da confermare con fonte tassonomica e micologica.",
+    "Studi sull'uomo: nessun RCT, nessuna coorte né studio di efficacia; i dati umani sono casi di intossicazione per scambio con altre specie e studi di esposizione ai metalli.",
+    "Oncologia: solo studi in vitro (e uno di vaglio enzimatico); nessun dato su animali con tumore né su pazienti, né sull'uso con la chemioterapia.",
+    "Dosi e preparazioni tradizionali: nessuna fonte; dosi e numero di animali non riportati nel riassunto dello studio sul topo.",
+    "Interazioni con farmaci, chemioterapici e alcol: nessuna fonte trovata per M. procera (la sindrome simile a quella da coprino è descritta per Lepiota aspera).",
+    "Riassunti letti solo in parte: studio di vaglio su G6PD; due altri titoli sull'attività antitumorale non inclusi.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi della frazione acquosa (MP-PSC)",
+        "classe": "Polisaccaridi",
+        "note": "Glicogeno 36,7%, β-D-glucano, α-L-fuco-2-(1,6)-D-galattano e β-D-glucomannano; attivano fagociti e aumentano IL-6 e NO in cellule murine a 50-200 µg/mL (in vitro).",
+        "fonti": [
+          "georgiev2022"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride Mp-CPS (estrazione con ultrasuoni)",
+        "classe": "Polisaccaridi",
+        "note": "Eteropolisaccaridi di glucosio e galattosio con β-glucani prevalenti; antiossidante e inibitore di COX-1, COX-2 e LOX in vitro.",
+        "fonti": [
+          "nowackajechalke2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Macrocipine e macrospina (inibitori di proteasi)",
+        "classe": "Inibitori di proteasi",
+        "note": "Famiglia di inibitori di cisteina proteasi (papaina, catepsine B e H, legumaina) e inibitori della tripsina resistenti al calore e a pH estremi; dati biochimici.",
+        "fonti": [
+          "sabotic2009",
+          "lukanc2017"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina MpL",
+        "classe": "Lectina β-trefoil",
+        "note": "Con struttura cristallografica, presente in gambo e cappello; tossica per il nematode Caenorhabditis elegans.",
+        "fonti": [
+          "zurga2014"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido protocatechico",
+        "classe": "Fenoli",
+        "note": "Composto fenolico principale nei campioni di Marocco e Portogallo.",
+        "fonti": [
+          "erbiai2021"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride del micelio nel topo con danno testicolare da nonilfenolo riduce stress ossidativo, apoptosi e infiammazione (via Akt/mTOR); un estratto sulle cellule A549 riduce Ciclina D1, CDK4, CDK6, Bcl-2 e Akt e aumenta Bax, caspasi-3 e -9, p53 e p21 (in vitro). Dati preclinici.",
+        "fonti": [
+          "wang2022-35543179",
+          "secme2018"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno riproduttivo da nonilfenolo: il polisaccaride del micelio migliora numero e forma degli spermatozoi e riduce stress ossidativo, apoptosi e infiammazione del testicolo. Dosi e numero di animali non riportati nel riassunto.",
+        "fonti": [
+          "wang2022-35543179"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Screening di tossicità in topi (tre per gruppo) con estratto acquoso liofilizzato per via intraperitoneale a 100, 1000 e 10.000 mg/kg: a 10.000 mg/kg morte entro 10 minuti per tutti i funghi testati, M. procera compresa; effetti dipendenti dalla dose. Via di somministrazione non alimentare.",
+        "fonti": [
+          "ambali2008"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule A549 (polmone): IC50 2 mg/mL a 72 ore, con apoptosi del 28 ± 3,6% e minore invasione. Cellule di colon: effetto chemopreventivo del polisaccaride Mp-CPS (test MTT e LDH), più forte sulle cellule più maligne. Leucociti umani e macrofagi RAW264.7 (50-200 µg/mL): stimolazione immunitaria dei polisaccaridi, antiossidante debole, crescita ostacolata di E. coli, Streptococcus mutans e Salmonella. Vaglio di nove funghi: estratto tra i due inibitori selettivi di G6PD (dettagli antitumorali non letti).",
+        "fonti": [
+          "secme2018",
+          "nowackajechalke2025",
+          "georgiev2022",
+          "zara2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di tre specie di Macrolepiota (M. mastoidea, M. rhacodes, M. procera) con attività antiossidante, antimicrobica e citotossica su linee tumorali non specificate nel riassunto; risultati non separati per specie.",
+        "fonti": [
+          "ciric2019"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Due revisioni su composizione chimica e attività biologiche (da studi in vitro e sull'animale), una insieme a Stropharia rugosoannulata.",
+        "fonti": [
+          "adamska2022",
+          "wangq2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e apoptosi in cellule A549 e effetto chemopreventivo su cellule di colon in vitro; nessun dato su animali con tumore né sull'uomo.",
+        "fonti": [
+          "secme2018",
+          "nowackajechalke2025"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Stimolazione di fagociti e aumento di IL-6 e NO in cellule in vitro con polisaccaridi.",
+        "fonti": [
+          "georgiev2022"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico di efficacia: prove solo in vitro e su un modello murino.",
+      "Dosi, numero di animali e preparati spesso non riportati.",
+      "Alcune ricerche mescolano più specie di Macrolepiota.",
+      "Nessun uso medicinale tradizionale documentato dalle fonti lette.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo commestibile, ma con due rischi documentati: lo scambio con specie tossiche e l'accumulo di metalli dal suolo (mercurio, cadmio, arsenico, cromo), che dipende dal sito di raccolta. Non esistono dati su gravidanza, bambini o interazioni con farmaci.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con Chlorophyllum molybdites: a Buenos Aires, tra il 1985 e il 2012, è stato la causa principale di intossicazione da funghi e viene scambiato con M. procera; un gruppo di casi in Sicilia ha avuto la stessa confusione. Il fungo scambiato provoca disturbi gastrointestinali (nel bambino descritto in una serie, shock ipovolemico).",
+        "fonti": [
+          "romano2013",
+          "negrini2022",
+          "stenklyft1990",
+          "lehmann1992",
+          "maillot2024"
+        ]
+      },
+      {
+        "testo": "Rischio di scambio con Lepiota aspera: cinque persone la mangiarono credendola Amanita rubescens o M. procera e ebbero, dopo l'alcol, una sindrome simile a quella da coprino (rossore del viso, mal di testa pulsante, tachicardia, respiro corto) per alcune ore, riprovocabile fino a 48 ore dopo.",
+        "fonti": [
+          "haberl2011"
+        ]
+      },
+      {
+        "testo": "Non raccogliere vicino a strade o in zone inquinate: i funghi accumulano metalli dal suolo.",
+        "fonti": [
+          "mleczek2022",
+          "janco2021"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato su M. procera nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci, chemioterapici o alcol documentata per M. procera. La sindrome con l'alcol riguarda Lepiota aspera, non M. procera. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "haberl2011"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Mercurio: in 230 esemplari slovacchi fino a 6,29 mg/kg di sostanza secca nei cappelli e 2,83 nei gambi; in un altro studio slovacco il consumo settimanale medio superava il limite provvisorio tollerabile per il mercurio (96% oltre il limite).",
+        "fonti": [
+          "janco2021",
+          "arvay2015"
+        ]
+      },
+      {
+        "testo": "Altri metalli: vicino alle strade più Al, Cd, Co, Cr, Cu, Pb, Ti e Zn rispetto al bosco, con arsenico e cadmio in quantità potenzialmente rischiose anche più lontano; tra sei specie M. procera accumula più cadmio e cromo rispetto al suolo, con rischio più alto nei bambini; in Serbia argento accumulato anche in siti non inquinati, ma argento e arsenico bassi, senza rischio per i consumatori.",
+        "fonti": [
+          "mleczek2022",
+          "bucurica2024",
+          "stefanovic2016"
+        ]
+      },
+      {
+        "testo": "Tossicità acuta nel topo solo con somministrazione intraperitoneale e dosi molto alte (10.000 mg/kg): non rappresenta il consumo alimentare.",
+        "fonti": [
+          "ambali2008"
+        ]
+      }
+    ],
+    "note": "Il rischio principale è lo scambio con specie tossiche e la contaminazione del sito, non una tossicità intrinseca documentata a dosi alimentari. Il fungo è fonte utile di elementi come potassio, magnesio e selenio secondo gli studi sulla composizione. Un caso mortale con insufficienza epatica in Corea riguarda un'altra specie, Macrolepiota neomastoidea: non va attribuito a M. procera."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "lectine",
+    "fenoli"
+  ],
+  "slug": "macrolepiota-procera"
+}

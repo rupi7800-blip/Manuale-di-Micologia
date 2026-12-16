@@ -1,0 +1,202 @@
+{
+  "nomeScientifico": "Cerrena unicolor",
+  "autoreTassonomico": "(Bull.) Murrill (da un riassunto; da confermare con fonte tassonomica)",
+  "famiglia": "Polyporaceae (dal titolo di una revisione; da verificare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Mossy maze polypore"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Nessun sinonimo è confermato dalle fonti lette (Trametes unicolor, Polyporus unicolor e Daedalea unicolor non sono stati confermati). Nomi italiani, cinesi, giapponesi e coreani non confermati. Il nome compare anche in studi agricoli, dove C. unicolor è un patogeno delle radici della palma da areca.",
+  "fontiNota": [
+    "ma2023",
+    "telcayan2023",
+    "altinay2015",
+    "stefaniuk2021",
+    "jaszek2013",
+    "pigon2025a"
+  ],
+  "sintesi": "Fungo del legno (carie bianca) noto soprattutto come fonte di laccasi e di frazioni del micelio coltivato in fermentazione liquida. Non risulta alcun uso tradizionale. La ricerca è tutta in vitro: laccasi, polisaccaridi e frazioni a basso peso molecolare mostrano attività citotossica su linee tumorali, con effetto minore su fibroblasti di controllo. Nessuno studio sull'animale né sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo della carie bianca; i ceppi di studio sono stati isolati da habitat naturali nella riserva di Wulingshan (Hebei, Cina); in studi agricoli è patogeno delle radici della palma da areca.",
+    "substrato": "Legno; degrada vari tipi di legno e di segatura.",
+    "distribuzione": "Non riportata nei riassunti letti; ceppi isolati in Cina.",
+    "coltivazione": "Micelio coltivato in coltura sommersa con cellulosa microcristallina; in fermentazione solida su paglia di sorgo e di grano non si sono formati corpi fruttiferi (solo primordi al giorno 55)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Fonte di laccasi, endopolisaccaridi e sottofrazioni a basso peso molecolare."
+    },
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Non risulta usato negli studi letti."
+    }
+  ],
+  "forme": [
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, unani, europei antichi, russi o sciamanici, né per usi popolari; uno studio cita la «medicina tradizionale orientale» solo come motivazione, senza descrivere un uso.",
+    "Nomi comuni (salvo l'inglese), sinonimi, autore completo e famiglia: da confermare con fonte tassonomica.",
+    "Studi sull'uomo e sull'animale: nessuno nei riassunti letti.",
+    "Oncologia: solo linee cellulari; nessun dato su animali né su pazienti, né sull'uso con la chemioterapia.",
+    "Valori numerici di alcuni studi (laccasi su cellule di ovaio, di colon e di leucemia; frazioni su cellule di cervice) non letti perché i riassunti sono troncati.",
+    "Ricerca incompleta: 119 record PubMed per il nome; letti i metadati di circa 60, per lo più studi sugli enzimi. Di altri tre record letti (attività antinematode, laccasi che degrada l'aflatossina B1, sesquiterpenoidi aromatici) non si riporta alcun dato.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi (enzima)",
+        "classe": "Enzima",
+        "note": "Citotossica in vitro su cellule di leucemia linfatica cronica, su cellule di colon CT-26 (senza effetto significativo sui fibroblasti L929 secondo il riassunto, troncato) e su cellule di ovaio; attività antivirale e immunostimolante in vitro.",
+        "fonti": [
+          "matuszewska2016",
+          "sondej2025",
+          "pigon2025b",
+          "mizerska2015"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Endopolisaccaridi (c-EPL, c-EPS)",
+        "classe": "Polisaccaridi",
+        "note": "Immunomodulanti in vitro (TNF-α e CCL2 in cellule mIMCD-3); attività antivirale e immunostimolante in vitro.",
+        "fonti": [
+          "statkiewicz2017",
+          "mizerska2015"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Sottofrazioni a basso peso molecolare (ex-LMS)",
+        "classe": "Frazioni",
+        "note": "Capacità antiossidante in vitro; citotossicità su HT-29 a 25-200 µg/mL; IC50 di 52,25 µg/mL (MDA-MB-231), 60,66 (PC3) e 54,92 (MCF7) per la sottofrazione III. Nei saggi su L929 e CT-26 la vitalità delle cellule tumorali diminuisce senza effetto significativo sui fibroblasti.",
+        "fonti": [
+          "matuszewska2018",
+          "matuszewska2019",
+          "prendecka2022",
+          "jaszek2013"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Laccasi e frazioni a basso peso molecolare riducono la vitalità di linee tumorali (colon, ovaio, mammella, prostata, leucemia, melanoma murino, cervice) e in alcuni saggi risparmiano i fibroblasti di controllo. Dati solo in vitro; meccanismi non chiariti nei riassunti letti.",
+        "fonti": [
+          "matuszewska2016",
+          "piet2021",
+          "statkiewicz2017",
+          "prendecka2022"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linee tumorali: HT-29 e SW948 (estratti a 200 µg/mL, con apoptosi), CT-26, cellule di ovaio Caov-3 e NIH:OVCAR-3, MDA-MB-231, PC3, MCF7, melanoma B16-F10, cervice SiHa e CaSki; fibroblasti L929 e fibroblasti umani come controllo. Attività antivirale su HHV-1 ed EMCV e antiossidante e antibatterica (E. coli, S. aureus) di alcune frazioni. Valori completi non letti per diversi studi.",
+        "fonti": [
+          "mizerska2015",
+          "matuszewska2018",
+          "matuszewska2019",
+          "statkiewicz2017",
+          "piet2021",
+          "prendecka2022",
+          "pigon2025b",
+          "sondej2025",
+          "jaszek2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Due sottofrazioni (S5 e S6) già descritte come antitumorali: la S6 accelera la formazione del coagulo di fibrina in tromboelastometria (studio a supporto di colle di fibrina, non sull'attività antitumorale).",
+        "fonti": [
+          "stefaniuk2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di C. unicolor: composizione fenolica e di acidi organici, attività antiossidante e di inibizione enzimatica (dal titolo; dettagli non letti).",
+        "fonti": [
+          "telcayan2023"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione del 2025 sulle applicazioni pro-salute del fungo (testo non letto oltre il titolo).",
+        "fonti": [
+          "pigon2025a"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità in vitro su numerose linee tumorali, con effetto minore su alcuni fibroblasti di controllo; nessun dato sull'animale né sull'uomo.",
+        "fonti": [
+          "matuszewska2018",
+          "matuszewska2019",
+          "prendecka2022",
+          "piet2021"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le prove sono in vitro; nessuno studio sull'animale né sull'uomo.",
+      "Quasi tutti gli studi vengono da pochi gruppi polacchi e usano frazioni di colture di laboratorio, non il corpo fruttifero.",
+      "Nessun uso tradizionale documentato.",
+      "Fonti lette solo come riassunto, alcuni troncati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non esistono dati di sicurezza nell'animale o nell'uomo, né interazioni documentate: il dato è assente, non negativo. Gli unici dati sono in vitro.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, persone che assumono anticoagulanti: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata. Una sottofrazione accelera in vitro la formazione del coagulo di fibrina: un'interazione con anticoagulanti o antiaggreganti è solo un'ipotesi, mai studiata nell'uomo. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "stefaniuk2021"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo o nell'animale è descritto; in vitro alcune frazioni e la laccasi risparmiano i fibroblasti di controllo a certe concentrazioni, ma questo non misura la tossicità nell'organismo.",
+        "fonti": [
+          "prendecka2022",
+          "sondej2025"
+        ]
+      }
+    ],
+    "note": "Il fungo non è descritto come alimento e il corpo fruttifero non è stato studiato: non estrapolare i dati sul micelio coltivato ai funghi raccolti."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "cerrena-unicolor"
+}

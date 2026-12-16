@@ -1,0 +1,305 @@
+{
+  "nomeScientifico": "Irpex lacteus",
+  "autoreTassonomico": "(Fr.) Fr. (dal titolo di una revisione del 2026; anno 1828 indicato in un altro riassunto: da verificare su repertorio tassonomico)",
+  "famiglia": "Da verificare (non confermata dalle fonti lette)",
+  "sinonimi": [
+    {
+      "nome": "Polyporus tulipiferae",
+      "nota": "Compare tra parentesi accanto a Irpex lacteus nei riassunti di studi giapponesi sugli enzimi del 1976-1992; validità nomenclaturale da verificare su fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Nessun nome comune italiano, inglese, cinese o giapponese è confermato nelle fonti lette. «Polyporus lacteus» non è stato trovato. Gli studi più vecchi usano Polyporus tulipiferae; non si esclude confusione con altre specie di Irpex.",
+  "fontiNota": [
+    "kanda1983",
+    "metreveli2021",
+    "yang2026-42417703",
+    "novotny2009",
+    "wang2024-39728342",
+    "wang2025-40460002",
+    "shi2020",
+    "ying2019",
+    "sun2025-40208637",
+    "tang2019",
+    "rosa2009"
+  ],
+  "sintesi": "Fungo del legno (carie bianca) definito «medicinale» solo dalla letteratura moderna: non risulta alcun uso tradizionale. La ricerca è preclinica: polisaccaridi con effetti su rene, stanchezza e ovaio nel topo e nel ratto, sesquiterpenoidi e triterpenoidi con attività in vitro. Nessuno studio sull'uomo che valuti un effetto; esistono invece tre casi clinici di infezione o colonizzazione in persone con difese ridotte o con asma.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo che cresce in genere su rami e tronchi di angiosperme; endofita di Dendrobium officinale e di Huperzia serrata; descritto come patogeno delle foglie di tabacco in Cina.",
+    "substrato": "Legno; forte capacità di degradare lignocellulosa e lignina.",
+    "distribuzione": "Non documentata con precisione nei riassunti; ceppi studiati dalla Cina, caso clinico dal Giappone, ceppi raccolti in foresta atlantica brasiliana.",
+    "coltivazione": "Coltivato in laboratorio per usi biotecnologici; nessun protocollo per uso alimentare o medicinale nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di triterpenoidi (irpeksine) e di una frazione a basso peso molecolare con peptidi."
+    },
+    {
+      "parte": "Micelio e colture in fermentazione",
+      "nota": "Sesquiterpenoidi, furani e piridine."
+    },
+    {
+      "parte": "Estratti polisaccaridici",
+      "nota": "Preparazioni ILE, PCP, ILN3A e ILP degli studi sull'animale."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, unani, europei antichi, russi o sciamanici, né per usi popolari locali; le fonti moderne usano «medicinale» o «edibile-medicinale» come etichetta, senza storia d'uso.",
+    "Un'introduzione di studio afferma che un polisaccaride di Irpex lacteus è usato come farmaco commerciale per la nefrite: non è verificata da una fonte primaria letta.",
+    "Famiglia, autore completo e stato di Polyporus tulipiferae: da confermare con un repertorio tassonomico.",
+    "Nomi comuni in italiano, inglese, cinese, giapponese e coreano: non confermati.",
+    "Studi sull'uomo: nessuno studio randomizzato od osservazionale sull'effetto del fungo; solo casi clinici di infezione o colonizzazione. Nessuna revisione sistematica.",
+    "Oncologia: solo studi in vitro; i valori di citotossicità di alcuni composti non sono nei riassunti letti.",
+    "Numero di animali e dosi mancano nei riassunti di diversi studi sul polisaccaride: da verificare nei testi completi.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (ILE, PCP, ILP)",
+        "classe": "Polisaccaridi",
+        "note": "Preparazioni di estratto acquoso con attività antifatica nel topo e antiossidante; la preparazione ILP contiene glucosio, galattosio e mannosio e in vitro riduce TNF-α e IL-8 in un modello di barriera intestinale.",
+        "fonti": [
+          "wang2019-31278714",
+          "ji2025",
+          "ji2026",
+          "cheng2026-43089112"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "ILN3A (polisaccaride purificato)",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare 2264 kDa secondo il riassunto, legami (1→2) e (1→4); riduce la proteinuria nel ratto con glomerulonefrite a membrana.",
+        "fonti": [
+          "wang2016-26656595"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Peptidi della frazione a basso peso molecolare (SP1, SP2, SP3)",
+        "classe": "Peptidi",
+        "note": "Dal corpo fruttifero; effetto preventivo sulla nefrite cronica nel topo e contro la proliferazione indotta da TGF-β1 in cellule HK-2. Dati quantitativi limitati nel riassunto.",
+        "fonti": [
+          "han2020"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Sesquiterpenoidi tremulani (irlactine, irlactam A, irpexolactine)",
+        "classe": "Sesquiterpenoidi",
+        "note": "Un composto ha citotossicità moderata su cinque linee tumorali (IC50 tra 16,23 e 25,55 µM); per l'irlactam A e per le irlactine i valori non sono nei riassunti letti.",
+        "fonti": [
+          "ding2018",
+          "ding2019",
+          "chen2020-32277439"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Sesquiterpenoidi azulenoidi",
+        "classe": "Sesquiterpenoidi",
+        "note": "Attività ipolipemizzante in vitro: EC50 di 43,8, 37,9 e 39,7 µmol/L per tre composti, contro 37,6 della lovastatina; linee cellulari non specificate nel riassunto.",
+        "fonti": [
+          "liu2025-39694395"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Derivati piridinici (irpelactedine A-C)",
+        "classe": "Piridine",
+        "note": "Inibizione in vitro dell'enzima di conversione dell'angiotensina (IC50 31,49 e 80,96 µg/mL per due composti); nessun dato in vivo.",
+        "fonti": [
+          "yu2025-39865445"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi irpeksine A-E e altri",
+        "classe": "Triterpenoidi",
+        "note": "Isolati dal corpo fruttifero; attività anti-NO indicata solo dal titolo, valori non letti.",
+        "fonti": [
+          "tang2018",
+          "tang2019"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Furani e poliketidi (irpexine A-H)",
+        "classe": "Furani",
+        "note": "Nessuna citotossicità su cellule MCF-7 e HeLa a 10 µM.",
+        "fonti": [
+          "wang2021-33180316"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo l'estratto polisaccaridico attiva la via AMPK e aumenta l'ATP epatico; nel modello di lupus (MRL/lpr) il polisaccaride PCP agisce sulla via PI3K/AKT/NF-κB e modifica il microbiota. Dati preclinici.",
+        "fonti": [
+          "wang2019-31278714",
+          "ji2025",
+          "ji2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi Kunming con estratto ILE a 0,04, 0,2 e 1,0 g/kg per 7 giorni: maggiore resistenza al rotarod e al nuoto, più ATP epatico e SOD, meno MDA; nessun effetto sul movimento spontaneo. Numero di animali non riportato.",
+        "fonti": [
+          "wang2019-31278714"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Rene: topi MRL/lpr (nefrite lupica) con polisaccaride PCP per 8 settimane: meno anticorpi anti-DNA, creatinina, azoto ureico e proteinuria; ratti con glomerulonefrite a membrana: ILN3A riduce la proteinuria; topi con nefrite cronica: la frazione a basso peso molecolare riduce proteinuria, azoto ureico e creatinina. Dosi e numero spesso non nei riassunti.",
+        "fonti": [
+          "ji2025",
+          "ji2026",
+          "wang2016-26656595",
+          "han2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con sindrome dell'ovaio policistico indotta da letrozolo: polisaccaride ILP a 1000 mg/kg, metformina 265 mg/kg come controllo; ripristino del ciclo estrale e minore fibrosi ovarica (via TGF-β1/Smad). Numero di animali non riportato.",
+        "fonti": [
+          "zhou2023-37554783"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Macrofagi RAW264.7 e modello di barriera intestinale: la preparazione ILP riduce ROS, TNF-α e IL-8. Cellule tumorali: citotossicità moderata di un sesquiterpenoide, assente per i furani. Estratti tossici per Leishmania amazonensis in un vaglio di funghi brasiliani. Inibizione dell'ACE e attività ipolipemizzante in vitro di singoli composti.",
+        "fonti": [
+          "cheng2026-43089112",
+          "ding2018",
+          "wang2021-33180316",
+          "rosa2009",
+          "yu2025-39865445",
+          "liu2025-39694395"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione del 2026 sul metabolismo secondario (terpenoidi, fenoli, steroli, peptidi, polisaccaridi) con attività antiossidanti, antimicrobiche, antinfiammatorie e citoprotettive, per lo più in vitro e nell'animale; revisione del 2009 sull'uso biotecnologico per enzimi e degradazione di inquinanti.",
+        "fonti": [
+          "yang2026-42417703",
+          "novotny2009"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Minore proteinuria e danno renale nel topo e nel ratto con vari modelli di nefrite.",
+        "fonti": [
+          "ji2025",
+          "wang2016-26656595",
+          "han2020"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "preclinica",
+        "sintesi": "Maggiore resistenza alla fatica nel topo con l'estratto polisaccaridico.",
+        "fonti": [
+          "wang2019-31278714"
+        ]
+      },
+      {
+        "area": "ginecologico",
+        "livello": "preclinica",
+        "sintesi": "Ripristino del ciclo estrale e minore fibrosi ovarica nel ratto con ovaio policistico.",
+        "fonti": [
+          "zhou2023-37554783"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità moderata in vitro di un sesquiterpenoide; nessun dato nell'animale né sull'uomo.",
+        "fonti": [
+          "ding2018"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo che valuti un effetto del fungo.",
+      "Prove su animali da pochi gruppi, con dosi e numero di animali spesso non riportati.",
+      "Nessun uso tradizionale documentato: l'etichetta «medicinale» è moderna.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato riguarda le persone con difese ridotte: Irpex lacteus è stato identificato in un caso di meningite fungina e in una colonizzazione seguita da peggioramento polmonare. Per il consumo non esistono dati di tossicità, dosi sicure o interazioni.",
+    "controindicazioni": [
+      {
+        "testo": "Persone immunodepresse o trapiantate: un caso di meningite da I. lacteus in un uomo di 73 anni con sarcoidosi (trattata con amfotericina B) e un caso di colonizzazione in una ragazza di 17 anni con trapianto di polmone, che sviluppò sintomi respiratori e perse la funzione del trapianto; negli autori resta da chiarire il ruolo del fungo.",
+        "fonti": [
+          "kano2021",
+          "atwood2024"
+        ]
+      },
+      {
+        "testo": "Asma con tappi di muco: in un caso il fungo è stato isolato dall'espettorato e dall'ambiente della camera da letto; il significato clinico della colonizzazione non è chiarito.",
+        "fonti": [
+          "uchida2026"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata. L'inibizione in vitro dell'ACE di alcune piridine e l'effetto ipolipemizzante in vitro di alcuni sesquiterpenoidi sono dati di laboratorio: un'interazione con antipertensivi o ipolipemizzanti è solo un'ipotesi non studiata. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "yu2025-39865445",
+          "liu2025-39694395"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel topo con 0,04-1,0 g/kg di estratto per 7 giorni non è riportato effetto sul movimento spontaneo; per gli altri studi sull'animale i riassunti non descrivono la tolleranza. Bassa tossicità in vitro delle piridine.",
+        "fonti": [
+          "wang2019-31278714",
+          "yu2025-39865445"
+        ]
+      }
+    ],
+    "note": "I casi clinici descrivono infezione o colonizzazione, non effetti del consumo del fungo. Nessun dato su commestibilità: le fonti lo definiscono «edibile-medicinale» senza descrivere un uso alimentare."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "triterpenoidi"
+  ],
+  "slug": "irpex-lacteus"
+}

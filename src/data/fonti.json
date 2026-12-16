@@ -13419,5 +13419,732 @@
     "pmid": "37585315",
     "verifica": "pubmed",
     "id": "fu2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Kanda T, Noda I, Wakabayashi K, Nisizawa K. Transglycosylation activities of exo- and endo-type cellulases from Irpex lacteus (Polyporus tulipiferae). J Biochem. 1983;93(3):787-94.",
+    "anno": "1983",
+    "doi": "10.1093/jb/93.3.787",
+    "pmid": "6409895",
+    "verifica": "pubmed",
+    "id": "kanda1983"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Metreveli E, Khardziani T, Elisashvili V. The Carbon Source Controls the Secretion and Yield of Polysaccharide-Hydrolyzing Enzymes of Basidiomycetes. Biomolecules. 2021;11(9).",
+    "anno": "2021",
+    "doi": "10.3390/biom11091341",
+    "pmid": "34572556",
+    "verifica": "pubmed",
+    "id": "metreveli2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Yang Y, Wang Y, Liu C. Secondary metabolism in Irpex lacteus (Fr.) Fr.: biosynthetic logic and redox integration. Crit Rev Biochem Mol Biol. 2026;61(4-6):144-163.",
+    "anno": "2026",
+    "doi": "10.1080/10409238.2026.2698481",
+    "pmid": "42417703",
+    "verifica": "pubmed",
+    "id": "yang2026-42417703"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Novotný C, Cajthaml T, Svobodová K, Susla M, Sasek V. Irpex lacteus, a white-rot fungus with biotechnological potential--review. Folia Microbiol (Praha). 2009;54(5):375-90.",
+    "anno": "2009",
+    "doi": "10.1007/s12223-009-0053-2",
+    "pmid": "19937209",
+    "verifica": "pubmed",
+    "id": "novotny2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang Y, Duan Y, Zhang M, Liang C, Li W, Liu C, et al. Genome Sequencing and Metabolic Potential Analysis of Irpex lacteus. J Fungi (Basel). 2024;10(12).",
+    "anno": "2024",
+    "doi": "10.3390/jof10120846",
+    "pmid": "39728342",
+    "verifica": "pubmed",
+    "id": "wang2024-39728342"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang Y, Zhang S, Han SL, Ge X, Gao S, Zhu Q, et al. Whole-genome sequencing and comparative genomic analysis of Irpex lacteus isolated from the female reproductive tract. Microb Genom. 2025;11(6).",
+    "anno": "2025",
+    "doi": "10.1099/mgen.0.001416",
+    "pmid": "40460002",
+    "verifica": "pubmed",
+    "id": "wang2025-40460002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shi LJ, Wu YM, Yang XQ, Xu TT, Yang S, Wang XY, et al. The Cocultured Nigrospora oryzae and Collectotrichum gloeosporioides, Irpex lacteus, and the Plant Host Dendrobium officinale Bidirectionally Regulate the Production of Phytotoxins by Anti-phytopathogenic Metabolites. J Nat Prod. 2020;83(5):1374-1382.",
+    "anno": "2020",
+    "doi": "10.1021/acs.jnatprod.0c00036",
+    "pmid": "32401511",
+    "verifica": "pubmed",
+    "id": "shi2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ying YM, Xu YL, Yu HF, Zhang CX, Mao W, Tong CP, et al. Biotransformation of Huperzine A by Irpex lacteus-A fungal endophyte of Huperzia serrata. Fitoterapia. 2019;138:104341.",
+    "anno": "2019",
+    "doi": "10.1016/j.fitote.2019.104341",
+    "pmid": "31470066",
+    "verifica": "pubmed",
+    "id": "ying2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sun M, Jiang C, Hsiang T, Wang H, Cai L, Tang M, et al. Leaf Spot Caused by Irpex lacteus on Tobacco in China. Plant Dis. 2025.",
+    "anno": "2025",
+    "doi": "10.1094/PDIS-12-24-2577-PDN",
+    "pmid": "40208637",
+    "verifica": "pubmed",
+    "id": "sun2025-40208637"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tang Y, Zhao ZZ, Feng T, Li ZH, Chen HP, Liu JK. Triterpenes with unusual modifications from the fruiting bodies of the medicinal fungus Irpex lacteus. Phytochemistry. 2019;162:21-28.",
+    "anno": "2019",
+    "doi": "10.1016/j.phytochem.2019.02.017",
+    "pmid": "30851507",
+    "verifica": "pubmed",
+    "id": "tang2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rosa LH, Machado KM, Rabello AL, Souza-Fagundes EM, Correa-Oliveira R, Rosa CA, et al. Cytotoxic, immunosuppressive, trypanocidal and antileishmanial activities of Basidiomycota fungi present in Atlantic Rainforest in Brazil. Antonie Van Leeuwenhoek. 2009;95(3):227-37.",
+    "anno": "2009",
+    "doi": "10.1007/s10482-009-9306-y",
+    "pmid": "19194781",
+    "verifica": "pubmed",
+    "id": "rosa2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Li C, Hu W, Li L, Cai G, Liu Y, et al. Studies on the anti-fatigue activities of Irpex lacteus polysaccharide-enriched extract in mouse model. Pak J Pharm Sci. 2019;32(3):1011-1018.",
+    "anno": "2019",
+    "pmid": "31278714",
+    "verifica": "pubmed",
+    "id": "wang2019-31278714"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ji G, Yao Z, Zhao Y, Li C, Yang B, Li Z, et al. Systems Pharmacology and Multi-Omics Elucidation of Irpex lacteus Polysaccharides in the Treatment of Lupus Nephritis Through PI3K/AKT/NF-κB Pathway Inhibition. Pharmaceuticals (Basel). 2025;18(11).",
+    "anno": "2025",
+    "doi": "10.3390/ph18111619",
+    "pmid": "41304865",
+    "verifica": "pubmed",
+    "id": "ji2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ji G, Li C, Yao Z, Li Z, Yang B, Hu L, et al. Therapeutic Potential of Irpex lacteus Polysaccharides in Lupus Nephritis: Insights From Gut Microbiota and Metabolomics Analysis in MRL/Lpr Mice. Food Sci Nutr. 2026;14(1):e71446.",
+    "anno": "2026",
+    "doi": "10.1002/fsn3.71446",
+    "pmid": "41523278",
+    "verifica": "pubmed",
+    "id": "ji2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cheng S, Sun W, Su F, Zhang Y, Li H, Jiang Y, et al. Extraction Optimization of an Irpex lacteus Polysaccharide-Rich Preparation: Epithelial Barrier Function and Inflammatory Signaling. Antioxidants (Basel). 2026;15(11).",
+    "anno": "2026",
+    "doi": "10.3390/antiox15111493",
+    "pmid": "43089112",
+    "verifica": "pubmed",
+    "id": "cheng2026-43089112"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Song J, Wang D, Zhang N, Lu J, Meng Q, et al. The anti-membranous glomerulonephritic activity of purified polysaccharides from Irpex lacteus Fr. Int J Biol Macromol. 2016;84:87-93.",
+    "anno": "2016",
+    "doi": "10.1016/j.ijbiomac.2015.11.087",
+    "pmid": "26656595",
+    "verifica": "pubmed",
+    "id": "wang2016-26656595"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han Y, Ma L, Bao H, Bau T, Li Y. Preventive Effect of Small Molecular Fraction of Irpex lacteus (Agaricomycetes) Fruiting Body against Chronic Nephritis in Mice and Identification of Active Compounds. Int J Med Mushrooms. 2020;22(4):313-323.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020034220",
+    "pmid": "32558496",
+    "verifica": "pubmed",
+    "id": "han2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ding JH, Li ZH, Feng T, Liu JK. Tremulane sesquiterpenes from cultures of the basidiomycete Irpex lacteus. Fitoterapia. 2018;125:245-248.",
+    "anno": "2018",
+    "doi": "10.1016/j.fitote.2017.12.001",
+    "pmid": "29221704",
+    "verifica": "pubmed",
+    "id": "ding2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ding JH, Li ZH, Feng T, Liu JK. A new tremulane sesquiterpenoid from the fungus Irpex lacteus. Nat Prod Res. 2019;33(3):316-320.",
+    "anno": "2019",
+    "doi": "10.1080/14786419.2018.1448816",
+    "pmid": "29521118",
+    "verifica": "pubmed",
+    "id": "ding2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen HP, Ji X, Li ZH, Feng T, Liu JK. Irlactane and Tremulane Sesquiterpenes from the Cultures of the Medicinal Fungus Irpex lacteus HFG1102. Nat Prod Bioprospect. 2020;10(2):89-100.",
+    "anno": "2020",
+    "doi": "10.1007/s13659-020-00239-z",
+    "pmid": "32277439",
+    "verifica": "pubmed",
+    "id": "chen2020-32277439"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu H, Kong F, Zhu Z, Lu Y, Weng J, Yang L, et al. Hypolipidemic sesquiterpenoids with diverse structural skeletons from the medicinal fungus Irpex lacteus. Phytochemistry. 2025;232:114362.",
+    "anno": "2025",
+    "doi": "10.1016/j.phytochem.2024.114362",
+    "pmid": "39694395",
+    "verifica": "pubmed",
+    "id": "liu2025-39694395"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu G, Shang Z, Li W, Peng J, Mo X, Yang S, et al. Pyridine Derivatives and Furan Derivatives Identified From the Medicinal Mushroom Irpex lacteus SY1002. Chem Biodivers. 2025;22(6):e202403124.",
+    "anno": "2025",
+    "doi": "10.1002/cbdv.202403124",
+    "pmid": "39865445",
+    "verifica": "pubmed",
+    "id": "yu2025-39865445"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tang Y, Zhao ZZ, Yao JN, Feng T, Li ZH, Chen HP, et al. Irpeksins A-E, 1,10-seco-Eburicane-Type Triterpenoids from the Medicinal Fungus Irpex lacteus and Their Anti-NO Activity. J Nat Prod. 2018;81(10):2163-2168.",
+    "anno": "2018",
+    "doi": "10.1021/acs.jnatprod.7b00845",
+    "pmid": "30296083",
+    "verifica": "pubmed",
+    "id": "tang2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang M, Li ZH, Isaka M, Liu JK, Feng T. Furan Derivatives and Polyketides from the Fungus Irpex lacteus. Nat Prod Bioprospect. 2021;11(2):215-222.",
+    "anno": "2021",
+    "doi": "10.1007/s13659-020-00282-w",
+    "pmid": "33180316",
+    "verifica": "pubmed",
+    "id": "wang2021-33180316"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou YY, Wu YQ, Chong CJ, Zhong SM, Wang ZX, Qin XH, et al. Irpex lacteus polysaccharide exhibits therapeutic potential for ovarian fibrosis in PCOS rats via the TGF-β1/smad pathway. Heliyon. 2023;9(8):e18741.",
+    "anno": "2023",
+    "doi": "10.1016/j.heliyon.2023.e18741",
+    "pmid": "37554783",
+    "verifica": "pubmed",
+    "id": "zhou2023-37554783"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Kano Y, Yamagishi Y, Kamei K, Mutoh Y, Yuasa H, Yamada K, et al. First case report of fungal meningitis due to a polypore mushroom Irpex lacteus. Neurol Sci. 2021;42(5):2075-2078.",
+    "anno": "2021",
+    "doi": "10.1007/s10072-020-04947-9",
+    "pmid": "33400066",
+    "verifica": "pubmed",
+    "id": "kano2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Atwood DT, Köhler JR, Vargas SO, Wong W, Klouda T. Identification of Irpex and Rhodotorula on surveillance bronchoscopy in a pediatric lung transplant recipient: A case report and review of literature of these atypical fungal organisms. Pediatr Transplant. 2024;28(3):e14759.",
+    "anno": "2024",
+    "doi": "10.1111/petr.14759",
+    "pmid": "38623871",
+    "verifica": "pubmed",
+    "id": "atwood2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Uchida Y, Hirao Y, Kurokawa K, Ichikawa Y, Furusho S, Ogawa H. Inhaled N-Acetylcysteine as a Potential Adjunctive Therapy in Mucus Plug-Forming Asthma With Irpex lacteus Isolation: A Case Report. Respirol Case Rep. 2026;14(8):e70723.",
+    "anno": "2026",
+    "doi": "10.1002/rcr2.70723",
+    "pmid": "42614921",
+    "verifica": "pubmed",
+    "id": "uchida2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ma X, Gao Y, Li H, Wang D, Li J, Hu X. Identification and characterization of biocontrol agent Lysinibacillus boronitolerans P42 against Cerrena unicolor that causes root rot of arecanut palm. Arch Microbiol. 2023;205(4):157.",
+    "anno": "2023",
+    "doi": "10.1007/s00203-023-03433-y",
+    "pmid": "37004578",
+    "verifica": "pubmed",
+    "id": "ma2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tel-Çayan G, Deveci E, Çayan F. Study on Phenolic and Organic Acid Compositions and Antioxidant and Enzyme Inhibition Activities of Agaricomycetes Mushroom Species from Turkey. Int J Med Mushrooms. 2023;25(11):11-25.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023050127",
+    "pmid": "37831509",
+    "verifica": "pubmed",
+    "id": "telcayan2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Altinay B, Karaduman AB, Gursu BY, Yamac M. Enhanced Bioactive Exopolysaccharide Production by Mossy Maze Polypore, Cerrena unicolor (Higher Basidiomycetes) in Submerged Culture Conditions. Int J Med Mushrooms. 2015;17(7):639-48.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i7.40",
+    "pmid": "26559698",
+    "verifica": "pubmed",
+    "id": "altinay2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Stefaniuk D, Misztal T, Pięt M, Zając A, Kopycińska M, Matuszewska A, et al. Thromboelastometric Analysis of Anticancer Cerrena unicolor Subfractions Reveal Their Potential as Fibrin Glue Drug Carrier Enhancers. Biomolecules. 2021;11(9):1263.",
+    "anno": "2021",
+    "doi": "10.3390/biom11091263",
+    "pmid": "34572476",
+    "verifica": "pubmed",
+    "id": "stefaniuk2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jaszek M, Osińska-Jaroszuk M, Janusz G, Matuszewska A, Stefaniuk D, Sulej J, et al. New bioactive fungal molecules with high antioxidant and antimicrobial capacity isolated from Cerrena unicolor idiophasic cultures. Biomed Res Int. 2013;2013:497492.",
+    "anno": "2013",
+    "doi": "10.1155/2013/497492",
+    "pmid": "23936810",
+    "verifica": "pubmed",
+    "id": "jaszek2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Pigoń-Zając D, Małecka-Massalska T, Łapiński J, Prendecka-Wróbel M. Modern Pro-Health Applications of Medicinal Mushrooms: Insights into the Polyporaceae Family, with a Focus on Cerrena unicolor. Molecules. 2025;30(20):da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30204089",
+    "pmid": "41157106",
+    "verifica": "pubmed",
+    "id": "pigon2025a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Matuszewska A, Karp M, Jaszek M, Janusz G, Osińska-Jaroszuk M, Sulej J. Laccase purified from Cerrena unicolor exerts antitumor activity against leukemic cells. Oncol Lett. 2016;11(3):2009-2018.",
+    "anno": "2016",
+    "doi": "10.3892/ol.2016.4220",
+    "pmid": "26998114",
+    "verifica": "pubmed",
+    "id": "matuszewska2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sondej D, Pigoń-Zając D, Jaszek M, Stefaniuk D, Matuszewska A, Bielak K, et al. Is laccase from medicinal mushroom Cerrena unicolor cytotoxic to colon cancer cell line CT-26? PLoS One. 2025;20(5):e0322211.",
+    "anno": "2025",
+    "doi": "10.1371/journal.pone.0322211",
+    "pmid": "40338889",
+    "verifica": "pubmed",
+    "id": "sondej2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pigoń-Zając D, Derlatka K, Chuchmacz W, Kulczycka M, Grzelczak K, Stefaniuk D, et al. The anticancer activity of laccase from white rot fungus Cerrena unicolor on the example of its action on Caov-3 and NIH:OVCAR-3 ovarian cancer cells. Ann Agric Environ Med. 2025;32(1):66-74.",
+    "anno": "2025",
+    "doi": "10.26444/aaem/192439",
+    "pmid": "40159737",
+    "verifica": "pubmed",
+    "id": "pigon2025b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mizerska-Dudka M, Jaszek M, Błachowicz A, Rejczak TP, Matuszewska A, Osińska-Jaroszuk M, et al. Fungus Cerrena unicolor as an effective source of new antiviral, immunomodulatory, and anticancer compounds. Int J Biol Macromol. 2015;79:459-68.",
+    "anno": "2015",
+    "doi": "10.1016/j.ijbiomac.2015.05.015",
+    "pmid": "26003302",
+    "verifica": "pubmed",
+    "id": "mizerska2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Statkiewicz M, Matuszewska A, Jaszek M, Janusz G, Osińska M, Sulej J, et al. Antimelanomic Effects of High- and Low-Molecular Weight Bioactive Subfractions Isolated from the Mossy Maze Mushroom, Cerrena unicolor (Agaricomycetes). Int J Med Mushrooms. 2017;19(7):619-628.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.2017021241",
+    "pmid": "29199583",
+    "verifica": "pubmed",
+    "id": "statkiewicz2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Matuszewska A, Jaszek M, Stefaniuk D, Ciszewski T, Matuszewski Ł. Anticancer, antioxidant, and antibacterial activities of low molecular weight bioactive subfractions isolated from cultures of wood degrading fungus Cerrena unicolor. PLoS One. 2018;13(6):e0197044.",
+    "anno": "2018",
+    "doi": "10.1371/journal.pone.0197044",
+    "pmid": "29874240",
+    "verifica": "pubmed",
+    "id": "matuszewska2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Matuszewska A, Stefaniuk D, Jaszek M, Pięt M, Zając A, Matuszewski Ł, et al. Antitumor potential of new low molecular weight antioxidative preparations from the white rot fungus Cerrena unicolor against human colon cancer cells. Sci Rep. 2019;9(1):1975.",
+    "anno": "2019",
+    "doi": "10.1038/s41598-018-37947-z",
+    "pmid": "30760769",
+    "verifica": "pubmed",
+    "id": "matuszewska2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Prendecka-Wróbel M, Pigoń-Zając D, Jaszek M, Matuszewska A, Stefaniuk D, Opielak G, et al. Electric Cell-Substrate Impedance Sensing (ECIS) as a Convenient Tool to Assess the Potential of Low Molecular Fraction Derived from Medicinal Fungus Cerrena unicolor in Action on L929 and CT-26 Cell Lines. Molecules. 2022;27(19):da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/molecules27196251",
+    "pmid": "36234787",
+    "verifica": "pubmed",
+    "id": "prendecka2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Árvay J, Tomáš J, Hauptvogl M, Massányi P, Harangozo Ľ, Tóth T, et al. Human exposure to heavy metals and possible public health risks via consumption of wild edible mushrooms from Slovak Paradise National Park, Slovakia. J Environ Sci Health B. 2015;50(11):833-43.",
+    "anno": "2015",
+    "doi": "10.1080/03601234.2015.1058107",
+    "pmid": "26357894",
+    "verifica": "pubmed",
+    "id": "arvay2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jančo I, Šnirc M, Hauptvogl M, Demková L, Franková H, Kunca V, et al. Mercury in Macrolepiota procera (Scop.) Singer and Its Underlying Substrate-Environmental and Health Risks Assessment. J Fungi (Basel). 2021;7(9):da-verificare.",
+    "anno": "2021",
+    "doi": "10.3390/jof7090772",
+    "pmid": "34575810",
+    "verifica": "pubmed",
+    "id": "janco2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mleczek M, Szostek M, Siwulski M, Budka A, Kalač P, Budzyńska S, et al. Road traffic and abiotic parameters of underlying soils determine the mineral composition and nutritive value of the mushroom Macrolepiota procera (Scop.) Singer. Chemosphere. 2022;303(Pt 3):135213.",
+    "anno": "2022",
+    "doi": "10.1016/j.chemosphere.2022.135213",
+    "pmid": "35667512",
+    "verifica": "pubmed",
+    "id": "mleczek2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mleczek M, Siwulski M, Budka A, Mleczek P, Budzyńska S, Szostek M, et al. Toxicological risks and nutritional value of wild edible mushroom species -a half-century monitoring study. Chemosphere. 2021;263:128095.",
+    "anno": "2021",
+    "doi": "10.1016/j.chemosphere.2020.128095",
+    "pmid": "33297091",
+    "verifica": "pubmed",
+    "id": "mleczek2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bucurica IA, Dulama ID, Radulescu C, Banica AL, Stanescu SG. Heavy Metals and Associated Risks of Wild Edible Mushrooms Consumption: Transfer Factor, Carcinogenic Risk, and Health Risk Index. J Fungi (Basel). 2024;10(12):da-verificare.",
+    "anno": "2024",
+    "doi": "10.3390/jof10120844",
+    "pmid": "39728340",
+    "verifica": "pubmed",
+    "id": "bucurica2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Stefanović V, Trifković J, Djurdjić S, Vukojević V, Tešić Ž, Mutić J. Study of silver, selenium and arsenic concentration in wild edible mushroom Macrolepiota procera, health benefit and risk. Environ Sci Pollut Res Int. 2016;23(21):22084-22098.",
+    "anno": "2016",
+    "doi": "10.1007/s11356-016-7450-2",
+    "pmid": "27541154",
+    "verifica": "pubmed",
+    "id": "stefanovic2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Cho HJ, Lee H, Park MS, Kim C, Wisitrassameewong K, Lupala A, et al. Macrolepiota in Korea: New Records and a New Species. Mycobiology. 2019;47(4):368-377.",
+    "anno": "2019",
+    "doi": "10.1080/12298093.2019.1663122",
+    "pmid": "32010458",
+    "verifica": "pubmed",
+    "id": "cho2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Krstin L, Katanić Z, Benčić K, Lončar L, Pfeiffer TŽ. Ethnobotanical Survey of Culturally Important Plants and Mushrooms in North-Western Part of Croatia. Plants (Basel). 2024;13(11):da-verificare.",
+    "anno": "2024",
+    "doi": "10.3390/plants13111566",
+    "pmid": "38891374",
+    "verifica": "pubmed",
+    "id": "krstin2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Luczaj L, Nieroda Z. Collecting and learning to identify edible fungi in southeastern Poland: age and gender differences. Ecol Food Nutr. 2011;50(4):319-36.",
+    "anno": "2011",
+    "doi": "10.1080/03670244.2011.586314",
+    "pmid": "21888599",
+    "verifica": "pubmed",
+    "id": "luczaj2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Erbiai EH, da Silva LP, Saidi R, Lamrani Z, Esteves da Silva JCG, Maouni A. Chemical Composition, Bioactive Compounds, and Antioxidant Activity of Two Wild Edible Mushrooms Armillaria mellea and Macrolepiota procera from Two Countries (Morocco and Portugal). Biomolecules. 2021;11(4):da-verificare.",
+    "anno": "2021",
+    "doi": "10.3390/biom11040575",
+    "pmid": "33920034",
+    "verifica": "pubmed",
+    "id": "erbiai2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Siwulski M, Budka A, Rzymski P, Mleczek P, Budzyńska S, Gąsecka M, et al. Multiannual monitoring (1974-2019) of rare earth elements in wild growing edible mushroom species in Polish forests. Chemosphere. 2020;257:127173.",
+    "anno": "2020",
+    "doi": "10.1016/j.chemosphere.2020.127173",
+    "pmid": "32497838",
+    "verifica": "pubmed",
+    "id": "siwulski2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Karkocha I. [Content and digestibility of nitrogen substances of the mushroom Lepiota procera (Scop. ex Fr.)]. Rocz Panstw Zakl Hig. 1969;20(3):267-9.",
+    "anno": "1969",
+    "pmid": "5389126",
+    "verifica": "pubmed",
+    "id": "karkocha1969"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ćirić A, Kruljević I, Stojković D, Fernandes Â, Barros L, Calhelha RC, et al. Comparative investigation on edible mushrooms Macrolepiota mastoidea, M. rhacodes and M. procera: functional foods with diverse biological activities. Food Funct. 2019;10(12):7678-7686.",
+    "anno": "2019",
+    "doi": "10.1039/c9fo01900f",
+    "pmid": "31746884",
+    "verifica": "pubmed",
+    "id": "ciric2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lehmann PF, Khazan U. Mushroom poisoning by Chlorophyllum molybdites in the Midwest United States. Cases and a review of the syndrome. Mycopathologia. 1992;118(1):3-13.",
+    "anno": "1992",
+    "doi": "10.1007/BF00472564",
+    "pmid": "1406900",
+    "verifica": "pubmed",
+    "id": "lehmann1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Stenklyft PH, Augenstein WL. Chlorophyllum molybdites--severe mushroom poisoning in a child. J Toxicol Clin Toxicol. 1990;28(2):159-68.",
+    "anno": "1990",
+    "doi": "10.3109/15563659008993488",
+    "pmid": "2118963",
+    "verifica": "pubmed",
+    "id": "stenklyft1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Maillot A, Marteau A, Lecot J, Bruneau C, Le Roux G, De Haro L, et al. Chlorophyllum molybdites poisoning on Reunion Island. Toxicon. 2024;237:107554.",
+    "anno": "2024",
+    "doi": "10.1016/j.toxicon.2023.107554",
+    "pmid": "38072316",
+    "verifica": "pubmed",
+    "id": "maillot2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Parnmen S, Pringsulaka O, Binchai S, Naksuwankul K, Rangsiruji A. Novel SCAR markers for accurate diagnosis of toxic Chlorophyllum molybdites and C. globosum. Food Chem (Oxf). 2025;10:100252.",
+    "anno": "2025",
+    "doi": "10.1016/j.fochms.2025.100252",
+    "pmid": "40084089",
+    "verifica": "pubmed",
+    "id": "parnmen2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Kim SY, Baek YH, Han SY, Lee SW, Roh YH, Kim KW, et al. Mushroom Poisoning by Macrolepiota neomastoidea. Korean J Gastroenterol. 2018;71(2):94-97.",
+    "anno": "2018",
+    "doi": "10.4166/kjg.2018.71.2.94",
+    "pmid": "29471607",
+    "verifica": "pubmed",
+    "id": "kim2018-29471607"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Georgiev YN, Vasicek O, Dzhambazov B, Batsalova TG, Denev PN, Dobreva LI, et al. Structural Features and Immunomodulatory Effects of Water-Extractable Polysaccharides from Macrolepiota procera (Scop.) Singer. J Fungi (Basel). 2022;8(8):da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/jof8080848",
+    "pmid": "36012836",
+    "verifica": "pubmed",
+    "id": "georgiev2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nowacka-Jechalke N, Lemieszek MK. Chemical Characterization and In Vitro Antioxidant, Anti-Inflammatory, and Colon Cancer-Preventive Potential of a Polysaccharide Fraction from Macrolepiota procera. Int J Mol Sci. 2025;26(20):da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/ijms26209978",
+    "pmid": "41155272",
+    "verifica": "pubmed",
+    "id": "nowackajechalke2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sabotic J, Popovic T, Puizdar V, Brzin J. Macrocypins, a family of cysteine protease inhibitors from the basidiomycete Macrolepiota procera. FEBS J. 2009;276(16):4334-45.",
+    "anno": "2009",
+    "doi": "10.1111/j.1742-4658.2009.07138.x",
+    "pmid": "19678836",
+    "verifica": "pubmed",
+    "id": "sabotic2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lukanc T, Brzin J, Kos J, Sabotič J. Trypsin-specific Inhibitors from the Macrolepiota procera, Armillaria mellea and Amanita phalloides wild mushrooms. Acta Biochim Pol. 2017;64(1):21-24.",
+    "anno": "2017",
+    "doi": "10.18388/abp.2015_1187",
+    "pmid": "28284022",
+    "verifica": "pubmed",
+    "id": "lukanc2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Žurga S, Pohleven J, Renko M, Bleuler-Martinez S, Sosnowski P, Turk D, et al. A novel β-trefoil lectin from the parasol mushroom (Macrolepiota procera) is nematotoxic. FEBS J. 2014;281(15):3489-506.",
+    "anno": "2014",
+    "doi": "10.1111/febs.12875",
+    "pmid": "24930858",
+    "verifica": "pubmed",
+    "id": "zurga2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang W, Li X, Zhang Y, Zhang J, Jia L. Mycelium polysaccharides of Macrolepiota procera alleviate reproductive impairments induced by nonylphenol. Food Funct. 2022;13(10):5794-5806.",
+    "anno": "2022",
+    "doi": "10.1039/d2fo00680d",
+    "pmid": "35543179",
+    "verifica": "pubmed",
+    "id": "wang2022-35543179"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Secme M, Kaygusuz O, Eroglu C, Dodurga Y, Colak OF, Atmaca P. Potential Anticancer Activity of the Parasol Mushroom, Macrolepiota procera (Agaricomycetes), against the A549 Human Lung Cancer Cell Line. Int J Med Mushrooms. 2018;20(11):1075-1086.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018028589",
+    "pmid": "30806231",
+    "verifica": "pubmed",
+    "id": "secme2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ambali SF, Mamman M, Adaudi AO, Esievo KA, Ibrahim ND, Abubakar MS. Toxicological screening of lyophilized extract of some Nigerian wild mushrooms in mice. Pak J Biol Sci. 2008;11(3):398-403.",
+    "anno": "2008",
+    "doi": "10.3923/pjbs.2008.398.403",
+    "pmid": "18817162",
+    "verifica": "pubmed",
+    "id": "ambali2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zara R, Rasul A, Sultana T, Jabeen F, Selamoglu Z. Identification of Macrolepiota procera extract as a novel G6PD inhibitor for the treatment of lung cancer. Saudi J Biol Sci. 2022;29(5):3372-3379.",
+    "anno": "2022",
+    "doi": "10.1016/j.sjbs.2022.02.018",
+    "pmid": "35865797",
+    "verifica": "pubmed",
+    "id": "zara2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Adamska I, Tokarczyk G. Possibilities of Using Macrolepiota procera in the Production of Prohealth Food and in Medicine. Int J Food Sci. 2022;2022:5773275.",
+    "anno": "2022",
+    "doi": "10.1155/2022/5773275",
+    "pmid": "35655802",
+    "verifica": "pubmed",
+    "id": "adamska2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Romano GM, Iannone L, Novas MV, Carmarán C, Romero AI, López SE, et al. [Toxic fungi in Buenos Aires City and surroundings]. Medicina (B Aires). 2013;73(5):406-10.",
+    "anno": "2013",
+    "pmid": "24152394",
+    "verifica": "pubmed",
+    "id": "romano2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Negrini VM, Lonati D, Pappalardo A, Schicchi A, Petrolini VM, Bernasconi L, et al. Case series of Chlorophyllum molybdites intoxication in Sicily: an \"alien\" mushroom species in Europe. Ann Ist Super Sanita. 2022;58(3):213-217.",
+    "anno": "2022",
+    "doi": "10.4415/ANN_22_03_11",
+    "pmid": "36128971",
+    "verifica": "pubmed",
+    "id": "negrini2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Haberl B, Pfab R, Berndt S, Greifenhagen C, Zilker T. Case series: Alcohol intolerance with Coprine-like syndrome after consumption of the mushroom Lepiota aspera (Pers.:Fr.) Quél., 1886 (Freckled Dapperling). Clin Toxicol (Phila). 2011;49(2):113-4.",
+    "anno": "2011",
+    "doi": "10.3109/15563650.2011.554840",
+    "pmid": "21370948",
+    "verifica": "pubmed",
+    "id": "haberl2011"
   }
 ]
