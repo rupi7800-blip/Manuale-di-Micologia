@@ -17129,5 +17129,55 @@
     "pmid": "27225970",
     "verifica": "pubmed",
     "id": "mondal2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mendili M, et al. Parietin, the Vibrant Natural Dye in Xanthoria parietina. Chem Biodivers. 2024;21(1):e202301357.",
+    "anno": "2024",
+    "doi": "10.1002/cbdv.202301357",
+    "pmid": "38072912",
+    "verifica": "pubmed",
+    "id": "mendili2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Adenubi OT, et al. Lichens: An update on their ethnopharmacological uses and potential as sources of drug leads. J Ethnopharmacol. 2022;298:115657.",
+    "anno": "2022",
+    "doi": "10.1016/j.jep.2022.115657",
+    "pmid": "36007717",
+    "verifica": "pubmed",
+    "id": "adenubi2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Sharma R, Sharma YP, Hashmi SAJ, Kumar S, Manhas RK. Ethnomycological study of wild edible and medicinal mushrooms in district Jammu, J&K (UT), India. J Ethnobiol Ethnomed. 2022;18(1).",
+    "anno": "2022",
+    "doi": "10.1186/s13002-022-00521-z",
+    "pmid": "35331275",
+    "verifica": "pubmed",
+    "id": "sharma2022-35331275"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Adewusi SR, Alofe FV, Odeyemi O, Afolabi OA, Oke OL. Studies on some edible wild mushrooms from Nigeria: 1. Nutritional, teratogenic and toxic considerations. Plant Foods Hum Nutr. 1993;43(2).",
+    "anno": "1993",
+    "doi": "10.1007/BF01087916",
+    "pmid": "8474999",
+    "verifica": "pubmed",
+    "id": "adewusi1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Sathiya Seelan JS, Shu Yee C, She Fui F, Dawood M, Tan YS, Kim MJ, et al. New Species of Termitomyces (Lyophyllaceae, Basidiomycota) from Sabah (Northern Borneo), Malaysia. Mycobiology. 2020;48(2).",
+    "anno": "2020",
+    "doi": "10.1080/12298093.2020.1738743",
+    "pmid": "32363037",
+    "verifica": "pubmed",
+    "id": "sathiyaseelan2020"
   }
 ]

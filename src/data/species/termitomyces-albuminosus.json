@@ -1,6 +1,6 @@
 {
   "nomeScientifico": "Termitomyces albuminosus",
-  "autoreTassonomico": "(Berk.) R. Heim (un riassunto riporta «Herm.»: da confermare)",
+  "autoreTassonomico": "(Berk.) R. Heim",
   "famiglia": "Lyophyllaceae",
   "sinonimi": [],
   "nomiComuni": {
@@ -11,7 +11,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Fungo simbionte delle termiti (genere Termitomyces). Il nome cinese «ji zong» (鸡枞) è indicato in letteratura generale ma non confermato dai riassunti letti. Non vanno attribuiti a questa scheda i dati di T. clypeatus, T. heimii, T. eurrhizus, T. microcarpus e T. striatus, specie distinte. Nomi italiano e giapponese non confermati.",
+  "notaTassonomica": "Fungo simbionte delle termiti (genere Termitomyces). Il nome cinese «ji zong» (鸡枞) è indicato in letteratura generale ma non confermato dai riassunti letti. L'autore è riportato «Heim» in alcuni riassunti e «Herm.» in uno: da confermare. I dati di altre specie del genere (T. clypeatus, T. heimii, T. eurrhizus, T. microcarpus, T. striatus) non vanno attribuiti a questa scheda; l'esatta delimitazione tra le specie non è stata verificata. Nomi italiano e giapponese non confermati.",
   "fontiNota": [
     "park2021",
     "paloi2023"
@@ -41,7 +41,7 @@
   "lacune": [
     "Uso tradizionale: un riassunto lo descrive come «alimento e ingrediente medicinale popolare» (Park 2021) e una revisione cita l'importanza etnomedicinale del genere in comunità di Asia e Africa (Paloi 2023), senza indicare area, preparazione o disturbi per questa specie. Nessun riscontro per «ji zong», testi classici cinesi, kampo, ayurveda o altre tradizioni. Testi classici non letti.",
     "Nomi cinese, italiano e giapponese: non confermati.",
-    "Oncologia: nessuno studio su T. albuminosus; i dati antitumorali del genere riguardano T. clypeatus.",
+    "Oncologia: nessuno studio su T. albuminosus trovato nelle ricerche fatte; i dati antitumorali del genere riguardano T. clypeatus.",
     "Studi sull'uomo: nessuno studio clinico.",
     "Alcuni studi sul ratto e sul topo non riportano nel riassunto specie, dose o numero di animali.",
     "Fonti lette solo come riassunto."
@@ -127,7 +127,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi ICR: il brodo di coltura essiccato (1000 mg/kg), l'estratto saponinico grezzo (200 mg/kg) e l'estratto polisaccaridico grezzo (200 mg/kg) riducono le contorsioni da acido acetico e la fase tardiva del test della formalina; riducono il gonfiore dell'orecchio del 61,8%, 79,0% e 81,6% e l'edema della zampa da carragenina del 48,4%, 55,6% e 40,5% (indometacina 77,8%).",
+        "sintesi": "Topi ICR: il brodo di coltura essiccato (1000 mg/kg), l'estratto saponinico grezzo (200 mg/kg) e l'estratto polisaccaridico grezzo (200 mg/kg) riducono le contorsioni da acido acetico e la fase tardiva del test della formalina; riducono il gonfiore dell'orecchio del 61,8%, 79,0% e 81,6% e l'edema della zampa da carragenina del 48,4%, 55,6% e 40,5% (nel test di edema della zampa, indometacina 77,8% alla terza ora).",
         "fonti": [
           "lu2008"
         ]
@@ -184,7 +184,7 @@
         "fonti": []
       },
       {
-        "testo": "Pazienti oncologici: i dati sul cancro sono solo preclinici (cellule e topi); non indicano alcun uso e non vanno interpretati come tale.",
+        "testo": "Pazienti oncologici: nessun dato oncologico per questa specie; nessuna indicazione d'uso.",
         "fonti": [],
         "onco": true
       }
@@ -202,9 +202,21 @@
         "fonti": [
           "park2021"
         ]
+      },
+      {
+        "testo": "Dato su altra specie, non attribuibile a T. albuminosus: ratti alimentati con T. striatus essiccato a 60 °C per 48 ore sono morti entro 4 giorni, mentre l'essiccazione a 90 °C ha permesso la sopravvivenza (componente tossico non identificato).",
+        "fonti": [
+          "adewusi1993"
+        ]
+      },
+      {
+        "testo": "Rischio di confusione: in Malesia specie di Termitomyces sono spesso scambiate con Chlorophyllum molybdites, un fungo molto velenoso (dato riferito al genere).",
+        "fonti": [
+          "sathiyaseelan2020"
+        ]
       }
     ],
-    "note": "Un altro Termitomyces, T. striatus, ha provocato morte in ratti alimentati con fungo essiccato a 60 °C per 48 ore (Adewusi 1993): non è un dato su T. albuminosus. Un lavoro segnala la confusione di una specie di Termitomyces con Chlorophyllum molybdites: prudenza nel riconoscimento."
+    "note": "La conclusione di sicurezza della polvere è degli autori dello studio e non è confermata da studi sull'uomo."
   },
   "termini": [
     "polisaccaridi",

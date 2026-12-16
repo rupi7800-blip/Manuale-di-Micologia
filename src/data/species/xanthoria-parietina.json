@@ -2,19 +2,14 @@
   "nomeScientifico": "Xanthoria parietina",
   "autoreTassonomico": "(L.) Th. Fr.",
   "famiglia": "Teloschistaceae",
-  "sinonimi": [
-    {
-      "nome": "Xanthoria aureola",
-      "nota": "Non è un sinonimo: è una specie distinta, separata da X. parietina con dati molecolari; vive soprattutto su rocce costiere (Lindblom 2005)."
-    }
-  ],
+  "sinonimi": [],
   "nomiComuni": {
     "it": [],
     "en": [],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. Xanthoria aureola e X. calcicola sono specie distinte. Il lichene «Shihua» della medicina tradizionale cinese, usato per le malattie del fegato, è attribuito in letteratura a Xanthoria elegans, non a X. parietina: non va attribuito a questa scheda. Nomi italiano, inglese, cinese e giapponese non confermati da fonti lette.",
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. Xanthoria aureola (vive soprattutto su rocce di costa) e X. calcicola sono distinte da X. parietina secondo uno studio molecolare e morfologico nord-europeo (Lindblom 2005). Il lichene «Shihua» della medicina tradizionale cinese, usato per le malattie del fegato, è attribuito in letteratura a Xanthoria elegans, non a X. parietina: non va attribuito a questa scheda. Nomi italiano, inglese, cinese e giapponese non confermati da fonti lette.",
   "fontiNota": [
     "lindblom2005",
     "zhou2024shihua"
@@ -23,7 +18,7 @@
   "ecologia": {
     "habitat": "Lichene epifita e saxicolo, comune anche in ambienti urbani e industriali.",
     "substrato": "Corteccia di alberi e rocce.",
-    "distribuzione": "Descritto come diffuso su scala globale; campionato in Europa, Nord Africa e Medio Oriente.",
+    "distribuzione": "Campionata in Europa, Nord Africa e Medio Oriente; distribuzione mondiale non verificata.",
     "coltivazione": "Non applicabile alla raccolta; il micobionte si coltiva in laboratorio (crescita lenta)."
   },
   "partiUsate": [
@@ -36,12 +31,10 @@
       "nota": "Usato in alcuni studi al posto del lichene: non equivale al lichene intero."
     }
   ],
-  "forme": [
-    "estratto-alcolico"
-  ],
+  "forme": [],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: nessun riscontro in PubMed per questa specie (ittero, medicina popolare europea, tintoria storica). La parietina come colorante è documentata solo come proprietà chimica moderna (Mendili 2024). Una revisione etnofarmacologica sui licheni non descrive usi specifici di X. parietina (Adenubi 2022). Testi classici non letti.",
+    "Uso tradizionale: nessun riscontro in PubMed per questa specie (ittero, medicina popolare europea, tintoria storica). La parietina come colorante è documentata solo come proprietà chimica moderna (Mendili 2024, studio sulla tintura di lana e tela). Una revisione etnofarmacologica sui licheni non descrive usi specifici di X. parietina (Adenubi 2022). Testi classici non letti.",
     "Medicina cinese: il lichene «Shihua» è riferito a Xanthoria elegans; per X. parietina non c'è alcun riscontro.",
     "Nomi italiano, inglese, cinese e giapponese: non confermati.",
     "Oncologia: solo studi in vitro su estratti di tallo e di micelio, e su nanoparticelle d'argento; nessun dato clinico.",
@@ -56,13 +49,14 @@
         "slug": "antrachinoni",
         "nome": "Parietina (fisione)",
         "classe": "Antrachinone",
-        "note": "Pigmento arancione del cortice e composto principale. Fotoprotettivo nel lichene e coinvolto nella tolleranza alla disidratazione. In vitro: attività antibatterica contro S. aureus, E. coli, P. aeruginosa e K. pneumoniae, antiossidante e inibizione di acetilcolinesterasi, butirrilcolinesterasi, lipasi e tirosinasi.",
+        "note": "Pigmento arancione del cortice e composto principale. Fotoprotettivo nel lichene e coinvolto nella tolleranza alla disidratazione. In vitro: attività antibatterica contro S. aureus, E. coli, P. aeruginosa e K. pneumoniae, antiossidante e inibizione di acetilcolinesterasi, butirrilcolinesterasi, lipasi e tirosinasi. Come colorante, è la molecola responsabile del colore ottenuto nella tintura di lana e tela (Mendili 2024).",
         "fonti": [
           "solhaug1996",
           "gauslaa2003",
           "daminova2024",
           "basile2015",
-          "yenigun2024"
+          "yenigun2024",
+          "mendili2024"
         ],
         "onco": true
       },
@@ -79,7 +73,7 @@
         "slug": "acidi-lichenici",
         "nome": "Acido usnico, atranorina, acido vulpinico",
         "classe": "Metaboliti del lichene",
-        "note": "Descritti nel lichene sotto UV-A: acido vulpinico ed ergosterolo aumentano, acido usnico e atranorina diminuiscono. La quantità di base non è riportata nel riassunto.",
+        "note": "Nel lichene sotto UV-A, secondo il riassunto: acido vulpinico ed ergosterolo aumentano, acido usnico e atranorina diminuiscono, la parietina non cambia. La quantità di base non è riportata.",
         "fonti": [
           "kovacik2011"
         ]
@@ -103,7 +97,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Ratti Wistar con diabete da streptozotocina (40 mg/g): l'estratto metanolico polifenolico riduce la malondialdeide del 25,91%, aumenta il glutatione ridotto del 23,62%, la superossido dismutasi del 23,53% e la catalasi del 49,10% nel fegato; effetto ipoglicemizzante durante 120 minuti. Dose dell'estratto e numero di animali non riportati.",
+        "sintesi": "Ratti Wistar con diabete da streptozotocina (40 mg/g come scritto nel riassunto, probabilmente 40 mg/kg): l'estratto metanolico polifenolico riduce la malondialdeide del 25,91%, aumenta il glutatione ridotto del 23,62%, la superossido dismutasi del 23,53% e la catalasi del 49,10% nel fegato; effetto ipoglicemizzante durante 120 minuti. Dose dell'estratto e numero di animali non riportati.",
         "fonti": [
           "ouahiba2018"
         ]
@@ -133,7 +127,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Su macrofagi RAW 264.7 a 25 µg/mL nessun composto altera la vitalità; atranorina e acido (+)-iso-usnico inibiscono l'ossido nitrico (75,99% e 57,27%). La parietina è isolata dal lichene ma il riassunto non riporta un valore specifico per essa.",
+        "sintesi": "Su macrofagi RAW 264.7 a 25 µg/mL gli estratti e i composti non alterano la vitalità. Atranorina e acido (+)-iso-usnico (isolati da altri due licheni dello studio, Parmotrema e Roccella) inibiscono l'ossido nitrico (75,99% e 57,27%); estratti e metilorsellinato mostrano attività antinfiammatoria tra 29,16% e 86,91%. Per la parietina, isolata da X. parietina, il riassunto non riporta un valore specifico.",
         "fonti": [
           "mendili2022"
         ]
@@ -160,6 +154,13 @@
           "ulus2021"
         ],
         "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sull'etnofarmacologia e sulle attività dei licheni: 90 specie e 12 metaboliti, oltre il 90% degli studi in vitro; non descrive usi specifici di X. parietina.",
+        "fonti": [
+          "adenubi2022"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -195,7 +196,7 @@
     "sintesi": "Nessuna tossicità intrinseca è dimostrata nell'uomo, ma neppure l'uso alimentare o medicinale è stato studiato. Il rischio documentato è l'accumulo di metalli e idrocarburi policiclici aromatici dall'aria: il lichene è usato come indicatore di inquinamento.",
     "controindicazioni": [
       {
-        "testo": "Tallo raccolto in zone urbane, industriali o minerarie: accumula metalli (come cadmio, piombo, arsenico, zinco) e idrocarburi policiclici aromatici; evitarne l'uso interno.",
+        "testo": "Tallo raccolto in zone urbane, industriali o minerarie: nei licheni sono documentati accumulo di metalli e di idrocarburi policiclici aromatici; evitarne l'uso interno.",
         "fonti": [
           "kovacik2023",
           "parviainen2024",
@@ -224,15 +225,9 @@
       {
         "testo": "Nessun effetto avverso nell'uomo documentato; nessuno studio sul consumo umano.",
         "fonti": []
-      },
-      {
-        "testo": "Un lavoro sul glifosato mostra che l'erbicida è assorbito e tossico per il lichene; rilevante per la raccolta in aree trattate.",
-        "fonti": [
-          "vannini2015"
-        ]
       }
     ],
-    "note": "Il rischio documentato è di contaminazione ambientale e di scambio con altre specie di lichene giallo, non di tossicità dimostrata."
+    "note": "Il rischio documentato è di contaminazione ambientale del tallo, non di tossicità dimostrata. Un lavoro mostra che il glifosato è assorbito dal lichene e tossico per esso (Vannini 2015): possibili residui in aree trattate, non misurati per il consumo."
   },
   "termini": [
     "lichene",

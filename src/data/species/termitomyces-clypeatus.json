@@ -11,31 +11,26 @@
   },
   "notaTassonomica": "Fungo simbionte delle termiti. Non vanno attribuiti a questa scheda i dati di T. albuminosus e delle altre specie del genere. Il numero di ceppo MTCC 5091 identifica il ceppo indiano usato negli studi sul cancro. Nomi comuni non confermati.",
   "fontiNota": [
-    "kuete2026"
+    "kuete2026",
+    "sharma2022-35331275"
   ],
-  "sintesi": "Fungo commestibile, usato in India come alimento e in senso etnomedicinale non specificato. La ricerca è preclinica: un estratto acquoso ha ridotto il tumore ascitico di Ehrlich nel topo e una proteasi purificata ha ucciso cellule di epatoma umano in coltura. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo commestibile con usi etnomedicinali non specificati. In India (Jammu) è tra le specie più consumate. La ricerca è preclinica: un estratto acquoso ha ridotto il tumore ascitico di Ehrlich nel topo e una proteasi purificata ha ucciso cellule di epatoma umano in coltura. Nessuno studio sull'uomo.",
   "ecologia": {
-    "habitat": "Non descritto nei riassunti letti (fungo dei nidi di termiti nel genere).",
+    "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Non documentato.",
-    "distribuzione": "India (Jammu); ceppo studiato a Calcutta.",
-    "coltivazione": "Il micelio si coltiva in laboratorio."
+    "distribuzione": "India (Jammu, indagine etnomicologica); studi chimici da gruppi camerunensi, senza provenienza del materiale nel riassunto.",
+    "coltivazione": "Il ceppo MTCC 5091 si coltiva in laboratorio."
   },
   "partiUsate": [
     {
-      "parte": "Estratto acquoso",
-      "nota": "Usato nello studio sul tumore di Ehrlich."
-    },
-    {
-      "parte": "Estratto etanolico",
-      "nota": "Usato nello studio antibatterico."
+      "parte": "Non specificata",
+      "nota": "Gli studi usano un estratto acquoso del ceppo di collezione MTCC 5091 e un estratto etanolico; il riassunto non dice se da corpo fruttifero o da micelio."
     }
   ],
-  "forme": [
-    "estratto-acquoso"
-  ],
+  "forme": [],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: un riassunto parla di «usi etnomedicinali» senza dettagli (Mondal 2016); un'indagine indiana (Sharma 2022) lo elenca tra i funghi usati come alimento e medicina locale senza uso specifico. Nessun riscontro per «ji zong», testi classici o altre tradizioni.",
+    "Uso tradizionale: un riassunto parla di «usi etnomedicinali» senza dettagli (Mondal 2016); un'indagine a Jammu (Sharma 2022) lo elenca tra le specie culturalmente importanti e frequentemente consumate, con usi culinari e medicinali del gruppo dei funghi studiati, senza uso specifico per questa specie.",
     "Nomi italiano, inglese, cinese e giapponese: non confermati.",
     "Studi sull'uomo: nessuno studio clinico.",
     "Oncologia: solo studi in vitro e nel topo; nessun dato clinico, nessuna interazione con chemioterapia.",
@@ -56,7 +51,7 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Serina proteasi AkP",
+        "nome": "Serina proteasi AkP (enzima)",
         "classe": "Enzima",
         "note": "Purificata dal fungo; IC50 di 75 ± 1,18 nM su cellule di epatoma HepG2, con apoptosi (aumento di p53 e Bax, attivazione della caspasi-3); nessun effetto sulle cellule epatiche normali L-02, secondo il riassunto (dato in vitro).",
         "fonti": [
@@ -65,7 +60,15 @@
         "onco": true
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "La proteasi AkP taglia i proteoglicani di superficie delle cellule HepG2 e induce apoptosi con aumento di p53 e Bax e attivazione della caspasi-3 (dato in vitro).",
+        "fonti": [
+          "majumder2016"
+        ],
+        "onco": true
+      }
+    ],
     "studi": [
       {
         "tipo": "animale",
@@ -85,7 +88,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto etanolico e composti isolati (tra cui sfingolipidi, ergosterolo e piperina): attività contro batteri multiresistenti, in combinazione con antibiotici.",
+        "sintesi": "Estratto etanolico (ceppo non specificato): undici composti noti isolati, tra cui sfingolipidi, steroli (ergosterolo) e piperina, un alcaloide; la sottofrazione A e i composti 3, 4 e 8 hanno MIC di 64 µg/mL e potenziano ciprofloxacina, doxiciclina e amikacina. Dati in vitro.",
         "fonti": [
           "kuete2026"
         ]
@@ -126,7 +129,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione con farmaci documentata; un solo studio la combina con antibiotici in vitro.",
+        "testo": "Un estratto è stato combinato con antibiotici (ciprofloxacina, doxiciclina, amikacina) solo in vitro; nessun dato clinico.",
         "fonti": [
           "kuete2026"
         ]
@@ -136,6 +139,12 @@
       {
         "testo": "Nessun effetto avverso nell'uomo riportato nei riassunti letti.",
         "fonti": []
+      },
+      {
+        "testo": "Dato su altra specie, non attribuibile a T. clypeatus: ratti alimentati con T. striatus essiccato a 60 °C sono morti entro 4 giorni (componente tossico non identificato).",
+        "fonti": [
+          "adewusi1993"
+        ]
       }
     ],
     "note": "Per un altro Termitomyces, T. striatus, esiste un lavoro sul ratto con morte dopo dieta di fungo essiccato a 60 °C (Adewusi 1993): non è un dato su T. clypeatus."
