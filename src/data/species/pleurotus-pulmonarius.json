@@ -1,0 +1,316 @@
+{
+  "nomeScientifico": "Pleurotus pulmonarius",
+  "autoreTassonomico": "(Fr.) Quél.",
+  "famiglia": "Pleurotaceae (da verificare: i metadati letti riportano solo l'ordine Agaricales)",
+  "sinonimi": [
+    {
+      "nome": "Pleurotus sajor-caju",
+      "nota": "Identità contestata, da verificare: una filogenesi del 2000 lo considera conspecifico di P. pulmonarius, uno studio del 2012 lo considera specie separata e isolata riproduttivamente, uno del 2016 un ecotipo tropicale di P. pulmonarius. Il nome è usato in letteratura per ceppi diversi: gli studi su «sajor-caju» non sono attribuiti a questa scheda."
+    },
+    {
+      "nome": "Pleurotus pulmonarius var. stechangii",
+      "nota": "Varietà descritta come ecotipo tropicale di P. pulmonarius; il rapporto con sajor-caju è contestato. Da confermare con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Grey oyster mushroom",
+      "Lung oyster mushroom",
+      "Indian oyster mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "da verificare"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Il genere Pleurotus contiene specie vicine e spesso confuse in letteratura e in coltivazione. P. ostreatus è una specie distinta (non sinonimo) e compare in alcuni studi come confronto. Una varietà indigena della Nuova Zelanda (var. aotearoa) è descritta come distinta dal P. pulmonarius importato. La questione di P. sajor-caju è aperta (vedi sinonimi). Nomi italiano, cinese e giapponese non sono confermati dalle fonti lette.",
+  "fontiNota": [
+    "zmitrovich2016",
+    "shnyreva2012",
+    "gonzalez2000",
+    "hera2026"
+  ],
+  "sintesi": "Fungo coltivato a scopo alimentare, descritto nelle fonti moderne come culinario-medicinale; non risulta un uso medicinale tradizionale specifico. La ricerca è tutta di laboratorio e sull'animale: glucani con effetto antinfiammatorio e sul colon nel topo, estratti acquosi che riducono la crescita di tumori epatici trapiantati nel topo nudo, estratti che abbassano la glicemia in ratti diabetici. Non esiste alcuno studio clinico sull'uomo. L'identità tassonomica rispetto a P. sajor-caju è contestata, per cui parte della letteratura potrebbe riguardare ceppi diversi.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo capace di degradare la lignina (carie bianca); l'habitat selvatico non è descritto nei riassunti letti.",
+    "substrato": "In coltivazione cresce su substrati lignocellulosici: segatura di legno, scarti di durian e segatura di gomma, paglia di Cenchrus fungigraminus pastorizzata.",
+    "distribuzione": "Ceppi italiani caratterizzati a livello genomico; un ceppo selvatico del Tibet identificato come P. pulmonarius; coltivazione diffusa in Asia subtropicale e in Malaysia; una varietà indigena della Nuova Zelanda è distinta dal fungo importato.",
+    "coltivazione": "Coltivato commercialmente. In Malaysia la muffa verde da Trichoderma è un problema di coltivazione, con acqua e aria del capannone come possibili fonti; alcuni batteri patogeni producono composti volatili tossici per il fungo."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti in acqua calda e metanolici."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi da coltura liquida."
+    },
+    {
+      "parte": "Volva e scarto di gambo",
+      "nota": "Estratto grezzo della volva con attività antibatterica in vitro; estratto in acqua calda dello scarto di gambo usato in uno studio su pesci."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale tradizionale di P. pulmonarius è confermato dalle fonti lette (mtc, kampo, coreana, ayurveda, europea, tibetana e altre: nessun riscontro).",
+    "Oncologia: solo studi su cellule e su animali (topi nudi con xenotrapianti, ratti, cancerogenesi chimica del colon); nessun dato su pazienti né sull'uso con la chemioterapia nell'uomo.",
+    "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato; 14 dei 34 record della ricerca sull'uomo non sono stati letti.",
+    "Nomi italiano, cinese e giapponese: non confermati dalle fonti lette.",
+    "Famiglia e autore completo: non confermati dai metadati letti.",
+    "Identità di P. sajor-caju e della var. stechangii: da chiarire con fonti tassonomiche.",
+    "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
+    "Fonti lette solo come riassunto; in molti studi animali dosi e numero di animali non sono riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Glucani (1→3),(1→6)-β-D-glucani",
+        "classe": "Polisaccaridi",
+        "note": "Un glucano idrosolubile da acqua calda ha effetto antinfiammatorio e analgesico nei roditori; glucani del corpo fruttifero e del micelio riducono vitalità e adesione di cellule di cancro del colon in vitro e proteggono il topo da colite e cancerogenesi del colon; in fermentazione in vitro con microbiota umano producono acidi grassi a catena corta (soprattutto propionato).",
+        "fonti": [
+          "smiderle2008",
+          "lavi2010",
+          "lavi2012",
+          "lavi2010b",
+          "zavadinack2024"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo",
+        "classe": "Steroli",
+        "note": "Fino a 40,1 mg/g con estrazione con CO2 supercritica e co-solvente: dato chimico, non clinico.",
+        "fonti": [
+          "milovanovic2021"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici",
+        "classe": "Fenoli",
+        "note": "Undici composti fenolici identificati in HPLC nel corpo fruttifero della var. stechangii.",
+        "fonti": [
+          "im2020"
+        ]
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina",
+        "classe": "Aminoacidi solforati",
+        "note": "Presente negli estratti; gli autori la ritengono responsabile dell'attività antiossidante, ma è un'ipotesi.",
+        "fonti": [
+          "abidin2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi Lac2",
+        "classe": "Enzimi",
+        "note": "In vitro degrada l'aflatossina B1 (23% senza mediatore, circa 90% con acetosiringone 10 mM) e l'aflatossina M1; è un dato di laboratorio sull'enzima, non un effetto del fungo mangiato.",
+        "fonti": [
+          "loi2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Pleuroton A e altri metaboliti",
+        "classe": "Metaboliti secondari",
+        "note": "Pleuroton A isolato dal fungo, attivo contro sei batteri patogeni e con inibizione della tirosinasi in vitro.",
+        "fonti": [
+          "depadua2023"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto acquoso inibisce la via PI3K/AKT nel modello di xenotrapianto epatico del topo nudo; in vitro e nel topo i glucani riducono TNF-α e IL-1β nella colite.",
+        "fonti": [
+          "xu2012-22470568",
+          "lavi2012",
+          "lavi2010b"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi nudi con xenotrapianto di cellule epatiche Huh7: un estratto acquoso somministrato per bocca due settimane prima riduce incidenza e dimensione del tumore (tasso di inibizione 93,1%) e agisce in sinergia con basse dosi di cisplatino; nessun effetto collaterale evidente su peso e istologia. Un secondo studio con estratto contenente un complesso polisaccaride-proteina riduce la crescita del tumore epatico trapiantato (dose non riportata nel riassunto). In un terzo, estratti nella dieta ritardano la progressione della cancerogenesi epatica chimica nel topo.",
+        "fonti": [
+          "xu2014",
+          "xu2012-22470568",
+          "wasonga2008"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS (3,5% per 18 giorni): glucani a 2 o 20 mg per topo al giorno riducono infiammazione colica, IL-1β e TNF-α. Nella cancerogenesi del colon da DSS e azossimetano, glucani a 2 o 20 mg per topo per 80 giorni riducono focolai di cripte aberranti e microadenomi.",
+        "fonti": [
+          "lavi2010b",
+          "lavi2012"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti diabetici (STZ-nicotinamide): estratto in acqua calda a 200 e 400 mg/kg per 4 settimane riduce glicemia e lipidi e aumenta l'HDL. Un altro studio su topi con alloxano usa l'estratto acquoso 500 mg/kg con glibenclamide 10 mg/kg per 28 giorni; l'esito non compare nel riassunto letto.",
+        "fonti": [
+          "balaji2020",
+          "badole2008"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta normale o ricca di grassi per 3 mesi: i β-glucani migliorano la memoria di riconoscimento e la morfologia dell'ippocampo, con effetto anche nella prole maschio (dosi non riportate). Tilapie alimentate 30 giorni con estratto dello scarto di gambo: migliore risposta immunitaria innata, nessun aumento di peso. Ratti con edema da carragenina: l'estratto metanolico lo riduce.",
+        "fonti": [
+          "tarmizi2022",
+          "ching2021",
+          "im2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar con leucemia indotta da benzene: metaboliti fermentati di P. pulmonarius e P. ostreatus (20 mg/mL per bocca) con effetti antileucemici e aumento dei leucociti; P. ostreatus risulta più attivo nella fagocitosi.",
+        "fonti": [
+          "olufemi2012"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali del colon con glucani (effetto più forte con alta galectina-3); estratti da corpi fruttiferi cresciuti su substrati diversi su A549 (inibizione 29,5%) e SW948 (60,2%); monociti THP-1 umani contro Cryptococcus; saggi antiossidanti, di LDL e cellule endoteliali; inibizione di tirosinasi e amilasi; laccasi contro citomegalovirus in vitro e in silico; estratto di volva su isolati di Staphylococcus aureus e Bacillus cereus.",
+        "fonti": [
+          "lavi2010",
+          "hisam2023",
+          "arromsava2025",
+          "abidin2016",
+          "nguyen2016",
+          "milovanovic2021",
+          "roy2025",
+          "osit2025"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti e glucani riducono tumori epatici trapiantati e cancerogenesi del colon nel topo e agiscono su cellule di cancro del colon in vitro. Nessun dato sull'uomo.",
+        "fonti": [
+          "xu2014",
+          "xu2012-22470568",
+          "lavi2012",
+          "lavi2010"
+        ],
+        "onco": true
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Glucani riducono l'infiammazione nella colite da DSS nel topo.",
+        "fonti": [
+          "lavi2010b"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Estratto in acqua calda riduce glicemia e lipidi in ratti diabetici.",
+        "fonti": [
+          "balaji2020"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "β-glucani migliorano memoria e ippocampo nel topo; dosi non riportate nel riassunto.",
+        "fonti": [
+          "tarmizi2022"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sull'uomo.",
+      "Identità tassonomica contestata rispetto a P. sajor-caju: parte degli studi potrebbe riguardare ceppi diversi.",
+      "In molti studi animali dosi e numero di animali non sono nel riassunto.",
+      "Modelli di tumore: topi nudi e cancerogenesi chimica; nessun dato su pazienti né sulla chemioterapia nell'uomo.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare coltivato. Nelle fonti lette non sono documentati effetti avversi, ma non esistono studi di sicurezza nell'uomo. L'assenza di dati non equivale a sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Chi coltiva il fungo: un lavoro segnala che un numero elevato di spore può danneggiare la salute di chi lavora nelle coltivazioni (rischio occupazionale).",
+        "fonti": [
+          "okuda2009"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio e sull'animale. Non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipoglicemizzanti (glibenclamide): uno studio nel topo ha testato l'estratto con glibenclamide, ma l'esito non è nel riassunto letto. Un effetto ipoglicemizzante additivo è un'ipotesi, non un dato.",
+        "fonti": [
+          "badole2008"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna altra interazione con farmaci documentata e nessuna ricerca dedicata nell'uomo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel topo nudo, l'estratto acquoso non ha mostrato effetti collaterali evidenti su peso corporeo e istologia; in Artemia salina nessuna tossicità fino a 1.000 µg/mL (estratti etanolici di P. pulmonarius e P. ostreatus). Sono dati animali e di laboratorio, non di sicurezza nell'uomo.",
+        "fonti": [
+          "xu2014",
+          "nieto2008"
+        ]
+      },
+      {
+        "testo": "Metalli: in un lavoro nigeriano su funghi cresciuti su suolo contaminato da olio motore, piombo, cadmio e arsenico nei corpi fruttiferi erano bassi (Pb 0,03-0,06; Cd 0,02-0,032; As 0-0,03 mg/kg); il riassunto è troncato. In cinque specie selvatiche indiane, compresa P. pulmonarius, i metalli pesanti non sono stati rilevati.",
+        "fonti": [
+          "nwaru2025",
+          "atri2013"
+        ]
+      }
+    ],
+    "note": "Il rischio di scambio con P. ostreatus e con altre specie del genere riguarda soprattutto l'identificazione corretta in letteratura; nei riassunti letti non sono descritti casi di intossicazione da P. pulmonarius. Contaminazione di coltivazione: la muffa verde da Trichoderma è documentata come problema produttivo; non è dimostrato che sia un rischio per chi mangia il fungo."
+  },
+  "termini": [
+    "beta-glucani",
+    "ergosterolo",
+    "fenoli",
+    "ergotioneina",
+    "metaboliti-fungini",
+    "polisaccaridi"
+  ],
+  "slug": "pleurotus-pulmonarius"
+}

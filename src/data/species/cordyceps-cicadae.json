@@ -1,0 +1,365 @@
+{
+  "nomeScientifico": "Cordyceps cicadae",
+  "autoreTassonomico": "(Miq.) Massee (da verificare: le fonti riportano forme diverse)",
+  "famiglia": "da verificare (Cordycipitaceae non compare nei metadati letti)",
+  "sinonimi": [
+    {
+      "nome": "Isaria cicadae",
+      "nota": "Usato in più fonti come nome equivalente (una scrive «syn. Isaria cicadae»)."
+    },
+    {
+      "nome": "Paecilomyces cicadae",
+      "nota": "Indicato come forma anamorfica (stato asessuato) di C. cicadae; due studi lo trattano come materiale comparabile. Una revisione del 2026 segnala la necessità di una revisione tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Cicada flower"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "chan hua"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo entomopatogeno distinto da Cordyceps militaris e da Ophiocordyceps sinensis, con cui è spesso confrontato. Le fonti trattano a volte come equivalenti C. cicadae, I. cicadae e P. cicadae; i dati non vanno trasferiti senza verifica fra queste forme né fra micelio e corpo fruttifero. Nomi italiano e giapponese non sono confermati dalle fonti lette; il nome cinese in caratteri non compare nei riassunti (solo la forma «chan hua»).",
+  "fontiNota": [
+    "nxumalo2020",
+    "chaudhary2026",
+    "li2021-33822510",
+    "li2019b"
+  ],
+  "sintesi": "Fungo che parassita le cicale, usato nella medicina tradizionale cinese da secoli (le fonti parlano di circa 1600 anni) soprattutto per i reni. Gli studi moderni sono quasi tutti su ratti e topi con danno renale, diabete e infiammazione, e su cellule; il composto più studiato è la N6-(2-idrossietil)adenosina (HEA). Sull'uomo esistono solo due piccoli studi su volontari sani, con micelio di coltura sommersa (occhio secco; sicurezza a 3 mesi), nessuno in pazienti con malattia renale, diabete o tumore. Gli studi oncologici sono tutti di laboratorio. Una revisione genomica segnala la possibile produzione di ossosporeina, tossina di cui non è nota la quantità nel fungo.",
+  "ecologia": {
+    "habitat": "Fungo entomopatogeno che parassita le cicale: secondo uno studio sverna dentro l'ospite Cicada flammata e poi forma il corpo fruttifero sulla superficie dell'insetto; altri ospiti non sono specificati nelle fonti lette.",
+    "substrato": "Nei suoli dei luoghi di crescita selvatica uno studio rileva suolo acido (pH 5,9) con alta umidità, azoto e materia organica.",
+    "distribuzione": "Raccolto in natura da secoli; le risorse selvatiche si sono ridotte per crescita lenta e raccolta eccessiva. Le località specifiche non sono riportate nei riassunti letti.",
+    "coltivazione": "Coltivabile con metodi diversi; il micelio si ottiene per coltura sommersa e su cereali. La forma anamorfica è descritta come facile da coltivare e di qualità controllabile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (coremio e sclerozio)",
+      "nota": "Forma tradizionale."
+    },
+    {
+      "parte": "Micelio da coltura sommersa",
+      "nota": "Usato negli studi sull'uomo e sull'animale."
+    },
+    {
+      "parte": "Polisaccaridi estratti",
+      "nota": "Studiati nel topo e nel ratto."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Fungo medicinale e alimentare della medicina tradizionale cinese, usato per circa 1600 anni secondo due fonti moderne; la natura energetica e i meridiani non sono descritti nei riassunti letti. Certezza media.",
+      "usi": [
+        {
+          "uso": "Malattie renali croniche, palpitazioni, convulsioni infantili e vertigini; una revisione aggiunge malaria, febbre, cancro, diabete e disturbi oculari.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "li2019b",
+            "nxumalo2020"
+          ]
+        },
+        {
+          "uso": "Trattamento delle malattie renali.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "dong2022"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessuna fonte letta su kampo, medicina coreana, ayurveda, europea, sciamanica, tibetana, russa o brasiliana.",
+    "Oncologia: solo studi su cellule e su topi nudi; nessuno studio su pazienti oncologici e nessun dato sull'uso con la chemioterapia nell'uomo.",
+    "Studi sull'uomo: solo due su volontari sani con micelio; nessuno in pazienti con malattia renale, diabete o cancro.",
+    "Nomi italiano, giapponese e cinese in caratteri: non confermati; famiglia e autore da verificare in una fonte tassonomica.",
+    "Ossosporeina: quantità nel fungo e dose di rischio non riportate.",
+    "Interazioni con farmaci: nessuna ricerca dedicata, in particolare con immunosoppressori, anticoagulanti e ipoglicemizzanti.",
+    "Molti studi provengono dallo stesso produttore (Grape King Bio, Taiwan); il conflitto di interessi non è valutato nei riassunti.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "N6-(2-idrossietil)adenosina (HEA)",
+        "classe": "Nucleosidi",
+        "note": "Composto più studiato. Il micelio arricchito per fermentazione ne contiene 3,90 mg/g; il prodotto dello studio pilota sull'uomo ne contiene 1,5 mg/g. È presente anche nei corpi fruttiferi. Nei lavori oncologici non è dichiarato da quale fungo l'HEA sia tratto.",
+        "fonti": [
+          "fu2021",
+          "chang2022",
+          "lu2015",
+          "xie2020",
+          "dai2025"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Adenosina",
+        "classe": "Nucleosidi",
+        "note": "0,3 mg/g nel prodotto dello studio sull'uomo; la produzione aumenta con la fermentazione ottimizzata.",
+        "fonti": [
+          "chang2022",
+          "ke2019"
+        ]
+      },
+      {
+        "slug": "cordicepina",
+        "nome": "Cordicepina",
+        "classe": "Nucleosidi",
+        "note": "Una revisione di farmacologia di rete la cita fra tre ingredienti principali, senza quantità; in macrofagi RAW 264.7 riduce le citochine infiammatorie più di HEA e adenosina.",
+        "fonti": [
+          "dong2022",
+          "lu2015"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (CCP)",
+        "classe": "Polisaccaridi",
+        "note": "Composti soprattutto da glucosio, mannosio e galattosio; attività antidiabetica, renale, immunitaria e antinfiammatoria in animali e cellule.",
+        "fonti": [
+          "cao2024b",
+          "zhou2026-41763137",
+          "yang2020"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo perossido",
+        "classe": "Steroli",
+        "note": "Sterolo principale del fungo; riduce in vitro la trasformazione dei fibroblasti renali indotta da TGF-β1.",
+        "fonti": [
+          "zhu2014"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ossosporeina",
+        "classe": "Tossina fungina",
+        "note": "L'analisi del genoma del ceppo sequenziato indica che produce ossosporeina; gli autori segnalano un possibile rischio per il consumo frequente dei corpi fruttiferi. Quantità e dose non riportate.",
+        "fonti": [
+          "lu2017"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Negli animali con danno renale gli estratti e i polisaccaridi riducono fibrosi e infiammazione (vie TGF-β1/CTGF, TGF-β1/Smad, SIRT1, NF-κB); l'HEA agisce in modelli di fibrosi e diabete. Sono meccanismi in animali e cellule, non dimostrati nell'uomo.",
+        "fonti": [
+          "zhu2011",
+          "cai2021",
+          "huang2020",
+          "zheng2018-30233405",
+          "wang2019-31353654"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio pilota randomizzato in doppio cieco su 70 adulti sani: 1.050 mg al giorno di micelio (0,3 mg/g di adenosina e 1,5 mg/g di HEA) per 90 giorni contro placebo; aumento del tempo di rottura del film lacrimale e calo dell'osmolarità lacrimale, volume lacrimale invariato (scopo: occhio secco). Altro studio su 49 partecipanti: 1,05 g al giorno di micelio liofilizzato per 3 mesi, nessuna variazione significativa di funzione renale ed epatica, elettroliti e lipidi, nessun effetto collaterale riferito; il riassunto descrive un solo gruppo con prima e dopo, quindi il disegno è da verificare.",
+        "fonti": [
+          "chang2022",
+          "tsai2021-32702252"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Danno renale: topi diabetici db/db con polisaccaridi a 75-300 mg/kg per 12 settimane (n=8 per gruppo) e ratti con nefropatia diabetica (4 settimane) migliorano funzione renale e fibrosi; ratti con rene residuo, con insufficienza renale da adenina (1,0 g/kg per 4 settimane), ipertesi (SHR) e topi con nefrite lupica (4 g/kg al giorno, n=8) mostrano meno fibrosi o infiammazione; protezione dal danno renale da ciclosporina A (400 mg/kg di micelio nel ratto) e da cisplatino nel topo.",
+        "fonti": [
+          "zheng2024",
+          "yang2020",
+          "zhu2011",
+          "li2019b",
+          "cai2021",
+          "huang2020",
+          "yang2024",
+          "wu2023-36614214",
+          "deng2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Altri modelli: topi diabetici con micelio per 9 settimane (migliore tolleranza al glucosio; l'HEA da solo dà un effetto simile), polisaccaridi in topi con dieta grassa e STZ, colite da DSS e silicosi (100-400 mg/kg per 30 giorni, n=8); HEA puro nel ratto diabetico (20-40 mg/kg per 6 settimane) e nel topo con ostruzione ureterale (2,5-7,5 mg/kg per 14 giorni); miscela con Clerodendranthus spicatus nel ratto iperuricemico (non è il fungo da solo).",
+        "fonti": [
+          "li2019a",
+          "wang2023",
+          "zhou2026-41763137",
+          "cao2024b",
+          "wang2019-31353654",
+          "zheng2018-30233405",
+          "wu2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno riproduttivo da ciclofosfamide (chemioterapico): il polisaccaride CCP-1 migliora qualità dello sperma e funzione renale; dosi non riportate.",
+        "fonti": [
+          "wu2024-39543784"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Tumori: HEA su cellule di cancro gastrico SGC-7901 e AGS (apoptosi, stress del reticolo; riduce la crescita del tumore nel topo nudo) e su osteosarcoma Saos2 e MG63; estratto etanolico su SGC-7901; polisaccaridi su cellule HeLa a 25-1600 µg/mL (arresto in fase S, apoptosi). Altro: HEA su cellule renali HK-2 (10-20 µM) e PC12 (5-40 µM), ergosterolo perossido su fibroblasti renali, HEA e cordicepina su macrofagi.",
+        "fonti": [
+          "xie2020",
+          "dai2025",
+          "xie2019",
+          "xu2021",
+          "chyau2021",
+          "zhang2019-31197679",
+          "zhu2014",
+          "lu2015"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su attività antiossidante, immunomodulante, antinfiammatoria, antitumorale e renale: quasi tutti i dati da cellule e animali; una conclude che C. cicadae ha proprietà simili a C. sinensis e C. militaris ma servono confronti standardizzati.",
+        "fonti": [
+          "nxumalo2020",
+          "chaudhary2026",
+          "li2021-33822510"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di fibrosi, infiammazione e danno renale in numerosi modelli di ratto e topo; l'unico studio sull'uomo con esami renali è su volontari sani e non mostra variazioni.",
+        "fonti": [
+          "zheng2024",
+          "yang2020",
+          "zhu2011",
+          "tsai2021-32702252"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Migliore tolleranza al glucosio e riduzione della glicemia in topi e ratti diabetici con micelio, polisaccaridi e HEA.",
+        "fonti": [
+          "li2019a",
+          "wang2023",
+          "wang2019-31353654"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di infiammazione e stress ossidativo in modelli di nefrite lupica e colite nel topo; possibile interazione con immunosoppressori solo ipotizzata.",
+        "fonti": [
+          "yang2024",
+          "zhou2026-41763137"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità e apoptosi su linee di cancro gastrico, osteosarcoma e cervice in vitro, con riduzione di un tumore nel topo nudo per l'HEA; nessun dato su pazienti.",
+        "fonti": [
+          "xie2020",
+          "dai2025",
+          "xie2019",
+          "xu2021"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Solo due studi sull'uomo (70 e 49 volontari sani, con micelio); nessuno in pazienti con malattia renale, diabete o tumore.",
+      "Il beneficio renale poggia su animali e cellule.",
+      "Molti studi provengono da un solo produttore (Grape King Bio, Taiwan).",
+      "Identità fra C. cicadae, P. cicadae e I. cicadae non sempre chiara; micelio e corpo fruttifero non intercambiabili.",
+      "Negli studi oncologici l'origine dell'HEA non è dichiarata.",
+      "In molti studi animali dosi e numero di animali non sono nel riassunto.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei due studi sull'uomo su volontari sani (micelio, 1,05 g al giorno per 3 mesi) non sono riferiti effetti avversi, e nel ratto la tossicità subcronica del micelio a 90 giorni ha un NOAEL superiore a 2.000 mg/kg al giorno. I dati valgono per il micelio di coltura sommersa, non per il corpo fruttifero selvatico, per il quale il genoma indica un possibile rischio di ossosporeina. Mancano dati nei pazienti.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, insufficienza renale grave o epatica: nessun dato nelle fonti lette; l'unico studio umano sui reni riguarda volontari sani.",
+        "fonti": [
+          "tsai2021-32702252"
+        ]
+      },
+      {
+        "testo": "Consumo frequente di corpi fruttiferi: possibile rischio da ossosporeina secondo l'analisi del genoma; quantità e dose non note.",
+        "fonti": [
+          "lu2017"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici o in terapia immunosoppressiva: solo dati di laboratorio e animali; parlarne con il medico prima di usarlo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Immunosoppressori: gli effetti immunomodulanti e antinfiammatori negli animali (nefrite lupica nel topo) fanno ipotizzare un'interferenza, mai valutata nell'uomo.",
+        "fonti": [
+          "yang2024"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Negli animali il micelio protegge dal danno renale da ciclosporina A e da cisplatino; non è stato valutato se interferisca con l'effetto dei farmaci. Nessuno studio di interazione nell'uomo.",
+        "fonti": [
+          "wu2023-36614214",
+          "deng2020"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Studio umano di 3 mesi su 49 partecipanti (1,05 g al giorno): nessun effetto collaterale riferito e nessuna variazione di funzione renale ed epatica. Studio pilota di 90 giorni su 70 adulti: nessun effetto avverso nel riassunto.",
+        "fonti": [
+          "tsai2021-32702252",
+          "chang2022"
+        ]
+      },
+      {
+        "testo": "Ratti, 90 giorni con micelio: NOAEL superiore a 2.000 mg/kg al giorno per entrambi i sessi, senza alterazioni renali. Topi con micelio arricchito in HEA a 1.000 mg/kg: nessun effetto su sistema nervoso centrale, cardiovascolare e respiratorio.",
+        "fonti": [
+          "chen2015",
+          "fu2021"
+        ]
+      }
+    ],
+    "note": "I dati di sicurezza più solidi riguardano il micelio di coltura sommersa. Il rischio di ossosporeina è documentato nel genoma e nei metaboliti, non in studi clinici. La confusione fra C. cicadae, P. cicadae, C. militaris e O. sinensis è soprattutto un tema di identità e standardizzazione dei prodotti."
+  },
+  "termini": [
+    "cordicepina",
+    "polisaccaridi",
+    "ergosterolo",
+    "metaboliti-fungini"
+  ],
+  "slug": "cordyceps-cicadae"
+}

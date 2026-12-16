@@ -1,0 +1,329 @@
+{
+  "nomeScientifico": "Dictyophora indusiata",
+  "autoreTassonomico": "(Vent. ex Pers.) Fisch. (forma riportata in due fonti; altre scrivono «Fischer»)",
+  "famiglia": "Phallaceae",
+  "sinonimi": [
+    {
+      "nome": "Phallus indusiatus",
+      "nota": "Indicato come sinonimo da una revisione; nei riassunti designa però un gruppo (P. indusiatus sensu lato) che una fonte descrive con più specie non risolte."
+    },
+    {
+      "nome": "Phallus luteus",
+      "nota": "Uno studio scrive «previously known as Dictyophora indusiata»; la relazione nomenclaturale va confermata con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Bamboo mushroom",
+      "Bamboo fungus",
+      "Veiled lady mushroom",
+      "Bridal veil fungus"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Zhu-Sūn"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Gruppo Phallus indusiatus sensu lato con specie non risolte: una fonte descrive tre nuove specie nel gruppo brasiliano e funghi «del bambù» thailandesi non identificati. D. rubrovolvata (Phallus rubrovolvatus) e P. echinovolvatus sono specie diverse: gli studi su di esse non sono attribuiti a questa scheda. Nomi italiano e giapponese non sono confermati.",
+  "fontiNota": [
+    "cabral2019",
+    "lee2020-32472053",
+    "chen2020-33193177",
+    "chumkiew2024",
+    "habtemariam2019",
+    "wang2024-39116988"
+  ],
+  "sintesi": "Fungo commestibile coltivato in Cina, noto come «fungo del bambù» e usato nella medicina tradizionale cinese. La ricerca moderna riguarda quasi solo polisaccaridi, studiati in cellule e in topi e ratti (infiammazione, lipidi e glicemia, microbiota, arsenico, tumori trapiantati). Non esiste alcuno studio sull'uomo. Per la sicurezza esistono solo dati preclinici e un'analisi di metalli pesanti nei funghi commestibili cinesi. Per l'incertezza tassonomica del gruppo, uno studio su «Dictyophora» non è automaticamente riferibile a questa specie.",
+  "ecologia": {
+    "habitat": "Non documentato nelle fonti lette.",
+    "substrato": "Non documentato nelle fonti lette.",
+    "distribuzione": "Il gruppo Phallus indusiatus sensu lato è descritto come circumtropicale; la specie è coltivata in Cina come fungo commestibile; isolati da fattoria in Thailandia.",
+    "coltivazione": "La formazione dei corpi fruttiferi non è controllabile in coltivazione, con perdite di resa e qualità; la resa è complessivamente bassa per le condizioni di crescita difficili."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei polisaccaridi studiati."
+    },
+    {
+      "parte": "Stadio giovane a uovo",
+      "nota": "Estratto acquoso di buccia, nucleo e intero studiato in vitro."
+    },
+    {
+      "parte": "Cappello, indusio, stipite, volva e micelio",
+      "nota": "Analizzati come tessuti distinti in uno studio di genoma e metaboloma."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Fungo medicinale e alimentare della medicina tradizionale cinese; una fonte lo cita per disturbi infiammatori, gastrici e neurali (l'affermazione storica sulla data di inizio non è verificata). Il riassunto è troncato; certezza bassa-media.",
+      "usi": [
+        {
+          "uso": "Alimento e medicina tradizionale cinese.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "deng2016"
+          ]
+        },
+        {
+          "uso": "Disturbi infiammatori, gastrici e neurali.",
+          "aree": [
+            "immunita",
+            "digestivo",
+            "neurocognitivo"
+          ],
+          "fonti": [
+            "ker2011"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: documentato solo in ambito cinese (mtc); una fonte cita anche un uso cutaneo, senza tradizione specificata. Nessun riscontro su kampo, coreana, ayurveda, europea, tibetana.",
+    "Oncologia: solo studi su cellule e su animali; nessuno studio su pazienti.",
+    "Studi sull'uomo: nessuno trovato; 14 dei 34 record della ricerca non sono stati letti.",
+    "Nomi italiano, giapponese e cinese in caratteri: non confermati; autore e relazione con Phallus luteus da verificare.",
+    "Habitat e substrato selvatici: non documentati nelle fonti lette.",
+    "Interazioni con farmaci: nessuna ricerca dedicata; una sola interazione in vitro (lapatinib).",
+    "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+    "Fonti lette solo come riassunto; in molti studi animali dosi e numero di animali non sono riportati; i preparati di polisaccaridi non sono standardizzati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride DP1 (glucosio, galattosio, mannosio)",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare medio 1132 kDa; glucosio 56,2%, galattosio 14,1%, mannosio 29,7%; immunostimolante su macrofagi RAW 264.7 in vitro.",
+        "fonti": [
+          "liao2015c"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Glucano β-(1→3) con rami β-(1→6), a tripla elica",
+        "classe": "Polisaccaridi",
+        "note": "Struttura riportata per il polisaccaride DI e in una revisione; vale per il preparato studiato. Il polisaccaride a tripla elica PD3 (e la forma rigenerata RPD3) non è citotossico su cellule S-180 in vitro ma mostra attività antitumorale nel topo.",
+        "fonti": [
+          "fu2015",
+          "habtemariam2019",
+          "deng2013"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ngf",
+        "nome": "Dictyophorine A e B (sesquiterpeni)",
+        "classe": "Terpenoidi",
+        "note": "Stimolano la sintesi di NGF in cellule astrogliali in vitro (studio del 1997).",
+        "fonti": [
+          "kawagishi1997"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Sesquiterpenoidi (idrossi-albaflavenone) e acidi fallaci A e B",
+        "classe": "Terpenoidi",
+        "note": "Due sesquiterpenoidi con attività antinfiammatoria in vitro (inibizione di TNF-α e NO); gli acidi fallaci sono isolati da Phallus luteus, indicato come ex D. indusiata, con saggio sull'α-glucosidasi (dato numerico non nel riassunto).",
+        "fonti": [
+          "zhang2023-35929891",
+          "lee2020-32472053"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "5-(idrossimetil)-2-furfurale (HMF)",
+        "classe": "Altro",
+        "note": "Inibitore non competitivo della tirosinasi in vitro.",
+        "fonti": [
+          "sharma2004"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli, flavonoidi ed ergosterolo negli estratti",
+        "classe": "Fenoli",
+        "note": "Contenuti riportati per estratti, con attività antiossidante e inibitoria dell'acetilcolinesterasi in vitro.",
+        "fonti": [
+          "prathumtet2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Sui macrofagi i polisaccaridi attivano la via TLR4 (NO, IL-1β, IL-6, TNF-α) in alcuni lavori e inibiscono NF-κB e NLRP3 in altri; sono effetti in vitro, che dipendono dal preparato.",
+        "fonti": [
+          "deng2016",
+          "fu2015",
+          "wang2019b",
+          "liu2024-38505967"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore S-180: il polisaccaride RPD3 mostra attività antitumorale (dose e numero di animali non nel riassunto).",
+        "fonti": [
+          "deng2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi iperlipidemici o con dieta ricca di grassi: polisaccaridi migliorano lipidi sierici ed epatici, glicemia e microbiota (dosi non riportate). Topi con disbiosi da antibiotici: recupero di microbiota e barriera intestinale. Topi con LPS: meno infiammazione intestinale.",
+        "fonti": [
+          "wang2019a",
+          "yao2024-38834122",
+          "kanwal2018",
+          "zhang2025a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con stress cronico lieve: la polvere orale migliora le prestazioni cognitive (dose non riportata); topi con alcol cronico: effetto sulla degenerazione delle cellule di Purkinje; ratti con tossicità da arsenico: modulazione delle proteine epatiche.",
+        "fonti": [
+          "prathumtet2026",
+          "zhang2025b-40223353",
+          "yan2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali: MCF-7 con complesso polisaccaride-zinco (vitalità 18,1% a 250 µg/mL); HCC-LM3 a 2,5 mg/mL per 24-72 ore; osteosarcoma S-180 con apoptosi; MCF-7 con estratto di Phallus indusiatus e lapatinib (sinergia, dati numerici non letti); fibroblasti associati al tumore prostatico con il polisaccaride ZSP4; nanoparticelle di selenio funzionalizzate (effetto non del solo fungo).",
+        "fonti": [
+          "liao2015a",
+          "hu2020",
+          "zhong2013",
+          "sedtananun2025",
+          "han2017",
+          "liao2015b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Epatociti L-02 con arsenito (meno apoptosi e mitofagia); macrofagi RAW 264.7; estratti di uovo immaturo su macrofagi e fibroblasti (collagene, MMP-2); NGF e attività antiossidante.",
+        "fonti": [
+          "hu2021",
+          "hu2022-35566158",
+          "nazir2021",
+          "kawagishi1997",
+          "ker2011"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su chimica e farmacologia: effetti antitumorali, immunomodulanti, antiossidanti, antidiabetici, epatoprotettivi e prebiotici riportati quasi solo in vitro e nell'animale; una revisione include anche altre specie di Dictyophora.",
+        "fonti": [
+          "habtemariam2019",
+          "kumar2025-39852494",
+          "he2024",
+          "wang2024-39116988"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Attività antitumorale in un modello murino S-180 e citotossicità su linee tumorali in vitro; nessun dato sull'uomo.",
+        "fonti": [
+          "deng2013",
+          "liao2015a",
+          "hu2020",
+          "zhong2013"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Migliori lipidi e glicemia nel topo iperlipidemico con polisaccaridi; dosi non riportate.",
+        "fonti": [
+          "wang2019a",
+          "yao2024-38834122"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Recupero di microbiota e barriera intestinale nel topo.",
+        "fonti": [
+          "kanwal2018",
+          "zhang2025a"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Migliori prestazioni cognitive nel topo con stress cronico; sintesi di NGF in cellule in vitro.",
+        "fonti": [
+          "prathumtet2026",
+          "kawagishi1997"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti gli studi riguardano polisaccaridi estratti con metodi diversi e non standardizzati.",
+      "Incertezza tassonomica del gruppo: uno studio su «Dictyophora» o su Phallus indusiatus può riguardare un'altra specie.",
+      "In molti studi animali dosi e numero di animali non sono nel riassunto.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare coltivato in Cina. Non sono riportati effetti avversi umani, ma non esistono studi sull'uomo. I dati preclinici non segnalano tossicità per il polisaccaride, anche se molti riassunti non riportano dati di tossicità. In un'analisi di nove funghi commestibili cinesi la specie risulta fra le principali fonti di rischio per i metalli pesanti.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio e sull'animale. Non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata. In cellule MCF-7 un estratto di Phallus indusiatus ha mostrato sinergia con il lapatinib: dato solo cellulare, che non indica un'interazione clinica.",
+        "fonti": [
+          "sedtananun2025"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Metalli pesanti: in un'analisi di nove funghi commestibili della Cina centro-occidentale, D. indusiata risulta fra le principali fonti di rischio nel calcolo di THQ e HI; il riassunto non riporta i valori per specie.",
+        "fonti": [
+          "qin2024"
+        ]
+      }
+    ],
+    "note": "Rischio di confusione fra specie: D. indusiata è distinta da D. rubrovolvata (Phallus rubrovolvatus) e da P. echinovolvatus; il gruppo P. indusiatus sensu lato contiene specie non risolte. Nessun riassunto letto descrive intossicazioni da D. indusiata."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "ngf",
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "dictyophora-indusiata"
+}
