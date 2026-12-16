@@ -1,0 +1,230 @@
+{
+  "nomeScientifico": "Stropharia rugosoannulata",
+  "autoreTassonomico": "Farl. ex Murrill (da verificare: non confermato dai metadati PubMed letti)",
+  "famiglia": "Strophariaceae (da verificare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Wine-cap mushroom",
+      "Giant Stropharia"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome compare nella letteratura anche nelle varianti di scrittura «rugoso-annulata» e «rugosa-annulata» (il ceppo DSM11372 è citato così in uno studio del 1997): non sono sinonimi veri e propri. «King stropharia» e «wine cap» non sono stati trovati nei riassunti letti; nomi italiani, cinesi e giapponesi non confermati. Il genere Stropharia comprende specie psilocibiniche: i dati su di esse, e su Agrocybe e Auricularia citate negli stessi studi, non sono attribuiti a questa scheda. Una revisione congiunta con Macrolepiota procera non separa i dati per specie.",
+  "fontiNota": [
+    "huang2025",
+    "wangq2025"
+  ],
+  "sintesi": "Fungo coltivato su scala industriale in Cina (introdotto negli anni Ottanta) e in Europa, di sapore gradevole. Secondo una revisione è originario della Germania e non ha alcuna storia d'uso nei testi medicinali cinesi: le revisioni moderne parlano genericamente di «lunga storia culinaria e medicinale» senza citare testi. La ricerca è preclinica e riguarda soprattutto i polisaccaridi: in vitro antitumorali (colon), nel topo immunomodulanti e protettivi del fegato; peptidi inibitori dell'enzima di conversione dell'angiotensina in vitro. Non ci sono studi sull'uomo.",
+  "ecologia": {
+    "habitat": "Zone temperate dell'emisfero nord; l'habitat selvatico non è descritto nei riassunti letti.",
+    "substrato": "Residui agricoli e forestali, paglia di riso e altri materiali lignocellulosici.",
+    "distribuzione": "Originaria della Germania secondo una revisione; diffusa in Europa, Stati Uniti e Cina (introdotta in Cina negli anni Ottanta).",
+    "coltivazione": "Coltivazione artificiale facile, raccomandata dalla FAO per i paesi in via di sviluppo; produzione industriale in Cina anche su terreni agricoli e nei boschi di bambù."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; cappello rosso vino e gambo anellato."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Usato negli studi su cadmio, antibiotici e peptidi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi (Shennong Bencao Jing, Bencao Gangmu, Zhonghua Bencao, Farmacopea cinese), giapponesi (kampo, Honzo), coreani, ayurvedici, tibetani, unani, europei antichi e medievali (Dioscoride, Plinio, erbari), russi, sciamanici o etnomicologici; una revisione indica la specie come coltivata in Cina solo dagli anni Ottanta. Le affermazioni di due revisioni («edibile e medicinale», «lunga storia») sono generiche, senza testi. Scheda in attesa di una ricerca più approfondita sulla letteratura non indicizzata (etnomicologia europea).",
+    "Nomi italiani, cinesi e giapponesi, autore e famiglia: non confermati.",
+    "Studi sull'uomo: nessuno (nessuno studio randomizzato, osservazionale, caso clinico o meta-analisi).",
+    "Oncologia: nessuno studio su pazienti; solo cellule e un modello murino di immunosoppressione da ciclofosfamide.",
+    "Cadmio nel corpo fruttifero consumato: non verificato; i dati riguardano il micelio in coltura.",
+    "Rischio di scambio con specie psilocibiniche del genere Stropharia e con altre specie: non trattato nelle fonti lette, da verificare.",
+    "Dosi e numero di animali non riportati nei riassunti di molti studi.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (SRP, SRF-3, CASP-0..3 e altri)",
+        "classe": "Polisaccaridi",
+        "note": "Classe più studiata; masse molecolari da 9,6 a 97,8 kDa nei riassunti letti. Attività antiossidanti, ipolipemizzanti, immunomodulanti, inibizione della lipasi pancreatica e antitumorali in vitro (dati preclinici). Un glucano con legame alfa-1,6 (SRP-1) ha attività antiossidante in vitro.",
+        "fonti": [
+          "xiao2026",
+          "wenc2026",
+          "gao2022",
+          "liu2020-31706814",
+          "liu2025-40081691",
+          "ma2025-40058918"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina SRL (38 kDa)",
+        "classe": "Proteine",
+        "note": "Antiproliferativa in vitro su HepG2 (IC50 7 µM) e L1210 (IC50 19 µM); inibisce la trascrittasi inversa di HIV-1 (IC50 10 µM) in vitro.",
+        "fonti": [
+          "zhang2014-25460311"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Peptidi (ACE, salati, umami)",
+        "classe": "Peptidi",
+        "note": "Inibizione dell'enzima di conversione dell'angiotensina in vitro (IC50 108,84 µg/mL per una proteina con dominio peptidasi A1; modello di pesce zebra); peptidi a effetto salato o umami in analisi sensoriali e in silico.",
+        "fonti": [
+          "liw2022",
+          "liw2026",
+          "askar2025",
+          "yang2026-43024980",
+          "liw2022b"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo il polisaccaride SRP attenua l'immunosoppressione da ciclofosfamide (via TLR4/MyD88/NF-κB) e protegge il fegato dal danno da D-galattosio con effetto che dipende dal microbiota (abolito dagli antibiotici). Su cellule HT-29 di cancro del colon quattro polisaccaridi riducono vitalità, migrazione e invasione, con apoptosi per via mitocondriale (in vitro).",
+        "fonti": [
+          "wangl2025",
+          "wangm2025",
+          "liu2025-40081691"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con immunosoppressione da ciclofosfamide: il polisaccaride migliora peso, indice della milza, fagocitosi e citochine (TNF-α, IL-1β, IL-6) e riduce il danno epatico. Topi con danno epatico da D-galattosio: il polisaccaride SRP-1 migliora peso, danno epatico e stress ossidativo (via Nrf2-NF-κB). Dosi e numero di animali non nei riassunti. Un polisaccaride (SRF-3) ha effetto ipolipemizzante: il modello non è descritto nel riassunto.",
+        "fonti": [
+          "wangl2025",
+          "wangm2025",
+          "gao2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali: HT-29 (colon) con quattro polisaccaridi omogenei; HepG2 e L1210 con la lectina; esopolisaccaridi di un ceppo in coltura sommersa con attività antitumorale e antiossidante. Inibizione della lipasi pancreatica (oltre 60% a 2,5 mg/mL); attività antiossidante e immunomodulante di 21 estratti.",
+        "fonti": [
+          "liu2025-40081691",
+          "zhang2014-25460311",
+          "he2012",
+          "ma2025-40058918",
+          "xu2026",
+          "lix2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sui polisaccaridi e sul potenziale nutrizionale: dati prevalentemente in vitro e nell'animale; nessuno studio randomizzato sull'uomo citato nei riassunti letti.",
+        "fonti": [
+          "xiao2026",
+          "wenc2026",
+          "huang2025",
+          "wangq2025"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attenuazione dell'immunosoppressione da ciclofosfamide nel topo con polisaccaride.",
+        "fonti": [
+          "wangl2025"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Minore danno epatico da D-galattosio nel topo, dipendente dal microbiota.",
+        "fonti": [
+          "wangm2025"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Inibizione dell'enzima di conversione dell'angiotensina in vitro e nel pesce zebra (non nei mammiferi).",
+        "fonti": [
+          "liw2026",
+          "liw2022"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti su cellule HT-29 e HepG2 in vitro; nessun dato sull'uomo.",
+        "fonti": [
+          "liu2025-40081691",
+          "zhang2014-25460311"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo: tutte le prove sono in vitro, sull'animale o in revisioni.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Non è sempre specificato se i polisaccaridi vengano dal corpo fruttifero o dal micelio.",
+      "Nessuna tradizione medicinale documentata.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo di consumo alimentare diffuso. Nei riassunti letti non risultano effetti avversi nell'uomo né studi di tossicità; non ci sono dati su gravidanza, bambini, allergie o interazioni. Il micelio in coltura accumula cadmio: il rischio per il corpo fruttifero raccolto su suoli contaminati non è stato valutato.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici (cellule e topo); non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata. Nel topo con ciclofosfamide il polisaccaride attenua l'immunosoppressione: non è un'interazione misurata in pazienti; non si sa se interferisca con i chemioterapici. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "wangl2025"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo né tossicità acuta o cronica descritti nei riassunti letti.",
+        "fonti": []
+      },
+      {
+        "testo": "Il micelio in coltura accumula cadmio (esposizione a 0,2 e 2 mg/L); il dato riguarda il micelio, non il corpo fruttifero consumato.",
+        "fonti": [
+          "dong2023",
+          "dong2024-38392806"
+        ]
+      }
+    ],
+    "note": "Il genere Stropharia comprende specie psilocibiniche: il rischio di scambio con altre specie non è trattato nelle fonti lette ed è da verificare; non raccogliere a scopo alimentare senza identificazione certa. Altri studi (biodegradazione di farmaci e antibiotici, biofiltri) riguardano l'uso ambientale e non l'uso alimentare."
+  },
+  "termini": [
+    "polisaccaridi",
+    "lectine",
+    "metaboliti-fungini"
+  ],
+  "slug": "stropharia-rugosoannulata"
+}

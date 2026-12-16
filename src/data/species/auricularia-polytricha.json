@@ -1,0 +1,302 @@
+{
+  "nomeScientifico": "Auricularia polytricha",
+  "autoreTassonomico": "(Mont.) Sacc.",
+  "famiglia": "Auriculariaceae (da confermare: non riportata nei metadati letti)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Cloud ear",
+      "Wood ear mushroom",
+      "Hairy wood ear",
+      "Black jelly mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Specie distinta da Auricularia auricula-judae (scheda a parte). Uno studio che le confronta tratta A. polytricha, A. cornea, A. auricula e A. heimuer come specie diverse, ma la sinonimia non è risolta nei riassunti letti: i dati di queste specie, dei prodotti «mu er» e di Huaier non sono attribuiti a questa scheda. Un articolo sul genoma mitocondriale è stato ritirato perché la specie era errata (era un Suillus), e uno studio sul carbofuran nel ratto è stato ritirato: nessuno dei due è usato come prova. Nomi cinesi, giapponesi e italiani non sono confermati in PubMed.",
+  "fontiNota": [
+    "du2011",
+    "li2019-33490581"
+  ],
+  "sintesi": "Fungo gelatinoso lignicolo, consumato come alimento in Cina e coltivato su larga scala. L'uso come medicina è citato solo in studi moderni, senza testi classici: un'indagine etnomicologica in Camerun lo indica come edule e medicinale, e alcuni riassunti riferiscono usi tradizionali per asma, reumatismi, tumori, tosse, febbre ed epilessia senza indicare la tradizione. La ricerca è preclinica: polisaccaridi antitumorali in vitro e nel topo, protezione di fegato e reni e riduzione del colesterolo nel roditore. Non ci sono studi sull'uomo. Il rischio documentato è quello dei prodotti deteriorati o ammollati troppo a lungo (acido bongkrekico) e dei residui di pesticidi.",
+  "ecologia": {
+    "habitat": "Popolazioni selvatiche nella Cina tropicale (40 ceppi in 10 popolazioni naturali); raccolta spontanea anche in Sudafrica e in Camerun. Habitat preciso non descritto nei riassunti letti.",
+    "substrato": "Legno: fungo lignicolo che degrada la lignocellulosa. In coltivazione segatura di legno (per esempio gomma) e residui agricoli (paglia di cotone, di coix, di frumento, steli di graminacee).",
+    "distribuzione": "Dati geografici limitati: Cina tropicale, Sudafrica, Camerun; coltivazione diffusa in Cina.",
+    "coltivazione": "Coltivazione su segatura con supplementi; la resa varia con il substrato (efficienza biologica 80-82% su segatura di gomma). Malattia nota: «slippery scar», causata da Scytalidium auriculariicola."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte della maggior parte dei polisaccaridi e dei dati di composizione."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi confrontati con quelli del corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Un'indagine etnomicologica sul campo nella foresta di Kilum-Ijim (Camerun, 2014-2015, questionari e gruppi di discussione) indica A. polytricha come edule e come medicinale, senza indicare usi, preparazioni o dosi. Altri due riassunti moderni citano usi tradizionali (asma, reumatismi, tumori, tosse, febbre, epilessia; ulcera gastrica e regolarità intestinale) senza specificare la tradizione di origine: sono citazioni di premessa in studi sperimentali, non fonti storiche. Certezza media per l'uso locale in Camerun, bassa per gli altri.",
+      "usi": [
+        {
+          "uso": "Fungo edule e medicinale nelle comunità del Kilum-Ijim (Camerun); usi specifici non descritti.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "teke2018"
+          ]
+        },
+        {
+          "uso": "Usi tradizionali di tradizione non specificata: asma, reumatismi, tumori, tosse, febbre, epilessia, antimicrobico (citazione di premessa in uno studio sperimentale).",
+          "aree": [
+            "respiratorio",
+            "oncologico"
+          ],
+          "fonti": [
+            "gupta2019"
+          ],
+          "onco": true
+        },
+        {
+          "uso": "Ulcera gastrica e regolarità intestinale, tradizione non specificata (citazione di premessa in uno studio sperimentale).",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "nguepi2023"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi (Shennong Bencao Jing, Mingyi Bielu, Xinxiu Bencao, Bencao Gangmu, Zhonghua Bencao, Farmacopea cinese: la ricerca su «Compendium of Materia Medica» non ha dato risultati), giapponesi (kampo, Honzo), coreani, ayurvedici, tibetani, unani, europei, russi o sciamanici. Il consumo come cibo tradizionale cinese è citato in uno studio sui metodi di cottura, senza dettagli. Il nome «mu er» designa più specie: non attribuire alla sola A. polytricha l'uso classico di «Mu Er»; da cercare in edizioni storiche.",
+    "Natura, sapore, meridiano, preparazione e dose tradizionali: non riportati nei riassunti letti.",
+    "Nomi cinesi, giapponesi e italiano; famiglia: non confermati. Sinonimia con A. cornea e A. heimuer: non risolta.",
+    "Studi sull'uomo: nessuno; nessuna revisione sistematica o meta-analisi su questa specie.",
+    "Oncologia: nessuno studio su pazienti; solo cellule e topo.",
+    "Il dato anticoagulante e antitrombinico è riportato in letteratura per Auricularia auricula, non per questa specie: non attribuito.",
+    "Dosi: i riassunti riportano mg/kg di peso corporeo nell'animale, non equivalenti a dosi alimentari; una frase su 2000 mg/kg «tossico» in un riassunto è ambigua e va verificata nel testo completo.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (APP, APPS, APP3a, SPAP, AAPS-2 e altri)",
+        "classe": "Polisaccaridi",
+        "note": "Classe più studiata, con composizione variabile secondo l'estrazione: APP3a 21,2 kDa (arabinosio, mannosio, glucosio, galattosio); un polisaccaride di 221,7 kDa (mannosio, xilosio, acido glucuronico, glucosio, galattosio, fucosio); AAPS-2 con catena (1→3)-β-glucopiranosilica. Attività antiossidante, anticancro, ipolipemizzante e ipoglicemizzante soprattutto in vitro.",
+        "fonti": [
+          "chen2019",
+          "xu2025",
+          "song2010",
+          "yang2022",
+          "zhao2015",
+          "wu2014-24524622"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "proteoglicani",
+        "nome": "Glicoproteina APL (252 kDa)",
+        "classe": "Glicoproteine",
+        "note": "Ha legato il piombo e ridotto il danno epatico nel ratto.",
+        "fonti": [
+          "zhao2023"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo, acido linoleico e trigliceridi (frazione esanica)",
+        "classe": "Lipidi e steroli",
+        "note": "La frazione esanica inibisce in vitro la proteasi di HIV-1; l'ergosterolo e l'acido linoleico hanno effetto neuroprotettivo in cellule (e l'acido linoleico in C. elegans).",
+        "fonti": [
+          "sillapachaiyaporn2019",
+          "sillapachaiyaporn2022",
+          "sillapachaiyaporn2021"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nei macrofagi i polisaccaridi attivano la polarizzazione M1 con attivazione di NF-κB (in vitro); su cellule A549 e COLO-205 estratti e polisaccaridi inducono apoptosi (A. polytricha è meno attiva di Pleurotus ostreatus nel confronto sulle COLO-205). Dati preclinici.",
+        "fonti": [
+          "nilkhet2024",
+          "yu2014",
+          "arora2015"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Carcinoma solido di Ehrlich: estratto metanolico riduce volume e peso del tumore. Topi 4T1 con ciclofosfamide a dose bassa: il polisaccaride APP riduce crescita tumorale e metastasi polmonari. Topi con sarcoma S180: la frazione AAPS-2 inibisce del 40,4%. Dosi non nei riassunti.",
+        "fonti": [
+          "elhusseiny2026",
+          "xu2025",
+          "song2010"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con ipercolesterolemia da dieta: SPAP a 4,5 e 9,0 mg/kg riduce il colesterolo totale del 33-35%; polisaccaride irraggiato nel topo C57BL. Colite da DSS nel topo: l'estratto riduce infiammazione e danno epatico. Danno epatico da paracetamolo e da piombo e steatosi nel ratto; danno epatico da alcol (modello non specificato); insufficienza renale da adenina nel topo. Crisi da elettroshock e isoniazide nel topo: estratto acquoso a 200-600 mg/kg riduce la durata della crisi.",
+        "fonti": [
+          "zhao2015",
+          "li2022-35164371",
+          "nguepi2023",
+          "chellappan2016",
+          "zhao2023",
+          "zhao2019",
+          "shi2025",
+          "song2021",
+          "gupta2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Macrofagi RAW264.7 (estratto etanolico: più lipidi accumulati, meno NO), THP-1 (polarizzazione M1), cellule neuronali HT-22 (ergosterolo e flavonoidi), cellule tumorali A549 e COLO-205. Inibizione della proteasi di HIV-1 con frazione esanica; assorbimento del glucosio e inibizione dell'α-amilasi.",
+        "fonti": [
+          "sangphech2021",
+          "nilkhet2024",
+          "sillapachaiyaporn2022",
+          "sillapachaiyaporn2021",
+          "yu2014",
+          "arora2015",
+          "sillapachaiyaporn2019",
+          "wu2014-24524622"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della crescita tumorale nel topo e apoptosi in cellule A549 e COLO-205; nessun dato sull'uomo.",
+        "fonti": [
+          "elhusseiny2026",
+          "xu2025",
+          "yu2014"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione del colesterolo nel ratto con polisaccaride; effetti ipoglicemizzanti in vitro.",
+        "fonti": [
+          "zhao2015",
+          "wu2014-24524622"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione del fegato in modelli di danno da paracetamolo, piombo e steatosi.",
+        "fonti": [
+          "chellappan2016",
+          "zhao2023",
+          "zhao2019"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Minore infiammazione nella colite da DSS nel topo.",
+        "fonti": [
+          "nguepi2023"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attivazione di macrofagi M1 in vitro; il rischio di stimolazione immunitaria nell'uomo non è valutato.",
+        "fonti": [
+          "nilkhet2024"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Protezione renale nel topo con insufficienza da adenina.",
+        "fonti": [
+          "song2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo: tutto il corpus è in vitro, sull'animale o di tipo ambientale e alimentare.",
+      "Dosi in mg/kg nell'animale non equivalenti a dosi alimentari; dosi e numero di animali spesso non nei riassunti.",
+      "In un estratto l'accumulo di lipidi nei macrofagi aumenta in vitro: l'effetto clinico su colesterolo e infiammazione non è chiaro.",
+      "Nessuna tradizione medicinale classica documentata; il nome «mu er» designa più specie.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio principale riguarda i prodotti deteriorati o ammollati troppo a lungo, in cui può formarsi acido bongkrekico (secondo la fonte, nei prodotti deteriorati il rischio è la contaminazione, non il fungo in sé), e i residui di pesticidi. Nelle fonti lette i metalli tossici sono bassi, ma il dato non è separato per specie. Non ci sono studi sull'uomo, né dati su gravidanza, bambini o interazioni.",
+    "controindicazioni": [
+      {
+        "testo": "Non consumare esemplari deteriorati o rimasti troppo a lungo in ammollo: possibile acido bongkrekico, che inattiva enzimi con gruppi tiolici e blocca la sintesi di ATP, con danni a fegato, reni e cervello; non esiste un antidoto specifico. Nei prodotti deteriorati la contaminazione è il rischio, non il fungo in sé.",
+        "fonti": [
+          "chen2025-bongkrekico"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; il possibile effetto sulla chemioterapia non è studiato. Non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci (anticoagulanti, chemioterapici, antidiabetici) documentata per questa specie. Il dato anticoagulante e antitrombinico si riferisce ad Auricularia auricula, non a questa specie. L'assenza di dati non equivale a sicurezza.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Residui di piretroidi: alla raccolta alcuni superavano i limiti massimi di residuo (tranne il fenpropatrin); essiccazione al sole e ammollo li riducevano del 25-83%; gli autori raccomandano ammollo in bicarbonato di sodio allo 0,5% a 50 °C per 90 minuti (raccomandazione degli autori).",
+        "fonti": [
+          "xiao2018"
+        ]
+      },
+      {
+        "testo": "Metalli tossici: negli esemplari selvatici sudafricani (specie edibili, A. polytricha compresa) le concentrazioni erano basse; il dato non è separato per specie.",
+        "fonti": [
+          "rasalanavho2019"
+        ]
+      },
+      {
+        "testo": "In vitro un estratto etanolico ha aumentato l'accumulo di lipidi nei macrofagi; l'effetto clinico non è noto.",
+        "fonti": [
+          "sangphech2021"
+        ]
+      }
+    ],
+    "note": "Non è chiaro quanti dei casi dei focolai descritti riguardino A. polytricha: la fonte letta è l'unica che la nomina e non attribuisce i casi alla specie. Il rischio indicato dalla fonte riguarda i prodotti deteriorati, non il fungo sano e ben conservato."
+  },
+  "termini": [
+    "polisaccaridi",
+    "proteoglicani",
+    "ergosterolo",
+    "acido-bongkrekico"
+  ],
+  "slug": "auricularia-polytricha"
+}

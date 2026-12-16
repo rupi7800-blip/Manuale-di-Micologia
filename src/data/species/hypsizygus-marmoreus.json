@@ -1,0 +1,297 @@
+{
+  "nomeScientifico": "Hypsizygus marmoreus",
+  "autoreTassonomico": "(Peck) Bigelow, come riportato nel titolo di uno studio; da verificare su Index Fungorum o MycoBank",
+  "famiglia": "Da verificare (non riportata nei riassunti letti)",
+  "sinonimi": [
+    {
+      "nome": "Hypsizygus tessulatus",
+      "nota": "Compare come sinonimo nelle parole chiave di uno studio giapponese e come specie separata in altri titoli; la sinonimia non è confermata da una fonte tassonomica letta."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Beech mushroom",
+      "White beech mushroom e brown beech mushroom (i due fenotipi)",
+      "White genius mushroom (varietà bianca, Taiwan)"
+    ],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "da verificare",
+        "romaji": "bunashimeji"
+      }
+    ]
+  },
+  "notaTassonomica": "Hypsizygus ulmarius (fungo olmo) è una specie distinta: i suoi dati sono esclusi. Il nome «hon-shimeji» designa Lyophyllum shimeji, specie diversa, e non è attribuito a questa scheda. Alcuni studi su più specie non separano il risultato di H. marmoreus o H. tessulatus dagli altri funghi e non sono attribuiti alla specie. I nomi cinesi e italiani non sono confermati nelle fonti lette.",
+  "fontiNota": [
+    "kala2024",
+    "nakagoshi2026"
+  ],
+  "sintesi": "Fungo alimentare coltivato su scala industriale in Giappone, Corea e Taiwan (shimeji faggio). Non esiste alcuna tradizione medicinale documentata nelle fonti lette. La ricerca è preclinica: polisaccaridi e estratti hanno attività antiossidante, antinfiammatoria e antitumorale su cellule (fegato, melanoma, leucemia) e nel topo (cripte aberranti del colon, danno intestinale da cisplatino, danno polmonare da LPS). Non ci sono studi clinici; i soli dati sull'uomo sono due casi clinici di reazioni avverse allergiche.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti; 71 isolati selvatici raccolti in diverse regioni del Giappone in uno studio sui fattori di incompatibilità.",
+    "substrato": "Coltivazione su substrati a base di segatura (dato generale dei riassunti, non specifico della specie).",
+    "distribuzione": "Asia orientale; coltivazione commerciale in Giappone, Corea del Sud e Taiwan.",
+    "coltivazione": "Coltivazione industriale; ceppi commerciali e selvatici incrociati per ottenere varietà a ciclo più breve e meno amare."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti e polisaccaridi."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Estratti e polisaccaridi con attività antiossidante e antinfiammatoria negli studi sul topo."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per l'uso medicinale; nessun testo classico cinese (Shennong Bencao Jing, Bencao Gangmu), giapponese (kampo, Honzo), coreano (Donguibogam), né ayurvedico, tibetano, unani, europeo, russo, sciamanico o locale. L'uso alimentare moderno (Giappone, Corea del Sud, Taiwan) è documentato ma non è una tradizione medicinale. Scheda in attesa di una ricerca più approfondita nella letteratura non indicizzata.",
+    "Nomi cinesi, italiani e in kana: non confermati; sinonimia con H. tessulatus, famiglia e autore: da verificare con fonte tassonomica.",
+    "Studi sull'uomo: nessuno; solo due casi clinici di reazioni avverse (anafilassi, polmonite da ipersensibilità).",
+    "Oncologia: nessuno studio su pazienti; solo cellule e topo.",
+    "Dosi per l'uomo e consumo giornaliero: nessun dato.",
+    "Interazioni con farmaci (anticoagulanti, chemioterapici): nessuna ricerca dedicata.",
+    "Un riassunto sul cisplatino nel topo è stato corretto dopo la pubblicazione: i dati vanno controllati nel testo corretto.",
+    "Fonti lette solo come riassunto; di circa 143 record di PubMed ne sono stati letti circa 40."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi del corpo fruttifero (HMP) e del micelio (MPS, selenio-polisaccaridi)",
+        "classe": "Polisaccaridi",
+        "note": "HMP: resa 16%, glucosio 52,44%, galattosio 21,05%, massa 752,96 kDa. Polisaccaridi del micelio a 800 mg/kg riducono edema e citochine nel danno polmonare da LPS nel topo.",
+        "fonti": [
+          "abusidu2026",
+          "liu2018",
+          "liu2018b"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Fucomannogalattano (FMG-Hm)",
+        "classe": "Polisaccaridi",
+        "note": "17,1 kDa; fucosio:mannosio:galattosio 1,00:1,08:3,17. Su melanoma murino B16-F10 in vitro inibisce colonie e migrazione senza citotossicità.",
+        "fonti": [
+          "oliveira2019"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Glicoproteina HM-3A",
+        "classe": "Glicoproteine",
+        "note": "Inibisce la crescita di cellule leucemiche U937 in vitro stimolando la secrezione di TNF-α e IFN-γ dalle cellule mononucleate.",
+        "fonti": [
+          "tsai2013"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido 2-ammino-3,4-diidrossibutirrico, isomero (2R,3S)",
+        "classe": "Amminoacidi",
+        "note": "Circa 1,3 mg/g di corpo fruttifero; non rilevato negli altri funghi commestibili testati nello stesso studio.",
+        "fonti": [
+          "ito2017"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli (catechina, acido gallico, acido protocatechico)",
+        "classe": "Fenoli",
+        "note": "Più abbondanti nel fenotipo bruno che nel bianco, con attività antiossidante e antiproliferativa su cellule HepG2.",
+        "fonti": [
+          "xu2020"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Indoli, lovastatina, ergotioneina e glucani del micelio in coltura",
+        "classe": "Vari",
+        "note": "Rilevati nel micelio coltivato in vitro; il contenuto varia con la varietà e con zinco e magnesio nel terreno.",
+        "fonti": [
+          "kala2022"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Estratti della varietà bianca inducono in cellule di epatoma Hep3B morte dipendente da ROS, autofagia, mitofagia e apoptosi, con coinvolgimento delle vie mTOR e MAPK; nelle HepG2 gli estratti causano arresto in G1 e apoptosi con riduzione di ciclina D1, CDK4 e Bcl-2 (più attivo il fenotipo bruno). Dati in vitro.",
+        "fonti": [
+          "li2022-35784738",
+          "lee2022",
+          "xu2020"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel topo i polisaccaridi riducono edema e stress ossidativo nel danno polmonare da LPS e limitano il danno epiteliale e le citochine infiammatorie nell'intestino dopo cisplatino.",
+        "fonti": [
+          "liu2018",
+          "liu2018b",
+          "abusidu2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Nessuno studio clinico. Due casi clinici di reazioni avverse: anafilassi dopo consumo del fungo in un paziente con allergia alle muffe (possibile reattività crociata con Alt a 1) e polmonite da ipersensibilità in una persona con 40 anni di esposizione lavorativa alle spore, reversibile con corticosteroidi e allontanamento.",
+        "fonti": [
+          "ru2025",
+          "akagami2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi C57BL/6J con dieta ricca di grassi e azossimetano: polvere di fungo all'1% o al 5% della dieta riduce i focolai di cripte aberranti del colon (soprattutto i grandi) e l'indice Ki-67; al 5% riduce anche peso corporeo e trigliceridi epatici. Topi con danno intestinale da cisplatino: i polisaccaridi limitano perdita di peso, diarrea e danno epiteliale (studio di protezione dalla tossicità del farmaco, non test antitumorale; il riassunto è stato corretto in seguito).",
+        "fonti": [
+          "kaneko2015",
+          "abusidu2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno polmonare da LPS: polisaccaridi del micelio (e selenio-polisaccaridi) a 800 mg/kg riducono edema, TNF-α, IL-6, IL-1β e stress ossidativo. Ratti con danno epatico da CCl4: un estratto ricco di ornitina e ACSO da aglio e shimeji faggio riduce le transaminasi (l'effetto del fungo non è separato da quello dell'aglio). Nematode Caenorhabditis elegans (invertebrato): l'estratto allunga la vita tramite SKN-1.",
+        "fonti": [
+          "liu2018",
+          "liu2018b",
+          "yamaguchi2021",
+          "xu2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali: epatoma Hep3B e HepG2, melanoma murino B16-F10, leucemia U937. Estratti dei due fenotipi con attività antimicrobica, antiossidante e antinfiammatoria (50 µg/mL); micelio con attività antibatterica e contro Candida e dermatofiti; emolisi dipendente dal pH di un estratto lipidico (massima a pH 5,5 su eritrociti di pecora).",
+        "fonti": [
+          "li2022-35784738",
+          "xu2020",
+          "oliveira2019",
+          "tsai2013",
+          "jeong2024",
+          "angelini2023",
+          "saito2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione del 2024 sulla coltivazione e sulle proprietà del fungo faggio, con dati prevalentemente preclinici. Una revisione sull'apoptosi da funghi medicinali cita la specie senza dati specifici.",
+        "fonti": [
+          "kala2024",
+          "wong2018"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione delle cripte aberranti del colon nel topo; effetti su cellule di fegato, melanoma e leucemia in vitro; nessun dato sull'uomo.",
+        "fonti": [
+          "kaneko2015",
+          "li2022-35784738",
+          "xu2020"
+        ],
+        "onco": true
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Minore danno polmonare da LPS nel topo con polisaccaridi del micelio.",
+        "fonti": [
+          "liu2018",
+          "liu2018b"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Protezione dell'intestino dal cisplatino nel topo (studio il cui riassunto è stato corretto).",
+        "fonti": [
+          "abusidu2026"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico: tutte le prove di efficacia sono in vitro o sull'animale.",
+      "Molti riassunti non riportano dosi o numero di animali.",
+      "Studi su più specie non separano il risultato di H. marmoreus: non attribuiti.",
+      "Nessuna tradizione medicinale documentata.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è allergico (anafilassi, polmonite da ipersensibilità), non tossicologico; nelle fonti lette non risulta tossicità acuta o cronica. Non ci sono dati su gravidanza, bambini, insufficienza epatica o renale, né su dosi o interazioni.",
+    "controindicazioni": [
+      {
+        "testo": "Persone con allergia alle muffe (per esempio Alternaria alternata): anafilassi dopo consumo del fungo in un caso singolo, con possibile reattività crociata con Alt a 1.",
+        "fonti": [
+          "ru2025"
+        ]
+      },
+      {
+        "testo": "Lavoratori esposti alle spore (coltivatori): polmonite da ipersensibilità, rischio professionale per inalazione, non legato al consumo alimentare.",
+        "fonti": [
+          "akagami2023"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, insufficienza epatica o renale: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata (anticoagulanti e chemioterapici non sono stati cercati in modo specifico). L'assenza di dati non equivale a sicurezza.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Anafilassi in un paziente con allergia alle muffe (caso singolo).",
+        "fonti": [
+          "ru2025"
+        ]
+      },
+      {
+        "testo": "Polmonite da ipersensibilità in una persona con 40 anni di esposizione lavorativa, reversibile con corticosteroidi e allontanamento dall'allergene.",
+        "fonti": [
+          "akagami2023"
+        ]
+      },
+      {
+        "testo": "Un estratto di corpo fruttifero a pH acido ha provocato emolisi in vitro; la rilevanza per l'uso orale non è nota.",
+        "fonti": [
+          "saito2018"
+        ]
+      }
+    ],
+    "note": "Il fungo faggio (H. marmoreus) e il fungo olmo (H. ulmarius) sono specie distinte commercializzate con nomi simili: i dati dell'uno non valgono per l'altro. L'assenza di effetti avversi nei modelli animali citati non permette di dedurre sicurezza."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "hypsizygus-marmoreus"
+}

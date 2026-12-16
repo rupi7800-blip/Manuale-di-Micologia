@@ -11742,5 +11742,684 @@
     "pmid": "32392710",
     "verifica": "pubmed",
     "id": "koutrotsios2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kala K, Lazur J, Karnafał J, Pająk W, Sulkowska-Ziaja K, Muszynska B. Beech Mushroom (Hypsizygus marmoreus, Agaricomycetes) Cultivation and Outstanding Health-Promoting Properties: A Review. Int J Med Mushrooms. 2024;26(3):15-26.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2023052257",
+    "pmid": "38505900",
+    "verifica": "pubmed",
+    "id": "kala2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Nakagoshi-Koike A, Nakano S, Kobayashi H, Ouchi K. Distribution of incompatibility factors in natural populations of Hypsizygus marmoreus in Japan. Fungal Biol. 2026;130(6):101829.",
+    "anno": "2026",
+    "doi": "10.1016/j.funbio.2026.101829",
+    "pmid": "42668168",
+    "verifica": "pubmed",
+    "id": "nakagoshi2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Abusidu M, Alioui Y, Al-Tibi L, Alwayli D, Ali S, Rahman MU, et al. Hypsizygus marmoreus polysaccharides protect against cisplatin-induced intestinal mucositis via modulation of gut microbiota, inflammation, and intestinal barrier function. Front Nutr. 2026;13:1774118. Correzione: doi 10.3389/fnut.2026.1903275 (PMID 42415903).",
+    "anno": "2026",
+    "doi": "10.3389/fnut.2026.1774118",
+    "pmid": "42039883",
+    "verifica": "pubmed",
+    "id": "abusidu2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu M, Li S, Wang X, Zhu Y, Zhang J, Liu H, et al. Characterization, anti-oxidation and anti-inflammation of polysaccharides by Hypsizygus marmoreus against LPS-induced toxicity on lung. Int J Biol Macromol. 2018;111:121-128.",
+    "anno": "2018",
+    "doi": "10.1016/j.ijbiomac.2018.01.010",
+    "pmid": "29307806",
+    "verifica": "pubmed",
+    "id": "liu2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu M, Yao W, Zhu Y, Liu H, Zhang J, Jia L. Characterization, antioxidant and antiinflammation of mycelia selenium polysaccharides from Hypsizygus marmoreus SK-03. Carbohydr Polym. 2018;201:566-574.",
+    "anno": "2018",
+    "doi": "10.1016/j.carbpol.2018.08.099",
+    "pmid": "30241854",
+    "verifica": "pubmed",
+    "id": "liu2018b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Oliveira RS, Biscaia SMP, Bellan DL, Viana SRF, Di-Medeiros Leal MC, Vasconcelos AFD, et al. Structure elucidation of a bioactive fucomannogalactan from the edible mushroom Hypsizygus marmoreus. Carbohydr Polym. 2019;225:115203.",
+    "anno": "2019",
+    "doi": "10.1016/j.carbpol.2019.115203",
+    "pmid": "31521290",
+    "verifica": "pubmed",
+    "id": "oliveira2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tsai PF, Ma CY. Effect of a glycoprotein from mushroom Hypsizygus marmoreus (Peck) Bigelow on growth and differentiation of human leukemic U937 cells. Food Chem Toxicol. 2013;62:782-785.",
+    "anno": "2013",
+    "doi": "10.1016/j.fct.2013.10.012",
+    "pmid": "24140968",
+    "verifica": "pubmed",
+    "id": "tsai2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ito T, Yu Z, Yoshino I, Hirozawa Y, Yamamoto K, Shinoda K, et al. Occurrence of the (2R,3S)-Isomer of 2-Amino-3,4-dihydroxybutanoic Acid in the Mushroom Hypsizygus marmoreus. J Agric Food Chem. 2017;65(30):6131-6139.",
+    "anno": "2017",
+    "doi": "10.1021/acs.jafc.7b01893",
+    "pmid": "28686838",
+    "verifica": "pubmed",
+    "id": "ito2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu Q, Wang H, Li T, Chen L, Zheng B, Liu RH. Comparison of phenolics, antioxidant, and antiproliferative activities of two Hypsizygus marmoreus varieties. J Food Sci. 2020;85(7):2227-2235.",
+    "anno": "2020",
+    "doi": "10.1111/1750-3841.15173",
+    "pmid": "32485027",
+    "verifica": "pubmed",
+    "id": "xu2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kała K, Pająk W, Sułkowska-Ziaja K, Krakowska A, Lazur J, Fidurski M, et al. Hypsizygus marmoreus as a Source of Indole Compounds and Other Bioactive Substances with Health-Promoting Activities. Molecules. 2022;27(24):8917.",
+    "anno": "2022",
+    "doi": "10.3390/molecules27248917",
+    "pmid": "36558049",
+    "verifica": "pubmed",
+    "id": "kala2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li WS, Lee KTD, Chen LY, You BJ, Lee HZ. Identification of Key Pathways Involved in White Strain of Hypsizygus marmoreus Extracts-Induced Cell Death of Human Hepatoma Hep3B Cells by Next Generation Sequencing. Front Pharmacol. 2022;13:888863.",
+    "anno": "2022",
+    "doi": "10.3389/fphar.2022.888863",
+    "pmid": "35784738",
+    "verifica": "pubmed",
+    "id": "li2022-35784738"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee KT, Chen LY, Li WS, Lee HZ. Transcriptome analysis revealed the role of mTOR and MAPK signaling pathways in the white strain of Hypsizygus marmoreus extracts-induced cell death of human hepatoma Hep3B cells. Front Pharmacol. 2022;13:1039376.",
+    "anno": "2022",
+    "doi": "10.3389/fphar.2022.1039376",
+    "pmid": "36506551",
+    "verifica": "pubmed",
+    "id": "lee2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Ru Y, Li J, Yi X, Li L, Xu Y, Bian S, et al. A Case Report of Anaphylaxis Induced by Mushroom (Hypsizygus marmoreus) in a Mold-Allergic Patient. J Asthma Allergy. 2025;18:1841-1845.",
+    "anno": "2025",
+    "doi": "10.2147/JAA.S559995",
+    "pmid": "41450873",
+    "verifica": "pubmed",
+    "id": "ru2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Akagami T, Nakagome K, Takagi S, Yamazaki S, Minezaki S, Nakamura H, et al. A case of bunashimeji mushroom-induced hypersensitivity pneumonitis diagnosed by inhalational provocation test in a hospital room. Respirol Case Rep. 2023;11(5):e01134.",
+    "anno": "2023",
+    "doi": "10.1002/rcr2.1134",
+    "pmid": "37032708",
+    "verifica": "pubmed",
+    "id": "akagami2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kaneko T, Chihara T, Shimpo K, Beppu H, Higashiguchi T, Sonoda S. Inhibition of Azoxymethane-induced Colorectal Aberrant Crypt Foci in Mice Fed a High-fat Diet by Pleurotus eryngii (Eringi) and Hypsizygus marmoreus (Bunashimeji). Asian Pac J Cancer Prev. 2015;16(9):3881-5.",
+    "anno": "2015",
+    "doi": "10.7314/apjcp.2015.16.9.3881",
+    "pmid": "25987054",
+    "verifica": "pubmed",
+    "id": "kaneko2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yamaguchi Y, Hirata Y, Saito T, Kumagai H. Combined Effects of Amino Acids in Garlic and Buna-Shimeji (Hypsizygus marmoreus) on Suppression of CCl4-Induced Hepatic Injury in Rats. Foods. 2021;10(7):1491.",
+    "anno": "2021",
+    "doi": "10.3390/foods10071491",
+    "pmid": "34199038",
+    "verifica": "pubmed",
+    "id": "yamaguchi2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu Q, Zheng B, Li T, Liu RH. Hypsizygus marmoreus extract exhibited antioxidant effects to promote longevity and stress resistance in Caenorhabditis elegans. Food Funct. 2023;14(21):9743-9754.",
+    "anno": "2023",
+    "doi": "10.1039/d3fo02578k",
+    "pmid": "37818984",
+    "verifica": "pubmed",
+    "id": "xu2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jeong SW, Yeo HJ, Ha NI, Kim KJ, Seo KS, Jin SW, et al. Metabolite Profiles and Biological Activities of Different Phenotypes of Beech Mushrooms (Hypsizygus marmoreus). Foods. 2024;13(20):3325.",
+    "anno": "2024",
+    "doi": "10.3390/foods13203325",
+    "pmid": "39456387",
+    "verifica": "pubmed",
+    "id": "jeong2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Angelini P, Flores GA, Cusumano G, Venanzoni R, Pellegrino RM, Zengin G, et al. Bioactivity and Metabolomic Profile of Extracts Derived from Mycelial Solid Cultures of Hypsizygus marmoreus. Microorganisms. 2023;11(10):2552.",
+    "anno": "2023",
+    "doi": "10.3390/microorganisms11102552",
+    "pmid": "37894210",
+    "verifica": "pubmed",
+    "id": "angelini2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Saito K, Hazama S, Oda Y, Nakata M. pH-Dependent exhibition of hemolytic activity by an extract of Hypsizygus marmoreus fruiting bodies. Biosci Trends. 2018;12(3):325-329.",
+    "anno": "2018",
+    "doi": "10.5582/bst.2018.01108",
+    "pmid": "29848881",
+    "verifica": "pubmed",
+    "id": "saito2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wong JH, Sze SCW, Ng TB, Cheung RCF, Tam C, Zhang KY, et al. Apoptosis and Anti-cancer Drug Discovery: The Power of Medicinal Fungi and Plants. Curr Med Chem. 2018;25(40):5613-5630.",
+    "anno": "2018",
+    "doi": "10.2174/0929867324666170720165005",
+    "pmid": "28730971",
+    "verifica": "pubmed",
+    "id": "wong2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Huang L, Si C, He CM, Liu XC, Duan J. The rise of Stropharia rugosoannulata industry in China: current state and prospects. Appl Microbiol Biotechnol. 2025;109(1):188 (pagine finali non estratte dai metadati).",
+    "anno": "2025",
+    "doi": "10.1007/s00253-025-13576-1",
+    "pmid": "40830602",
+    "verifica": "pubmed",
+    "id": "huang2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wang Q, Yang X, Zhu J. Nutritional and Therapeutic Potential of Stropharia rugosoannulata and Macrolepiota procera: From Composition to Health-Promoting Effect. J Fungi (Basel). 2025;11(4):da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/jof11040259",
+    "pmid": "40278080",
+    "verifica": "pubmed",
+    "id": "wangq2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Xiao Y, Wang X, Yang T, Wang J, Liu K, Kuang H, et al. A comprehensive review of Stropharia rugosoannulata polysaccharides: Extraction methods, isolation and purification, structural features, chemical modification, biological activities, and application prospects. Carbohydr Res. 2026;566:109980.",
+    "anno": "2026",
+    "doi": "10.1016/j.carres.2026.109980",
+    "pmid": "42202660",
+    "verifica": "pubmed",
+    "id": "xiao2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wen C, Li X, Wang Z, Tang X, Zhao W, Huang S, Wang L. Unlocking a Mushroom Treasure Trove: Stropharia rugosoannulata Polysaccharides - Extraction, Purification, Structure, and Health-Promoting Effects. Plant Foods Hum Nutr. 2026;81(3):da-verificare.",
+    "anno": "2026",
+    "doi": "10.1007/s11130-026-01565-2",
+    "pmid": "42726337",
+    "verifica": "pubmed",
+    "id": "wenc2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao Y, Abuduaini G, Yang C, Zhang S, Zhang Y, Fan H, et al. Isolation, purification, and structural elucidation of Stropharia rugosoannulata polysaccharides with hypolipidemic effect. Front Nutr. 2022;9:1092582.",
+    "anno": "2022",
+    "doi": "10.3389/fnut.2022.1092582",
+    "pmid": "36590213",
+    "verifica": "pubmed",
+    "id": "gao2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Hu CF, Feng X, Cheng L, Ibrahim SA, Wang CT, et al. Isolation, characterization and antioxidant of polysaccharides from Stropharia rugosoannulata. Int J Biol Macromol. 2020;155:883-889.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2019.11.045",
+    "pmid": "31706814",
+    "verifica": "pubmed",
+    "id": "liu2020-31706814"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Yang L, Wang J, Song L. Physicochemical and colon cancer HT-29 cell inhibitory property of homogeneous polysaccharide from Stropharia rugosoannulata. Int J Biol Macromol. 2025;307(Pt 2):141975.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.141975",
+    "pmid": "40081691",
+    "verifica": "pubmed",
+    "id": "liu2025-40081691"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma M, Zhan Y, Xiao X, Ma A, Chen Z, Li S, Jia Y. Pancreatic lipase-inhibiting polysaccharide from Stropharia rugosoannulata: Structural characterization and interaction mechanisms. Food Res Int. 2025;206:116063.",
+    "anno": "2025",
+    "doi": "10.1016/j.foodres.2025.116063",
+    "pmid": "40058918",
+    "verifica": "pubmed",
+    "id": "ma2025-40058918"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang W, Tian G, Geng X, Zhao Y, Ng TB, Zhao L, Wang H. Isolation and characterization of a novel lectin from the edible mushroom Stropharia rugosoannulata. Molecules. 2014;19(12):19880-91.",
+    "anno": "2014",
+    "doi": "10.3390/molecules191219880",
+    "pmid": "25460311",
+    "verifica": "pubmed",
+    "id": "zhang2014-25460311"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li W, Chen W, Ma H, Wu D, Zhang Z, Yang Y. Structural characterization and angiotensin-converting enzyme (ACE) inhibitory mechanism of Stropharia rugosoannulata mushroom peptides prepared by ultrasound. Ultrason Sonochem. 2022;88:106074.",
+    "anno": "2022",
+    "doi": "10.1016/j.ultsonch.2022.106074",
+    "pmid": "35753137",
+    "verifica": "pubmed",
+    "id": "liw2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li W, Chen W, Zhang Z, Wu D, Liu P, Yang Y. A Peptidase A1 domain protein from Stropharia rugosoannulata: ACE inhibition and multi-pathway vascular modulation. Food Funct. 2026;17(16):7122-7136.",
+    "anno": "2026",
+    "doi": "10.1039/d6fo02864k",
+    "pmid": "42485057",
+    "verifica": "pubmed",
+    "id": "liw2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Askar G, Xia X, Li X, Huang C, Zhang F, Hussain S, et al. Molecular identification of salty and saltiness-enhancing peptides from Stropharia Rugosoannulata and their salinity perception with secondary structure and sodium chloride. Food Chem. 2025;486:144646.",
+    "anno": "2025",
+    "doi": "10.1016/j.foodchem.2025.144646",
+    "pmid": "40339410",
+    "verifica": "pubmed",
+    "id": "askar2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang M, Wang C, Chen S, Cheng F, Ma C, Sun Y. Identification of novel umami peptides from Stropharia rugosoannulata and umami-enhancing mechanism. Food Chem. 2026;533(Pt 2):152108.",
+    "anno": "2026",
+    "doi": "10.1016/j.foodchem.2026.152108",
+    "pmid": "43024980",
+    "verifica": "pubmed",
+    "id": "yang2026-43024980"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li W, Chen W, Wu D, Zhang Z, Yang Y. Taste peptides derived from Stropharia rugosoannulata fermentation mycelium and molecular docking to the taste receptor T1R1/T1R3. Front Nutr. 2022;9:960218.",
+    "anno": "2022",
+    "doi": "10.3389/fnut.2022.960218",
+    "pmid": "35967776",
+    "verifica": "pubmed",
+    "id": "liw2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang L, Yang Y, Tang X, Wen C, Zhang Z, Ma X, Ma B. Effects of polysaccharides from Stropharia rugosoannulata on cyclophosphamide-induced immunosuppression and hepatic injury in mice. J Sci Food Agric. 2026;106(3):1785-1794.",
+    "anno": "2026",
+    "doi": "10.1002/jsfa.70295",
+    "pmid": "41195471",
+    "verifica": "pubmed",
+    "id": "wangl2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang M, Chen D, Liu J, Huang T, Du Y, Ming S, Zong S. Isolation, characterization and palliative effect of D-gal-induced liver injury of Stropharia rugosoannulata exopolysaccharide. Int J Biol Macromol. 2025;308(Pt 2):142457.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.142457",
+    "pmid": "40147650",
+    "verifica": "pubmed",
+    "id": "wangm2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "He P, Geng L, Wang J, Xu CP. Production, purification, molecular characterization and bioactivities of exopolysaccharides produced by the wine cap culinary-medicinal mushroom, Stropharia rugosoannulata 2#. Int J Med Mushrooms. 2012;14(4):365-76.",
+    "anno": "2012",
+    "doi": "10.1615/intjmedmushr.v14.i4.40",
+    "pmid": "23510174",
+    "verifica": "pubmed",
+    "id": "he2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu W, Wu D, Li W, Chen W, Liu P, Wang G, Zhang Z, Yang Y. Effects of different extraction strategies on the structural characteristics and biofunction of Stropharia rugosoannulata glycoprotein fractions. Food Chem. 2026;525(Pt 3):150564.",
+    "anno": "2026",
+    "doi": "10.1016/j.foodchem.2026.150564",
+    "pmid": "42531637",
+    "verifica": "pubmed",
+    "id": "xu2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Zhang Z, Wang L, Zhao H, Jia Y, Ma X, et al. Three-phase extraction of polysaccharide from Stropharia rugosoannulata: Process optimization, structural characterization and bioactivities. Front Immunol. 2022;13:994706.",
+    "anno": "2022",
+    "doi": "10.3389/fimmu.2022.994706",
+    "pmid": "36713438",
+    "verifica": "pubmed",
+    "id": "lix2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dong Q, Chen M, Zhang Y, Song P, Yang H, Zhao Y, et al. Integrated physiologic and proteomic analysis of Stropharia rugosoannulata mycelia in response to Cd stress. J Hazard Mater. 2023;441:129877.",
+    "anno": "2023",
+    "doi": "10.1016/j.jhazmat.2022.129877",
+    "pmid": "36067563",
+    "verifica": "pubmed",
+    "id": "dong2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dong Q, Chen M, Yu C, Zhang Y, Zha L, Kakumyan P, et al. Combined Proteomic and Metabolomic Analyses Reveal the Comprehensive Regulation of Stropharia rugosoannulata Mycelia Exposed to Cadmium Stress. J Fungi (Basel). 2024;10(2):134.",
+    "anno": "2024",
+    "doi": "10.3390/jof10020134",
+    "pmid": "38392806",
+    "verifica": "pubmed",
+    "id": "dong2024-38392806"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Du P, Cui BK, Dai YC. High genetic diversity in wild culinary-medicinal wood ear mushroom, Auricularia polytricha (Mont.) Sacc., in tropical China revealed by ISSR analysis. Int J Med Mushrooms. 2011;13(3):289-297.",
+    "anno": "2011",
+    "doi": "10.1615/intjmedmushr.v13.i3.90",
+    "pmid": "22135881",
+    "verifica": "pubmed",
+    "id": "du2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Li Q, Jin X, Chen Z, Xiong C, Li P, Huang W. RETRACTED ARTICLE: Characterization of the complete mitochondrial genome of an important edible fungus Auricularia Polytricha. Mitochondrial DNA B Resour. 2019;4(1):1107-1108. [Articolo ritirato; avviso di ritiro PMID 33465174.]",
+    "anno": "2019",
+    "doi": "10.1080/23802359.2019.1586494",
+    "pmid": "33490581",
+    "verifica": "pubmed",
+    "id": "li2019-33490581"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Teke NA, Kinge TR, Bechem E, Nji TM, Ndam LM, Mih AM. Ethnomycological study in the Kilum-Ijim mountain forest, Northwest Region, Cameroon. J Ethnobiol Ethnomed. 2018;14:25.",
+    "anno": "2018",
+    "doi": "10.1186/s13002-018-0225-8",
+    "pmid": "29609649",
+    "verifica": "pubmed",
+    "id": "teke2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gupta G, Pathak S, Dahiya R, Awasthi R, Mishra A, Sharma RK, et al. Aqueous Extract of Wood Ear Mushroom, Auricularia polytricha (Agaricomycetes), Demonstrated Antiepileptic Activity against Seizure Induced by Maximal Electroshock and Isoniazid in Experimental Animals. Int J Med Mushrooms. 2019;21(1):29-35.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2018029113",
+    "pmid": "30806253",
+    "verifica": "pubmed",
+    "id": "gupta2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nguepi Tsopmejio IS, Yuan J, Diao Z, Fan W, Wei J, Zhao C, et al. Auricularia polytricha and Flammulina velutipes reduce liver injury in DSS-induced Inflammatory Bowel Disease by improving inflammation, oxidative stress, and apoptosis through the regulation of TLR4/NF-κB signaling pathways. J Nutr Biochem. 2023;111:109190.",
+    "anno": "2023",
+    "doi": "10.1016/j.jnutbio.2022.109190",
+    "pmid": "36272692",
+    "verifica": "pubmed",
+    "id": "nguepi2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chen Y, Xue Y. Purification, chemical characterization and antioxidant activities of a novel polysaccharide from Auricularia polytricha. Int J Biol Macromol. 2019;120(Pt A):1087-1092.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2018.08.160",
+    "pmid": "30170055",
+    "verifica": "pubmed",
+    "id": "chen2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu X, Ni Z, Duan Z, Li F, Luo S, Yu M. Isolation and characterization of an anti-tumor polysaccharide from Auricularia polytricha with dendritic cells maturation effect via TLR4/MyD88/NF-κB signaling pathway activation. Int J Biol Macromol. 2025;331(Pt 2):148500.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.148500",
+    "pmid": "41135901",
+    "verifica": "pubmed",
+    "id": "xu2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song G, Du Q. Isolation of a polysaccharide with anticancer activity from Auricularia polytricha using high-speed countercurrent chromatography with an aqueous two-phase system. J Chromatogr A. 2010;1217(38):5930-4.",
+    "anno": "2010",
+    "doi": "10.1016/j.chroma.2010.07.036",
+    "pmid": "20719324",
+    "verifica": "pubmed",
+    "id": "song2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang Z, Hu Y, Wu J, Liu J, Zhang F, Ao H, et al. High-Efficiency Production of Auricularia polytricha Polysaccharides Through Yellow Slurry Water Fermentation and Its Structure and Antioxidant Properties. Front Microbiol. 2022;13:811275.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.811275",
+    "pmid": "35185846",
+    "verifica": "pubmed",
+    "id": "yang2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao S, Rong C, Liu Y, Xu F, Wang S, Duan C, et al. Extraction of a soluble polysaccharide from Auricularia polytricha and evaluation of its anti-hypercholesterolemic effect in rats. Carbohydr Polym. 2015;122:39-45.",
+    "anno": "2015",
+    "doi": "10.1016/j.carbpol.2014.12.041",
+    "pmid": "25817640",
+    "verifica": "pubmed",
+    "id": "zhao2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu NJ, Chiou FJ, Weng YM, Yu ZR, Wang BJ. In vitro hypoglycemic effects of hot water extract from Auricularia polytricha (wood ear mushroom). Int J Food Sci Nutr. 2014;65(4):502-506.",
+    "anno": "2014",
+    "doi": "10.3109/09637486.2014.886183",
+    "pmid": "24524622",
+    "verifica": "pubmed",
+    "id": "wu2014-24524622"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao S, Gao Y, Wang H, Fan Y, Wang P, Zhao W, et al. A novel mushroom (Auricularia polytricha) glycoprotein protects against lead-induced hepatoxicity, promotes lead adsorption, inhibits organ accumulation of lead, upregulates detoxifying proteins, and enhances immunoregulation in rats. Front Nutr. 2023;10:1144346.",
+    "anno": "2023",
+    "doi": "10.3389/fnut.2023.1144346",
+    "pmid": "37090774",
+    "verifica": "pubmed",
+    "id": "zhao2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sillapachaiyaporn C, Nilkhet S, Ung AT, Chuchawankul S. Anti-HIV-1 protease activity of the crude extracts and isolated compounds from Auricularia polytricha. BMC Complement Altern Med. 2019;19(1):351.",
+    "anno": "2019",
+    "doi": "10.1186/s12906-019-2766-3",
+    "pmid": "31805905",
+    "verifica": "pubmed",
+    "id": "sillapachaiyaporn2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sillapachaiyaporn C, Mongkolpobsin K, Chuchawankul S, Tencomnao T, Baek SJ. Neuroprotective effects of ergosterol against TNF-α-induced HT-22 hippocampal cell injury. Biomed Pharmacother. 2022;154:113596.",
+    "anno": "2022",
+    "doi": "10.1016/j.biopha.2022.113596",
+    "pmid": "36030584",
+    "verifica": "pubmed",
+    "id": "sillapachaiyaporn2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sillapachaiyaporn C, Rangsinth P, Nilkhet S, Ung AT, Chuchawankul S, Tencomnao T. Neuroprotective Effects against Glutamate-Induced HT-22 Hippocampal Cell Damage and Caenorhabditis elegans Lifespan/Healthspan Enhancing Activity of Auricularia polytricha Mushroom Extracts. Pharmaceuticals. 2021;14(10):1001.",
+    "anno": "2021",
+    "doi": "10.3390/ph14101001",
+    "pmid": "34681226",
+    "verifica": "pubmed",
+    "id": "sillapachaiyaporn2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nilkhet S, Mongkolpobsin K, Sillapachaiyaporn C, Wongsirojkul N, Tencomnao T, Chuchawankul S. M1 macrophages polarized by crude polysaccharides isolated from Auricularia polytricha exhibit anti-tumor effect on human breast cancer cells. Sci Rep. 2024;14(1):8179.",
+    "anno": "2024",
+    "doi": "10.1038/s41598-024-58208-2",
+    "pmid": "38589471",
+    "verifica": "pubmed",
+    "id": "nilkhet2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu J, Sun R, Zhao Z, Wang Y. Auricularia polytricha polysaccharides induce cell cycle arrest and apoptosis in human lung cancer A549 cells. Int J Biol Macromol. 2014;68:67-71.",
+    "anno": "2014",
+    "doi": "10.1016/j.ijbiomac.2014.04.018",
+    "pmid": "24755260",
+    "verifica": "pubmed",
+    "id": "yu2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Arora S, Tandon S. Mushroom Extracts Induce Human Colon Cancer Cell (COLO-205) Death by Triggering the Mitochondrial Apoptosis Pathway and Go/G1-Phase Cell Cycle Arrest. Arch Iran Med. 2015;18(5):284-295.",
+    "anno": "2015",
+    "pmid": "25959910",
+    "verifica": "pubmed",
+    "id": "arora2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Elhusseiny SM, Aboshanab KM, Eldessouki AM. Metabolomic, in vitro and preclinical evaluation of Auricularia polytricha mushroom. Int Microbiol. 2026;29(6):889-913.",
+    "anno": "2026",
+    "doi": "10.1007/s10123-026-00799-z",
+    "pmid": "42002652",
+    "verifica": "pubmed",
+    "id": "elhusseiny2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chellappan DK, Ganasen S, Batumalai S, Candasamy M, Krishnappa P, Dua K, et al. The Protective Action of the Aqueous Extract of Auricularia polytricha in Paracetamol Induced Hepatotoxicity in Rats. Recent Pat Drug Deliv Formul. 2016;10(1):72-76.",
+    "anno": "2016",
+    "doi": "10.2174/1872211309666151030110015",
+    "pmid": "26517821",
+    "verifica": "pubmed",
+    "id": "chellappan2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao S, Zhang S, Zhang W, Gao Y, Rong C, Wang H, et al. First demonstration of protective effects of purified mushroom polysaccharide-peptides against fatty liver injury and the mechanisms involved. Sci Rep. 2019;9(1):13725.",
+    "anno": "2019",
+    "doi": "10.1038/s41598-019-49925-0",
+    "pmid": "31548551",
+    "verifica": "pubmed",
+    "id": "zhao2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shi L, Shi H, Li X, Wang X, Jia L, Zhang J. Hepatoprotective Effects of Acidic-Extractable Auricularia polytricha (Agaricomycetes) Polysaccharides against the Alcoholic Liver Diseases via the NF-κB Signaling Pathway. Int J Med Mushrooms. 2025;27(9):13-26.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2025059254",
+    "pmid": "40743714",
+    "verifica": "pubmed",
+    "id": "shi2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song X, Pang H, Cui W, Zhang J, Li J, Jia L. Renoprotective effects of enzyme-hydrolyzed polysaccharides from Auricularia polytricha on adenine-induced chronic kidney diseases in mice. Biomed Pharmacother. 2021;135:111004.",
+    "anno": "2021",
+    "doi": "10.1016/j.biopha.2020.111004",
+    "pmid": "33433361",
+    "verifica": "pubmed",
+    "id": "song2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sangphech N, Sillapachaiyaporn C, Nilkhet S, Chuchawankul S. Auricularia polytricha ethanol crude extract from sequential maceration induces lipid accumulation and inflammatory suppression in RAW264.7 macrophages. Food Funct. 2021;12(21):10563-10570.",
+    "anno": "2021",
+    "doi": "10.1039/d0fo02574g",
+    "pmid": "34571527",
+    "verifica": "pubmed",
+    "id": "sangphech2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Xiao JJ, Duan JS, Wu YC, Shi YH, Fang QK, Liao M, et al. Dissipation and Migration of Pyrethroids in Auricularia polytricha Mont. from Cultivation to Postharvest Processing and Dietary Risk. Molecules. 2018;23(4) [pagine non estratte dai metadati].",
+    "anno": "2018",
+    "doi": "10.3390/molecules23040791",
+    "pmid": "29596356",
+    "verifica": "pubmed",
+    "id": "xiao2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rasalanavho M, Moodley R, Jonnalagadda SB. Elemental distribution including toxic elements in edible and inedible wild growing mushrooms from South Africa. Environ Sci Pollut Res Int. 2019;26(8):7913-7925.",
+    "anno": "2019",
+    "doi": "10.1007/s11356-019-04223-0",
+    "pmid": "30684184",
+    "verifica": "pubmed",
+    "id": "rasalanavho2019"
   }
 ]
