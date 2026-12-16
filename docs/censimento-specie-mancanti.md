@@ -4,6 +4,13 @@ Data: 2026-12-16. Specie dell'elenco di lavoro (`elenco-specie-fungine.txt`) non
 
 **Cautele.** I conteggi sono grezzi, non sono una misura di qualità e non sono studi sull'uomo verificati: la parola «patients» compare anche in studi su altro (per esempio la lectina di *Aleuria aurantia* è un reagente di laboratorio, *Aspergillus oryzae*, *Monascus*, *Saccharomyces boulardii*, *Rhizopus oligosporus* e il kombucha sono organismi da fermentazione, non funghi medicinali del manuale). Il campo «tossica» si basa sulla riga dell'elenco e su conoscenze generali, non sui titoli. Ogni scheda richiederà comunque la lettura dei riassunti.
 
+## Decisioni di lavoro (dell'utente)
+
+- Le specie tossiche e psicoattive entrano nel manuale come schede di sicurezza (senza indicazioni d'uso), come già *Amanita muscaria* e *Psilocybe cubensis*.
+- I licheni entrano nel manuale.
+- Le specie senza letteratura (nessun risultato o quasi) restano **in pausa**: a fine stesura di quelle con letteratura si farà una ricerca più approfondita, che comprenda anche la letteratura tradizionale, per decidere quali includere.
+- La letteratura tradizionale di ogni tipo (testi classici, kampo, ayurveda, europea antica, sciamanica, popolare) è un obiettivo prioritario di ogni scheda. Un'assenza di studi sperimentali non è un motivo per scartare una specie con tradizione forte.
+
 | n | Specie | Totale | Uomo | Onco | Tossica | Gruppo | Note |
 |---|---|---|---|---|---|---|---|
 | 314 | *Aspergillus oryzae* | 3602 | 158 | 109 |  | Ulteriori Specie Di Interesse Etnomicolo |  |
