@@ -253,7 +253,7 @@
     "sintesi": "Il rischio documentato riguarda le persone con difese ridotte: Irpex lacteus è stato identificato in un caso di meningite fungina e in una colonizzazione seguita da peggioramento polmonare. Per il consumo non esistono dati di tossicità, dosi sicure o interazioni.",
     "controindicazioni": [
       {
-        "testo": "Persone immunodepresse o trapiantate: un caso di meningite da I. lacteus in un uomo di 73 anni con sarcoidosi (trattata con amfotericina B) e un caso di colonizzazione in una ragazza di 17 anni con trapianto di polmone, che sviluppò sintomi respiratori e perse la funzione del trapianto; negli autori resta da chiarire il ruolo del fungo.",
+        "testo": "Persone con malattie sistemiche o trapiantate: un caso di meningite da I. lacteus in un uomo di 73 anni con sarcoidosi (amfotericina B efficace) e un caso di colonizzazione in una ragazza di 17 anni con trapianto di polmone, che dopo due anni ebbe sintomi respiratori e perse la funzione del trapianto; secondo gli autori serve ulteriore studio della patogenicità del fungo.",
         "fonti": [
           "kano2021",
           "atwood2024"
@@ -291,6 +291,12 @@
         "fonti": [
           "wang2019-31278714",
           "yu2025-39865445"
+        ]
+      },
+      {
+        "testo": "Un ceppo di I. lacteus isolato dalla cervice uterina di una paziente con endometriosi e COVID-19 mostra fattori di virulenza potenziali: gli autori ne deducono un rischio di infezioni opportunistiche (analisi del genoma, nessuna prova clinica).",
+        "fonti": [
+          "wang2025-40460002"
         ]
       }
     ],

@@ -14146,5 +14146,35 @@
     "pmid": "21370948",
     "verifica": "pubmed",
     "id": "haberl2011"
+  },
+  {
+    "id": "pawlik2019",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pawlik A, Ruminowicz-Stefaniuk M, Frąc M, Mazur A, Wielbo J, Janusz G. The wood decay fungus Cerrena unicolor adjusts its metabolism to grow on various types of wood and light conditions. PLoS One. 2019;14(2):e0211744.",
+    "anno": "2019",
+    "doi": "10.1371/journal.pone.0211744",
+    "pmid": "30721259",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "davitashvili2015",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Davitashvili E, Kapanadze E, Kachlishvili E, Mikiashvili NA, Elisashvili V. Isolation and Characterization of Lectins Formed by Cerrena unicolor (Higher Basidiomycetes) in Solid-State Fermentation of Sorghum and Wheat Straw. Int J Med Mushrooms. 2015;17(5):427-34.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i5.20",
+    "pmid": "26082981",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "han2021-34163456",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Han ML, Yang J, Liu ZY, Wang CR, Chen SY, Han N, et al. Evaluation of Laccase Activities by Three Newly Isolated Fungal Species in Submerged Fermentation With Single or Mixed Lignocellulosic Wastes. Front Microbiol. 2021;12:682679.",
+    "anno": "2021",
+    "doi": "10.3389/fmicb.2021.682679",
+    "pmid": "34163456",
+    "verifica": "pubmed"
   }
 ]

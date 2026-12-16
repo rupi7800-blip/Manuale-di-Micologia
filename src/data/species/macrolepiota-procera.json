@@ -37,7 +37,7 @@
     "parnmen2025",
     "kim2018-29471607"
   ],
-  "sintesi": "Fungo commestibile molto noto in Europa, consumato soprattutto come alimento. Le fonti lette non riportano testi classici né uso medicinale tradizionale accertato. La ricerca è preclinica: polisaccaridi immunostimolanti in vitro, estratti citotossici su cellule tumorali in vitro, un polisaccaride del micelio protettivo nel topo. Nessuno studio clinico. I rischi documentati sono lo scambio con specie tossiche (Chlorophyllum molybdites, Lepiota aspera) e l'accumulo di metalli, soprattutto mercurio, cadmio e arsenico.",
+  "sintesi": "Fungo commestibile, consumato come alimento in Polonia e Croazia secondo indagini etnobotaniche. Le fonti lette non riportano testi classici né uso medicinale tradizionale accertato. La ricerca è preclinica: polisaccaridi immunostimolanti in vitro, estratti citotossici su cellule tumorali in vitro, un polisaccaride del micelio protettivo nel topo. Nessuno studio clinico. I rischi documentati sono lo scambio con specie tossiche (Chlorophyllum molybdites, Lepiota aspera) e l'accumulo di metalli, soprattutto mercurio, cadmio e arsenico.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti; esemplari studiati in bosco e lungo le strade.",
     "substrato": "Non descritto; i campioni sono stati analizzati insieme al suolo sottostante.",
@@ -62,7 +62,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Fonti moderne riferiscono un uso alimentare popolare: raccolta e consumo domestico nella Polonia sud-orientale e tra i funghi più usati localmente in due zone della Croazia nord-occidentale (insieme a Boletus edulis e Agaricus campestris). Nessun uso medicinale tradizionale descritto da queste fonti. Certezza media per l'uso alimentare.",
+      "sintesi": "Due indagini etnobotaniche (Polonia sud-orientale e Croazia nord-occidentale) riferiscono un uso alimentare popolare: raccolta e consumo domestico nella Polonia sud-orientale e tra i funghi più usati localmente in due zone della Croazia nord-occidentale (insieme a Boletus edulis e Agaricus campestris). Nessun uso medicinale tradizionale descritto da queste fonti. Certezza media per l'uso alimentare.",
       "usi": []
     }
   ],
@@ -211,7 +211,7 @@
     "sintesi": "Fungo commestibile, ma con due rischi documentati: lo scambio con specie tossiche e l'accumulo di metalli dal suolo (mercurio, cadmio, arsenico, cromo), che dipende dal sito di raccolta. Non esistono dati su gravidanza, bambini o interazioni con farmaci.",
     "controindicazioni": [
       {
-        "testo": "Rischio di scambio con Chlorophyllum molybdites: a Buenos Aires, tra il 1985 e il 2012, è stato la causa principale di intossicazione da funghi e viene scambiato con M. procera; un gruppo di casi in Sicilia ha avuto la stessa confusione. Il fungo scambiato provoca disturbi gastrointestinali (nel bambino descritto in una serie, shock ipovolemico).",
+        "testo": "Rischio di scambio con Chlorophyllum molybdites: a Buenos Aires, tra il 1985 e il 2012, è stato la causa principale di intossicazione da funghi e viene scambiato con M. procera; un gruppo di casi in Sicilia ha avuto la stessa confusione. Il fungo scambiato provoca disturbi gastrointestinali (in un caso pediatrico, shock ipovolemico).",
         "fonti": [
           "romano2013",
           "negrini2022",
@@ -261,7 +261,7 @@
         ]
       },
       {
-        "testo": "Altri metalli: vicino alle strade più Al, Cd, Co, Cr, Cu, Pb, Ti e Zn rispetto al bosco, con arsenico e cadmio in quantità potenzialmente rischiose anche più lontano; tra sei specie M. procera accumula più cadmio e cromo rispetto al suolo, con rischio più alto nei bambini; in Serbia argento accumulato anche in siti non inquinati, ma argento e arsenico bassi, senza rischio per i consumatori.",
+        "testo": "Altri metalli: vicino alle strade più Al, Cd, Co, Cr, Cu, Pb, Ti e Zn rispetto al bosco, con arsenico e cadmio in quantità potenzialmente rischiose anche più lontano; tra sei specie studiate M. procera accumula più cadmio e cromo rispetto al suolo (nel cappello il fattore di accumulo del cadmio è cinque volte quello del gambo) e per l'insieme dei funghi l'assunzione di metalli tossici risulta più alta nei bambini che negli adulti (1,5 volte); in Serbia argento accumulato anche in siti non inquinati, ma argento e arsenico bassi, senza rischio per i consumatori.",
         "fonti": [
           "mleczek2022",
           "bucurica2024",
@@ -275,7 +275,7 @@
         ]
       }
     ],
-    "note": "Il rischio principale è lo scambio con specie tossiche e la contaminazione del sito, non una tossicità intrinseca documentata a dosi alimentari. Il fungo è fonte utile di elementi come potassio, magnesio e selenio secondo gli studi sulla composizione. Un caso mortale con insufficienza epatica in Corea riguarda un'altra specie, Macrolepiota neomastoidea: non va attribuito a M. procera."
+    "note": "Il rischio principale è lo scambio con specie tossiche e la contaminazione del sito, non una tossicità intrinseca documentata a dosi alimentari. Secondo uno studio serbo sulla composizione il fungo è una buona fonte alimentare di magnesio, potassio e selenio. Un caso mortale con insufficienza epatica in Corea riguarda un'altra specie, Macrolepiota neomastoidea: non va attribuito a M. procera."
   },
   "termini": [
     "polisaccaridi",

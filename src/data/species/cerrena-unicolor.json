@@ -18,14 +18,17 @@
     "altinay2015",
     "stefaniuk2021",
     "jaszek2013",
-    "pigon2025a"
+    "pigon2025a",
+    "han2021-34163456",
+    "pawlik2019",
+    "davitashvili2015"
   ],
   "sintesi": "Fungo del legno (carie bianca) noto soprattutto come fonte di laccasi e di frazioni del micelio coltivato in fermentazione liquida. Non risulta alcun uso tradizionale. La ricerca è tutta in vitro: laccasi, polisaccaridi e frazioni a basso peso molecolare mostrano attività citotossica su linee tumorali, con effetto minore su fibroblasti di controllo. Nessuno studio sull'animale né sull'uomo.",
   "ecologia": {
-    "habitat": "Fungo lignicolo della carie bianca; i ceppi di studio sono stati isolati da habitat naturali nella riserva di Wulingshan (Hebei, Cina); in studi agricoli è patogeno delle radici della palma da areca.",
-    "substrato": "Legno; degrada vari tipi di legno e di segatura.",
+    "habitat": "Fungo lignicolo della carie bianca; i ceppi di studio sono stati isolati dal loro habitat nativo nella riserva naturale nazionale di Wulingshan (Hebei, Cina); in studi agricoli è patogeno delle radici della palma da areca.",
+    "substrato": "Legno; in coltura su segatura il metabolismo si adatta al tipo di legno (massima attività su betulla e frassino) e alla luce.",
     "distribuzione": "Non riportata nei riassunti letti; ceppi isolati in Cina.",
-    "coltivazione": "Micelio coltivato in coltura sommersa con cellulosa microcristallina; in fermentazione solida su paglia di sorgo e di grano non si sono formati corpi fruttiferi (solo primordi al giorno 55)."
+    "coltivazione": "Micelio coltivato in coltura sommersa con cellulosa microcristallina; in fermentazione solida su paglia di sorgo e di grano sono comparsi primordi (da 48 giorni) ma non si sono formati corpi fruttiferi (raccolti al giorno 55)."
   },
   "partiUsate": [
     {
@@ -96,7 +99,11 @@
           "matuszewska2016",
           "piet2021",
           "statkiewicz2017",
-          "prendecka2022"
+          "prendecka2022",
+          "pigon2025b",
+          "matuszewska2018",
+          "mizerska2015",
+          "matuszewska2019"
         ],
         "onco": true
       }
@@ -104,7 +111,7 @@
     "studi": [
       {
         "tipo": "in-vitro",
-        "sintesi": "Linee tumorali: HT-29 e SW948 (estratti a 200 µg/mL, con apoptosi), CT-26, cellule di ovaio Caov-3 e NIH:OVCAR-3, MDA-MB-231, PC3, MCF7, melanoma B16-F10, cervice SiHa e CaSki; fibroblasti L929 e fibroblasti umani come controllo. Attività antivirale su HHV-1 ed EMCV e antiossidante e antibatterica (E. coli, S. aureus) di alcune frazioni. Valori completi non letti per diversi studi.",
+        "sintesi": "Linee tumorali: HT-29 e SW948 (estratti a 200 µg/mL, con apoptosi; lo studio confronta anche Pycnoporus sanguineus, e gli estratti più attivi sono stati quelli di C. unicolor in terreno senza latte e di P. sanguineus in terreno con latte), CT-26, cellule di ovaio Caov-3 e NIH:OVCAR-3, MDA-MB-231, PC3, MCF7, melanoma B16-F10, cervice SiHa e CaSki; fibroblasti L929 e fibroblasti umani come controllo. Attività antivirale su HHV-1 ed EMCV e antiossidante e antibatterica (E. coli, S. aureus) di alcune frazioni. Valori completi non letti per diversi studi.",
         "fonti": [
           "mizerska2015",
           "matuszewska2018",
@@ -127,7 +134,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti di C. unicolor: composizione fenolica e di acidi organici, attività antiossidante e di inibizione enzimatica (dal titolo; dettagli non letti).",
+        "sintesi": "Studio su quattro funghi turchi (tra cui C. unicolor): composizione fenolica e di acidi organici (acido fumarico 659,9 µg/g di sostanza secca in C. unicolor), saggi antiossidanti e di inibizione di AChE, BChE, α-amilasi e α-glucosidasi; i valori più alti di inibizione sono riportati per Coprinus comatus e Leptoporus mollis, nessun valore di inibizione per C. unicolor nel riassunto.",
         "fonti": [
           "telcayan2023"
         ]
