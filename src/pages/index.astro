@@ -66,7 +66,7 @@ const documenti = tutteLeSpecie.map((s) => ({
         <div class="nome-comune">{s.nomiComuni.it.slice(0, 3).join(' · ')}{s.nomiComuni.zh[0] ? ` · ${s.nomiComuni.zh[0].hanzi}` : ''}</div>
         <p>{s.sintesi.split('. ')[0]}.</p>
         <ul class="pillole" aria-label="Aree d'applicazione">
-          {areeDi(s).map((a) => <li class="pillola">{(vocab.aree as Record<string, { nome: string }>)[a].nome}</li>)}
+          {areeDi(s).filter((a) => a !== 'oncologico').map((a) => <li class="pillola">{(vocab.aree as Record<string, { nome: string }>)[a].nome}</li>)}
         </ul>
         <div><Evidenza livello={evidenzaMassima(s)} /></div>
       </li>

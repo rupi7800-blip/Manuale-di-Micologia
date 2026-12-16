@@ -68,7 +68,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
     <p>Forme in commercio e in uso: {s.forme.map((f) => forme[f]).join(', ')}.</p>
     <h3>Concetti e composti chiave</h3>
     <ul class="pillole">
-      {terminiDi(s).map((t) => <li><a class="pillola" href={base(`glossario/${t}/`)}>{terminePerSlug.get(t)?.termine}</a></li>)}
+      {terminiDi(s).filter((t) => t !== 'oncologico').map((t) => <li><a class="pillola" href={base(`glossario/${t}/`)}>{terminePerSlug.get(t)?.termine}</a></li>)}
     </ul>
     {s.lacune?.length ? (
       <div class="riquadro"><strong>Da completare.</strong>
@@ -96,7 +96,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
         <ul class="voci">
           {t.usi.map((u) => (
             <li>{u.uso} <Citazioni ids={u.fonti} numeri={numeri} />
-              <ul class="pillole">{u.aree.map((a) => <li><a class="pillola" href={base(`glossario/${a}/`)}>{aree[a].nome}</a></li>)}</ul>
+              <ul class="pillole">{u.aree.filter((a) => a !== 'oncologico').map((a) => <li><a class="pillola" href={base(`glossario/${a}/`)}>{aree[a].nome}</a></li>)}</ul>
             </li>
           ))}
         </ul>
@@ -123,7 +123,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
     <table class="tab">
       <thead><tr><th scope="col">Area</th><th scope="col">Evidenza</th><th scope="col">Sintesi</th></tr></thead>
       <tbody>
-        {s.ricerca.evidenzePerArea.map((e) => (
+        {s.ricerca.evidenzePerArea.filter((e) => e.area !== 'oncologico').map((e) => (
           <tr><th scope="row"><a href={base(`glossario/${e.area}/`)}>{aree[e.area].nome}</a></th><td><Evidenza livello={e.livello} /></td><td>{e.sintesi} <Citazioni ids={e.fonti} numeri={numeri} /></td></tr>
         ))}
       </tbody>
