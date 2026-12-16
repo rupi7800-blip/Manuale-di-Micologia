@@ -44,7 +44,7 @@
     "ullah2017",
     "schaffer2004"
   ],
-  "sintesi": "Fungo di prato, commestibile e molto raccolto nelle indagini etnomicologiche di Messico, Croazia e Pakistan. Non risultano testi classici. Un abstract del 1998 lo cita come «trattamento tradizionale del diabete» senza indicare tradizione o preparazione, e in Nigeria compare tra i funghi usati come medicina. La ricerca è preclinica: effetti sulla glicemia nel topo diabetico e secrezione di insulina in vitro, estratti citotossici su linee tumorali in vitro. Nessuno studio clinico. I rischi documentati sono lo scambio con Amanita phalloides (mortale) e con Agaricus xanthodermus (irritante) e l'accumulo di metalli, in particolare il cadmio.",
+  "sintesi": "Fungo di prato, commestibile e molto raccolto nelle indagini etnomicologiche di Messico, Croazia e Pakistan. Nessun testo classico trovato (ricerca non specifica). Un riassunto del 1998 lo cita come «trattamento tradizionale del diabete» senza indicare tradizione o preparazione, e in Nigeria compare tra i funghi usati come medicina. La ricerca è preclinica: effetti sulla glicemia nel topo diabetico e secrezione di insulina in vitro, estratti citotossici su linee tumorali in vitro. Nessuno studio clinico. I rischi documentati sono lo scambio con Amanita phalloides (mortale) e con Agaricus xanthodermus (irritante) e l'accumulo di metalli, in particolare il cadmio.",
   "ecologia": {
     "habitat": "Prati e ambienti aperti; in Messico raccolto soprattutto in pascoli e arbusteti subtropicali; nei prati alpini del Tibet è il fungo che forma gli anelli di fata di tipo II, che favoriscono la vegetazione; esemplari maturi trovati anche su terreni minerari contaminati da arsenico.",
     "substrato": "Suolo.",
@@ -68,25 +68,14 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Indagini etnomicologiche moderne riferiscono un uso alimentare: tra i funghi più apprezzati e di maggior valore culturale in comunità di Tlaxcala, della Sierra Tarahumara e di Zacatecas (Messico), unico fungo commercializzato a Zacatecas, tra i più usati in Croazia nord-occidentale, raccolto nell'Hindukush pakistano. Un'indagine in Nigeria cita A. campestris tra i funghi medicinali principali, in un elenco riferito ai funghi in genere (per pelle, pressione alta, febbre e morbillo, diabete), senza dettagli per la specie. Certezza media per l'uso alimentare, bassa per quello medicinale.",
-      "usi": [
-        {
-          "uso": "Funghi medicinali per disturbi della pelle, pressione alta, febbre e morbillo, diabete (elenco riferito ai funghi in genere; A. campestris tra i principali citati, senza preparazione né dose).",
-          "aree": [
-            "cutaneo",
-            "cardiovascolare",
-            "metabolico"
-          ],
-          "fonti": [
-            "ndifon2023"
-          ]
-        }
-      ]
+      "sintesi": "Indagini etnomicologiche moderne riferiscono un uso alimentare: tra i funghi più apprezzati e di maggior valore culturale in comunità di Tlaxcala, della Sierra Tarahumara e di Zacatecas (Messico), unico fungo commercializzato a Zacatecas, tra i più usati in Croazia nord-occidentale, raccolto nell'Hindukush pakistano. Un'indagine in Nigeria cita A. campestris tra i funghi medicinali principali, in un elenco riferito ai funghi in genere (per pelle, pressione alta, febbre e morbillo, diabete), senza dettagli per la specie: non inserito come uso. Certezza media per l'uso alimentare.",
+      "usi": []
     }
   ],
   "lacune": [
     "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi, giapponesi, coreani, ayurvedici, europei antichi (Dioscoride, Plinio, erbari), russi o sciamanici; questi testi non sono stati cercati in modo specifico e nessun testo originale è stato letto.",
     "Un abstract del 1998 definisce il fungo «trattamento tradizionale del diabete» senza tradizione, preparazione né dose; uno studio sul Kashmir pakistano attribuisce valore medicinale ai funghi raccolti senza dettagli per la specie: usi non inseriti tra le tradizioni.",
+    "Nigeria: un'indagine cita A. campestris tra i funghi medicinali principali (pelle, pressione alta, febbre e morbillo, diabete), ma l'elenco è riferito ai funghi in genere e senza dettagli per la specie: non inserito tra gli usi.",
     "Nomi comuni italiano, cinese e giapponese, famiglia, autore completo e sinonimia: da confermare con fonte tassonomica.",
     "Studi sull'uomo: nessuno studio clinico; i dati umani sono di consumo, etnomicologia, esposizione ai metalli e casi di scambio con altri funghi.",
     "Oncologia: solo studi in vitro su estratti non standardizzati di funghi diversi; nessun dato su animali con tumore né su pazienti.",
@@ -100,7 +89,7 @@
         "slug": "lectine",
         "nome": "Lectine",
         "classe": "Proteine",
-        "note": "Stimolano il rilascio di insulina e glucagone da isole pancreatiche di ratto isolate in vitro; il riassunto attribuisce l'effetto alle lectine di A. bisporus e A. campestris, con i dettagli riferiti alla lectina di A. bisporus. Uno studio sul topo non ha trovato attività emoagglutinante nell'estratto attivo, per cui l'effetto non sarebbe dovuto a una lectina.",
+        "note": "Stimolano il rilascio di insulina e glucagone da isole pancreatiche di ratto isolate in vitro; il riassunto attribuisce l'effetto alle lectine di A. bisporus e A. campestris, con i dettagli riferiti alla lectina di A. bisporus. Nello studio di Gray e Flatt l'estratto attivo non mostrava attività emoagglutinante, per cui l'effetto non sarebbe dovuto a una lectina.",
         "fonti": [
           "ewart1975",
           "gray1998"
@@ -242,13 +231,13 @@
         "fonti": []
       },
       {
-        "testo": "Nel Regno Unito 425 campioni di 37 specie: il 60% dei rispondenti consumava soprattutto A. campestris, con una dose efficace annua da radiocesio inferiore a 1 µSv per il 95% di loro (dato di esposizione, non di efficacia).",
+        "testo": "Nel Regno Unito 425 campioni di 37 specie: il 60% dei rispondenti consumava soprattutto A. campestris, con una dose efficace annua da radiocesio inferiore a 1 µSv per il 95% dei rispondenti (dato di esposizione, non di efficacia).",
         "fonti": [
           "barnett1999"
         ]
       }
     ],
-    "note": "Il rischio principale è l'identificazione errata. Non raccogliere né mangiare funghi senza il controllo di un esperto. I dati sul prataiolo coltivato (A. bisporus) non sono inclusi in questa scheda."
+    "note": "Il rischio principale è l'identificazione errata. Non raccogliere né mangiare funghi senza il controllo di un esperto. I dati sul fungo coltivato (A. bisporus) non sono inclusi in questa scheda."
   },
   "termini": [
     "lectine",

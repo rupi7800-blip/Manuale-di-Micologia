@@ -39,7 +39,8 @@
     "erguven2007",
     "jander2000",
     "dluholucky2022",
-    "enjalbert2002"
+    "enjalbert2002",
+    "cole1993"
   ],
   "sintesi": "SCHEDA DI SICUREZZA: nessuna indicazione d'uso. Fungo mortale, responsabile della maggior parte dei decessi da funghi nel mondo. Contiene amatossine, che danneggiano fegato e rene dopo una latenza di diverse ore: i primi sintomi gastrointestinali compaiono dopo 6-24 ore e possono sembrare una gastroenterite. Non esiste un antidoto convalidato da studi randomizzati: il trattamento è di supporto, con terapie che nelle serie osservazionali sono associate a minore mortalità e, nei casi più gravi, il trapianto di fegato. Ogni sospetta ingestione è un'emergenza: recarsi subito al pronto soccorso o contattare un centro antiveleni.",
   "ecologia": {
@@ -57,7 +58,7 @@
   "forme": [],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: nessun riscontro nelle fonti lette; specie velenosa non usata come alimento o medicinale in nessuna delle tradizioni cercate (cinese, giapponese, coreana, ayurvedica, tibetana, europea antica, russa, sciamanica, locale). La menzione di un avvelenamento antico in una revisione non è stata verificata nei testi classici originali.",
+    "Uso tradizionale: nessun riscontro nelle fonti lette; nessun uso risulta nelle fonti lette per le tradizioni cercate (cinese, giapponese, coreana, ayurvedica, tibetana, europea antica, russa, sciamanica, locale); ricerca solo in PubMed. La menzione di un avvelenamento antico in una revisione non è stata verificata nei testi classici originali.",
     "Autore, famiglia, nomi italiano, cinese e giapponese: da confermare con fonte tassonomica.",
     "Studi sull'uomo: nessuno studio randomizzato sul trattamento; solo serie retrospettive, casi clinici e revisioni, con possibile distorsione di selezione e forti differenze di mortalità tra le serie.",
     "Oncologia: nessun uso oncologico del fungo; gli studi sui coniugati anticorpo-amanitina riguardano derivati di laboratorio, non il fungo, e sono preclinici.",
@@ -70,7 +71,7 @@
         "slug": "amatossine",
         "nome": "α-amanitina",
         "classe": "Amatossine (ottapeptidi biciclici)",
-        "note": "Inibisce la RNA polimerasi II causando deficit proteico e morte cellulare; principale responsabile degli effetti tossici nell'uomo; il fegato è l'organo bersaglio principale, poi il rene. In uno studio sono state rilevate nelle urine anche β- e γ-amanitina.",
+        "note": "Inibisce la RNA polimerasi II causando deficit proteico e morte cellulare; principale responsabile degli effetti tossici nell'uomo; il fegato è l'organo bersaglio principale, poi il rene. Un metodo di laboratorio misura α-, β- e γ-amanitina nelle urine.",
         "fonti": [
           "garcia2015",
           "abbott2018"
@@ -88,7 +89,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'α-amanitina inibisce la RNA polimerasi II con deficit di proteine e morte cellulare; sono ipotizzati altri meccanismi. La silibinina interagirebbe con trasportatori epatici bloccando la riassunzione cellulare della tossina (ipotesi riportata dagli autori di una revisione di parte).",
+        "testo": "L'α-amanitina inibisce la RNA polimerasi II con deficit di proteine e morte cellulare; sono ipotizzati altri meccanismi. Secondo una revisione il cui primo autore è affiliato all'azienda produttrice, la silibinina interagirebbe con trasportatori epatici bloccando la riassunzione cellulare della tossina.",
         "fonti": [
           "garcia2015",
           "mengs2012"
@@ -98,28 +99,28 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Serie di 111 pazienti a Firenze (1988-2002) trattati con un protocollo che comprendeva penicillina G: 2 decessi, entrambi ricoverati dopo oltre 60 ore; tutti i pazienti trattati entro 36 ore guarirono senza esiti (l'efficacia della sola penicillina non è separabile).",
+        "sintesi": "Serie di 111 pazienti con avvelenamento da amatossine a Firenze (1988-2002) trattati con un protocollo che comprendeva penicillina G: 2 decessi, entrambi ricoverati dopo oltre 60 ore; tutti i pazienti trattati entro 36 ore guarirono senza esiti (l'efficacia della sola penicillina non è separabile).",
         "fonti": [
           "giannini2007"
         ]
       },
       {
         "tipo": "umano",
-        "sintesi": "Serie australiana (1999-2012): 12 pazienti con sospetto avvelenamento, 10 probabili, di cui 8 con epatotossicità significativa e 4 decessi; silibinina a 9 pazienti; mortalità alta nonostante le cure correnti.",
+        "sintesi": "Serie australiana (1999-2012) di sospetto avvelenamento da A. phalloides: 12 pazienti, 10 probabili, di cui 8 con epatotossicità significativa e 4 decessi; silibinina a 9 pazienti; mortalità alta nonostante le cure correnti.",
         "fonti": [
           "roberts2013"
         ]
       },
       {
         "tipo": "umano",
-        "sintesi": "Serie svizzera (1995-2009, 5638 esposizioni a funghi): mortalità alta per le intossicazioni confermate da amatossine, 5 su 32.",
+        "sintesi": "Serie svizzera (1995-2009, 5638 esposizioni a funghi): mortalità alta per le intossicazioni confermate da amatossine (di qualunque specie), 5 su 32.",
         "fonti": [
           "schenk2012"
         ]
       },
       {
         "tipo": "umano",
-        "sintesi": "Revisione retrospettiva di 2108 ricoveri da amatossine in Nord America ed Europa in 20 anni: la penicillina G da sola o associata ha avuto poca efficacia; silibina e N-acetilcisteina sono risultate le modalità associate a maggior sopravvivenza in confronti statistici non randomizzati. Un'altra revisione, scritta da autori legati al produttore di silibinina, riporta mortalità inferiore al 10% con silibinina contro oltre il 20% con penicillina (casi non controllati).",
+        "sintesi": "Revisione retrospettiva di 2108 ricoveri da amatossine in Nord America ed Europa in 20 anni: la penicillina G da sola o associata ha avuto poca efficacia; silibinina e N-acetilcisteina sono risultate le modalità associate a maggior sopravvivenza in confronti statistici non randomizzati. Un'altra revisione, il cui primo autore è affiliato all'azienda produttrice di silibinina, riporta mortalità inferiore al 10% con silibinina contro oltre il 20% con penicillina o con penicillina più silibinina (casi non controllati).",
         "fonti": [
           "enjalbert2002",
           "mengs2012"
@@ -127,7 +128,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Casi clinici e serie minori: uomo di 71 anni con epatite e megacolon tossico, guarito; donna di 34 anni con insufficienza epatica acuta nei Paesi Bassi; bambina di 2 anni guarita; famiglia con un decesso; uomo di 63 anni morto dopo aver mangiato funghi conservati; serie pediatrica turca con 7 decessi in 39 pazienti (casi con amatossina sospetta o confermata).",
+        "sintesi": "Casi clinici e serie minori: uomo di 71 anni con epatite e megacolon tossico, guarito; donna di 34 anni con insufficienza epatica acuta nei Paesi Bassi; bambina di 2 anni guarita; famiglia con un decesso; uomo di 63 anni morto dopo aver mangiato funghi conservati; serie pediatrica turca di 39 bambini con intossicazione da funghi, con 7 decessi per coma epatico nei casi con amatossina sospetta o confermata.",
         "fonti": [
           "eyer2004",
           "vanasten2020",
@@ -139,7 +140,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisioni cliniche: con l'eccezione del trapianto di fegato le strategie sono di supporto e non sono state valutate in studi randomizzati; nessun antidoto efficace è stato scoperto; da una revisione del 2018, circa metà dei pazienti con insufficienza epatica acuta da amatossine richiede il trapianto.",
+        "sintesi": "Revisioni cliniche: con l'eccezione del trapianto di fegato le strategie sono di supporto e non sono state valutate in studi randomizzati; nessun antidoto efficace è stato scoperto; secondo una revisione del 2018, tra i pazienti con insufficienza epatica acuta da amatossine che evolve in insufficienza conclamata circa la metà richiede il trapianto.",
         "fonti": [
           "garcia2015",
           "diaz2018",
@@ -177,15 +178,16 @@
         ]
       },
       {
-        "testo": "Rischio di scambio con funghi commestibili e con altre specie dello stesso gruppo (A. virosa, A. verna); in Argentina e in Australia è stato scambiato con Agaricus campestris e con altri funghi commestibili. Il controllo di un esperto micologo riduce il rischio.",
+        "testo": "Rischio di scambio con funghi commestibili e con altre specie della sezione Phalloideae (A. virosa, A. verna). In un caso tedesco del 2004 è stata mangiata credendola Agaricus campestris; un riassunto australiano segnala lo scambio con Agaricus commestibili. Il controllo di un esperto micologo riduce il rischio.",
         "fonti": [
           "diaz2018",
           "alvarado2022",
-          "schenk2012"
+          "eyer2004",
+          "cole1993"
         ]
       },
       {
-        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "testo": "Pazienti oncologici: nessun uso del fungo o di suoi estratti, che sono mortali. I coniugati anticorpo-amanitina sono farmaci sperimentali preparati in laboratorio, studiati solo in fase preclinica, e non si ottengono dal consumo del fungo.",
         "fonti": [],
         "onco": true
       }
@@ -193,7 +195,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette. Le amatossine sono tossine e non vanno mai associate a terapie.",
+        "testo": "Nessuna interazione documentata nelle fonti lette; non pertinente, perché la specie non va assunta in alcun modo.",
         "fonti": []
       }
     ],
@@ -206,7 +208,7 @@
         ]
       },
       {
-        "testo": "Decessi: in Germania, 2000-2018, 4412 ricoveri per intossicazione da funghi e 22 decessi, il 90% dovuto a amatossine; Svizzera 5 su 32 intossicazioni confermate; Australia 4 su 12; Firenze 2 su 111 (ricoverati oltre 60 ore dopo l'ingestione).",
+        "testo": "Decessi nelle casistiche di intossicazione da amatossine (la specie responsabile non è sempre A. phalloides né sempre identificata): in Germania, 2000-2018, 4412 ricoveri per intossicazione da funghi e 22 decessi, il 90% per amatossine; Svizzera 5 su 32 intossicazioni confermate da amatossine; Australia 4 decessi (12 casi sospetti, 10 probabili); Firenze 2 decessi su 111 pazienti, ricoverati oltre 60 ore dopo l'ingestione.",
         "fonti": [
           "wennig2020",
           "schenk2012",
