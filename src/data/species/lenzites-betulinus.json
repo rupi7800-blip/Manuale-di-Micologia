@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Trametes betulina",
-      "nota": "Nome usato in alcune fonti per lo stesso fungo (un caso clinico riporta somiglianza del 100% con «Lenzites betulina/Trametes betulina»); la sinonimia non è confermata da una fonte tassonomica letta."
+      "nota": "Nome usato in alcune fonti per lo stesso fungo (un caso clinico riporta identità di sequenza del 100% con «Lenzites betulina/Trametes betulina»); la sinonimia non è confermata da una fonte tassonomica letta."
     },
     {
       "nome": "Lenzites betulina",
@@ -26,7 +26,7 @@
     "hardin2017",
     "wang2026-42699585"
   ],
-  "sintesi": "Fungo lignicolo comune sulle latifoglie. Nessun uso tradizionale documentato nelle fonti lette. La ricerca è preclinica: estratti che proteggono dal danno al DNA in cellule del sangue di pazienti cardiopatici (in provetta), con antiossidanti, e attività debole su cellule tumorali. Nessuno studio di assunzione nell'uomo. Esiste una segnalazione di infezione corneale.",
+  "sintesi": "Fungo lignicolo comune sulle latifoglie. Nessun uso tradizionale documentato nelle fonti lette. La ricerca è preclinica: estratti che proteggono dal danno al DNA in cellule del sangue di pazienti cardiopatici (in provetta), con antiossidanti, e attività debole o moderata su cellule tumorali, solo in provetta. Nessuno studio di assunzione nell'uomo. Esiste una segnalazione di infezione corneale.",
   "ecologia": {
     "habitat": "Corpi fruttiferi su alberi latifoglie morti.",
     "substrato": "Legno di latifoglie; fungo della carie bianca.",
@@ -75,7 +75,7 @@
         "slug": "steroli",
         "nome": "Perossido di ergosterolo e di 9(11)-deidroergosterolo",
         "classe": "Steroli",
-        "note": "Componenti attivi isolati in piccole quantità, con attività immunosoppressiva su linfociti di topo (valori non nel riassunto).",
+        "note": "Isolati in piccole quantità anche da Lenzites betulina in uno studio su tre funghi (Pisolithus, Microporus, Lenzites), con attività immunosoppressiva su linfociti di topo (valori non nel riassunto).",
         "fonti": [
           "fujimoto1994"
         ]
@@ -94,7 +94,7 @@
     "studi": [
       {
         "tipo": "in-vitro",
-        "sintesi": "Linfociti del sangue di 30 pazienti con sindrome coronarica acuta e di 30 controlli sani, con estratti acetonico ed etanolico (test della cometa): nessun aumento del danno al DNA nei sani; riduzione del danno indotto dalla terapia nei pazienti (p < 0,0005), più marcata con l'acetonico. Cellule mononucleate di 30 sani, 30 pazienti con sindrome coronarica acuta e 30 con scompenso cardiaco con estratto acquoso a 50-200 mg/mL: riduzione del danno nei pazienti (nello scompenso alle due concentrazioni più alte). Sono esperimenti su cellule in provetta, non studi di assunzione.",
+        "sintesi": "Linfociti del sangue di 30 pazienti con sindrome coronarica acuta e di 30 controlli sani, con estratti acetonico ed etanolico (test della cometa): nessun aumento del danno al DNA nei sani; riduzione del danno indotto dalla terapia nei pazienti (p < 0,0005), più marcata con l'acetonico. Cellule mononucleate di 30 sani, 30 pazienti con sindrome coronarica acuta e 30 con scompenso cardiaco con estratto acquoso a 50-200 mg/mL (unità come scritta nel riassunto): riduzione del danno nei pazienti (nello scompenso alle due concentrazioni più alte). Sono esperimenti su cellule in provetta, non studi di assunzione.",
         "fonti": [
           "vukajlovic2024",
           "vukajlovic2026"
@@ -108,8 +108,15 @@
         ]
       },
       {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti etanolici di tre funghi (Lenzites betulina, Trametes versicolor e Coriolopsis polyzona): inibizione della perossidazione dei lipidi dall'86,99% al 92,18% a 1000 µg/mL, senza separare i valori per specie. Tossicità su Artemia salina a 1000 µg/mL per l'estratto di Lenzites e di Trametes versicolor.",
+        "fonti": [
+          "oyetayo2012"
+        ]
+      },
+      {
         "tipo": "animale",
-        "sintesi": "Estratto etanolico: inibizione della perossidazione dei lipidi (86,99-92,18% a 1000 µg/mL per i tre funghi dello studio) e riduzione dell'edema auricolare indotto nel topo (dosi e numero non riportati); tossico per Artemia salina a 1000 µg/mL.",
+        "sintesi": "Gli stessi estratti riducono l'edema auricolare indotto nel topo; il riassunto non separa i risultati per specie né riporta dosi e numero di animali.",
         "fonti": [
           "oyetayo2012"
         ]
@@ -125,7 +132,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti acquosi di micelio contro l'influenza A (H5N1, H3N2): tra i ceppi più promettenti, dati quantitativi non letti. Estratti con attività antibatterica e antiossidante (come Trametes betulina).",
+        "sintesi": "Estratti acquosi di micelio di 11 poliporoidi contro l'influenza A (H5N1, H3N2): tra i ceppi più promettenti Lenzites betulina, dati quantitativi non letti. Un altro lavoro riporta attività antibatterica e antiossidante di estratti di Trametes betulina (nome usato in quell'articolo).",
         "fonti": [
           "teplyakova2012",
           "udeh2021"
@@ -182,7 +189,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Caso clinico di cheratite fungina da Trametes betulina (nome riportato nel titolo; somiglianza 100% con Lenzites/Trametes betulina) in un paziente con congiuntivite cronica e ulcera corneale: guarita con voriconazolo, con cicatrice e trapianto di cornea a 5 mesi. È un'infezione, non un effetto del consumo.",
+        "testo": "Caso clinico di cheratite fungina da Trametes betulina (nome del titolo; identità di sequenza del 100% con Lenzites/Trametes betulina) in un paziente con congiuntivite cronica e ulcera corneale: l'ulcera si è risolta con voriconazolo, con cicatrice centrale e trapianto di cornea a 5 mesi. È un'infezione, non un effetto del consumo.",
         "fonti": [
           "hardin2017"
         ]

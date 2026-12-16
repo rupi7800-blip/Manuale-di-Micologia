@@ -17,19 +17,19 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Scheda di sicurezza: non è un fungo medicinale e non ha indicazioni d'uso. Va tenuta distinta da Coprinus comatus (già in catalogo), per il quale nessuna fonte letta riporta la coprina. La coprina è stata riportata anche in altre specie (non attribuite a questa scheda). Il nome italiano «coprino atramentario» e i nomi cinese e giapponese non sono confermati. La famiglia non è riportata nei riassunti letti.",
+  "notaTassonomica": "Scheda di sicurezza: non è un fungo medicinale e non ha indicazioni d'uso. Va tenuta distinta da Coprinus comatus (già in catalogo), per il quale nessuna fonte letta riporta la coprina. Se la coprina sia presente in altre specie non è stato verificato nelle fonti lette. Il nome italiano «coprino atramentario» e i nomi cinese e giapponese non sono confermati. La famiglia non è riportata nei riassunti letti.",
   "fontiNota": [],
-  "sintesi": "Fungo che si può mangiare, ma provoca una reazione simile a quella del disolfiram se si beve alcol dopo averlo consumato: il suo principio, la coprina, blocca l'enzima che smaltisce l'acetaldeide. La coprina ha anche danneggiato i testicoli nei ratti e per questo non è stata sviluppata come farmaco contro l'alcolismo. Nessun uso tradizionale e nessuna indicazione d'uso.",
+  "sintesi": "Fungo che contiene coprina: se si beve alcol dopo averlo ingerito provoca una reazione simile a quella del disolfiram, perché la coprina blocca l'enzima che smaltisce l'acetaldeide. La coprina ha anche danneggiato i testicoli nei ratti ed è descritta come mutagena in una revisione: per questo non è stata sviluppata come farmaco contro l'alcolismo. Nessun uso tradizionale e nessuna indicazione d'uso.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti letti.",
     "substrato": "Non documentato nei riassunti letti.",
-    "distribuzione": "Segnalato in Iran, Portogallo, Ucraina, Regno Unito, Turchia, India e Australia; l'areale non è descritto.",
+    "distribuzione": "Segnalato in Iran (epidemia del 2018); l'areale non è descritto nelle fonti lette.",
     "coltivazione": "Non documentata."
   },
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
-      "nota": "La coprina è stata isolata dal fungo; la parte che la contiene non è specificata."
+      "nota": "La coprina è stata isolata dal fungo; nessuna parte è descritta come usata a scopo alimentare o medico."
     }
   ],
   "forme": [],
@@ -49,7 +49,7 @@
         "slug": "coprina",
         "nome": "Coprina",
         "classe": "Amminoacido",
-        "note": "N5-(1-idrossiciclopropil)-L-glutammina, responsabile dell'azione simile al disolfiram. Nei topi provoca aumento dell'acetaldeide dopo etanolo, ma non inibisce l'enzima in provetta; è il prodotto di idrolisi, l'1-amminociclopropanolo, a inibirlo (nei ratti sia in vitro sia in vivo, con effetto rapido e di lunga durata).",
+        "note": "N5-(1-idrossiciclopropil)-L-glutammina, responsabile dell'azione simile al disolfiram. Nel topo provoca aumento dell'acetaldeide dopo etanolo, ma non inibisce l'enzima epatico del topo in provetta (Hatfield 1975); nel ratto è il prodotto di idrolisi, l'1-amminociclopropanolo, a inibire l'enzima in vitro e in vivo, con effetto rapido e di lunga durata (Tottmar 1977).",
         "fonti": [
           "hatfield1975",
           "tottmar1977",
@@ -60,7 +60,7 @@
         "slug": "coprina",
         "nome": "1-Amminociclopropanolo",
         "classe": "Prodotto di idrolisi della coprina",
-        "note": "Inattiva l'aldeide deidrogenasi dei leucociti umani con IC50 di 50 µM in provetta; nell'eritrocita l'effetto è molto minore. La coprina intera è meno efficace del disolfiram su queste cellule.",
+        "note": "Inattiva l'aldeide deidrogenasi dei leucociti umani con IC50 di 50 µM in provetta; l'attività degli eritrociti è molto meno influenzata. Nello stesso studio la coprina, da cui deriva, è molto meno efficace del disolfiram e del 1-amminociclopropanolo.",
         "fonti": [
           "helander1988"
         ]
@@ -68,7 +68,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Dopo l'assunzione la coprina è idrolizzata a 1-amminociclopropanolo, che inibisce l'aldeide deidrogenasi: se si beve alcol, l'acetaldeide si accumula nel sangue (reazione di tipo disolfiram).",
+        "testo": "Dopo l'assunzione (dati sull'animale) la coprina è idrolizzata a 1-amminociclopropanolo, che inibisce l'aldeide deidrogenasi: se si beve alcol, l'acetaldeide si accumula nel sangue (reazione di tipo disolfiram).",
         "fonti": [
           "tottmar1977",
           "hatfield1975",
@@ -78,7 +78,7 @@
     ],
     "studi": [
       {
-        "tipo": "umano",
+        "tipo": "revisione",
         "sintesi": "Revisione sulla sindrome da Coprinus atramentarius: il fungo provoca intossicazione se assunto con alcol; la sua tossina (coprina) è stata studiata come possibile farmaco contro l'alcolismo, ma le proprietà mutagene e gonadotossiche l'hanno resa inadatta all'uso terapeutico.",
         "fonti": [
           "michelot1992"
@@ -92,7 +92,7 @@
         ]
       },
       {
-        "tipo": "umano",
+        "tipo": "revisione",
         "sintesi": "Una revisione sistematica della sindrome di Kounis legata al cibo (50 pubblicazioni, 53 pazienti) include un caso di interazione tra Coprinopsis atramentaria e alcol.",
         "fonti": [
           "sanchezfernandez2026"
@@ -114,7 +114,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Specie da non consumare insieme ad alcol, né prima né dopo il pasto: la coprina provoca una reazione simile a quella del disolfiram. La tossina è risultata gonadotossica e mutagena in studi sull'animale. Non è un fungo medicinale.",
+    "sintesi": "Non è un fungo medicinale e il suo consumo non è indicato. Se è stato ingerito, evitare l'alcol: la coprina provoca una reazione simile a quella del disolfiram. È risultata gonadotossica nell'animale ed è descritta come mutagena in una revisione.",
     "controindicazioni": [
       {
         "testo": "Alcol: evitarlo se si è mangiato il fungo; la durata della finestra di rischio non è documentata nei riassunti letti.",
@@ -163,7 +163,7 @@
         ]
       },
       {
-        "testo": "Gonadotossicità e mutagenicità della coprina: danno testicolare in ratti e cani; la revisione le descrive come motivo per escluderla dall'uso terapeutico.",
+        "testo": "Gonadotossicità della coprina: danno testicolare in ratti e (con un analogo sintetico) cani; una revisione la descrive anche come mutagena e per questo inadatta all'uso terapeutico.",
         "fonti": [
           "jonsson1979",
           "michelot1992"
