@@ -1,0 +1,205 @@
+{
+  "nomeScientifico": "Lenzites betulinus",
+  "autoreTassonomico": "(L.) Fr.",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Trametes betulina",
+      "nota": "Nome usato in alcune fonti per lo stesso fungo (un caso clinico riporta somiglianza del 100% con «Lenzites betulina/Trametes betulina»); la sinonimia non è confermata da una fonte tassonomica letta."
+    },
+    {
+      "nome": "Lenzites betulina",
+      "nota": "Grafia variante molto frequente in PubMed."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Birch mazegill",
+      "Gilled polypore"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo della carie bianca delle latifoglie, con lamelle al posto dei pori. Non va confuso con Daedalea quercina né con Daedaleopsis, specie distinte. Il genere (Lenzites o Trametes) non è risolto da una fonte micologica letta. Nomi italiano, cinese e giapponese non confermati.",
+  "fontiNota": [
+    "hardin2017",
+    "wang2026-42699585"
+  ],
+  "sintesi": "Fungo lignicolo comune sulle latifoglie. Nessun uso tradizionale documentato nelle fonti lette. La ricerca è preclinica: estratti che proteggono dal danno al DNA in cellule del sangue di pazienti cardiopatici (in provetta), con antiossidanti, e attività debole su cellule tumorali. Nessuno studio di assunzione nell'uomo. Esiste una segnalazione di infezione corneale.",
+  "ecologia": {
+    "habitat": "Corpi fruttiferi su alberi latifoglie morti.",
+    "substrato": "Legno di latifoglie; fungo della carie bianca.",
+    "distribuzione": "Non documentata nei riassunti letti.",
+    "coltivazione": "Il micelio cresce in coltura sommersa; è stato arricchito con selenio in laboratorio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Estratti acetonici, etanolici e acquosi",
+      "nota": "Dai riassunti non è sempre chiaro se da corpo fruttifero o da micelio."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette. Alcuni riassunti dicono genericamente «fungo medicinale», e un articolo ricorda in generale che funghi sono usati tradizionalmente per le malattie cardiovascolari, senza attribuirlo a questa specie. Testi classici cinesi, kampo, europei e russi non cercati né confermati.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Sinonimia Lenzites/Trametes: non confermata da una fonte tassonomica.",
+    "Studi sull'uomo: solo cellule del sangue di pazienti in provetta e un caso clinico di infezione; nessuno studio di assunzione.",
+    "Oncologia: solo studi in vitro; nessun dato clinico.",
+    "Dosi e preparazioni degli estratti non confrontabili; molti riassunti non indicano la parte usata.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Acido clorogenico e quercetina",
+        "classe": "Polifenoli",
+        "note": "Composti polifenolici dominanti negli estratti acetonico, etanolico e acquoso; estratto ricco di fenoli e flavonoidi (massimo nell'acetonico).",
+        "fonti": [
+          "vukajlovic2024",
+          "vukajlovic2026"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Betulinani A e B",
+        "classe": "Benzochinoni",
+        "note": "Isolati dall'estratto metanolico; inibiscono la perossidazione dei lipidi con IC50 di 0,46 e 2,88 µg/mL (in vitro).",
+        "fonti": [
+          "lee1996"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Perossido di ergosterolo e di 9(11)-deidroergosterolo",
+        "classe": "Steroli",
+        "note": "Componenti attivi isolati in piccole quantità, con attività immunosoppressiva su linfociti di topo (valori non nel riassunto).",
+        "fonti": [
+          "fujimoto1994"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi LBPs-5 e LBPs-6",
+        "classe": "Polisaccaridi",
+        "note": "Idrosolubili, con attività antiossidante in vitro; LBPs-6 più attivo.",
+        "fonti": [
+          "guo2021-33731198"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linfociti del sangue di 30 pazienti con sindrome coronarica acuta e di 30 controlli sani, con estratti acetonico ed etanolico (test della cometa): nessun aumento del danno al DNA nei sani; riduzione del danno indotto dalla terapia nei pazienti (p < 0,0005), più marcata con l'acetonico. Cellule mononucleate di 30 sani, 30 pazienti con sindrome coronarica acuta e 30 con scompenso cardiaco con estratto acquoso a 50-200 mg/mL: riduzione del danno nei pazienti (nello scompenso alle due concentrazioni più alte). Sono esperimenti su cellule in provetta, non studi di assunzione.",
+        "fonti": [
+          "vukajlovic2024",
+          "vukajlovic2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linfociti di individui sani con H2O2: gli estratti acetonico ed etanolico a 50-200 µg/mL riducono il danno al DNA in modo dose-dipendente.",
+        "fonti": [
+          "vukajlovic2026b"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto etanolico: inibizione della perossidazione dei lipidi (86,99-92,18% a 1000 µg/mL per i tre funghi dello studio) e riduzione dell'edema auricolare indotto nel topo (dosi e numero non riportati); tossico per Artemia salina a 1000 µg/mL.",
+        "fonti": [
+          "oyetayo2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico su cellule di carcinoma mammario MDA-MB-231: IC50 51,46 µg/mL, inibizione dell'83,15% a 200 µg/mL; attività antimicrobica moderata. Estratto metanolico su HeLa e SMMC-7721: citotossicità debole. Dati di laboratorio, nessuna indicazione d'uso.",
+        "fonti": [
+          "liu2014",
+          "ren2006"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi di micelio contro l'influenza A (H5N1, H3N2): tra i ceppi più promettenti, dati quantitativi non letti. Estratti con attività antibatterica e antiossidante (come Trametes betulina).",
+        "fonti": [
+          "teplyakova2012",
+          "udeh2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Riduzione del danno al DNA in cellule del sangue di pazienti con sindrome coronarica acuta e scompenso cardiaco, in provetta; nessun dato di assunzione nell'uomo.",
+        "fonti": [
+          "vukajlovic2024",
+          "vukajlovic2026"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo studi in vitro con attività debole o moderata; nessuna indicazione d'uso.",
+        "fonti": [
+          "liu2014",
+          "ren2006"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico di assunzione.",
+      "Gli esperimenti sulle cellule dei pazienti non dicono nulla sull'effetto del fungo mangiato.",
+      "Dati su animali senza dosi né numero nel riassunto.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza sull'uomo per l'uso orale. Gli estratti non hanno aumentato il danno al DNA in cellule di sani in provetta. Esiste una segnalazione di infezione corneale da questo fungo.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono solo in vitro su estratti; non indicano alcun uso e non vanno interpretati come tale.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Caso clinico di cheratite fungina da Trametes betulina (nome riportato nel titolo; somiglianza 100% con Lenzites/Trametes betulina) in un paziente con congiuntivite cronica e ulcera corneale: guarita con voriconazolo, con cicatrice e trapianto di cornea a 5 mesi. È un'infezione, non un effetto del consumo.",
+        "fonti": [
+          "hardin2017"
+        ]
+      },
+      {
+        "testo": "Tossicità su Artemia salina per l'estratto etanolico a 1000 µg/mL (modello su invertebrato).",
+        "fonti": [
+          "oyetayo2012"
+        ]
+      }
+    ],
+    "note": "Per l'uso orale mancano studi di tossicità sull'uomo e dosi di sicurezza."
+  },
+  "termini": [
+    "fenoli",
+    "steroli",
+    "polisaccaridi"
+  ],
+  "slug": "lenzites-betulinus"
+}
