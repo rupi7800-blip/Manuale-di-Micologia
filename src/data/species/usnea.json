@@ -1,0 +1,291 @@
+{
+  "nomeScientifico": "Usnea (genere): U. barbata, U. longissima, U. florida",
+  "autoreTassonomico": "da-verificare (autori citati nei titoli: «Weber ex F.H. Wigg.» per U. barbata e «Ach.» per U. longissima)",
+  "famiglia": "Parmeliaceae (da MeSH; un'altra fonte usa Usneaceae: da-verificare)",
+  "sinonimi": [
+    {
+      "nome": "Dolichousnea longissima",
+      "nota": "Compare solo nella traduzione di una ricerca PubMed per U. longissima; non confermato da un articolo letto."
+    },
+    {
+      "nome": "Usnea subfloridana",
+      "nota": "Specie «gemella» di U. florida; la separazione genetica tra le due non è risolta, quindi non è un sinonimo accertato."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Usnea lichen"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Scheda di genere: è un lichene barbuto (simbiosi fungo-alga). Le fonti riguardano tre specie, U. barbata, U. longissima e U. florida, e vanno tenute separate. Un «estratto di U. barbata» nei titoli di due revisioni riguarda in realtà l'acido usnico; uno studio sul metabolismo dei lipidi usa Usnea diffracta e U. longissima insieme. Per U. dasypoga, U. diffracta e U. subfloridana nessuna fonte letta con usi o composti. Nomi italiano, cinese («song luo») e giapponese non confermati: «song luo» non dà articoli su PubMed.",
+  "fontiNota": [
+    "guo2008",
+    "chen2025-38904414",
+    "kwong2020",
+    "ingolfsdottir2002",
+    "luzina2018",
+    "gimla2024",
+    "sepahvand2021",
+    "degtjarenko2020",
+    "degtjarenko2019",
+    "modenesi2009",
+    "devkota2017",
+    "shahrajabian2024",
+    "goncalo1987"
+  ],
+  "sintesi": "Gruppo di licheni barbuti con acido usnico come composto principale. Le fonti lette non danno un uso tradizionale preciso per le tre specie: un uso «immunostimolante» per raffreddore e influenza nella medicina iraniana, una storia europea medievale di «usnea del cranio» (specie non indicata) e un'indicazione di U. longissima come medicina tradizionale mongola solo nel titolo di due lavori chimici. La ricerca è preclinica (ratti, cellule). Il dato più solido è la sicurezza: l'acido usnico ha causato insufficienza epatica acuta anche con trapianto in chi lo ha assunto per dimagrire. Nessuna indicazione d'uso in questa scheda.",
+  "ecologia": {
+    "habitat": "Non descritto nelle fonti lette.",
+    "substrato": "Non descritto nelle fonti lette.",
+    "distribuzione": "I campioni degli studi provengono da Turchia (Erzurum, Artvin) e Romania (Călimani); non è una distribuzione.",
+    "coltivazione": "Non documentata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo",
+      "nota": "Estratti in acetato di etile, acetone, etanolo e acqua; la parte esatta non è precisata nei riassunti."
+    }
+  ],
+  "forme": [
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Una revisione sulla medicina tradizionale iraniana elenca «Usnea lichen» tra i rimedi immunostimolanti raccomandati per raffreddore e influenza, senza specie, preparazione o dose. Un'indagine nel Nepal himalayano registra l'uso di Usnea tra sette licheni con usi umani, ma il riassunto non dice quale sia l'uso di Usnea. Certezza bassa.",
+      "usi": [
+        {
+          "uso": "Rimedio immunostimolante per raffreddore e influenza (medicina iraniana; genere, senza specie, preparazione o dose).",
+          "aree": [
+            "immunita"
+          ],
+          "fonti": [
+            "shahrajabian2024"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "europea",
+      "sintesi": "I licheni che crescevano sui crani, chiamati nel tardo Medioevo «usnea» o «muschio del cranio di un morto», erano raccomandati per varie malattie e erano ingrediente dell'«Unguentum armarium», usato nella «cura magnetica» delle ferite. La specie non è indicata e il lichene di cranio non è accertato come Usnea; è storia delle idee, non un'indicazione. Certezza media sul fatto storico, nessuna sulla specie.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: per U. barbata, U. florida e U. longissima nessun uso specifico documentato nelle fonti lette; U. longissima è definita «medicina tradizionale mongola» solo nel titolo di due lavori chimici (gli abstract descrivono solo la chimica). Classici cinesi (Bencao), kampo, Donguibogam, ayurveda, tibetana, unani, russa e sciamanica: nessuna fonte letta.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Oncologia: solo dati in vitro e su animali per l'acido usnico e per un composto isolato (usenamina A); nessun dato sull'uomo né sull'estratto di U. barbata.",
+    "Studi sull'uomo: nessuno studio clinico di efficacia con estratti di Usnea; le fonti umane riguardano l'acido usnico o integratori che lo contengono.",
+    "Dosi di sicurezza: nessun dato per gli estratti; il contenuto di acido usnico degli estratti degli studi sugli animali non è riportato nei riassunti.",
+    "U. dasypoga, U. diffracta e U. subfloridana: nessuna fonte con usi o composti; ricerche su antiossidanti e antivirali non completate.",
+    "Fonti lette solo come riassunto; due fonti cinesi solo in abstract."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido usnico",
+        "classe": "Dibenzofurano",
+        "note": "Metabolita principale; isolato da U. barbata e da U. longissima e presente in U. florida. È il composto più attivo e più tossico nella citotossicità su cellule del sangue e nelle cellule epatiche. L'uso dimagrante è definito «con poco sostegno scientifico» in una revisione del 2002. Attività antimicrobica (MIC 7,25-12,5 µg/mL su S. aureus per i composti isolati da U. florida), antiproliferativa e antinfiammatoria descritte in revisioni.",
+        "fonti": [
+          "popovici2021",
+          "dieu2020",
+          "ingolfsdottir2002",
+          "luzina2018"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Depsidi (acido tamnolico, evernico, fisodico e 3-idrossifisodico; acido isoevernico)",
+        "classe": "Depsidi",
+        "note": "I primi isolati da U. florida; l'acido isoevernico è descritto come nuovo in un lavoro su U. longissima. Attività antibatterica non separata per composto.",
+        "fonti": [
+          "dieu2020",
+          "la2015"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Usenamina A (UD32-3)",
+        "classe": "Composto naturale da lichene",
+        "note": "Su linee di carcinoma polmonare non a piccole cellule, in vitro, con inibizione di RGS2 e sinergia con la gemcitabina; è un composto isolato, non l'estratto.",
+        "fonti": [
+          "cheng2025"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Epatotossicità dell'acido usnico: necrosi di epatociti di topo a 5 µM con inibizione mitocondriale e stress ossidativo; formazione di metaboliti reattivi, danno ossidativo al DNA e attivazione della via Nrf2 negli studi sulle cellule; l'enantiomero (-) è più tossico del (+) nelle cellule HepG2 (IC50 16,0 contro 28,2 µg/mL a 48 ore).",
+        "fonti": [
+          "han2004",
+          "piska2018",
+          "gao2024-38724177",
+          "chen2017",
+          "galanty2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Casi clinici di insufficienza epatica acuta dopo acido usnico per dimagrire: donna di 28 anni con acido usnico puro e trapianto di fegato; casi con integratori contenenti acido usnico; le dosi di acido usnico riportate nei casi clinici vanno da 450 mg a oltre 1 g al giorno (da uno studio sul metabolismo). In un'epidemia con un prodotto dimagrante (OxyELITE Pro) l'acido usnico non è stato trovato nei prodotti analizzati. Allergia da contatto: in 48 pazienti con dermatite da Frullania le specie di Usnea risultavano positive, con acido usnico tra gli allergeni principali. Nessuno di questi dati riguarda un estratto di Usnea assunto per bocca.",
+        "fonti": [
+          "durazo2004",
+          "sanchez2006",
+          "yellapu2011",
+          "foti2008",
+          "klontz2015",
+          "goncalo1987"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "U. longissima, estratto in acetato di etile 50 mg/kg per bocca per 7 giorni in ratti con polmonite da S. aureus: meno stress ossidativo e infiammazione e miglioramento dei tessuti. Estratto 200 e 400 mg/kg in ratti con danno epatico da etanolo (48 ratti): minore stress ossidativo e infiammazione del fegato. Estratto 100 mg/kg per bocca per 7 giorni in ratte trattate con doxorubicina o cisplatino: minore danno a fegato, rene e ovaio, ma non al cuore; ridotto il ritardo di gravidanza indotto dalla chemioterapia. Studio sui farmaci antitumorali, non su un tumore.",
+        "fonti": [
+          "dabanlioglu2023",
+          "berkoz2025",
+          "bingul2024"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con dieta ricca di grassi: un estratto acquoso o etanolico di «Usnea» (2,766 g/kg al giorno per 20 giorni) riduce colesterolo, trigliceridi, LDL, ALT e AST; l'estratto etanolico è più attivo. L'abstract indica che il lichene è U. diffracta e U. longissima insieme: non attribuibile a una sola specie.",
+        "fonti": [
+          "zhu2017"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di U. barbata e acido usnico su cellule del sangue di un solo donatore sano: citotossicità dose-dipendente, con apoptosi, danni al DNA e aumento dei ROS ad alte concentrazioni. Film orali con estratto di U. barbata: attività antimicrobica moderata e riduzione della sintesi del DNA in una linea di carcinoma squamoso orale. Estratto acquoso di U. florida su linfociti umani (n = 5): nessun effetto mutageno.",
+        "fonti": [
+          "popovici2021",
+          "popovici2022",
+          "turkez2012"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Acido usnico: apoptosi in cellule di cancro gastrico e ovarico (via ROS e danno al DNA); revisioni sulle sue attività antitumorali. Metabolismo umano in vitro: l'acido usnico è un potente inibitore di CYP2C19 e CYP2C9 (vedi interazioni).",
+        "fonti": [
+          "kumar2020",
+          "derici2025",
+          "gimla2024"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sull'epatotossicità dell'acido usnico (anche quelle con «Usnea barbata» nel titolo, che riguardano il composto), sull'uso di Usnea (antimicrobico ed etnofarmacologia) e sui brevetti dell'acido usnico.",
+        "fonti": [
+          "guo2008",
+          "chen2025-38904414",
+          "kwong2020",
+          "sepahvand2021",
+          "luzina2018"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Solo un estratto di U. longissima nei ratti con polmonite sperimentale da S. aureus; nessun dato sull'uomo.",
+        "fonti": [
+          "dabanlioglu2023"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Estratto di U. longissima con effetti protettivi in ratti con danno epatico da etanolo; nello stesso tempo l'acido usnico, composto principale del genere, è epatotossico nell'uomo: i dati non si possono sommare.",
+        "fonti": [
+          "berkoz2025",
+          "durazo2004"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico con estratti di Usnea.",
+      "I dati umani riguardano l'acido usnico da solo o in integratori, non l'estratto del lichene.",
+      "Studi su una sola specie spesso con un solo donatore o su animali, senza dati di tossicità.",
+      "Specie non sempre distinguibili (U. diffracta con U. longissima; U. florida con U. subfloridana).",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "L'acido usnico, il composto principale del genere, ha provocato insufficienza epatica acuta, in un caso con trapianto di fegato, in persone che lo hanno assunto per dimagrire. Per gli estratti di Usnea non esistono dati di sicurezza sull'uomo; il rischio non si può escludere.",
+    "controindicazioni": [
+      {
+        "testo": "Non assumere acido usnico né integratori che lo contengono, soprattutto per dimagrire: epatotossicità grave documentata da casi clinici.",
+        "fonti": [
+          "durazo2004",
+          "sanchez2006",
+          "yellapu2011",
+          "kwong2020"
+        ]
+      },
+      {
+        "testo": "Malattie del fegato, farmaci epatotossici o a basso indice terapeutico, gravidanza, allattamento e bambini: nessun dato sugli estratti; da considerare a rischio.",
+        "fonti": []
+      },
+      {
+        "testo": "Allergia da contatto: sensibilizzazione all'acido usnico in pazienti con dermatite da licheni (Frullania).",
+        "fonti": [
+          "goncalo1987"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro riguardano l'acido usnico o composti isolati in vitro o su animali; nessun uso è indicato, e l'acido usnico è epatotossico.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "In vitro l'acido usnico inibisce CYP2C19 (IC50 9 nM) e CYP2C9 (IC50 94 nM), meno CYP2C8 e CYP2C18: gli autori ipotizzano un rischio di interazione con farmaci a basso indice terapeutico. Dato su acido usnico in vitro; nessun dato clinico di interazione con estratti di Usnea.",
+        "fonti": [
+          "foti2008"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Insufficienza epatica acuta, in un caso con trapianto di fegato (donna di 28 anni, acido usnico puro), e altri casi con integratori dimagranti contenenti acido usnico.",
+        "fonti": [
+          "durazo2004",
+          "sanchez2006",
+          "yellapu2011"
+        ]
+      },
+      {
+        "testo": "Dermatite allergica da contatto con licheni contenenti acido usnico.",
+        "fonti": [
+          "goncalo1987"
+        ]
+      },
+      {
+        "testo": "Negli studi sugli animali con estratto di U. longissima i riassunti non riportano effetti avversi; test di tossicità acuta o cronica non riportati.",
+        "fonti": [
+          "dabanlioglu2023",
+          "berkoz2025",
+          "bingul2024"
+        ]
+      }
+    ],
+    "note": "I titoli di due revisioni parlano di «tossicità di U. barbata», ma i dati riguardano l'acido usnico. Il contenuto di acido usnico degli estratti non è riportato nei riassunti letti: non si può escludere che gli stessi rischi valgano per i preparati di Usnea."
+  },
+  "termini": [
+    "acidi-lichenici",
+    "lichene"
+  ],
+  "slug": "usnea"
+}

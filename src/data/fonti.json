@@ -15924,5 +15924,353 @@
     "pmid": "36120443",
     "verifica": "pubmed",
     "id": "he2022-36120443"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Guo L, Shi Q, Fang JL, Mei N, Ali AA, Lewis SM, et al. Review of usnic acid and Usnea barbata toxicity. J Environ Sci Health C Environ Carcinog Ecotoxicol Rev. 2008;26(4):317-38.",
+    "anno": "2008",
+    "doi": "10.1080/10590500802533392",
+    "pmid": "19034791",
+    "verifica": "pubmed",
+    "id": "guo2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Chen S, Ren Z, Guo L. Hepatotoxicity of usnic acid and underlying mechanisms. J Environ Sci Health C Toxicol Carcinog. 2025;43(1):1-22. (ed. elettronica 2024)",
+    "anno": "2025",
+    "doi": "10.1080/26896583.2024.2366737",
+    "pmid": "38904414",
+    "verifica": "pubmed",
+    "id": "chen2025-38904414"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kwong SP, Wang C. Review: Usnic acid-induced hepatotoxicity and cell death. Environ Toxicol Pharmacol. 2020;80:103493.",
+    "anno": "2020",
+    "doi": "10.1016/j.etap.2020.103493",
+    "pmid": "32961280",
+    "verifica": "pubmed",
+    "id": "kwong2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ingólfsdóttir K. Usnic acid. Phytochemistry. 2002;61(7):729-36.",
+    "anno": "2002",
+    "doi": "10.1016/s0031-9422(02)00383-7",
+    "pmid": "12453567",
+    "verifica": "pubmed",
+    "id": "ingolfsdottir2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Luzina OA, Salakhutdinov NF. Usnic acid and its derivatives for pharmaceutical use: a patent review (2000-2017). Expert Opin Ther Pat. 2018;28(6):477-491.",
+    "anno": "2018",
+    "doi": "10.1080/13543776.2018.1472239",
+    "pmid": "29718734",
+    "verifica": "pubmed",
+    "id": "luzina2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Gimła M, Herman-Antosiewicz A. Multifaceted Properties of Usnic Acid in Disrupting Cancer Hallmarks. Biomedicines. 2024;12(10):2199.",
+    "anno": "2024",
+    "doi": "10.3390/biomedicines12102199",
+    "pmid": "39457512",
+    "verifica": "pubmed",
+    "id": "gimla2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sepahvand A, Studzińska-Sroka E, Ramak P, Karimian V. Usnea sp.: Antimicrobial potential, bioactive compounds, ethnopharmacological uses and other pharmacological properties; a review article. J Ethnopharmacol. 2021;268:113656.",
+    "anno": "2021",
+    "doi": "10.1016/j.jep.2020.113656",
+    "pmid": "33276059",
+    "verifica": "pubmed",
+    "id": "sepahvand2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Degtjarenko P, Mark K, Moisejevs R, Himelbrant D, Stepanchikova I, Tsurykau A, et al. Low genetic differentiation between apotheciate Usnea florida and sorediate Usnea subfloridana (Parmeliaceae, Ascomycota) based on microsatellite data. Fungal Biol. 2020;124(10):892-902.",
+    "anno": "2020",
+    "doi": "10.1016/j.funbio.2020.07.007",
+    "pmid": "32948277",
+    "verifica": "pubmed",
+    "id": "degtjarenko2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Degtjarenko P, Jüriado I, Mandel T, Tõrra T, Saag A, Scheidegger C, Randlane T. Microsatellite based genetic diversity of the widespread epiphytic lichen Usnea subfloridana (Parmeliaceae, Ascomycota) in Estonia. MycoKeys. 2019;58:27-45.",
+    "anno": "2019",
+    "doi": "10.3897/mycokeys.58.36557",
+    "pmid": "31534414",
+    "verifica": "pubmed",
+    "id": "degtjarenko2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Modenesi P. Skull lichens: a curious chapter in the history of phytotherapy. Fitoterapia. 2009;80(3):145-8.",
+    "anno": "2009",
+    "doi": "10.1016/j.fitote.2008.12.005",
+    "pmid": "19171183",
+    "verifica": "pubmed",
+    "id": "modenesi2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Devkota S, Chaudhary RP, Werth S, Scheidegger C. Indigenous knowledge and use of lichens by the lichenophilic communities of the Nepal Himalaya. J Ethnobiol Ethnomed. 2017;13:15.",
+    "anno": "2017",
+    "doi": "10.1186/s13002-017-0142-2",
+    "pmid": "28222809",
+    "verifica": "pubmed",
+    "id": "devkota2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Shahrajabian MH, Sun W. Iranian Traditional Medicine (ITM) and Natural Remedies for Treatment of the Common Cold and Flu. Rev Recent Clin Trials. 2024;19(2):91-100.",
+    "anno": "2024",
+    "doi": "10.2174/0115748871275500231127065053",
+    "pmid": "38047364",
+    "verifica": "pubmed",
+    "id": "shahrajabian2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Gonçalo S. Contact sensitivity to lichens and compositae in Frullania dermatitis. Contact Dermatitis. 1987;16(2):84-6.",
+    "anno": "1987",
+    "doi": "10.1111/j.1600-0536.1987.tb01384.x",
+    "pmid": "3568642",
+    "verifica": "pubmed",
+    "id": "goncalo1987"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Popovici V, Matei E, Cozaru GC, Aschie M, Bucur L, Rambu D, et al. Usnic Acid and Usnea barbata (L.) F.H. Wigg. Dry Extracts Promote Apoptosis and DNA Damage in Human Blood Cells through Enhancing ROS Levels. Antioxidants. 2021;10(8):1171.",
+    "anno": "2021",
+    "doi": "10.3390/antiox10081171",
+    "pmid": "34439420",
+    "verifica": "pubmed",
+    "id": "popovici2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dieu A, Mambu L, Champavier Y, Chaleix V, Sol V, Gloaguen V, Millot M. Antibacterial activity of the lichens Usnea florida and Flavoparmelia caperata (Parmeliaceae). Nat Prod Res. 2020;34(23):3358-3362.",
+    "anno": "2020",
+    "doi": "10.1080/14786419.2018.1561678",
+    "pmid": "30676068",
+    "verifica": "pubmed",
+    "id": "dieu2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "La XN, Liang H, Ba GN, Tai BD. [Chemical Constituents from Usnea longgisima, a Traditional Mongolian Medicine (II)]. Zhong Yao Cai. 2015;38(12):2541-2. (in cinese; solo abstract letto)",
+    "anno": "2015",
+    "pmid": "27352535",
+    "verifica": "pubmed",
+    "id": "la2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cheng L, Li H, Xie C, Kuang K, Wan B, Chen P, et al. Usenamine A, an RGS2 inhibitor, exerts anti-NSCLC activity and enhances cytotoxicity of gemcitabine by inducing ER stress and Notch1-mediated autophagy. Bioorg Chem. 2025;165:109010.",
+    "anno": "2025",
+    "doi": "10.1016/j.bioorg.2025.109010",
+    "pmid": "40974657",
+    "verifica": "pubmed",
+    "id": "cheng2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han D, Matsumaru K, Rettori D, Kaplowitz N. Usnic acid-induced necrosis of cultured mouse hepatocytes: inhibition of mitochondrial function and oxidative stress. Biochem Pharmacol. 2004;67(3):439-51.",
+    "anno": "2004",
+    "doi": "10.1016/j.bcp.2003.09.032",
+    "pmid": "15037196",
+    "verifica": "pubmed",
+    "id": "han2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Piska K, Galanty A, Koczurkiewicz P, Żmudzki P, Potaczek J, Podolak I, et al. Usnic acid reactive metabolites formation in human, rat, and mice microsomes. Implication for hepatotoxicity. Food Chem Toxicol. 2018;120:112-118.",
+    "anno": "2018",
+    "doi": "10.1016/j.fct.2018.07.005",
+    "pmid": "29981369",
+    "verifica": "pubmed",
+    "id": "piska2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao X, Campasino K, Yourick MR, Cao Y, Yourick JJ, Sprando RL. Oxidative DNA damage contributes to usnic acid-induced toxicity in human induced pluripotent stem cell-derived hepatocytes. J Appl Toxicol. 2024;44(9):1329-1346.",
+    "anno": "2024",
+    "doi": "10.1002/jat.4620",
+    "pmid": "38724177",
+    "verifica": "pubmed",
+    "id": "gao2024-38724177"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen S, Zhang Z, Qing T, Ren Z, Yu D, Couch L, et al. Activation of the Nrf2 signaling pathway in usnic acid-induced toxicity in HepG2 cells. Arch Toxicol. 2017;91(3):1293-1307.",
+    "anno": "2017",
+    "doi": "10.1007/s00204-016-1775-y",
+    "pmid": "27369375",
+    "verifica": "pubmed",
+    "id": "chen2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Galanty A, Paśko P, Koczurkiewicz-Adamczyk P, Siedlarczyk G, Pękala E, Podolak I. Enantiospecific hepatotoxicity of usnic acid in vitro, and the attempt to modify the toxic effect. Toxicology. 2025;516:154189.",
+    "anno": "2025",
+    "doi": "10.1016/j.tox.2025.154189",
+    "pmid": "40368021",
+    "verifica": "pubmed",
+    "id": "galanty2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Durazo FA, Lassman C, Han SHB, Saab S, Lee NP, Kawano M, et al. Fulminant liver failure due to usnic acid for weight loss. Am J Gastroenterol. 2004;99(5):950-2.",
+    "anno": "2004",
+    "doi": "10.1111/j.1572-0241.2004.04165.x",
+    "pmid": "15128366",
+    "verifica": "pubmed",
+    "id": "durazo2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Sanchez W, Maple JT, Burgart LJ, Kamath PS. Severe hepatotoxicity associated with use of a dietary supplement containing usnic acid. Mayo Clin Proc. 2006;81(4):541-4.",
+    "anno": "2006",
+    "doi": "10.4065/81.4.541",
+    "pmid": "16610575",
+    "verifica": "pubmed",
+    "id": "sanchez2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Yellapu RK, Mittal V, Grewal P, Fiel M, Schiano T. Acute liver failure caused by 'fat burners' and dietary supplements: a case report and literature review. Can J Gastroenterol. 2011;25(3):157-60.",
+    "anno": "2011",
+    "doi": "10.1155/2011/174978",
+    "pmid": "21499580",
+    "verifica": "pubmed",
+    "id": "yellapu2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Foti RS, Dickmann LJ, Davis JA, Greene RJ, Hill JJ, Howard ML, et al. Metabolism and related human risk factors for hepatic damage by usnic acid containing nutritional supplements. Xenobiotica. 2008;38(3):264-80.",
+    "anno": "2008",
+    "doi": "10.1080/00498250701802514",
+    "pmid": "18274956",
+    "verifica": "pubmed",
+    "id": "foti2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Klontz KC, DeBeck HJ, LeBlanc P, Mogen KM, Wolpert BJ, Sabo JL, et al. The role of adverse event reporting in the FDA response to a multistate outbreak of liver disease associated with a dietary supplement. Public Health Rep. 2015;130(5):526-32.",
+    "anno": "2015",
+    "doi": "10.1177/003335491513000515",
+    "pmid": "26327730",
+    "verifica": "pubmed",
+    "id": "klontz2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dabanlioglu B, Suleyman B, Mammadov R, Yavuzer B, Akyuz S, Akkas O, et al. Effect of Usnea longissima ethyl acetate extract on acute oxidative and inflammatory lung damage from Staphylococcus aureus infection in rats. J Appl Biomed. 2023;21(4):200-207.",
+    "anno": "2023",
+    "doi": "10.32725/jab.2023.022",
+    "pmid": "38112459",
+    "verifica": "pubmed",
+    "id": "dabanlioglu2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Berköz M, Aslan A, Yunusoğlu O, Krośniak M, Francik R. Hepatoprotective potentials of Usnea longissima Ach. and Xanthoparmelia somloensis (Gyelnik) Hale extracts in ethanol-induced liver injury. Drug Chem Toxicol. 2025;48(1):136-149.",
+    "anno": "2025",
+    "doi": "10.1080/01480545.2024.2407867",
+    "pmid": "39322224",
+    "verifica": "pubmed",
+    "id": "berkoz2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bingul E, Bulut S, Mammadov R, Cicek B, Dogru TE, Suleyman H, Mendil AS. Effect of ethyl acetate extract from Usnea longissima on chemotherapy-associated multiple organ dysfunction in rats. Biomed Pharmacother. 2024;181:117636.",
+    "anno": "2024",
+    "doi": "10.1016/j.biopha.2024.117636",
+    "pmid": "39489120",
+    "verifica": "pubmed",
+    "id": "bingul2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu J, Zhang X, Chen X, Sun Y, Dai Y, Chen C, Zhang T, Yan Z. Studies on the regulation of lipid metabolism and the mechanism of the aqueous and ethanol extracts of Usnea. Biomed Pharmacother. 2017;94:930-936.",
+    "anno": "2017",
+    "doi": "10.1016/j.biopha.2017.08.012",
+    "pmid": "28810520",
+    "verifica": "pubmed",
+    "id": "zhu2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Popovici V, Matei E, Cozaru GC, Bucur L, Gîrd CE, Schröder V, et al. Evaluation of Usnea barbata (L.) Weber ex F.H. Wigg Extract in Canola Oil Loaded in Bioadhesive Oral Films for Potential Applications in Oral Cavity Infections and Malignancy. Antioxidants. 2022;11(8):1601.",
+    "anno": "2022",
+    "doi": "10.3390/antiox11081601",
+    "pmid": "36009320",
+    "verifica": "pubmed",
+    "id": "popovici2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Türkez H, Aydın E, Aslan A. Effects of lichenic extracts (Hypogymnia physodes, Ramalina polymorpha and Usnea florida) on human blood cells: cytogenetic and biochemical study. Iran J Pharm Res. 2012;11(3):889-96.",
+    "anno": "2012",
+    "pmid": "24250516",
+    "verifica": "pubmed",
+    "id": "turkez2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kumar K, Mishra JPN, Singh RP. Usnic acid induces apoptosis in human gastric cancer cells through ROS generation and DNA damage and causes up-regulation of DNA-PKcs and γ-H2A.X phosphorylation. Chem Biol Interact. 2020;315:108898.",
+    "anno": "2020",
+    "doi": "10.1016/j.cbi.2019.108898",
+    "pmid": "31715134",
+    "verifica": "pubmed",
+    "id": "kumar2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Derici MK, Ensoy M, Mutlu P, Cansaran-Duman D. Usnic Acid induces dual-pathway apoptosis in SKOV-3 ovarian cancer cells via PARP1 inhibition and MAPK pathway activation. Hum Exp Toxicol. 2025;44:9603271251409541.",
+    "anno": "2025",
+    "doi": "10.1177/09603271251409541",
+    "pmid": "41424068",
+    "verifica": "pubmed",
+    "id": "derici2025"
   }
 ]
