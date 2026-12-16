@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Agrocybe aegerita",
   "autoreTassonomico": "(V. Brig.) Singer; in studi recenti è indicata come Cyclocybe aegerita (V. Brig.) Vizzini. Il nome accettato non è deciso in questa scheda: da verificare su Index Fungorum o MycoBank",
-  "famiglia": "Strophariaceae (indicata da un aggettivo in uno studio; da confermare con una fonte tassonomica)",
+  "famiglia": "Strophariaceae (indicata da un aggettivo in uno studio; da confermare con una fonte tassonomica: la collocazione di Cyclocybe è discussa in letteratura, dato non preso da una fonte letta)",
   "sinonimi": [
     {
       "nome": "Cyclocybe aegerita",
@@ -29,7 +29,7 @@
     "surup2019",
     "landi2017"
   ],
-  "sintesi": "Fungo saprofita del legno, coltivato su larga scala e consumato in Campania («pioppino»). La tradizione medicinale è scarsa: una sola fonte moderna lo cita per la diuresi nella medicina cinese, senza testo classico. La ricerca è tutta preclinica: la proteina ageritina (una ribotossina) è citotossica su cellule tumorali in vitro, i polisaccaridi mostrano effetti su obesità, colite, stomaco e invecchiamento nel topo, gli estratti riducono l'acido urico nel topo. Non esistono studi sull'uomo. Un estratto acquoso con proteine ha causato danno epatico nel topo ad alte dosi.",
+  "sintesi": "Fungo saprofita del legno, coltivato su larga scala e consumato in Campania («pioppino»). La tradizione medicinale è scarsa: una sola fonte moderna lo cita per la diuresi nella medicina cinese, senza testo classico. La ricerca è tutta preclinica: la proteina ageritina (una ribotossina) è citotossica su cellule tumorali in vitro, i polisaccaridi mostrano effetti su obesità, colite, stomaco e invecchiamento nel topo, gli estratti riducono l'acido urico nel topo. Non esistono studi sull'uomo. Un estratto acquoso con proteine ha causato danno epatico nel topo (25 e 250 mg/kg al giorno per 6 giorni).",
   "ecologia": {
     "habitat": "Fungo saprofita che fruttifica su substrati legnosi, anche legno sepolto. Nella Campania la forma selvatica è in declino per l'uso di fungicidi, secondo uno studio italiano.",
     "substrato": "Legno; in coltivazione substrati lignocellulosici di scarto.",
@@ -60,7 +60,7 @@
         {
           "uso": "Fungo alimentare di consumo abituale in Campania.",
           "aree": [
-            "vitalita"
+            "digestivo"
           ],
           "fonti": [
             "landi2017"
@@ -102,7 +102,7 @@
         "slug": "ribotossine",
         "nome": "Ageritina",
         "classe": "Ribotossina (proteina simile alle ribotossine)",
-        "note": "Taglia il loop sarcina-ricina dell'rRNA, blocca la sintesi proteica e induce apoptosi; contenuta nel corpo fruttifero in oltre 2,5 mg per 100 g. In vitro è citotossica su cellule tumorali e non agisce su cellule eucariotiche normali né su batteri nei test riportati; ha attività antifungina su alcuni fitopatogeni.",
+        "note": "Taglia il loop sarcina-ricina dell'rRNA, blocca la sintesi proteica e induce apoptosi; contenuta nel corpo fruttifero in oltre 2,5 mg per 100 g. In vitro è citotossica su cellule tumorali; in uno studio non agisce su cellule eucariotiche normali né sui batteri saggiati (Lampitella 2021), mentre un altro riporta attività antibatterica su Micrococcus lysodeikticus (Citores 2019); ha attività antifungina su alcuni fitopatogeni.",
         "fonti": [
           "ragucci2021",
           "lampitella2021",
@@ -171,7 +171,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con iperuricemia: estratti etanolico e acquoso riducono l'acido urico sierico, con effetto sulla xantina ossidasi epatica e su OAT1 renale. Topi C57BL/6J con dieta ricca di grassi: il fungo intero e un polisaccaride riducono l'obesità e modulano il microbiota. Dosi e numero di animali non nei riassunti.",
+        "sintesi": "Topi con iperuricemia: estratti etanolico e acquoso riducono l'acido urico sierico, con effetto sulla xantina ossidasi epatica e su OAT1 renale. Topi C57BL/6J con dieta ricca di grassi: il fungo intero e un polisaccaride (come A. cylindracea) riducono l'obesità e modulano il microbiota. Dosi e numero di animali non nei riassunti.",
         "fonti": [
           "yong2018-29867500",
           "zhu2022",
@@ -180,7 +180,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Colite da DSS nel topo: i polisaccaridi ripristinano la barriera intestinale e riducono l'infiammazione. Lesione gastrica da aspirina nel topo: il polisaccaride riduce l'indice di ulcera e l'infiammazione. Invecchiamento da D-galattosio in Drosophila e topi: il polisaccaride allunga la vita e riduce lo stress ossidativo.",
+        "sintesi": "Colite da DSS nel topo (studio su A. cylindracea): i polisaccaridi ripristinano la barriera intestinale e riducono l'infiammazione. Lesione gastrica da aspirina nel topo: il polisaccaride riduce l'indice di ulcera e l'infiammazione. Invecchiamento da D-galattosio in Drosophila e topi: il polisaccaride allunga la vita e riduce lo stress ossidativo (il riassunto non distingue con certezza quale esito valga per quale modello).",
         "fonti": [
           "atta2025",
           "wu2026-41365410",
@@ -189,7 +189,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Ratti Wistar con carcinoma esofageo indotto, 4 settimane: tegafur più polisaccaride con riduzione del TNF-α sierico (31,56 ± 7,20 contro 46,24 ± 8,52 pg/L nel modello). Topi con tumore del polmone: un complesso lectina-selenio riduce la crescita tumorale e si combina con osimertinib. Dati di efficacia animali, non sicurezza clinica.",
+        "sintesi": "Ratti Wistar con carcinoma esofageo indotto, 4 settimane: tegafur più polisaccaride con riduzione del TNF-α sierico (31,56 ± 7,20 contro 46,24 ± 8,52 pg/L nel modello). Topi con tumore del polmone: un nanocomposito di selenio stabilizzato con la lectina (preparato sperimentale) riduce la crescita tumorale e si combina con osimertinib. Dati di efficacia animali, non sicurezza clinica.",
         "fonti": [
           "ji2013",
           "chen2024-39476918"
@@ -198,7 +198,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule tumorali: ageritina citotossica su linee del sistema nervoso centrale (effetto simile alla vinblastina), su COLO 320, HeLa e Raji; fucoglucogalattano su HCT-116 (IC50 490 µg/mL a 24 h, apoptosi per disfunzione lisosomiale); estratti caldi su HL-60, Hep 3B e C6 con effetto antiproliferativo (meno potente di Ganoderma tsugae); fuco-galattoglucano su macrofagi e cellule CT26.",
+        "sintesi": "Cellule tumorali: ageritina citotossica su linee del sistema nervoso centrale (effetto simile alla vinblastina), su COLO 320, HeLa e Raji; fucoglucogalattano (come A. cylindracea) su HCT-116 (IC50 490 µg/mL a 24 h, apoptosi per disfunzione lisosomiale); estratti caldi (come A. cylindracea) su HL-60, Hep 3B e C6 con effetto antiproliferativo (meno potente di Ganoderma tsugae); fuco-galattoglucano su macrofagi e cellule CT26.",
         "fonti": [
           "landi2017b",
           "citores2019",
@@ -250,7 +250,7 @@
       {
         "area": "vitalita",
         "livello": "preclinica",
-        "sintesi": "Effetto antiossidante e di allungamento della vita in Drosophila e topi con invecchiamento indotto.",
+        "sintesi": "Effetto antiossidante e di allungamento della vita in Drosophila e in topi con invecchiamento indotto (esito per modello non distinguibile con certezza nel riassunto).",
         "fonti": [
           "liu2022"
         ]
@@ -259,13 +259,14 @@
     "limiti": [
       "Nessuno studio sull'uomo: tutte le prove sono in vitro, sull'animale o in revisioni.",
       "Dosi e numero di animali spesso non riportati nei riassunti.",
+      "Molti dati vengono da ceppi cinesi o da studi che usano A. cylindracea: uno studio filogenetico separa un gruppo asiatico (Cyclocybe chaxingu agg.) da C. aegerita, quindi l'attribuzione alla specie europea non è dimostrata.",
       "Nomi diversi (Agrocybe, Cyclocybe, cylindracea, chaxingu): dati non sempre confrontabili.",
       "Un solo riscontro tradizionale (diuresi, senza testo classico).",
       "Fonti lette solo come riassunto."
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo di consumo alimentare diffuso, ma un estratto acquoso con proteine ha causato danno epatico nel topo a 25 e 250 mg/kg al giorno per 6 giorni; non è chiaro se il rischio valga per il consumo alimentare ordinario. Non ci sono studi sull'uomo, né dati su gravidanza, bambini, allergie o interazioni con farmaci. Il fungo accumula cadmio con alti fattori di bioconcentrazione.",
+    "sintesi": "Fungo di consumo alimentare diffuso, ma un estratto acquoso con proteine ha causato danno epatico nel topo (25 e 250 mg/kg al giorno per 6 giorni); non è chiaro se il rischio valga per il consumo alimentare ordinario. Non ci sono studi sull'uomo, né dati su gravidanza, bambini, allergie o interazioni con farmaci. Uno studio su Cyclocybe cylindracea (identità con A. aegerita non chiarita) riporta alti fattori di bioconcentrazione per il cadmio.",
     "controindicazioni": [
       {
         "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette; per precauzione evitare estratti concentrati a scopo terapeutico.",
@@ -307,7 +308,7 @@
         ]
       },
       {
-        "testo": "Cadmio, rame, magnesio e zinco si accumulano nel fungo con alti fattori di bioconcentrazione; valori assoluti e limiti di legge non sono nel riassunto.",
+        "testo": "Uno studio su Cyclocybe cylindracea (identità con A. aegerita non chiarita) riporta che cadmio, rame, magnesio e zinco si accumulano nel fungo con alti fattori di bioconcentrazione; valori assoluti e limiti di legge non sono nel riassunto.",
         "fonti": [
           "koutrotsios2020"
         ]
@@ -320,7 +321,7 @@
         "onco": true
       }
     ],
-    "note": "I dati sulla tossicità epatica riguardano un estratto acquoso proteico a dosi molto alte: non rappresentano necessariamente il consumo alimentare. Un riassunto sul ratto è contraddittorio e va verificato nel testo completo."
+    "note": "I dati sulla tossicità epatica riguardano un estratto acquoso proteico, non il fungo cotto: il rapporto con il consumo alimentare non è chiarito nel riassunto. Un riassunto sul ratto è contraddittorio e va verificato nel testo completo."
   },
   "termini": [
     "ribotossine",

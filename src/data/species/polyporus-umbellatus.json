@@ -25,8 +25,8 @@
     ],
     "ja": [
       {
-        "scrittura": "猪苓 (チョレイ)",
-        "romaji": "chorei"
+        "scrittura": "da verificare",
+        "romaji": "chorei (dal nome della formula Chorei-to)"
       }
     ]
   },
@@ -44,7 +44,7 @@
     },
     {
       "parte": "Micelio e corpo fruttifero",
-      "nota": "Fonti di polisaccaridi nella ricerca."
+      "nota": "Fonti di polisaccaridi nella ricerca (da verificare: negli studi più recenti letti i polisaccaridi vengono dagli sclerozi)."
     }
   ],
   "forme": [
@@ -54,7 +54,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Zhuling è usato come diuretico per edema, scarsa minzione e disturbi urinari; secondo una revisione moderna anche per ittero, perdite vaginali e diarrea; è parte della formula classica Wuling San (con Poria; attribuita allo Shang Han Lun e usata anche in Corea come Oryeongsan). I testi classici (Shennong Bencao Jing, Mingyi Bielu, Bencao Gangmu, Farmacopea cinese) non sono stati letti: sono «citati da fonte moderna», da verificare. Natura, sapore, meridiano, preparazione e dose non sono nei riassunti letti. Certezza media per l'uso diuretico.",
+      "sintesi": "Zhuling è usato come diuretico per edema, scarsa minzione e disturbi urinari; secondo una revisione moderna anche per ittero, perdite vaginali e diarrea; è parte della formula classica Wuling San (con Poria; attribuita allo Shang Han Lun e usata anche in Corea come Oryeongsan). La revisione moderna cita un uso tradizionale senza che il riassunto nomini il testo classico; Shennong Bencao Jing, Mingyi Bielu, Bencao Gangmu e Farmacopea cinese non sono stati letti né confermati (da verificare). Natura, sapore, meridiano, preparazione e dose non sono nei riassunti letti. Certezza media per l'uso diuretico.",
       "usi": [
         {
           "uso": "Diuretico, drenaggio dell'umidità: edema, scarsa minzione, disturbi urinari (revisione moderna; testo classico non letto).",
@@ -64,7 +64,7 @@
           "fonti": [
             "zhao2013",
             "ren2025",
-            "shennong-fuling-zhuling"
+            "gao2027"
           ]
         },
         {
@@ -199,14 +199,14 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato cinese del 1993 su 90 pazienti con epatite B cronica: normalizzazione delle transaminasi e negativizzazione di HBeAg più frequenti con Salvia più P. umbellatus. Randomizzazione e cecità non descritte nell'abstract.",
+        "sintesi": "Studio controllato cinese del 1993 (indicato come randomizzato) su 90 pazienti con epatite B cronica: normalizzazione delle transaminasi e negativizzazione di HBeAg più frequenti con Salvia più P. umbellatus. Metodo, randomizzazione e cecità non descritti nel riassunto.",
         "fonti": [
           "xiong1993"
         ]
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisione sistematica (2001) di 9 studi (936 pazienti): il polisaccaride si associa a eliminazione di HBeAg e di HBV DNA, ma un solo trial è di alta qualità e gli autori non raccomandano l'uso.",
+        "sintesi": "Revisione sistematica (2001) di 9 studi su erbe cinesi (936 pazienti), tra cui il polisaccaride di Polyporus: il polisaccaride si associa a eliminazione di HBeAg e di HBV DNA, ma un solo trial è di alta qualità e gli autori non raccomandano l'uso.",
         "fonti": [
           "liu2001b",
           "liu2001"
@@ -230,7 +230,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi: polisaccaridi riducono fibrosi renale, artrite da collagene e steatoepatite da dieta MCD (modelli diversi); frazione attiva riduce acido urico, creatinina e azoto ureico in topi con iperuricemia; polyporusterone B riduce le citochine nello shock da LPS. Le formule Wuling San e Injinoryeong-San hanno dati in ischemia cerebrale e steatoepatite (non attribuibili al solo Polyporus). Dosi e numero di animali spesso non nei riassunti.",
+        "sintesi": "Polisaccaridi: riducono la fibrosi renale (modello animale non specificato nel riassunto) e, nel topo, l'artrite da collagene e la steatoepatite da dieta MCD; frazione attiva riduce acido urico, creatinina e azoto ureico in topi con iperuricemia; polyporusterone B riduce le citochine nello shock da LPS. Le formule Wuling San e Injinoryeong-San hanno dati in ischemia cerebrale e steatoepatite (non attribuibili al solo Polyporus). Dosi e numero di animali spesso non nei riassunti.",
         "fonti": [
           "li2019",
           "zheng2025",
@@ -288,7 +288,7 @@
       {
         "area": "renale",
         "livello": "preclinica",
-        "sintesi": "Protezione renale nel topo; uso diuretico tradizionale in formule; studio non controllato sulla formula Chorei-to nei disturbi urinari bassi.",
+        "sintesi": "Protezione renale in un modello animale; uso diuretico tradizionale in formule; studio non controllato sulla formula Chorei-to nei disturbi urinari bassi.",
         "fonti": [
           "li2019",
           "ren2025",
@@ -354,9 +354,9 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione studiata. Per l'effetto diuretico tradizionale e per la positività in vitro al test delle aberrazioni cromosomiche è prudente parlarne con il medico, in particolare con i diuretici; l'assenza di dati non equivale a sicurezza.",
+        "testo": "Nessuna interazione studiata. Per l'uso tradizionale come diuretico è prudente parlarne con il medico se si assumono diuretici; l'assenza di dati non equivale a sicurezza.",
         "fonti": [
-          "kim2026"
+          "zhao2013"
         ]
       }
     ],
@@ -380,7 +380,7 @@
         ]
       }
     ],
-    "note": "Sclerozio raro e costoso: adulterazioni e identificazioni errate sono possibili. Nessuna fonte letta documenta lo scambio con altre specie, incluso Grifola frondosa (maitake)."
+    "note": "Sclerozio raro (risorse selvatiche in calo, specie indicata come in pericolo in Cina); le fonti lette non documentano adulterazioni. Nessuna fonte letta documenta lo scambio con altre specie, incluso Grifola frondosa (maitake)."
   },
   "termini": [
     "drenaggio-umidita",
@@ -396,6 +396,7 @@
     "hkcmms-zhuling",
     "guo1996",
     "patriarca2026",
-    "zhao2013"
+    "zhao2013",
+    "gao2025-39885918"
   ]
 }

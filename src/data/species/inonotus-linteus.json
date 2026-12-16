@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Phellinus linteus",
-      "nota": "Nome più usato nella letteratura di PubMed; designa la stessa specie secondo le fonti moderne lette."
+      "nota": "Nome più usato nella letteratura di PubMed; la sinonimia con Inonotus linteus è data per acquisita negli studi, ma non è confermata da una fonte tassonomica letta."
     },
     {
       "nome": "Tropicoporus linteus",
@@ -25,7 +25,7 @@
     ],
     "ja": []
   },
-  "notaTassonomica": "Il nome «Sanghuang» (e «Sanghuang mushroom») compare nella letteratura anche per altre specie: «Inonotus sanghuang» e Sanghuangporus sanghuang non sono attribuiti a questa scheda perché non è chiaro, nei riassunti letti, se designino la stessa specie. Sanghuangporus, S. vaninii, Phellinus igniarius e P. vaninii sono specie diverse: i loro dati sono esclusi. Nomi giapponese (Meshimakobu) e coreani (Sang Hwang, Song Gen) non sono confermati in PubMed. Una revisione sull'hispolon è stata ritrattata nel 2026 ed è esclusa.",
+  "notaTassonomica": "Il nome «Sanghuang» (e «Sanghuang mushroom») compare nella letteratura anche per altre specie: «Inonotus sanghuang» e Sanghuangporus sanghuang non sono attribuiti a questa scheda perché non è chiaro, nei riassunti letti, se designino la stessa specie. Sanghuangporus, S. vaninii, Phellinus igniarius e P. vaninii sono specie diverse: i loro dati sono esclusi. Nomi giapponese (Meshimakobu) e coreani (Sang Hwang, Song Gen) non sono confermati in PubMed. Una revisione sull'hispolon è stata ritrattata nel 2026 ed è esclusa. L'identità del fungo chiamato P. linteus negli studi asiatici rispetto ai nomi Sanghuangporus va verificata su fonte tassonomica: i dati della scheda valgono per il materiale così chiamato negli studi.",
   "fontiNota": [
     "chen2016-27343366",
     "zhu2008"
@@ -60,7 +60,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Due revisioni moderne riferiscono che il «Sanghuang» è usato da secoli in Cina: una indica circa 2000 anni di storia e usi per emorragia, emostasi e disturbi mestruali secondo la pratica clinica empirica; l'altra, usi per disturbi gastrointestinali, diarrea, emorragie e tumori. Natura, sapore, meridiano, preparazione e dose non sono nei riassunti. I testi classici (Shennong Bencao Jing, Bencao Gangmu, Farmacopea cinese) non sono stati letti: sono «citati da fonte moderna», da verificare. Poiché «Sanghuang» designa più specie, l'attribuzione alla sola I. linteus è da confermare. Certezza media.",
+      "sintesi": "Due revisioni moderne riferiscono che il «Sanghuang» è usato da secoli in Cina: una indica circa 2000 anni di storia e usi per emorragia, emostasi e disturbi mestruali secondo la pratica clinica empirica; l'altra, usi per disturbi gastrointestinali, diarrea, emorragie e tumori. Natura, sapore, meridiano, preparazione e dose non sono nei riassunti. Nei riassunti letti non è nominato alcun testo classico: le fonti antiche dietro la «storia di circa 2000 anni» non sono identificate (da verificare). Poiché «Sanghuang» designa più specie, l'attribuzione alla sola I. linteus è da confermare. Certezza media.",
       "usi": [
         {
           "uso": "Emorragie ed emostasi; disturbi mestruali (pratica clinica empirica cinese).",
@@ -81,6 +81,18 @@
             "zhu2008"
           ],
           "onco": true
+        },
+        {
+          "uso": "Medicina popolare in Taiwan, Giappone, Corea e Cina per dolori di stomaco, infiammazione e tumori (citata in studi moderni senza fonte primaria). Certezza bassa.",
+          "aree": [
+            "digestivo",
+            "oncologico"
+          ],
+          "fonti": [
+            "li2023-37797793",
+            "song2014"
+          ],
+          "onco": true
         }
       ]
     },
@@ -94,7 +106,8 @@
             "metabolico"
           ],
           "fonti": [
-            "oh2021"
+            "oh2021",
+            "chen2016-27343366"
           ]
         }
       ]
@@ -130,7 +143,7 @@
         "slug": "hispidina",
         "nome": "Hispidina",
         "classe": "Stirilpironi",
-        "note": "Principale composto di un estratto di micelio; riduce l'infezione da pseudovirus SARS-CoV-2 in cellule HepG2 (in vitro). Citotossica sopra 30 µg/mL in cellule HCT116.",
+        "note": "Principale composto di un estratto di micelio; riduce l'infezione da pseudovirus SARS-CoV-2 in cellule HepG2 (in vitro). Citotossica sopra 30 µg/mL nei test di uno studio del 2026.",
         "fonti": [
           "li2023-37797793",
           "min2026"
@@ -138,7 +151,7 @@
         "onco": true
       },
       {
-        "slug": "hispidina",
+        "slug": "metaboliti-fungini",
         "nome": "Hypholomine B",
         "classe": "Stirilpironi",
         "note": "Antiinfiammatoria in macrofagi RAW 264.7 e apoptotica in cellule HCT116; inibisce la proteasi 3CL in vitro; non citotossica nei test riportati.",
@@ -170,7 +183,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Nel topo con tumore del polmone l'inotilone riduce la metastasi; in cellule di carcinoma epatocellulare l'estratto attiva cellule Treg tramite FAK e favorisce la polarizzazione dei macrofagi M2 (letto solo in parte); in cellule di carcinoma tiroideo i polisaccaridi agiscono su ciclo cellulare, apoptosi e autofagia. Dati preclinici.",
+        "testo": "Nel topo con tumore del polmone l'inotilone riduce la metastasi; in cellule di carcinoma epatocellulare l'estratto attiva cellule Treg tramite FAK e favorisce la polarizzazione dei macrofagi M2 (riassunto letto solo in parte; direzione dell'effetto sul tumore non chiara); in cellule di carcinoma tiroideo i polisaccaridi agiscono su ciclo cellulare, apoptosi e autofagia. Dati preclinici.",
         "fonti": [
           "chao2019",
           "chen2024-38240856",
@@ -296,7 +309,7 @@
       {
         "area": "epatico",
         "livello": "preclinica",
-        "sintesi": "Protezione in modelli di danno e fibrosi epatica nel roditore.",
+        "sintesi": "Protezione nella fibrosi epatica nel ratto e nel danno da paracetamolo (specie non riportata nel riassunto letto).",
         "fonti": [
           "huang2018",
           "zhao2022-36057264"
