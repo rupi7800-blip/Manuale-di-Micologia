@@ -2,22 +2,13 @@
   "nomeScientifico": "Pleurotus pulmonarius",
   "autoreTassonomico": "(Fr.) Quél.",
   "famiglia": "Pleurotaceae (da verificare: i metadati letti riportano solo l'ordine Agaricales)",
-  "sinonimi": [
-    {
-      "nome": "Pleurotus sajor-caju",
-      "nota": "Identità contestata, da verificare: una filogenesi del 2000 lo considera conspecifico di P. pulmonarius, uno studio del 2012 lo considera specie separata e isolata riproduttivamente, uno del 2016 un ecotipo tropicale di P. pulmonarius. Il nome è usato in letteratura per ceppi diversi: gli studi su «sajor-caju» non sono attribuiti a questa scheda."
-    },
-    {
-      "nome": "Pleurotus pulmonarius var. stechangii",
-      "nota": "Varietà descritta come ecotipo tropicale di P. pulmonarius; il rapporto con sajor-caju è contestato. Da confermare con una fonte tassonomica."
-    }
-  ],
+  "sinonimi": [],
   "nomiComuni": {
     "it": [],
     "en": [
       "Grey oyster mushroom",
       "Lung oyster mushroom",
-      "Indian oyster mushroom"
+      "Indian oyster mushroom (nome usato in una fonte per il fungo studiato; identità del ceppo da verificare)"
     ],
     "zh": [
       {
@@ -27,7 +18,7 @@
     ],
     "ja": []
   },
-  "notaTassonomica": "Il genere Pleurotus contiene specie vicine e spesso confuse in letteratura e in coltivazione. P. ostreatus è una specie distinta (non sinonimo) e compare in alcuni studi come confronto. Una varietà indigena della Nuova Zelanda (var. aotearoa) è descritta come distinta dal P. pulmonarius importato. La questione di P. sajor-caju è aperta (vedi sinonimi). Nomi italiano, cinese e giapponese non sono confermati dalle fonti lette.",
+  "notaTassonomica": "Il genere Pleurotus contiene specie vicine e spesso confuse in letteratura e in coltivazione. P. ostreatus è una specie distinta e compare in alcuni studi come confronto. Una varietà indigena della Nuova Zelanda (var. aotearoa) è descritta come distinta dal P. pulmonarius importato. Identità di P. sajor-caju non risolta: una filogenesi del 2000 lo considera conspecifico di P. pulmonarius, uno studio del 2012 una specie separata e isolata riproduttivamente, uno del 2016 un ecotipo tropicale di P. pulmonarius; per questo non è elencato fra i sinonimi e gli studi indicati solo come «sajor-caju» non sono attribuiti a questa scheda. La var. stechangii è proposta nella fonte del 2016 come nome del «sajor-caju» coltivato in Asia: lo studio su di essa (im2020) è usato qui con questa avvertenza e con identità da confermare. Nomi italiano, cinese e giapponese non sono confermati dalle fonti lette.",
   "fontiNota": [
     "zmitrovich2016",
     "shnyreva2012",
@@ -51,8 +42,8 @@
       "nota": "Polisaccaridi da coltura liquida."
     },
     {
-      "parte": "Volva e scarto di gambo",
-      "nota": "Estratto grezzo della volva con attività antibatterica in vitro; estratto in acqua calda dello scarto di gambo usato in uno studio su pesci."
+      "parte": "Volva (termine del riassunto) e scarto di gambo",
+      "nota": "Un riassunto parla di estratto grezzo della «volva» (Pleurotus non ha una volva tipica: termine da verificare) con attività antibatterica in vitro; estratto in acqua calda dello scarto di gambo usato in uno studio su pesci."
     }
   ],
   "forme": [
@@ -70,7 +61,8 @@
     "Famiglia e autore completo: non confermati dai metadati letti.",
     "Identità di P. sajor-caju e della var. stechangii: da chiarire con fonti tassonomiche.",
     "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
-    "Fonti lette solo come riassunto; in molti studi animali dosi e numero di animali non sono riportati."
+    "Fonti lette solo come riassunto; in molti studi animali dosi e numero di animali non sono riportati.",
+    "Interazioni con farmaci diverse dagli ipoglicemizzanti: nessuna ricerca dedicata nell'uomo."
   ],
   "ricerca": {
     "composti": [
@@ -78,7 +70,7 @@
         "slug": "beta-glucani",
         "nome": "Glucani (1→3),(1→6)-β-D-glucani",
         "classe": "Polisaccaridi",
-        "note": "Un glucano idrosolubile da acqua calda ha effetto antinfiammatorio e analgesico nei roditori; glucani del corpo fruttifero e del micelio riducono vitalità e adesione di cellule di cancro del colon in vitro e proteggono il topo da colite e cancerogenesi del colon; in fermentazione in vitro con microbiota umano producono acidi grassi a catena corta (soprattutto propionato).",
+        "note": "Un glucano idrosolubile da acqua calda ha effetto antinfiammatorio e analgesico nei roditori; glucani del corpo fruttifero e del micelio riducono vitalità e adesione di cellule di cancro del colon in vitro e riducono colite e cancerogenesi del colon nel topo; in fermentazione in vitro con microbiota umano glucani (1→3),(1→6) producono acidi grassi a catena corta, soprattutto propionato (origine dei glucani in quest'ultimo studio da verificare).",
         "fonti": [
           "smiderle2008",
           "lavi2010",
@@ -101,7 +93,7 @@
         "slug": "fenoli",
         "nome": "Composti fenolici",
         "classe": "Fenoli",
-        "note": "Undici composti fenolici identificati in HPLC nel corpo fruttifero della var. stechangii.",
+        "note": "Undici composti fenolici identificati in HPLC nel corpo fruttifero della var. stechangii (identità da confermare).",
         "fonti": [
           "im2020"
         ]
@@ -136,7 +128,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'estratto acquoso inibisce la via PI3K/AKT nel modello di xenotrapianto epatico del topo nudo; in vitro e nel topo i glucani riducono TNF-α e IL-1β nella colite.",
+        "testo": "L'estratto acquoso inibisce la via PI3K/AKT nel modello di xenotrapianto epatico del topo nudo; nel topo i glucani riducono TNF-α e IL-1β nella colite.",
         "fonti": [
           "xu2012-22470568",
           "lavi2012",
@@ -175,7 +167,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con dieta normale o ricca di grassi per 3 mesi: i β-glucani migliorano la memoria di riconoscimento e la morfologia dell'ippocampo, con effetto anche nella prole maschio (dosi non riportate). Tilapie alimentate 30 giorni con estratto dello scarto di gambo: migliore risposta immunitaria innata, nessun aumento di peso. Ratti con edema da carragenina: l'estratto metanolico lo riduce.",
+        "sintesi": "Topi con dieta normale o ricca di grassi per 3 mesi: i β-glucani migliorano la memoria di riconoscimento e la morfologia dell'ippocampo, con effetto anche nella prole maschio (dosi non riportate). Tilapie alimentate 30 giorni con estratto dello scarto di gambo: migliore risposta immunitaria innata, nessun aumento di peso. Ratti con edema da carragenina: l'estratto metanolico della var. stechangii (identità da confermare) lo riduce.",
         "fonti": [
           "tarmizi2022",
           "ching2021",
@@ -192,7 +184,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule tumorali del colon con glucani (effetto più forte con alta galectina-3); estratti da corpi fruttiferi cresciuti su substrati diversi su A549 (inibizione 29,5%) e SW948 (60,2%); monociti THP-1 umani contro Cryptococcus; saggi antiossidanti, di LDL e cellule endoteliali; inibizione di tirosinasi e amilasi; laccasi contro citomegalovirus in vitro e in silico; estratto di volva su isolati di Staphylococcus aureus e Bacillus cereus.",
+        "sintesi": "Cellule tumorali del colon con glucani (effetto più forte con alta galectina-3); estratti da corpi fruttiferi cresciuti su substrati diversi su A549 (inibizione 29,5%) e SW948 (60,2%); monociti THP-1 umani contro Cryptococcus; saggi antiossidanti, di LDL e cellule endoteliali; inibizione di tirosinasi e amilasi; laccasi contro citomegalovirus in vitro e in silico; estratto grezzo della «volva» (termine del riassunto, da verificare) su isolati di Staphylococcus aureus e Bacillus cereus.",
         "fonti": [
           "lavi2010",
           "hisam2023",
@@ -278,12 +270,6 @@
         "fonti": [
           "badole2008"
         ]
-      },
-      {
-        "tipo": "teorica",
-        "testo": "Nessuna altra interazione con farmaci documentata e nessuna ricerca dedicata nell'uomo.",
-        "fonti": [],
-        "onco": true
       }
     ],
     "effettiAvversi": [

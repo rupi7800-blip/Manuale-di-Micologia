@@ -1,6 +1,6 @@
 {
   "nomeScientifico": "Cordyceps cicadae",
-  "autoreTassonomico": "(Miq.) Massee (da verificare: le fonti riportano forme diverse)",
+  "autoreTassonomico": "(Miq.) Massee (da verificare: le fonti riportano forme diverse; un titolo usa «Cordyceps cicadae Shing», forma alternativa non risolta)",
   "famiglia": "da verificare (Cordycipitaceae non compare nei metadati letti)",
   "sinonimi": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "nome": "Paecilomyces cicadae",
-      "nota": "Indicato come forma anamorfica (stato asessuato) di C. cicadae; due studi lo trattano come materiale comparabile. Una revisione del 2026 segnala la necessità di una revisione tassonomica."
+      "nota": "Indicato come forma anamorfica (stato asessuato) di C. cicadae; uno studio lo tratta come materiale comparabile. Il trattamento come sinonimo va verificato con una fonte tassonomica. Una revisione del 2026 segnala la necessità di standardizzazione chimica e di verifica dell'identità della specie."
     }
   ],
   "nomiComuni": {
@@ -32,7 +32,7 @@
     "li2021-33822510",
     "li2019b"
   ],
-  "sintesi": "Fungo che parassita le cicale, usato nella medicina tradizionale cinese da secoli (le fonti parlano di circa 1600 anni) soprattutto per i reni. Gli studi moderni sono quasi tutti su ratti e topi con danno renale, diabete e infiammazione, e su cellule; il composto più studiato è la N6-(2-idrossietil)adenosina (HEA). Sull'uomo esistono solo due piccoli studi su volontari sani, con micelio di coltura sommersa (occhio secco; sicurezza a 3 mesi), nessuno in pazienti con malattia renale, diabete o tumore. Gli studi oncologici sono tutti di laboratorio. Una revisione genomica segnala la possibile produzione di ossosporeina, tossina di cui non è nota la quantità nel fungo.",
+  "sintesi": "Fungo che parassita le cicale, usato nella medicina tradizionale cinese da secoli (le fonti parlano di circa 1600 anni) soprattutto per i reni. Gli studi moderni sono quasi tutti su ratti e topi con danno renale, diabete e infiammazione, e su cellule; il composto più studiato è la N6-(2-idrossietil)adenosina (HEA). Sull'uomo esistono solo due piccoli studi su volontari sani, con micelio di coltura sommersa (occhio secco; sicurezza a 3 mesi), nessuno in pazienti con malattia renale, diabete o tumore. Gli studi oncologici sono tutti di laboratorio. Uno studio di genomica e metaboloma indica che il ceppo sequenziato produce ossosporeina, tossina di cui non è nota la quantità nel fungo.",
   "ecologia": {
     "habitat": "Fungo entomopatogeno che parassita le cicale: secondo uno studio sverna dentro l'ospite Cicada flammata e poi forma il corpo fruttifero sulla superficie dell'insetto; altri ospiti non sono specificati nelle fonti lette.",
     "substrato": "Nei suoli dei luoghi di crescita selvatica uno studio rileva suolo acido (pH 5,9) con alta umidità, azoto e materia organica.",
@@ -156,7 +156,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Ossosporeina",
         "classe": "Tossina fungina",
-        "note": "L'analisi del genoma del ceppo sequenziato indica che produce ossosporeina; gli autori segnalano un possibile rischio per il consumo frequente dei corpi fruttiferi. Quantità e dose non riportate.",
+        "note": "Uno studio di genomica e metaboloma indica che il ceppo sequenziato produce ossosporeina; gli autori segnalano un possibile rischio per il consumo frequente dei corpi fruttiferi. Quantità e dose non riportate.",
         "fonti": [
           "lu2017"
         ]
@@ -164,7 +164,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Negli animali con danno renale gli estratti e i polisaccaridi riducono fibrosi e infiammazione (vie TGF-β1/CTGF, TGF-β1/Smad, SIRT1, NF-κB); l'HEA agisce in modelli di fibrosi e diabete. Sono meccanismi in animali e cellule, non dimostrati nell'uomo.",
+        "testo": "Negli animali con danno renale estratti e polisaccaridi riducono fibrosi e infiammazione (vie TGF-β1/CTGF e SIRT1); l'HEA puro agisce in modelli di fibrosi e diabete (TGF-β1/Smad, NF-κB). Sono meccanismi in animali e cellule, non dimostrati nell'uomo.",
         "fonti": [
           "zhu2011",
           "cai2021",
@@ -185,7 +185,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Danno renale: topi diabetici db/db con polisaccaridi a 75-300 mg/kg per 12 settimane (n=8 per gruppo) e ratti con nefropatia diabetica (4 settimane) migliorano funzione renale e fibrosi; ratti con rene residuo, con insufficienza renale da adenina (1,0 g/kg per 4 settimane), ipertesi (SHR) e topi con nefrite lupica (4 g/kg al giorno, n=8) mostrano meno fibrosi o infiammazione; protezione dal danno renale da ciclosporina A (400 mg/kg di micelio nel ratto) e da cisplatino nel topo.",
+        "sintesi": "Danno renale: topi diabetici db/db con polisaccaridi a 75-300 mg/kg per 12 settimane (n=8 per gruppo) e ratti con nefropatia diabetica (4 settimane) migliorano funzione renale e fibrosi; ratti con rene residuo, con insufficienza renale da adenina (1,0 g/kg per 4 settimane), ipertesi (SHR) e topi con nefrite lupica (4 g/kg al giorno, n=8) mostrano meno fibrosi o infiammazione; protezione dal danno renale da ciclosporina A (40 e 400 mg/kg di micelio nel ratto) e da cisplatino nel topo.",
         "fonti": [
           "zheng2024",
           "yang2020",
@@ -278,7 +278,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Citotossicità e apoptosi su linee di cancro gastrico, osteosarcoma e cervice in vitro, con riduzione di un tumore nel topo nudo per l'HEA; nessun dato su pazienti.",
+        "sintesi": "Citotossicità e apoptosi su linee di cancro gastrico, osteosarcoma e cervice in vitro; l'HEA riduce la crescita tumorale nel topo, ma negli studi oncologici l'origine dell'HEA non è dichiarata. Nessun dato su pazienti.",
         "fonti": [
           "xie2020",
           "dai2025",
@@ -353,7 +353,7 @@
         ]
       }
     ],
-    "note": "I dati di sicurezza più solidi riguardano il micelio di coltura sommersa. Il rischio di ossosporeina è documentato nel genoma e nei metaboliti, non in studi clinici. La confusione fra C. cicadae, P. cicadae, C. militaris e O. sinensis è soprattutto un tema di identità e standardizzazione dei prodotti."
+    "note": "I dati di sicurezza più solidi riguardano il micelio di coltura sommersa. Il rischio di ossosporeina è indicato da uno studio di genomica e metaboloma, non da studi clinici. La confusione fra C. cicadae, P. cicadae, C. militaris e O. sinensis è soprattutto un tema di identità e standardizzazione dei prodotti."
   },
   "termini": [
     "cordicepina",

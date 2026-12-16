@@ -1,15 +1,11 @@
 {
   "nomeScientifico": "Dictyophora indusiata",
-  "autoreTassonomico": "(Vent. ex Pers.) Fisch. (forma riportata in due fonti; altre scrivono «Fischer»)",
+  "autoreTassonomico": "(Vent. ex Pers.) Fisch. (da verificare: forma riportata in due fonti, altre scrivono «Fischer»; la forma alternativa «(Vent.) Desv.» non è confermata dai riassunti letti)",
   "famiglia": "Phallaceae",
   "sinonimi": [
     {
       "nome": "Phallus indusiatus",
       "nota": "Indicato come sinonimo da una revisione; nei riassunti designa però un gruppo (P. indusiatus sensu lato) che una fonte descrive con più specie non risolte."
-    },
-    {
-      "nome": "Phallus luteus",
-      "nota": "Uno studio scrive «previously known as Dictyophora indusiata»; la relazione nomenclaturale va confermata con una fonte tassonomica."
     }
   ],
   "nomiComuni": {
@@ -23,12 +19,12 @@
     "zh": [
       {
         "hanzi": "da verificare",
-        "pinyin": "Zhu-Sūn"
+        "pinyin": "Zhu-Sūn (grafia della fonte; forma standard da verificare)"
       }
     ],
     "ja": []
   },
-  "notaTassonomica": "Gruppo Phallus indusiatus sensu lato con specie non risolte: una fonte descrive tre nuove specie nel gruppo brasiliano e funghi «del bambù» thailandesi non identificati. D. rubrovolvata (Phallus rubrovolvatus) e P. echinovolvatus sono specie diverse: gli studi su di esse non sono attribuiti a questa scheda. Nomi italiano e giapponese non sono confermati.",
+  "notaTassonomica": "Gruppo Phallus indusiatus sensu lato con specie non risolte: una fonte descrive tre nuove specie nel gruppo brasiliano e funghi «del bambù» thailandesi non identificati. D. rubrovolvata (Phallus rubrovolvatus) e P. echinovolvatus sono specie diverse: gli studi su di esse non sono attribuiti a questa scheda. Nomi italiano e giapponese non sono confermati. Phallus luteus: uno studio lo definisce «previously known as Dictyophora indusiata»; non è trattato come sinonimo e i dati su di esso (acidi fallaci) non sono attribuiti a questa scheda.",
   "fontiNota": [
     "cabral2019",
     "lee2020-32472053",
@@ -116,7 +112,7 @@
         "slug": "beta-glucani",
         "nome": "Glucano β-(1→3) con rami β-(1→6), a tripla elica",
         "classe": "Polisaccaridi",
-        "note": "Struttura riportata per il polisaccaride DI e in una revisione; vale per il preparato studiato. Il polisaccaride a tripla elica PD3 (e la forma rigenerata RPD3) non è citotossico su cellule S-180 in vitro ma mostra attività antitumorale nel topo.",
+        "note": "Struttura β-(1→3) con rami β-(1→6), a tripla elica, riportata per il polisaccaride DI e in una revisione; vale per il preparato studiato. Il polisaccaride a tripla elica PD3 (e la forma rigenerata RPD3) non è citotossico su cellule S-180 in vitro ma mostra attività antitumorale nel topo; la sua struttura glicosidica non è riportata nel riassunto.",
         "fonti": [
           "fu2015",
           "habtemariam2019",
@@ -135,12 +131,11 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Sesquiterpenoidi (idrossi-albaflavenone) e acidi fallaci A e B",
+        "nome": "Sesquiterpenoidi (idrossi-albaflavenone)",
         "classe": "Terpenoidi",
-        "note": "Due sesquiterpenoidi con attività antinfiammatoria in vitro (inibizione di TNF-α e NO); gli acidi fallaci sono isolati da Phallus luteus, indicato come ex D. indusiata, con saggio sull'α-glucosidasi (dato numerico non nel riassunto).",
+        "note": "Due sesquiterpenoidi con attività antinfiammatoria in vitro (inibizione di TNF-α e NO). Gli acidi fallaci A e B sono stati isolati da Phallus luteus e non sono attribuiti a questa scheda.",
         "fonti": [
-          "zhang2023-35929891",
-          "lee2020-32472053"
+          "zhang2023-35929891"
         ]
       },
       {
@@ -194,7 +189,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con stress cronico lieve: la polvere orale migliora le prestazioni cognitive (dose non riportata); topi con alcol cronico: effetto sulla degenerazione delle cellule di Purkinje; ratti con tossicità da arsenico: modulazione delle proteine epatiche.",
+        "sintesi": "Topi con stress cronico lieve: la polvere orale migliora le prestazioni cognitive (dose non riportata); topi con alcol cronico: effetto sulla degenerazione delle cellule di Purkinje; ratti con tossicità da arsenico: modulazione delle proteine epatiche (questi ultimi due studi: specie non indicata nel titolo, Dictyophora sp.).",
         "fonti": [
           "prathumtet2026",
           "zhang2025b-40223353",
@@ -203,7 +198,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule tumorali: MCF-7 con complesso polisaccaride-zinco (vitalità 18,1% a 250 µg/mL); HCC-LM3 a 2,5 mg/mL per 24-72 ore; osteosarcoma S-180 con apoptosi; MCF-7 con estratto di Phallus indusiatus e lapatinib (sinergia, dati numerici non letti); fibroblasti associati al tumore prostatico con il polisaccaride ZSP4; nanoparticelle di selenio funzionalizzate (effetto non del solo fungo).",
+        "sintesi": "Cellule tumorali: MCF-7 con complesso polisaccaride-zinco (vitalità 18,1% a 250 µg/mL); HCC-LM3 a 2,5 mg/mL per 24-72 ore (specie non indicata nel titolo: Dictyophora sp.); cellule di sarcoma murino S-180 (definite «osteosarcoma» nel titolo) con apoptosi; MCF-7 con estratto di Phallus indusiatus e lapatinib (sinergia, dati numerici non letti); fibroblasti associati al tumore prostatico con il polisaccaride ZSP4; nanoparticelle di selenio funzionalizzate (effetto non del solo fungo).",
         "fonti": [
           "liao2015a",
           "hu2020",
@@ -216,7 +211,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Epatociti L-02 con arsenito (meno apoptosi e mitofagia); macrofagi RAW 264.7; estratti di uovo immaturo su macrofagi e fibroblasti (collagene, MMP-2); NGF e attività antiossidante.",
+        "sintesi": "Epatociti L-02 con arsenito (meno apoptosi e mitofagia; specie non indicata nel titolo: Dictyophora sp.); macrofagi RAW 264.7; estratti di uovo immaturo su macrofagi e fibroblasti (collagene, MMP-2); NGF e attività antiossidante.",
         "fonti": [
           "hu2021",
           "hu2022-35566158",
@@ -240,11 +235,10 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Attività antitumorale in un modello murino S-180 e citotossicità su linee tumorali in vitro; nessun dato sull'uomo.",
+        "sintesi": "Attività antitumorale in un modello murino S-180 e citotossicità su linee tumorali in vitro (alcuni studi su «Dictyophora» senza specie nel titolo); nessun dato sull'uomo.",
         "fonti": [
           "deng2013",
           "liao2015a",
-          "hu2020",
           "zhong2013"
         ],
         "onco": true
@@ -286,7 +280,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo alimentare coltivato in Cina. Non sono riportati effetti avversi umani, ma non esistono studi sull'uomo. I dati preclinici non segnalano tossicità per il polisaccaride, anche se molti riassunti non riportano dati di tossicità. In un'analisi di nove funghi commestibili cinesi la specie risulta fra le principali fonti di rischio per i metalli pesanti.",
+    "sintesi": "Fungo alimentare coltivato in Cina. Non sono riportati effetti avversi umani, ma non esistono studi sull'uomo né studi di tossicità dedicati; i riassunti letti non riportano effetti tossici. In un'analisi di nove funghi commestibili cinesi la specie risulta fra le principali fonti di rischio per i metalli pesanti.",
     "controindicazioni": [
       {
         "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
