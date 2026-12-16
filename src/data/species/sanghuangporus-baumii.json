@@ -1,0 +1,279 @@
+{
+  "nomeScientifico": "Sanghuangporus baumii",
+  "autoreTassonomico": "(Pilát) L.W. Zhou & Y.C. Dai (titolo di uno studio del 2023); basionimo Phellinus baumii Pilát",
+  "famiglia": "Hymenochaetaceae (indicata per Phellinus baumii in uno studio; per il genere da verificare)",
+  "sinonimi": [
+    {
+      "nome": "Phellinus baumii",
+      "nota": "Nome molto diffuso nella letteratura PubMed; il genere è stato spostato in Sanghuangporus (confermato da due fonti recenti)."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [
+      {
+        "hanzi": "桑黄",
+        "pinyin": "sāng huáng"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome cinese «桑黄 (Sanghuang)» è generico per un gruppo di specie, non specifico di S. baumii. S. subbaumii è stata descritta come specie nuova nel 2021 e separata da S. baumii: gli studi precedenti con i nomi P. baumii o S. baumii possono riguardare altre specie, e più della metà delle sequenze ITS «Sanghuang» in GenBank risultavano etichettate male secondo lo studio di revisione. «Inonotus baumii» compare in alcuni lavori tecnici ma non è confermato come sinonimo formale. «Meshimakobu» (giapponese) e «sanghwang» (coreano) nei riassunti letti sono riferiti a Phellinus linteus (scheda Inonotus linteus), non a S. baumii: non attribuiti. «Mokhwang» non è stato cercabile in PubMed. I dati di S. sanghuang, di Phellinus linteus e di P. gilvus non sono attribuiti a questa scheda (uno studio sul polmone confronta estratti di P. gilvus e P. baumii senza separarli).",
+  "fontiNota": [
+    "shen2021",
+    "wang2023-36836356",
+    "du2007"
+  ],
+  "sintesi": "Fungo legnoso dell'Asia orientale, indicato come uno dei «Sanghuang»: nome che copre più specie, con rischio di scambio alto. Gli usi tradizionali (cinese, coreano) sono citati solo in rassegne moderne, senza testi classici letti. La ricerca è preclinica: polifenoli (osmundacetone, hispidina) e polisaccaridi con attività antitumorale, immunomodulante, antinfiammatoria e metabolica in cellule e nel topo. Non ci sono studi sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo legnoso; uno studio lo descrive su gelso; ceppo selvatico raccolto in una riserva naturale dello Heilongjiang.",
+    "substrato": "Legno; coltivato su segatura o su tronchi.",
+    "distribuzione": "Asia orientale; ceppi selvatici studiati in Cina.",
+    "coltivazione": "Coltivazione su segatura o su tronchi; colture in fermentazione liquida e solida."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Parte più studiata: polifenoli, polisaccaridi, flavonoidi, triterpenoidi."
+    },
+    {
+      "parte": "Micelio e brodo di fermentazione",
+      "nota": "Polisaccaridi, fenoli e terpenoidi in coltura."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "coreana",
+      "sintesi": "Uno studio moderno riporta l'uso del fungo nelle medicine tradizionali coreane per rafforzare la salute e prolungare la vita; è una citazione di fonte moderna, il testo coreano originale non è stato letto. Certezza media.",
+      "usi": [
+        {
+          "uso": "Rafforzare la salute e prolungare la vita (citazione di fonte moderna).",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "lee2017"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una fonte moderna cita genericamente l'uso nella medicina tradizionale cinese; un'altra riferisce l'uso in Asia per diabete, ipertensione, ipercolesterolemia e cancro, senza testo classico né dose; una terza cita l'uso in medicina popolare per diverse malattie e per malattia infiammatoria intestinale e gastroenterite, senza tradizione di origine. Il nome «Sanghuang» designa più specie: l'attribuzione alla sola S. baumii è da confermare. Certezza bassa.",
+      "usi": [
+        {
+          "uso": "Diabete, ipertensione, ipercolesterolemia e cancro (rassegna introduttiva moderna; senza testo classico né dose).",
+          "aree": [
+            "metabolico",
+            "oncologico"
+          ],
+          "fonti": [
+            "ullah2021"
+          ],
+          "onco": true
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in PubMed per testi classici (Shennong Bencao Jing, Bencao Gangmu, Donguibogam, kampo, Honzo) né per tradizioni ayurvedica, tibetana, unani, europea, russa o sciamanica; i riscontri sono solo generici e di fonti moderne, e il nome «Sanghuang» designa più specie.",
+    "Natura, sapore, meridiano, preparazione e dose tradizionali: non riportati nei riassunti letti.",
+    "Nomi giapponesi e coreani specifici non confermati; nome «Inonotus baumii» e sinonimia con Phellinus baumii: da verificare su Index Fungorum o MycoBank.",
+    "Identità della specie: gli studi anteriori al 2021 possono non distinguere S. baumii da S. subbaumii; il metodo di identificazione di ogni studio va letto.",
+    "Studi sull'uomo: nessuno. Uno studio usa la flora intestinale di pazienti con diabete di tipo 2 in fermentazione in vitro: non è uno studio su persone che assumono il fungo.",
+    "Oncologia: nessuno studio su pazienti; solo cellule e topo.",
+    "Dosi e preparati non standardizzati; molti studi confrontano estratti di colture, non composti puri.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (PPB, PPB-2, SHPS-1, PBMP_1)",
+        "classe": "Polisaccaridi",
+        "note": "Attività antitumorale e immunomodulante in vitro (PPB su cellule HeLa e SGC-7901, G0/G1 e S), ipoglicemizzante ed epatoprotettiva nel topo (PPB-2), antinfiammatoria in vitro. Struttura variabile tra lotti e fonti.",
+        "fonti": [
+          "liu2016",
+          "zhang2019-30772409",
+          "sun2021-34127216",
+          "luo2024-39381240"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "hispidina",
+        "nome": "Osmundacetone e hispidina",
+        "classe": "Polifenoli",
+        "note": "Componenti principali del polifenolo PBP: induce apoptosi e arresto del ciclo cellulare in cellule A549 senza citotossicità significativa su HEK293 (in vitro); verificato in studi sul cancro del colon con farmacologia di rete.",
+        "fonti": [
+          "liuX2022",
+          "liuX2023"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Phellibaumine, phelligridina D, davallialattone",
+        "classe": "Polifenoli",
+        "note": "Phellibaumine e derivati dell'hispidina inibiscono NF-κB in vitro; phelligridina D antinfiammatoria; davallialattone antiossidante in vitro.",
+        "fonti": [
+          "wu2011-21531558",
+          "kim2018",
+          "yi2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Triterpenoidi, flavonoidi e sesquiterpeni (bauminene)",
+        "classe": "Vari",
+        "note": "Triterpenoidi citati come attivi; flavonoidi in mezzo definito; bauminene e altri sesquiterpeni inibitori dell'alfa-glucosidasi in vitro.",
+        "fonti": [
+          "tong2025",
+          "wangS2022",
+          "hu2025-38179617",
+          "zheng2025-39952578"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "In cellule tumorali un polifenolo induce apoptosi e arresto del ciclo cellulare, un polisaccaride inibisce la proliferazione di HeLa e SGC-7901 e un estratto acquoso induce autofagia nel topo con tumore di cervice. Dati preclinici.",
+        "fonti": [
+          "liuX2022",
+          "liu2016",
+          "wu2023-36779533"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore U14 di cervice: estratto acquoso 400 mg/kg inibisce la crescita del 67,4%. Topi con melanoma A375: effetto antitumorale di un estratto (dose e risultato quantitativo non letti).",
+        "fonti": [
+          "wu2023-36779533",
+          "yang2020-32479007"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi diabetici (streptozotocina, 10 settimane): l'estratto riduce peso e glicemia a digiuno; fenoli del corpo fruttifero coltivato in topi diabetici. Topi con dieta ricca di grassi, 500 mg/kg per 12 settimane: minore aumento di peso e lipidi epatici. Topi con danno epatico: PPB-2 previene l'aumento di ALT, AST, colesterolo, trigliceridi e bilirubina. Topi immunosoppressi da ciclofosfamide, 50-400 mg/kg per 6 settimane: miglior risposta immunitaria.",
+        "fonti": [
+          "zheng2023",
+          "yang2021-33920885",
+          "noh2011",
+          "zhang2019-30772409",
+          "yoo2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule A549, HeLa, SGC-7901 e di colon; macrofagi RAW264.7 e cellule MH-S (riduzione di iNOS, COX-2 e citochine); estratto di acetato di etile sinergico con alcuni beta-lattamici contro MRSA.",
+        "fonti": [
+          "liuX2022",
+          "liuX2023",
+          "liu2016",
+          "zhang2017",
+          "yayeh2012",
+          "ullah2021",
+          "hong2016"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Inibizione di tumori nel topo e di cellule in vitro; nessun dato sull'uomo.",
+        "fonti": [
+          "wu2023-36779533",
+          "yang2020-32479007",
+          "liuX2022"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Minore glicemia e peso nel topo diabetico e con dieta ricca di grassi.",
+        "fonti": [
+          "zheng2023",
+          "noh2011"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Miglior risposta immunitaria nel topo con ciclofosfamide; effetti antinfiammatori in cellule.",
+        "fonti": [
+          "yoo2020",
+          "yayeh2012"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione del fegato nel topo con polisaccaride PPB-2.",
+        "fonti": [
+          "zhang2019-30772409"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo: tutte le prove sono in vitro o sull'animale.",
+      "Identità della specie non sempre verificata (S. subbaumii separata solo nel 2021).",
+      "Dosi e preparati non standardizzati.",
+      "Nessun testo classico letto.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessuna controindicazione, interazione o caso clinico documentati nelle fonti lette, perché non esistono studi clinici: il dato è assente, non negativo. Nei test in vitro bassa tossicità; non ci sono dati di tossicità acuta o cronica nell'animale. Il rischio principale è l'identità della specie.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata. Un estratto è sinergico con alcuni beta-lattamici contro MRSA solo in vitro. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "hong2016"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Bassa tossicità in vitro per il polisaccaride PPB e nessuna citotossicità significativa su HEK293 per il polifenolo PBP; nessun dato di tossicità acuta o cronica nell'animale nei riassunti letti.",
+        "fonti": [
+          "liu2016",
+          "liuX2022"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio alto: il nome «Sanghuang» e i nomi Phellinus baumii, Inonotus baumii e Phellinus linteus sono usati per specie diverse; S. subbaumii è stata separata solo nel 2021 e più della metà delle sequenze ITS «Sanghuang» in GenBank risultavano etichettate male. Prodotti commerciali «Sanghuang» possono non essere S. baumii."
+  },
+  "termini": [
+    "polisaccaridi",
+    "hispidina",
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "sanghuangporus-baumii"
+}

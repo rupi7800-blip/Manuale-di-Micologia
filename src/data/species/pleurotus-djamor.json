@@ -1,0 +1,250 @@
+{
+  "nomeScientifico": "Pleurotus djamor",
+  "autoreTassonomico": "(Rumph. ex Fr.) Boedijn, come riportato nel titolo di uno studio",
+  "famiglia": "Da verificare (Pleurotaceae non confermata dalle fonti lette)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Pink oyster mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome djamor indica un complesso tassonomicamente instabile: studi di tassonomia includono nel complesso materiali identificati come P. flabellatus e P. salmoneostramineus, mentre uno studio del 2026 tratta P. salmoneostramineus come specie a sé; P. sinensis è stata descritta come specie nuova nel complesso. Per questo i record con i nomi flabellatus, salmoneostramineus, ostreatoroseus, parsonsiae, opuntiae e con i nomi varietali («var. roseus», «var. fuscopruinosus») non sono attribuiti a questa scheda, salvo dove indicato con la cautela «nominato come…». La cromoproteina rosa e gli studi sul virus OMSV, citati con altri nomi, non sono attribuiti. Nomi cinesi, giapponesi, coreani e italiani non sono confermati.",
+  "fontiNota": [
+    "zervakis2019",
+    "zeng2025-41426200",
+    "haroluna2019"
+  ],
+  "sintesi": "Fungo rosa coltivato in zone tropicali e subtropicali, di cui l'unico uso tradizionale documentato è alimentare, in Messico. La ricerca è preclinica: polisaccaridi e steroli con attività antiossidante e citotossica su cellule tumorali in vitro, polisaccaridi del micelio protettivi per reni e invecchiamento nel topo, riduzione del colesterolo nel ratto con un materiale nominato P. salmoneostramineus. Non esistono studi clinici. I rischi documentati riguardano la contaminazione del substrato (metalli, fluoro, selenio).",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Legno morto per un ceppo selvatico; in coltivazione trucioli di segatura, bagassa di canna, foglie di banana, paglia di grano e di riso, cocco.",
+    "distribuzione": "Complesso diffuso nelle regioni tropicali e subtropicali con distribuzione cosmopolita (materiale di Kenya e Nigeria citato); segnalazioni in India, Thailandia e Messico.",
+    "coltivazione": "Fruttificazione a 25-28 °C e umidità 70-80%, maturazione in 4-5 giorni su segatura; coltivazione su substrati agricoli di scarto."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Usato negli studi alimentari e di estrazione."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Fonte di polisaccaridi acetilati e fosforilati e di estratti antimicrobici."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Un'indagine etnomicologica in Messico (comunità Wixarika e meticci di Villa Guerrero, Jalisco; interviste semi-strutturate a 37 persone per comunità) riporta P. djamor tra i funghi preferiti per l'alimentazione, insieme a Volvariella bombycina, più di altri alimenti compresa la carne. Il dato è dichiarativo; il nome wixarika non è riportato e non è documentato con campioni che la specie intervistata fosse proprio P. djamor. Nessun uso medicinale descritto. Certezza media per l'uso alimentare.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici cinesi (Shennong Bencao Jing, Bencao Gangmu, Mingyi Bielu), giapponesi (kampo, Honzo), coreani (Donguibogam), ayurvedici, tibetani, unani, europei (Dioscoride, Plinio, erbari), russi, sciamanici o taiwanesi; l'unico riscontro è alimentare in Messico. Nessun riscontro per Asia, Africa e Oceania: da cercare nella letteratura non indicizzata.",
+    "Nomi cinesi, giapponesi, coreani e italiani; famiglia: non confermati.",
+    "Sinonimia con P. flabellatus e P. salmoneostramineus, rango delle varietà: da chiarire con fonte tassonomica; molti record con questi nomi non sono attribuiti alla specie.",
+    "Studi sull'uomo: nessuno (nessuno studio randomizzato, osservazionale o revisione sistematica su P. djamor). I soli dati sull'uomo riguardano l'esposizione ambientale (metalli, fluoro, selenio).",
+    "Oncologia: solo studi in vitro su linee cellulari; nessun dato clinico né sull'interazione con terapie oncologiche.",
+    "Dosi e numero di animali non riportati in diversi riassunti; titoli e autori troncati in alcune fonti: da verificare su PubMed.",
+    "Fonti lette solo come riassunto; circa 100 record di PubMed per il nome, ne sono stati letti circa 40."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "β-(1→3)-glucano insolubile in acqua (PS)",
+        "classe": "Polisaccaridi",
+        "note": "Massa circa 9,16×10^4 Da; da micelio o corpo fruttifero; in vitro distrugge circa il 50% delle cellule di carcinoma ovarico PA1 a 100 µg/mL.",
+        "fonti": [
+          "maity2019"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride idrosolubile (PDP)",
+        "classe": "Polisaccaridi",
+        "note": "Estrazione con acqua calda a 82,08 °C, resa 6,09%; inibisce del 53,09% le cellule L929 (fibroblasti) e del 57,58% le B16-F10 (melanoma murino) a 100 µg/mL: effetto non selettivo.",
+        "fonti": [
+          "govindan2026"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi del micelio acetilato (AMPS) e fosforilato (PMPS)",
+        "classe": "Polisaccaridi",
+        "note": "AMPS: acetilazione 0,54, massa media 3,61×10^5 Da. PMPS: fosfato 15,22%, acido galatturonico 13,01% e glucosio 85,82%.",
+        "fonti": [
+          "li2019-31344969",
+          "li2021-33359803"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Steroli (ergosta-5,7,22-trien-3β-olo, 5,8-epidiossi-ergosta-6,22-dien-3β-olo)",
+        "classe": "Steroli",
+        "note": "Isolati dalla varietà roseus (rango da verificare); antiossidanti in vitro comparabili all'α-tocoferolo; inducono apoptosi in cellule MDA-MB-231 ed EL4.",
+        "fonti": [
+          "jagadeesh2020"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Polisaccaridi e steroli sono citotossici su linee tumorali in vitro (PA1, MDA-MB-231, EL4, MCF7, B16-F10); sulle cellule MCF7 un estratto di micelio dà inibizione del 55,72% a 125 µg/mL. Dati in vitro, non selettivi in tutti i casi.",
+        "fonti": [
+          "maity2019",
+          "jagadeesh2020",
+          "govindan2026",
+          "illuri2022"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con invecchiamento da D-galattosio: il polisaccaride acetilato migliora indicatori antiossidanti e riduce il danno a fegato, rene e cervello. Topi con insufficienza renale da adenina: il polisaccaride fosforilato migliora danno renale e fibrosi, «senza effetti tossici collaterali» secondo l'abstract. Dosi e numero non nei riassunti.",
+        "fonti": [
+          "li2019-31344969",
+          "li2021-33359803"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Sprague-Dawley ipercolesterolemici con dieta al 5% di polvere di corpo fruttifero (materiale nominato P. salmoneostramineus nel riassunto; specie da verificare): riduzione di colesterolo totale, trigliceridi e LDL; nessun effetto avverso sui parametri epatici e renali. Ratti Wistar con 100, 250 o 500 mg/kg per bocca per 3 settimane, confronto con fluoxetina 20 mg/kg (test di comportamento; risultati non letti nel dettaglio). Topi CD-1 con 2 mg/g di mangime per 40 giorni: nessun miglioramento della memoria a lungo termine (lo ha ottenuto solo Hericium erinaceus).",
+        "fonti": [
+          "yoon2012",
+          "trofimiuk2025",
+          "fijalkowska2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Mosche della frutta con dieta al 5 e 20% di funghi: il ceppo ECS-0142 ha il maggior potere antiossidante, ma alte concentrazioni riducono la durata della vita (modello insetto). Un estratto acquoso del micelio è attivo contro i coccidi del coniglio (ocisti vitali 30,3% contro 93% del controllo, 23,1% con toltrazuril, a 10 µg/mL). Estratti idroalcolici letali per le larve di Haemonchus contortus (98,7% a 320 mg/mL).",
+        "fonti": [
+          "sanchez2015",
+          "dunstand2026",
+          "pinedaalegria2017"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali (PA1, MDA-MB-231, EL4, MCF7, B16-F10, A549, SW480); attività antimicrobica, antiossidante e protettiva del DNA di estratti da substrati diversi; estratto con attività ipoglicemizzante su epatociti di pollo; polisaccaridi antiossidanti e antinfiammatori.",
+        "fonti": [
+          "illuri2022",
+          "inci2023",
+          "nayak2021",
+          "phonemany2025",
+          "maity2019",
+          "jagadeesh2020"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità su linee tumorali in vitro, in parte non selettiva; nessun dato in vivo né sull'uomo.",
+        "fonti": [
+          "maity2019",
+          "jagadeesh2020",
+          "govindan2026"
+        ],
+        "onco": true
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Minore danno renale e fibrosi nel topo con insufficienza da adenina (polisaccaride fosforilato).",
+        "fonti": [
+          "li2021-33359803"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di colesterolo e trigliceridi nel ratto con un materiale nominato P. salmoneostramineus.",
+        "fonti": [
+          "yoon2012"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "preclinica",
+        "sintesi": "Attività antiossidante e riduzione del danno da invecchiamento indotto nel topo.",
+        "fonti": [
+          "li2019-31344969"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo: tutte le prove sono in vitro, sull'animale o di composizione.",
+      "Tassonomia instabile: molti studi potrebbero riguardare specie diverse del complesso.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Nessun uso medicinale tradizionale documentato.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessuna controindicazione o interazione documentata nell'uomo, perché non esistono studi clinici. Nel topo e nel ratto dei riassunti letti non risultano effetti avversi significativi. Il rischio documentato è la contaminazione del substrato: il fungo accumula cadmio, piombo, selenio e fluoro dal substrato.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati in vitro; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata e nessuno studio di combinazione con chemioterapici, anticoagulanti o altri farmaci. L'assenza di dati non equivale a sicurezza.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nei topi e nei ratti dei riassunti letti nessun effetto avverso significativo; il polisaccaride PDP è però citotossico anche su fibroblasti L929 (53,09% a 100 µg/mL): non selettivo.",
+        "fonti": [
+          "li2021-33359803",
+          "yoon2012",
+          "govindan2026"
+        ]
+      },
+      {
+        "testo": "Metalli pesanti: negli esemplari del Rajaji National Park (India) valori medi di cadmio 0,08, cromo 0,64, rame 14,77, ferro 27,15, manganese 8,73 e zinco 15,76 mg/kg di sostanza secca, inferiori a quelli di P. ostreatus dello stesso sito. In coltura su substrato arricchito, i due Pleurotus insieme (P. ostreatus e P. djamor) hanno selenio 19-205 µg/g, cadmio 4,5-18,8 µg/g e piombo 1,6-7,0 µg/g; il valore non è separato per specie.",
+        "fonti": [
+          "siric2022",
+          "deoliveira2022"
+        ]
+      },
+      {
+        "testo": "Fluoro: P. djamor accumula fluoruro dal substrato e la sua crescita diminuisce sotto stress da fluoruro, a differenza di P. ostreatus.",
+        "fonti": [
+          "de2026"
+        ]
+      }
+    ],
+    "note": "Il rischio è legato alla contaminazione del substrato, non a una tossicità intrinseca documentata. Il nome djamor è usato anche per materiali di altre specie del complesso: i dati di sicurezza possono non valere per tutti."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "steroli"
+  ],
+  "slug": "pleurotus-djamor"
+}

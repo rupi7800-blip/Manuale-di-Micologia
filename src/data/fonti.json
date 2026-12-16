@@ -12501,5 +12501,823 @@
     "pmid": "34375517",
     "verifica": "pubmed",
     "id": "shamaruddin2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zervakis GI, Venturella G, Fryssouli V, Inglese P, Polemis E, Gargano ML, et al. Pleurotus opuntiae revisited - An insight to the phylogeny of dimitic Pleurotus species with emphasis on the P. djamor complex. Fungal Biol. 2019;123(3):188-199.",
+    "anno": "2019",
+    "doi": "10.1016/j.funbio.2018.12.005",
+    "pmid": "30798874",
+    "verifica": "pubmed",
+    "id": "zervakis2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zeng L, Xu YH, Wan LL, Sun YF, Cui BK. Taxonomy and phylogeny of the Pleurotus djamor complex with descriptions of a new species from China. MycoKeys. 2025;126:119-133.",
+    "anno": "2025",
+    "doi": "10.3897/mycokeys.126.162530",
+    "pmid": "41426200",
+    "verifica": "pubmed",
+    "id": "zeng2025-41426200"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Haro-Luna MX, Ruan-Soto F, Guzmán-Dávalos L. Traditional knowledge, uses, and perceptions of mushrooms among the Wixaritari and mestizos of Villa Guerrero, Jalisco, Mexico. IMA Fungus. 2019;10:16.",
+    "anno": "2019",
+    "doi": "10.1186/s43008-019-0014-6",
+    "pmid": "32647620",
+    "verifica": "pubmed",
+    "id": "haroluna2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Maity GN, Maity P, Choudhuri I, Bhattacharyya N, Acharya K, Dalai S, et al. Structural studies of a water insoluble β-glucan from Pleurotus djamor and its cytotoxic effect against PA1, ovarian carcinoma cells. Carbohydr Polym. 2019;222:114990.",
+    "anno": "2019",
+    "doi": "10.1016/j.carbpol.2019.114990",
+    "pmid": "31320072",
+    "verifica": "pubmed",
+    "id": "maity2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Govindan S, Durairaj J, Rajendran G, Padinjarathil H, Ramani P. Polysaccharide from Pleurotus djamor: extraction optimization with response surface methodology, preliminary structure, antioxidant, immunomodulatory [titolo troncato nei metadati: da completare]. Food Sci Biotechnol. 2026;35(4):833-844.",
+    "anno": "2026",
+    "doi": "10.1007/s10068-025-02085-6",
+    "pmid": "41766971",
+    "verifica": "pubmed",
+    "id": "govindan2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Zhao H, Gao Z, Song X, Wang W, Yuan F, et al. The Antioxidant and Anti-Aging Effects of Acetylated Mycelia Polysaccharides from Pleurotus djamor. Molecules. 2019;24(15):2698.",
+    "anno": "2019",
+    "doi": "10.3390/molecules24152698",
+    "pmid": "31344969",
+    "verifica": "pubmed",
+    "id": "li2019-31344969"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Feng Y, Sun W, Kong Y, Jia L. Antioxidation, anti-inflammation and anti-fibrosis effect of phosphorylated polysaccharides from Pleurotus djamor mycelia on adenine-induced [titolo troncato nei metadati: da completare]. Int J Biol Macromol. 2021;170:652-663.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2020.12.159",
+    "pmid": "33359803",
+    "verifica": "pubmed",
+    "id": "li2021-33359803"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jagadeesh R, Babu G, Lakshmanan H, Oh OM, Jang JK, Kong KW, et al. Bioactive Sterol Derivatives Isolated from the Pleurotus djamor var. Roseus Induced Apoptosis in Cancer Cell Lines. Cardiovasc Hematol Agents Med Chem. 2020;18(2):124-134.",
+    "anno": "2020",
+    "doi": "10.2174/1871525718666200303123557",
+    "pmid": "32660409",
+    "verifica": "pubmed",
+    "id": "jagadeesh2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Illuri R, et al. [lista autori completa anomala nei metadati: da verificare]. Bio-prospective potential of Pleurotus djamor and Pleurotus florida mycelial extracts towards Gram positive and Gram negative microbial pathogens causing infectious disease. J Infect Public Health. 2022;15(2):297-306.",
+    "anno": "2022",
+    "doi": "10.1016/j.jiph.2021.10.012",
+    "pmid": "34690095",
+    "verifica": "pubmed",
+    "id": "illuri2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yoon KN, Alam N, Shim MJ, Lee TS. Hypolipidemic and antiatherogenesis effect of culinary-medicinal pink oyster mushroom, Pleurotus salmoneostramineus L. Vass. (higher Basidiomycetes) [titolo troncato nei metadati: da completare]. Int J Med Mushrooms. 2012;14(1):27-36.",
+    "anno": "2012",
+    "doi": "10.1615/intjmedmushr.v14.i1.30",
+    "pmid": "22339705",
+    "verifica": "pubmed",
+    "id": "yoon2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fijałkowska A, Rychlik M, Krakowska A, Muszynska B. Effects of Dietary Supplementation with In Vitro-Cultivated Arboreal Medicinal Mushrooms on Long-Term Memory and Anxiety-Like Behavior of Male Mice. Int J Med Mushrooms. 2023;25(5):49-60.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023047830",
+    "pmid": "37183918",
+    "verifica": "pubmed",
+    "id": "fijalkowska2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sánchez JE, Jiménez-Pérez G, Liedo P. Can consumption of antioxidant rich mushrooms extend longevity?: antioxidant activity of Pleurotus spp. and its effects on Mexican fruit flies (Anastrepha ludens) longevity. Age (Dordr). 2015;37(6):107.",
+    "anno": "2015",
+    "doi": "10.1007/s11357-015-9847-0",
+    "pmid": "26499817",
+    "verifica": "pubmed",
+    "id": "sanchez2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dunstand-Guzmán E, Hallal-Calleros C, Ruiz JJ, Peña-Chora G, Flores-Pérez FI. Anticoccidial in vitro and in vivo effect of Pleurotus djamor against Eimeria spp. of the rabbit Oryctolagus cuniculi. Vet Parasitol. 2026;347:110883.",
+    "anno": "2026",
+    "doi": "10.1016/j.vetpar.2026.110883",
+    "pmid": "42574928",
+    "verifica": "pubmed",
+    "id": "dunstand2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pineda-Alegría JA, Sánchez-Vázquez JE, González-Cortazar M, Zamilpa A, López-Arellano ME, Cuevas-Padilla EJ, et al. The Edible Mushroom Pleurotus djamor Produces Metabolites with Lethal Activity Against the Parasitic Nematode Haemonchus contortus. J Med Food. 2017;20(12):1184-1192.",
+    "anno": "2017",
+    "doi": "10.1089/jmf.2017.0031",
+    "pmid": "28767008",
+    "verifica": "pubmed",
+    "id": "pinedaalegria2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Inci Ş, Akyüz M, Kirbag S. Antimicrobial, Antioxidant, Cytotoxicity and DNA Protective Properties of the Pink Oyster Mushroom, Pleurotus djamor (Agaricomycetes). Int J Med Mushrooms. 2023;25(2):55-66.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2022046706",
+    "pmid": "36749057",
+    "verifica": "pubmed",
+    "id": "inci2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nayak H, Kushwaha A, Behera PC, Shahi NC, Kushwaha KPS, Kumar A, et al. The Pink Oyster Mushroom, Pleurotus djamor (Agaricomycetes): A Potent Antioxidant and Hypoglycemic Agent. Int J Med Mushrooms. 2021;23(12):29-36.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021041411",
+    "pmid": "35381151",
+    "verifica": "pubmed",
+    "id": "nayak2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Phonemany M, Sysouphanthong P, Rujanapun N, Sarker SD, Nahar L, Puttarak P, et al. Identification and therapeutic efficacy of Pleurotus djamor var fuscopruinosus. Sci Rep. 2025;15(1):18929.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-02900-4",
+    "pmid": "40442098",
+    "verifica": "pubmed",
+    "id": "phonemany2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Širić I, Kumar P, Adelodun B, Abou Fayssal S, Bachheti RK, Bachheti A, et al. Risk Assessment of Heavy Metals Occurrence in Two Wild Edible Oyster Mushrooms (Pleurotus spp.) Collected from Rajaji National Park. J Fungi (Basel). 2022;8(10):1007.",
+    "anno": "2022",
+    "doi": "10.3390/jof8101007",
+    "pmid": "36294572",
+    "verifica": "pubmed",
+    "id": "siric2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "de Oliveira AP, Naozuka J, Landero-Figueroa JA. The protective role of selenium against uptake and accumulation of cadmium and lead in white oyster (Pleurotus ostreatus) and pink oyster (Pleurotus djamor) mushrooms. Food Addit Contam Part A Chem Anal Control Expo Risk Assess. 2022;39(3):508-524.",
+    "anno": "2022",
+    "doi": "10.1080/19440049.2022.2026494",
+    "pmid": "35113771",
+    "verifica": "pubmed",
+    "id": "deoliveira2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "De A, Sarkar J, Das D, Mridha D, Let M, Gangopadhyay B, et al. Bioaccumulation and nutritional impact of fluoride in Pleurotus ostreatus and Pleurotus djamor with human health risk assessment. Biometals. 2026;39(5):1649-1668.",
+    "anno": "2026",
+    "doi": "10.1007/s10534-026-00820-y",
+    "pmid": "42043773",
+    "verifica": "pubmed",
+    "id": "de2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Ding D, Wang H, Liang J, Su C, Zhang M, Jiao F, et al. Genomic analysis of Inonotus hispidus provides insights into its medicinal properties and evolutionary dynamics. Sci Rep. 2025;15(1):23031.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-05528-6",
+    "pmid": "40594532",
+    "verifica": "pubmed",
+    "id": "ding2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Tang S, Jin L, Lei P, Shao C, Wu S, Yang Y, et al. Whole-genome assembly and analysis of a medicinal fungus: Inonotus hispidus. Front Microbiol. 2022;13:967135.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.967135",
+    "pmid": "36147857",
+    "verifica": "pubmed",
+    "id": "tang2022-36147857"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang Q, Bao H, Li Z. Genomic comparison between two Inonotus hispidus strains isolated from growing in different tree species. Front Genet. 2023;14:1221491.",
+    "anno": "2023",
+    "doi": "10.3389/fgene.2023.1221491",
+    "pmid": "37519891",
+    "verifica": "pubmed",
+    "id": "wang2023-37519891"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Gafforov Y, Yarasheva M, Wang XW, Rašeta M, Rakhimova Y, Kyzmetova L, et al. Annotated Checklist of Poroid Hymenochaetoid Fungi in Central Asia: Taxonomic Diversity, Ecological Roles, and Potential Distribution Patterns. J Fungi (Basel). 2025;11(1):37.",
+    "anno": "2025",
+    "doi": "10.3390/jof11010037",
+    "pmid": "39852456",
+    "verifica": "pubmed",
+    "id": "gafforov2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tang SJ, Shao CX, Yang Y, Ren R, Jin L, Hu D, et al. The antitumor effect of mycelia extract of the medicinal macrofungus Inonotus hispidus on HeLa cells via the mitochondrial-mediated pathway. J Ethnopharmacol. 2023;311:116407.",
+    "anno": "2023",
+    "doi": "10.1016/j.jep.2023.116407",
+    "pmid": "37001769",
+    "verifica": "pubmed",
+    "id": "tang2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Z, Bao H. Anti-tumor effect of Inonotus hispidus petroleum ether extract in H22 tumor-bearing mice and analysis its mechanism by untargeted metabonomic. J Ethnopharmacol. 2022;285:114898.",
+    "anno": "2022",
+    "doi": "10.1016/j.jep.2021.114898",
+    "pmid": "34906637",
+    "verifica": "pubmed",
+    "id": "li2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Z, Bao H. Deciphering key regulators of Inonotus hispidus petroleum ether extract involved in anti-tumor through whole transcriptome and proteome analysis in H22 tumor-bearing mice model. J Ethnopharmacol. 2022;296:115468.",
+    "anno": "2022",
+    "doi": "10.1016/j.jep.2022.115468",
+    "pmid": "35718054",
+    "verifica": "pubmed",
+    "id": "li2022a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han C, Bao H. Therapeutic effects and mechanisms of Inonotus hispidus extract and active monomer compounds in a rat mammary gland hyperplasia model. J Ethnopharmacol. 2024;319(Pt 2):117274.",
+    "anno": "2024",
+    "doi": "10.1016/j.jep.2023.117274",
+    "pmid": "37797875",
+    "verifica": "pubmed",
+    "id": "han2024-37797875"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li J, Bao H, Jia S, Huo H, Hu D, Yin H. Mechanism of Inonotus hispidus in treating melasma: integrated in vivo, in vitro, network pharmacology and untargeted metabolomics investigation. J Ethnopharmacol. 2026;364:121530.",
+    "anno": "2026",
+    "doi": "10.1016/j.jep.2026.121530",
+    "pmid": "41831739",
+    "verifica": "pubmed",
+    "id": "li2026-41831739"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zan LF, Qin JC, Zhang YM, Yao YH, Bao HY, Li X. Antioxidant hispidin derivatives from medicinal mushroom Inonotus hispidus. Chem Pharm Bull (Tokyo). 2011;59(6):770-772.",
+    "anno": "2011",
+    "pmid": "21628917",
+    "verifica": "pubmed",
+    "id": "zan2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Benarous K, Serseg T, Mermer A, Tahmasebifar A, Boulebd H, Linani A. Exploring the Anti-Cancer Potential of Hispidin: A Comprehensive in Silico and in Vitro Study on Human Osteosarcoma Saos2 Cells. Chem Biodivers. 2024;21(5):e202301833.",
+    "anno": "2024",
+    "doi": "10.1002/cbdv.202301833",
+    "pmid": "38456582",
+    "verifica": "pubmed",
+    "id": "benarous2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Machado-Carvalho L, Martins T, Aires A, Marques G. Optimization of Phenolic Compounds Extraction and Antioxidant Activity from Inonotus hispidus Using Ultrasound-Assisted Extraction Technology. Metabolites. 2023;13(4):524.",
+    "anno": "2023",
+    "doi": "10.3390/metabo13040524",
+    "pmid": "37110182",
+    "verifica": "pubmed",
+    "id": "machado2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Benarous K, Benali FZ, Bekhaoua IC, Yousfi M. Novel potent natural peroxidases inhibitors with in vitro assays, inhibition mechanism and molecular docking of phenolic compounds and alkaloids. J Biomol Struct Dyn. 2021;39(18):7168-7180.",
+    "anno": "2021",
+    "doi": "10.1080/07391102.2020.1808073",
+    "pmid": "32799732",
+    "verifica": "pubmed",
+    "id": "benarous2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kou RW, Du ST, Xia B, Zhang Q, Yin X, Gao JM. Phenolic and Steroidal Metabolites from the Cultivated Edible Inonotus hispidus Mushroom and Their Bioactivities. J Agric Food Chem. 2021;69(2):668-675.",
+    "anno": "2021",
+    "doi": "10.1021/acs.jafc.0c06822",
+    "pmid": "33398984",
+    "verifica": "pubmed",
+    "id": "kou2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang S, Bao H, Wang H, Li Q. Anti-tumour Effect and Pharmacokinetics of an Active Ingredient Isolated from Inonotus hispidus. Biol Pharm Bull. 2019;42(1):10-17.",
+    "anno": "2019",
+    "doi": "10.1248/bpb.b18-00343",
+    "pmid": "30606981",
+    "verifica": "pubmed",
+    "id": "yang2019-30606981"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu X, Wang Q, Wang J, Guo L, Chu Y, Ma C, et al. Structural characterization, chain conformation and immunomodulatory activity of a heteropolysaccharide from Inonotus hispidus. Int J Biol Macromol. 2024;260(Pt 2):129187.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2023.129187",
+    "pmid": "38262551",
+    "verifica": "pubmed",
+    "id": "liu2024-38262551"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Y, Zhang X, Jin X, Li Z, Li L, Zhu Y, et al. Structural characterization of polysaccharide isolated from Inonotus hispidus and its anti-obesity effect based on regulation of the interleukin-17-mediated inflammatory response. Int J Biol Macromol. 2025;291:138975.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2024.138975",
+    "pmid": "39706397",
+    "verifica": "pubmed",
+    "id": "zhang2025-39706397"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jing A, Sun X, Zhou S, Qin J, Li H, Jin H, et al. Inonotus hispidus Polysaccharides Prepared by Graded Ethanol Precipitation Modulate the Gut-Immune Axis in Cyclophosphamide-Induced Immunosuppressed Mice. J Food Sci. 2026;91(8):e71377.",
+    "anno": "2026",
+    "doi": "10.1111/1750-3841.71377",
+    "pmid": "42603126",
+    "verifica": "pubmed",
+    "id": "jing2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu X, Hou R, Yan J, Xu K, Wu X, Lin W, et al. Purification and characterization of Inonotus hispidus exopolysaccharide and its protective effect on acute alcoholic liver injury in mice. Int J Biol Macromol. 2019;129:41-49.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.02.011",
+    "pmid": "30731164",
+    "verifica": "pubmed",
+    "id": "liu2019-30731164"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shen K, Yang J, Xiao J, Liu L, Normakhamatov N, Wang Z. Chitin-glucan nanofibrils from Inonotus hispidus mycelium as Pickering emulsion stabilizers and lipid digestion regulators. Int J Biol Macromol. 2025;321(Pt 3):146338.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.146338",
+    "pmid": "40730301",
+    "verifica": "pubmed",
+    "id": "shen2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Wu W, Zhang F, Hu X, Yuan Y, Wu X, et al. Differences between water-soluble and water-insoluble melanin derived from Inonotus hispidus mushroom. Food Chem X. 2022;16:100498.",
+    "anno": "2022",
+    "doi": "10.1016/j.fochx.2022.100498",
+    "pmid": "36519091",
+    "verifica": "pubmed",
+    "id": "li2022c"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yuan Y, Wu F, Zhang F, Li X, Wu X, Fu J. Hepatoenteric Protective Effect of Melanin from Inonotus hispidus on Acute Alcoholic Liver Injury in Mice. Mol Nutr Food Res. 2023;67(14):e2200562.",
+    "anno": "2023",
+    "doi": "10.1002/mnfr.202200562",
+    "pmid": "37162033",
+    "verifica": "pubmed",
+    "id": "yuan2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang H, Li S, Qu Y, Li L, Li Y, Wang D. Anti-Colorectal Cancer Effects of Inonotus hispidus (Bull.: Fr.) P. Karst. Spore Powder through Regulation of Gut Microbiota-Mediated JAK/STAT Signaling. Nutrients. 2022;14(16):3299.",
+    "anno": "2022",
+    "doi": "10.3390/nu14163299",
+    "pmid": "36014805",
+    "verifica": "pubmed",
+    "id": "yang2022-36014805"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wei Y, Liu H, Wang A, Huang Q, Liu R, Yu H, et al. Mechanism of Inonotus hispidus in suppressing renal cell carcinoma proliferation via regulation of the PI3K/AKT/mTOR pathway. Front Pharmacol. 2026;17:1773406.",
+    "anno": "2026",
+    "doi": "10.3389/fphar.2026.1773406",
+    "pmid": "42206177",
+    "verifica": "pubmed",
+    "id": "wei2026-42206177"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Y, Hao J, Liu Z, Li Z, Teng L, Wang D. Inonotus hispidus Protects against Hyperlipidemia by Inhibiting Oxidative Stress and Inflammation through Nrf2/NF-κB Signaling in High Fat Diet Fed Mice. Nutrients. 2022;14(17):3477.",
+    "anno": "2022",
+    "doi": "10.3390/nu14173477",
+    "pmid": "36079733",
+    "verifica": "pubmed",
+    "id": "zhang2022-36079733"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li G, Yu J, Yang Z, Xia X, Zhang G, Li K, et al. Mechanistic analysis of Inonotus hispidus in ameliorating T2DM: Metabolomics and gut microbiota profiling in mice models. Fitoterapia. 2025;187:106910.",
+    "anno": "2025",
+    "doi": "10.1016/j.fitote.2025.106910",
+    "pmid": "41033475",
+    "verifica": "pubmed",
+    "id": "li2025-41033475"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wu Z, Chen J, Kong F, Zhang Y, Yi J, Li Y, et al. Polypeptide of Inonotus hispidus extracts alleviates periodontitis through suppressing inflammatory bone loss. Int J Biol Macromol. 2025;287:138350.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2024.138350",
+    "pmid": "39645101",
+    "verifica": "pubmed",
+    "id": "wu2025-39645101"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin X, Li Z, Zhang Y, Zhu Y, Su L, Song J, et al. Protection of Inonotus hispidus (Bull.) P. Karst. against Chronic Alcohol-Induced Liver Injury in Mice via Its Relieving Inflammation Response. Nutrients. 2023;15(16):3530.",
+    "anno": "2023",
+    "doi": "10.3390/nu15163530",
+    "pmid": "37630721",
+    "verifica": "pubmed",
+    "id": "jin2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao J, Hu D, Bao H, Wang C, Wang Q. Ameliorative effects and mechanisms of Inonotus hispidus on PCOS via regulation of gut microbiota-ovarian metabolism axis and ferroptosis inhibition. J Steroid Biochem Mol Biol. 2026;263:107046.",
+    "anno": "2026",
+    "doi": "10.1016/j.jsbmb.2026.107046",
+    "pmid": "42235858",
+    "verifica": "pubmed",
+    "id": "zhao2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun Z, Li Z, Tan Y, Wang X, Wang C, Dong M, et al. Anti-Gouty Arthritis and Anti-Hyperuricemia Properties of Sanghuangporus vaninii and Inonotus hispidus in Rodent Models. Nutrients. 2022;14(20):4421.",
+    "anno": "2022",
+    "doi": "10.3390/nu14204421",
+    "pmid": "36297105",
+    "verifica": "pubmed",
+    "id": "sun2022-36297105"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu H, Liu J, Ma Z, Li H, Liu X, Zhu D. Integrated Metabolomics, Network Pharmacology, and Molecular Dynamics Simulations Reveal the Potential Anti-Melanoma Mechanisms of Inonotus hispidus. Curr Issues Mol Biol. 2026;48(8). [pagine non riportate nel record]",
+    "anno": "2026",
+    "doi": "10.3390/cimb48080814",
+    "pmid": "42651814",
+    "verifica": "pubmed",
+    "id": "liu2026-42651814"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu C, Niu H, Liu X, Xia X, Zhang G, Liu F, et al. Spectrum-effect relationship between HPLC fingerprints and antitumor activities of Inonotus hispidus. J Chromatogr B. 2025;1265:124766.",
+    "anno": "2025",
+    "doi": "10.1016/j.jchromb.2025.124766",
+    "pmid": "40811888",
+    "verifica": "pubmed",
+    "id": "xu2025-40811888"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu J, Batool Z, Liu L, Wu Y, Wang Z. Biosynthesis of selenium nanoparticles using Inonotus hispidus posing anti-tumor effects. Enzyme Microb Technol. 2027;202:110975. [epub 2026 set 17]",
+    "anno": "2027",
+    "doi": "10.1016/j.enzmictec.2026.110975",
+    "pmid": "42785201",
+    "verifica": "pubmed",
+    "id": "liu2027"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wang ZX, Feng XL, Liu C, Gao JM, Qi J. Diverse Metabolites and Pharmacological Effects from the Basidiomycetes Inonotus hispidus. Antibiotics (Basel). 2022;11(8):1097.",
+    "anno": "2022",
+    "doi": "10.3390/antibiotics11081097",
+    "pmid": "36009965",
+    "verifica": "pubmed",
+    "id": "wang2022-36009965"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Paul M, Kumar Panda M, Thatoi H. Developing Hispolon-based novel anticancer therapeutics against human (NF-κβ) using in silico approach of modelling, docking and protein dynamics. J Biomol Struct Dyn. 2019;37(15):3947-3967.",
+    "anno": "2019",
+    "doi": "10.1080/07391102.2018.1532321",
+    "pmid": "30295165",
+    "verifica": "pubmed",
+    "id": "paul2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sarikurkcu C, Sarikurkcu RT, Akata I, Tepe B. Metal concentration and health risk assessment of fifteen wild mushrooms collected from the Ankara University Campus (Turkey). Environ Sci Pollut Res Int. 2020;27(26):32474-32480.",
+    "anno": "2020",
+    "doi": "10.1007/s11356-020-09530-5",
+    "pmid": "32506407",
+    "verifica": "pubmed",
+    "id": "sarikurkcu2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang H, Ma JX, Wu DM, Gao N, Si J, Cui BK. Identifying Bioactive Ingredients and Antioxidant Activities of Wild Sanghuangporus Species of Medicinal Fungi. J Fungi (Basel). 2023;9(2):242.",
+    "anno": "2023",
+    "doi": "10.3390/jof9020242",
+    "pmid": "36836356",
+    "verifica": "pubmed",
+    "id": "wang2023-36836356"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Du P, Chen YQ. [Application of RAPD in identifying Phellinus baumii strains]. Ying Yong Sheng Tai Xue Bao. 2007;18(6):1316-1320. Titolo in cinese, riassunto in inglese letto.",
+    "anno": "2007",
+    "pmid": "17763736",
+    "verifica": "pubmed",
+    "id": "du2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee S, Lee D, Jang TS, Kang KS, Nam JW, Lee HJ, Kim KH. Anti-Inflammatory Phenolic Metabolites from the Edible Fungus Phellinus baumii in LPS-Stimulated RAW264.7 Cells. Molecules. 2017;22(10):1583.",
+    "anno": "2017",
+    "doi": "10.3390/molecules22101583",
+    "pmid": "28934155",
+    "verifica": "pubmed",
+    "id": "lee2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ullah HMA, Lee YY, Yun BS, Kim SD, Rhee MH. Inhibitory Effect of Phellinus baumii Extract on CFA-Induced Inflammation in MH-S Cells through Nuclear Factor-κB and Mitogen-Activated Protein Kinase Signaling Pathways. Evid Based Complement Alternat Med. 2021;2021:5535630.",
+    "anno": "2021",
+    "doi": "10.1155/2021/5535630",
+    "pmid": "34733341",
+    "verifica": "pubmed",
+    "id": "ullah2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu MM, Zeng P, Li XT, Shi LG. Antitumor and immunomodulation activities of polysaccharide from Phellinus baumii. Int J Biol Macromol. 2016;91:1199-1205.",
+    "anno": "2016",
+    "doi": "10.1016/j.ijbiomac.2016.06.086",
+    "pmid": "27370747",
+    "verifica": "pubmed",
+    "id": "liu2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Z, Lv G, Cheng J, Cai W, Fan L, Miao L. Characterization and biological activities of polysaccharides from artificially cultivated Phellinus baumii. Int J Biol Macromol. 2019;129:861-868.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.02.082",
+    "pmid": "30772409",
+    "verifica": "pubmed",
+    "id": "zhang2019-30772409"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun Y, Huo J, Zhong S, et al. Chemical structure and anti-inflammatory activity of a branched polysaccharide isolated from Phellinus baumii. Carbohydr Polym. 2021;268:118214.",
+    "anno": "2021",
+    "doi": "10.1016/j.carbpol.2021.118214",
+    "pmid": "34127216",
+    "verifica": "pubmed",
+    "id": "sun2021-34127216"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Luo J, Wu J, Xu Y, Shao H, Huang PH. Isolation, purification, and structural elucidation of a water-soluble polysaccharide derived from Phellinus baumii Pilát mycelia. Heliyon. 2024;10(18):e38239.",
+    "anno": "2024",
+    "doi": "10.1016/j.heliyon.2024.e38239",
+    "pmid": "39381240",
+    "verifica": "pubmed",
+    "id": "luo2024-39381240"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu X, Cui S, Dan C, Li W, Xie H, Li C, et al. Phellinus baumii Polyphenol: A Potential Therapeutic Candidate against Lung Cancer Cells. Int J Mol Sci. 2022;23(24):16141.",
+    "anno": "2022",
+    "doi": "10.3390/ijms232416141",
+    "pmid": "36555782",
+    "verifica": "pubmed",
+    "id": "liuX2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu X, Cui S, Li W, et al. Elucidation of the anti-colon cancer mechanism of Phellinus baumii polyphenol by an integrative approach of network pharmacology and experimental verification. Int J Biol Macromol. 2023;253(Pt 6):127429.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.127429",
+    "pmid": "37838121",
+    "verifica": "pubmed",
+    "id": "liuX2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu CS, Lin ZM, Wang LN, et al. Phenolic compounds with NF-κB inhibitory effects from the fungus Phellinus baumii. Bioorg Med Chem Lett. 2011;21(11):3261-3267.",
+    "anno": "2011",
+    "doi": "10.1016/j.bmcl.2011.04.025",
+    "pmid": "21531558",
+    "verifica": "pubmed",
+    "id": "wu2011-21531558"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim JE, Takanche JS, Yun BS, Yi HK. Anti-inflammatory character of Phelligridin D modulates periodontal regeneration in lipopolysaccharide-induced human periodontal ligament cells. J Periodontal Res. 2018;53(5):816-824.",
+    "anno": "2018",
+    "doi": "10.1111/jre.12570",
+    "pmid": "29851069",
+    "verifica": "pubmed",
+    "id": "kim2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yi YJ, Lee IK, Lee SM, Yun BS. An Antioxidant Davallialactone from Phellinus baumii Enhances Sperm Penetration on In Vitro Fertilization of Pigs. Mycobiology. 2016;44(1):54-57.",
+    "anno": "2016",
+    "doi": "10.5941/MYCO.2016.44.1.54",
+    "pmid": "27103855",
+    "verifica": "pubmed",
+    "id": "yi2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tong X, Yu Y, Huang J, et al. Metabolic Response of Sanghuangporus baumii to Zn2+ Induction and Biosynthesis of a Key Pharmacological Component: Triterpenoid. Microorganisms. 2025;13(5):1067.",
+    "anno": "2025",
+    "doi": "10.3390/microorganisms13051067",
+    "pmid": "40431240",
+    "verifica": "pubmed",
+    "id": "tong2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang S, Liu Z, Wang X, et al. Mushrooms Do Produce Flavonoids: Metabolite Profiling and Transcriptome Analysis of Flavonoid Synthesis in the Medicinal Mushroom Sanghuangporus baumii. J Fungi (Basel). 2022;8(6):582.",
+    "anno": "2022",
+    "doi": "10.3390/jof8060582",
+    "pmid": "35736065",
+    "verifica": "pubmed",
+    "id": "wangS2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu X, Wang Y, Lin Y, et al. Bioassay-guided isolation and characterisation of α-glucosidase inhibitors from Sanghuangporus baumii. Nat Prod Res. 2025;39(6):1452-1460.",
+    "anno": "2025",
+    "doi": "10.1080/14786419.2023.2300397",
+    "pmid": "38179617",
+    "verifica": "pubmed",
+    "id": "hu2025-38179617"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zheng XD, Pu MJ, Guo ZF, et al. Chemical composition, antibacterial and antioxidant activities of Sanghuangporus baumii fermented cultures. Phytochemistry. 2025;234:114441.",
+    "anno": "2025",
+    "doi": "10.1016/j.phytochem.2025.114441",
+    "pmid": "39952578",
+    "verifica": "pubmed",
+    "id": "zheng2025-39952578"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu D, Yuan X, Zhou R, et al. Aqueous extract of Sanghuangporus baumii induces autophagy to inhibit cervical carcinoma growth. Food Funct. 2023;14(5):2374-2384.",
+    "anno": "2023",
+    "doi": "10.1039/d2fo02887e",
+    "pmid": "36779533",
+    "verifica": "pubmed",
+    "id": "wu2023-36779533"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang Y, Zhang L, Chen Q, et al. Antitumor Effects of Extract of the Oak Bracket Medicinal Mushroom, Phellinus baumii (Agaricomycetes), on Human Melanoma Cells A375 In Vitro and In Vivo. Int J Med Mushrooms. 2020;22(2):197-209.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020033687",
+    "pmid": "32479007",
+    "verifica": "pubmed",
+    "id": "yang2020-32479007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng M, Wang L, Sun Y, et al. Hypoglycemic effect of the Phellinus baumii extract with α-glucosidase-inhibited activity and its modulation to gut microbiota in diabetic patients. Biomed Pharmacother. 2023;158:114130.",
+    "anno": "2023",
+    "doi": "10.1016/j.biopha.2022.114130",
+    "pmid": "36577329",
+    "verifica": "pubmed",
+    "id": "zheng2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang K, Zhang S, Geng Y, et al. Anti-Inflammatory Properties In Vitro and Hypoglycaemic Effects of Phenolics from Cultivated Fruit Body of Phellinus baumii in Type 2 Diabetic Mice. Molecules. 2021;26(8):2285.",
+    "anno": "2021",
+    "doi": "10.3390/molecules26082285",
+    "pmid": "33920885",
+    "verifica": "pubmed",
+    "id": "yang2021-33920885"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Noh JR, Lee IK, Ly SY, et al. A Phellinus baumii extract reduces obesity in high-fat diet-fed mice and absorption of triglyceride in lipid-loaded mice. J Med Food. 2011;14(3):209-218.",
+    "anno": "2011",
+    "doi": "10.1089/jmf.2010.1152",
+    "pmid": "21332399",
+    "verifica": "pubmed",
+    "id": "noh2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yoo JH, Lee YS, Ku S, Lee HJ. Phellinus baumii enhances the immune response in cyclophosphamide-induced immunosuppressed mice. Nutr Res. 2020;75:15-31.",
+    "anno": "2020",
+    "doi": "10.1016/j.nutres.2019.12.005",
+    "pmid": "31955012",
+    "verifica": "pubmed",
+    "id": "yoo2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang H, Shao Q, Wang W, et al. Characterization of Compounds with Tumor-Cell Proliferation Inhibition Activity from Mushroom (Phellinus baumii) Mycelia Produced by Solid-State Fermentation. Molecules. 2017;22(5):698.",
+    "anno": "2017",
+    "doi": "10.3390/molecules22050698",
+    "pmid": "28448441",
+    "verifica": "pubmed",
+    "id": "zhang2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yayeh T, Oh WJ, Park SC, et al. Phellinus baumii ethyl acetate extract inhibits lipopolysaccharide-induced iNOS, COX-2, and proinflammatory cytokine expression in RAW264.7 cells. J Nat Med. 2012;66(1):49-54.",
+    "anno": "2012",
+    "doi": "10.1007/s11418-011-0552-8",
+    "pmid": "21656334",
+    "verifica": "pubmed",
+    "id": "yayeh2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hong SB, Rhee MH, Yun BS, Lim YH, Song HG, Shin KS. Synergistic Anti-bacterial Effects of Phellinus baumii Ethyl Acetate Extracts and β-Lactam Antimicrobial Agents Against Methicillin-Resistant Staphylococcus aureus. Ann Lab Med. 2016;36(2):111-116.",
+    "anno": "2016",
+    "doi": "10.3343/alm.2016.36.2.111",
+    "pmid": "26709257",
+    "verifica": "pubmed",
+    "id": "hong2016"
   }
 ]

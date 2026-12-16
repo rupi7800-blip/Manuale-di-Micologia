@@ -1,0 +1,355 @@
+{
+  "nomeScientifico": "Inonotus hispidus",
+  "autoreTassonomico": "(Bull.) P. Karst. (due studi riportano «(Bull.: Fr.) P. Karst.» e «(Bull.) P. Karst.»: forma da confermare)",
+  "famiglia": "Hymenochaetaceae (dedotta da una checklist di funghi poroidi, non affermata nei riassunti: da verificare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Shaggy bracket"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Sanghuang"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Phellinus hispidus non è confermato come sinonimo: quattro record che usano quel nome non lo trattano come tale. «Sanghuang» (nome cinese) è usato anche per funghi del genere Sanghuangporus, ai quali I. hispidus è morfologicamente vicino (e simile a S. baumii in uno studio genomico); i dati su Sanghuangporus, su S. vaninii e su S. baumii non sono dati di I. hispidus. La composizione varia con l'albero ospite: il «Sanghuang» di Morus alba non equivale a quello di altre piante. Nomi giapponesi, coreani e italiani non confermati; «Fuzzy» non è stato trovato.",
+  "fontiNota": [
+    "ding2025",
+    "tang2022-36147857",
+    "wang2023-37519891",
+    "gafforov2025"
+  ],
+  "sintesi": "Fungo legnoso parassita o saprotrofo di latifoglie, usato in Cina come medicinale e commestibile, noto come «Sanghuang» (nome condiviso con altre specie). Gli studi moderni citano un uso tradizionale per tumori, malattie della mammella, melasma, diabete, gotta e artrite, senza testi classici letti (il Bencao Gangmu è citato da una fonte moderna per la melasma). La ricerca è preclinica: polisaccaridi, polifenoli (hispidina) e melanina in modelli di obesità, diabete, danno epatico da alcol, e estratti con effetto antitumorale in vitro e nel topo. L'unico dato clinico, sulla parodontite, riguarda un polipeptide e ha un disegno non riportato nel riassunto. Nessuno studio clinico oncologico.",
+  "ecologia": {
+    "habitat": "Parassita o saprotrofo del legno di latifoglie, a marciume bianco; patogeno di varie piante ospiti.",
+    "substrato": "Legno di latifoglie; ospiti riportati: Morus alba (considerato autentico per il Sanghuang tradizionale), Ulmus macrocarpa, Fraxinus mandshurica, Acer truncatum, Ziziphus jujuba, Malus pumila.",
+    "distribuzione": "Cina (Jilin, Xinjiang, Shandong, Hebei), Asia centrale, dove è tra le specie più diffuse, e Grecia (segnalato su melo e gelso).",
+    "coltivazione": "Coltivato su trucioli o in fermentazione liquida; una fonte lo indica come unica specie del suo genere coltivata con successo (da verificare)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte principale di polisaccaridi, polifenoli, triterpenoidi, melanina e idrossi-pironi."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi chitina-glucano e frazione ciclopeptidica."
+    },
+    {
+      "parte": "Tisana (Sanghuang herbal tea)",
+      "nota": "Citata come consumata in tisana; origine della tradizione non indicata."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Fonti moderne riferiscono che il fungo è usato da tempo in Cina e in alcuni paesi dell'Asia orientale come medicinale e alimento: per tumori, per malattie difficili (diabete, gotta, artrite), per malattie della mammella femminile («documentate fin dall'antichità», senza testo nominato) e per la melasma (secondo una fonte moderna che cita il Bencao Gangmu; capitolo, passo e data non letti). I testi classici non sono stati letti: i passi sono «citati da fonte moderna», da verificare. Poiché «Sanghuang» designa più specie, l'attribuzione alla sola I. hispidus è da confermare. Certezza media.",
+      "usi": [
+        {
+          "uso": "Tumori; malattie difficili come diabete, gotta e artrite (introduzione di studi moderni, testo classico non citato).",
+          "aree": [
+            "oncologico",
+            "metabolico"
+          ],
+          "fonti": [
+            "tang2023",
+            "li2022b",
+            "li2022a"
+          ],
+          "onco": true
+        },
+        {
+          "uso": "Malattie della mammella femminile («documentate fin dall'antichità»; testo antico non nominato).",
+          "aree": [
+            "ginecologico"
+          ],
+          "fonti": [
+            "han2024-37797875"
+          ]
+        },
+        {
+          "uso": "Melasma (iperpigmentazione cutanea), secondo una fonte moderna che cita il Bencao Gangmu; testo non letto.",
+          "aree": [
+            "cutaneo"
+          ],
+          "fonti": [
+            "li2026-41831739"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: testi classici cinesi (Bencao Gangmu, Shennong Bencao Jing, Zhonghua Bencao, Farmacopea cinese) non letti; nessun riscontro per kampo, Donguibogam, ayurveda, medicina tibetana, unani, russa o siberiana, sciamanica, europea, africana o americana; nessun riscontro per l'uso come esca o come tintorio (ricerche dedicate senza risultati).",
+    "Natura, sapore, meridiano, preparazione e dose tradizionali: non riportati nei riassunti letti.",
+    "Nomi cinesi in caratteri, giapponesi, coreani e italiani non confermati; sinonimia con Phellinus hispidus e rapporto con Sanghuangporus: da chiarire con fonte tassonomica.",
+    "Studi sull'uomo: un solo dato clinico (parodontite, con un polipeptide); disegno, numero di persone e durata non riportati nel riassunto. Nessuno studio randomizzato o revisione sistematica.",
+    "Oncologia: nessuno studio su pazienti; solo cellule, topo e analisi in silico.",
+    "Dosi e numero di animali non riportati in molti riassunti; gran parte degli studi viene da pochi gruppi cinesi.",
+    "Metalli pesanti: uno studio misura metalli in 15 funghi selvatici, ma il dato non è separabile per I. hispidus.",
+    "Fonti lette solo come riassunto; di 40 record ne sono stati letti i metadati e il riassunto, molti altri non sono stati inclusi."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "hispidina",
+        "nome": "Hispidina",
+        "classe": "Polifenoli (stirilpironi)",
+        "note": "Principale polifenolo dell'estratto etanolico (159,56 su 219,01 µg/g di peso secco in uno studio); attività antiossidante in vitro, inibizione della perossidasi tiroidea in vitro e in silico (IC50 23 µg/mL) e effetto antitumorale su cellule Saos2 in vitro e in silico.",
+        "fonti": [
+          "zan2011",
+          "benarous2024",
+          "machado2023",
+          "benarous2021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Inonofenoli A-B, inonoterpene A, inonotusin A e B",
+        "classe": "Fenoli e triterpenoide lanostanico",
+        "note": "Isolati dai corpi fruttiferi coltivati: attività neurotrofiche in cellule PC-12 e antinfiammatorie e antiossidanti in vitro; inonotusin A ha citotossicità moderata su MCF-7 (IC50 19,6 µM).",
+        "fonti": [
+          "kou2021",
+          "zan2011"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "(4S,5S)-4-idrossi-3,5-dimetossicicloes-2-enone (HDE)",
+        "classe": "Chetone ciclico",
+        "note": "Inibisce le cellule HepG2 (IC50 7,9 µg/mL) e la crescita tumorale nel topo H22 senza danno agli organi.",
+        "fonti": [
+          "yang2019-30606981"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (IHP-1aa, IHP3, IHP-65/75/85, esopolisaccaride IHEPS, chitina-glucano)",
+        "classe": "Polisaccaridi",
+        "note": "IHP-1aa 26,9 kDa, immunomodulante su macrofagi; IHP3 22,0 kDa, anti-obesità nel topo; frazioni IHP con attività immunostimolante nel topo con ciclofosfamide che dipende dalla frazione; IHEPS protettivo del fegato nell'alcol acuto.",
+        "fonti": [
+          "liu2024-38262551",
+          "zhang2025-39706397",
+          "jing2026",
+          "liu2019-30731164",
+          "shen2025"
+        ]
+      },
+      {
+        "slug": "melanine",
+        "nome": "Melanina",
+        "classe": "Pigmento polimerico",
+        "note": "Caratterizzazione chimica e protezione epatica nel danno alcolico acuto nel topo.",
+        "fonti": [
+          "li2022c",
+          "yuan2023"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Estratti di etere di petrolio e frazioni inibiscono la crescita tumorale nel topo H22 e inducono apoptosi in cellule; nel carcinoma colorettale (topi Apc Min/+) il fungo e le spore riducono l'infiammazione e la crescita; nel carcinoma renale su topi xenotrapiantati il meccanismo è studiato in silico e in vivo. Dati preclinici.",
+        "fonti": [
+          "yang2019-30606981",
+          "li2022a",
+          "li2022b",
+          "yang2022-36014805",
+          "wei2026-42206177"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel topo con dieta ricca di grassi i polisaccaridi riducono lipidi, danno epatico e infiammazione via Nrf2/NF-κB e modulano il microbiota.",
+        "fonti": [
+          "zhang2022-36079733",
+          "li2025-41033475"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Un polipeptide (IHP) ha migliorato indici clinici (indice di placca, profondità di tasca, sanguinamento al sondaggio) in persone con parodontite; disegno, numero e durata non riportati nel riassunto (da verificare nel testo completo). È un preparato di polipeptide, non il fungo.",
+        "fonti": [
+          "wu2025-39645101"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta ricca di grassi: riduzione di lipidi, danno epatico e infiammazione; topi diabetici (dieta ricca di grassi più streptozotocina): migliore metabolismo glucidico e microbiota; topi obesi: minore peso e grasso; topi con alcol cronico o acuto: protezione epatica; ratti con iperplasia mammaria: effetto antiproliferativo; ratti con PCOS: miglioramento ovarico e della ferroptosi; topi con ciclofosfamide: effetti immunostimolanti; topi con gotta e iperuricemia (solo i dati di I. hispidus nello studio). Dosi e numero spesso non nei riassunti.",
+        "fonti": [
+          "zhang2022-36079733",
+          "li2025-41033475",
+          "zhang2025-39706397",
+          "jin2023",
+          "yuan2023",
+          "liu2019-30731164",
+          "han2024-37797875",
+          "zhao2026",
+          "jing2026",
+          "sun2022-36297105"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Oncologia: topi H22 (epatocarcinoma), topi Apc Min/+ con cancro del colon-retto, topi xenotrapiantati con carcinoma renale; per il melanoma il riassunto riporta solo metabolomica e analisi in silico, nessun test in vivo. Dosi e numero spesso non nei riassunti.",
+        "fonti": [
+          "yang2019-30606981",
+          "li2022a",
+          "li2022b",
+          "yang2022-36014805",
+          "wei2026-42206177",
+          "liu2026-42651814"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali: HeLa (frazione di micelio), HepG2, MCF-7, 4T1, Saos2, cellule renali 769-P e ACHN; nanoparticelle di selenio; attività immunomodulante su macrofagi RAW264.7; attività antiossidante e neurotrofica su PC-12 e BV-2; digestione lipidica in vitro.",
+        "fonti": [
+          "tang2023",
+          "xu2025-40811888",
+          "zan2011",
+          "benarous2024",
+          "wei2026-42206177",
+          "liu2027",
+          "liu2024-38262551",
+          "kou2021",
+          "shen2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione dei metaboliti e delle attività farmacologiche (polifenoli e triterpenoidi con attività anticancro, antinfiammatoria, antiossidante, antimicrobica e inibitoria di enzimi, quasi tutte in vitro o nell'animale) e revisione sull'ispolone da più specie (dati in vitro e sull'animale).",
+        "fonti": [
+          "wang2022-36009965",
+          "aanniz2024",
+          "paul2019"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetti in cellule e nel topo (H22, colon-retto, rene); nessun dato sull'uomo.",
+        "fonti": [
+          "yang2019-30606981",
+          "yang2022-36014805",
+          "wei2026-42206177"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Minore peso, lipidi e glicemia nel topo con dieta ricca di grassi e diabete.",
+        "fonti": [
+          "zhang2022-36079733",
+          "li2025-41033475",
+          "zhang2025-39706397"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione del fegato nell'alcol cronico e acuto nel topo.",
+        "fonti": [
+          "jin2023",
+          "yuan2023",
+          "liu2019-30731164"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Effetto immunostimolante dei polisaccaridi nel topo con ciclofosfamide e immunomodulante su macrofagi.",
+        "fonti": [
+          "jing2026",
+          "liu2024-38262551"
+        ]
+      },
+      {
+        "area": "ginecologico",
+        "livello": "preclinica",
+        "sintesi": "Effetto antiproliferativo nel ratto con iperplasia mammaria e miglioramento ovarico nel ratto con PCOS.",
+        "fonti": [
+          "han2024-37797875",
+          "zhao2026"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico oncologico; un solo dato clinico (parodontite) con disegno non riportato.",
+      "Molti studi non riportano dosi, numero di animali o durata.",
+      "Gran parte degli studi viene da pochi gruppi cinesi: le ripetizioni indipendenti sono poche.",
+      "La composizione varia con ospite, ceppo e metodo di estrazione: i risultati non sono sempre confrontabili.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei modelli animali citati non sono riportati effetti avversi evidenti; non ci sono dati di tossicità, dosi sicure, gravidanza, allattamento, bambini o interazioni nell'uomo. Il rischio documentato è più di identità della specie (scambio con Sanghuangporus e variazione con l'ospite) che tossicologico.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nell'uomo. La hispidina inibisce la perossidasi tiroidea in vitro e in silico (ipotesi antitiroidea); il fungo riduce glicemia e lipidi negli animali: interazione teorica, non dimostrata, con antidiabetici, ipolipemizzanti e farmaci tiroidei. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "benarous2021",
+          "li2025-41033475",
+          "zhang2022-36079733"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nei modelli animali citati nessun effetto avverso evidente; in uno studio sul carcinoma renale non risposte tossiche sistemiche; in uno studio sul topo H22 organi senza differenze di peso. Le previsioni di non tossicità in silico dell'idrospirone e della hispidina sono previsioni, non dati sperimentali.",
+        "fonti": [
+          "wei2026-42206177",
+          "yang2019-30606981",
+          "benarous2024"
+        ]
+      },
+      {
+        "testo": "Metalli pesanti: uno studio misura metalli in 15 funghi selvatici, tra cui I. hispidus, ma le conclusioni sui rischi riguardano altre specie; nessun dato attribuibile a I. hispidus.",
+        "fonti": [
+          "sarikurkcu2020"
+        ]
+      }
+    ],
+    "note": "I dati su Sanghuangporus (S. vaninii, S. baumii) non sono dati di I. hispidus. La composizione varia con l'albero ospite. Nessun dato di tossicità umana né dosi sicure."
+  },
+  "termini": [
+    "hispidina",
+    "fenoli",
+    "polisaccaridi",
+    "melanine",
+    "metaboliti-fungini"
+  ],
+  "slug": "inonotus-hispidus"
+}
