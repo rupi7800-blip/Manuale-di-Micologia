@@ -1,0 +1,148 @@
+{
+  "nomeScientifico": "Hypholoma fasciculare",
+  "autoreTassonomico": "(Huds.) P. Kumm.",
+  "famiglia": "Strophariaceae",
+  "sinonimi": [
+    {
+      "nome": "Naematoloma fasciculare",
+      "nota": "Sinonimo molto usato nella letteratura chimica e giapponese; l'autore completo non è confermato nelle fonti lette."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Sulfur tuft",
+      "Tufted agaric",
+      "Bitter fungus"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Scheda di sicurezza: è un fungo tossico, non medicinale e senza indicazioni d'uso. Hypholoma sublateritium e H. lateritium sono specie distinte: i loro dati non vanno attribuiti a questa scheda. I nomi italiani «ciuffo di zolfo» e «famigliola gialla» non sono confermati dalle fonti lette; nomi cinese e giapponese non confermati. La tossina responsabile dell'avvelenamento non è identificata con certezza.",
+  "fontiNota": [],
+  "sintesi": "Fungo lignicolo che cresce in ciuffi, tossico: provoca sintomi gastrointestinali e, in un caso clinico recente, una pancitopenia ritardata che si è risolta con le cure di supporto. In provetta contiene composti che bloccano la calmodulina (fasciculoli) e una citolisina. Nessun uso tradizionale e nessuna indicazione d'uso.",
+  "ecologia": {
+    "habitat": "Fungo saprotrofo del legno in decomposizione, con cordoni miceliali sul suolo forestale.",
+    "substrato": "Legno in decomposizione (carie bianca).",
+    "distribuzione": "Raccolte documentate in Giappone, Turchia, Sudafrica; coinvolto in un focolaio di avvelenamento in Iran.",
+    "coltivazione": "Non applicabile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Nessuna parte è descritta come usata a scopo alimentare o medico; i composti sono stati isolati dal corpo fruttifero."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; testi classici non letti.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Oncologia: nessuno studio su questa specie; nessuna indicazione d'uso.",
+    "Tossina responsabile: non identificata con certezza; il riassunto dello studio sui principi tossici non è disponibile in PubMed.",
+    "Dose tossica nell'uomo, decorso tipico e trattamento specifico: non documentati oltre i pochi casi e le revisioni generali.",
+    "Fonti lette solo come riassunto; per alcune manca il riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Fasciculoli e acidi fascicolici",
+        "classe": "Triterpeni",
+        "note": "Isolati dal fungo (come Naematoloma fasciculare); gli acidi fascicolici A, B e C sono esteri dei fasciculoli con potente attività di antagonisti della calmodulina in provetta. Il riassunto non dice che siano la tossina del fungo.",
+        "fonti": [
+          "takahashi1989",
+          "kubo1985"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Fascicularelisina",
+        "classe": "Citolisina",
+        "note": "Distrugge i mastociti di ratto in provetta (90% delle cellule in 5 minuti a 37 °C) ed è emolitica, con potenza simile alla rubescenslisina di Amanita rubescens; libera marcatori da liposomi.",
+        "fonti": [
+          "seeger1980"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico (2026): uomo di 57 anni, circa 10 giorni dopo aver mangiato funghi selvatici raccolti da sé, con febbre e debolezza; pancitopenia ritardata, risolta del tutto con le sole cure di supporto, senza antidoti. Gli autori considerano la soppressione del midollo da tossina l'ipotesi più plausibile; è un singolo caso e l'identificazione è «compatibile con» H. fasciculare.",
+        "fonti": [
+          "byeon2026"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Epidemia di intossicazione da funghi in Iran (aprile-maggio 2018): oltre 1200 pazienti, 112 ricoverati, 19 decessi, con forti dolori addominali, nausea, vomito e diarrea. Tra le specie coinvolte Lepiota brunneoincarnata, Hypholoma fasciculare e Coprinopsis atramentaria; il riassunto non separa i casi per specie.",
+        "fonti": [
+          "soltaninejad2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fascicularelisina e acidi fascicolici: dati di laboratorio su cellule e proteine; nessun dato sull'uomo.",
+        "fonti": [
+          "seeger1980",
+          "takahashi1989"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Dati sull'uomo: un caso clinico e un focolaio che non separa le specie.",
+      "Il riassunto dello studio sui principi tossici non è disponibile.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo tossico: non è indicato il consumo. Provoca sintomi gastrointestinali; un caso clinico descrive una pancitopenia ritardata guarita con le cure di supporto. Chi ha mangiato un fungo sospetto deve rivolgersi a un centro antiveleni o al pronto soccorso.",
+    "controindicazioni": [
+      {
+        "testo": "Non consumarlo: nessuna parte è descritta come usata a scopo alimentare o medico.",
+        "fonti": [
+          "byeon2026",
+          "soltaninejad2018"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato, rene e midollo: nessun dato, da evitare.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato oncologico per questa specie e nessuna indicazione d'uso.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Disturbi gastrointestinali (dolore addominale, nausea, vomito, diarrea) in un focolaio che coinvolgeva più specie, tra cui questa.",
+        "fonti": [
+          "soltaninejad2018"
+        ]
+      },
+      {
+        "testo": "Pancitopenia ritardata (circa 10 giorni dopo l'ingestione) in un caso clinico, risolta con cure di supporto.",
+        "fonti": [
+          "byeon2026"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altri funghi a ciuffi: non descritto nelle fonti registrate. Specie vicine (H. sublateritium, H. lateritium) non vanno considerate equivalenti."
+  },
+  "termini": [
+    "triterpenoidi",
+    "metaboliti-fungini"
+  ],
+  "slug": "hypholoma-fasciculare"
+}

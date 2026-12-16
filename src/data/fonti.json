@@ -17357,5 +17357,45 @@
     "pmid": "473235",
     "verifica": "pubmed",
     "id": "jonsson1979"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Takahashi A, Kusano G, Ohta T, Ohizumi Y, Nozoe S. Fasciculic acids A, B and C as calmodulin antagonists from the mushroom Naematoloma fasciculare. Chem Pharm Bull (Tokyo). 1989;37(12):3247-3250.",
+    "anno": "1989",
+    "doi": "10.1248/cpb.37.3247",
+    "pmid": "2632070",
+    "verifica": "pubmed",
+    "id": "takahashi1989"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kubo I, Matsumoto A, Kozuka M, Wood WF. Calmodulin inhibitors from the bitter mushroom Naematoloma fasciculare (Fr.) Karst. (Strophariaceae) and absolute configuration of fasciculols. Chem Pharm Bull (Tokyo). 1985;33(9):3821-3825.",
+    "anno": "1985",
+    "doi": "10.1248/cpb.33.3821",
+    "pmid": "4092281",
+    "verifica": "pubmed",
+    "id": "kubo1985"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Seeger R, Bunsen E. Degranulation of rat mast cells in vitro by the fungal cytolysins phallolysin, rubescenslysin and fascicularelysin. Naunyn Schmiedebergs Arch Pharmacol. 1980;315(2):163-166.",
+    "anno": "1980",
+    "doi": "10.1007/BF00499259",
+    "pmid": "7207644",
+    "verifica": "pubmed",
+    "id": "seeger1980"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Byeon H, An J. Delayed pancytopenia following ingestion of wild mushrooms consistent with Hypholoma fasciculare: A case report. Medicine (Baltimore). 2026;105(45):e51400.",
+    "anno": "2026",
+    "doi": "10.1097/MD.0000000000051400",
+    "pmid": "42994845",
+    "verifica": "pubmed",
+    "id": "byeon2026"
   }
 ]
