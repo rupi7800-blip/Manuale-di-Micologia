@@ -69,7 +69,8 @@
     "Studi sull'uomo: nessuno trovato.",
     "Ecologia, habitat e substrato: non descritti nelle fonti lette.",
     "Metalli pesanti e allergie: nessun dato per questa specie nei riassunti letti.",
-    "Fonti lette solo come riassunto; alcuni riassunti sono troncati o assenti."
+    "Fonti lette solo come riassunto; alcuni riassunti sono troncati o assenti.",
+    "Confusione dei puffball giovani con specie tossiche (per esempio Amanita allo stadio di uovo, Scleroderma): non trattata nelle fonti lette, da verificare."
   ],
   "ricerca": {
     "composti": [
@@ -143,7 +144,8 @@
         "sintesi": "Una revisione sul puffball gigante riporta attività antiossidante, antitumorale, antimicrobica, antidiabetica e di guarigione delle ferite su dati prevalentemente sperimentali; nessuno studio sull'uomo citato nel riassunto.",
         "fonti": [
           "cicha2024"
-        ]
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
@@ -209,7 +211,7 @@
         "fonti": []
       }
     ],
-    "note": "Rischio di scambio: i puffball si confondono facilmente fra loro (una fonte cita la difficoltà di classificazione morfologica di altre specie) e uno studio con morfologia da Lycoperdon umbrinum aveva sequenza vicina a C. gigantea. Un lavoro su un'altra specie (C. excipuliformis) tratta l'inalazione delle spore: non è attribuito a questa scheda."
+    "note": "Rischio di scambio: i puffball si confondono facilmente fra loro e uno studio con morfologia da Lycoperdon umbrinum aveva sequenza vicina a C. gigantea. Un lavoro su un'altra specie (C. excipuliformis) tratta l'inalazione delle spore: non è attribuito a questa scheda."
   },
   "termini": [
     "polisaccaridi",

@@ -56,7 +56,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Uso come cibo e come medicina in Africa. Una indagine etnomicologica sul campo nella RD Congo (provincia di Tshopo, 160 informatori) lo indica come il fungo selvatico più importante per le sei comunità etniche intervistate (indice 1,9); un lavoro del 1977 sulla specie in Nigeria ne tratta l'uso alimentare e medicinale (soggetti: medicina tradizionale, Nigeria), ma il riassunto non è disponibile e il contenuto non è stato letto. Certezza media per l'uso alimentare e medicinale in RD Congo, bassa per la Nigeria. Nessuna fonte letta descrive preparazione, dose o disturbi trattati; nessun testo classico asiatico o europeo.",
+      "sintesi": "Uso come cibo e come medicina in Africa. Una indagine etnomicologica sul campo nella RD Congo (provincia di Tshopo, 160 informatori) lo indica come il fungo selvatico più importante per le sei comunità etniche intervistate (indice 1,9); un lavoro del 1977 sulla specie in Nigeria è indicizzato come medicina tradizionale, ma il riassunto non è disponibile e il contenuto non è stato letto. Certezza media per l'uso alimentare e medicinale in RD Congo; per la Nigeria non valutabile. Nessuna fonte letta descrive preparazione, dose o disturbi trattati; nessun testo classico asiatico o europeo.",
       "usi": [
         {
           "uso": "Cibo e medicina nelle comunità della RD Congo (Tshopo); usi medicinali specifici non descritti nel riassunto.",
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "uso": "Fungo selvatico commestibile e medicinale in Nigeria (riassunto non disponibile).",
+          "uso": "Lavoro del 1977 sulla specie in Nigeria, indicizzato in PubMed con il termine «medicina tradizionale»; contenuto non letto (riassunto non disponibile): uso da verificare.",
           "aree": [
             "vitalita"
           ],
@@ -120,7 +120,7 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Proteine citotossiche (PS60) e serina proteasi",
+        "nome": "Proteine citotossiche (frazione PS60)",
         "classe": "Proteine",
         "note": "La frazione PS60 ha IC50 0,75 ± 0,57 µg/mL su cellule di mammella MDA-MB-231 e un indice di selettività di 14 (in vitro).",
         "fonti": [
@@ -154,7 +154,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Ratti Sprague Dawley con tetracloruro di carbonio (3 mL/kg, 13 settimane, 10 per gruppo): sclerozio nel mangime a 100, 200 e 500 mg/kg riduce danni metabolici ed ematologici e migliora la capacità antiossidante; effetto epatoprotettivo (previene necrosi ed edema, senza valori numerici nel riassunto), nefroprotettivo e sul testicolo (motilità degli spermatozoi 54,33% con il solo tetracloruro contro 89,33% del controllo, invertita dal trattamento).",
+        "sintesi": "Ratti Sprague Dawley con tetracloruro di carbonio (3 mL/kg, 13 settimane, 10 per gruppo; lo studio sul testicolo ha un disegno distinto: 4 settimane, 6 per gruppo): sclerozio nel mangime a 100, 200 e 500 mg/kg riduce danni metabolici ed ematologici e migliora la capacità antiossidante; effetto epatoprotettivo (previene necrosi ed edema, senza valori numerici nel riassunto), nefroprotettivo e sul testicolo (motilità degli spermatozoi 54,33% con il solo tetracloruro contro 89,33% del controllo, invertita dal trattamento).",
         "fonti": [
           "okolo2020a",
           "okolo2020b",
@@ -164,7 +164,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con colite da DSS: un polisaccaride del micelio migliora sintomi e danno intestinale, citochine e microbiota. Ratti diabetici (streptozotocina e dieta grassa) con 20 mg/kg per 8 settimane (n=40): minore glicemia a digiuno e HbA1c, insulina ripristinata, lipidi ridotti. Topi con dieta grassa: uno sterolo dello sclerozio riduce il peso corporeo del 17,2%, il peso del fegato del 30,9% e le LDL del 20,0% a dose alta.",
+        "sintesi": "Topi con colite da DSS: un polisaccaride del micelio migliora sintomi e danno intestinale, citochine e microbiota. Ratti diabetici (streptozotocina e dieta grassa) trattati con polisaccaridi (non lo sclerozio intero), 20 mg/kg per 8 settimane (n=40): minore glicemia a digiuno e HbA1c, insulina ripristinata, lipidi ridotti. Topi con dieta grassa: uno sterolo dello sclerozio riduce il peso corporeo del 17,2%, il peso del fegato del 30,9% e le LDL del 20,0% a dose alta.",
         "fonti": [
           "mo2024",
           "huang2012",
@@ -211,7 +211,7 @@
       {
         "area": "metabolico",
         "livello": "preclinica",
-        "sintesi": "Minore glicemia e lipidi in ratti diabetici e con dieta grassa.",
+        "sintesi": "Minore glicemia e lipidi in ratti diabetici e in topi con dieta grassa.",
         "fonti": [
           "huang2012",
           "wang2025"

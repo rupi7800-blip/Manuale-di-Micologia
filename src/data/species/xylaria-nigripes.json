@@ -5,10 +5,7 @@
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "Wuling shen",
-      "Wuling capsule (prodotto a base di micelio fermentato)"
-    ],
+    "en": [],
     "zh": [
       {
         "hanzi": "da verificare",
@@ -17,12 +14,12 @@
     ],
     "ja": []
   },
-  "notaTassonomica": "Il Wulingshen di commercio è costituito da sclerozi di più specie di Xylaria (X. nigripes, X. neonigripes, X. rogersionigripes, X. subescharoidea, X. mianyangensis e altre, secondo uno studio tassonomico): l'identità della specie non è sempre certa. «Wuling powder» o «Wuling capsule» indicano il micelio fermentato di X. nigripes in alcuni studi; altri titoli con «Wuling powder» non dichiarano la specie e non sono attribuiti, e la formula YinChen Wuling è un'altra cosa. Nessun legame con Cordyceps è confermato. X. minima e X. longipes sono specie diverse: i dati su di esse non sono attribuiti. I nomi italiano, giapponese e i caratteri cinesi non sono confermati.",
+  "notaTassonomica": "Il Wulingshen di commercio è costituito da sclerozi di più specie di Xylaria (X. nigripes, X. neonigripes, X. rogersionigripes, X. subescharoidea, X. mianyangensis e altre, secondo uno studio tassonomico): l'identità della specie non è sempre certa. «Wuling powder» o «Wuling capsule» indicano il micelio fermentato di X. nigripes in alcuni studi; altri titoli con «Wuling powder» non dichiarano la specie e non sono attribuiti, e la formula YinChen Wuling è un'altra cosa. Nessun legame con Cordyceps è confermato. X. minima e X. longipes sono specie diverse: i dati su di esse non sono attribuiti. I nomi italiano, giapponese e i caratteri cinesi non sono confermati. «Wuling capsule» e «Wuling powder» sono nomi di prodotti a base di micelio fermentato, non nomi comuni del fungo; «Wuling shen» è il pinyin del nome cinese.",
   "fontiNota": [
     "ju2022",
     "liang2025-40436127"
   ],
-  "sintesi": "Fungo che forma sclerozi in nidi di termiti abbandonati (il «Wulingshen» della medicina cinese), usato tradizionalmente per insonnia, depressione e traumi secondo le fonti moderne lette. Ha due studi randomizzati con il prodotto Wuling (depressione in pazienti con epilessia, positivo; insonnia, non diverso dal placebo) e una meta-analisi di 12 studi sulla depressione (utile soprattutto in aggiunta agli antidepressivi). Gli studi sono quasi tutti con il prodotto a base di micelio, non con lo sclerozio selvatico.",
+  "sintesi": "Fungo che forma sclerozi in nidi di termiti abbandonati (il «Wulingshen» della medicina cinese), usato tradizionalmente per insonnia, depressione e traumi secondo le fonti moderne lette. Ha due studi randomizzati con preparati di micelio di X. nigripes (Wuling capsule in quello sull'insonnia) (depressione in pazienti con epilessia, positivo; insonnia, non diverso dal placebo) e una meta-analisi di 12 studi sulla depressione (da sola non differisce dagli antidepressivi, ma non è una prova di equivalenza: studi piccoli, qualità non valutata; in aggiunta agli antidepressivi migliora gli esiti rispetto alla sola terapia). Gli studi sono quasi tutti con il prodotto a base di micelio, non con lo sclerozio selvatico.",
   "ecologia": {
     "habitat": "Associato a nidi di termiti sotterranei abbandonati (Macrotermitinae), dove si formano sclerozi massicci; in uno studio è stato trovato nell'intestino della termite Odontotermes horni.",
     "substrato": "Sclerozi formati in camere di nidi morti di termiti.",
@@ -190,7 +187,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "RCT multicentrico in doppio cieco con placebo su 104 pazienti con epilessia e sintomi depressivi, per 12 settimane (completarono 81): risposta alla depressione 51,3% (39/76) contro 35,7% con placebo (P=0,002 per l'esito primario); nessuna differenza sulla frequenza delle crisi; migliorata la qualità di vita; eventi avversi per lo più lievi e simili fra i gruppi.",
+        "sintesi": "RCT multicentrico in doppio cieco con placebo su 104 pazienti con epilessia e sintomi depressivi, per 12 settimane (completarono 81): risposta alla depressione 51,3% contro 35,7% con placebo (denominatori da verificare; P=0,002 per l'esito primario, definizione da verificare nel testo completo); nessuna differenza sulla frequenza delle crisi; migliorata la qualità di vita; eventi avversi per lo più lievi e simili fra i gruppi.",
         "fonti": [
           "peng2015"
         ]
@@ -204,7 +201,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Meta-analisi di 12 RCT (880 pazienti) su Wuling capsule nella depressione maggiore: da sola non differisce dagli antidepressivi; in associazione con antidepressivi (sertralina, mianserina, mirtazapina, paroxetina) migliora di più la monoterapia (SMD −0,46; P=0,001), con risposta 68,4% contro 56,0% (RR 1,23) e remissione 46,5% contro 34,5% (RR 1,35); meno reazioni avverse. Due ulteriori meta-analisi cinesi sull'insonnia includono Wuling capsule fra le formule studiate, ma il dato per Wuling non è separabile nei riassunti.",
+        "sintesi": "Meta-analisi di 12 RCT (880 pazienti) su Wuling capsule nella depressione maggiore: da sola non differisce dagli antidepressivi (non è una prova di equivalenza); in associazione con antidepressivi (sertralina, mianserina, mirtazapina, paroxetina) migliora di più la monoterapia (SMD −0,46; P=0,001), con risposta 68,4% contro 56,0% (RR 1,23) e remissione 46,5% contro 34,5% (RR 1,35; P=0,05, al limite della significatività); meno reazioni avverse. Una network meta-analisi sulle erbe cinesi per l'insonnia (Wuling fra le prime 5 per PSQI, senza dimensione dell'effetto) e un lavoro multi-omico con meta-analisi di formule per l'insonnia (data di fascicolo da verificare): il dato per Wuling da solo non è separabile.",
         "fonti": [
           "zheng2016",
           "li2025-40826721",
