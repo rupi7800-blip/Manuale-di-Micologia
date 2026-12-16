@@ -15353,5 +15353,576 @@
     "pmid": "15998989",
     "verifica": "pubmed",
     "id": "puodziuniene2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Guarrera PM, Lucchese F, Medori S. Ethnophytotherapeutical research in the high Molise region (Central-Southern Italy). J Ethnobiol Ethnomed. 2008;4:7.",
+    "anno": "2008",
+    "doi": "10.1186/1746-4269-4-7",
+    "pmid": "18334029",
+    "verifica": "pubmed",
+    "id": "guarrera2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Majewski T. [An attempt to identify cryptogamic plants in Syreniusz's herbal]. Kwart Hist Nauki Tech. 2005;50(3-4):183-96.",
+    "anno": "2005",
+    "pmid": "17153151",
+    "verifica": "pubmed",
+    "id": "majewski2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Süleyman H, Odabasoglu F, Aslan A, Cakir A, Karagoz Y, Gocer F, et al. Anti-inflammatory and antiulcerogenic effects of the aqueous extract of Lobaria pulmonaria (L.) Hoffm. Phytomedicine. 2003;10(6-7):552-7.",
+    "anno": "2003",
+    "doi": "10.1078/094471103322331539",
+    "pmid": "13678242",
+    "verifica": "pubmed",
+    "id": "suleyman2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nguyen HT, Badavath VN, Maji S, Polimati H, Okello E, Bunce RA, et al. Secondary metabolites from Lobaria pulmonaria (L.) Hoffm. target key metabolic enzymes: a novel strategy against multidrug-resistant tuberculosis. RSC Adv. 2026;16(10):8960-70.",
+    "anno": "2026",
+    "doi": "10.1039/d5ra05774d",
+    "pmid": "41704445",
+    "verifica": "pubmed",
+    "id": "nguyen2026-41704445"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Atalay F, Odabasoglu F, Halici M, Cakir A, Cadirci E, Aslan A, et al. Gastroprotective and Antioxidant Effects of Lobaria pulmonaria and Its Metabolite Rhizonyl Alcohol on Indomethacin-Induced Gastric Ulcer. Chem Biodivers. 2015;12(11):1756-67.",
+    "anno": "2015",
+    "doi": "10.1002/cbdv.201400432",
+    "pmid": "26567953",
+    "verifica": "pubmed",
+    "id": "atalay2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Karakus B, Odabasoglu F, Cakir A, Halici Z, Bayir Y, Halici M, et al. The effects of methanol extract of Lobaria pulmonaria, a lichen species, on indometacin-induced gastric mucosal damage, oxidative stress and neutrophil infiltration. Phytother Res. 2009;23(5):635-9.",
+    "anno": "2009",
+    "doi": "10.1002/ptr.2675",
+    "pmid": "19107853",
+    "verifica": "pubmed",
+    "id": "karakus2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Salem S, Leghouchi E, Soulimani R, Bouayed J. Reduction of paw edema and liver oxidative stress in carrageenan-induced acute inflammation by Lobaria pulmonaria and Parmelia caperata, lichen species, in mice. Int J Vitam Nutr Res. 2021;91(1-2):143-51.",
+    "anno": "2021",
+    "doi": "10.1024/0300-9831/a000620",
+    "pmid": "31847731",
+    "verifica": "pubmed",
+    "id": "salem2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu S. [Radiosensitivity of marrow stromal cells and the effect of some radioprotective agents]. Zhongguo Yi Xue Ke Xue Yuan Xue Bao. 1991;13(5):338-42.",
+    "anno": "1991",
+    "pmid": "1839252",
+    "verifica": "pubmed",
+    "id": "liu1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Minibayeva FV, Rassabina AE, Zakirjanova GF, Fedorov NS, Khabibrakhmanova VR, Galeeva EI, et al. Protective properties of melanin from lichen Lobaria pulmonaria (L.) Hoffm. In models of oxidative stress in skeletal muscle. Fitoterapia. 2024;177:106127.",
+    "anno": "2024",
+    "doi": "10.1016/j.fitote.2024.106127",
+    "pmid": "39019238",
+    "verifica": "pubmed",
+    "id": "minibayeva2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Odabasoglu F, Aslan A, Cakir A, Suleyman H, Karagoz Y, Halici M, et al. Comparison of antioxidant activity and phenolic content of three lichen species. Phytother Res. 2004;18(11):938-41.",
+    "anno": "2004",
+    "doi": "10.1002/ptr.1488",
+    "pmid": "15597312",
+    "verifica": "pubmed",
+    "id": "odabasoglu2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Salah MB, Aouadhi C, Mendili M, Khadhri A. Phenolic Content, Antioxidant, Antibacterial, and Anti-Acetylcholinesterase Activities of Biosynthesized and Characterized Silver Nanoparticles from Tunisian Medicinal Lichen Species. Int J Med Mushrooms. 2022;24(6):79-93.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022043740",
+    "pmid": "35695640",
+    "verifica": "pubmed",
+    "id": "salah2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Goga M, Baláž M, Daneu N, Elečko J, Tkáčiková Ľ, Marcinčinová M, et al. Biological activity of selected lichens and lichen-based Ag nanoparticles prepared by a green solid-state mechanochemical approach. Mater Sci Eng C Mater Biol Appl. 2021;119:111640.",
+    "anno": "2021",
+    "doi": "10.1016/j.msec.2020.111640",
+    "pmid": "33321678",
+    "verifica": "pubmed",
+    "id": "goga2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Goncu B, Sevgi E, Kizilarslan Hancer C, Gokay G, Ozten N. Differential anti-proliferative and apoptotic effects of lichen species on human prostate carcinoma cells. PLoS One. 2020;15(9):e0238303.",
+    "anno": "2020",
+    "doi": "10.1371/journal.pone.0238303",
+    "pmid": "32997661",
+    "verifica": "pubmed",
+    "id": "goncu2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ozturk S, Erkisa M, Oran S, Ulukaya E, Celikler S, Ari F. Lichens exerts an anti-proliferative effect on human breast and lung cancer cells through induction of apoptosis. Drug Chem Toxicol. 2021;44(3):259-67.",
+    "anno": "2021",
+    "doi": "10.1080/01480545.2019.1573825",
+    "pmid": "30835567",
+    "verifica": "pubmed",
+    "id": "ozturk2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Daminova AG, Rassabina AE, Khabibrakhmanova VR, Burygin GL, Beckett RP, Minibayeva FV. Morphology and physicochemical properties of melanin particles from the lichen Lobaria pulmonaria. Mycologia. 2025;117(4):629-39.",
+    "anno": "2025",
+    "doi": "10.1080/00275514.2025.2493364",
+    "pmid": "40408129",
+    "verifica": "pubmed",
+    "id": "daminova2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Daminova AG, Rogov AM, Rassabina AE, Beckett RP, Minibayeva FV. Effect of Melanization on Thallus Microstructure in the Lichen Lobaria pulmonaria. J Fungi (Basel). 2022;8(8):791.",
+    "anno": "2022",
+    "doi": "10.3390/jof8080791",
+    "pmid": "36012780",
+    "verifica": "pubmed",
+    "id": "daminova2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rassabina A, Khabibrakhmanova V, Babaev V, Daminova A, Minibayeva F. Melanins from the Lichens Lobaria pulmonaria and Lobaria retigera as Eco-Friendly Adsorbents of Synthetic Dyes. Int J Mol Sci. 2022;23(24):15605.",
+    "anno": "2022",
+    "doi": "10.3390/ijms232415605",
+    "pmid": "36555244",
+    "verifica": "pubmed",
+    "id": "rassabina2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Valitova JN, Khabibrakhmanova VR, Babayev VM, Khajrullina AF, Gurjanov OP, Gazizova NI, et al. Sterol Composition in the Lichens Lobaria pulmonaria and Lobaria retigera: Does Photobiont Matter? Int J Mol Sci. 2025;26(22):11041.",
+    "anno": "2025",
+    "doi": "10.3390/ijms262211041",
+    "pmid": "41303524",
+    "verifica": "pubmed",
+    "id": "valitova2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gauslaa Y, Yemets OA, Asplund J, Solhaug KA. Carbon based secondary compounds do not provide protection against heavy metal road pollutants in epiphytic macrolichens. Sci Total Environ. 2016;541:795-801.",
+    "anno": "2016",
+    "doi": "10.1016/j.scitotenv.2015.09.114",
+    "pmid": "26437350",
+    "verifica": "pubmed",
+    "id": "gauslaa2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Nybakken L, Helmersen AM, Gauslaa Y, Selås V. Lichen compounds restrain lichen feeding by bank voles (Myodes glareolus). J Chem Ecol. 2010;36(3):298-304.",
+    "anno": "2010",
+    "doi": "10.1007/s10886-010-9761-y",
+    "pmid": "20186468",
+    "verifica": "pubmed",
+    "id": "nybakken2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cabral JP. Differential sensitivity of four Lobaria lichens to copper in vitro. Environ Toxicol Chem. 2002;21(11):2468-76.",
+    "anno": "2002",
+    "pmid": "12389928",
+    "verifica": "pubmed",
+    "id": "cabral2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Paoli L, Fačkovcová Z, Guttová A. Reconstructing Air Pollution Trends in Remote Forests of Central Europe Using Lichen Herbarium Specimens. Arch Environ Contam Toxicol. 2025;89(1):34-45.",
+    "anno": "2025",
+    "doi": "10.1007/s00244-025-01134-9",
+    "pmid": "40542870",
+    "verifica": "pubmed",
+    "id": "paoli2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cansaran-Duman D, Altunkaynak E, Aslan A, Büyük I, Aras S. Application of molecular markers to detect DNA damage caused by environmental pollutants in lichen species. Genet Mol Res. 2015;14(2):4637-50.",
+    "anno": "2015",
+    "doi": "10.4238/2015.May.4.23",
+    "pmid": "25966238",
+    "verifica": "pubmed",
+    "id": "cansaran2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Blasco M, Domeño C, López P, Nerín C. Behaviour of different lichen species as biomonitors of air pollution by PAHs in natural ecosystems. J Environ Monit. 2011;13(9):2588-96.",
+    "anno": "2011",
+    "doi": "10.1039/c0em00681e",
+    "pmid": "21822516",
+    "verifica": "pubmed",
+    "id": "blasco2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rürk R, Wirth V, Lange OL. [titolo non disponibile nei metadati]. Oecologia. 1974;15(1):33-64.",
+    "anno": "1974",
+    "doi": "10.1007/BF00345227",
+    "pmid": "28308616",
+    "verifica": "pubmed",
+    "id": "rurk1974"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Grimm M, Grube M, Schiefelbein U, Zühlke D, Bernhardt J, Riedel K. The Lichens' Microbiota, Still a Mystery? Front Microbiol. 2021;12:623839.",
+    "anno": "2021",
+    "doi": "10.3389/fmicb.2021.623839",
+    "pmid": "33859626",
+    "verifica": "pubmed",
+    "id": "grimm2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Onele AO, Swid MA, Leksin IY, Rakhmatullina DF, Galeeva EI, Beckett RP, et al. Role of Squalene Epoxidase Gene (SQE1) in the Response of the Lichen Lobaria pulmonaria to Temperature Stress. J Fungi (Basel). 2024;10(10):705.",
+    "anno": "2024",
+    "doi": "10.3390/jof10100705",
+    "pmid": "39452657",
+    "verifica": "pubmed",
+    "id": "onele2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Di Nuzzo L, Giordani P, Benesperi R, Brunialti G, Fačkovcová Z, Frati L, et al. Microclimatic Alteration after Logging Affects the Growth of the Endangered Lichen Lobaria pulmonaria. Plants (Basel). 2022;11(3):295.",
+    "anno": "2022",
+    "doi": "10.3390/plants11030295",
+    "pmid": "35161276",
+    "verifica": "pubmed",
+    "id": "dinuzzo2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Borge M, Ellis CJ. Interactions of moisture and light drive lichen growth and the response to climate change scenarios: experimental evidence for Lobaria pulmonaria. Ann Bot. 2024;134(1):43-58.",
+    "anno": "2024",
+    "doi": "10.1093/aob/mcae029",
+    "pmid": "38430562",
+    "verifica": "pubmed",
+    "id": "borge2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Boch S, Prati D, Werth S, Rüetschi J, Fischer M. Lichen endozoochory by snails. PLoS One. 2011;6(4):e18770.",
+    "anno": "2011",
+    "doi": "10.1371/journal.pone.0018770",
+    "pmid": "21533256",
+    "verifica": "pubmed",
+    "id": "boch2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Leksin I, Khabibrakhmanova V, Beckett R, Minibayeva F. How melanised lichens survive drying: transcriptomic insights into desiccation and UV-B cross-tolerance of Lobaria pulmonaria. J Plant Physiol. 2026;326:154870.",
+    "anno": "2026",
+    "doi": "10.1016/j.jplph.2026.154870",
+    "pmid": "42731197",
+    "verifica": "pubmed",
+    "id": "leksin2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Adler M. Efficacy and safety of a fixed-combination homeopathic therapy for sinusitis. Adv Ther. 1999;16(2):103-11.",
+    "anno": "1999",
+    "pmid": "10539378",
+    "verifica": "pubmed",
+    "id": "adler1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Centers for Disease Control and Prevention (CDC). Respiratory illness associated with inhalation of mushroom spores--Wisconsin, 1994. MMWR Morb Mortal Wkly Rep. 1994;43(29):525-6.",
+    "anno": "1994",
+    "pmid": "8028572",
+    "verifica": "pubmed",
+    "id": "cdc1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Henriksen NT. Lycoperdonosis. Acta Paediatr Scand. 1976;65(5):643-5.",
+    "anno": "1976",
+    "doi": "10.1111/j.1651-2227.1976.tb04945.x",
+    "pmid": "986747",
+    "verifica": "pubmed",
+    "id": "henriksen1976"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Alenghat T, Pillitteri CA, Bemis DA, Kellett-Gregory L, Jackson KV, Kania SA, et al. Lycoperdonosis in two dogs. J Vet Diagn Invest. 2010;22(6):1002-5.",
+    "anno": "2010",
+    "doi": "10.1177/104063871002200629",
+    "pmid": "21088194",
+    "verifica": "pubmed",
+    "id": "alenghat2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Lécuyer S, Auffret V, Corrales Mesa CL, Bédard C, Martin É, Duval V, et al. Hypersensitivity pneumonitis associated with inhalation of Lycoperdon spores (lycoperdonosis) in a 3-month-old English setter dog in Quebec. Can Vet J. 2024;65(6):559-64.",
+    "anno": "2024",
+    "pmid": "38827593",
+    "verifica": "pubmed",
+    "id": "lecuyer2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Navarro I, Vientós-Plotts A, Masseau I, Farrell E, Royal A, Reinero CR, et al. Successful immunosuppressive treatment of hypersensitivity pneumonitis secondary to lycoperdonosis in a dog. J Vet Intern Med. 2026;40(4). Pagine da verificare.",
+    "anno": "2026",
+    "doi": "10.1093/jvimsj/aalag176",
+    "pmid": "42636343",
+    "verifica": "pubmed",
+    "id": "navarro2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Santilli J, Rockwell WJ, Collins RP. The significance of the spores of the Basidiomycetes (mushrooms and their allies) in bronchial asthma and allergic rhinitis. Ann Allergy. 1985;55(3):469-71.",
+    "anno": "1985",
+    "pmid": "4037433",
+    "verifica": "pubmed",
+    "id": "santilli1985"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Gucia M, Skwarzec B, Frankowska A, Klawikowska K. Total mercury in mushrooms and underlying soil substrate from the Borecka Forest, Northeastern Poland. Arch Environ Contam Toxicol. 2002;42(2):145-54.",
+    "anno": "2002",
+    "doi": "10.1007/s00244-001-0026-1",
+    "pmid": "11815805",
+    "verifica": "pubmed",
+    "id": "falandysz2002b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Lipka K, Kawano M, Brzostowski A, Dadej M, Jedrusiak A, et al. Mercury content and its bioconcentration factors in wild mushrooms at Łukta and Morag, northeastern Poland. J Agric Food Chem. 2003;51(9):2832-6.",
+    "anno": "2003",
+    "doi": "10.1021/jf026016l",
+    "pmid": "12696981",
+    "verifica": "pubmed",
+    "id": "falandysz2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Nnorom IC, Jarzyńska G, Romińska D, Damps K. Mercury bio-concentration by Puffballs (Lycoperdon perlatum) and evaluation of dietary intake risks. Bull Environ Contam Toxicol. 2012;89(4):759-63.",
+    "anno": "2012",
+    "doi": "10.1007/s00128-012-0788-3",
+    "pmid": "22898887",
+    "verifica": "pubmed",
+    "id": "falandysz2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Svoboda L, Zimmermannová K, Kalac P. Concentrations of mercury, cadmium, lead and copper in fruiting bodies of edible mushrooms in an emission area of a copper smelter and a mercury smelter. Sci Total Environ. 2000;246(1):61-7.",
+    "anno": "2000",
+    "doi": "10.1016/s0048-9697(99)00411-8",
+    "pmid": "10682377",
+    "verifica": "pubmed",
+    "id": "svoboda2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Svoboda L, Chrastný V. Levels of eight trace elements in edible mushrooms from a rural area. Food Addit Contam Part A. 2008;25(1):51-8.",
+    "anno": "2008",
+    "doi": "10.1080/02652030701458519",
+    "pmid": "17852381",
+    "verifica": "pubmed",
+    "id": "svoboda2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jorhem L, Sundström B. Levels of some trace elements in edible fungi. Z Lebensm Unters Forsch. 1995;201(4):311-6.",
+    "anno": "1995",
+    "doi": "10.1007/BF01192723",
+    "pmid": "8525697",
+    "verifica": "pubmed",
+    "id": "jorhem1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Romińska D, Dryzałowska A, Bielawski L, Falandysz J. [Content and accumulation of mercury in common puffball (Lycoperdon perlatum)]. Rocz Panstw Zakl Hig. 2008;59(3):267-72. Riassunto in inglese, testo in polacco.",
+    "anno": "2008",
+    "pmid": "19143423",
+    "verifica": "pubmed",
+    "id": "romińska2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ramesh Ch, Pattar MG. Antimicrobial properties, antioxidant activity and bioactive compounds from six wild edible mushrooms of western ghats of Karnataka, India. Pharmacognosy Res. 2010;2(2):107-12.",
+    "anno": "2010",
+    "doi": "10.4103/0974-8490.62953",
+    "pmid": "21808550",
+    "verifica": "pubmed",
+    "id": "ramesh2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Makarevich EV, Teplyakova TV, Mazurkov OY, Filippova EI, Mazurkova NA. Antiviral Activity of Some Compounds of Gasteroid Mushrooms from Western Siberia. Int J Med Mushrooms. 2024;26(1):45-53.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2023051031",
+    "pmid": "38305261",
+    "verifica": "pubmed",
+    "id": "makarevich2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Katsuta R, Ishiuchi R, Kunisawa M, Yajima A, Ishigami K, Nukada T. Synthesis of both enantiomers of lycoperdic acid, an unusual mushroom-derived amino acid. Biosci Biotechnol Biochem. 2021;85(1):154-9.",
+    "anno": "2021",
+    "doi": "10.1093/bbb/zbaa027",
+    "pmid": "33577651",
+    "verifica": "pubmed",
+    "id": "katsuta2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pujol V, Seux V, Villard J. [Research of antifungal substances secreted by higher fungi in culture]. Ann Pharm Fr. 1990;48(1):17-22. Testo in francese.",
+    "anno": "1990",
+    "pmid": "2082797",
+    "verifica": "pubmed",
+    "id": "pujol1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Barros L, Dueñas M, Ferreira IC, Baptista P, Santos-Buelga C. Phenolic acids determination by HPLC-DAD-ESI/MS in sixteen different Portuguese wild mushrooms species. Food Chem Toxicol. 2009;47(6):1076-9.",
+    "anno": "2009",
+    "doi": "10.1016/j.fct.2009.01.039",
+    "pmid": "19425182",
+    "verifica": "pubmed",
+    "id": "barros2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Barros L, Venturini BA, Baptista P, Estevinho LM, Ferreira ICFR. Chemical composition and biological properties of Portuguese wild mushrooms: a comprehensive study. J Agric Food Chem. 2008;56(10):3856-62.",
+    "anno": "2008",
+    "doi": "10.1021/jf8003114",
+    "pmid": "18435539",
+    "verifica": "pubmed",
+    "id": "barros2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sarikurkcu C, Tepe B, Kocak MS, Uren MC. Metal concentration and antioxidant activity of edible mushrooms from Turkey. Food Chem. 2015;175:549-55.",
+    "anno": "2015",
+    "doi": "10.1016/j.foodchem.2014.12.019",
+    "pmid": "25577119",
+    "verifica": "pubmed",
+    "id": "sarikurkcu2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wang C, Li Z. A Review on the Botany, Phytochemical Constituents, Pharmacological Activities, Toxicology, and Quality Control of the Medicinal Fungus Lasiosphaera calvatia. Molecules. 2026;31(6):948.",
+    "anno": "2026",
+    "doi": "10.3390/molecules31060948",
+    "pmid": "41900048",
+    "verifica": "pubmed",
+    "id": "wang2026-41900048"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Prakofjewa J, Sartori M, Kalle R, Łuczaj Ł, Karbarz M, Mattalia G, et al. «But how true that is, I do not know»: the influence of written sources on the medicinal use of fungi across the western borderlands of the former Soviet Union. IMA Fungus. 2024;15:22.",
+    "anno": "2024",
+    "doi": "10.1186/s43008-024-00156-7",
+    "pmid": "39103962",
+    "verifica": "pubmed",
+    "id": "prakofjewa2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu C, Mo C, Wu C, Qi X, Zhai Q, Wei Q. A water-activated shape-memory sponge incorporated with MaBo powder for rapid and effective control of non-compressible hemorrhage. Biomater Adv. 2026;183:214778.",
+    "anno": "2026",
+    "doi": "10.1016/j.bioadv.2026.214778",
+    "pmid": "41734687",
+    "verifica": "pubmed",
+    "id": "wu2026-41734687"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang X, Chen L, Liu B, Cui Z. Integrated haemostasis-immunomodulation-regeneration design: Shape-memory PGM sponges for noncompressible haemorrhage control and diabetic wound healing. Int J Biol Macromol. 2026;349:150863.",
+    "anno": "2026",
+    "doi": "10.1016/j.ijbiomac.2026.150863",
+    "pmid": "41679490",
+    "verifica": "pubmed",
+    "id": "zhang2026-41679490"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pei X, Feng Y, Wu Y, Zhang J, Li J, Jiang S, et al. Morphology Effect of Puffball Spores on Hemostasis: A Promising Solution for Hemostatic Challenges. Adv Sci (Weinh). 2025;12(16):e2417566.",
+    "anno": "2025",
+    "doi": "10.1002/advs.202417566",
+    "pmid": "40019388",
+    "verifica": "pubmed",
+    "id": "pei2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "He T, Sun P, Liu B, Wan S, Fang P, Chen J, et al. Puffball spores improve wound healing in a diabetic rat model. Front Endocrinol (Lausanne). 2022;13:942549.",
+    "anno": "2022",
+    "doi": "10.3389/fendo.2022.942549",
+    "pmid": "36120443",
+    "verifica": "pubmed",
+    "id": "he2022-36120443"
   }
 ]

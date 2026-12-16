@@ -1,0 +1,306 @@
+{
+  "nomeScientifico": "Lobaria pulmonaria",
+  "autoreTassonomico": "(L.) Hoffm.",
+  "famiglia": "Lobariaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Lungwort lichen (da titoli)",
+      "Oak lung (Lungs of Oak)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga, con cianobatteri), non un fungo in senso stretto. Non va confuso con Pulmonaria, una pianta vascolare con nome affine, citata nella ricerca etnobotanica italiana per altri usi. Il nome italiano e i nomi cinese e giapponese non sono confermati da fonti lette; «Oak Lung» compare in un riassunto riferito alla tradizione per la tubercolosi.",
+  "fontiNota": [
+    "guarrera2008",
+    "majewski2005",
+    "suleyman2003",
+    "nguyen2026-41704445",
+    "atalay2015",
+    "karakus2009",
+    "salem2021",
+    "liu1991",
+    "minibayeva2024",
+    "odabasoglu2004",
+    "salah2022",
+    "goga2021",
+    "goncu2020",
+    "ozturk2021",
+    "kello2023",
+    "daminova2025",
+    "daminova2022",
+    "rassabina2022",
+    "valitova2025",
+    "gauslaa2016",
+    "nybakken2010",
+    "cabral2002",
+    "paoli2025",
+    "cansaran2015",
+    "blasco2011",
+    "rurk1974",
+    "grimm2021",
+    "onele2024",
+    "dinuzzo2022",
+    "borge2024",
+    "boch2011",
+    "leksin2026",
+    "adler1999"
+  ],
+  "sintesi": "Grande lichene fogliaceo degli alberi vecchi di boschi poco disturbati, sensibile all'inquinamento dell'aria. L'uso tradizionale documentato nelle fonti lette è scarso: ferite nell'alto Molise e un tè nella Turchia nord-orientale. Gli studi sono preclinici (ulcera e infiammazione nel ratto e nel topo, attività contro il micobatterio della tubercolosi in vitro). Nessuno studio clinico sulla sola specie. L'unico studio sull'uomo riguarda una combinazione omeopatica, non attribuibile alla specie.",
+  "ecologia": {
+    "habitat": "Lichene fogliaceo di foreste indisturbate con lunga continuità ecologica; sensibile alla perdita di habitat e all'inquinamento atmosferico, anche in declino in alcune aree.",
+    "substrato": "Corteccia di alberi (tronchi); in uno studio di trapianto era su quercia.",
+    "distribuzione": "Fonti da Italia centro-meridionale, Turchia nord-orientale, Carpazi occidentali, Pirenei centrali e Norvegia; in alcune fonti è una specie minacciata.",
+    "coltivazione": "Non coltivato nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo",
+      "nota": "Estratti metanolici, acetonici, acquosi e tè; la parte esatta non è precisata nei riassunti."
+    }
+  ],
+  "forme": [
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Uso per le ferite nell'alto Molise (Italia centro-meridionale), tra i risultati più importanti di un'indagine etnobotanica con 54 intervistati, senza preparazione o dose nel riassunto. Un erbario polacco del 1613 (Syreniusz), secondo una fonte moderna, identificherebbe questo lichene e il suo uso in medicina: capitolo e uso non sono confermati. Certezza media.",
+      "usi": [
+        {
+          "uso": "Ferite, in medicina popolare dell'alto Molise (preparazione e dose non riportate nel riassunto).",
+          "aree": [
+            "cutaneo"
+          ],
+          "fonti": [
+            "guarrera2008"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "locale",
+      "sintesi": "Nella Turchia nord-orientale un tè del lichene è consumato come rimedio per diverse malattie, secondo due studi sperimentali che citano l'uso senza dettagli. Parte usata e dose non riportate. Certezza media.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: un riassunto cita l'uso per la tubercolosi «in più culture non specificate»; manca una fonte etnobotanica dedicata, quindi non è attribuito a una tradizione. Tradizioni cinese, giapponese, coreana, ayurvedica, tibetana, russa e sciamanica e i testi classici non cercati in modo dedicato; l'erbario di Syreniusz (1613) è citato solo da una fonte moderna.",
+    "Oncologia: solo studi in vitro; in cellule di carcinoma prostatico PC-3 la specie non ha ridotto la proliferazione. Nessun dato clinico, nessuna interazione con chemioterapia o radioterapia valutata.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Studi sull'uomo: nessuno studio con la sola specie; l'unico studio (aperto, senza gruppo di controllo, 119 pazienti con sinusite) riguarda una combinazione omeopatica con altri due componenti e dicromato di potassio.",
+    "Tossicità: nessun dato di tossicità acuta o a dosi ripetute sulla specie; gravidanza, bambini, insufficienza epatica o renale non studiati.",
+    "Dosi e numero di animali spesso non riportati nei riassunti; fonti lette solo come riassunto; di 144 record PubMed ne è stata letta una parte (i primi 40 più ricerche tematiche)."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido stictico",
+        "classe": "Acido lichenico",
+        "note": "Composto principale del midollo del tallo; con il fukinanolide A, in un estratto con attività antimicobatterica in vitro.",
+        "fonti": [
+          "nguyen2026-41704445",
+          "gauslaa2016",
+          "nybakken2010"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido usnico, costictico, norstictico, scrobiculina e acido pinastrico",
+        "classe": "Acidi lichenici",
+        "note": "Rilevati in estratti acetonici di Lobaria; l'acido usnico è un deterrente alimentare per le arvicole in uno studio di campo. Nessun dato di tossicità specifico per la specie.",
+        "fonti": [
+          "cabral2002",
+          "nybakken2010",
+          "nguyen2026-41704445"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Rizonaldeide e alcol rizonilico",
+        "classe": "Metaboliti secondari",
+        "note": "Isolati dall'estratto acetonico; l'alcol rizonilico riduce le lesioni gastriche nel ratto, la rizonaldeide le aumenta.",
+        "fonti": [
+          "atalay2015"
+        ]
+      },
+      {
+        "slug": "melanine",
+        "nome": "Melanina (eumelanina)",
+        "classe": "Pigmento",
+        "note": "Presente nei talli scuri; studiata in vitro come antiossidante e adsorbente di coloranti.",
+        "fonti": [
+          "daminova2022",
+          "daminova2025",
+          "minibayeva2024",
+          "rassabina2022"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride PLP",
+        "classe": "Polisaccaride",
+        "note": "Effetto radioprotettivo sulle cellule stromali del midollo del topo, da un solo studio in cinese; nessun dato sull'uomo.",
+        "fonti": [
+          "liu1991"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "steroli",
+        "nome": "Ergosterolo e fitosteroli",
+        "classe": "Steroli",
+        "note": "Ergosterolo come sterolo principale.",
+        "fonti": [
+          "valitova2025"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli totali",
+        "classe": "Fenoli",
+        "note": "Estratto metanolico: 87,9 mg/g di liofilizzato, il valore più alto tra le tre specie confrontate.",
+        "fonti": [
+          "odabasoglu2004"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il meccanismo gastroprotettivo non è definito: nei ratti con ulcera da indometacina gli estratti riducono le lesioni e aumentano gli enzimi antiossidanti dello stomaco; l'effetto antinfiammatorio nel topo si associa a un miglioramento dello stato antiossidante del fegato.",
+        "fonti": [
+          "atalay2015",
+          "karakus2009",
+          "salem2021"
+        ]
+      },
+      {
+        "testo": "Per l'attività contro il micobatterio della tubercolosi, uno studio in vitro propone il legame di acido stictico e fukinanolide A all'enzima FabG4 (simulazione al computer); il lavoro ha ricevuto una correzione pubblicata.",
+        "fonti": [
+          "nguyen2026-41704445"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio aperto, senza gruppo di controllo, su 119 pazienti di 12-57 anni con sinusite acuta, trattati con una combinazione omeopatica (Lobaria pulmonaria, Luffa operculata, dicromato di potassio): dopo in media 4,1 giorni più secrezioni e meno sintomi; a fine trattamento (circa 2 settimane) 81,5% senza sintomi o molto migliorati; effetti avversi non riportati. Non attribuibile alla sola Lobaria.",
+        "fonti": [
+          "adler1999"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con ulcera da indometacina: estratti acetonico, esanico, cloroformico e alcol rizonilico (Atalay 2015) ed estratto metanolico (Karakus 2009) riducono le lesioni, quest'ultimo in modo dose-dipendente; estratto acquoso (tè) con azione antinfiammatoria moderata e antiulcera forte (Süleyman 2003). Dosi non riportate nei riassunti letti.",
+        "fonti": [
+          "atalay2015",
+          "karakus2009",
+          "suleyman2003"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con edema della zampa da carragenina, estratto per bocca 50-500 mg/kg (cinque topi per gruppo): inibizione dell'edema del 35-49% a 4 ore per L. pulmonaria, contro 82-99% per Parmelia caperata (altra specie).",
+        "fonti": [
+          "salem2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Micobatterio della tubercolosi (ceppo H37Ra) e sei ceppi resistenti ai farmaci: IC50 dell'estratto 7,74 µg/mL; acido stictico e fukinanolide A attivi, con effetto basso sui macrofagi THP-1 alle concentrazioni efficaci.",
+        "fonti": [
+          "nguyen2026-41704445"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linee di carcinoma prostatico PC-3: nessuna riduzione della proliferazione. Altri screening su cellule tumorali includono la specie senza risultati separati nei riassunti.",
+        "fonti": [
+          "goncu2020",
+          "ozturk2021",
+          "kello2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antiossidante e potere riducente di estratti; nanoparticelle d'argento ottenute con l'estratto con attività antibatterica.",
+        "fonti": [
+          "odabasoglu2004",
+          "salah2022",
+          "goga2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Riduzione delle lesioni gastriche da indometacina nel ratto con diversi estratti; nessun dato nell'uomo.",
+        "fonti": [
+          "atalay2015",
+          "karakus2009",
+          "suleyman2003"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico con la sola specie.",
+      "Estratti molto diversi (metanolo, acetone, acqua, cloroformio): dosi e composti non confrontabili.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessuna controindicazione o tossicità documentata, ma non esistono studi di sicurezza sulla specie. Il dato concreto riguarda la contaminazione ambientale del lichene.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Materiale raccolto in aree inquinate: il lichene è sensibile all'anidride solforosa e accumula metalli; nei trapianti in siti urbani e industriali sono stati osservati danni al DNA. Il rischio per chi lo assume non è quantificato.",
+        "fonti": [
+          "rurk1974",
+          "paoli2025",
+          "cansaran2015"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato clinico; i risultati in vitro non indicano un uso e non vanno interpretati come tale.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata; il prodotto omeopatico dello studio sulla sinusite contiene dicromato di potassio, quindi un rischio o un effetto di quel componente non è attribuibile a Lobaria.",
+        "fonti": [
+          "adler1999"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nello studio aperto sulla combinazione omeopatica non sono stati riportati effetti avversi; nessun dato di tossicità acuta o ripetuta sulla specie.",
+        "fonti": [
+          "adler1999"
+        ]
+      }
+    ],
+    "note": "Il rischio di scambio con altri licheni o con la pianta Pulmonaria non è stato studiato nelle fonti lette. Alcune fonti la descrivono come specie minacciata: la raccolta in natura va evitata."
+  },
+  "termini": [
+    "lichene",
+    "acidi-lichenici",
+    "melanine",
+    "polisaccaridi",
+    "steroli",
+    "fenoli"
+  ],
+  "slug": "lobaria-pulmonaria"
+}

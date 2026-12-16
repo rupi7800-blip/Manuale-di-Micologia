@@ -1,0 +1,211 @@
+{
+  "nomeScientifico": "Lycoperdon perlatum",
+  "autoreTassonomico": "Pers.",
+  "famiglia": "da-verificare (Agaricaceae o Lycoperdaceae secondo le fonti)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Vescia perlata"
+    ],
+    "en": [
+      "Common puffball"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "La famiglia non è chiara: un riassunto parla di Lycoperdaceae. «Ma Bo» (polvere emostatica cinese) riguarda Lasiosphaera calvatia o specie non precisate, non L. perlatum. Il nome italiano è dal repertorio comune e non è confermato da una fonte PubMed.",
+  "fontiNota": [
+    "cdc1994",
+    "henriksen1976",
+    "alenghat2010",
+    "lecuyer2024",
+    "navarro2026",
+    "santilli1985",
+    "falandysz2002",
+    "falandysz2002b",
+    "falandysz2003",
+    "falandysz2012",
+    "svoboda2000",
+    "svoboda2008",
+    "jorhem1995",
+    "romińska2008",
+    "ramesh2010",
+    "nowakowski2021",
+    "makarevich2024",
+    "katsuta2021",
+    "pujol1990",
+    "barros2009",
+    "barros2008",
+    "sarikurkcu2015",
+    "wang2026-41900048",
+    "ullah2022",
+    "alonso2014",
+    "prakofjewa2024",
+    "wu2026-41734687",
+    "zhang2026-41679490",
+    "pei2025",
+    "he2022-36120443"
+  ],
+  "sintesi": "Vescia comune, analizzata come fungo da consumo nelle fonti sui metalli. Le fonti lette ne descrivono soprattutto i rischi: la licoperdonosi (polmonite da ipersensibilità per inalazione di spore, nell'uomo e nel cane), l'accumulo di mercurio e di altri metalli dal suolo e la sensibilizzazione allergica. Non esiste un uso medicinale documentato per la specie: l'uso emostatico delle spore della tradizione cinese riguarda altri generi. Poche prove preclinicali, per lo più in vitro.",
+  "ecologia": {
+    "habitat": "Bosco (siti forestali nei campionamenti polacchi).",
+    "substrato": "Terricolo (suolo).",
+    "distribuzione": "Campionamenti in Polonia, Slovacchia, Repubblica Ceca, Turchia, Portogallo, Siberia occidentale, Messico, India e Stati Uniti; casi di inalazione nel Wisconsin.",
+    "coltivazione": "Non documentata nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Mangiato da giovane e analizzato per metalli e composti."
+    },
+    {
+      "parte": "Spore",
+      "nota": "Inalate nei casi di licoperdonosi e usate nei test cutanei allergologici; l'uso emostatico delle spore non è documentato per questa specie."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "spore"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: per L. perlatum nessun riscontro specifico. Un riassunto del 1976 parla di spore di Lycoperdon «largamente usate nella medicina popolare» e una fonte sull'ex URSS cita il genere nei prontuari sovietici; entrambe non precisano la specie. L'uso emostatico (Ma Bo) riguarda Lasiosphaera calvatia e Bovistella. Nel villaggio messicano di San Mateo Huexoyucan ha uno dei valori più bassi di importanza culturale. Testi classici (Mingyi Bielu, Bencao Gangmu, Dioscoride, Plinio) non letti.",
+    "Oncologia: un solo studio in vitro su glioblastoma, con riassunto troncato, in cui non è chiaro il risultato per la specie; nessun dato clinico.",
+    "Studi sull'uomo: solo test cutanei su 200 pazienti, casi di inalazione e dati ambientali; nessuno studio clinico.",
+    "Scambio con Scleroderma e Amanita: nessun articolo PubMed trovato.",
+    "Sinonimi e famiglia non confermati.",
+    "Fonti lette solo come riassunto; molti studi su antiossidanti e antimicrobici riportano più specie insieme senza valori separati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido licoperdico (derivato dell'acido 4-idrossiglutammico)",
+        "classe": "Amminoacido non proteico",
+        "note": "Isolato da L. perlatum; descritta la sintesi dei due enantiomeri; nessun dato biologico nel riassunto.",
+        "fonti": [
+          "katsuta2021"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido cinnamico e acidi fenolici",
+        "classe": "Fenoli",
+        "note": "In un'analisi di 16 specie portoghesi, L. perlatum conteneva solo acido cinnamico (14,36 mg/kg; unità come nel riassunto).",
+        "fonti": [
+          "barros2009"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Test cutanei intradermici con estratti di spore (con altre spore) su 200 pazienti, 100 con asma e 100 con rinite allergica: nell'asma più reazioni immediate (4,4 contro 1,3 per paziente), nella rinite più reazioni tardive (3,8 contro 0,7). Significato clinico non determinato; studio solo nell'est degli Stati Uniti.",
+        "fonti": [
+          "santilli1985"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Otto persone di 16-19 anni nel Wisconsin con malattia respiratoria dopo inalazione di spore (aprile 1994); caso del 1976 di polmonite da inalazione di grandi quantità di spore, decorso lungo ma favorevole.",
+        "fonti": [
+          "cdc1994",
+          "henriksen1976"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti su linee di glioblastoma: riduzione della vitalità e apoptosi con estratti vari, ma il riassunto è troncato e il risultato per L. perlatum non è completo. Filtrati di coltura con attività antifungina su Candida e funghi patogeni delle piante; attività antiossidante di estratti, spesso senza valori separati per la specie.",
+        "fonti": [
+          "nowakowski2021",
+          "pujol1990",
+          "barros2008",
+          "ramesh2010"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione su Lasiosphaera calvatia (Ma Bo): non riguarda L. perlatum.",
+        "fonti": [
+          "wang2026-41900048"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio clinico di efficacia.",
+      "Dati su emostasi e ferite riguardano altri generi o specie non precisate.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio principale è respiratorio (inalazione di spore da esemplari maturi) e ambientale (accumulo di mercurio e altri metalli); un'identificazione sicura è indispensabile.",
+    "controindicazioni": [
+      {
+        "testo": "Non inalare le spore di esemplari maturi: causano licoperdonosi, polmonite da ipersensibilità, descritta nell'uomo e nel cane (casi anche mortali negli animali).",
+        "fonti": [
+          "cdc1994",
+          "henriksen1976",
+          "alenghat2010",
+          "lecuyer2024"
+        ]
+      },
+      {
+        "testo": "Asma e rinite allergica: sensibilizzazione immediata e tardiva agli estratti di spore nei test cutanei.",
+        "fonti": [
+          "santilli1985"
+        ]
+      },
+      {
+        "testo": "Gravidanza, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: nessun dato clinico; i risultati in vitro non indicano un uso e non vanno interpretati come tale.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata; l'ipotesi di un effetto sull'emostasi o sugli anticoagulanti non è verificata perché i dati emostatici riguardano altri generi.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Licoperdonosi nell'uomo: malattia respiratoria in otto giovani del Wisconsin dopo inalazione di spore; nel cane casi con ipersensibilità polmonare, alcuni con eutanasia o morte, uno trattato con immunosoppressori con esito favorevole.",
+        "fonti": [
+          "cdc1994",
+          "alenghat2010",
+          "lecuyer2024",
+          "navarro2026"
+        ]
+      },
+      {
+        "testo": "Mercurio: in un sito forestale polacco il valore massimo tra le specie è stato di 3700 ng/g di sostanza secca, con fattore di bioconcentrazione 130-160 (i più alti del gruppo); in dieci siti polacchi 0,91-2,4 µg/g di peso secco, fattore medio 28-110: è considerato un accumulatore di mercurio.",
+        "fonti": [
+          "falandysz2002",
+          "falandysz2012"
+        ]
+      },
+      {
+        "testo": "Altri metalli (piombo, cadmio, rame) misurati in campioni di Slovacchia e di altri paesi; i valori variano molto con il sito e le unità non sono sempre chiare nei riassunti.",
+        "fonti": [
+          "svoboda2000",
+          "jorhem1995",
+          "svoboda2008"
+        ]
+      }
+    ],
+    "note": "Scambio con altri funghi (Scleroderma, Amanita giovani) non studiato nelle fonti lette: l'identificazione richiede un esperto. Un'analisi su 16 specie indica un consumo non rischioso sotto 70 e 210 g al giorno di fresco, dato generale non specifico di questa specie."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "lycoperdon-perlatum"
+}
