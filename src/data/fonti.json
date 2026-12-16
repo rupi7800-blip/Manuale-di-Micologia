@@ -17487,5 +17487,15 @@
     "pmid": "28619090",
     "verifica": "pubmed",
     "id": "rosagruszecka2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Suzuki K, Fujimoto H, Yamazaki M. The toxic principles of Naematoloma fasciculare. Chem Pharm Bull (Tokyo). 1983;31(6):2176-2178.",
+    "anno": "1983",
+    "doi": "10.1248/cpb.31.2176",
+    "pmid": "6685576",
+    "verifica": "pubmed",
+    "id": "suzuki1983"
   }
 ]

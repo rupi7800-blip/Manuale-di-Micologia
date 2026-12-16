@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Tuber melanosporum",
   "autoreTassonomico": "Vittad.",
-  "famiglia": "Tuberaceae (non riportata nei metadati letti: da confermare)",
+  "famiglia": "Tuberaceae",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
@@ -17,33 +17,30 @@
     "lemmond2023",
     "rosagruszecka2017"
   ],
-  "sintesi": "Tartufo nero di grande pregio gastronomico. Le fonti lette non documentano un uso tradizionale medicinale specifico: due articoli lo definiscono genericamente «fungo medicinale» o «medicina tradizionale» senza dettagli. La ricerca è tutta su animali: l'estratto abbassa la glicemia nei ratti e nei topi diabetici e riduce segni di affaticamento nei topi. Nessuno studio sull'uomo.",
+  "sintesi": "Tartufo nero di grande pregio gastronomico. Due articoli lo definiscono genericamente «fungo medicinale» (Zhang 2018) e «usato come medicina tradizionale» (Zhang 2020), senza dettagli. Gli studi biologici sono su animali e in provetta: l'estratto abbassa la glicemia in ratti e topi diabetici e riduce segni di affaticamento nei topi. Nessuno studio sull'uomo.",
   "ecologia": {
-    "habitat": "Tartufaie naturali e coltivate in zone di querceto.",
-    "substrato": "Simbiosi ectomicorrizica con le radici di querce (Quercus pubescens, Q. ilex) e di nocciolo, con piantine micorrizate in vivaio.",
-    "distribuzione": "Tartufaie coltivate documentate in Italia centrale, Ungheria, Carolina del Nord (USA) e prove in Cina; l'areale naturale non è descritto nei riassunti letti.",
-    "coltivazione": "Piantine di ospiti inoculate con spore o micelio e trapiantate in tartufaie; in Ungheria un impianto di 6 anni ha dato 100 g di ascocarpi e uno di 18 anni 980 g."
+    "habitat": "Non descritto nei riassunti registrati.",
+    "substrato": "Fungo ipogeo in simbiosi con le radici di piante ospiti; le specie ospiti non sono documentate da fonti registrate in questa scheda.",
+    "distribuzione": "Non documentata da fonti registrate in questa scheda.",
+    "coltivazione": "Coltivato in tartufaie; dettagli non documentati da fonti registrate in questa scheda."
   },
   "partiUsate": [
     {
       "parte": "Corpo fruttifero (ascocarpo)",
       "nota": "Alimento di pregio; fonte degli estratti usati negli studi."
-    },
-    {
-      "parte": "Micelio in fermentazione sommersa",
-      "nota": "Fonte di polisaccaridi e composti aromatici in laboratorio."
     }
   ],
   "forme": [],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: due riassunti dicono che è «considerato da molto tempo un fungo medicinale» e «usato come medicina tradizionale», senza tradizione, forma, preparazione o dose. Una revisione ricorda in generale usi antitumorali, antimicrobici e afrodisiaci senza fonti primarie. Testi classici cinesi, kampo, europei antichi non cercati né confermati. Una revisione sulla storia dei tartufi in Polonia (1661-2017) li trova nei libri di cucina e nella letteratura scientifica, con aspetti di uso medicinale considerati, ma riguarda i tartufi in generale (Rosa-Gruszecka 2017).",
+    "Uso tradizionale: due riassunti dicono che è «considerato da molto tempo un fungo medicinale» (Zhang 2018) e «usato come medicina tradizionale» (Zhang 2020), senza tradizione, forma, preparazione o dose. Una revisione sulla storia dei tartufi in Polonia (1661-2017) li trova nei libri di cucina e nella letteratura scientifica, con aspetti di uso medicinale considerati, ma riguarda i tartufi in generale (Rosa-Gruszecka 2017). Testi classici cinesi, kampo, europei antichi non cercati né confermati.",
     "Nomi italiano, cinese e giapponese: non confermati.",
-    "Oncologia: nessuno studio specifico su T. melanosporum; i dati antitumorali riguardano più specie di Tuber senza separarle.",
+    "Oncologia: nessuno studio specifico su T. melanosporum trovato nelle ricerche fatte; nessuna indicazione d'uso.",
     "Studi sull'uomo: nessuno.",
     "Allergia alimentare: nessuna fonte trovata.",
     "Numero di animali spesso non riportato nei riassunti.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Famiglia, areale, specie ospiti e coltivazione: non riportati nei riassunti registrati in questa scheda."
   ],
   "ricerca": {
     "composti": [
@@ -51,7 +48,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Composti volatili dell'aroma",
         "classe": "Composti organici volatili",
-        "note": "71 composti nel corpo fruttifero fresco, tra i più abbondanti 4-penten-2-olo, metantiolo e dimetilsolfuro; l'aroma cambia con la conservazione.",
+        "note": "Composti volatili dell'aroma: 71 identificati nel corpo fruttifero; il profilo cambia durante lo sviluppo. Nei tartufi immaturi prevalgono metantiolo, 4-penten-2-olo e acetone o etanolo; in quelli maturi 4-penten-2-olo, dimetilsolfuro ed etanolo.",
         "fonti": [
           "marco2024"
         ]
@@ -60,7 +57,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaride TMP",
         "classe": "Polisaccaridi",
-        "note": "Mannosio e glucosio in rapporto molare 5,43:10,94; attività antiossidante in vitro su cellule intestinali di suino (IPEC-J2) a 20 µg/mL.",
+        "note": "Mannosio e glucosio in rapporto molare 5,43:10,94 e massa molecolare di 8,79×10^3 kDa, come scritto nel riassunto. Nello studio è confrontato con il polisaccaride di Tuber aestivum (dati non attribuiti a questa scheda): protegge cellule intestinali di suino (IPEC-J2) dal danno da H2O2, più debolmente del polisaccaride di T. aestivum.",
         "fonti": [
           "guan2022"
         ]

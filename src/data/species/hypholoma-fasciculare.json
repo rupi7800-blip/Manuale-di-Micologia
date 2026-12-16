@@ -12,8 +12,7 @@
     "it": [],
     "en": [
       "Sulfur tuft",
-      "Tufted agaric",
-      "Bitter fungus"
+      "Bitter mushroom"
     ],
     "zh": [],
     "ja": []
@@ -22,15 +21,15 @@
   "fontiNota": [],
   "sintesi": "Fungo lignicolo che cresce in ciuffi, tossico: provoca sintomi gastrointestinali e, in un caso clinico recente, una pancitopenia ritardata che si è risolta con le cure di supporto. In provetta contiene composti che bloccano la calmodulina (fasciculoli) e una citolisina. Nessun uso tradizionale e nessuna indicazione d'uso.",
   "ecologia": {
-    "habitat": "Fungo saprotrofo del legno in decomposizione, con cordoni miceliali sul suolo forestale.",
-    "substrato": "Legno in decomposizione (carie bianca).",
-    "distribuzione": "Raccolte documentate in Giappone, Turchia, Sudafrica; coinvolto in un focolaio di avvelenamento in Iran.",
+    "habitat": "Non descritto nei riassunti registrati.",
+    "substrato": "Non descritto nei riassunti registrati.",
+    "distribuzione": "Coinvolto in un focolaio di avvelenamento in Iran (2018); l'areale non è descritto nelle fonti registrate.",
     "coltivazione": "Non applicabile."
   },
   "partiUsate": [
     {
-      "parte": "Corpo fruttifero",
-      "nota": "Nessuna parte è descritta come usata a scopo alimentare o medico; i composti sono stati isolati dal corpo fruttifero."
+      "parte": "Nessuna",
+      "nota": "Fungo tossico: nessuna parte è descritta come usata a scopo alimentare o medico. I composti sono stati isolati dal corpo fruttifero."
     }
   ],
   "forme": [],
@@ -39,7 +38,7 @@
     "Uso tradizionale: nessun riscontro nelle fonti lette; testi classici non letti.",
     "Nomi italiano, cinese e giapponese: non confermati.",
     "Oncologia: nessuno studio su questa specie; nessuna indicazione d'uso.",
-    "Tossina responsabile: non identificata con certezza; il riassunto dello studio sui principi tossici non è disponibile in PubMed.",
+    "Tossina responsabile: non identificata con certezza; lo studio giapponese sui principi tossici ha il riassunto non disponibile in PubMed (Suzuki 1983).",
     "Dose tossica nell'uomo, decorso tipico e trattamento specifico: non documentati oltre i pochi casi e le revisioni generali.",
     "Fonti lette solo come riassunto; per alcune manca il riassunto."
   ],
@@ -59,7 +58,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Fascicularelisina",
         "classe": "Citolisina",
-        "note": "Distrugge i mastociti di ratto in provetta (90% delle cellule in 5 minuti a 37 °C) ed è emolitica, con potenza simile alla rubescenslisina di Amanita rubescens; libera marcatori da liposomi.",
+        "note": "Studio su ratto: in provetta provoca la rottura (degranulazione) dei mastociti, con potenza vicina a quella della rubescenslisina di Amanita rubescens; il riassunto riporta che 90% delle cellule sono distrutte entro 5 minuti a 37 °C e che libera marcatori da liposomi.",
         "fonti": [
           "seeger1980"
         ]
@@ -76,7 +75,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Epidemia di intossicazione da funghi in Iran (aprile-maggio 2018): oltre 1200 pazienti, 112 ricoverati, 19 decessi, con forti dolori addominali, nausea, vomito e diarrea. Tra le specie coinvolte Lepiota brunneoincarnata, Hypholoma fasciculare e Coprinopsis atramentaria; il riassunto non separa i casi per specie.",
+        "sintesi": "Epidemia di intossicazione da funghi in Iran (aprile-maggio 2018): oltre 1200 pazienti, 112 ricoverati, 19 decessi, con forti dolori addominali, nausea, vomito e diarrea. Tra le specie coinvolte Lepiota brunneoincarnata, Hypholoma fasciculare e Coprinopsis atramentaria; il riassunto non separa i casi per specie né attribuisce i decessi a questa specie.",
         "fonti": [
           "soltaninejad2018"
         ]
@@ -88,12 +87,19 @@
           "seeger1980",
           "takahashi1989"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Studio giapponese del 1983 sui principi tossici del fungo (come Naematoloma fasciculare), con dose letale 50% nel topo secondo gli indici; il riassunto non è disponibile e i valori non sono stati letti.",
+        "fonti": [
+          "suzuki1983"
+        ]
       }
     ],
     "evidenzePerArea": [],
     "limiti": [
       "Dati sull'uomo: un caso clinico e un focolaio che non separa le specie.",
-      "Il riassunto dello studio sui principi tossici non è disponibile.",
+      "Il riassunto dello studio sui principi tossici (Suzuki 1983) non è disponibile.",
       "Fonti lette solo come riassunto."
     ]
   },
@@ -101,14 +107,14 @@
     "sintesi": "Fungo tossico: non è indicato il consumo. Provoca sintomi gastrointestinali; un caso clinico descrive una pancitopenia ritardata guarita con le cure di supporto. Chi ha mangiato un fungo sospetto deve rivolgersi a un centro antiveleni o al pronto soccorso.",
     "controindicazioni": [
       {
-        "testo": "Non consumarlo: nessuna parte è descritta come usata a scopo alimentare o medico.",
+        "testo": "Fungo tossico: non consumarlo.",
         "fonti": [
           "byeon2026",
           "soltaninejad2018"
         ]
       },
       {
-        "testo": "Gravidanza, allattamento, bambini, malattie di fegato, rene e midollo: nessun dato, da evitare.",
+        "testo": "Non consumarlo in nessun caso; per gravidanza, allattamento, bambini e malattie di fegato, rene e midollo mancano dati.",
         "fonti": []
       },
       {
