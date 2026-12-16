@@ -327,5 +327,11 @@
     "termine": "Terpenoidi",
     "categoria": "composto",
     "definizione": "Grande famiglia di composti naturali costruiti da unità a cinque atomi di carbonio (isoprene): comprendono, per numero di unità, monoterpeni, sesquiterpeni, diterpeni e triterpeni. Nei funghi e nei licheni includono molecole studiate per attività antimicrobiche in vitro."
+  },
+  {
+    "slug": "antrachinoni",
+    "termine": "Antrachinoni",
+    "categoria": "composto",
+    "definizione": "Pigmenti gialli, arancioni o rossi con uno scheletro a tre anelli (antracene). Nei licheni della famiglia Teloschistaceae il principale è la parietina (fisione), che dà il colore giallo-arancio e filtra la luce intensa. In laboratorio mostra attività antiossidante, antibatterica e antiproliferativa in vitro; dati sull'uomo mancano."
   }
 ]

@@ -16770,5 +16770,364 @@
     "pmid": "32273813",
     "verifica": "pubmed",
     "id": "shukla2020"
+  },
+  {
+    "id": "zhou2024shihua",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou Z, et al. Lichen pectin-containing polysaccharide from Xanthoria elegans and its ability to effectively protect LX-2 cells from H2O2-induced oxidative damage. Int J Biol Macromol. 2024;265(Pt 1):130712.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.130712",
+    "pmid": "38471602",
+    "verifica": "pubmed"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Lindblom L, Ekman S. Molecular evidence supports the distinction between Xanthoria parietina and X. aureola (Teloschistaceae, lichenized Ascomycota). Mycol Res. 2005;109(Pt 2):187-99.",
+    "anno": "2005",
+    "doi": "10.1017/s0953756204001790",
+    "pmid": "15839102",
+    "verifica": "pubmed",
+    "id": "lindblom2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Solhaug KA, Gauslaa Y. Parietin, a photoprotective secondary product of the lichen Xanthoria parietina. Oecologia. 1996;108(3):412-418.",
+    "anno": "1996",
+    "doi": "10.1007/BF00333715",
+    "pmid": "28307855",
+    "verifica": "pubmed",
+    "id": "solhaug1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gauslaa Y, Ustvedt EM. Is parietin a UV-B or a blue-light screening pigment in the lichen Xanthoria parietina? Photochem Photobiol Sci. 2003;2(4):424-32.",
+    "anno": "2003",
+    "doi": "10.1039/b212532c",
+    "pmid": "12760542",
+    "verifica": "pubmed",
+    "id": "gauslaa2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Daminova AG, et al. The Roles of the Anthraquinone Parietin in the Tolerance to Desiccation of the Lichen Xanthoria parietina: Physiology and Anatomy of the Pale and Bright-Orange Thalli. Int J Mol Sci. 2024;25(13):pagine da-verificare.",
+    "anno": "2024",
+    "doi": "10.3390/ijms25137067",
+    "pmid": "39000176",
+    "verifica": "pubmed",
+    "id": "daminova2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Basile A, et al. Antiproliferative, antibacterial and antifungal activity of the lichen Xanthoria parietina and its secondary metabolite parietin. Int J Mol Sci. 2015;16(4):7861-75.",
+    "anno": "2015",
+    "doi": "10.3390/ijms16047861",
+    "pmid": "25860944",
+    "verifica": "pubmed",
+    "id": "basile2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yenigun S, et al. DNA protection, molecular docking, antioxidant, antibacterial, enzyme inhibition, and enzyme kinetic studies for parietin, isolated from Xanthoria parietina (L.) Th. Fr. J Biomol Struct Dyn. 2024;42(2):848-862.",
+    "anno": "2024",
+    "doi": "10.1080/07391102.2023.2196693",
+    "pmid": "37021462",
+    "verifica": "pubmed",
+    "id": "yenigun2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rashid ZM, et al. Polysaccharides from lichen Xanthoria parietina: 1,4/1,6-α-d-glucans and a highly branched galactomannan with macrophage stimulating activity via Dectin-2 activation. Int J Biol Macromol. 2019;134:921-935.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.05.056",
+    "pmid": "31078591",
+    "verifica": "pubmed",
+    "id": "rashid2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kováčik J, et al. Sensitivity of Xanthoria parietina to UV-A: role of metabolic modulators. J Photochem Photobiol B. 2011;103(3):243-50.",
+    "anno": "2011",
+    "doi": "10.1016/j.jphotobiol.2011.04.002",
+    "pmid": "21531571",
+    "verifica": "pubmed",
+    "id": "kovacik2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ouahiba B, et al. Preventive effect of Xanthoria parietina polyphenols on the complications of diabetes in white rat. Pak J Pharm Sci. 2018;31(1 Suppl):317-324. (nomi degli autori nei metadati incerti: cognome da verificare; DOI assente)",
+    "anno": "2018",
+    "pmid": "29386160",
+    "verifica": "pubmed",
+    "id": "ouahiba2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Felczykowska A, et al. Antibacterial and anticancer activities of acetone extracts from in vitro cultured lichen-forming fungi. BMC Complement Altern Med. 2017;17(1):300.",
+    "anno": "2017",
+    "doi": "10.1186/s12906-017-1819-8",
+    "pmid": "28592323",
+    "verifica": "pubmed",
+    "id": "felczykowska2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mendili M, et al. Anti-Inflammatory Potential of Compounds Isolated from Tunisian Lichens Species. Chem Biodivers. 2022;19(8):e202200134.",
+    "anno": "2022",
+    "doi": "10.1002/cbdv.202200134",
+    "pmid": "35789537",
+    "verifica": "pubmed",
+    "id": "mendili2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Baczewska I, et al. Towards the Use of Lichens as a Source of Bioactive Substances for Topical Applications. Molecules. 2024;29(18):4352.",
+    "anno": "2024",
+    "doi": "10.3390/molecules29184352",
+    "pmid": "39339347",
+    "verifica": "pubmed",
+    "id": "baczewska2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alqahtani MA, et al. Bio fabrication of silver nanoparticles with antibacterial and cytotoxic abilities using lichens. Sci Rep. 2020;10(1):16781.",
+    "anno": "2020",
+    "doi": "10.1038/s41598-020-73683-z",
+    "pmid": "33033304",
+    "verifica": "pubmed",
+    "id": "alqahtani2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ulus G. Antiangiogenic properties of lichen secondary metabolites. Phytother Res. 2021;35(6):3046-3058.",
+    "anno": "2021",
+    "doi": "10.1002/ptr.7023",
+    "pmid": "33587324",
+    "verifica": "pubmed",
+    "id": "ulus2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kováčik J, et al. Elemental profile identifies metallurgical pollution in epiphytic lichen Xanthoria parietina and (hypo)xanthine correlates with metals. Sci Total Environ. 2023;883:163527.",
+    "anno": "2023",
+    "doi": "10.1016/j.scitotenv.2023.163527",
+    "pmid": "37094670",
+    "verifica": "pubmed",
+    "id": "kovacik2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Parviainen A, et al. Assessment of atmospheric pollution by potentially toxic elements in the urban areas of the Riotinto mining district. Chemosphere. 2024;363:142906.",
+    "anno": "2024",
+    "doi": "10.1016/j.chemosphere.2024.142906",
+    "pmid": "39043272",
+    "verifica": "pubmed",
+    "id": "parviainen2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Augusto S, et al. Tracking polycyclic aromatic hydrocarbons in lichens: It's all about the algae. Environ Pollut. 2015;207:441-5.",
+    "anno": "2015",
+    "doi": "10.1016/j.envpol.2015.08.013",
+    "pmid": "26319506",
+    "verifica": "pubmed",
+    "id": "augusto2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Niepsch D, et al. Lichen biomonitoring to assess spatial variability, potential sources and human health risks of polycyclic aromatic hydrocarbons (PAHs) and airborne metal concentrations in Manchester (UK). Environ Monit Assess. 2024;196(4):379.",
+    "anno": "2024",
+    "doi": "10.1007/s10661-024-12522-4",
+    "pmid": "38499718",
+    "verifica": "pubmed",
+    "id": "niepsch2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Vannini A, et al. Uptake and toxicity of glyphosate in the lichen Xanthoria parietina (L.) Th. Fr. Ecotoxicol Environ Saf. 2015;122:193-7.",
+    "anno": "2015",
+    "doi": "10.1016/j.ecoenv.2015.07.030",
+    "pmid": "26247898",
+    "verifica": "pubmed",
+    "id": "vannini2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Park JS, Kim YS, Kwon E, Yun JW, Kang BC. Genotoxicity Evaluation of Termite Mushroom, Termitomyces albuminosus (Agaricomycetes), Powder. Int J Med Mushrooms. 2021;23(9).",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021039780",
+    "pmid": "34591401",
+    "verifica": "pubmed",
+    "id": "park2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Paloi S, Kumla J, Paloi BP, Srinuanpan S, Hoijang S, Karunarathna SC, et al. Termite Mushrooms (Termitomyces), a Potential Source of Nutrients and Bioactive Compounds Exhibiting Human Health Benefits: A Review. J Fungi (Basel). 2023;9(1).",
+    "anno": "2023",
+    "doi": "10.3390/jof9010112",
+    "pmid": "36675933",
+    "verifica": "pubmed",
+    "id": "paloi2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao H, Li H, Feng Y, Zhang Y, Yuan F, Zhang J, et al. Mycelium Polysaccharides from Termitomyces albuminosus Attenuate CCl_4_-Induced Chronic Liver Injury Via Inhibiting TGFβ1/Smad3 and NF-κB Signal Pathways. Int J Mol Sci. 2019;20(19).",
+    "anno": "2019",
+    "doi": "10.3390/ijms20194872",
+    "pmid": "31575049",
+    "verifica": "pubmed",
+    "id": "zhao2019-31575049"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao H, Li S, Zhang J, Che G, Zhou M, Liu M, et al. The antihyperlipidemic activities of enzymatic and acidic intracellular polysaccharides by Termitomyces albuminosus. Carbohydr Polym. 2016;151.",
+    "anno": "2016",
+    "doi": "10.1016/j.carbpol.2016.06.058",
+    "pmid": "27474674",
+    "verifica": "pubmed",
+    "id": "zhao2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao H, Li J, Zhang J, Wang X, Liu M, Zhang C, et al. Hepatoprotective and in vitro antioxidant effects of native depolymerised-exopolysaccharides derived from Termitomyces albuminosus. Sci Rep. 2017;7(1).",
+    "anno": "2017",
+    "doi": "10.1038/s41598-017-04171-0",
+    "pmid": "28634377",
+    "verifica": "pubmed",
+    "id": "zhao2017-28634377"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao H, Wang X, Liu X, Zhang J, Wan L, Jia L. Antioxidant and Hypolipidemic Activities of Acid-Depolymerised Exopolysaccharides by Termitomyces albuminosus. Oxid Med Cell Longev. 2019;2019.",
+    "anno": "2019",
+    "doi": "10.1155/2019/8915272",
+    "pmid": "31583046",
+    "verifica": "pubmed",
+    "id": "zhao2019b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lu YY, Ao ZH, Lu ZM, Xu HY, Zhang XM, Dou WF, et al. Analgesic and anti-inflammatory effects of the dry matter of culture broth of Termitomyces albuminosus and its extracts. J Ethnopharmacol. 2008;120(3).",
+    "anno": "2008",
+    "doi": "10.1016/j.jep.2008.09.021",
+    "pmid": "18948177",
+    "verifica": "pubmed",
+    "id": "lu2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li W, Liu Q, Li S, Zheng Y. New Sesquiterpenoids from the Fermented Broth of Termitomyces albuminosus and their Anti-Acetylcholinesterase Activity. Molecules. 2019;24(16).",
+    "anno": "2019",
+    "doi": "10.3390/molecules24162980",
+    "pmid": "31426402",
+    "verifica": "pubmed",
+    "id": "li2019-31426402"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qu Y, Sun K, Gao L, Sakagami Y, Kawagishi H, Ojika M, et al. Termitomycesphins G and H, additional cerebrosides from the edible Chinese mushroom Termitomyces albuminosus. Biosci Biotechnol Biochem. 2012;76(4).",
+    "anno": "2012",
+    "doi": "10.1271/bbb.110918",
+    "pmid": "22484955",
+    "verifica": "pubmed",
+    "id": "qu2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "De Souza RA, Kamat NM, Nadkarni VS. Purification and characterisation of a sulphur rich melanin from edible mushroom Termitomyces albuminosus Heim. Mycology. 2018;9(4).",
+    "anno": "2018",
+    "doi": "10.1080/21501203.2018.1494060",
+    "pmid": "30533254",
+    "verifica": "pubmed",
+    "id": "desouza2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hong Y, Ying T. Characterization of a chitin-glucan complex from the fruiting body of Termitomyces albuminosus (Berk.) Heim. Int J Biol Macromol. 2019;134.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.04.198",
+    "pmid": "31063786",
+    "verifica": "pubmed",
+    "id": "hong2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo L, Yu H, Xiong W, Wu Z, Cai S. In silico and in vitro analysis of umami peptides from Termitomyces albuminosus (Berk.) Heim: Digestive stability and bioactivity of native peptides and their gastrointestinal digests. Food Chem X. 2025;31.",
+    "anno": "2025",
+    "doi": "10.1016/j.fochx.2025.103097",
+    "pmid": "41098761",
+    "verifica": "pubmed",
+    "id": "guo2025-41098761"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kuete JRN, Kuete JBT, Baier J, Ehlenz N, Tonga SLK, Tsakem B, et al. Antibacterial Activity of Extract, Fractions, and Compounds from Termitomyces clypeatus R. Heim (Lyophyllaceae) Against Multidrug-Resistant Bacteria Overexpressing Efflux Pumps. Pharmaceuticals (Basel). 2026;19(5).",
+    "anno": "2026",
+    "doi": "10.3390/ph19050737",
+    "pmid": "42198411",
+    "verifica": "pubmed",
+    "id": "kuete2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pattanayak M, Samanta S, Maity P, Sen IK, Nandi AK, Manna DK, et al. Heteroglycan of an edible mushroom Termitomyces clypeatus: structure elucidation and antioxidant properties. Carbohydr Res. 2015;413.",
+    "anno": "2015",
+    "doi": "10.1016/j.carres.2015.05.005",
+    "pmid": "26074031",
+    "verifica": "pubmed",
+    "id": "pattanayak2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Majumder R, Banik SP, Khowala S. AkP from mushroom Termitomyces clypeatus is a proteoglycan specific protease with apoptotic effect on HepG2. Int J Biol Macromol. 2016;91.",
+    "anno": "2016",
+    "doi": "10.1016/j.ijbiomac.2016.05.034",
+    "pmid": "27180294",
+    "verifica": "pubmed",
+    "id": "majumder2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mondal A, Banerjee D, Majumder R, Maity TK, Khowala S. Evaluation of in vitro antioxidant, anticancer and in vivo antitumour activity of Termitomyces clypeatus MTCC 5091. Pharm Biol. 2016;54(11).",
+    "anno": "2016",
+    "doi": "10.3109/13880209.2016.1168854",
+    "pmid": "27225970",
+    "verifica": "pubmed",
+    "id": "mondal2016"
   }
 ]

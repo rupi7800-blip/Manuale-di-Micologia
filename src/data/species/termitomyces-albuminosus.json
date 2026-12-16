@@ -1,0 +1,216 @@
+{
+  "nomeScientifico": "Termitomyces albuminosus",
+  "autoreTassonomico": "(Berk.) R. Heim (un riassunto riporta «Herm.»: da confermare)",
+  "famiglia": "Lyophyllaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Termite mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo simbionte delle termiti (genere Termitomyces). Il nome cinese «ji zong» (鸡枞) è indicato in letteratura generale ma non confermato dai riassunti letti. Non vanno attribuiti a questa scheda i dati di T. clypeatus, T. heimii, T. eurrhizus, T. microcarpus e T. striatus, specie distinte. Nomi italiano e giapponese non confermati.",
+  "fontiNota": [
+    "park2021",
+    "paloi2023"
+  ],
+  "sintesi": "Fungo commestibile dei nidi di termiti, in Asia e Africa. Un riassunto lo descrive come alimento e «ingrediente medicinale popolare», senza dettagli. La ricerca è preclinica: polisaccaridi del micelio e degli esopolisaccaridi proteggono il fegato e riducono i lipidi nel topo, il brodo di coltura e i suoi estratti hanno effetto analgesico e antinfiammatorio nel topo. Nessuno studio sull'uomo. Un test di genotossicità sulla polvere è negativo.",
+  "ecologia": {
+    "habitat": "Simbionte di termiti della sottofamiglia Macrotermitinae (dato riferito al genere).",
+    "substrato": "Nidi di termiti.",
+    "distribuzione": "Asia e Africa (a livello di genere).",
+    "coltivazione": "La coltivazione artificiale del corpo fruttifero è difficile secondo un riassunto; il micelio cresce in coltura sommersa."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; fonte del complesso chitina-glucano."
+    },
+    {
+      "parte": "Micelio e brodo di coltura sommersa",
+      "nota": "Fonte di polisaccaridi, saponine e sesquiterpenoidi negli studi preclinici."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "polvere"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: un riassunto lo descrive come «alimento e ingrediente medicinale popolare» (Park 2021) e una revisione cita l'importanza etnomedicinale del genere in comunità di Asia e Africa (Paloi 2023), senza indicare area, preparazione o disturbi per questa specie. Nessun riscontro per «ji zong», testi classici cinesi, kampo, ayurveda o altre tradizioni. Testi classici non letti.",
+    "Nomi cinese, italiano e giapponese: non confermati.",
+    "Oncologia: nessuno studio su T. albuminosus; i dati antitumorali del genere riguardano T. clypeatus.",
+    "Studi sull'uomo: nessuno studio clinico.",
+    "Alcuni studi sul ratto e sul topo non riportano nel riassunto specie, dose o numero di animali.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi del micelio (frazione MPT-W)",
+        "classe": "Polisaccaridi",
+        "note": "Xilosio, fucosio, mannosio, galattosio e glucosio in rapporto molare 0,29:8,67:37,89:35,98:16,60; massa molecolare 1,30×10^5 Da.",
+        "fonti": [
+          "zhao2019-31575049"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Esopolisaccaridi e polisaccaridi intracellulari depolimerizzati",
+        "classe": "Polisaccaridi",
+        "note": "Con attività sui lipidi e sull'ossidazione nel modello animale; un esopolisaccaride acido (ADES1) ha massa molecolare 2,43 kDa.",
+        "fonti": [
+          "zhao2016",
+          "zhao2017-28634377",
+          "zhao2019b"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Saponine triterpeniche (estratto grezzo) e sesquiterpenoidi",
+        "classe": "Terpenoidi",
+        "note": "Saponine nel brodo di coltura con attività analgesica e antinfiammatoria nel topo; l'epi-guaidiolo A inibisce l'acetilcolinesterasi in vitro, senza valore numerico nel riassunto.",
+        "fonti": [
+          "lu2008",
+          "li2019-31426402"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Termitomycesphin G e H",
+        "classe": "Cerebrosidi",
+        "note": "Attività neuritogena su cellule PC12; il composto G, con acido grasso a 16 atomi di carbonio, è più attivo del H (18 atomi).",
+        "fonti": [
+          "qu2012"
+        ]
+      },
+      {
+        "slug": "melanine",
+        "nome": "Melanina ricca di zolfo",
+        "classe": "Pigmento",
+        "note": "Contiene il 12% di zolfo secondo il riassunto.",
+        "fonti": [
+          "desouza2018"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Complesso chitina-glucano",
+        "classe": "Polisaccaridi",
+        "note": "Rapporto molare glucano:chitina 46:54, resa 13,46%.",
+        "fonti": [
+          "hong2019"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo con danno epatico da tetracloruro di carbonio, i polisaccaridi del micelio riducono TGFβ1/Smad3, NF-κB e CYP2E1 e aumentano gli enzimi antiossidanti (dose non riportata nel riassunto).",
+        "fonti": [
+          "zhao2019-31575049"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno epatico cronico da tetracloruro di carbonio: la frazione polisaccaridica MPT-W riduce i marcatori di infiammazione e di fibrosi e aumenta gli antiossidanti. Modelli di iperlipidemia con emulsione ricca di grassi: polisaccaridi intracellulari ed esopolisaccaridi riducono i lipidi e lo stress ossidativo (specie e dosi non riportate in due riassunti; «topi iperlipidemici» nel terzo).",
+        "fonti": [
+          "zhao2019-31575049",
+          "zhao2016",
+          "zhao2017-28634377",
+          "zhao2019b"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi ICR: il brodo di coltura essiccato (1000 mg/kg), l'estratto saponinico grezzo (200 mg/kg) e l'estratto polisaccaridico grezzo (200 mg/kg) riducono le contorsioni da acido acetico e la fase tardiva del test della formalina; riducono il gonfiore dell'orecchio del 61,8%, 79,0% e 81,6% e l'edema della zampa da carragenina del 48,4%, 55,6% e 40,5% (indometacina 77,8%).",
+        "fonti": [
+          "lu2008"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Genotossicità della polvere: nessun aumento di colonie revertanti nel test di Ames fino a 5000 µg/piastra, nessuna aberrazione cromosomica in vitro, nessun micronucleo nel topo fino a 2000 mg/kg. Gli autori concludono che la polvere è sicura per il consumo umano, ma non c'è studio nell'uomo.",
+        "fonti": [
+          "park2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Sesquiterpenoidi del brodo di coltura (inibizione dell'acetilcolinesterasi), cerebrosidi (crescita di neuriti in cellule PC12) e peptidi «umami» (inibizione di ACE1 in vitro e in simulazione, IC50 151,22 e 16,33 µM): dati di laboratorio.",
+        "fonti": [
+          "li2019-31426402",
+          "qu2012",
+          "guo2025-41098761"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione del fegato nel topo con danno da tetracloruro di carbonio e nel modello con dieta ricca di grassi; nessun dato nell'uomo.",
+        "fonti": [
+          "zhao2019-31575049",
+          "zhao2017-28634377"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione dei lipidi sierici ed epatici in modelli animali di iperlipidemia; nessun dato nell'uomo.",
+        "fonti": [
+          "zhao2016",
+          "zhao2019b"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico.",
+      "Molti studi sull'animale senza dosi, specie o numero di animali nel riassunto.",
+      "Molti lavori usano micelio o brodo di coltura, non il corpo fruttifero.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il test di genotossicità sulla polvere è negativo, ma non ci sono studi di sicurezza sull'uomo. Il consumo alimentare è comune nei luoghi d'origine.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono solo preclinici (cellule e topi); non indicano alcun uso e non vanno interpretati come tale.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo riportato nei riassunti letti; test di genotossicità negativi nel topo e in vitro.",
+        "fonti": [
+          "park2021"
+        ]
+      }
+    ],
+    "note": "Un altro Termitomyces, T. striatus, ha provocato morte in ratti alimentati con fungo essiccato a 60 °C per 48 ore (Adewusi 1993): non è un dato su T. albuminosus. Un lavoro segnala la confusione di una specie di Termitomyces con Chlorophyllum molybdites: prudenza nel riconoscimento."
+  },
+  "termini": [
+    "polisaccaridi",
+    "terpenoidi",
+    "metaboliti-fungini",
+    "melanine"
+  ],
+  "slug": "termitomyces-albuminosus"
+}

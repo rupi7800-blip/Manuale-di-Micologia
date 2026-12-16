@@ -1,0 +1,148 @@
+{
+  "nomeScientifico": "Termitomyces clypeatus",
+  "autoreTassonomico": "R. Heim",
+  "famiglia": "Lyophyllaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo simbionte delle termiti. Non vanno attribuiti a questa scheda i dati di T. albuminosus e delle altre specie del genere. Il numero di ceppo MTCC 5091 identifica il ceppo indiano usato negli studi sul cancro. Nomi comuni non confermati.",
+  "fontiNota": [
+    "kuete2026"
+  ],
+  "sintesi": "Fungo commestibile, usato in India come alimento e in senso etnomedicinale non specificato. La ricerca è preclinica: un estratto acquoso ha ridotto il tumore ascitico di Ehrlich nel topo e una proteasi purificata ha ucciso cellule di epatoma umano in coltura. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti (fungo dei nidi di termiti nel genere).",
+    "substrato": "Non documentato.",
+    "distribuzione": "India (Jammu); ceppo studiato a Calcutta.",
+    "coltivazione": "Il micelio si coltiva in laboratorio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Estratto acquoso",
+      "nota": "Usato nello studio sul tumore di Ehrlich."
+    },
+    {
+      "parte": "Estratto etanolico",
+      "nota": "Usato nello studio antibatterico."
+    }
+  ],
+  "forme": [
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: un riassunto parla di «usi etnomedicinali» senza dettagli (Mondal 2016); un'indagine indiana (Sharma 2022) lo elenca tra i funghi usati come alimento e medicina locale senza uso specifico. Nessun riscontro per «ji zong», testi classici o altre tradizioni.",
+    "Nomi italiano, inglese, cinese e giapponese: non confermati.",
+    "Studi sull'uomo: nessuno studio clinico.",
+    "Oncologia: solo studi in vitro e nel topo; nessun dato clinico, nessuna interazione con chemioterapia.",
+    "Dose dell'estratto nel topo non riportata nel riassunto.",
+    "Altri lavori sugli enzimi di T. clypeatus non inclusi.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteroglicano",
+        "classe": "Polisaccaridi",
+        "note": "Massa molecolare circa 1,98×10^5 Da; glucosio, galattosio, mannosio e fucosio in rapporto circa 4,10:1,95:1,0:0,95; attività antiossidante.",
+        "fonti": [
+          "pattanayak2015"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Serina proteasi AkP",
+        "classe": "Enzima",
+        "note": "Purificata dal fungo; IC50 di 75 ± 1,18 nM su cellule di epatoma HepG2, con apoptosi (aumento di p53 e Bax, attivazione della caspasi-3); nessun effetto sulle cellule epatiche normali L-02, secondo il riassunto (dato in vitro).",
+        "fonti": [
+          "majumder2016"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi Swiss albini con carcinoma ascitico di Ehrlich: l'estratto acquoso, a dosi varie non riportate, riduce il volume del tumore e le cellule tumorali vitali e aumenta la sopravvivenza media; migliora lo stato antiossidante.",
+        "fonti": [
+          "mondal2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Citotossico su otto linee tumorali (U373MG, MDA-MB-468, HepG2, HL-60, A549, U937, OAW-42, Y-79), con IC50 di 25 ± 1,02 µg/mL su U937; attività antiossidante in sette test.",
+        "fonti": [
+          "mondal2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico e composti isolati (tra cui sfingolipidi, ergosterolo e piperina): attività contro batteri multiresistenti, in combinazione con antibiotici.",
+        "fonti": [
+          "kuete2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratto acquoso nel tumore ascitico di Ehrlich del topo e citotossicità su linee tumorali; proteasi purificata su epatoma in coltura. Nessuna indicazione d'uso.",
+        "fonti": [
+          "mondal2016",
+          "majumder2016"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico.",
+      "Dosi nel topo non riportate nel riassunto.",
+      "Dati antitumorali di un solo ceppo indiano.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza sull'uomo; nessun effetto avverso riportato nei riassunti letti.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono solo preclinici (cellule e topi); non indicano alcun uso e non vanno interpretati come tale.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata; un solo studio la combina con antibiotici in vitro.",
+        "fonti": [
+          "kuete2026"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo riportato nei riassunti letti.",
+        "fonti": []
+      }
+    ],
+    "note": "Per un altro Termitomyces, T. striatus, esiste un lavoro sul ratto con morte dopo dieta di fungo essiccato a 60 °C (Adewusi 1993): non è un dato su T. clypeatus."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "termitomyces-clypeatus"
+}

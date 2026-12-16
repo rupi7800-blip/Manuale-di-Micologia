@@ -1,0 +1,244 @@
+{
+  "nomeScientifico": "Xanthoria parietina",
+  "autoreTassonomico": "(L.) Th. Fr.",
+  "famiglia": "Teloschistaceae",
+  "sinonimi": [
+    {
+      "nome": "Xanthoria aureola",
+      "nota": "Non è un sinonimo: è una specie distinta, separata da X. parietina con dati molecolari; vive soprattutto su rocce costiere (Lindblom 2005)."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. Xanthoria aureola e X. calcicola sono specie distinte. Il lichene «Shihua» della medicina tradizionale cinese, usato per le malattie del fegato, è attribuito in letteratura a Xanthoria elegans, non a X. parietina: non va attribuito a questa scheda. Nomi italiano, inglese, cinese e giapponese non confermati da fonti lette.",
+  "fontiNota": [
+    "lindblom2005",
+    "zhou2024shihua"
+  ],
+  "sintesi": "Lichene giallo-arancio molto comune su cortecce e rocce, ricco di parietina (antrachinone). La ricerca è tutta preclinica: attività antiproliferativa su cellule tumorali in coltura, antibatterica, antiossidante e inibizione di enzimi, più un effetto sulla glicemia nel ratto. Nessuno studio sull'uomo e nessun uso tradizionale documentato per questa specie nelle fonti lette. La sicurezza riguarda soprattutto l'accumulo di metalli e idrocarburi dall'aria.",
+  "ecologia": {
+    "habitat": "Lichene epifita e saxicolo, comune anche in ambienti urbani e industriali.",
+    "substrato": "Corteccia di alberi e rocce.",
+    "distribuzione": "Descritto come diffuso su scala globale; campionato in Europa, Nord Africa e Medio Oriente.",
+    "coltivazione": "Non applicabile alla raccolta; il micobionte si coltiva in laboratorio (crescita lenta)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo",
+      "nota": "Estratti acetonici e metanolici; il pigmento parietina si estrae con acetone."
+    },
+    {
+      "parte": "Micelio coltivato in vitro",
+      "nota": "Usato in alcuni studi al posto del lichene: non equivale al lichene intero."
+    }
+  ],
+  "forme": [
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in PubMed per questa specie (ittero, medicina popolare europea, tintoria storica). La parietina come colorante è documentata solo come proprietà chimica moderna (Mendili 2024). Una revisione etnofarmacologica sui licheni non descrive usi specifici di X. parietina (Adenubi 2022). Testi classici non letti.",
+    "Medicina cinese: il lichene «Shihua» è riferito a Xanthoria elegans; per X. parietina non c'è alcun riscontro.",
+    "Nomi italiano, inglese, cinese e giapponese: non confermati.",
+    "Oncologia: solo studi in vitro su estratti di tallo e di micelio, e su nanoparticelle d'argento; nessun dato clinico.",
+    "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico.",
+    "Dosi e numero di animali dello studio sul ratto diabetico non riportati nel riassunto.",
+    "Caloplaca e altri licheni gialli: la distinzione non è documentata nelle fonti lette.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "antrachinoni",
+        "nome": "Parietina (fisione)",
+        "classe": "Antrachinone",
+        "note": "Pigmento arancione del cortice e composto principale. Fotoprotettivo nel lichene e coinvolto nella tolleranza alla disidratazione. In vitro: attività antibatterica contro S. aureus, E. coli, P. aeruginosa e K. pneumoniae, antiossidante e inibizione di acetilcolinesterasi, butirrilcolinesterasi, lipasi e tirosinasi.",
+        "fonti": [
+          "solhaug1996",
+          "gauslaa2003",
+          "daminova2024",
+          "basile2015",
+          "yenigun2024"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Glucani e galattomannano ramificato",
+        "classe": "Polisaccaridi",
+        "note": "Glucani 1,4/1,6-α e un galattomannano ramificato; in vitro attivano i macrofagi tramite il recettore Dectin-2.",
+        "fonti": [
+          "rashid2019"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido usnico, atranorina, acido vulpinico",
+        "classe": "Metaboliti del lichene",
+        "note": "Descritti nel lichene sotto UV-A: acido vulpinico ed ergosterolo aumentano, acido usnico e atranorina diminuiscono. La quantità di base non è riportata nel riassunto.",
+        "fonti": [
+          "kovacik2011"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Le cellule di tumore mammario trattate con l'estratto acetonico smettono di proliferare e vanno incontro ad apoptosi, con modulazione di p16, p27, ciclina D1, ciclina A, TRAIL e Bcl-2 e fosforilazione di BAD (dato in vitro).",
+        "fonti": [
+          "basile2015"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il galattomannano interagisce con Dectin-2 e aumenta fagocitosi e secrezione di TNF-alfa e IL-1beta nei macrofagi RAW 264.7 (dato in vitro).",
+        "fonti": [
+          "rashid2019"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar con diabete da streptozotocina (40 mg/g): l'estratto metanolico polifenolico riduce la malondialdeide del 25,91%, aumenta il glutatione ridotto del 23,62%, la superossido dismutasi del 23,53% e la catalasi del 49,10% nel fegato; effetto ipoglicemizzante durante 120 minuti. Dose dell'estratto e numero di animali non riportati.",
+        "fonti": [
+          "ouahiba2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto acetonico di X. parietina e parietina su cellule di cancro mammario umano: inibizione della proliferazione e apoptosi. Dati dell'estratto; il contributo separato della parietina nel riassunto non è chiaro. Forte attività antibatterica, soprattutto contro S. aureus.",
+        "fonti": [
+          "basile2015"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acetonici di micelio coltivato (non lichene intero) su cellule HeLa e MCF-7: IC50 di circa 8 µg/mL.",
+        "fonti": [
+          "felczykowska2017"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Parietina isolata: inibizione di acetilcolinesterasi, butirrilcolinesterasi, lipasi e tirosinasi con IC50 tra 0,013 e 0,003 µM secondo il riassunto, più attività antiossidante e antibatterica; anche simulazione al computer.",
+        "fonti": [
+          "yenigun2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Su macrofagi RAW 264.7 a 25 µg/mL nessun composto altera la vitalità; atranorina e acido (+)-iso-usnico inibiscono l'ossido nitrico (75,99% e 57,27%). La parietina è isolata dal lichene ma il riassunto non riporta un valore specifico per essa.",
+        "fonti": [
+          "mendili2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Su cheratinociti (HaCaT) e fibroblasti (BJ) umani, tra sette licheni testati per uso topico, l'unico composto citotossico è l'emodina-antrone a 200 mg/L; il riassunto non indica citotossicità per l'estratto di X. parietina.",
+        "fonti": [
+          "baczewska2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Nanoparticelle d'argento prodotte con estratti di lichene (X. parietina tra due specie): citotossicità su HCT 116, MDA-MB-231 e FaDu. L'effetto è dell'argento sintetizzato, non dell'estratto da solo.",
+        "fonti": [
+          "alqahtani2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sull'attività antiangiogenica di metaboliti di lichene: la parietina è tra i sette composti discussi, con dati in vitro e in vivo; il riassunto non dà un risultato specifico per essa.",
+        "fonti": [
+          "ulus2021"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Un solo studio nel ratto diabetico da streptozotocina con estratto metanolico: minore glicemia e migliore stato antiossidante nel fegato; nessun dato nell'uomo.",
+        "fonti": [
+          "ouahiba2018"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo studi in vitro (estratto di tallo, micelio, nanoparticelle d'argento); nessuna indicazione d'uso.",
+        "fonti": [
+          "basile2015",
+          "felczykowska2017",
+          "alqahtani2020"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico: la base umana è vuota.",
+      "Un solo studio animale, senza dose né numero di animali nel riassunto.",
+      "Parte dei dati riguarda parietina isolata o micelio coltivato, non il lichene intero.",
+      "La composizione del tallo varia con esposizione solare e inquinamento, quindi le dosi non sono confrontabili.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessuna tossicità intrinseca è dimostrata nell'uomo, ma neppure l'uso alimentare o medicinale è stato studiato. Il rischio documentato è l'accumulo di metalli e idrocarburi policiclici aromatici dall'aria: il lichene è usato come indicatore di inquinamento.",
+    "controindicazioni": [
+      {
+        "testo": "Tallo raccolto in zone urbane, industriali o minerarie: accumula metalli (come cadmio, piombo, arsenico, zinco) e idrocarburi policiclici aromatici; evitarne l'uso interno.",
+        "fonti": [
+          "kovacik2023",
+          "parviainen2024",
+          "augusto2015",
+          "niepsch2024"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergia ai licheni: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono solo in vitro, su estratti e su micelio coltivato; non indicano alcun uso e non vanno interpretati come tale.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo documentato; nessuno studio sul consumo umano.",
+        "fonti": []
+      },
+      {
+        "testo": "Un lavoro sul glifosato mostra che l'erbicida è assorbito e tossico per il lichene; rilevante per la raccolta in aree trattate.",
+        "fonti": [
+          "vannini2015"
+        ]
+      }
+    ],
+    "note": "Il rischio documentato è di contaminazione ambientale e di scambio con altre specie di lichene giallo, non di tossicità dimostrata."
+  },
+  "termini": [
+    "lichene",
+    "antrachinoni",
+    "acidi-lichenici",
+    "polisaccaridi"
+  ],
+  "slug": "xanthoria-parietina"
+}
