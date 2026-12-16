@@ -17,7 +17,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. Cladonia mitis e C. uncialis sono specie distinte, studiate insieme a C. rangiferina in alcuni lavori: i loro dati non vanno attribuiti a questa scheda. «Lichene delle renne» è il nome comune italiano, non confermato da fonti lette. Nomi cinese, giapponese, russo e sami non confermati. Non va confusa con Cetraria islandica (lichene d'Islanda): lo studio di tossicità sul ratto del 1986 riguardava Cladonia e non è attribuito a questa scheda.",
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. Cladonia mitis e C. uncialis sono specie distinte, studiate insieme a C. rangiferina in alcuni lavori: i loro dati non vanno attribuiti a questa scheda. Il nome italiano «lichene delle renne» non è confermato da fonti lette. Nomi cinese, giapponese, russo e sami non confermati. Non va confusa con Cetraria islandica (lichene d'Islanda). Lo studio di tossicità del 1986 (Airaksinen) riguarda sia questa sia Cladonia «sp.», senza indicare la specie: i suoi dati non sono attribuiti a C. rangiferina.",
   "fontiNota": [
     "elshobary2018",
     "egbert2022",
@@ -41,9 +41,10 @@
     "goring2018",
     "athukorala2014",
     "junttila2013",
-    "sandstrom2016"
+    "sandstrom2016",
+    "airaksinen1986"
   ],
-  "sintesi": "Lichene terricolo delle terre fredde, pascolo invernale delle renne. Le fonti lette non danno un uso tradizionale documentato per area; restano due riassunti generici (un elenco di disturbi in un lavoro indiano e un uso in India, Cina e Sri Lanka). La ricerca è preclinica: protezione del fegato nel ratto con alcol e degradazione della proteina prionica in provetta. La sicurezza riguarda soprattutto l'accumulo di radionuclidi (cesio-137, polonio-210) lungo la catena lichene-renna-uomo.",
+  "sintesi": "Lichene terricolo delle terre fredde, pascolo invernale delle renne. Le fonti lette non danno un uso tradizionale documentato per area; restano due riassunti generici (un elenco di disturbi in un lavoro indiano e un uso in India, Cina e Sri Lanka). La ricerca è preclinica: protezione del fegato nel ratto con alcol e degradazione della proteina prionica in provetta. La sicurezza riguarda soprattutto l'accumulo di radionuclidi (cesio-137, polonio-210) lungo la catena lichene-renna-uomo (dati sui licheni da pascolo in generale).",
   "ecologia": {
     "habitat": "Lichene terricolo di terre fredde e di aree aride; presente nei boschi boreali di pino e negli ambienti di pascolo delle renne.",
     "substrato": "Suolo.",
@@ -91,19 +92,19 @@
         ]
       },
       {
-        "slug": "acidi-lichenici",
-        "nome": "Diterpenoidi abietani (hanagokenol) e composti aromatici",
+        "slug": "terpenoidi",
+        "nome": "Diterpenoidi abietani (hanagokenol A e B) e altri terpenoidi",
         "classe": "Terpenoidi",
-        "note": "Isolati dal lichene, con attività antimicrobica in vitro contro batteri resistenti agli antibiotici (MRSA, VRE); dati di concentrazione non letti.",
+        "note": "Due diterpenoidi abietani nuovi (hanagokenol A e B) isolati dal lichene, con altri diterpenoidi e sei composti aromatici; testati contro MRSA e VRE in vitro (il riassunto non riporta i valori).",
         "fonti": [
           "yoshikawa2008"
         ]
       },
       {
         "slug": "steroli",
-        "nome": "7-deidrocolesterolo ed ergosterolo",
+        "nome": "Provitamine D (7-deidrocolesterolo ed ergosterolo)",
         "classe": "Steroli",
-        "note": "Precursori della vitamina D, convertita a basse temperature nei licheni, secondo una revisione.",
+        "note": "Nel lichene C. rangiferina, secondo una revisione, le provitamine D si convertono in vitamina D3 e D2 a basse temperature (sotto 16 °C).",
         "fonti": [
           "goring2018"
         ]
@@ -135,7 +136,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Diterpenoidi abietani isolati dal lichene con attività antimicrobica contro MRSA e VRE; il lichene converte il 4-clorobifenile in un metabolita idrossilato (1975).",
+        "sintesi": "Diterpenoidi abietani isolati dal lichene con attività antimicrobica contro MRSA e VRE; tra 18 licheni trattati con 4-clorobifenile, C. rangiferina ha convertito il composto in 4-cloro-4'-idrossibifenile (1975).",
         "fonti": [
           "yoshikawa2008",
           "maass1975"
@@ -171,7 +172,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessuna controindicazione o tossicità di C. rangiferina nell'uomo è stabilita dalle fonti lette. Il rischio documentato è ambientale: il lichene accumula cesio-137, polonio-210, piombo-210 e transuranici, che passano alla carne di renna e a chi ne consuma molta.",
+    "sintesi": "Nessuna controindicazione o tossicità di C. rangiferina nell'uomo è stabilita dalle fonti lette. Il rischio documentato è ambientale: i licheni da pascolo (non solo C. rangiferina) accumulano cesio-137, polonio-210, piombo-210 e transuranici, che passano alla carne di renna e a chi ne consuma molta.",
     "controindicazioni": [
       {
         "testo": "Chi consuma molta carne di renna (allevatori, Sami) ha un'esposizione più alta a radionuclidi derivati dai licheni; il contenuto dipende da area, deposizione e stagione e non è generalizzabile.",
@@ -200,14 +201,6 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Acido usnico in integratori dimagranti: epatotossicità grave con oltre venti segnalazioni all'FDA e ritiro del prodotto LipoKinetix nel 2001 (dato sull'acido usnico di altri licheni; non verificato per C. rangiferina).",
-        "fonti": [
-          "kwong2020",
-          "chen2025-38904414",
-          "croce2022"
-        ]
-      },
-      {
         "testo": "Negli studi preclinici su C. rangiferina i riassunti non riportano effetti avversi; sono studi a breve termine.",
         "fonti": [
           "shukla2019",
@@ -215,12 +208,13 @@
         ]
       }
     ],
-    "note": "Rischio di scambio: Cladonia mitis e C. uncialis sono specie distinte, con dati mescolati in due lavori. Il test di tossicità sul ratto del 1986 con Cladonia (reni con alterazioni da lieve intossicazione da metalli) non è attribuito a questa scheda perché la specie non era indicata."
+    "note": "Rischio di scambio: Cladonia mitis e C. uncialis sono specie distinte, con dati mescolati in due lavori. Acido usnico: in integratori dimagranti ha causato epatotossicità grave (dato su altri licheni, riportato da revisioni; non verificato per C. rangiferina). Lo studio di tossicità sul topo e sul ratto del 1986 (Airaksinen) riguarda Cladonia «sp.» senza specie, quindi non è attribuito a C. rangiferina."
   },
   "termini": [
     "lichene",
     "acidi-lichenici",
-    "steroli"
+    "steroli",
+    "terpenoidi"
   ],
   "slug": "cladonia-rangiferina"
 }

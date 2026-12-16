@@ -11,7 +11,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. «Oakmoss» è il nome del lichene e dell'estratto di profumeria (oakmoss absolute). Il nome italiano «muschio di quercia» è comune ma non confermato da fonti lette; nomi cinesi e giapponesi non confermati. Un presunto sinonimo (Evernia furfuracea) non è stato verificato e non è registrato.",
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. «Oakmoss» è il nome del lichene e dell'estratto di profumeria (oakmoss absolute). Il nome italiano «muschio di quercia» è comune ma non confermato da fonti lette; nomi cinesi e giapponesi non confermati. Uso in profumeria: l'oakmoss absolute è molto usato nei profumi europei (Johansen 2006); non è un uso medicinale ed è citato solo perché fonte dell'allergia da contatto.",
   "fontiNota": [
     "glucani2023",
     "belhouala2024b",
@@ -37,11 +37,11 @@
     "bonefeld2014",
     "placzek2007"
   ],
-  "sintesi": "Lichene diffuso nell'emisfero nord, noto soprattutto per l'«oakmoss absolute», estratto molto usato in profumeria e tra i sensibilizzanti per contatto più frequenti. Gli studi su estratti sono preclinici (ratti, cellule) su pressione, glicemia e cellule tumorali; nessuno studio clinico di efficacia. Usi tradizionali medicinali per questa specie non documentati: restano solo il pane degli egiziani, la spezia in Algeria e un uso generico dei licheni in Marocco. La sicurezza è dominata dall'allergia da contatto (atranolo e cloroatranolo), oggi vietati nei cosmetici UE.",
+  "sintesi": "Lichene diffuso nell'emisfero nord, noto soprattutto per l'«oakmoss absolute», estratto molto usato in profumeria e tra i sensibilizzanti per contatto più frequenti. Gli studi su estratti sono preclinici (ratti, cellule) su pressione, glicemia e cellule tumorali; nessuno studio clinico di efficacia. Usi tradizionali medicinali non documentati in modo specifico per questa specie: restano solo il pane degli egiziani, la spezia in Algeria e un uso generico dei licheni in Marocco. La sicurezza è dominata dall'allergia da contatto (atranolo e cloroatranolo), vietati nei cosmetici UE (regolamento 2017/1410, secondo Geier 2024).",
   "ecologia": {
     "habitat": "Lichene epifita; habitat specifico non descritto nei riassunti letti.",
     "substrato": "Corteccia di alberi.",
-    "distribuzione": "Ampiamente diffuso nell'emisfero nord.",
+    "distribuzione": "Non verificata nelle fonti lette.",
     "coltivazione": "Non applicabile: raccolto in natura."
   },
   "partiUsate": [
@@ -55,18 +55,13 @@
   ],
   "tradizioni": [
     {
-      "tradizione": "europea",
-      "sintesi": "Uso nella profumeria europea: l'oakmoss absolute è molto usato nei profumi (Johansen 2006). Non è un uso medicinale: è documentato qui solo perché è la fonte dell'allergia da contatto. Certezza alta come fatto commerciale, nessuna come indicazione.",
-      "usi": []
-    },
-    {
       "tradizione": "locale",
-      "sintesi": "Il lichene era usato dagli egiziani per fare il pane (Stojković 2025, riassunto che riporta la tradizione senza fonti storiche) ed è una spezia comune in Algeria (Belhouala 2024). Nessuna indicazione medicinale per la specie. Certezza media.",
+      "sintesi": "Il lichene era usato dagli egiziani per fare il pane (Stojković 2025, riassunto che riporta la tradizione senza fonti storiche) ed è una spezia comune in Algeria (Belhouala 2024, studio sulle spezie algerine). Nessuna indicazione medicinale per la specie. Certezza media.",
       "usi": []
     }
   ],
   "lacune": [
-    "Uso tradizionale medicinale: per E. prunastri nessun riscontro specifico. Un lavoro algerino la elenca, con altre tre specie, tra quelle «ampiamente usate nella medicina tradizionale per diverse malattie, tra cui il cancro» (Belhouala 2024), senza dettagli; due lavori marocchini citano l'uso dei licheni in generale per pelle, diabete e ipertensione. Testi classici europei, cinesi e ayurvedici non cercati né confermati.",
+    "Uso tradizionale medicinale: per E. prunastri nessun riscontro specifico. Un lavoro algerino la elenca, con altre tre specie, tra quelle «ampiamente usate nella medicina tradizionale per diverse malattie, tra cui il cancro» (Belhouala 2024, studio sulle miscele con spezie), senza dettagli; due lavori marocchini citano l'uso dei licheni in generale per pelle, diabete e ipertensione. Testi classici europei, cinesi e ayurvedici non cercati né confermati.",
     "Nomi italiano, cinese e giapponese: non confermati.",
     "Oncologia: solo studi in vitro (estratti, acido evernico e una miscela con altre piante); nessun dato clinico, nessuna interazione con i farmaci antitumorali valutata nell'uomo.",
     "Studi sull'uomo: solo test cutanei per allergia da contatto e un caso di fotosensibilità; nessuno studio terapeutico.",
@@ -158,7 +153,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Un caso di fotosensibilità da oakmoss in un paziente allergico alla ambrosia (1988; riassunto non disponibile).",
+        "sintesi": "Un caso di fotosensibilità da oakmoss in un paziente allergico all'ambrosia (1988; riassunto non disponibile).",
         "fonti": [
           "guin1988"
         ]
@@ -235,7 +230,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Il rischio documentato è la dermatite allergica da contatto da oakmoss absolute (atranolo e cloroatranolo, vietati nei cosmetici UE dal regolamento 2017/1410). Per l'uso alimentare o medicinale del lichene intero non ci sono studi di sicurezza sull'uomo.",
+    "sintesi": "Il rischio documentato è la dermatite allergica da contatto da oakmoss absolute (atranolo e cloroatranolo, vietati nei cosmetici UE dal regolamento 2017/1410, come riportato da Geier 2024). Per l'uso alimentare o medicinale del lichene intero non ci sono studi di sicurezza sull'uomo.",
     "controindicazioni": [
       {
         "testo": "Allergia nota all'oakmoss o ai profumi: evitare contatto cutaneo con estratti; nei soggetti sensibilizzati anche livelli molto bassi di atranolo e cloroatranolo provocano reazioni, e un estratto con contenuto ridotto di allergeni è risultato ancora non sicuro.",
@@ -277,16 +272,9 @@
           "degroot2020",
           "geier2024"
         ]
-      },
-      {
-        "testo": "Epatotossicità: documentata per gli integratori di acido usnico per dimagrire; non è dimostrato un effetto simile per E. prunastri.",
-        "fonti": [
-          "chen2025-38904414",
-          "kwong2020"
-        ]
       }
     ],
-    "note": "I dati di tossicità sistemica del lichene intero mancano; nei due studi sui ratti con estratti acquosi i riassunti non riportano tossicità, ma la dose di sicurezza non è specificata."
+    "note": "I dati di tossicità sistemica del lichene intero mancano; nei due studi sui ratti con estratti acquosi i riassunti non riportano tossicità, ma la dose di sicurezza non è specificata. Epatotossicità: documentata per gli integratori di acido usnico per dimagrire; l'acido usnico è presente negli estratti di E. prunastri, ma non è dimostrato un effetto simile per il lichene."
   },
   "termini": [
     "lichene",

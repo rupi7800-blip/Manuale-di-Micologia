@@ -321,5 +321,11 @@
     "termine": "Lichene",
     "categoria": "concetto",
     "definizione": "Associazione simbiotica tra un fungo (micobionte) e un'alga verde o un cianobatterio (fotobionte). Un lichene non è un fungo in senso stretto: nelle schede il nome scientifico indica l'organismo composto, il «tallo»."
+  },
+  {
+    "slug": "terpenoidi",
+    "termine": "Terpenoidi",
+    "categoria": "composto",
+    "definizione": "Grande famiglia di composti naturali costruiti da unità a cinque atomi di carbonio (isoprene): comprendono, per numero di unità, monoterpeni, sesquiterpeni, diterpeni e triterpeni. Nei funghi e nei licheni includono molecole studiate per attività antimicrobiche in vitro."
   }
 ]
