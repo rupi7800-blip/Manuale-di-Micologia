@@ -309,5 +309,17 @@
     "termine": "Amatossine (α-, β-, γ-amanitina)",
     "categoria": "composto",
     "definizione": "Ottapeptidi biciclici prodotti da alcuni funghi (generi Amanita, Galerina, Lepiota). L'α-amanitina inibisce la RNA polimerasi II e danneggia soprattutto fegato e rene; i sintomi compaiono dopo ore di latenza. È una tossina, non un principio d'uso."
+  },
+  {
+    "slug": "acidi-lichenici",
+    "termine": "Acidi lichenici",
+    "categoria": "composto",
+    "definizione": "Metaboliti secondari tipici dei licheni, come depsidoni (acido protocetrarico e fumarprotocetrarico), acidi paraconici (acido protolichesterinico e lichesterinico) e dibenzofurani (acido usnico). Hanno sapore amaro; alcuni sono studiati per attività antimicrobiche e citotossiche in vitro."
+  },
+  {
+    "slug": "lichene",
+    "termine": "Lichene",
+    "categoria": "concetto",
+    "definizione": "Associazione simbiotica tra un fungo (micobionte) e un'alga verde o un cianobatterio (fotobionte). Un lichene non è un fungo in senso stretto: nelle schede il nome scientifico indica l'organismo composto, il «tallo»."
   }
 ]

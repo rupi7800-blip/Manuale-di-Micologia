@@ -1,0 +1,251 @@
+{
+  "nomeScientifico": "Paxillus involutus",
+  "autoreTassonomico": "Da verificare",
+  "famiglia": "Da verificare (non riportata nei riassunti letti)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      
+      "Poison Pax"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Paxillus involutus è un complesso di specie: una revisione parla di una «speciazione» in corso nel complesso. Paxillus atrotomentosus, P. orientalis, P. curtisii e P. panuoides non sono attribuiti a questa scheda, salvo la serie russa di 38 pazienti che riguarda insieme P. involutus e P. atrotomentosus. Un polisaccaride studiato proviene da un fungo della Columbia Britannica identificato come membro del complesso P. involutus. Nomi italiano, cinese e giapponese non confermati.",
+  "fontiNota": [
+    "stover2019",
+    "winkelmann1986",
+    "winkelmann1982",
+    "olesen1991",
+    "musselius2002",
+    "white2019",
+    "saviuc2003",
+    "koppel1993",
+    "flammer1983",
+    "zilker1987",
+    "zmitrovich2019",
+    "petrovic2025",
+    "habtemariam1996",
+    "falandysz2007-17616881",
+    "brzostowski2011",
+    "brzostowski2011b",
+    "ronda2022",
+    "falandysz2002",
+    "falandysz2004",
+    "op2018",
+    "akroume2019",
+    "shinde2018",
+    "shah2015",
+    "mateus2024",
+    "ma2014",
+    "lv2021",
+    "lv2021b",
+    "lv2022",
+    "zhang2023-36749058",
+    "liu2018-29371151",
+    "wang2013-23092133",
+    "braesel2015",
+    "kotowski2019",
+    "bruhn1991",
+    "okonek1977",
+    "marczak2026",
+    "nieto2008"
+  ],
+  "sintesi": "SCHEDA DI SICUREZZA: nessuna indicazione d'uso. Fungo considerato commestibile fino alla metà del Novecento e poi riclassificato come tossico per la «sindrome di Paxillus», un'emolisi immunomediata rara ma anche mortale, che può comparire in chi lo ha mangiato più volte senza problemi. La tossina non è stata identificata. Ricerca preclinica scarsa e per lo più su composti isolati, in vitro. Nessun uso medicinale tradizionale documentato.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico (fonti sull'ecologia lette solo come riassunto); specie del complesso P. involutus.",
+    "substrato": "Non descritto nei riassunti letti.",
+    "distribuzione": "Raccolte documentate in Polonia e Serbia; casi clinici da Germania, Danimarca e Russia; un decesso in Mongolia Interna (Cina).",
+    "coltivazione": "Si mantiene con difficoltà in coltura pura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Analizzato per i metalli; implicato nei casi di avvelenamento."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Usato negli studi sui composti e di metabolomica."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Fonti moderne riferiscono che fino alla metà del Novecento la specie era considerata commestibile e che continua a essere mangiata regolarmente in Europa nonostante i casi mortali di sindrome di Paxillus. È storia dell'uso alimentare e dei cambi di giudizio, non un'indicazione: nessun uso medicinale. Certezza media.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per usi medicinali in testi classici cinesi, giapponesi, coreani, ayurvedici, europei antichi, russi o sciamanici; ricerca solo in PubMed.",
+    "Meccanismo e antigene responsabile della sindrome di Paxillus: non identificati; il rischio non si può escludere con la cottura.",
+    "Famiglia, autore e nomi italiano, cinese e giapponese: da confermare con fonte tassonomica.",
+    "Studi sull'uomo: solo casi clinici e serie di avvelenamento; nessun dato di dose tossica.",
+    "Oncologia: nessun uso; solo studi in vitro su singoli composti.",
+    "Fonti lette solo come riassunto; di 207 record PubMed ne è stata esaminata una parte."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride GIPinv",
+        "classe": "Eteroglicano",
+        "note": "Eteroglicano di 229 kDa da un fungo della Columbia Britannica, membro del complesso P. involutus; inibisce la crescita di diverse linee tumorali e induce apoptosi in vitro. Composizione dei monosaccaridi non verificata.",
+        "fonti": [
+          "barad2018"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Pigmenti diarilciclopentenonici (involutina, involutenoni) e atromentina",
+        "classe": "Pigmenti",
+        "note": "Pigmenti e atromentina secreti dal fungo; l'involutina è un riducente del ferro (Fe3+) secreto dal fungo ectomicorrizico. Dettagli di biosintesi non verificati qui.",
+        "fonti": [
+          "braesel2015",
+          "shah2015",
+          "op2018"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Furanopaxine e altri composti fenolici",
+        "classe": "Composti fenolici",
+        "note": "Inibizione in vitro dell'α-glucosidasi e maggiore consumo di glucosio in cellule HepG2 resistenti all'insulina; un α-pirone con attività antiossidante e anti-tirosinasi moderata in vitro.",
+        "fonti": [
+          "lv2021",
+          "lv2022"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina",
+        "classe": "Proteina",
+        "note": "Lectina purificata con quattro subunità; agglutinazione inibita da alcuni ioni metallici.",
+        "fonti": [
+          "wang2013-23092133"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il meccanismo della sindrome di Paxillus non è chiarito: una revisione parla di un antigene non identificato che scatta una reazione anticorpale con emolisi. Secondo un'analisi di due casi mortali, i pazienti erano forse predisposti all'emolisi (un anticorpo anti-eritrocitario in uno, epatite C cronica nell'altro).",
+        "fonti": [
+          "zmitrovich2019",
+          "stover2019"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Due casi mortali in Germania: pazienti che avevano mangiato il fungo più volte senza problemi; sintomi 2-3 ore dopo l'ultimo pasto, con collasso circolatorio e insufficienza multiorgano. Casi precedenti di anemia emolitica immunitaria mortale (anni 1980) e un caso danese. Sorveglianza cinese 2020: emolisi da P. involutus per la seconda volta in questo secolo, con un decesso in Mongolia Interna.",
+        "fonti": [
+          "stover2019",
+          "winkelmann1982",
+          "winkelmann1986",
+          "olesen1991",
+          "li2021-34594953"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie russa di 38 pazienti con avvelenamento da P. involutus e P. atrotomentosus: 17 lievi (gastroenterite), 13 di gravità media, 6 gravi e 2 gravissimi; trattamento epatoprotettivo ed emodialisi nell'insufficienza renale; ileo in 11 pazienti con aderenze addominali; 2 decessi (un uomo di 26 anni che aveva mangiato i funghi fritti, non bolliti, e una donna di 76 anni con ileo). Le due specie non sono separate.",
+        "fonti": [
+          "musselius2002"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antiproliferativa in linee tumorali di un polisaccaride purificato; inibizione dell'α-glucosidasi e attività antiossidante di singoli composti; estratti con citotossicità in vitro.",
+        "fonti": [
+          "barad2018",
+          "lv2021",
+          "lv2022",
+          "habtemariam1996"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni cliniche sull'avvelenamento da funghi e sull'emolisi da funghi.",
+        "fonti": [
+          "white2019",
+          "saviuc2003",
+          "koppel1993",
+          "flammer1983",
+          "zilker1987"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio clinico: dati umani solo di avvelenamento.",
+      "Ricerca preclinica limitata a composti isolati in vitro.",
+      "Meccanismo della tossicità non chiarito.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo da non mangiare: la tossicità non dipende dalla dose né dalla cottura in modo noto e può comparire dopo molti pasti ben tollerati. Non esistono dati su dosi sicure.",
+    "controindicazioni": [
+      {
+        "testo": "Non va consumato in nessuna forma. Dopo una sospetta ingestione con sintomi (nausea, vomito, urine scure, pallore) rivolgersi subito a un pronto soccorso o a un centro antiveleni.",
+        "fonti": [
+          "stover2019",
+          "musselius2002"
+        ]
+      },
+      {
+        "testo": "Rischio più alto in chi lo ha già mangiato più volte e in persone con predisposizione all'emolisi: la sindrome può comparire dopo anni di consumo senza problemi.",
+        "fonti": [
+          "stover2019"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati in vitro; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette; non pertinente, perché la specie non va assunta.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Sindrome di Paxillus: emolisi immunomediata, con collasso circolatorio, coagulazione intravasale disseminata e insufficienza multiorgano nei casi mortali (anche epatica e renale).",
+        "fonti": [
+          "stover2019",
+          "musselius2002"
+        ]
+      },
+      {
+        "testo": "Nella serie russa, disturbi gastrointestinali ed ileo nei pazienti con aderenze addominali.",
+        "fonti": [
+          "musselius2002"
+        ]
+      },
+      {
+        "testo": "Metalli: studi polacchi hanno misurato fattori di bioconcentrazione di metalli (tra cui mercurio) nel corpo fruttifero; i valori non sono riportati perché non letti nel dettaglio.",
+        "fonti": [
+          "falandysz2007-17616881",
+          "brzostowski2011",
+          "falandysz2002",
+          "falandysz2004"
+        ]
+      }
+    ],
+    "note": "Scheda di sicurezza clinica, non di consulenza medica. Il caso del 2020 in Mongolia Interna e i casi tedeschi mostrano che il rischio esiste anche oggi. Le specie affini non vanno considerate sicure."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "lectine"
+  ],
+  "slug": "paxillus-involutus"
+}

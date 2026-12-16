@@ -1,0 +1,279 @@
+{
+  "nomeScientifico": "Cetraria islandica",
+  "autoreTassonomico": "(L.) Ach.",
+  "famiglia": "Parmeliaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Iceland moss",
+      "Iceland lichen"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un lichene, cioè un'associazione simbiotica tra un fungo e un'alga verde, non un fungo in senso stretto: la scheda descrive il «tallo» intero. Cetraria ericetorum è una specie sorella difficile da distinguere (insieme formano il complesso C. islandica; il codice a barre del DNA RPB2 le distingue, nrITS no): un'etichetta commerciale può non corrispondere al contenuto. Il nome italiano «lichene islandico» e nomi cinesi e giapponesi non sono confermati da fonti lette; nessun sinonimo confermato. Il termine «liquenina» è reso nelle fonti come lichenan.",
+  "fontiNota": [
+    "sanchez2022",
+    "xu2016",
+    "gonzalez2023",
+    "manassov2023",
+    "xu2018",
+    "onut2018",
+    "meli2018",
+    "giordani2017",
+    "airaksinen1986",
+    "vannini2021",
+    "osyczka2025",
+    "salemaa2004",
+    "solhaug2024",
+    "freysdottir2008",
+    "kramer1995",
+    "zacharski2018",
+    "ingolfsdottir1994",
+    "thorsteinsdottir2016",
+    "kello2023",
+    "colak2013",
+    "bakir2015",
+    "makarevich2023",
+    "lu2025",
+    "puodziuniene2005"
+  ],
+  "sintesi": "Lichene terricolo dei climi freddi, usato da secoli come demulcente (emolliente) per irritazione di bocca e gola e tosse secca e per la perdita temporanea di appetito, e in tempi antichi come cibo di emergenza dopo bollitura e ammollo con cenere. La ricerca moderna riguarda i polisaccaridi (lichenan, isolichenan, un galattomannano) e gli acidi lichenici, con effetti immunomodulanti in vitro e nel ratto. Non ho trovato studi clinici su pastiglie o sciroppi. L'isolichenan è un principio attivo di pastiglie per la tosse, ma senza dati di efficacia nel riassunto letto. Rischi: il tallo crudo è tossico nel topo, e accumula metalli e polonio-210.",
+  "ecologia": {
+    "habitat": "Lichene terricolo di suoli esposti al sole in ecosistemi boreali, subartici e alpini.",
+    "substrato": "Suolo.",
+    "distribuzione": "Ambienti boreali, subartici e alpini (da riassunti); estensione del genere Cetraria s. str. non verificata.",
+    "coltivazione": "Non applicabile: la raccolta è in natura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo intero",
+      "nota": "Non si separano fungo e alga; usato in decotto, infuso o tè, tintura, estratto acquoso o alcolico e polvere per pastiglie."
+    }
+  ],
+  "forme": [
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Fonti moderne riferiscono: uso tradizionale come demulcente per irritazioni di bocca e gola e tosse secca associata, e per la perdita temporanea di appetito; impiego «da secoli» nella medicina popolare di molti paesi, soprattutto come estratto acquoso, e uso popolare per malattie digestive e respiratorie con decotti, tinture, estratti acquosi e infusi; uso alimentare come tè, in zuppe e nel pane; in tempi antichi come cibo di emergenza, con bollitura breve e ammollo con cenere come pretrattamento. Nessun passo di erbari o farmacopee antichi è stato letto: gli usi sono citati da fonti moderne. Certezza media.",
+      "usi": [
+        {
+          "uso": "Irritazione di bocca e gola e tosse secca, come demulcente (fonte moderna; senza testo storico, preparazione o dose).",
+          "aree": [
+            "respiratorio"
+          ],
+          "fonti": [
+            "gonzalez2023",
+            "sanchez2022"
+          ]
+        },
+        {
+          "uso": "Disturbi digestivi e perdita temporanea di appetito, con decotti, tinture, estratti acquosi e infusi (fonti moderne; senza testo storico o dose).",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "gonzalez2023",
+            "sanchez2022"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun passo di erbari rinascimentali, farmacopee o testi di Dioscoride, Plinio, islandesi o scandinavi è stato letto; la tradizione islandese e scandinava non è confermata dai riassunti (l'uso come cibo di emergenza non indica l'area).",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato su pastiglie, sciroppi o tisane; l'efficacia sulla tosse non è documentata nelle fonti lette.",
+    "Oncologia: solo studi in vitro su singole sostanze (acido protolichesterinico); nessun dato su animali con tumore né su pazienti.",
+    "Epatotossicità: nessun dato specifico su C. islandica; i dati su altri licheni non vanno attribuiti. L'acido usnico è presente nel genere ma i suoi effetti non vanno attribuiti a C. islandica senza dati.",
+    "Dosi e preparazioni tradizionali: nessuna fonte letta.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Lichenan (β-1,3/1,4-glucano, «liquenina»)",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare 275 kDa, rapporto β-1,3/1,4 di 1:3; a 100 µg/mL induce la differenziazione dei cheratinociti umani in vitro; è il principale responsabile dell'aumento di IL-10 dell'estratto acquoso in cellule dendritiche umane.",
+        "fonti": [
+          "zacharski2018",
+          "freysdottir2008"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Isolichenan (α-glucano)",
+        "classe": "Polisaccaridi",
+        "note": "Principio attivo di pastiglie per la tosse secondo una fonte del 1995; inattivo sulle cellule dendritiche in vitro.",
+        "fonti": [
+          "kramer1995",
+          "freysdottir2008"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Galattomannano (Mr circa 18.000)",
+        "classe": "Polisaccaridi",
+        "note": "Polisaccaride ramificato con forte attività immunostimolante in un test di fagocitosi in vitro e nella clearance del carbone nel topo; non va confuso con il lichenan.",
+        "fonti": [
+          "ingolfsdottir1994"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido protolichesterinico e lichesterinico (acidi paraconici)",
+        "classe": "Acidi lichenici",
+        "note": "I due acidi paraconici principali. L'acido protolichesterinico a 20 µg/mL riduce del 30% la vitalità di cellule di cancro polmonare A549 e l'espressione di LRRC8A, senza segni di apoptosi (non è un farmaco pro-apoptotico secondo gli autori).",
+        "fonti": [
+          "gonzalez2023",
+          "thorsteinsdottir2016"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido protocetrarico e fumarprotocetrarico (depsidoni)",
+        "classe": "Acidi lichenici",
+        "note": "Depsidoni principali; il fumarprotocetrarico non ha modificato la maturazione delle cellule dendritiche in vitro.",
+        "fonti": [
+          "sanchez2022",
+          "freysdottir2008"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto acquoso aumenta la secrezione di IL-10 e IL-12p40 in cellule dendritiche umane (più IL-10), con effetto attribuito soprattutto al lichenan; nel ratto con artrite indotta da antigene l'estratto, dato per via sottocutanea, riduce l'artrite. Dati preclinici.",
+        "fonti": [
+          "freysdottir2008"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con artrite indotta da antigene: l'estratto acquoso, dato per via sottocutanea, riduce l'artrite rispetto alla soluzione salina (via non orale). Topi: il galattomannano stimola la clearance del carbone.",
+        "fonti": [
+          "freysdottir2008",
+          "ingolfsdottir1994"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Studio di tossicità: il lichene crudo o solo brevemente bollito, in miscele al 50 e 25% nel mangime, è risultato letale per il topo; con l'ammollo in cenere dopo la bollitura il topo ha tollerato Cetraria discretamente per 3 settimane. Il test sul ratto di 3 mesi è stato fatto con Cladonia (non con C. islandica): reni con alterazioni da lieve intossicazione da metalli e proteine nelle urine.",
+        "fonti": [
+          "airaksinen1986"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule dendritiche, cheratinociti e cellule tumorali (A549) con estratti e singoli composti (lichenan, acido protolichesterinico, depsidoni); attività antibatterica di acidi lichenici verso MRSA in un vaglio di licheni alpini.",
+        "fonti": [
+          "freysdottir2008",
+          "zacharski2018",
+          "thorsteinsdottir2016",
+          "lu2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sul genere Cetraria (botanica, fitochimica, usi tradizionali, farmacologia): gli usi tradizionali sono dichiarati «validati» da studi in vitro e in vivo; la specie più studiata è C. islandica. Revisione sui metaboliti secondari islandesi.",
+        "fonti": [
+          "sanchez2022",
+          "xu2016"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "respiratorio",
+        "livello": "tradizionale",
+        "sintesi": "Uso tradizionale come demulcente per tosse secca e irritazione di bocca e gola, citato da fonti moderne; nessuno studio clinico su pastiglie o sciroppi nelle fonti lette.",
+        "fonti": [
+          "gonzalez2023",
+          "sanchez2022"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Effetti immunomodulanti dei polisaccaridi in vitro (cellule dendritiche, fagocitosi) e dell'estratto nel ratto con artrite (via sottocutanea).",
+        "fonti": [
+          "freysdottir2008",
+          "ingolfsdottir1994"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico: prove solo in vitro e sul ratto o sul topo.",
+      "L'estratto del ratto è stato dato per via sottocutanea, non per bocca.",
+      "Il complesso C. islandica / C. ericetorum rende incerta l'identità dei materiali.",
+      "Nessun testo storico letto.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il tallo crudo contiene acidi lichenici amari e potenzialmente tossici e accumula metalli e polonio-210: la preparazione tradizionale (bollitura e ammollo con cenere) riduce la tossicità nel topo e il decotto contiene molto meno metalli del lichene secco. Non esistono dati su gravidanza, bambini o interazioni.",
+    "controindicazioni": [
+      {
+        "testo": "Non consumare il lichene crudo o appena bollito: nel topo, miscele al 50 e 25% nel mangime sono state letali.",
+        "fonti": [
+          "airaksinen1986"
+        ]
+      },
+      {
+        "testo": "Prodotti commerciali: scegliere materiale di origine controllata; metalli e radionuclidi variano con la provenienza e l'etichetta può non corrispondere alla specie.",
+        "fonti": [
+          "giordani2017",
+          "meli2018",
+          "xu2018"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo dati in vitro; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata. Il lichenan modula in vitro la secrezione di citochine: un'interazione con immunosoppressori è solo un'ipotesi, mai studiata nell'uomo. L'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "freysdottir2008"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "In 14 campioni di tallo secco del commercio europeo il decotto conteneva concentrazioni di metalli molto inferiori a quelle del materiale secco, a livelli di preoccupazione sanitaria trascurabile; il trasferimento al decotto va dal 2% (rame) al 95% (zinco).",
+        "fonti": [
+          "giordani2017"
+        ]
+      },
+      {
+        "testo": "In prodotti italiani il polonio-210 era 132-489 Bq/kg di peso secco; arsenico e cadmio sotto 1 mg/kg e piombo medio 9,25 mg/kg; secondo gli autori il contributo all'assunzione totale non sembra una minaccia, ma i valori vanno monitorati.",
+        "fonti": [
+          "meli2018"
+        ]
+      }
+    ],
+    "note": "I dati di tossicità epatica dell'acido usnico di altri licheni non vanno attribuiti a C. islandica. Il materiale di test del ratto a 3 mesi era Cladonia."
+  },
+  "termini": [
+    "lichene",
+    "acidi-lichenici",
+    "polisaccaridi"
+  ],
+  "slug": "cetraria-islandica"
+}

@@ -14761,5 +14761,597 @@
     "pmid": "33298585",
     "verifica": "pubmed",
     "id": "figueroa2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Stöver A, Haberl B, Helmreich C, Müller W, Musshoff F, Fels H, et al. Fatal Immunohaemolysis after the Consumption of the Poison Pax Mushroom: A Focus on the Diagnosis of the Paxillus Syndrome with the Aid of Two Case Reports. Diagnostics (Basel, Switzerland). 2019;9(4):130.",
+    "anno": "2019",
+    "doi": "10.3390/diagnostics9040130",
+    "pmid": "31561486",
+    "verifica": "pubmed",
+    "id": "stover2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Winkelmann M, Stangel W, Schedel I, Grabensee B. Severe hemolysis caused by antibodies against the mushroom Paxillus involutus and its therapy by plasma exchange. Klinische Wochenschrift. 1986;64(19):935-8.",
+    "anno": "1986",
+    "doi": "10.1007/BF01728620",
+    "pmid": "3784443",
+    "verifica": "pubmed",
+    "id": "winkelmann1986"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Winkelmann M, Borchard F, Stangel W, Grabensee B. Fatal immunohaemolytic anaemia after eating the mushroom Paxillus involutus (author's transl). Deutsche medizinische Wochenschrift (1946). 1982;107(31-32):1190-4.",
+    "anno": "1982",
+    "doi": "10.1055/s-2008-1070100",
+    "pmid": "7105997",
+    "verifica": "pubmed",
+    "id": "winkelmann1982"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Olesen LL. Poisoning with the brown roll-rim mushroom, Paxillus involutus. Ugeskrift for laeger. 1991;153(6):445.",
+    "anno": "1991",
+    "pmid": "2000656",
+    "verifica": "pubmed",
+    "id": "olesen1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Musselius SG, Ryk AA, Lebedev AG, Pakhomova GV, Golikov PP, Davydov BV, et al. Toxicity of mushrooms Paxillus involutus and Paxillus atrotomentosus. Anesteziologiia i reanimatologiia. 2002(2):30-5.",
+    "anno": "2002",
+    "pmid": "12226995",
+    "verifica": "pubmed",
+    "id": "musselius2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Saviuc P, Flesch F. Acute higher funghi mushroom poisoning and its treatment. Presse medicale (Paris, France : 1983). 2003;32(30):1427-35.",
+    "anno": "2003",
+    "pmid": "14534493",
+    "verifica": "pubmed",
+    "id": "saviuc2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Köppel C. Clinical symptomatology and management of mushroom poisoning. Toxicon : official journal of the International Society on Toxinology. 1993;31(12):1513-40.",
+    "anno": "1993",
+    "doi": "10.1016/0041-0101(93)90337-i",
+    "pmid": "8146866",
+    "verifica": "pubmed",
+    "id": "koppel1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Flammer R, Gallen S. Hemolysis in mushroom poisoning: facts and hypotheses. Schweizerische medizinische Wochenschrift. 1983;113(42):1555-61.",
+    "anno": "1983",
+    "pmid": "6359399",
+    "verifica": "pubmed",
+    "id": "flammer1983"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zilker T. Diagnosis and therapy of mushroom poisoning (1). Leber, Magen, Darm. 1987;17(2):97-112.",
+    "anno": "1987",
+    "pmid": "3586830",
+    "verifica": "pubmed",
+    "id": "zilker1987"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zmitrovich IV, Belova NV, Psurtseva NV, Wasser SP. The Brown Roll-Rim Mushroom, Paxillus involutus (Agaricomycetes), as a Promising Biomedical Research Resource. International journal of medicinal mushrooms. 2019;21(12):1241-1247.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2019033047",
+    "pmid": "32464015",
+    "verifica": "pubmed",
+    "id": "zmitrovich2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Petrović J, Glamočlija J, Cvetković S, Nikolić B, Gašić U, Robajac D. Exploring health beneficial effects of poisonous mushroom Paxillus involutus Batsch Fr. Drug and chemical toxicology. 2025;48(3):616-626.",
+    "anno": "2025",
+    "doi": "10.1080/01480545.2024.2412776",
+    "pmid": "39412001",
+    "verifica": "pubmed",
+    "id": "petrovic2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Habtemariam S. Cytotoxicity of extracts from the mushroom Paxillus involutus. Toxicon : official journal of the International Society on Toxinology. 1996;34(6):711-3.",
+    "anno": "1996",
+    "doi": "10.1016/0041-0101(96)00024-4",
+    "pmid": "8817815",
+    "verifica": "pubmed",
+    "id": "habtemariam1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Brzostowski A. Mercury and its bioconcentration factors in Poison Pax (Paxillus involutus) from various sites in Poland. Journal of environmental science and health. Part A, Toxic/hazardous substances & environmental engineering. 2007;42(8):1095-100.",
+    "anno": "2007",
+    "doi": "10.1080/10934520701418599",
+    "pmid": "17616881",
+    "verifica": "pubmed",
+    "id": "falandysz2007-17616881"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Brzostowski A, Jarzyńska G, Kojta AK, Wydmańska D, Falandysz J. Variations in metal levels accumulated in Poison Pax (Paxillus involutus) mushroom collected at one site over four years. Journal of environmental science and health. Part A, Toxic/hazardous substances & environmental engineering. 2011;46(6):581-8.",
+    "anno": "2011",
+    "doi": "10.1080/10934529.2011.562827",
+    "pmid": "21500073",
+    "verifica": "pubmed",
+    "id": "brzostowski2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Brzostowski A, Falandysz J, Jarzyńska G, Zhang D. Bioconcentration potential of metallic elements by Poison Pax (Paxillus involutus) mushroom. Journal of environmental science and health. Part A, Toxic/hazardous substances & environmental engineering. 2011;46(4):378-93.",
+    "anno": "2011",
+    "doi": "10.1080/10934529.2011.542387",
+    "pmid": "21391032",
+    "verifica": "pubmed",
+    "id": "brzostowski2011b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Lipka K, Gucia M, Kawano M, Strumnik K, Kannan K. Accumulation factors of mercury in mushrooms from Zaborski Landscape Park, Poland. Environment international. 2002;28(5):421-7.",
+    "anno": "2002",
+    "doi": "10.1016/s0160-4120(02)00067-3",
+    "pmid": "12437292",
+    "verifica": "pubmed",
+    "id": "falandysz2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Jedrusiak A, Lipka K, Kannan K, Kawano M, Gucia M, et al. Mercury in wild mushrooms and underlying soil substrate from Koszalin, North-central Poland. Chemosphere. 2004;54(4):461-6.",
+    "anno": "2004",
+    "doi": "10.1016/S0045-6535(03)00700-8",
+    "pmid": "14581048",
+    "verifica": "pubmed",
+    "id": "falandysz2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Op De Beeck M, Troein C, Peterson C, Persson P, Tunlid A. Fenton reaction facilitates organic nitrogen acquisition by an ectomycorrhizal fungus. The New phytologist. 2018;218(1):335-343.",
+    "anno": "2018",
+    "doi": "10.1111/nph.14971",
+    "pmid": "29297591",
+    "verifica": "pubmed",
+    "id": "op2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Akroume E, Maillard F, Bach C, Hossann C, Brechet C, Angeli N, et al. First evidences that the ectomycorrhizal fungus Paxillus involutus mobilizes nitrogen and carbon from saprotrophic fungus necromass. Environmental microbiology. 2019;21(1):197-208.",
+    "anno": "2019",
+    "doi": "10.1111/1462-2920.14440",
+    "pmid": "30307107",
+    "verifica": "pubmed",
+    "id": "akroume2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shinde S, Naik D, Cumming JR. Carbon allocation and partitioning in Populus tremuloides are modulated by ectomycorrhizal fungi under phosphorus limitation. Tree physiology. 2018;38(1):52-65.",
+    "anno": "2018",
+    "doi": "10.1093/treephys/tpx117",
+    "pmid": "29036599",
+    "verifica": "pubmed",
+    "id": "shinde2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shah F, Schwenk D, Nicolás C, Persson P, Hoffmeister D, Tunlid A. Involutin is an Fe3+ reductant secreted by the ectomycorrhizal fungus Paxillus involutus during Fenton-based decomposition of organic matter. Applied and environmental microbiology. 2015;81(24):8427-33.",
+    "anno": "2015",
+    "doi": "10.1128/AEM.02312-15",
+    "pmid": "26431968",
+    "verifica": "pubmed",
+    "id": "shah2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mateus P, Sousa F, Martins M, Sousa B, Afonso A, Oliveira F, et al. The ectomycorrhizal fungus Paxillus involutus positively modulates Castanea sativa Miller (var. Marsol) responses to heat and drought co-exposure. Plant physiology and biochemistry : PPB. 2024;215:108999.",
+    "anno": "2024",
+    "doi": "10.1016/j.plaphy.2024.108999",
+    "pmid": "39098185",
+    "verifica": "pubmed",
+    "id": "mateus2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ma Y, He J, Ma C, Luo J, Li H, Liu T, et al. Ectomycorrhizas with Paxillus involutus enhance cadmium uptake and tolerance in Populus × canescens. Plant, cell & environment. 2014;37(3):627-42.",
+    "anno": "2014",
+    "doi": "10.1111/pce.12183",
+    "pmid": "23937227",
+    "verifica": "pubmed",
+    "id": "ma2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lv J, Yao L, Li D, Jia C, Zhang J, Wang LA, et al. Novel hypoglycemic compounds from wild mushroom Paxillus involutus. Bioorganic chemistry. 2021;112:104984.",
+    "anno": "2021",
+    "doi": "10.1016/j.bioorg.2021.104984",
+    "pmid": "34004479",
+    "verifica": "pubmed",
+    "id": "lv2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lv JH, Yao L, Zhang JX, Wang LA, Zhang J, Wang YP, et al. Novel 2,5-Diarylcyclopentenone Derivatives from the Wild Edible Mushroom Paxillus involutus and Their Antioxidant Activities. Journal of agricultural and food chemistry. 2021;69(17):5040-5048.",
+    "anno": "2021",
+    "doi": "10.1021/acs.jafc.1c01160",
+    "pmid": "33886290",
+    "verifica": "pubmed",
+    "id": "lv2021b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lv JH, Yao L, Duan C, Li Z, Zhang J, Li CT, et al. New bioactive α-pyrone from wild mushroom Paxillus involutus. Natural product research. 2022;36(11):2707-2712.",
+    "anno": "2022",
+    "doi": "10.1080/14786419.2021.1920020",
+    "pmid": "33949256",
+    "verifica": "pubmed",
+    "id": "lv2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Shui X, Jia L, Wang X, Lv J, Wang LA. Extraction Optimization and Antioxidant Activities of Ethanol Extract of the Brown Roll-Rim Mushroom Paxillus involutus (Agaricomycetes). International journal of medicinal mushrooms. 2023;25(2):67-75.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2022046817",
+    "pmid": "36749058",
+    "verifica": "pubmed",
+    "id": "zhang2023-36749058"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Zhou Y, Liu M, Wang Q, Li Y. Extraction optimization, characterization, antioxidant and immunomodulatory activities of a novel polysaccharide from the wild mushroom Paxillus involutus. International journal of biological macromolecules. 2018;112:326-332.",
+    "anno": "2018",
+    "doi": "10.1016/j.ijbiomac.2018.01.132",
+    "pmid": "29371151",
+    "verifica": "pubmed",
+    "id": "liu2018-29371151"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang SX, Zhang GQ, Zhao S, Xu F, Zhou Y, Li Geng X, et al. Purification and characterization of a novel lectin with antiphytovirus activities from the wild mushroom Paxillus involutus. Protein and peptide letters. 2013;20(7):767-74.",
+    "anno": "2013",
+    "doi": "10.2174/0929866511320070006",
+    "pmid": "23092133",
+    "verifica": "pubmed",
+    "id": "wang2013-23092133"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Braesel J, Götze S, Shah F, Heine D, Tauber J, Hertweck C, et al. Three Redundant Synthetases Secure Redox-Active Pigment Production in the Basidiomycete Paxillus involutus. Chemistry & biology. 2015;22(10):1325-34.",
+    "anno": "2015",
+    "doi": "10.1016/j.chembiol.2015.08.016",
+    "pmid": "26496685",
+    "verifica": "pubmed",
+    "id": "braesel2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kotowski MA, Pietras M, Łuczaj Ł. Extreme levels of mycophilia documented in Mazovia, a region of Poland. Journal of ethnobiology and ethnomedicine. 2019;15(1):12.",
+    "anno": "2019",
+    "doi": "10.1186/s13002-019-0291-6",
+    "pmid": "30755235",
+    "verifica": "pubmed",
+    "id": "kotowski2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Bruhn JN, Soderberg MD. Allergic contact dermatitis caused by mushrooms. A case report and literature review. Mycopathologia. 1991;115(3):191-5.",
+    "anno": "1991",
+    "doi": "10.1007/BF00462225",
+    "pmid": "1749402",
+    "verifica": "pubmed",
+    "id": "bruhn1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Okonek S. Hemoperfusion with coated activated charcoal for treating acute poisoning by remedies, plant protectants, and fungi. III. Fungi (author's transl). Medizinische Klinik. 1977;72(45):1917-21.",
+    "anno": "1977",
+    "pmid": "927297",
+    "verifica": "pubmed",
+    "id": "okonek1977"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Marczak Ł, Strugała A, Szuba A. High-Throughput Analysis Reveals Stable Metabolome of Paxillus involutus Under White Light Exposure Despite Reduced Mycelium Growth. International journal of molecular sciences. 2026;27(16).",
+    "anno": "2026",
+    "doi": "10.3390/ijms27167405",
+    "pmid": "42653408",
+    "verifica": "pubmed",
+    "id": "marczak2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Barad A, Mackedenski S, Li WM, Li XJ, Lim BCC, Rashid F, et al. Anti-proliferative activity of a purified polysaccharide isolated from the basidiomycete fungus Paxillus involutus. Carbohydrate polymers. 2018;181:923-930.",
+    "anno": "2018",
+    "doi": "10.1016/j.carbpol.2017.11.058",
+    "pmid": "29254055",
+    "verifica": "pubmed",
+    "id": "barad2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Li H, Zhang H, Zhang Y, Zhou J, Yin Y, He Q, et al. Mushroom Poisoning Outbreaks - China, 2020. China CDC weekly. 2021;3(3):41-45.",
+    "anno": "2021",
+    "doi": "10.46234/ccdcw2021.014",
+    "pmid": "34594953",
+    "verifica": "pubmed",
+    "id": "li2021-34594953"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sánchez M, Ureña-Vacas I, González-Burgos E, Divakar PK, Gómez-Serranillos MP. The Genus Cetraria s. str.-A Review of Its Botany, Phytochemistry, Traditional Uses and Pharmacology. Molecules. 2022;27(15):4990.",
+    "anno": "2022",
+    "doi": "10.3390/molecules27154990",
+    "pmid": "35956939",
+    "verifica": "pubmed",
+    "id": "sanchez2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Xu M, Heidmarsson S, Olafsdottir ES, Buonfiglio R, Kogej T, Omarsdottir S. Secondary metabolites from cetrarioid lichens: Chemotaxonomy, biological activities and pharmaceutical potential. Phytomedicine. 2016;23(5):441-59.",
+    "anno": "2016",
+    "doi": "10.1016/j.phymed.2016.02.012",
+    "pmid": "27064003",
+    "verifica": "pubmed",
+    "id": "xu2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "González EV, Schwaiger S, Stuppner H. Two-step isolation of the two major paraconic acids of Cetraria islandica. J Sep Sci. 2023;46(6):e2200805.",
+    "anno": "2023",
+    "doi": "10.1002/jssc.202200805",
+    "pmid": "36630529",
+    "verifica": "pubmed",
+    "id": "gonzalez2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Manassov N, Samy MN, Datkhayev U, Avula B, Adams SJ, Katragunta K, Raman V, Khan IA, Ross SA. Ultrastructural, Energy-Dispersive X-ray Spectroscopy, Chemical Study and LC-DAD-QToF Chemical Characterization of Cetraria islandica (L.) Ach. Molecules. 2023;28(11):4493.",
+    "anno": "2023",
+    "doi": "10.3390/molecules28114493",
+    "pmid": "37298969",
+    "verifica": "pubmed",
+    "id": "manassov2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Xu M, Heidmarsson S, Thorsteinsdottir M, Kreuzer M, Hawkins J, Omarsdottir S, Olafsdottir ES. Authentication of Iceland Moss (Cetraria islandica) by UPLC-QToF-MS chemical profiling and DNA barcoding. Food Chem. 2018;245:989-996.",
+    "anno": "2018",
+    "doi": "10.1016/j.foodchem.2017.11.073",
+    "pmid": "29287470",
+    "verifica": "pubmed",
+    "id": "xu2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Onuț-Brännström I, Benjamin M, Scofield DG, Heiðmarsson S, Andersson MGI, Lindström ES, Johannesson H. Sharing of photobionts in sympatric populations of Thamnolia and Cetraria lichens: evidence from high-throughput sequencing. Sci Rep. 2018;8(1):4406.",
+    "anno": "2018",
+    "doi": "10.1038/s41598-018-22470-y",
+    "pmid": "29535321",
+    "verifica": "pubmed",
+    "id": "onut2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Meli MA, Desideri D, Cantaluppi C, Ceccotto F, Feduzi L, Roselli C. Elemental and radiological characterization of commercial Cetraria islandica (L.) Acharius pharmaceutical and food supplementation products. Sci Total Environ. 2018;613-614:1566-1572.",
+    "anno": "2018",
+    "doi": "10.1016/j.scitotenv.2017.08.320",
+    "pmid": "28882460",
+    "verifica": "pubmed",
+    "id": "meli2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Giordani P, Minganti V, Brignole D, Malaspina P, Cornara L, Drava G. Is there a risk of trace element contamination in herbal preparations? A test study on the lichen Cetraria islandica. Chemosphere. 2017;181:778-785.",
+    "anno": "2017",
+    "doi": "10.1016/j.chemosphere.2017.04.140",
+    "pmid": "28482319",
+    "verifica": "pubmed",
+    "id": "giordani2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Airaksinen MM, Peura P, Antere S. Toxicity of Iceland lichen and reindeer lichen. Arch Toxicol Suppl. 1986;9:406-9.",
+    "anno": "1986",
+    "doi": "10.1007/978-3-642-71248-7_81",
+    "pmid": "3468923",
+    "verifica": "pubmed",
+    "id": "airaksinen1986"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Vannini A, Tedesco R, Loppi S, Di Cecco V, Di Martino L, Nascimbene J, Dallo F, Barbante C. Lichens as monitors of the atmospheric deposition of potentially toxic elements in high elevation Mediterranean ecosystems. Sci Total Environ. 2021;798:149369.",
+    "anno": "2021",
+    "doi": "10.1016/j.scitotenv.2021.149369",
+    "pmid": "34375238",
+    "verifica": "pubmed",
+    "id": "vannini2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Osyczka P, Saniewski M, Wietrzyk-Pełka P. Bioaccumulation of 137Cs in lichens: Insight into the patterns of extracellular and intracellular uptake of isotope in thalli. J Trace Elem Med Biol. 2025;89:127642.",
+    "anno": "2025",
+    "doi": "10.1016/j.jtemb.2025.127642",
+    "pmid": "40186915",
+    "verifica": "pubmed",
+    "id": "osyczka2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Salemaa M, Derome J, Helmisaari HS, Nieminen T, Vanha-Majamaa I. Element accumulation in boreal bryophytes, lichens and vascular plants exposed to heavy metal and sulfur deposition in Finland. Sci Total Environ. 2004;324(1-3):141-60.",
+    "anno": "2004",
+    "doi": "10.1016/j.scitotenv.2003.10.025",
+    "pmid": "15081702",
+    "verifica": "pubmed",
+    "id": "salemaa2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Solhaug KA, Eiterjord G, Løken MH, Gauslaa Y. Non-photochemical quenching may contribute to the dominance of the pale mat-forming lichen Cladonia stellaris over the sympatric melanic Cetraria islandica. Oecologia. 2024;204(1):187-198.",
+    "anno": "2024",
+    "doi": "10.1007/s00442-023-05498-4",
+    "pmid": "38233688",
+    "verifica": "pubmed",
+    "id": "solhaug2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Freysdottir J, Omarsdottir S, Ingólfsdóttir K, Vikingsson A, Olafsdottir ES. In vitro and in vivo immunomodulating effects of traditionally prepared extract and purified compounds from Cetraria islandica. Int Immunopharmacol. 2008;8(3):423-30.",
+    "anno": "2008",
+    "doi": "10.1016/j.intimp.2007.11.007",
+    "pmid": "18279796",
+    "verifica": "pubmed",
+    "id": "freysdottir2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Krämer P, Wincierz U, Grübler G, Tschakert J, Voelter W, Mayer H. Rational approach to fractionation, isolation, and characterization of polysaccharides from the lichen Cetraria islandica. Arzneimittelforschung. 1995;45(6):726-31.",
+    "anno": "1995",
+    "pmid": "7646581",
+    "verifica": "pubmed",
+    "id": "kramer1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zacharski DM, Esch S, König S, Mormann M, Brandt S, Ulrich-Merzenich G, Hensel A. β-1,3/1,4-Glucan Lichenan from Cetraria islandica (L.) ACH. induces cellular differentiation of human keratinocytes. Fitoterapia. 2018;129:226-236.",
+    "anno": "2018",
+    "doi": "10.1016/j.fitote.2018.07.010",
+    "pmid": "30031897",
+    "verifica": "pubmed",
+    "id": "zacharski2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ingolfsdottir K, Jurcic K, Fischer B, Wagner H. Immunologically active polysaccharide from Cetraria islandica. Planta Med. 1994;60(6):527-31.",
+    "anno": "1994",
+    "doi": "10.1055/s-2006-959564",
+    "pmid": "7809205",
+    "verifica": "pubmed",
+    "id": "ingolfsdottir1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Thorsteinsdottir UA, Thorsteinsdottir M, Lambert IH. Protolichesterinic Acid, Isolated from the Lichen Cetraria islandica, Reduces LRRC8A Expression and Volume-Sensitive Release of Organic Osmolytes in Human Lung Epithelial Cancer Cells. Phytother Res. 2016;30(1):97-104.",
+    "anno": "2016",
+    "doi": "10.1002/ptr.5507",
+    "pmid": "26549524",
+    "verifica": "pubmed",
+    "id": "thorsteinsdottir2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kello M, Goga M, Kotorova K, Sebova D, Frenak R, Tkacikova L, Mojzis J. Screening Evaluation of Antiproliferative, Antimicrobial and Antioxidant Activity of Lichen Extracts and Secondary Metabolites In Vitro. Plants. 2023;12(3):611.",
+    "anno": "2023",
+    "doi": "10.3390/plants12030611",
+    "pmid": "36771693",
+    "verifica": "pubmed",
+    "id": "kello2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Colak S, Geyikoglu F, Türkez H, Bakır TÖ, Aslan A. The ameliorative effect of Cetraria islandica against diabetes-induced genetic and oxidative damage in human blood. Pharm Biol. 2013;51(12):1531-7.",
+    "anno": "2013",
+    "doi": "10.3109/13880209.2013.801994",
+    "pmid": "23987663",
+    "verifica": "pubmed",
+    "id": "colak2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bakır TÖ, Geyikoglu F, Çolak S, Türkez H, Aslan A, Bakır M. The effects of Cetraria islandica and Pseudevernia furfuracea extracts in normal and diabetic rats. Toxicol Ind Health. 2015;31(12):1304-17.",
+    "anno": "2015",
+    "doi": "10.1177/0748233713475521",
+    "pmid": "23833245",
+    "verifica": "pubmed",
+    "id": "bakir2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Makarevich EV, Filippova EI, Sedel'nikova NV, Mazurkov OY, Protsenko MA, Shishkina LN, Mazurkova NA. Anti-Influenza Activity of Cetraria islandica Lichen Extracts in In Vitro Experiments. Bull Exp Biol Med. 2023;175(2):215-218.",
+    "anno": "2023",
+    "doi": "10.1007/s10517-023-05837-8",
+    "pmid": "37464197",
+    "verifica": "pubmed",
+    "id": "makarevich2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lu J, Tian H, Liang F, Xiang Z, Liu M, Ding H. Unearthing anti-MRSA agents from alpine lichens: discovery and characterization of bioactive compounds in Cetraria islandica from the snowy Cangshan region. Front Microbiol. 2025;16:1688435.",
+    "anno": "2025",
+    "doi": "10.3389/fmicb.2025.1688435",
+    "pmid": "41395492",
+    "verifica": "pubmed",
+    "id": "lu2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Puodziūniene G, Janulis V, Milasius A, Budnikas V. [Development of cough-relieving herbal teas]. Medicina (Kaunas). 2005;41(6):500-5.",
+    "anno": "2005",
+    "pmid": "15998989",
+    "verifica": "pubmed",
+    "id": "puodziuniene2005"
   }
 ]
