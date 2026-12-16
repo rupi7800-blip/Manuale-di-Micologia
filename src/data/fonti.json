@@ -8853,5 +8853,15 @@
     "pmid": "39717917",
     "verifica": "pubmed",
     "id": "delucio2025"
+  },
+  {
+    "id": "svanberg2019",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Svanberg I, Lindh H. Mushroom hunting and consumption in twenty-first century post-industrial Sweden. J Ethnobiol Ethnomed. 2019;15(1):42.",
+    "anno": "2019",
+    "doi": "10.1186/s13002-019-0318-z",
+    "pmid": "31426821",
+    "verifica": "pubmed"
   }
 ]

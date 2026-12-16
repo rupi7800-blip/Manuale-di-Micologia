@@ -14,7 +14,12 @@
       "Golden oyster mushroom",
       "Yellow oyster mushroom"
     ],
-    "zh": [],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Yuhuangmo (grafia da verificare)"
+      }
+    ],
     "ja": [
       {
         "scrittura": "da verificare",
@@ -30,10 +35,10 @@
   ],
   "sintesi": "Fungo commestibile a cappello giallo, coltivato di recente su scala industriale soprattutto in Asia orientale. Non sono documentati usi medicinali tradizionali. Gli studi moderni sono di laboratorio e sul topo: polisaccaridi con effetti immunomodulanti, sul grasso e sulla glicemia, estratti con effetto su tumori trapiantati, ed è notevole il contenuto di ergotioneina. Sull'uomo c'è un solo studio, un intervento alimentare su 231 anziani giapponesi con «Tamogitake», che non permette di concludere sull'efficacia. Non esistono dati di sicurezza umani specifici.",
   "ecologia": {
-    "habitat": "Saprofita su legno di latifoglie; descritto su olmo.",
-    "substrato": "Legno e residui lignocellulosici; coltivato su canna, trucioli di gelso, vinacce e sansa di olive, paglia di quinoa.",
-    "distribuzione": "Diffuso soprattutto in Asia orientale.",
-    "coltivazione": "Coltivato industrialmente; la resa biologica indicata è 69,01% su canna (35,63% in un ceppo parentale usato per ibridi)."
+    "habitat": "Saprofita su legno di latifoglie (dato non esplicito nelle fonti citate: da verificare).",
+    "substrato": "Legno e residui lignocellulosici: negli studi coltivato su substrati vari (canna, trucioli di gelso, vinacce, sansa di olive, paglia di quinoa).",
+    "distribuzione": "Diffuso soprattutto in Asia orientale secondo una revisione.",
+    "coltivazione": "Coltivato industrialmente di recente; le rese riportate variano con il substrato e i ceppi (dati dalle fonti di nota)."
   },
   "partiUsate": [
     {
@@ -69,7 +74,7 @@
         "slug": "ergotioneina",
         "nome": "Ergotioneina",
         "classe": "Amminoacido solforato antiossidante",
-        "note": "822,1 ± 20,6 mg/kg di sostanza secca nei corpi fruttifero, il valore più alto fra tre specie confrontate (insieme ad Agaricus bisporus e P. ostreatus); estrazione fino a 4,03 mg/g; in coltura fino a 641,76 mg/L.",
+        "note": "822,1 ± 20,6 mg/kg di sostanza secca nei corpi fruttiferi, il valore più alto fra tre specie confrontate (Agaricus bisporus, P. ostreatus e P. citrinopileatus) in uno studio analitico; estrazione fino a 4,03 mg/g; in coltura fino a 641,76 mg/L.",
         "fonti": [
           "tsiantas2021",
           "zhang2024",
@@ -114,18 +119,17 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il polisaccaride PCPS attiva in vitro cellule dendritiche umane (recettori Dectin-1, TLR2 e TLR4) e riduce TNF e IL-6 nei macrofagi derivati da monociti, ma un altro studio riporta un effetto proinfiammatorio dello stesso tipo di β-glucano in vitro: l'effetto dipende dal contesto sperimentale.",
+        "testo": "Il polisaccaride PCPS attiva in vitro cellule dendritiche umane (recettori Dectin-1, TLR2 e TLR4) e riduce TNF e IL-6 nei macrofagi derivati da monociti.",
         "fonti": [
           "minato2016",
-          "minato2019",
-          "minato2017"
+          "minato2019"
         ]
       }
     ],
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Intervento alimentare di 8 settimane su 231 giapponesi di 60-79 anni (144 uomini, 87 donne) assegnati a tre alimenti: «Tamogitake» (P. cornucopiae var. citrinopileatus), foglie di moringa o crusca di riso. Cognizione e microbiota intestinale misurati ogni 4 settimane: i partecipanti sono stati divisi in responder e non responder, con differenze di alcuni batteri intestinali. Lo studio non dichiara un controllo né un risultato di efficacia del solo fungo. Il protocollo di uno studio più grande (circa 600 adulti di 45-74 anni, polvere per 24 mesi) è pubblicato senza esiti.",
+        "sintesi": "Intervento alimentare di 8 settimane su 231 giapponesi di 60-79 anni (144 uomini, 87 donne) assegnati a tre alimenti: «Tamogitake» (identificato nel riassunto come P. cornucopiae var. citrinopileatus), foglie di moringa o crusca di riso. Cognizione e microbiota intestinale misurati ogni 4 settimane: i partecipanti sono stati divisi in responder e non responder, con differenze di alcuni batteri intestinali. Lo studio non dichiara un controllo né un risultato di efficacia del solo fungo. Il protocollo di uno studio più grande (circa 600 adulti di 45-74 anni, polvere per 24 mesi) è pubblicato senza esiti.",
         "fonti": [
           "hatayama2025",
           "shan2025"
@@ -157,7 +161,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto metanolico antiossidante, antilipasi e citotossico su cellule HepG2 e HeLa; su substrati turchi anche antimicrobico, protettivo sul DNA e citotossico su A-549; frazioni su macrofagi RAW264.7 con riduzione di NO e iNOS; PSI e PSII su cellule HepG2 e microbiota umano in fermentazione; aminotioneina (derivato dell'ergotioneina) con aumento di Bdnf in neuroni di ratto.",
+        "sintesi": "Estratto metanolico antiossidante, antilipasi e citotossico su cellule HepG2 e HeLa; su substrati turchi anche antimicrobico, protettivo sul DNA e citotossico su A-549; frazioni su macrofagi RAW264.7 con riduzione di NO e iNOS; PSI e PSII su cellule HepG2 e microbiota umano in fermentazione; Aminothioneine (prodotto ricavato da un estratto del fungo, P. cornucopiae var. citrinopileatus, secondo il titolo) con aumento di Bdnf in neuroni corticali di ratto.",
         "fonti": [
           "younis2019",
           "inci2022",
@@ -226,7 +230,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo alimentare. Non sono stati trovati dati di tossicità o di effetti avversi sull'uomo né studi di sicurezza: l'assenza di segnalazioni nei riassunti non equivale a sicurezza. Le specie di Pleurotus possono causare allergia da spore nei lavoratori della coltivazione.",
+    "sintesi": "Fungo alimentare. Non sono stati trovati dati di tossicità o di effetti avversi sull'uomo né studi di sicurezza: l'assenza di segnalazioni nei riassunti non equivale a sicurezza. Una fonte cita in generale l'allergia alle spore dei funghi coltivati nei lavoratori; per questa specie non ci sono dati specifici.",
     "controindicazioni": [
       {
         "testo": "Allergia da spore: una fonte afferma in generale che le basidiospore di funghi coltivati causano reazioni allergiche nei lavoratori; per P. citrinopileatus non ci sono dati specifici (gli studi di allergia riguardano altre specie di Pleurotus).",
@@ -256,7 +260,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Nessun effetto avverso umano riportato nei riassunti letti; le sole indicazioni di tossicità sono in vitro (citotossicità su cellule tumorali con estratti). Nei topi non è descritta tossicità a dosi fino a 200 mg/kg di polisaccaride e 6 g/kg di compresse combinate, ma non sono studi di sicurezza.",
+        "testo": "Nessun effetto avverso umano riportato nei riassunti letti. I riassunti degli studi sul topo non riportano dati di tossicità e non sono studi di sicurezza; le sole indicazioni di tossicità sono in vitro (citotossicità su cellule tumorali con estratti).",
         "fonti": [
           "younis2019",
           "inci2022",
@@ -265,7 +269,7 @@
         ]
       }
     ],
-    "note": "Per i metalli pesanti nelle fonti lette c'è solo un dato qualitativo per un substrato di canna. Un lavoro sulle nanoparticelle di rame ottenute con l'estratto non riguarda la sicurezza del fungo."
+    "note": "Per i metalli pesanti nelle fonti lette c'è solo un dato qualitativo per un substrato di canna (non attribuibile a valori specifici). Un lavoro sulle nanoparticelle di rame ottenute con l'estratto non riguarda la sicurezza del fungo."
   },
   "termini": [
     "ergotioneina",

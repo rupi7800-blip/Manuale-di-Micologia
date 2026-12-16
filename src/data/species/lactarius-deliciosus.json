@@ -11,19 +11,19 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il gruppo «deliciosus» comprende specie vicine e distinte: L. sanguifluus, L. semisanguifluus, L. deterrimus (e L. salmonicolor, L. volemus in studi collegati). Gli studi che le trattano insieme o le nominano separatamente non sono attribuiti a L. deliciosus, salvo per i valori che il riassunto lega espressamente a questa specie. Famiglia, autore e nomi italiani («sanguinello», «lattario delizioso») e in cinese e giapponese sono da verificare.",
+  "notaTassonomica": "Il gruppo «deliciosus» comprende specie vicine e distinte: L. sanguifluus, L. semisanguifluus, L. deterrimus (e L. salmonicolor). Gli studi che le trattano insieme o le nominano separatamente non sono attribuiti a L. deliciosus, salvo per i valori che il riassunto lega espressamente a questa specie. L. volemus (oggi Lactifluus volemus) è di un altro genere e compare solo come dato di confronto. I nomi italiani («sanguinello», «lattario delizioso»), in cinese e in giapponese sono da verificare.",
   "fontiNota": [
     "guerin2014",
     "cedano2024",
     "keller2018",
     "karahan2016"
   ],
-  "sintesi": "Fungo ectomicorrizico commestibile, simbionte dei pini, coltivabile in impianti con piante micorrizate. Non risultano usi medicinali tradizionali e non esistono studi clinici. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi con effetto immunomodulante e, nel topo con tumore, inibizione del tumore solido del 51,61% a 100 mg/kg; un estratto che attenua il danno epatorenale da CCl4 nel ratto; azuleni e lectine isolati. Per la sicurezza contano soprattutto i metalli (cadmio, mercurio) e il rischio di confusione con specie affini che hanno causato intossicazioni.",
+  "sintesi": "Fungo ectomicorrizico commestibile, simbionte dei pini, coltivabile in impianti con piante micorrizate. Non risultano usi medicinali tradizionali e non esistono studi clinici. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi con effetto immunomodulante e, nel topo con tumore, inibizione del tumore solido del 51,61% a 100 mg/kg; un estratto che attenua il danno epatorenale da CCl4 nel ratto; azuleni e lectine isolati. Per la sicurezza contano soprattutto i metalli (cadmio, mercurio) e le intossicazioni gastrointestinali descritte con specie vicine (L. semisanguifluus) e con Lactifluus volemus.",
   "ecologia": {
-    "habitat": "Fungo ectomicorrizico con pini (Pinus radiata, P. pinea, P. sylvestris); micorrize ottenute in laboratorio anche con Arbutus unedo.",
+    "habitat": "Fungo ectomicorrizico con pini; in laboratorio micorrize con Pinus radiata (Nuova Zelanda, coltivazione sperimentale).",
     "substrato": "Suolo, in simbiosi con le radici.",
-    "distribuzione": "Europa; studiato anche in Turchia, Cina, Brasile e, in coltivazione sperimentale, in Nuova Zelanda. Un modello di nicchia indica la temperatura media come principale determinante dell'habitat.",
-    "coltivazione": "Coltivabile in impianti con Pinus radiata micorrizato."
+    "distribuzione": "Europa e altre regioni secondo gli studi (Turchia, Cina, Brasile, Nuova Zelanda in coltivazione sperimentale); un modello di nicchia indica la temperatura media come principale determinante dell'habitat.",
+    "coltivazione": "Coltivabile in impianti con Pinus radiata micorrizato (Nuova Zelanda, sperimentale)."
   },
   "partiUsate": [
     {
@@ -183,7 +183,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo alimentare. Nessun dato clinico di sicurezza; nel ratto un estratto non ha aggravato il danno epatorenale e gli estratti in scatola sono risultati negativi al test di Ames. Contano i metalli e la confusione con specie affini.",
+    "sintesi": "Fungo alimentare. Nessun dato clinico di sicurezza; un test di Ames su estratti in scatola è risultato negativo (un solo saggio). Contano i metalli e la confusione con specie affini.",
     "controindicazioni": [
       {
         "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
@@ -221,16 +221,9 @@
         "fonti": [
           "falandysz2017"
         ]
-      },
-      {
-        "testo": "Specie affini del gruppo (non L. deliciosus) sono coinvolte in intossicazioni descritte da una serie svizzera e da un caso di pancreatite: vedi note.",
-        "fonti": [
-          "keller2018",
-          "karahan2016"
-        ]
       }
     ],
-    "note": "Specie affini, non attribuite a L. deliciosus: in una serie svizzera di 17 anni e 51 casi di intossicazione, L. semisanguifluus compare in 5 casi (4 in un cluster) e i disturbi gastrointestinali riguardano l'86% dei casi complessivi; due persone hanno avuto pancreatite acuta dopo L. volemus (guarigione senza esiti). Il riconoscimento da parte di un esperto è necessario. Fonti: Keller 2018, Karahan 2016."
+    "note": "Specie affini, non attribuite a L. deliciosus: in una serie svizzera di 17 anni e 51 casi di intossicazione, L. semisanguifluus compare in 5 casi (4 in un cluster) e i disturbi gastrointestinali riguardano l'86% dei casi complessivi; due persone hanno avuto pancreatite acuta dopo Lactifluus volemus (già Lactarius volemus, specie di un altro genere), con guarigione senza esiti. Il riconoscimento da parte di un esperto è necessario. Fonti: Keller 2018, Karahan 2016."
   },
   "termini": [
     "polisaccaridi",

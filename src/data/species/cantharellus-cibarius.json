@@ -22,14 +22,15 @@
   "fontiNota": [
     "swenie2023",
     "leacock2016",
-    "muszynska2016"
+    "muszynska2016",
+    "svanberg2019"
   ],
-  "sintesi": "Il gallinaccio è un fungo ectomicorrizico commestibile molto raccolto e apprezzato in Europa (in Svezia è la specie più popolare). Non sono documentati usi medicinali tradizionali specifici. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi (galattani e mannani) con effetti su macrofagi, cellule NK e modelli di colite e di malattia di Alzheimer nel topo, piccoli RNA e estratti con azione su cellule tumorali in vitro. Non esistono studi clinici. Per la sicurezza contano soprattutto metalli e radiocesio, che variano molto con l'area di raccolta.",
+  "sintesi": "Il gallinaccio è un fungo ectomicorrizico commestibile molto raccolto e apprezzato in Europa. Non sono documentati usi medicinali tradizionali specifici. Le ricerche moderne sono di laboratorio e sull'animale: polisaccaridi (galattani e mannani) con effetti su macrofagi, cellule NK e modelli di colite e di malattia di Alzheimer nel topo, piccoli RNA e estratti con azione su cellule tumorali in vitro. Non esistono studi clinici. Per la sicurezza contano soprattutto metalli e radiocesio, che variano molto con l'area di raccolta.",
   "ecologia": {
-    "habitat": "Bosco; fungo ectomicorrizico con pino, abete, quercia e carpino.",
+    "habitat": "Bosco; fungo ectomicorrizico.",
     "substrato": "Simbionte ectomicorrizico, non saprotrofo.",
-    "distribuzione": "Ampiamente diffuso in Europa, Asia e America centrale; molto raccolto in Polonia.",
-    "coltivazione": "Non coltivabile artificialmente; una fonte ipotizza il ruolo dei batteri associati."
+    "distribuzione": "Europa; le segnalazioni extraeuropee riguardano spesso altre specie del complesso (vedi nota tassonomica).",
+    "coltivazione": "Non coltivabile artificialmente (dato non esplicito nelle fonti citate: da verificare)."
   },
   "partiUsate": [
     {
@@ -45,7 +46,7 @@
   "tradizioni": [
     {
       "tradizione": "europea",
-      "sintesi": "È un alimento tradizionale europeo molto raccolto, in Svezia surgelato dalla fine degli anni Cinquanta e specie più popolare. L'uso medicinale è citato solo in modo generico per i funghi edibili, senza dettagli per C. cibarius. Certezza alta per l'uso alimentare, bassa per quello medicinale.",
+      "sintesi": "È un alimento tradizionale europeo molto raccolto; una fonte etnografica sulla caccia ai funghi in Svezia lo riguarda come specie raccolta e consumata. L'uso medicinale è citato solo in modo generico per i funghi edibili, senza dettagli per C. cibarius. Certezza media per l'uso alimentare, bassa per quello medicinale.",
       "usi": []
     }
   ],
@@ -54,7 +55,7 @@
     "Nomi italiano, cinese e giapponese: non confermati; sinonimia da verificare.",
     "Oncologia: solo studi su cellule in vitro; nessun dato in vivo sul tumore né clinico.",
     "Studi sull'uomo: nessuno studio clinico, di coorte o nutrizionale su volontari; solo test cutanei di allergia del 1986-1987.",
-    "Vitamina D2 e chinomannosio: nessun dato specifico nelle fonti lette; l'ergosterolo è presente come precursore.",
+    "Vitamina D2: nessun dato specifico nelle fonti lette; l'ergosterolo è presente come precursore.",
     "Rischio di scambio con Omphalotus olearius: solo un confronto analitico con un'altra specie di Cantharellus, nessun caso clinico documentato per C. cibarius.",
     "Interazioni con farmaci: nessuna ricerca dedicata; gravidanza, bambini, malattie di fegato e rene: nessun dato.",
     "Fonti lette solo come riassunto; alcune senza dose o numero di animali."
@@ -240,7 +241,7 @@
         ]
       },
       {
-        "testo": "Radionuclidi: 137Cs in gallinacci polacchi da 4,2 a 1600 Bq/kg di peso secco in uno studio e da 118 a 1647 in un altro; 210Po e 137Cs danno il rischio maggiore; un lavoro ucraino riporta anche plutonio.",
+        "testo": "Radionuclidi: 137Cs in gallinacci polacchi da 4,2 a 1600 Bq/kg di peso secco in uno studio e da 118 a 1647 in un altro; 210Po e 137Cs danno il rischio maggiore; una revisione tratta anche il plutonio nei funghi (dato specifico per C. cibarius da verificare).",
         "fonti": [
           "falandysz2016",
           "struminska2025",
@@ -248,13 +249,13 @@
         ]
       },
       {
-        "testo": "Cromo: uno studio sul Messico stima un rischio cancerogeno per consumo di C. cibarius contaminato.",
+        "testo": "Cromo: uno studio messicano su funghi indicati come C. cibarius (identità incerta nel complesso) stima, secondo gli autori, un rischio cancerogeno per consumo di funghi contaminati.",
         "fonti": [
           "delucio2025"
         ]
       }
     ],
-    "note": "Rischio di scambio: un lavoro mostra che C. albovenosus e Omphalotus olearius si distinguono con la lipidomica (adulterazione del 5% rilevabile) e un altro riporta vittime per confusione fra Cortinarius e Cantharellus tubaeformis; nessuna fonte letta descrive un caso di intossicazione da C. cibarius scambiato con O. olearius. Il riconoscimento da parte di un esperto è necessario."
+    "note": "Nessuna fonte letta descrive intossicazioni da C. cibarius scambiato con altre specie. Il riconoscimento da parte di un esperto è necessario. Il rischio di scambio con Omphalotus olearius è citato in fonti analitiche su altre specie di Cantharellus, senza casi clinici per C. cibarius."
   },
   "termini": [
     "polisaccaridi",
