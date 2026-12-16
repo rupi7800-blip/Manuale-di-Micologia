@@ -9862,5 +9862,552 @@
     "pmid": "39577539",
     "verifica": "pubmed",
     "id": "he2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Lee JW, Park MS, Park JH, Cho Y, Kim C, Kim CS, et al. Taxonomic Study of the Genus Pholiota (Strophariaceae, Basidiomycota) in Korea. Mycobiology. 2020;48(6):476-483.",
+    "anno": "2020",
+    "doi": "10.1080/12298093.2020.1831427",
+    "pmid": "33312014",
+    "verifica": "pubmed",
+    "id": "lee2020-33312014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cao T, Luo S, Du P, Tu H, Zhang Q. Medicinal Value, Biological Characteristics, and Domestication of the Wild Mushroom Pholiota adiposa (Agaricomycetes). Int J Med Mushrooms. 2023;25(10):77-90.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023049499",
+    "pmid": "37830198",
+    "verifica": "pubmed",
+    "id": "cao2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lou H, Fan B, Guo C, Liang Y, Wang W, Yu E, et al. The Domestication and Cultivation of Pholiota adiposa and Its High-Temperature Adaptability: Enhancing the Utilization of Agricultural Residues and Grain Nutrition in Northeast China. Foods. 2025;14(10):1779 (numero di articolo; pagine non riportate).",
+    "anno": "2025",
+    "doi": "10.3390/foods14101779",
+    "pmid": "40428558",
+    "verifica": "pubmed",
+    "id": "lou2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang XY, Dai L, Liu Y, Li G. Untargeted metabolomic analysis of the therapeutic effects of Pholiota adiposa in H22 hepatocellular carcinoma tumor-bearing mice. J Bioenerg Biomembr. 2025;57(4-5):315-335.",
+    "anno": "2025",
+    "doi": "10.1007/s10863-025-10070-1",
+    "pmid": "40772996",
+    "verifica": "pubmed",
+    "id": "wang2025met"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang Z, Liu Z, Xu J, Zhu J, Pu Y, Bao Y. Study on the physicochemical properties and immunomodulatory anti-tumor effect of the Pholiota adiposa polysaccharide. Food Funct. 2022;13(9):5153-5165.",
+    "anno": "2022",
+    "doi": "10.1039/d1fo03628a",
+    "pmid": "35420612",
+    "verifica": "pubmed",
+    "id": "yang2022pap"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zou Y, Du F, Hu Q, Wang H. The structural characterization of a polysaccharide exhibiting antitumor effect from Pholiota adiposa mycelia. Sci Rep. 2019;9(1):1724.",
+    "anno": "2019",
+    "doi": "10.1038/s41598-018-38251-6",
+    "pmid": "30741980",
+    "verifica": "pubmed",
+    "id": "zou2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu Q, Wang H, Ng TB. Isolation and purification of polysaccharides with anti-tumor activity from Pholiota adiposa (Batsch) P. Kumm. (higher Basidiomycetes). Int J Med Mushrooms. 2012;14(3):271-284.",
+    "anno": "2012",
+    "doi": "10.1615/intjmedmushr.v14.i3.40",
+    "pmid": "22577977",
+    "verifica": "pubmed",
+    "id": "hu2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou J, Gong J, Chai Y, Li D, Zhou C, Sun C, et al. Structural analysis and in vitro antitumor effect of polysaccharides from Pholiota adiposa. Glycoconj J. 2022;39(4):513-523.",
+    "anno": "2022",
+    "doi": "10.1007/s10719-022-10065-9",
+    "pmid": "35675021",
+    "verifica": "pubmed",
+    "id": "zhou2022-35675021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang XY, Jiang S, Liu Y. Anti-diabetic effects of fungal Ergosta-4,6,8(14),22-tetraen-3-one from Pholiota adiposa. Steroids. 2023;192:109185.",
+    "anno": "2023",
+    "doi": "10.1016/j.steroids.2023.109185",
+    "pmid": "36720423",
+    "verifica": "pubmed",
+    "id": "wang2023dm"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu B, Qin J, Zheng S, Zhang J, Hu X, Wang X, et al. Integrated gut microbiota and metabolomics analysis reveals the antitumor effects of ergosta-4,6,8(14),22-tetraen-3-one purified from the medicinal fungus Pholiota adiposa in tumor-bearing mice. Front Pharmacol. 2025;16:1653035.",
+    "anno": "2025",
+    "doi": "10.3389/fphar.2025.1653035",
+    "pmid": "41476790",
+    "verifica": "pubmed",
+    "id": "liu2025eto"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang CR, Qiao WT, Zhang YN, Liu F. Effects of adenosine extract from Pholiota adiposa (Fr.) Quel on mRNA expressions of superoxide dismutase and immunomodulatory cytokines. Molecules. 2013;18(2):1775-1782.",
+    "anno": "2013",
+    "doi": "10.3390/molecules18021775",
+    "pmid": "23434863",
+    "verifica": "pubmed",
+    "id": "wang2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang CR, Zhou R, Ng TB, Wong JH, Qiao WT, Liu F. First report on isolation of methyl gallate with antioxidant, anti-HIV-1 and HIV-1 enzyme inhibitory activities from a mushroom (Pholiota adiposa). Environ Toxicol Pharmacol. 2014;37(2):626-637.",
+    "anno": "2014",
+    "doi": "10.1016/j.etap.2014.01.023",
+    "pmid": "24572641",
+    "verifica": "pubmed",
+    "id": "wang2014-24572641"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang GQ, Sun J, Wang HX, Ng TB. A novel lectin with antiproliferative activity from the medicinal mushroom Pholiota adiposa. Acta Biochim Pol. 2009;56(3):415-421.",
+    "anno": "2009",
+    "pmid": "19636442",
+    "verifica": "pubmed",
+    "id": "zhang2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang XY, Zhang Y, Liu FF. Influence of Pholiota adiposa on gut microbiota and promote tumor cell apoptosis properties in H22 tumor-bearing mice. Sci Rep. 2022;12(1):8589.",
+    "anno": "2022",
+    "doi": "10.1038/s41598-022-11041-x",
+    "pmid": "35597811",
+    "verifica": "pubmed",
+    "id": "wang2022gm"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu J, Liu Z, Zhang S, Xiang J, Lan H, Bao Y. Anti-hepatoma immunotherapy of Pholiota adiposa polysaccharide-coated selenium nanoparticles by reversing M2-like tumor-associated macrophage polarization. Int J Biol Macromol. 2024;277(Pt 1):133667.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.133667",
+    "pmid": "38969038",
+    "verifica": "pubmed",
+    "id": "xu2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang Z, Liu Z, Zhu J, Xu J, Pu Y, Bao Y. Green synthesis and characterization of gold nanoparticles from Pholiota adiposa and their anticancer effects on hepatic carcinoma. Drug Deliv. 2022;29(1):997-1006.",
+    "anno": "2022",
+    "doi": "10.1080/10717544.2022.2056664",
+    "pmid": "35363110",
+    "verifica": "pubmed",
+    "id": "yang2022au"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cho SM, Lee YM, Lee DH, Chun HK, Lee JS. Effect of a Pholiota adiposa Extract on Fat Mass in Hyperlipidemic Mice. Mycobiology. 2006;34(4):236-239.",
+    "anno": "2006",
+    "doi": "10.4489/MYCO.2006.34.4.236",
+    "pmid": "24039505",
+    "verifica": "pubmed",
+    "id": "cho2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Liu Y, Kong F, Li G. Chemical Components Analyzed by UPLC-QTOF-MS and In Vitro Antitumor Effects of the Chestnut Mushroom Pholiota adiposa (Agaricomycetes). Int J Med Mushrooms. 2023;25(4):43-53.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023047786",
+    "pmid": "37075083",
+    "verifica": "pubmed",
+    "id": "wang2023ua"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sebin M, Yilmaz N, Aydin A. Some Wild Mushrooms with High Antioxidant Capacity Exhibit Potent Anticancer Activity on Cancer Cells using the Apoptotic and Antimigration Cell Death Mechanisms. Anticancer Agents Med Chem. 2023;23(13):1567-1576.",
+    "anno": "2023",
+    "doi": "10.2174/1871520623666230331084010",
+    "pmid": "37005536",
+    "verifica": "pubmed",
+    "id": "sebin2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Deng P, Zhang G, Zhou B, Lin R, Jia L, Fan K, et al. Extraction and in vitro antioxidant activity of intracellular polysaccharide by Pholiota adiposa SX-02. J Biosci Bioeng. 2011;111(1):50-54.",
+    "anno": "2011",
+    "doi": "10.1016/j.jbiosc.2010.08.004",
+    "pmid": "20801714",
+    "verifica": "pubmed",
+    "id": "deng2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Blee J, O'Hara P, Smyth T, Kenny O. Ethyl Acetate Extracts of Edible Mushroom Species Enhance β-Lactam Activity Against an MRSA Isolate in vitro. Food Technol Biotechnol. 2026;64(2):247-255.",
+    "anno": "2026",
+    "doi": "10.17113/ftb.64.02.26.9283",
+    "pmid": "42328301",
+    "verifica": "pubmed",
+    "id": "blee2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dulger B. Antimicrobial activity of the macrofungus Pholiota adiposa. Fitoterapia. 2004;75(3-4):395-397.",
+    "anno": "2004",
+    "doi": "10.1016/j.fitote.2004.01.005",
+    "pmid": "15159005",
+    "verifica": "pubmed",
+    "id": "dulger2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ma X, Huo Z, Shi M, Wang H, Yang T, Xiao J, et al. Uncovering active ingredients and mechanisms of Pholiota adiposa in the treatment of Alzheimer's disease based on network pharmacology and bioinformatics. Sci Rep. 2025;15(1):27981. (ordine e cognomi degli autori da verificare: il record riporta i nomi in forma invertita)",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-94861-x",
+    "pmid": "40745201",
+    "verifica": "pubmed",
+    "id": "ma2025-40745201"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "S Hirao A, Kumata A, Takagi T, Sasaki Y, Shigihara T, Kimura E, et al. Japanese \"nameko\" mushrooms (Pholiota microspora) produced via sawdust-based cultivation exhibit severe genetic bottleneck associated with a single founder. Mycoscience. 2022;63(3):79-87.",
+    "anno": "2022",
+    "doi": "10.47371/mycosci.2022.03.002",
+    "pmid": "37089630",
+    "verifica": "pubmed",
+    "id": "hirao2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "He Y, Liu B, Ouyang X, He M, Hui H, Tang B, et al. Whole-Genome Sequencing and Fine Map Analysis of Pholiota nameko. J Fungi (Basel). 2025;11(2).",
+    "anno": "2025",
+    "doi": "10.3390/jof11020112",
+    "pmid": "39997406",
+    "verifica": "pubmed",
+    "id": "he2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kothattil S, Pecchia JA, O'Connor E. Proteomic insights into Pholiota nameko mycelial response to wood-based substrates. Fungal Biol. 2026;130(1):101714.",
+    "anno": "2026",
+    "doi": "10.1016/j.funbio.2025.101714",
+    "pmid": "41545164",
+    "verifica": "pubmed",
+    "id": "kothattil2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zhou X, Li H, Huang Y, Wang J, Chen H, Liu S, et al. Extraction, structure and bioactivities of polysaccharides from Pholiota nameko: a review. Food Sci Biotechnol. 2025;34(16):3763-3777.",
+    "anno": "2025",
+    "doi": "10.1007/s10068-025-01866-3",
+    "pmid": "41211565",
+    "verifica": "pubmed",
+    "id": "zhou2025-41211565"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sun J, Zhang J, Lai Y, Ding M, Han M, Kong X, et al. Extraction, purification, structural characterization, bioactivities, and applications of Pholiota nameko polysaccharide: a review. RSC Adv. 2026;16(20):17753-17783.",
+    "anno": "2026",
+    "doi": "10.1039/d5ra08228e",
+    "pmid": "41953616",
+    "verifica": "pubmed",
+    "id": "sun2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Abreu H, Simas FF, Smiderle FR, Sovrani V, Dallazen JL, Maria-Ferreira D, et al. Gelling functional property, anti-inflammatory and antinociceptive bioactivities of β-D-glucan from the edible mushroom Pholiota nameko. Int J Biol Macromol. 2019;122:1128-1135.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2018.09.062",
+    "pmid": "30218731",
+    "verifica": "pubmed",
+    "id": "abreu2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Y, Liu Z, Ng TB, Chen Z, Qiao W, Liu F. Purification and characterization of a novel antitumor protein with antioxidant and deoxyribonuclease activity from edible mushroom Pholiota nameko. Biochimie. 2014;99:28-37.",
+    "anno": "2014",
+    "doi": "10.1016/j.biochi.2013.10.016",
+    "pmid": "24189312",
+    "verifica": "pubmed",
+    "id": "zhang2014-24189312"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qian L, Zhang Y, Liu F. Purification and characterization of a ∼43 kDa antioxidant protein with antitumor activity from Pholiota nameko. J Sci Food Agric. 2016;96(3):1044-52.",
+    "anno": "2016",
+    "doi": "10.1002/jsfa.7194",
+    "pmid": "25827476",
+    "verifica": "pubmed",
+    "id": "qian2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng L, Liu M, Zhai GY, Ma Z, Wang LQ, Jia L. Antioxidant and anti-ageing activities of mycelia zinc polysaccharide from Pholiota nameko SW-03. J Sci Food Agric. 2015;95(15):3117-26.",
+    "anno": "2015",
+    "doi": "10.1002/jsfa.7048",
+    "pmid": "25511755",
+    "verifica": "pubmed",
+    "id": "zheng2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng L, Zhai G, Zhang J, Wang L, Ma Z, Jia M, et al. Antihyperlipidemic and hepatoprotective activities of mycelia zinc polysaccharide from Pholiota nameko SW-02. Int J Biol Macromol. 2014;70:523-9.",
+    "anno": "2014",
+    "doi": "10.1016/j.ijbiomac.2014.07.037",
+    "pmid": "25077837",
+    "verifica": "pubmed",
+    "id": "zheng2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lin S, Ching LT, Ke X, Cheung PC. Comparison of the Composition and Antioxidant Activities of Phenolics from the Fruiting Bodies of Cultivated Asian Culinary-Medicinal Mushrooms. Int J Med Mushrooms. 2016;18(10):871-881.",
+    "anno": "2016",
+    "doi": "10.1615/intjmedmushrooms.v18.i10.30",
+    "pmid": "27910755",
+    "verifica": "pubmed",
+    "id": "lin2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang XY, Niu WR, Li RT, Cui XM, Liu JK. Two new sesquiterpenes from cultures of the higher fungus Pholiota nameko. Nat Prod Res. 2019;33(14):1992-1996.",
+    "anno": "2019",
+    "doi": "10.1080/14786419.2018.1483921",
+    "pmid": "29911899",
+    "verifica": "pubmed",
+    "id": "yangxy2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Niu WR, Guo CL, Lou DJ, Li RT, Xiang Q, Zou YL, et al. One new sterpurane sesquiterpene from cultures of the basidiomycete Pholiota nameko. Nat Prod Res. 2020;34(19):2754-2759.",
+    "anno": "2020",
+    "doi": "10.1080/14786419.2019.1586694",
+    "pmid": "30887855",
+    "verifica": "pubmed",
+    "id": "niu2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lin H, Cheng KC, Lin JA, Hsieh LP, Chou CH, Wang YY, et al. Pholiota nameko Polysaccharides Protect against Ultraviolet A-Induced Photoaging by Regulating Matrix Metalloproteinases in Human Dermal Fibroblasts. Antioxidants (Basel). 2022;11(4).",
+    "anno": "2022",
+    "doi": "10.3390/antiox11040739",
+    "pmid": "35453423",
+    "verifica": "pubmed",
+    "id": "lin2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Konishi K, Mouri T, Kojima Y, Chida E, Sugawara K, Abe K, et al. [Three cases of hypersensitivity pneumonitis caused by inhalation of spores of Pholiota nameko and the background of the disease]. Nihon Kyobu Shikkan Gakkai Zasshi. 1994;32(7):655-61.",
+    "anno": "1994",
+    "pmid": "7967239",
+    "verifica": "pubmed",
+    "id": "konishi1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Nakazawa T, Tochigi T. Hypersensitivity pneumonitis due to mushroom (Pholiota nameko) spores. Chest. 1989;95(5):1149-51.",
+    "anno": "1989",
+    "doi": "10.1378/chest.95.5.1149",
+    "pmid": "2707072",
+    "verifica": "pubmed",
+    "id": "nakazawa1989"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Ishii M, Kikuchi A, Kudoh K, Konishi K, Mohri T, Tamura M, et al. Hypersensitivity pneumonitis induced by inhalation of mushroom (Pholiota nameko) spores. Intern Med. 1994;33(11):683-5.",
+    "anno": "1994",
+    "doi": "10.2169/internalmedicine.33.683",
+    "pmid": "7849381",
+    "verifica": "pubmed",
+    "id": "ishii1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Inage M, Takahashi H, Nakamura H, Masakane I, Tomoike H. Hypersensitivity pneumonitis induced by spores of Pholiota nameko. Intern Med. 1996;35(4):301-4.",
+    "anno": "1996",
+    "doi": "10.2169/internalmedicine.35.301",
+    "pmid": "8739786",
+    "verifica": "pubmed",
+    "id": "inage1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Kishimoto N, Mouri M, Sakurai S, Nanbu Y, Ohya N. [A case of hypersensitivity pneumonitis in Pholiota nameko's manufacturer]. Nihon Kyobu Shikkan Gakkai Zasshi. 1993;31(2):275-9.",
+    "anno": "1993",
+    "pmid": "8515611",
+    "verifica": "pubmed",
+    "id": "kishimoto1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Zhang M, Ma G. Hypolipidemic effect of the polysaccharide from Pholiota nameko. Nutrition. 2010;26(5):556-62.",
+    "anno": "2010",
+    "doi": "10.1016/j.nut.2009.06.009",
+    "pmid": "19815391",
+    "verifica": "pubmed",
+    "id": "li2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Lu X, Zhang S, Lu M, Liu H. Anti-inflammatory activity of polysaccharide from Pholiota nameko. Biochemistry (Mosc). 2008;73(6):669-75.",
+    "anno": "2008",
+    "doi": "10.1134/s0006297908060060",
+    "pmid": "18620532",
+    "verifica": "pubmed",
+    "id": "li2008-18620532"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang S, Liu B, Yan G, Wu H, Han Y, Cui H. Chemical properties and anti-fatigue effect of polysaccharide from Pholiota nameko. J Food Biochem. 2022;46(1):e14015.",
+    "anno": "2022",
+    "doi": "10.1111/jfbc.14015",
+    "pmid": "34821398",
+    "verifica": "pubmed",
+    "id": "zhangs2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Xu N, Wang G, Zhao H, Lin L, Jia M, et al. In Vitro and In Vivo Antioxidant Effects of Polysaccharides from Nameko Medicinal Mushroom, Pholiota nameko SW-01 (Higher Basidiomycetes). Int J Med Mushrooms. 2015;17(7):671-80.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i7.70",
+    "pmid": "26559701",
+    "verifica": "pubmed",
+    "id": "zhang2015-26559701"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng L, Ma Y, Zhang Y, Meng Q, Yang J, Wang B, et al. Increased antioxidant activity and improved structural characterization of sulfuric acid-treated stepwise degraded polysaccharides from Pholiota nameko PN-01. Int J Biol Macromol. 2021;166:1220-1229.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2020.11.004",
+    "pmid": "33157137",
+    "verifica": "pubmed",
+    "id": "zheng2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Y, Zhang Y, Gao W, Zhou R, Liu F, Ng TB. A novel antitumor protein from the mushroom Pholiota nameko induces apoptosis of human breast adenocarcinoma MCF-7 cells in vivo and modulates cytokine secretion in mice bearing MCF-7 xenografts. Int J Biol Macromol. 2020;164:3171-3178.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2020.08.187",
+    "pmid": "32858105",
+    "verifica": "pubmed",
+    "id": "zhang2020-32858105"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lin H, Lin TY, Lin JA, Cheng KC, Santoso SP, Chou CH, et al. Effect of Pholiota nameko Polysaccharides Inhibiting Methylglyoxal-Induced Glycation Damage In Vitro. Antioxidants (Basel). 2021;10(10).",
+    "anno": "2021",
+    "doi": "10.3390/antiox10101589",
+    "pmid": "34679724",
+    "verifica": "pubmed",
+    "id": "lin2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sung TJ, Wang YY, Liu KL, Chou CH, Lai PS, Hsieh CW. Pholiota nameko Polysaccharides Promotes Cell Proliferation and Migration and Reduces ROS Content in H_2_O_2_-Induced L929 Cells. Antioxidants (Basel). 2020;9(1).",
+    "anno": "2020",
+    "doi": "10.3390/antiox9010065",
+    "pmid": "31936888",
+    "verifica": "pubmed",
+    "id": "sung2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang X, Liu T, Wang X, Zhou L, Qi J, An S. Structural characterization, antioxidant activity and anti-inflammatory of the phosphorylated polysaccharide from Pholiota nameko. Front Nutr. 2022;9:976552.",
+    "anno": "2022",
+    "doi": "10.3389/fnut.2022.976552",
+    "pmid": "36118783",
+    "verifica": "pubmed",
+    "id": "zhangx2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li H, Liu X, Li Y, Hua Y, Zhi D, Pang G. Effects of the polysaccharide from Pholiota nameko on human cytokine network in serum. Int J Biol Macromol. 2012;50(1):164-70.",
+    "anno": "2012",
+    "doi": "10.1016/j.ijbiomac.2011.10.015",
+    "pmid": "22044749",
+    "verifica": "pubmed",
+    "id": "li2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Rubio C, Martínez C, Paz S, Gutiérrez AJ, González-Weller D, Revert C, et al. Trace element and toxic metal intake from the consumption of canned mushrooms marketed in Spain. Environ Monit Assess. 2018;190(4):237.",
+    "anno": "2018",
+    "doi": "10.1007/s10661-018-6614-6",
+    "pmid": "29564562",
+    "verifica": "pubmed",
+    "id": "rubio2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Huang Q, Jia Y, Wan Y, Li H, Jiang R. Market Survey and Risk Assessment for Trace Metals in Edible Fungi and the Substrate Role in Accumulation of Heavy Metals. J Food Sci. 2015;80(7):H1612-8.",
+    "anno": "2015",
+    "doi": "10.1111/1750-3841.12923",
+    "pmid": "26077507",
+    "verifica": "pubmed",
+    "id": "huang2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Muramatsu Y, Yoshida S, Sumiya M. Concentrations of radiocesium and potassium in basidiomycetes collected in Japan. Sci Total Environ. 1991;105:29-39.",
+    "anno": "1991",
+    "doi": "10.1016/0048-9697(91)90327-b",
+    "pmid": "1925522",
+    "verifica": "pubmed",
+    "id": "muramatsu1991"
   }
 ]

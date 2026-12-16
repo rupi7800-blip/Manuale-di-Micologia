@@ -1,0 +1,286 @@
+{
+  "nomeScientifico": "Pholiota adiposa",
+  "autoreTassonomico": "(Batsch) P. Kumm. (due titoli riportano la forma «(Fr.) Quél.»: da verificare)",
+  "famiglia": "Strophariaceae (da verificare: dedotta dalla fonte tassonomica sul genere)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Chestnut mushroom (usato in due fonti)"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Huangsan (dal riassunto di uno studio; caratteri non riportati)"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Una fonte coreana indica che il marcatore ITS non distingue tre specie del «complesso P. adiposa» e cita P. highlandensis come specie vicina: non sono sinonimi e vanno verificati con una fonte tassonomica dedicata (Index Fungorum, MycoBank). Gli studi su Pholiota squarrosa (soprattutto la lectina PhoSL) riguardano un'altra specie e non sono attribuiti a questa scheda; per P. limonella non sono stati trovati studi. Nomi italiano e giapponese non confermati.",
+  "fontiNota": [
+    "lee2020-33312014",
+    "cao2023",
+    "lou2025"
+  ],
+  "sintesi": "Fungo saprotrofo del legno, edule e coltivato in Cina (e studiato in Corea e Thailandia), noto in una fonte come «Huangsan» e citato, senza fonte storica, come medicina cinese tradizionale per il cancro. La ricerca è tutta di laboratorio e sull'animale: polisaccaridi (PAP), estratto etanolico e uno sterolo (ETO) riducono tumori epatici trapiantati nel topo; un estratto riduce il grasso nel topo iperlipidemico; l'ETO abbassa la glicemia in un modello di diabete. Non esistono studi sull'uomo né dati di sicurezza specifici.",
+  "ecologia": {
+    "habitat": "Il genere è descritto come saprotrofo che degrada il legno; funghi selvatici raccolti a Mudanjiang (Heilongjiang, Cina) in uno studio.",
+    "substrato": "In coltivazione: segatura (20%), crusca di grano (10%), polvere di soia (1%) e calce viva (1%) nella formula dello studio.",
+    "distribuzione": "Raccolte e ceppi documentati in Cina e in Corea; un ceppo studiato in Thailandia; l'areale naturale completo non è descritto nei riassunti letti.",
+    "coltivazione": "Resa massima di 24,96 g di corpo fruttifero per sacchetto nella formula dello studio; coltivazione industriale e adattamento ad alte temperature descritti per cultivar diverse."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero coltivato",
+      "nota": "Estratto etanolico (EPA); la parte non è sempre specificata nei riassunti."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaride PAP80-2a e polisaccaride da coltura sommersa."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Un riassunto lo cita come medicina cinese tradizionale («Huangsan») usata nel cancro, senza fonte storica. Certezza bassa.",
+      "usi": [
+        {
+          "uso": "Trattamento del cancro, secondo il riassunto di uno studio moderno (non confermato da una fonte primaria).",
+          "aree": [
+            "oncologico"
+          ],
+          "fonti": [
+            "wang2025met"
+          ],
+          "onco": true
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: l'unico riferimento è un riassunto moderno senza fonte storica; nessun riscontro per kampo, coreana, ayurveda, europea, tibetana.",
+    "Oncologia: solo studi su cellule e su topi; nessuno studio su pazienti e nessuno studio con chemioterapia (la ciclofosfamide è usata solo come controllo).",
+    "Studi sull'uomo: nessuno trovato; nessuna revisione dedicata.",
+    "Sicurezza: nessun dato di tossicità acuta o cronica, né su gravidanza, bambini, allergie, intossicazioni o contaminazioni.",
+    "Distinzione da P. squarrosa, P. limonella e dal complesso P. adiposa: solo parziale.",
+    "Nomi italiano, giapponese e cinese in caratteri: non confermati.",
+    "Fonti lette solo come riassunto; in molti studi animali dosi, numero di animali e modello tumorale non sono nel riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride PAP-1a",
+        "classe": "Polisaccaridi",
+        "note": "16,453 kDa; mannosio 33,41%, galattosio 38,31%, arabinosio 18,04%, glucosio 5,28%. In vitro attiva i macrofagi e inibisce la crescita di Hep-G2, Hep-3B e Huh7 per via immunitaria, senza citotossicità diretta su cellule L02 e RAW264.7.",
+        "fonti": [
+          "yang2022pap"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "PAP80-2a (micelio)",
+        "classe": "Polisaccaridi",
+        "note": "Catena α-Rha(1→3); attività antitumorale e stimolo dei linfociti T nel topo (modello non specificato nei riassunti).",
+        "fonti": [
+          "zou2019",
+          "hu2012"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi acidi SPAP2-1 e SPAP2-2",
+        "classe": "Polisaccaridi",
+        "note": "19 e 20 kDa; SPAP2-1 induce danno e apoptosi in cellule HeLa in vitro.",
+        "fonti": [
+          "zhou2022-35675021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "steroli",
+        "nome": "Ergosta-4,6,8(14),22-tetraen-3-one (ETO)",
+        "classe": "Steroli",
+        "note": "Isolato dal fungo: effetti antidiabetici in un modello animale e antitumorali nel topo H22.",
+        "fonti": [
+          "wang2023dm",
+          "liu2025eto"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Adenosina (frazione PB3)",
+        "classe": "Nucleosidi",
+        "note": "Identificata per spettrometria di massa; nel topo aumenta IL-10 (mRNA, 1,5 volte) e riduce IL-2, IL-6 e IFN-γ.",
+        "fonti": [
+          "wang2013"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Metil gallato",
+        "classe": "Polifenoli",
+        "note": "Antiossidante e inibitore in vitro della replicazione di HIV-1 (IC50 11,9 µM) con bassa citotossicità; dato di laboratorio.",
+        "fonti": [
+          "wang2014-24572641"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina (16 kDa)",
+        "classe": "Proteine",
+        "note": "Antiproliferativa su Hep G2 (IC50 2,1 µM) e MCF7 (circa 3,2 µM) e inibitrice della trascrittasi inversa di HIV-1, in vitro.",
+        "fonti": [
+          "zhang2009"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti agiscono nel topo con tumore H22 per apoptosi e inibizione dell'angiogenesi e modificano il microbiota intestinale; i polisaccaridi attivano i macrofagi in vitro. Sono dati di laboratorio e animali.",
+        "fonti": [
+          "wang2022gm",
+          "yang2022pap"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi H22 (epatocarcinoma) con estratto etanolico a 100, 200 e 300 mg/kg al giorno (controllo ciclofosfamide 25 mg/kg): effetto antitumorale per apoptosi e inibizione dell'angiogenesi, con modifiche del microbiota; con 100 e 300 mg/kg senza reazioni avverse e con protezione di fegato e reni. L'ETO purificato inibisce il tumore del 59,74% (dose bassa) e del 76,10% (dose alta), con meno danno a fegato e reni della ciclofosfamide (dosi in mg/kg non nel riassunto).",
+        "fonti": [
+          "wang2022gm",
+          "wang2025met",
+          "liu2025eto"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Polisaccaride PAP80-2a: effetto antitumorale in un modello di xenotrapianto e stimolo dei linfociti T nel topo; nanoparticelle di selenio o d'oro con PAP-1a: attività antiepatoma maggiore del solo polisaccaride, senza tossicità riportata (il dato riguarda il prodotto con le nanoparticelle).",
+        "fonti": [
+          "zou2019",
+          "hu2012",
+          "xu2024",
+          "yang2022au"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta ricca di grassi: l'estratto acquoso riduce la massa di grasso retroperitoneale, senza effetto su trigliceridi totali e grasso epididimale (dose non riportata). ETO in un modello animale di diabete di tipo 2: calo della glicemia a digiuno e miglioramento dei lipidi (specie non precisata). Adenosina PB3 nel topo: modulazione di citochine e SOD nella milza.",
+        "fonti": [
+          "cho2006",
+          "wang2023dm",
+          "wang2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico su HepG-2, A549, HeLa e MCF-7 (effetto più forte su HepG-2; apoptosi 23,71% a 50 µg/mL); polisaccaridi su HeLa e su epatocarcinoma; lectina su Hep G2 e MCF7; estratti di cinque funghi edibili con attività antiproliferativa (il riassunto non separa i valori di P. adiposa); attività antiossidante di un polisaccaride intracellulare (superiore al BHT a 250 mg/L); estratto di acetato di etile con β-lattamici su MRSA; attività antimicrobica di un estratto metanolico (riassunto di una sola frase).",
+        "fonti": [
+          "wang2023ua",
+          "zhou2022-35675021",
+          "yang2022pap",
+          "zhang2009",
+          "sebin2023",
+          "deng2011",
+          "blee2026",
+          "dulger2004"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Nessuna revisione dedicata a P. adiposa; uno studio di farmacologia di rete e docking predice carnosolo, acido carnosico e clovandiolo come componenti chiave, senza averli misurati nel fungo.",
+        "fonti": [
+          "ma2025-40745201"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratto, polisaccaridi ed ETO riducono tumori epatici trapiantati nel topo e agiscono su linee tumorali in vitro. Nessun dato sull'uomo.",
+        "fonti": [
+          "wang2022gm",
+          "wang2025met",
+          "liu2025eto",
+          "yang2022pap"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Meno grasso retroperitoneale nel topo iperlipidemico e calo della glicemia con ETO in un modello animale di diabete.",
+        "fonti": [
+          "cho2006",
+          "wang2023dm"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo; nessuna revisione dedicata.",
+      "Preparati diversi (micelio, corpo fruttifero, coltura sommersa, ceppi diversi): i risultati non si generalizzano.",
+      "In molti studi animali dosi, numero di animali o modello tumorale non sono nel riassunto.",
+      "Distinzione da specie vicine del genere solo parziale.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo edule coltivato. Non esistono studi sull'uomo né dati di tossicità dedicati: le fonti lette sono tutte di laboratorio o su animali e non permettono di stabilire una dose sicura. L'assenza di dati non equivale a sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio e sull'animale. Non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata. Nei modelli del topo la ciclofosfamide è usata solo come controllo positivo: non esistono studi combinati con chemioterapia.",
+        "fonti": [
+          "wang2022gm",
+          "wang2025met"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel topo H22 con estratto a 100 e 300 mg/kg al giorno non sono riportate reazioni avverse e fegato e reni risultano protetti; l'ETO causa meno danno a fegato e reni della ciclofosfamide. Il metil gallato ha bassa citotossicità in vitro. Sono dati animali e cellulari, non di sicurezza nell'uomo.",
+        "fonti": [
+          "wang2025met",
+          "liu2025eto",
+          "wang2014-24572641"
+        ]
+      }
+    ],
+    "note": "Nei riassunti letti non risultano casi di avvelenamento, sostanze tossiche specifiche né contaminazioni documentate; la sicurezza del genere Pholiota nel suo insieme non è stata verificata. Il rischio di scambio riguarda soprattutto l'identificazione corretta (P. squarrosa e specie vicine), non descritto in casi clinici."
+  },
+  "termini": [
+    "polisaccaridi",
+    "steroli",
+    "metaboliti-fungini",
+    "fenoli",
+    "lectine"
+  ],
+  "slug": "pholiota-adiposa"
+}

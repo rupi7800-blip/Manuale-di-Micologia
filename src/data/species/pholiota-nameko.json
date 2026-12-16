@@ -1,0 +1,323 @@
+{
+  "nomeScientifico": "Pholiota nameko",
+  "autoreTassonomico": "(T. Itô) S. Ito & S. Imai (forma dei titoli; una citazione scrive «T. Ito»)",
+  "famiglia": "da verificare (non compare nei metadati letti)",
+  "sinonimi": [
+    {
+      "nome": "Pholiota microspora",
+      "nota": "(Berk.) Sacc. Usato come sinonimo in più fonti («commonly known as nameko»; «nameko in Japanese»); la sinonimia va confermata con una fonte tassonomica dedicata (Index Fungorum, MycoBank), non letta."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Nameko"
+    ],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "da verificare",
+        "romaji": "nameko"
+      }
+    ]
+  },
+  "notaTassonomica": "I ceppi giapponesi coltivati a segatura derivano, secondo uno studio, da un unico ceppo selvatico raccolto a Fukushima (ipotesi di un collo di bottiglia genetico). Pholiota adiposa è un'altra specie: gli studi su di essa non sono attribuiti a questa scheda. Famiglia, nomi cinesi e kana/kanji non sono confermati dalle fonti lette.",
+  "fontiNota": [
+    "hirao2022",
+    "he2025",
+    "kothattil2026"
+  ],
+  "sintesi": "Fungo edule coltivato soprattutto in Giappone (circa il 99% della produzione giapponese è a segatura secondo uno studio) e in Asia orientale, descritto come alimentare e medicinale senza dettagli storici. Gli studi sono di laboratorio e sull'animale: polisaccaridi con effetto antiossidante, ipolipemizzante e antinfiammatorio, proteine con attività antitumorale su cellule di mammella e di cervice e su un xenotrapianto nel topo. Non esistono studi clinici. Il rischio documentato è professionale: polmonite da ipersensibilità da spore in chi lo coltiva in ambienti chiusi.",
+  "ecologia": {
+    "habitat": "Una fonte lo definisce «emerging wild mushroom species»; l'habitat naturale non è descritto nei riassunti letti.",
+    "substrato": "Legno: segatura di quercia con crusca e cereali, trucioli di salice e panelli di cotone, trucioli di legno duro e segatura (con stocchi di mais in parte come sostituto).",
+    "distribuzione": "Coltivato in Asia orientale; i ceppi giapponesi per coltivazione derivano da un ceppo selvatico di Fukushima.",
+    "coltivazione": "In Giappone la coltivazione a segatura è il metodo dominante (99% della produzione); un substrato con 38% di trucioli e 38% di stocchi di mais ha dato 275,66 ± 2,87 g per sacchetto, +6,60% rispetto al controllo."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero essiccato",
+      "nota": "Fonte di una proteina antitumorale (~43 kDa) e di polisaccaridi."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi arricchiti di zinco."
+    },
+    {
+      "parte": "Residui di lavorazione e liquido di precottura",
+      "nota": "Oggetto di studi sui polisaccaridi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: le fonti lette parlano solo genericamente di fungo edule e medicinale in Cina, Giappone e Asia orientale, senza dettagli; nessun riscontro su kampo, mtc, medicina coreana o altre tradizioni.",
+    "Oncologia: solo studi su cellule MCF7 e HeLa e su un xenotrapianto nel topo; nessuno studio su pazienti.",
+    "Studi sull'uomo: nessuno studio clinico o di coorte. L'unico dato è su siero di volontari sani misurato ex vivo; i casi clinici riguardano l'inalazione di spore in coltivatori.",
+    "Nomi italiano, cinese e giapponese in kana/kanji: non confermati; famiglia e sinonimia da verificare.",
+    "Allergia alimentare, gravidanza, bambini, malattie di fegato e rene: nessun dato.",
+    "Letteratura cinese e giapponese non indicizzata in PubMed non consultata.",
+    "Fonti lette solo come riassunto; in molti studi animali dosi e numero di animali non sono riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi PNP / PNPS",
+        "classe": "Polisaccaridi",
+        "note": "Composti soprattutto da glucosio e mannosio, con galattosio, xilosio e arabinosio in rapporti variabili; attività antiossidante, ipolipemizzante e immunoregolatrice riportate in revisione.",
+        "fonti": [
+          "zhou2025-41211565",
+          "sun2026"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-D-glucano gelificante GHW-PN",
+        "classe": "Polisaccaridi",
+        "note": "Resa 1,46%; struttura β-(1→3) con ramificazioni (1→6).",
+        "fonti": [
+          "abreu2019"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteina PNAP (~18,5 kDa)",
+        "classe": "Proteine",
+        "note": "Attività antiossidante e DNasica; induce apoptosi di cellule MCF7 e HeLa in vitro per via mitocondriale.",
+        "fonti": [
+          "zhang2014-24189312"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteina PNWSP (~43 kDa)",
+        "classe": "Proteine",
+        "note": "Antiossidante e antiproliferativa su MCF7 in vitro, con apoptosi.",
+        "fonti": [
+          "qian2016"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride arricchito di zinco (MZPS, micelio)",
+        "classe": "Polisaccaridi",
+        "note": "Zinco 16,39 ± 0,72 mg/g nel ceppo SW-03 e 16,68 ± 0,73 mg/g nel ceppo SW-02: ceppi diversi.",
+        "fonti": [
+          "zheng2015",
+          "zheng2014"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli (acidi fenolici) estratti in acqua",
+        "classe": "Fenoli",
+        "note": "Secondo contenuto fenolico totale più alto fra quattro funghi testati (43,55 ± 0,10 µmol/L GAE/mg di estratto), con attività antiossidante in vitro.",
+        "fonti": [
+          "lin2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Sesquiterpeni (nuovi composti da colture)",
+        "classe": "Terpenoidi",
+        "note": "Isolamento strutturale di nuovi composti, tra cui uno sterpurano; attività biologica non riportata nei riassunti letti.",
+        "fonti": [
+          "yangxy2019",
+          "niu2020"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Le proteine PNAP e PNWSP inducono apoptosi in cellule MCF7 e HeLa in vitro (via mitocondriale, citocromo c e caspasi-9 e -3); i polisaccaridi riducono specie reattive dell'ossigeno e metalloproteinasi in fibroblasti umani esposti ai raggi UVA. Sono dati di laboratorio.",
+        "fonti": [
+          "zhang2014-24189312",
+          "qian2016",
+          "lin2022"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Tre casi di polmonite da ipersensibilità in coltivatori in ambiente chiuso; fra 15 coltivatori al chiuso 6 avevano anticorpi precipitanti anti-spore e nessuno dei 17 coltivatori all'aperto era positivo; altri casi descritti dal 1989 al 1996, in uno dei quali l'antigene causale indicato è Trichosporon cutaneum e non le spore. L'esposizione è per inalazione, non per consumo alimentare.",
+        "fonti": [
+          "konishi1994",
+          "nakazawa1989",
+          "ishii1994",
+          "inage1996",
+          "kishimoto1993"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar iperlipidemici con PNPS-1 a 20, 40 e 60 mg/kg: a 40 e 60 mg/kg riduzione del colesterolo VLDL/LDL (−48,98% e −21,54%) e aumento dell'HDL (+69,01% e +73,35%). Topi con iperlipidemia: il polisaccaride arricchito di zinco migliora lipidi e stato antiossidante e riduce il danno epatico (dosi non riportate). PNPS-1 a 100, 200 e 400 mg/kg: inibizione del granuloma da cotone del 10,96%, 18,07% e 43,75%, senza lesioni gastriche. Il β-glucano GHW-PN riduce il dolore infiammatorio da formalina (24,8%, 56,9% e 82,3% a 0,3, 1,0 e 3,0 mg/kg).",
+        "fonti": [
+          "li2010",
+          "zheng2014",
+          "li2008-18620532",
+          "abreu2019"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Altri modelli: polisaccaride PNP nel topo con nuoto forzato prolungato da 121,58 a 154,95 minuti nei maschi e da 101,91 a 134,13 nelle femmine (dosi non riportate); invecchiamento da d-galattosio con migliore stato antiossidante; polisaccaridi con antiossidanti in vivo (specie e dosi non nel riassunto); polisaccaridi degradati in zebrafish con stress ossidativo.",
+        "fonti": [
+          "zhangs2022",
+          "zheng2015",
+          "zhang2015-26559701",
+          "zheng2021"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi BALB/c con xenotrapianto di cellule MCF-7: la proteina PNAP inibisce la proliferazione del tumore solido; dosi e numero di animali non riportati.",
+        "fonti": [
+          "zhang2020-32858105"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule MCF7 e HeLa (apoptosi con PNWSP e PNAP); fibroblasti dermici umani Hs68 con UVA (meno specie reattive dell'ossigeno e MMP-1, -3 e -9; TIMP-1 +41%, +42%, +56%) e con metilgliossale (meno glicazione); fibroblasti L929 con H2O2 (aumento di proliferazione e migrazione); cellule RAW 264.7 con LPS (azione antinfiammatoria superiore per il polisaccaride fosforilato); fermentazione dei glucani con il microbiota umano. Siero di volontari sani dopo PNPS-1: attività antinfiammatoria su 39 citochine misurata ex vivo (numero di volontari e dose non riportati).",
+        "fonti": [
+          "qian2016",
+          "zhang2014-24189312",
+          "lin2022",
+          "lin2021",
+          "sung2020",
+          "zhangx2022b",
+          "zavadinack2024",
+          "li2012"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Due revisioni recenti su estrazione, struttura e attività dei polisaccaridi: effetti antiossidanti, ipolipemizzanti e immunoregolatori da studi in vitro e animali.",
+        "fonti": [
+          "zhou2025-41211565",
+          "sun2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Apoptosi in cellule MCF7 e HeLa in vitro e riduzione di un xenotrapianto MCF-7 nel topo con la proteina PNAP; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2014-24189312",
+          "qian2016",
+          "zhang2020-32858105"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di colesterolo LDL/VLDL e aumento dell'HDL nel ratto iperlipidemico con il polisaccaride PNPS-1.",
+        "fonti": [
+          "li2010",
+          "zheng2014"
+        ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "preclinica",
+        "sintesi": "Su fibroblasti umani in vitro i polisaccaridi riducono lo stress ossidativo da UVA e la glicazione; nessun dato sull'uomo.",
+        "fonti": [
+          "lin2022",
+          "lin2021"
+        ]
+      },
+      {
+        "area": "vitalita",
+        "livello": "preclinica",
+        "sintesi": "Maggiore resistenza al nuoto forzato nel topo con un polisaccaride.",
+        "fonti": [
+          "zhangs2022"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico: l'unico dato umano è su siero di volontari sani, ex vivo.",
+      "Ceppi multipli (SW-01, SW-02, SW-03, PN-01, ZZ1): le proprietà variano e non sono sempre confrontabili.",
+      "In molti studi animali dosi, numero di animali o specie non sono nel riassunto.",
+      "Ricerca limitata a PubMed; letteratura cinese e giapponese non consultata.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo alimentare molto consumato in Giappone. Il rischio documentato è professionale (inalazione di spore in ambienti di coltivazione chiusi). Per il consumo alimentare le fonti lette non segnalano tossicità diretta, ma non esistono studi di sicurezza nell'uomo.",
+    "controindicazioni": [
+      {
+        "testo": "Chi coltiva il fungo in ambiente chiuso: rischio di polmonite da ipersensibilità da inalazione di spore. Non è un rischio documentato per il consumo alimentare.",
+        "fonti": [
+          "konishi1994",
+          "nakazawa1989"
+        ]
+      },
+      {
+        "testo": "Gravidanza, bambini, malattie di fegato e rene e allergia alimentare: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi di laboratorio e sul topo. Non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata; l'assenza di dati non equivale a sicurezza.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Polmonite da ipersensibilità da spore in coltivatori (casi dal 1989 al 1996); in un caso l'antigene causale indicato è Trichosporon cutaneum e non le spore del fungo.",
+        "fonti": [
+          "nakazawa1989",
+          "ishii1994",
+          "konishi1994",
+          "inage1996",
+          "kishimoto1993"
+        ]
+      },
+      {
+        "testo": "Metalli: in una valutazione del rischio non cancerogeno (THQ) il valore per il fungo è inferiore a 1; in uno studio spagnolo il contributo percentuale di alluminio è 59,2%, indicato come vicino al massimo di assunzione; in un'indagine di mercato i metalli in tracce sono relativamente bassi e l'assunzione settimanale stimata è sotto il PTWI. Radiocesio: normalmente sotto 50 Bq/kg di peso secco in dati giapponesi del 1991. Sono indagini su più funghi, da verificare nei testi completi.",
+        "fonti": [
+          "chen2024-37526876",
+          "rubio2018",
+          "huang2015",
+          "muramatsu1991"
+        ]
+      },
+      {
+        "testo": "Nel ratto, PNPS-1 a 100-400 mg/kg non ha causato lesioni gastriche in somministrazione acuta e cronica.",
+        "fonti": [
+          "li2008-18620532"
+        ]
+      }
+    ],
+    "note": "Nessun dato tossicologico quantitativo (DL50, NOAEL) letto. La gravità dei casi di ipersensibilità è descritta solo a livello di riassunto."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "pholiota-nameko"
+}
