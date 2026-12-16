@@ -1,0 +1,363 @@
+{
+  "nomeScientifico": "Inonotus linteus",
+  "autoreTassonomico": "(Berk. & M.A. Curtis) Teng, come scritto in una revisione con il nome Phellinus linteus; l'autore completo con il nome Inonotus linteus non è confermato dai riassunti letti",
+  "famiglia": "Hymenochaetaceae",
+  "sinonimi": [
+    {
+      "nome": "Phellinus linteus",
+      "nota": "Nome più usato nella letteratura di PubMed; designa la stessa specie secondo le fonti moderne lette."
+    },
+    {
+      "nome": "Tropicoporus linteus",
+      "nota": "Nome attuale indicato come «Tropicoporus linteus (syn. Phellinus linteus)» in uno studio del 2026; la sinonimia con Inonotus linteus va confermata con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Black hoof mushroom (nel titolo di uno studio sul diabete)"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Sanghuang"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome «Sanghuang» (e «Sanghuang mushroom») compare nella letteratura anche per altre specie: «Inonotus sanghuang» e Sanghuangporus sanghuang non sono attribuiti a questa scheda perché non è chiaro, nei riassunti letti, se designino la stessa specie. Sanghuangporus, S. vaninii, Phellinus igniarius e P. vaninii sono specie diverse: i loro dati sono esclusi. Nomi giapponese (Meshimakobu) e coreani (Sang Hwang, Song Gen) non sono confermati in PubMed. Una revisione sull'hispolon è stata ritrattata nel 2026 ed è esclusa.",
+  "fontiNota": [
+    "chen2016-27343366",
+    "zhu2008"
+  ],
+  "sintesi": "Fungo legnoso dell'Asia orientale, noto in Cina come «Sanghuang», con una tradizione di uso per emorragie e disturbi mestruali (revisione moderna: circa 2000 anni di storia, ma i testi classici non sono stati letti) e per disturbi gastrointestinali e tumori. La ricerca moderna è soprattutto preclinica, con polisaccaridi, stirilpironi e inotilone. Sull'uomo esistono solo due piccoli studi randomizzati su estratto (98 e 30 persone, 8 settimane, esiti immunologici) e una coorte retrospettiva sul tumore del pancreas, non conclusiva; due protocolli di studio non hanno risultati.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Non descritto per l'ambiente naturale. Gli studi usano fungo coltivato su riso germinato integrale o su Rosa multiflora.",
+    "distribuzione": "Asia orientale: Cina, Corea, Giappone, Taiwan (secondo revisioni moderne).",
+    "coltivazione": "Coltivato come micelio e corpo fruttifero, anche in fermentazione; esistono preparati su riso germinato e su Rosa multiflora."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratto in acqua calda e polisaccaridi."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Estratti etanolici e polvere di micelio, usati in studi sperimentali."
+    },
+    {
+      "parte": "Fungo coltivato su riso germinato o su Rosa multiflora",
+      "nota": "Preparati specifici: i risultati non valgono necessariamente per il corpo fruttifero tradizionale."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Due revisioni moderne riferiscono che il «Sanghuang» è usato da secoli in Cina: una indica circa 2000 anni di storia e usi per emorragia, emostasi e disturbi mestruali secondo la pratica clinica empirica; l'altra, usi per disturbi gastrointestinali, diarrea, emorragie e tumori. Natura, sapore, meridiano, preparazione e dose non sono nei riassunti. I testi classici (Shennong Bencao Jing, Bencao Gangmu, Farmacopea cinese) non sono stati letti: sono «citati da fonte moderna», da verificare. Poiché «Sanghuang» designa più specie, l'attribuzione alla sola I. linteus è da confermare. Certezza media.",
+      "usi": [
+        {
+          "uso": "Emorragie ed emostasi; disturbi mestruali (pratica clinica empirica cinese).",
+          "aree": [
+            "ginecologico"
+          ],
+          "fonti": [
+            "chen2016-27343366"
+          ]
+        },
+        {
+          "uso": "Disturbi gastrointestinali, diarrea, emorragie e tumori (uso da secoli in Asia orientale).",
+          "aree": [
+            "digestivo",
+            "oncologico"
+          ],
+          "fonti": [
+            "zhu2008"
+          ],
+          "onco": true
+        }
+      ]
+    },
+    {
+      "tradizione": "coreana",
+      "sintesi": "Uno studio in silico (farmacologia di rete) cita come rimedio popolare coreano per il diabete di tipo 2 il fungo coltivato su Rosa multiflora: non è il fungo selvatico né un testo storico (Donguibogam non letto). Una revisione cita anche un uso diffuso in Corea. Certezza bassa.",
+      "usi": [
+        {
+          "uso": "Rimedio popolare per il diabete di tipo 2, con fungo coltivato su Rosa multiflora (studio in silico).",
+          "aree": [
+            "metabolico"
+          ],
+          "fonti": [
+            "oh2021"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: testi classici cinesi (Shennong Bencao Jing, Mingyi Bielu, Bencao Gangmu, Farmacopea cinese), coreani (Donguibogam) e giapponesi (kampo, Honzo) non letti; nessun riscontro nelle fonti lette per il kampo né per tradizioni ayurvedica, tibetana, unani, europea, russa, sciamanica o locale.",
+    "Natura, sapore, meridiano, preparazione e dose tradizionali: non riportati nei riassunti letti.",
+    "Nomi giapponese (Meshimakobu), coreani (Sang Hwang, Song Gen), cinese con caratteri e italiano: non confermati.",
+    "Confusione di nome con Sanghuangporus, «Inonotus sanghuang», Phellinus igniarius e P. vaninii: da chiarire con una fonte tassonomica prima di attribuire un dato alla specie.",
+    "Oncologia: nessuno studio clinico prospettico; solo una coorte retrospettiva sul pancreas e dati preclinici.",
+    "Una revisione sull'hispolon da P. linteus è stata ritrattata nel 2026: esclusa.",
+    "Habitat selvatico, substrato naturale e distribuzione precisa: non descritti nei riassunti letti.",
+    "Dosi e numero di animali di molti studi preclinici non sono nei riassunti letti.",
+    "Sicurezza a lungo termine, gravidanza, allattamento, bambini e interazioni con farmaci: nessun dato nelle fonti lette.",
+    "Fonti lette solo come riassunto; alcuni riassunti sono letti solo in parte."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi di P. linteus",
+        "classe": "Polisaccaridi",
+        "note": "Principale classe bioattiva descritta nelle revisioni: attività antitumorale, immunomodulante, antiinfiammatoria, antiossidante e ipoglicemizzante, soprattutto in vitro e nell'animale. Un polisaccaride acido e quelli da riso germinato sono preparati specifici.",
+        "fonti": [
+          "qin2023",
+          "kou2024",
+          "hu2024-38499127"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "hispidina",
+        "nome": "Hispidina",
+        "classe": "Stirilpironi",
+        "note": "Principale composto di un estratto di micelio; riduce l'infezione da pseudovirus SARS-CoV-2 in cellule HepG2 (in vitro). Citotossica sopra 30 µg/mL in cellule HCT116.",
+        "fonti": [
+          "li2023-37797793",
+          "min2026"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "hispidina",
+        "nome": "Hypholomine B",
+        "classe": "Stirilpironi",
+        "note": "Antiinfiammatoria in macrofagi RAW 264.7 e apoptotica in cellule HCT116; inibisce la proteasi 3CL in vitro; non citotossica nei test riportati.",
+        "fonti": [
+          "min2026",
+          "li2023-37797793"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Inotilone",
+        "classe": "Composto fenolico (classe da verificare)",
+        "note": "Componente indicato come principale nello studio del 2019: nel topo con tumore del polmone riduce la metastasi; in vitro riduce migrazione e invasione di cellule A549.",
+        "fonti": [
+          "chao2019"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Phellinulins D-N (derivati dello ionone)",
+        "classe": "Iononi",
+        "note": "Undici composti nuovi dal micelio, con attività protettiva su cellule stellate epatiche in vitro.",
+        "fonti": [
+          "huang2018"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo con tumore del polmone l'inotilone riduce la metastasi; in cellule di carcinoma epatocellulare l'estratto attiva cellule Treg tramite FAK e favorisce la polarizzazione dei macrofagi M2 (letto solo in parte); in cellule di carcinoma tiroideo i polisaccaridi agiscono su ciclo cellulare, apoptosi e autofagia. Dati preclinici.",
+        "fonti": [
+          "chao2019",
+          "chen2024-38240856",
+          "yu2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli stirilpironi riducono NO, IL-6 e TNF-α in macrofagi attivati; hypholomine B inibisce la proteasi 3CL (dati in vitro).",
+        "fonti": [
+          "min2026",
+          "li2023-37797793"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco con placebo su 98 persone: 1000 mg di estratto al giorno per 8 settimane; l'attività delle cellule NK aumenta rispetto al placebo (P<0,05); nessun effetto avverso a fegato e reni nel riassunto. Studio pilota su 30 persone (10 per gruppo: 1000 mg, 2000 mg, placebo, 8 settimane): tendenza al miglioramento di NK e IL-6, senza differenze significative.",
+        "fonti": [
+          "ku2022a",
+          "ku2022b"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Coorte retrospettiva su 407 pazienti con tumore del pancreas resecato (103 con il fungo): sopravvivenza globale mediana 47,0 contro 35,0 mesi (P<0,001), ma nell'analisi multivariata HR 0,614 (IC 95% 0,376-1,002; P=0,051); nessun beneficio con FOLFIRINOX. Disegno retrospettivo: non dimostra causalità.",
+        "fonti": [
+          "kim2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Due protocolli di studi clinici (artrosi del ginocchio, 24 soggetti; immunità) senza risultati nei riassunti letti.",
+        "fonti": [
+          "ku2020",
+          "jung2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Xenotrapianto PC-3 in topi castrati: polisaccaridi 400 mg/kg al giorno riducono il volume tumorale del 91,7% e il peso del 78,0%. Topi con tumore del polmone (inotilone): meno metastasi. Ratti diabetici da streptozotocina: estratto in acqua calda riduce la glicemia fino al 41,13% se dato dopo la streptozotocina, nessuna prevenzione se dato prima. Ratti con diabete di tipo 2: polisaccaridi migliorano i sintomi e agiscono su microbiota e acidi biliari. Colite da DSS nel topo (polisaccaride acido; fungo su riso germinato 200 e 500 mg/kg), asma da ovoalbumina, infezione H1N1 (1000 mg/kg al giorno), fibrosi epatica da dimetilnitrosammina (20 mg/kg), danno epatico da paracetamolo. Dosi e numero di animali spesso non nei riassunti.",
+        "fonti": [
+          "wei2026-41868659",
+          "chao2019",
+          "yamac2016",
+          "liu2024-38340923",
+          "hu2024-38499127",
+          "song2014",
+          "yan2014",
+          "li2025-41375985",
+          "huang2018",
+          "zhao2022-36057264"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Pseudovirus SARS-CoV-2 in HepG2; macrofagi RAW 264.7 e cellule HCT116; carcinoma tiroideo TPC-1 e SW579; cardiomiociti H9c2 (ipossia/riossigenazione); degranulazione IgE-mediata.",
+        "fonti": [
+          "li2023-37797793",
+          "min2026",
+          "yu2022",
+          "ren2025-40598329",
+          "kwon2019"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sui polisaccaridi, sulla tradizione e sulla farmacologia: la maggior parte dei dati deriva da studi in vitro e sull'animale; applicazioni cliniche limitate.",
+        "fonti": [
+          "qin2023",
+          "kou2024",
+          "chen2016-27343366",
+          "zhu2008",
+          "tee2024",
+          "bentharavithana2025"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Aumento dell'attività NK in uno studio randomizzato su 98 persone; non confermato nello studio pilota su 30.",
+        "fonti": [
+          "ku2022a",
+          "ku2022b"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Dati in vitro e sul topo; una coorte retrospettiva sul pancreas senza significatività nell'analisi multivariata. Nessuno studio clinico prospettico.",
+        "fonti": [
+          "wei2026-41868659",
+          "chao2019",
+          "kim2025"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della glicemia in ratti diabetici con estratto e polisaccaridi.",
+        "fonti": [
+          "yamac2016",
+          "liu2024-38340923"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Minore danno intestinale nella colite da DSS nel topo.",
+        "fonti": [
+          "hu2024-38499127",
+          "song2014"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione in modelli di danno e fibrosi epatica nel roditore.",
+        "fonti": [
+          "huang2018",
+          "zhao2022-36057264"
+        ]
+      }
+    ],
+    "limiti": [
+      "Solo due studi randomizzati piccoli (30 e 98 persone, 8 settimane) con esiti immunologici; nessuno studio clinico prospettico in oncologia.",
+      "Gran parte dei dati è preclinica, con dosi e numero di animali spesso non riportati nei riassunti.",
+      "Molti studi usano preparati specifici (riso germinato, Rosa multiflora, micelio, polisaccaridi): non valgono necessariamente per il corpo fruttifero tradizionale.",
+      "Confusione di nome con altre specie della stessa letteratura («Sanghuang»).",
+      "Fonti lette solo come riassunto; alcuni riassunti letti solo in parte."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Negli studi sull'uomo letti (30 e 98 persone, 8 settimane) non sono riportati effetti avversi a fegato e reni né rischi nella valutazione di sicurezza; i campioni sono piccoli e la durata breve. Non ci sono dati su gravidanza, allattamento, bambini, uso prolungato o interazioni con farmaci. Il rischio principale è di identificazione: il nome «Sanghuang» e i prodotti commerciali possono riguardare altre specie.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, insufficienza renale o epatica: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: l'unico dato sull'uomo è una coorte retrospettiva con sopravvivenza non significativa nell'analisi multivariata. Non usare il fungo al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [
+          "kim2025"
+        ],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata. Nella coorte sul pancreas il fungo era usato con la chemioterapia adiuvante, ma lo studio non valuta interazioni.",
+        "fonti": [
+          "kim2025"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nei due studi randomizzati letti nessun effetto avverso a fegato e reni (98 persone) e nessun rischio emerso nella valutazione di sicurezza (30 persone).",
+        "fonti": [
+          "ku2022a",
+          "ku2022b"
+        ]
+      },
+      {
+        "testo": "Nei roditori nessuna tossicità epatorenale riportata con i polisaccaridi (xenotrapianto PC-3); nessuna tossicità cronica né DL50 nei riassunti letti.",
+        "fonti": [
+          "wei2026-41868659"
+        ],
+        "onco": true
+      }
+    ],
+    "note": "Nessuna fonte letta descrive intossicazioni. Il rischio di scambio con altre specie (Sanghuangporus, «Inonotus sanghuang», Phellinus igniarius, P. vaninii) non è escluso. Un'associazione con la sopravvivenza in studio retrospettivo non dimostra un effetto del fungo."
+  },
+  "termini": [
+    "polisaccaridi",
+    "hispidina",
+    "metaboliti-fungini"
+  ],
+  "slug": "inonotus-linteus"
+}

@@ -2,13 +2,20 @@
   "nomeScientifico": "Polyporus umbellatus",
   "autoreTassonomico": "(Pers.) Fr.",
   "famiglia": "Polyporaceae",
-  "sinonimi": [],
+  "sinonimi": [
+    {
+      "nome": "Grifola umbellata",
+      "nota": "Nome storico (Grifola umbellata (Pers. ex Fr.) Pilat), usato in titoli cinesi; PubMed lo tratta come sinonimo. Da confermare su Index Fungorum o MycoBank (non consultati)."
+    },
+    {
+      "nome": "Dendropolyporus umbellatus",
+      "nota": "Indicato come sinonimo in uno studio metabolomico italiano del 2026; autorità (Jülich o Pouzar) da verificare."
+    }
+  ],
   "nomiComuni": {
-    "it": [
-      "Zhuling"
-    ],
+    "it": [],
     "en": [
-      "Zhu Ling"
+      "Umbrella polypore"
     ],
     "zh": [
       {
@@ -23,17 +30,17 @@
       }
     ]
   },
-  "sintesi": "Sclerozio sotterraneo raro, parte di formule diuretiche come il Wuling San. Il polisaccaride è stato testato nell'epatite B cronica in studi cinesi datati e di bassa qualità. Gli altri risultati sono quasi tutti di laboratorio.",
+  "sintesi": "Sclerozio che si sviluppa in simbiosi con l'Armillaria, usato in Cina da secoli come diuretico («Zhuling») in formule composte come il Wuling San, e in Giappone nella formula kampo Chorei-to per i disturbi urinari bassi. I testi classici non sono stati letti. Sull'uomo esistono solo studi datati e di bassa qualità sul polisaccaride nell'epatite B cronica, una revisione di casi clinici cinesi e due piccoli studi non controllati sulla formula Chorei-to. Il resto è preclinico (reni, fegato, acido urico, infiammazione, cellule tumorali). Un solo studio di tossicità, su estratto acquoso: genotossicità in vitro positiva, altri test negativi.",
   "ecologia": {
-    "habitat": "Sclerozio sotterraneo, raro.",
-    "substrato": "Associato all'Armillaria mellea, da cui deriva la formazione dello sclerozio.",
-    "distribuzione": "Non verificata nelle fonti consultate (usato soprattutto in Cina).",
-    "coltivazione": "Difficile; la raccolta è limitata."
+    "habitat": "Sclerozio sotterraneo, in simbiosi con l'Armillaria; i riassunti letti non descrivono boschi o quota. Segnalato come specie in pericolo in Cina; una prima segnalazione in Italia centrale (Lazio) in uno studio del 2026.",
+    "substrato": "I rizomorfi di Armillaria forniscono nutrimento allo sclerozio.",
+    "distribuzione": "Cina, con popolazioni naturali in 12 province; segnalato anche nel Lazio (Italia centrale).",
+    "coltivazione": "Le risorse selvatiche sono in calo; la coltivazione artificiale ha rese basse e cicli lunghi. Il ceppo ha un sistema di incrocio tetrapolare."
   },
   "partiUsate": [
     {
       "parte": "Sclerozio secco",
-      "nota": "Parte medicinale."
+      "nota": "Parte medicinale principale."
     },
     {
       "parte": "Micelio e corpo fruttifero",
@@ -47,60 +54,146 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Usato soprattutto come diuretico in formule composte. La voce nel Shennong Bencao Jing non è stata verificata.",
+      "sintesi": "Zhuling è usato come diuretico per edema, scarsa minzione e disturbi urinari; secondo una revisione moderna anche per ittero, perdite vaginali e diarrea; è parte della formula classica Wuling San (con Poria; attribuita allo Shang Han Lun e usata anche in Corea come Oryeongsan). I testi classici (Shennong Bencao Jing, Mingyi Bielu, Bencao Gangmu, Farmacopea cinese) non sono stati letti: sono «citati da fonte moderna», da verificare. Natura, sapore, meridiano, preparazione e dose non sono nei riassunti letti. Certezza media per l'uso diuretico.",
       "usi": [
         {
-          "uso": "Drenare l'umidità: diuresi, eliminare l'umidità.",
+          "uso": "Diuretico, drenaggio dell'umidità: edema, scarsa minzione, disturbi urinari (revisione moderna; testo classico non letto).",
           "aree": [
             "renale"
           ],
           "fonti": [
+            "zhao2013",
             "ren2025",
-            "liu2021",
             "shennong-fuling-zhuling"
           ]
         },
         {
-          "uso": "Formula Wuling San (五苓散), che contiene Polyporus e Poria, per ritenzione idrica; attribuita allo Shang Han Lun.",
+          "uso": "Componente diuretico antialdosteronico; l'ergone è indicato come componente diuretico principale (studio moderno).",
           "aree": [
             "renale"
           ],
           "fonti": [
-            "shang-han-lun"
+            "zhao2009"
+          ]
+        },
+        {
+          "uso": "Formula Wuling San (五苓散), con Poria e altre erbe; l'uso non è attribuibile al solo Polyporus. Attribuita allo Shang Han Lun (da verificare).",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "shang-han-lun",
+            "zeng2025"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "kampo",
+      "sintesi": "La formula Chorei-to è usata in Giappone nei disturbi del tratto urinario inferiore: due studi clinici giapponesi del 1988 e 1998 la descrivono, ma la composizione e il testo kampo classico non sono stati letti. Certezza media per l'uso clinico, non valutabile per l'origine tradizionale.",
+      "usi": [
+        {
+          "uso": "Formula Chorei-to per pollachiuria, dolore e disagio alla minzione (studio clinico non controllato su 30 pazienti); composizione della formula non letta, uso non attribuibile al solo Polyporus.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "horii1988"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "coreana",
+      "sintesi": "La formula Oryeongsan (equivalente del Wuling San) è citata come formula coreana in uno studio sulla fibrosi da alto glucosio in cellule mesangiali; il testo storico (Donguibogam) non è stato letto. Certezza bassa.",
+      "usi": [
+        {
+          "uso": "Formula Oryeongsan, di più erbe; l'uso non è attribuibile al solo Polyporus.",
+          "aree": [
+            "renale"
+          ],
+          "fonti": [
+            "yoon2015"
           ]
         }
       ]
     }
   ],
   "lacune": [
-    "Voce Zhuling nel Shennong Bencao Jing, Kampo (Chorei) e famiglia: da verificare su fonti primarie.",
-    "Distribuzione geografica e nome italiano non verificati.",
+    "Uso tradizionale: voce Zhuling nel Shennong Bencao Jing (la ricerca per titolo e riassunto in PubMed dà zero risultati), Mingyi Bielu, Bencao Gangmu, Farmacopea cinese, Honzo e Donguibogam non letti; nessun riscontro nelle fonti lette per tradizioni europea, ayurvedica, tibetana, unani, russa, sciamanica o locale.",
+    "Natura, sapore, meridiano, preparazione e dose tradizionali: non riportati nei riassunti letti.",
     "Il testo della Farmacopea della Repubblica Popolare Cinese non è stato consultato: la definizione di 豬苓 viene dagli standard di Hong Kong.",
-    "Oncologia: nessuno studio oncologico incluso. Una ricerca PubMed ampia (Polyporus umbellatus, tumori, studi clinici) non ha restituito studi pertinenti; la ricerca non è stata esaustiva e la letteratura preclinica (cellule e animali) non è stata esaminata."
+    "Nome italiano, nomi coreani e scrittura giapponese di chorei: non confermati. Autorità e nome accettato (Polyporus, Grifola, Dendropolyporus) da verificare su Index Fungorum o MycoBank.",
+    "Oncologia: nessuno studio clinico oncologico trovato; i dati sono in vitro, sul topo e su un nanocomposito. Una revisione cita l'uso del polisaccaride per tumori di polmone e fegato senza esiti nel riassunto.",
+    "Nessuno studio randomizzato recente sull'uomo; gli studi sul polisaccaride nell'epatite B sono datati.",
+    "Molti effetti sono attribuiti a formule di più erbe (Wuling San, Oryeongsan, Injinoryeong-San, Chorei-to): non separabili dal solo Polyporus.",
+    "Sicurezza in gravidanza, nei bambini e nell'insufficienza renale: nessun dato.",
+    "Un riassunto sul cancro riporta nel titolo la mammella e nel testo il carcinoma laringeo: da verificare.",
+    "Fonti lette solo come riassunto; alcuni riassunti sono troncati."
   ],
   "ricerca": {
     "composti": [
       {
         "slug": "polisaccaridi",
-        "nome": "Polisaccaridi di P. umbellatus (beta-glucano 1,3/1,6)",
+        "nome": "Polisaccaridi di P. umbellatus (PUP; beta-glucano 1,3/1,6)",
         "classe": "Polisaccaridi",
-        "note": "Principale componente bioattivo descritto nelle fonti."
+        "note": "Principale classe bioattiva. In Cina un preparato polisaccaridico è approvato come farmaco (capsule e iniezione) secondo una revisione. Il beta-glucano PUP-W-1 ha massa di 41,07 kDa.",
+        "fonti": [
+          "guo2019",
+          "gao2023"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Ergone (ergosta-4,6,8(14),22-tetraen-3-one)",
+        "classe": "Steroli",
+        "note": "Indicato come componente diuretico principale; contenuto da 2,13 a 59,17 µg/g secondo la provenienza. Citotossico su cellule HepG2 e più selettivo sulle cellule tumorali che su HUVEC (in vitro).",
+        "fonti": [
+          "zhao2009",
+          "zhao2010"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo e 5α,8α-epidiossi-ergosta-6,22-dien-3β-olo",
+        "classe": "Steroli",
+        "note": "Costituenti della frazione attiva contro l'iperuricemia nel topo.",
+        "fonti": [
+          "luo2026-42695241"
+        ]
       },
       {
         "slug": "polyporusterone",
-        "nome": "Polyporusterone B",
-        "classe": "Steroide",
-        "note": "Riduce le citochine infiammatorie in macrofagi e in topi con shock da LPS (preclinico)."
+        "nome": "Polyporusterone A, B ed E",
+        "classe": "Steroidi (classificazione del polyporusterone B discordante tra le fonti)",
+        "note": "B: riduce le citochine infiammatorie in macrofagi e in topi con shock da LPS (1, 5 e 10 µM in vitro). A: inibitore della xantina ossidasi. E: legame con CHEK1 in analisi in silico con validazione in vitro nel carcinoma epatocellulare.",
+        "fonti": [
+          "song2025",
+          "liu2024-37798938",
+          "huang2026"
+        ],
+        "onco": true
       }
     ],
     "meccanismi": [
       {
-        "testo": "Rassegne sui polisaccaridi descrivono estrazione, struttura e attività immunomodulanti; negli studi sul topo il beta-glucano riduce steatosi e fibrosi in un modello di steatoepatite, con effetto dipendente dal microbiota.",
+        "testo": "Rassegne sui polisaccaridi descrivono estrazione, struttura e attività immunomodulanti; nel topo il beta-glucano riduce steatosi e fibrosi nella steatoepatite con effetto dipendente da microbiota, acidi biliari e FXR. Il polisaccaride riduce erosione ossea, sinovite e infiammazione nell'artrite da collagene nel topo (vie Wnt/β-catenina e NF-κB).",
         "fonti": [
           "liu2021",
           "ren2025",
-          "gao2027"
+          "gao2027",
+          "gao2023",
+          "zheng2025"
         ]
+      },
+      {
+        "testo": "In cellule di carcinoma vescicale co-coltivate con macrofagi un polisaccaride omogeneo riduce la proliferazione e induce autofagia; in cellule tumorali e topi nudi l'estratto inibisce la via AKT e induce apoptosi. Dati preclinici.",
+        "fonti": [
+          "luo2024",
+          "tan2016"
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -120,32 +213,86 @@
         ]
       },
       {
+        "tipo": "revisione",
+        "sintesi": "Revisione di 11.703 casi clinici cinesi (oltre 100 pubblicazioni in 27 anni) con il polisaccaride, soprattutto nell'epatite B: il riassunto parla di efficacia convincente, ma gli esiti non sono quantificati e la qualità degli studi non è valutata; le combinazioni con vaccino, interferone, aciclovir e iRNA risultano migliori dei singoli farmaci.",
+        "fonti": [
+          "guo2019"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Chorei-to (formula kampo) in 30 pazienti con sintomi urinari bassi senza piuria, senza gruppo di controllo: efficacia totale 76,0% (pollachiuria 92,9%; dolore alla minzione 85,8%; disagio 85,7%), nessun effetto indesiderato. In 15 volontari sani per 3 giorni, Chorei-to non ha modificato i parametri urinari né inibito la cristallizzazione dell'ossalato di calcio. Formula, non Polyporus da solo.",
+        "fonti": [
+          "horii1988",
+          "yoshimura1998"
+        ]
+      },
+      {
         "tipo": "animale",
-        "sintesi": "Topi con fibrosi renale, artrite da collagene o steatoepatite: i polisaccaridi riducono danno, infiammazione e fibrosi; dosi non riportate negli abstract.",
+        "sintesi": "Topi: polisaccaridi riducono fibrosi renale, artrite da collagene e steatoepatite da dieta MCD (modelli diversi); frazione attiva riduce acido urico, creatinina e azoto ureico in topi con iperuricemia; polyporusterone B riduce le citochine nello shock da LPS. Le formule Wuling San e Injinoryeong-San hanno dati in ischemia cerebrale e steatoepatite (non attribuibili al solo Polyporus). Dosi e numero di animali spesso non nei riassunti.",
         "fonti": [
           "li2019",
           "zheng2025",
-          "gao2027"
+          "gao2023",
+          "gao2027",
+          "luo2026-42695241",
+          "song2025",
+          "li2025a-41214734",
+          "seo2025"
         ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali: ergone e altri steroidi citotossici su HepG2, Hep-2 e HeLa; polisaccaride su cellule MB49 (50, 100, 200 µg/mL); nanocomposito di polisaccaride e ossido di ferro con polarizzazione M1 dei macrofagi; un'analisi trascrittomica su 14 erbe mostra un effetto antitumorale significativo ma inferiore a quello di Pulsatilla chinensis. Cellule mesangiali di ratto: Oryeongsan (formula) riduce la fibrosi da alto glucosio.",
+        "fonti": [
+          "zhao2010",
+          "luo2024",
+          "liu2023",
+          "li2025b-40697880",
+          "yoon2015"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Tossicità: estratto acquoso, aberrazioni cromosomiche in vitro positive (cellule polmonari di criceto cinese, con e senza attivazione metabolica); test di Ames e micronucleo del midollo osseo nel topo ICR negativi; ratti F344 per 2 settimane a 500, 1000 e 2000 mg/kg al giorno senza mortalità né segni correlati al trattamento.",
+        "fonti": [
+          "kim2026"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su fitochimica, polisaccaridi e attività biologiche (diuretica, nefroprotettiva, antitumorale, immunostimolante, epatoprotettiva, antinfiammatoria): la maggior parte degli studi usa estratti grezzi su animali.",
+        "fonti": [
+          "zhao2013",
+          "he2022",
+          "gao2025-39885918",
+          "yang2026"
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
       {
         "area": "epatico",
         "livello": "clinica-preliminare",
-        "sintesi": "Un trial datato e una revisione del 2001 nell'epatite B cronica: segnali su marcatori virali, ma qualità bassa e raccomandazione contraria degli autori.",
+        "sintesi": "Studi datati e di bassa qualità nell'epatite B cronica (trial del 1993, revisione del 2001 contraria all'uso, revisione di casi clinici cinesi con esiti non quantificati); nel topo protezione nella steatoepatite.",
         "fonti": [
           "xiong1993",
-          "liu2001b"
+          "liu2001b",
+          "guo2019",
+          "gao2027"
         ]
       },
       {
         "area": "renale",
         "livello": "preclinica",
-        "sintesi": "Protezione renale nel topo; uso diuretico tradizionale in formule.",
+        "sintesi": "Protezione renale nel topo; uso diuretico tradizionale in formule; studio non controllato sulla formula Chorei-to nei disturbi urinari bassi.",
         "fonti": [
           "li2019",
-          "ren2025"
+          "ren2025",
+          "horii1988"
         ]
       },
       {
@@ -156,17 +303,39 @@
           "song2025",
           "zheng2025"
         ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione dell'acido urico nel topo con iperuricemia; inibizione della xantina ossidasi in vitro.",
+        "fonti": [
+          "luo2026-42695241",
+          "liu2024-37798938"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Dati in vitro, sul topo e su un nanocomposito; nessuno studio clinico oncologico.",
+        "fonti": [
+          "tan2016",
+          "luo2024",
+          "zhao2010"
+        ],
+        "onco": true
       }
     ],
     "limiti": [
-      "Prove umane datate (1993 e 2001) e di bassa qualità metodologica.",
-      "I trial usano combinazioni con altri farmaci, non il polisaccaride da solo.",
-      "Nessuno studio di tossicità o interazioni dedicato.",
-      "Distribuzione e classificazione da verificare."
+      "Prove sull'uomo datate e di bassa qualità metodologica (1993, 2001, revisione di casi clinici cinesi con esiti non quantificati).",
+      "Gli studi sull'epatite B usano combinazioni con altri farmaci, non il polisaccaride da solo.",
+      "Nessuno studio clinico oncologico; molti effetti sono attribuiti a formule di più erbe.",
+      "Un solo studio di tossicità, su estratto acquoso.",
+      "Dosi e numero di animali spesso non riportati; estratti grezzi e poco caratterizzati.",
+      "Fonti lette solo come riassunto."
     ]
   },
   "sicurezza": {
-    "sintesi": "Nelle revisioni sull'epatite B non sono stati osservati eventi avversi seri con i polisaccaridi, su trial di bassa qualità. Non esistono studi di tossicità dedicati.",
+    "sintesi": "Nelle revisioni sull'epatite B non sono stati osservati eventi avversi seri con i polisaccaridi (studi di bassa qualità). L'unico studio di tossicità (estratto acquoso) mostra genotossicità in vitro positiva per aberrazioni cromosomiche, test di Ames e micronucleo negativi, e nessun effetto correlato al trattamento nel ratto per 2 settimane; la rilevanza clinica della positività in vitro non è chiarita. Non ci sono dati su gravidanza, bambini e uso prolungato.",
     "controindicazioni": [
       {
         "testo": "Persone con ritenzione idrica da malattie renali o cardiache, o in terapia diuretica: non usare senza parere medico.",
@@ -175,13 +344,20 @@
       {
         "testo": "Gravidanza e allattamento: dati assenti; per precauzione se ne sconsiglia l'uso a scopo terapeutico.",
         "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: dati solo preclinici; non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
       }
     ],
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuno studio specifico trovato. L'assenza di dati non equivale a sicurezza: chiedere al medico, in particolare con diuretici.",
-        "fonti": []
+        "testo": "Nessuna interazione studiata. Per l'effetto diuretico tradizionale e per la positività in vitro al test delle aberrazioni cromosomiche è prudente parlarne con il medico, in particolare con i diuretici; l'assenza di dati non equivale a sicurezza.",
+        "fonti": [
+          "kim2026"
+        ]
       }
     ],
     "effettiAvversi": [
@@ -190,18 +366,36 @@
         "fonti": [
           "liu2001b"
         ]
+      },
+      {
+        "testo": "Genotossicità in vitro positiva (aberrazioni cromosomiche); Ames e micronucleo negativi; ratti per 2 settimane a 500-2000 mg/kg senza mortalità né segni correlati. Variazioni isolate di peso renale e ghiandola salivare e di CK non interpretate come avverse dagli autori.",
+        "fonti": [
+          "kim2026"
+        ]
+      },
+      {
+        "testo": "Con la formula Chorei-to nessun effetto indesiderato in uno studio su 30 pazienti; un'altra formula (Chorei-to-go-shimotsu-to) ha dato epigastralgia in 2 pazienti.",
+        "fonti": [
+          "horii1988"
+        ]
       }
     ],
-    "note": "Sclerozio raro e costoso: adulterazioni e identificazioni errate sono possibili."
+    "note": "Sclerozio raro e costoso: adulterazioni e identificazioni errate sono possibili. Nessuna fonte letta documenta lo scambio con altre specie, incluso Grifola frondosa (maitake)."
   },
   "termini": [
     "drenaggio-umidita",
     "polisaccaridi",
-    "beta-glucani"
+    "beta-glucani",
+    "steroli",
+    "ergosterolo",
+    "polyporusterone"
   ],
   "slug": "polyporus-umbellatus",
-  "notaTassonomica": " Gli standard di Hong Kong definiscono Zhuling (豬苓) come lo sclerozio di Polyporus umbellatus e richiedono controlli su metalli pesanti, pesticidi e micotossine e un contenuto minimo di ergosterolo dello 0,070%.",
+  "notaTassonomica": "Gli standard di Hong Kong definiscono Zhuling (豬苓) come lo sclerozio di Polyporus umbellatus e richiedono controlli su metalli pesanti, pesticidi e micotossine e un contenuto minimo di ergosterolo dello 0,070%. Una revisione scrive la famiglia come Polygonaceae, quasi certamente un errore: altre due fonti riportano Polyporaceae. La distinzione da Grifola frondosa (maitake, scheda a parte) non è trattata nelle fonti lette: i dati su G. frondosa non sono attribuiti a questa scheda. Preparazioni di polisaccaridi di Ganoderma e Polyporus in miscela (3:1) non sono attribuite al solo Polyporus.",
   "fontiNota": [
-    "hkcmms-zhuling"
+    "hkcmms-zhuling",
+    "guo1996",
+    "patriarca2026",
+    "zhao2013"
   ]
 }

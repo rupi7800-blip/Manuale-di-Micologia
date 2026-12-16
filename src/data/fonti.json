@@ -11006,5 +11006,741 @@
     "pmid": "31448150",
     "verifica": "pubmed",
     "id": "ogbole2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Chen H, Tian T, Miao H, Zhao YY. Traditional uses, fermentation, phytochemistry and pharmacology of Phellinus linteus: A review. Fitoterapia. 2016;113:6-26.",
+    "anno": "2016",
+    "doi": "10.1016/j.fitote.2016.06.009",
+    "pmid": "27343366",
+    "verifica": "pubmed",
+    "id": "chen2016-27343366"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zhu T, Kim SH, Chen CY. A medicinal mushroom: Phellinus linteus. Curr Med Chem. 2008;15(13):1330-5.",
+    "anno": "2008",
+    "doi": "10.2174/092986708784534929",
+    "pmid": "18537612",
+    "verifica": "pubmed",
+    "id": "zhu2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Oh KK, Adnan M, Cho DH. Active ingredients and mechanisms of Phellinus linteus (grown on Rosa multiflora) for alleviation of type 2 diabetes mellitus through network pharmacology. Gene. 2021;768:145320.",
+    "anno": "2021",
+    "doi": "10.1016/j.gene.2020.145320",
+    "pmid": "33248199",
+    "verifica": "pubmed",
+    "id": "oh2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Qin D, Han S, Liu M, Guo T, Hu Z, Zhou Y, et al. Polysaccharides from Phellinus linteus: A systematic review of their extractions, purifications, structures and functions. Int J Biol Macromol. 2023;230:123163.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.123163",
+    "pmid": "36623622",
+    "verifica": "pubmed",
+    "id": "qin2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Kou F, Mei Y, Wang W, Wei X, Xiao H, Wu X. Phellinus linteus polysaccharides: A review on their preparation, structure-activity relationships, and drug delivery systems. Int J Biol Macromol. 2024;258(Pt 1):128702.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2023.128702",
+    "pmid": "38072341",
+    "verifica": "pubmed",
+    "id": "kou2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu J, Mei Y, Zhang H, et al. Ameliorative effect of an acidic polysaccharide from Phellinus linteus on ulcerative colitis in a DSS-induced mouse model. Int J Biol Macromol. 2024;265:130959.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.130959",
+    "pmid": "38499127",
+    "verifica": "pubmed",
+    "id": "hu2024-38499127"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li TJ, Lin TW, Lu TY, Tseng CK, Lin CK, Chu HT, et al. Phellinus linteus mycelia extract in COVID-19 prevention and identification of its key metabolic compounds profiling using UPLC-QTOF-MS/MS spectrometry. Fitoterapia. 2023;171:105695.",
+    "anno": "2023",
+    "doi": "10.1016/j.fitote.2023.105695",
+    "pmid": "37797793",
+    "verifica": "pubmed",
+    "id": "li2023-37797793"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Min GJ, Ki DW, Kim SH, Choi DC, Yun BS, Kang HW. Anti-inflammatory and anticancer effects of the styrylpyrone-class polyphenol hypholomine B from Tropicoporus linteus (syn. Phellinus linteus) HN00K9. Nat Prod Res. 2026. Volume e pagine da verificare.",
+    "anno": "2026",
+    "doi": "10.1080/14786419.2026.2696938",
+    "pmid": "42398043",
+    "verifica": "pubmed",
+    "id": "min2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chao W, Deng JS, Li PY, Kuo YH, Huang GJ. Inotilone from Inonotus linteus suppresses lung cancer metastasis in vitro and in vivo through ROS-mediated PI3K/AKT/MAPK signaling pathways. Sci Rep. 2019;9:2344.",
+    "anno": "2019",
+    "doi": "10.1038/s41598-019-38959-z",
+    "pmid": "30787353",
+    "verifica": "pubmed",
+    "id": "chao2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang SC, Wang PW, Kuo PC, et al. Hepatoprotective principles and other chemical constituents from the mycelium of Phellinus linteus. Molecules. 2018;23:1705.",
+    "anno": "2018",
+    "doi": "10.3390/molecules23071705",
+    "pmid": "30002357",
+    "verifica": "pubmed",
+    "id": "huang2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen F, Gong M, Weng D, et al. Phellinus linteus activates Treg cells via FAK to promote M2 macrophage polarization in hepatocellular carcinoma. Cancer Immunol Immunother. 2024;73:18.",
+    "anno": "2024",
+    "doi": "10.1007/s00262-023-03592-3",
+    "pmid": "38240856",
+    "verifica": "pubmed",
+    "id": "chen2024-38240856"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu K, Tan Z, Xin Y. Systematic evaluation of the anti-tumor effect of Phellinus linteus polysaccharide in thyroid carcinoma in vitro. Mol Biol Rep. 2022;49(4):2785-2793.",
+    "anno": "2022",
+    "doi": "10.1007/s11033-021-07090-6",
+    "pmid": "35079934",
+    "verifica": "pubmed",
+    "id": "yu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Ku YH, Kang JH, Lee H. Effects of Phellinus linteus extract on immunity improvement: A CONSORT-randomized, double-blinded, placebo-controlled trial. Medicine (Baltimore). 2022;101(34):e30226.",
+    "anno": "2022",
+    "doi": "10.1097/MD.0000000000030226",
+    "pmid": "36042633",
+    "verifica": "pubmed",
+    "id": "ku2022a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Ku YH, Kang JH. Efficacy of Phellinus linteus extract on immunity enhancement: A CONSORT-randomized, double-blind, placebo-controlled pilot trial. Medicine (Baltimore). 2022;101(40):e30829.",
+    "anno": "2022",
+    "doi": "10.1097/MD.0000000000030829",
+    "pmid": "36221338",
+    "verifica": "pubmed",
+    "id": "ku2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Kim J, Hong SS, Kim SH, Hwang HK, Kang CM. Perioperative clinical usage of Phellinus linteus as a nutraceutical for non-FOLFIRINOX-based postoperative adjuvant chemotherapy for resected pancreatic cancer: a retrospective cohort study. Integr Cancer Ther. 2025;24:15347354251353499.",
+    "anno": "2025",
+    "doi": "10.1177/15347354251353499",
+    "pmid": "40590265",
+    "verifica": "pubmed",
+    "id": "kim2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wei W, Huang J, Xie L, Xu Z, Lin C, Chen M. Phellinus linteus polysaccharides inhibit castration-resistant prostate cancer progression possibly via dual modulation of PIK3R1 and PGC-1α: a preclinical evaluation. Am J Cancer Res. 2026;16(2):520-539.",
+    "anno": "2026",
+    "doi": "10.62347/MJNQ6221",
+    "pmid": "41868659",
+    "verifica": "pubmed",
+    "id": "wei2026-41868659"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yamac M, Zeytinoglu M, Senturk H, Kartkaya K, Kanbak G, Bayramoglu G, et al. Effects of Black Hoof Medicinal Mushroom, Phellinus linteus (Agaricomycetes), Polysaccharide Extract in Streptozotocin-Induced Diabetic Rats. Int J Med Mushrooms. 2016;18(4):301-11.",
+    "anno": "2016",
+    "doi": "10.1615/IntJMedMushrooms.v18.i4.30",
+    "pmid": "27481296",
+    "verifica": "pubmed",
+    "id": "yamac2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu T, Zhao M, Zhang Y, et al. Polysaccharides from Phellinus linteus attenuate type 2 diabetes mellitus in rats via modulation of gut microbiota and bile acid metabolism. Int J Biol Macromol. 2024;262:130062.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.130062",
+    "pmid": "38340923",
+    "verifica": "pubmed",
+    "id": "liu2024-38340923"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song M, Park HJ. Anti-inflammatory effect of Phellinus linteus grown on germinated brown rice on dextran sodium sulfate-induced acute colitis in mice and LPS-activated macrophages. J Ethnopharmacol. 2014;154(2):311-8.",
+    "anno": "2014",
+    "doi": "10.1016/j.jep.2013.12.059",
+    "pmid": "24495471",
+    "verifica": "pubmed",
+    "id": "song2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yan GH, Choi YH. Phellinus linteus extract exerts anti-asthmatic effects by suppressing NF-κB and p38 MAPK activity in an OVA-induced mouse model of asthma. Immune Netw. 2014;14(2):107-15.",
+    "anno": "2014",
+    "doi": "10.4110/in.2014.14.2.107",
+    "pmid": "24851100",
+    "verifica": "pubmed",
+    "id": "yan2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li IC, Chan YL, Lu WT, et al. Phellinus linteus mycelia extracts show potent antiviral and immunomodulatory effects in H1N1 influenza virus-infected mice. Foods. 2025;14:4047.",
+    "anno": "2025",
+    "doi": "10.3390/foods14234047",
+    "pmid": "41375985",
+    "verifica": "pubmed",
+    "id": "li2025-41375985"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao L, Zheng L, Li Z, Jin M, Wang Q, Cheng J, et al. Phellinus linteus polysaccharides mediates acetaminophen-induced hepatotoxicity via activating AMPK/Nrf2 signaling pathways. Aging (Albany NY). 2022;14(17):6993-7002.",
+    "anno": "2022",
+    "doi": "10.18632/aging.204260",
+    "pmid": "36057264",
+    "verifica": "pubmed",
+    "id": "zhao2022-36057264"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ren X, Mei Q, Zhou Y, et al. Protective mechanism of polysaccharides from Phellinus linteus on H9c2 cardiomyocyte injury induced by hypoxia/reoxygenation. BMC Res Notes. 2025;18:263.",
+    "anno": "2025",
+    "doi": "10.1186/s13104-025-07308-x",
+    "pmid": "40598329",
+    "verifica": "pubmed",
+    "id": "ren2025-40598329"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kwon HK, Park HJ. Phellinus linteus grown on germinated brown rice inhibits IgE-mediated allergic activity through the suppression of FcεRI-dependent signaling pathway in vitro and in vivo. Evid Based Complement Alternat Med. 2019;2019:1485015.",
+    "anno": "2019",
+    "doi": "10.1155/2019/1485015",
+    "pmid": "31871471",
+    "verifica": "pubmed",
+    "id": "kwon2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Tee PYE, Krishnan T, Cheong XT, Maniam SAP, Looi CY, Ooi YY, et al. A review on the cultivation, bioactive compounds, health-promoting factors and clinical trials of medicinal mushrooms Taiwanofungus camphoratus, Inonotus obliquus and Tropicoporus linteus. Fungal Biol Biotechnol. 2024;11(1):7.",
+    "anno": "2024",
+    "doi": "10.1186/s40694-024-00176-3",
+    "pmid": "38987829",
+    "verifica": "pubmed",
+    "id": "tee2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Bentharavithana J, Islam T, Xu B. Medicinal mushrooms in colon cancer therapy: mechanisms of action of bioactive compounds and therapeutic potential. Int J Mol Sci. 2025;26(11):5304.",
+    "anno": "2025",
+    "doi": "10.3390/ijms26115304",
+    "pmid": "40508113",
+    "verifica": "pubmed",
+    "id": "bentharavithana2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Guo S, Xu J, Xiao P. [Advances in the study on the biological characteristics of Grifola umbellata (Pers. ex Fr.) Pilat]. Zhongguo Zhong Yao Za Zhi. 1996;21(9):515-7.",
+    "anno": "1996",
+    "pmid": "9772635",
+    "verifica": "pubmed",
+    "id": "guo1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Patriarca A, Ottaviani DJ, De Rosa M, et al. Metabolic profiling of Polyporus umbellatus (Pers.) Fr. Nat Prod Res. 2026;40(15):4661-4667.",
+    "anno": "2026",
+    "doi": "10.1080/14786419.2025.2559755",
+    "pmid": "40953213",
+    "verifica": "pubmed",
+    "id": "patriarca2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zhao YY. Traditional uses, phytochemistry, pharmacology, pharmacokinetics and quality control of Polyporus umbellatus (Pers.) Fries: a review. J Ethnopharmacol. 2013;149(1):35-48.",
+    "anno": "2013",
+    "doi": "10.1016/j.jep.2013.06.031",
+    "pmid": "23811047",
+    "verifica": "pubmed",
+    "id": "zhao2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhao YY, Zhao Y, Zhang YM, et al. Qualitative and quantitative analysis of the diuretic component ergone in Polyporus umbellatus by HPLC with fluorescence detection and HPLC-APCI-MS/MS. Pharmazie. 2009;64(6):366-70.",
+    "anno": "2009",
+    "pmid": "19618671",
+    "verifica": "pubmed",
+    "id": "zhao2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zeng Z, Lao B, Liu K, et al. Review of the Delay of Chronic Kidney Disease Progression by Wuling San on Improving Renal Fibrosis. Basic Clin Pharmacol Toxicol. 2025;137(2):e70071.",
+    "anno": "2025",
+    "doi": "10.1111/bcpt.70071",
+    "pmid": "40583511",
+    "verifica": "pubmed",
+    "id": "zeng2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Horii A, Maekawa M. [Clinical evaluation of chorei-to and chorei-to-go-shimotsu-to in patients with lower urinary tract symptoms]. Hinyokika Kiyo. 1988;34(12):2237-41.",
+    "anno": "1988",
+    "pmid": "3239529",
+    "verifica": "pubmed",
+    "id": "horii1988"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yoon JJ, Lee YJ, Lee SM, et al. Oryeongsan suppressed high glucose-induced mesangial fibrosis. BMC Complement Altern Med. 2015;15:30.",
+    "anno": "2015",
+    "doi": "10.1186/s12906-015-0542-6",
+    "pmid": "25880429",
+    "verifica": "pubmed",
+    "id": "yoon2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Guo Z, Zang Y, Zhang L. The efficacy of Polyporus Umbellatus polysaccharide in treating hepatitis B in China. Prog Mol Biol Transl Sci. 2019;163:329-360.",
+    "anno": "2019",
+    "doi": "10.1016/bs.pmbts.2019.03.012",
+    "pmid": "31030753",
+    "verifica": "pubmed",
+    "id": "guo2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao W, Zhang L, Wu J, et al. Extraction, characterization, and anti-nonalcoholic steatohepatitis activity of a (1,3)(1,6)-β-D-glucan from the Polyporus umbellatus (Pers.) Fries. Int J Biol Macromol. 2023;230:123252.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.123252",
+    "pmid": "36639082",
+    "verifica": "pubmed",
+    "id": "gao2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao YY, Chao X, Zhang Y, et al. Cytotoxic steroids from Polyporus umbellatus. Planta Med. 2010;76(15):1755-8.",
+    "anno": "2010",
+    "doi": "10.1055/s-0030-1249926",
+    "pmid": "20458671",
+    "verifica": "pubmed",
+    "id": "zhao2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Luo J, Chen XY, Jin RZ, et al. The Active Fraction From Polyporus umbellatus Against Hyperuricemia. Pharmazie. 2026;81(8):54200.",
+    "anno": "2026",
+    "doi": "10.31083/Pharmazie54200",
+    "pmid": "42695241",
+    "verifica": "pubmed",
+    "id": "luo2026-42695241"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Q, Zhuang S, Li S, et al. Rapid screening, isolation, and activity evaluation of potential xanthine oxidase inhibitors in Polyporus umbellatus and mechanism of action in the treatment of gout. Phytochem Anal. 2024;35(1):116-134.",
+    "anno": "2024",
+    "doi": "10.1002/pca.3279",
+    "pmid": "37798938",
+    "verifica": "pubmed",
+    "id": "liu2024-37798938"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang X, Gao R, Yu X, et al. Polyporusterone E, a Key Component of Polyporus umbellatus, as a Potential Regulator of CHEK 1 in Liver Cancer: Integrated Network Pharmacology, Bioinformatics, and Experimental Validation. Int J Mol Sci. 2026;27(13):5694.",
+    "anno": "2026",
+    "doi": "10.3390/ijms27135694",
+    "pmid": "42449966",
+    "verifica": "pubmed",
+    "id": "huang2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Luo S, Huang X, Li S, et al. Homogeneous Polyporus polysaccharide exerts anti-bladder cancer effects via autophagy induction. Pharm Biol. 2024;62(1):214-221.",
+    "anno": "2024",
+    "doi": "10.1080/13880209.2024.2316195",
+    "pmid": "38353262",
+    "verifica": "pubmed",
+    "id": "luo2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tan XL, Guo L, Wang GH. Polyporus umbellatus inhibited tumor cell proliferation and promoted tumor cell apoptosis by down-regulating AKT in breast cancer. Biomed Pharmacother. 2016;83:526-535.",
+    "anno": "2016",
+    "doi": "10.1016/j.biopha.2016.06.049",
+    "pmid": "27447121",
+    "verifica": "pubmed",
+    "id": "tan2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Yoshimura K, Miyake O, Okuyama A, et al. [Effect of chorei-to and gorei-san on calcium oxalate crystallization in human urine]. Hinyokika Kiyo. 1998;44(1):13-6.",
+    "anno": "1998",
+    "pmid": "9503201",
+    "verifica": "pubmed",
+    "id": "yoshimura1998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Tao D, Chen Y, et al. Wuling San ameliorates cerebral ischemia-reperfusion injury via suppression of the TRPM2/NLRP3 pathway. Eur J Med Res. 2025;30(1):1096.",
+    "anno": "2025",
+    "doi": "10.1186/s40001-025-03344-2",
+    "pmid": "41214734",
+    "verifica": "pubmed",
+    "id": "li2025a-41214734"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Seo HS, Kim HG, Joo H, et al. Injinoryeong-San attenuates metabolic dysfunction-associated steatohepatitis via regulation of YAP/TAZ-signaling pathway. J Ethnopharmacol. 2025;353(Pt A):120292.",
+    "anno": "2025",
+    "doi": "10.1016/j.jep.2025.120292",
+    "pmid": "40683423",
+    "verifica": "pubmed",
+    "id": "seo2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu T, Han T, Liu C, et al. Polyporus umbellatus polysaccharide iron-based nanocomposite for synergistic M1 polarization of TAMs and combinational anti-breast cancer therapy. Int J Biol Macromol. 2023;251:126323.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.126323",
+    "pmid": "37586629",
+    "verifica": "pubmed",
+    "id": "liu2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li M, Kim W, Jin H, et al. Anticancer effects and mechanisms of Pulsatilla chinensis, Bupleurum chinense and Polyporus umbellatus on human lung carcinoma and hepatoma cells. Comput Struct Biotechnol J. 2025;27:3066-3078.",
+    "anno": "2025",
+    "doi": "10.1016/j.csbj.2025.07.023",
+    "pmid": "40697880",
+    "verifica": "pubmed",
+    "id": "li2025b-40697880"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim YW, Park SM, Choi MS, et al. Toxicological Characterization of Polyporus umbellatus Extract: Genotoxicity and 2-Week Repeated-Dose Toxicity Study. J Med Food. 2026.",
+    "anno": "2026",
+    "doi": "10.1177/1096620X261481643",
+    "pmid": "42670976",
+    "verifica": "pubmed",
+    "id": "kim2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "He D, Ren Y, Hua X, et al. Phytochemistry and bioactivities of the main constituents of Polyporus umbellatus (Pers.) Fries. Phytomedicine. 2022;103:154196.",
+    "anno": "2022",
+    "doi": "10.1016/j.phymed.2022.154196",
+    "pmid": "35667259",
+    "verifica": "pubmed",
+    "id": "he2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Gao W, Xu Y, Chen W, et al. A systematic review of advances in preparation, structures, bioactivities, structural-property relationships, and applications of Polyporus umbellatus polysaccharides. Food Chem X. 2025;25:102161.",
+    "anno": "2025",
+    "doi": "10.1016/j.fochx.2025.102161",
+    "pmid": "39885918",
+    "verifica": "pubmed",
+    "id": "gao2025-39885918"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Yang M, Chen J, Chen Q, et al. Environmental and biotic regulation of sclerotial formation in Polyporus umbellatus: current evidence and future directions. World J Microbiol Biotechnol. 2026;42(12).",
+    "anno": "2026",
+    "doi": "10.1007/s11274-026-05415-w",
+    "pmid": "43043398",
+    "verifica": "pubmed",
+    "id": "yang2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Frings RA, Maciá-Vicente JG, Buße S, et al. Multilocus phylogeny- and fruiting feature-assisted delimitation of European Cyclocybe aegerita from a new Asian species complex and related species. Mycol Prog. 2020;19(10):1001-1016.",
+    "anno": "2020",
+    "doi": "10.1007/s11557-020-01599-z",
+    "pmid": "33046967",
+    "verifica": "pubmed",
+    "id": "frings2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Surup F, Hennicke F, Sella N, et al. New terpenoids from the fermentation broth of the edible mushroom Cyclocybe aegerita. Beilstein J Org Chem. 2019;15:1000-1007.",
+    "anno": "2019",
+    "doi": "10.3762/bjoc.15.98",
+    "pmid": "31164938",
+    "verifica": "pubmed",
+    "id": "surup2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Landi N, Pacifico S, Ragucci S, et al. Pioppino mushroom in southern Italy: an undervalued source of nutrients and bioactive compounds. J Sci Food Agric. 2017;97(15):5388-5397.",
+    "anno": "2017",
+    "doi": "10.1002/jsfa.8428",
+    "pmid": "28503801",
+    "verifica": "pubmed",
+    "id": "landi2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yong T, Chen S, Xie Y, et al. Hypouricemic Effects of Extracts From Agrocybe aegerita on Hyperuricemia Mice and Virtual Prediction of Bioactives by Molecular Docking. Front Pharmacol. 2018;9:498.",
+    "anno": "2018",
+    "doi": "10.3389/fphar.2018.00498",
+    "pmid": "29867500",
+    "verifica": "pubmed",
+    "id": "yong2018-29867500"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ragucci S, Landi N, Russo R, et al. Ageritin from Pioppino Mushroom: The Prototype of Ribotoxin-Like Proteins, a Novel Family of Specific Ribonucleases in Edible Mushrooms. Toxins (Basel). 2021;13(4):263 [pagina da verificare: ricavata dal DOI].",
+    "anno": "2021",
+    "doi": "10.3390/toxins13040263",
+    "pmid": "33917246",
+    "verifica": "pubmed",
+    "id": "ragucci2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lampitella E, Landi N, Oliva R, et al. Toxicity and membrane perturbation properties of the ribotoxin-like protein Ageritin. J Biochem. 2021;170(4):473-482.",
+    "anno": "2021",
+    "doi": "10.1093/jb/mvab062",
+    "pmid": "33993266",
+    "verifica": "pubmed",
+    "id": "lampitella2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Citores L, Ragucci S, Ferreras JM, et al. Ageritin, a Ribotoxin from Poplar Mushroom (Agrocybe aegerita) with Defensive and Antiproliferative Activities. ACS Chem Biol. 2019;14(6):1319-1327.",
+    "anno": "2019",
+    "doi": "10.1021/acschembio.9b00291",
+    "pmid": "31136705",
+    "verifica": "pubmed",
+    "id": "citores2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ragucci S, Castaldi S, Landi N, et al. Antifungal Activity of Ageritin, a Ribotoxin-like Protein from Cyclocybe aegerita Edible Mushroom, against Phytopathogenic Fungi. Toxins (Basel). 2023;15(9):578 [pagina da verificare: ricavata dal DOI].",
+    "anno": "2023",
+    "doi": "10.3390/toxins15090578",
+    "pmid": "37756004",
+    "verifica": "pubmed",
+    "id": "ragucci2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu C, Chen P, Pei L, et al. Agrocybe aegerita polysaccharide alleviates aspirin-associated gastric mucosal injury by regulating the NF-κB and Bax/Bcl-2 signaling pathways. Int J Biol Macromol. 2026;337(Pt 1):149514.",
+    "anno": "2026",
+    "doi": "10.1016/j.ijbiomac.2025.149514",
+    "pmid": "41365410",
+    "verifica": "pubmed",
+    "id": "wu2026-41365410"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Shui M, Zhang X, et al. Regulation of macrophage phenotypes via NF-κB/NLRP3 and HIF1α/p53 pathways by fuco-galactoglucan from Agrocybe aegerita. Int J Biol Macromol. 2025;322(Pt 2):146559.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.146559",
+    "pmid": "40784381",
+    "verifica": "pubmed",
+    "id": "li2025-40784381"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu W, Yu G, Yu W, et al. Autophagy Inhibits Apoptosis Induced by agrocybe aegerita Lectin in Hepatocellular Carcinoma. Anticancer Agents Med Chem. 2017;17(2):221-229.",
+    "anno": "2017",
+    "doi": "10.2174/1871520616666160404112645",
+    "pmid": "27039921",
+    "verifica": "pubmed",
+    "id": "liuW2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rotondo R, Ragucci S, Castaldo S, et al. Ageritin-The Ribotoxin-like Protein from Poplar Mushroom (Cyclocybe aegerita) Sensitizes Primary Glioblastoma Cells to Conventional Temozolomide Chemotherapy. Molecules. 2022;27(8):2385 [pagina da verificare: ricavata dal DOI].",
+    "anno": "2022",
+    "doi": "10.3390/molecules27082385",
+    "pmid": "35458581",
+    "verifica": "pubmed",
+    "id": "rotondo2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Atta A, Naveed M, Rahman MU, et al. Agrocybe cylindracea Polysaccharides Ameliorate DSS-Induced Colitis by Restoring Intestinal Barrier Function and Reprogramming Immune Homeostasis via the Gut-Liver Axis. Int J Mol Sci. 2025;26(14):6805.",
+    "anno": "2025",
+    "doi": "10.3390/ijms26146805",
+    "pmid": "40725052",
+    "verifica": "pubmed",
+    "id": "atta2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu Z, Huang R, Huang A, et al. Polysaccharide from Agrocybe cylindracea prevents diet-induced obesity through inhibiting inflammation mediated by gut microbiota and associated metabolites. Int J Biol Macromol. 2022;209(Pt A):1430-1438.",
+    "anno": "2022",
+    "doi": "10.1016/j.ijbiomac.2022.04.107",
+    "pmid": "35460750",
+    "verifica": "pubmed",
+    "id": "zhu2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin Y, Che T, Yin Y, et al. Lethal protein in mass consumption edible mushroom Agrocybe aegerita linked to strong hepatic toxicity. Toxicon. 2014;90:273-285.",
+    "anno": "2014",
+    "doi": "10.1016/j.toxicon.2014.08.066",
+    "pmid": "25173078",
+    "verifica": "pubmed",
+    "id": "jin2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu Z, Huang R, Liu W, et al. Whole Agrocybe cylindracea Prevented Obesity Linking with Modification of Gut Microbiota and Associated Fecal Metabolites in High-Fat Diet-Fed Mice. Mol Nutr Food Res. 2022;66(7):e2100897.",
+    "anno": "2022",
+    "doi": "10.1002/mnfr.202100897",
+    "pmid": "35092163",
+    "verifica": "pubmed",
+    "id": "zhu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu X, Wu L, Tong A, et al. Anti-Aging Effect of Agrocybe aegerita Polysaccharide through Regulation of Oxidative Stress and Gut Microbiota. Foods. 2022;11(23):3783.",
+    "anno": "2022",
+    "doi": "10.3390/foods11233783",
+    "pmid": "36496591",
+    "verifica": "pubmed",
+    "id": "liu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ji Y, Zheng MF, Ye SG. Agrocybe aegerita polysaccharide combined with chemotherapy improves tumor necrosis factor-α and interferon-γ levels in rat esophageal carcinoma. Dis Esophagus. 2013;26(8):859-863.",
+    "anno": "2013",
+    "doi": "10.1111/j.1442-2050.2012.01397.x",
+    "pmid": "22947091",
+    "verifica": "pubmed",
+    "id": "ji2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen Y, Jin Y, Wang W, et al. Preparation and antitumor activity of selenium nanocomposite stabilized by AAGL from Agerocybe aegerita [sic nel titolo]. Int J Biol Macromol. 2024;282(Pt 3):137002.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.137002",
+    "pmid": "39476918",
+    "verifica": "pubmed",
+    "id": "chen2024-39476918"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Landi N, Pacifico S, Ragucci S, et al. Purification, characterization and cytotoxicity assessment of Ageritin: The first ribotoxin from the basidiomycete mushroom Agrocybe aegerita. Biochim Biophys Acta Gen Subj. 2017;1861(5 Pt A):1113-1121.",
+    "anno": "2017",
+    "doi": "10.1016/j.bbagen.2017.02.023",
+    "pmid": "28232091",
+    "verifica": "pubmed",
+    "id": "landi2017b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Z, Chen K, Zhang K, et al. Agrocybe cylindracea fucoglucogalactan induced lysosome-mediated apoptosis of colorectal cancer cell through H3K27ac-regulated cathepsin D. Carbohydr Polym. 2023;319:121208.",
+    "anno": "2023",
+    "doi": "10.1016/j.carbpol.2023.121208",
+    "pmid": "37567726",
+    "verifica": "pubmed",
+    "id": "wang2023-37567726"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chien RC, Tsai SY, Lai EY. Antiproliferative Activities of Hot Water Extracts from Culinary-Medicinal Mushrooms, Ganoderma tsugae and Agrocybe cylindracea (Higher Basidiomycetes) on Cancer Cells. Int J Med Mushrooms. 2015;17(5):453-462.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i5.50",
+    "pmid": "26082984",
+    "verifica": "pubmed",
+    "id": "chien2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Petrović J, Glamočlija J, Milinčić DD, et al. Comparative Chemical Analysis and Bioactive Properties of Aqueous and Glucan-Rich Extracts of Three Widely Appreciated Mushrooms: Agaricus bisporus, Laetiporus sulphureus and Agrocybe aegerita. Pharmaceuticals (Basel). 2024;17(9):1153.",
+    "anno": "2024",
+    "doi": "10.3390/ph17091153",
+    "pmid": "39338316",
+    "verifica": "pubmed",
+    "id": "petrovic2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Koutrotsios G, Danezis G, Georgiou C, et al. Elemental Content in Pleurotus ostreatus and Cyclocybe cylindracea Mushrooms: Correlations with Concentrations in Cultivation Substrates and Effects on the Production Process. Molecules. 2020;25(9):2179.",
+    "anno": "2020",
+    "doi": "10.3390/molecules25092179",
+    "pmid": "32392710",
+    "verifica": "pubmed",
+    "id": "koutrotsios2020"
   }
 ]
