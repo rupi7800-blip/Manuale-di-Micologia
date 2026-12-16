@@ -1,0 +1,286 @@
+{
+  "nomeScientifico": "Lentinus tuber-regium",
+  "autoreTassonomico": "(Fr.) Fr. (da verificare: nei riassunti compare anche «Pleurotus tuber-regium (Fr.) Singer»)",
+  "famiglia": "da verificare (non riportata nei metadati letti)",
+  "sinonimi": [
+    {
+      "nome": "Pleurotus tuber-regium",
+      "nota": "(Fr.) Singer. Nome più frequente in PubMed; uno studio vietnamita lo indica come sinonimo di Lentinus tuber-regium. Da confermare con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "King tuber oyster mushroom"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "da verificare"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo che forma uno sclerozio sotterraneo. Non è sinonimo di Lignosus rhinocerotis (tiger milk mushroom, altro genere, anch'esso a sclerozio) né di Wolfiporia cocos (Fu Ling): i dati su queste specie non sono attribuiti a questa scheda. Il nome cinese «Lei Wan» indicato in origine per questa specie non è confermato da alcuna fonte letta, quindi non è riportato. Nomi italiano e giapponese non confermati.",
+  "fontiNota": [
+    "pieau2026",
+    "lau2015"
+  ],
+  "sintesi": "Fungo tropicale e subtropicale a sclerozio, saprotrofo del legno, mangiato e usato come medicina in Africa (in una indagine etnomicologica della RD Congo è il fungo selvatico più importante per sei comunità). La letteratura tradizionale scritta è molto scarsa nelle fonti lette. La ricerca moderna è su ratti, topi e cellule (protezione del fegato e del rene dal tetracloruro di carbonio, colite, glicemia e lipidi, una frazione proteica citotossica su cellule di mammella); non sono stati trovati studi sull'uomo.",
+  "ecologia": {
+    "habitat": "Legno morto: raccolto su un tronco morto di palma Raphia farinifera in foresta umida di bassa quota (Madagascar); raccolto in foresta pluviale della Tshopo (RD Congo).",
+    "substrato": "Saprotrofo su legno e lignocellulosa; in coltivazione su segatura e paglia di Rhodes grass.",
+    "distribuzione": "Fungo tropicale e subtropicale; documentato in Nigeria, Camerun, Madagascar, RD Congo e, come primo ritrovamento, in Vietnam.",
+    "coltivazione": "Coltivabile su segatura e paglia con produzione di sclerozi: rendimento biologico 8,8% su segatura e 47,6% su paglia nel ceppo selezionato Pt30. La formazione dello sclerozio è favorita da bassa temperatura, pH debolmente alcalino, stress osmotico e acqua ossigenata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Sclerozio",
+      "nota": "Parte principale usata come cibo e come medicina."
+    },
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Usato come fungo commestibile; un estratto antimicrobico è meno attivo di quello dello sclerozio."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi e polisaccaride extracellulare da coltura."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Uso come cibo e come medicina in Africa. Una indagine etnomicologica sul campo nella RD Congo (provincia di Tshopo, 160 informatori) lo indica come il fungo selvatico più importante per le sei comunità etniche intervistate (indice 1,9); un lavoro del 1977 sulla specie in Nigeria ne tratta l'uso alimentare e medicinale (soggetti: medicina tradizionale, Nigeria), ma il riassunto non è disponibile e il contenuto non è stato letto. Certezza media per l'uso alimentare e medicinale in RD Congo, bassa per la Nigeria. Nessuna fonte letta descrive preparazione, dose o disturbi trattati; nessun testo classico asiatico o europeo.",
+      "usi": [
+        {
+          "uso": "Cibo e medicina nelle comunità della RD Congo (Tshopo); usi medicinali specifici non descritti nel riassunto.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "milenge2018"
+          ]
+        },
+        {
+          "uso": "Fungo selvatico commestibile e medicinale in Nigeria (riassunto non disponibile).",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "oso1977"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale scritto: nessun testo classico letto (Shennong Bencao Jing, Bencao Gangmu, Farmacopea cinese, kampo, Donguibogam, ayurveda, tibetano, unani, europeo antico, russo, sciamanico): nessun riscontro nelle fonti PubMed lette; nessun uso in Ghana, nel Pacifico o in Malesia trovato per questa specie (i dati malesi riguardano Lignosus).",
+    "Preparazione, dose, disturbi trattati e nomi vernacolari africani: non trovati.",
+    "Oncologia: solo una frazione proteica su cellule in vitro; nessuno studio sull'uomo.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Nome cinese, famiglia e autore del basionimo: non confermati.",
+    "Gran parte degli studi nigeriani viene da un solo gruppo di ricerca con il modello del tetracloruro di carbonio.",
+    "Fonti lette solo come riassunto; la letteratura PubMed è più ampia (oltre 100 voci per Pleurotus tuber-regium) e ne ho letta una parte."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (PTRP, W-PTR, A-PTR)",
+        "classe": "Polisaccaridi",
+        "note": "Principali sostanze studiate: due polisaccaridi (in acqua e in alcali) a tripla elica, diversi per peso molecolare e monosaccaridi; attività antiossidante in vitro (radicale superossido eliminato all'85,7% e al 71,7% a 0,3 g/L).",
+        "fonti": [
+          "wu2013",
+          "wu2014"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Steroli",
+        "classe": "Steroli",
+        "note": "Resa di 1,16 mg/g dallo sclerozio.",
+        "fonti": [
+          "wang2025"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpeni totali",
+        "classe": "Triterpeni",
+        "note": "Legano i sali biliari; riducono i lipidi in larve di zebrafish con dieta grassa in modo dose-dipendente.",
+        "fonti": [
+          "wang2022-36141009"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteine citotossiche (PS60) e serina proteasi",
+        "classe": "Proteine",
+        "note": "La frazione PS60 ha IC50 0,75 ± 0,57 µg/mL su cellule di mammella MDA-MB-231 e un indice di selettività di 14 (in vitro).",
+        "fonti": [
+          "abdullah2022a",
+          "abdullah2022b"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Metaboliti secondari del micelio",
+        "classe": "Metaboliti",
+        "note": "Triptofolo, acido piroglutammico, sporol e acidi grassi identificati con GC-MS e LC-MS.",
+        "fonti": [
+          "staropoli2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel ratto con tetracloruro di carbonio lo sclerozio migliora la capacità antiossidante e riduce i marcatori di danno al fegato e al rene; le frazioni proteiche agiscono su apoptosi e ciclo cellulare in cellule di mammella in vitro. Sono dati di laboratorio e animali.",
+        "fonti": [
+          "okolo2020a",
+          "okolo2020b",
+          "okolo2018",
+          "abdullah2022a"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Sprague Dawley con tetracloruro di carbonio (3 mL/kg, 13 settimane, 10 per gruppo): sclerozio nel mangime a 100, 200 e 500 mg/kg riduce danni metabolici ed ematologici e migliora la capacità antiossidante; effetto epatoprotettivo (previene necrosi ed edema, senza valori numerici nel riassunto), nefroprotettivo e sul testicolo (motilità degli spermatozoi 54,33% con il solo tetracloruro contro 89,33% del controllo, invertita dal trattamento).",
+        "fonti": [
+          "okolo2020a",
+          "okolo2020b",
+          "okolo2018",
+          "okolo2016"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS: un polisaccaride del micelio migliora sintomi e danno intestinale, citochine e microbiota. Ratti diabetici (streptozotocina e dieta grassa) con 20 mg/kg per 8 settimane (n=40): minore glicemia a digiuno e HbA1c, insulina ripristinata, lipidi ridotti. Topi con dieta grassa: uno sterolo dello sclerozio riduce il peso corporeo del 17,2%, il peso del fegato del 30,9% e le LDL del 20,0% a dose alta.",
+        "fonti": [
+          "mo2024",
+          "huang2012",
+          "wang2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Gatti con ipertensione oculare da desametasone (n=12): lo sclerozio applicato per via topica riduce la pressione a 14,4 mmHg, come il latanoprost (15,6 mmHg); concentrazione non riportata. Capre alimentate 90 giorni con manioca trattata con il fungo (uso zootecnico): nessun effetto dannoso su sangue e biochimica.",
+        "fonti": [
+          "akinlabi2021",
+          "jiwuba2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule MDA-MB-231 (mammella): frazione proteica PS60 con IC50 0,75 µg/mL, effetto su apoptosi e ciclo cellulare, cellule MRC-5 normali come controllo. Polisaccaridi e polisaccaride extracellulare proteggono cellule epatiche di ratto dal paracetamolo; l'estratto di sclerozio ha attività antimicrobica (MIC 3,13 mg/mL sui funghi patogeni).",
+        "fonti": [
+          "abdullah2022a",
+          "abdullah2022b",
+          "bamigboye2019a",
+          "metsebing2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione sul fungo (come Pleurotus tuber-regium) tratta costituenti e attività antitumorali, ipocolesterolemizzanti, ipotensive, epatoprotettive, antimicrobiche, antiossidanti e prebiotiche: dati prevalentemente preclinici; nessun dato sull'uomo nel riassunto.",
+        "fonti": [
+          "lin2020"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione di fegato dal tetracloruro di carbonio nel ratto (un solo gruppo di ricerca).",
+        "fonti": [
+          "okolo2020a",
+          "okolo2020b"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Minore glicemia e lipidi in ratti diabetici e con dieta grassa.",
+        "fonti": [
+          "huang2012",
+          "wang2025"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità di una frazione proteica su cellule di mammella in vitro; nessun dato in vivo né sull'uomo.",
+        "fonti": [
+          "abdullah2022a",
+          "abdullah2022b"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Studi nigeriani quasi tutti dello stesso gruppo con un solo modello (tetracloruro di carbonio).",
+      "In molti studi animali dosi o numero di animali non sono nel riassunto.",
+      "I dati su Lignosus rhinocerotis e Wolfiporia cocos non sono attribuiti a questa specie.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo commestibile consumato in Africa. Nel topo l'estratto acquoso ha DL50 orale superiore a 5.000 mg/kg senza segni di tossicità in 14 giorni; non esistono studi sull'uomo. Il dato sul tetracloruro di carbonio è protettivo e non indica tossicità del fungo.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo studi su cellule. Non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipoglicemizzanti e ipolipemizzanti: un effetto additivo è solo un'ipotesi dai modelli animali; non verificato nell'uomo. Nessuna interazione con farmaci documentata.",
+        "fonti": [
+          "huang2012",
+          "wang2025"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Topo, estratto acquoso: DL50 orale superiore a 5.000 mg/kg, nessun segno di tossicità o morte in 14 giorni; ALT, AST, ALP, urea e creatinina non aumentano in modo significativo, mentre i globuli bianchi totali aumentano in modo significativo (il riassunto non lo discute). Il saggio fitochimico preliminare dello stesso estratto riporta alcaloidi e glicosidi cardiaci: rilevanza clinica non valutata.",
+        "fonti": [
+          "edoh2023"
+        ]
+      },
+      {
+        "testo": "Zebrafish: triterpeni tollerati fino a 500 µg/mL. Metalli pesanti nella polvere di sclerozio sotto i limiti ufficiali secondo uno studio su un eccipiente (limiti numerici non nel riassunto).",
+        "fonti": [
+          "wang2022-36141009",
+          "okoye2016"
+        ]
+      }
+    ],
+    "note": "Non sono stati trovati confronti di tossicità con altre specie né dati sul rischio di scambio con Lignosus o Wolfiporia."
+  },
+  "termini": [
+    "polisaccaridi",
+    "steroli",
+    "triterpenoidi",
+    "metaboliti-fungini"
+  ],
+  "slug": "lentinus-tuber-regium"
+}

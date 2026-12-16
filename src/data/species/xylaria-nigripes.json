@@ -1,0 +1,312 @@
+{
+  "nomeScientifico": "Xylaria nigripes",
+  "autoreTassonomico": "(Kl.) Sacc. (forma dei titoli PubMed; la forma «(Klotzsch) Cooke» non è confermata dalle fonti lette)",
+  "famiglia": "Xylariaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Wuling shen",
+      "Wuling capsule (prodotto a base di micelio fermentato)"
+    ],
+    "zh": [
+      {
+        "hanzi": "da verificare",
+        "pinyin": "Wulingshen"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Il Wulingshen di commercio è costituito da sclerozi di più specie di Xylaria (X. nigripes, X. neonigripes, X. rogersionigripes, X. subescharoidea, X. mianyangensis e altre, secondo uno studio tassonomico): l'identità della specie non è sempre certa. «Wuling powder» o «Wuling capsule» indicano il micelio fermentato di X. nigripes in alcuni studi; altri titoli con «Wuling powder» non dichiarano la specie e non sono attribuiti, e la formula YinChen Wuling è un'altra cosa. Nessun legame con Cordyceps è confermato. X. minima e X. longipes sono specie diverse: i dati su di esse non sono attribuiti. I nomi italiano, giapponese e i caratteri cinesi non sono confermati.",
+  "fontiNota": [
+    "ju2022",
+    "liang2025-40436127"
+  ],
+  "sintesi": "Fungo che forma sclerozi in nidi di termiti abbandonati (il «Wulingshen» della medicina cinese), usato tradizionalmente per insonnia, depressione e traumi secondo le fonti moderne lette. Ha due studi randomizzati con il prodotto Wuling (depressione in pazienti con epilessia, positivo; insonnia, non diverso dal placebo) e una meta-analisi di 12 studi sulla depressione (utile soprattutto in aggiunta agli antidepressivi). Gli studi sono quasi tutti con il prodotto a base di micelio, non con lo sclerozio selvatico.",
+  "ecologia": {
+    "habitat": "Associato a nidi di termiti sotterranei abbandonati (Macrotermitinae), dove si formano sclerozi massicci; in uno studio è stato trovato nell'intestino della termite Odontotermes horni.",
+    "substrato": "Sclerozi formati in camere di nidi morti di termiti.",
+    "distribuzione": "Sclerozi usati come medicina segnalati nella pianura di Chengdu (Sichuan occidentale); campioni di teleomorfi raccolti a Taiwan. Distribuzione complessiva non letta.",
+    "coltivazione": "Corpi fruttiferi coltivati; micelio fermentato in coltura solida e sommersa per i prodotti Wuling. Ceppi coltivati diversi producono polisaccaridi diversi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Sclerozio massiccio (Wulingshen)",
+      "nota": "Forma tradizionale, da nidi di termiti abbandonati."
+    },
+    {
+      "parte": "Micelio fermentato",
+      "nota": "Base del prodotto Wuling capsule/powder usato negli studi clinici."
+    },
+    {
+      "parte": "Corpo fruttifero coltivato",
+      "nota": "Fonte di steroli, polisaccaridi e alcaloidi ergolinici isolati."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Usato come Wulingshen nella medicina tradizionale cinese. Le fonti moderne lette lo citano per insonnia, depressione e traumi, e come diuretico e tonico nervoso; una revisione recente gli attribuisce natura neutra, sapore dolce e i meridiani di cuore e rene. Nessun passo di un testo classico (Shennong Bencao Jing, Bencao Gangmu, Farmacopea) è stato letto: le indicazioni sono «citate da fonti moderne», il testo classico da verificare. Certezza media.",
+      "usi": [
+        {
+          "uso": "Insonnia, citata come trattamento tradizionale.",
+          "aree": [
+            "sonno-stress"
+          ],
+          "fonti": [
+            "chang2017",
+            "song2011",
+            "liaw2017"
+          ]
+        },
+        {
+          "uso": "Depressione, citata come trattamento tradizionale.",
+          "aree": [
+            "sonno-stress"
+          ],
+          "fonti": [
+            "chang2017",
+            "huang2019-30975503"
+          ]
+        },
+        {
+          "uso": "Traumi (citati come uso tradizionale); diuretico e tonico nervoso (un solo riassunto moderno, certezza bassa).",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "song2011",
+            "liaw2017",
+            "divate2017"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico originale letto (Shennong Bencao Jing, Mingyi Bielu, Xinxiu Bencao, Bencao Gangmu, Zhonghua Bencao, Farmacopea cinese): passi, dosi e preparazioni tradizionali da verificare; natura, sapore e meridiani vengono da una revisione moderna.",
+    "Kampo, Honzo, Donguibogam, ayurveda, tibetano, unani, europeo antico, russo, sciamanico, usi alimentari locali: nessun riscontro nelle fonti lette.",
+    "Oncologia: nessuno studio clinico o preclinico oncologico trovato con una ricerca dedicata.",
+    "Nome cinese in caratteri, «Leizhenzi» (compare come termine di ricerca in una revisione), nomi giapponese, coreano e italiano: non confermati.",
+    "GABA: nessun dato in X. nigripes; il dato nelle fonti riguarda X. minima.",
+    "Sicurezza: nessun dato di tossicità acuta o cronica per il solo X. nigripes; gravidanza, bambini, malattie di fegato e rene: nessun dato.",
+    "Fonti lette solo come riassunto; in vari studi animali dosi e numero di animali non sono riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (β-glucani ed eteropolisaccaridi)",
+        "classe": "Polisaccaridi",
+        "note": "Un glucano di 885,2 kDa e un eteropolisaccaride di 24,5 kDa hanno effetto antinfiammatorio sinergico su cellule RAW264.7; da due ceppi coltivati si sono ottenuti polisaccaridi di 853,8 kDa a tripla elica e di 14,7 kDa. Dati in vitro.",
+        "fonti": [
+          "jen2021",
+          "chen2018-29763701"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo perossido",
+        "classe": "Steroli",
+        "note": "Attività antinfiammatoria in vitro via NF-κB, iNOS e COX-2 in cellule RAW264.7.",
+        "fonti": [
+          "liaw2017"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "(R)-5-metilmellein",
+        "classe": "Isocumarine",
+        "note": "Componente principale del micelio fermentato; inibitore selettivo della MAO-A in vitro (l'analogo 13aR ha IC50 0,06 µM). Dato in vitro, non in vivo.",
+        "fonti": [
+          "huang2019-30975503"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Sesquiterpeni (nigriterpeni A-F; xylaribrasilaidi A-D)",
+        "classe": "Terpenoidi",
+        "note": "Alcuni inibiscono NO, iNOS e COX-2 in cellule BV-2 di microglia e altri hanno effetto neuroprotettivo in cellule PC12 contro il danno da glutammato; dati in vitro.",
+        "fonti": [
+          "chang2017",
+          "long2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Naftalenoni, resorcinoli e cromoni",
+        "classe": "Policheti",
+        "note": "Xylarinaps, xylarinigs e xylarichromone con effetto neuroprotettivo in cellule PC12 con deprivazione di ossigeno e glucosio, in vitro.",
+        "fonti": [
+          "li2021-33721798",
+          "li2022-33715538",
+          "li2024-35949107"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Alcaloidi ergolinici (xylanigriponi A-C, agroclavina)",
+        "classe": "Alcaloidi",
+        "note": "Valutati per citotossicità, acetilcolinesterasi e CETP; il riassunto non riporta esiti.",
+        "fonti": [
+          "hu2017"
+        ]
+      },
+      {
+        "slug": "melanine",
+        "nome": "Melanina fungina",
+        "classe": "Pigmenti",
+        "note": "A 10 µg/mL protegge cellule SH-SY5Y dall'acqua ossigenata in vitro.",
+        "fonti": [
+          "nguyen2026"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Polifenoli e flavonoidi",
+        "classe": "Fenoli",
+        "note": "L'estratto etanolico contiene flavonoidi 32,69 mg/g e fenoli 59,75 mg/g; nell'estratto acquoso epicatechina, catechina e acido p-cumarico.",
+        "fonti": [
+          "ko2009",
+          "song2011"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "In vitro il (R)-5-metilmellein inibisce selettivamente la MAO-A; nei topi con stress sociale cronico Wuling capsule agisce sull'asse ipotalamo-ipofisi-surrene tramite Nesfatin-1/NF-κB; nei ratti con privazione di sonno REM il fungo riduce il calo di p-CREB nell'ippocampo. Meccanismi in animali e cellule, non confermati nell'uomo.",
+        "fonti": [
+          "huang2019-30975503",
+          "zheng2025-39551280",
+          "zhao2014-24600489"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "RCT multicentrico in doppio cieco con placebo su 104 pazienti con epilessia e sintomi depressivi, per 12 settimane (completarono 81): risposta alla depressione 51,3% (39/76) contro 35,7% con placebo (P=0,002 per l'esito primario); nessuna differenza sulla frequenza delle crisi; migliorata la qualità di vita; eventi avversi per lo più lievi e simili fra i gruppi.",
+        "fonti": [
+          "peng2015"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "RCT multicentrico in doppio cieco su 186 pazienti con insonnia (94 con Wuling capsule, 92 placebo) per 4 settimane più 2 di controllo: l'indice di qualità del sonno (PSQI) migliora in entrambi i gruppi senza differenza significativa fra Wuling e placebo; eventi avversi 10,10% contro 6,73% (non significativo). Gli autori concludono che servono altri studi.",
+        "fonti": [
+          "lin2013-23178661"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 12 RCT (880 pazienti) su Wuling capsule nella depressione maggiore: da sola non differisce dagli antidepressivi; in associazione con antidepressivi (sertralina, mianserina, mirtazapina, paroxetina) migliora di più la monoterapia (SMD −0,46; P=0,001), con risposta 68,4% contro 56,0% (RR 1,23) e remissione 46,5% contro 34,5% (RR 1,35); meno reazioni avverse. Due ulteriori meta-analisi cinesi sull'insonnia includono Wuling capsule fra le formule studiate, ma il dato per Wuling non è separabile nei riassunti.",
+        "fonti": [
+          "zheng2016",
+          "li2025-40826721",
+          "sun2027"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con privazione di sonno REM per 72 ore: migliore memoria spaziale e meno calo di p-CREB nell'ippocampo. Topi con stress sociale cronico: meno comportamenti simili a depressione e ansia con Wuling capsule. Topi con impotenza appresa: Wuling powder per 2 settimane riduce i sintomi nei test comportamentali. Topi con epatotossicità da tetracloruro di carbonio: effetti protettivi dell'estratto acquoso. Dosi e numero di animali per lo più non nei riassunti.",
+        "fonti": [
+          "zhao2014-24600489",
+          "zheng2025-39551280",
+          "li2016-27063986",
+          "song2011"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antinfiammatoria e immunomodulante in macrofagi (RAW264.7, cellule peritoneali), antiossidante e antiradicalica, neuroprotettiva in cellule PC12 e BV-2; inibizione della MAO-A.",
+        "fonti": [
+          "jen2021",
+          "liaw2017",
+          "ko2011a",
+          "ko2009",
+          "huang2019-30975503",
+          "chang2017"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "sonno-stress",
+        "livello": "clinica-preliminare",
+        "sintesi": "Depressione: un RCT in pazienti con epilessia e una meta-analisi di 12 RCT mostrano beneficio soprattutto in aggiunta agli antidepressivi; insonnia: un RCT senza differenza dal placebo. Studi quasi tutti con il prodotto a base di micelio e di qualità da valutare.",
+        "fonti": [
+          "peng2015",
+          "zheng2016",
+          "lin2013-23178661"
+        ]
+      }
+    ],
+    "limiti": [
+      "Solo due RCT primari (uno positivo sulla depressione in pazienti con epilessia, uno nullo sull'insonnia) e meta-analisi di studi cinesi di qualità non valutata nei riassunti.",
+      "Gli studi clinici usano il prodotto Wuling (micelio fermentato), non lo sclerozio tradizionale.",
+      "Identità della specie non sempre chiara: il Wulingshen di commercio proviene da più specie di Xylaria.",
+      "In molti studi animali dosi o numero di animali non sono nel riassunto.",
+      "Nessuno studio oncologico.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Negli studi clinici letti gli eventi avversi sono per lo più lievi e simili al placebo; nell'insonnia 10,10% contro 6,73%, non significativo. Non esistono dati di tossicità acuta o cronica per il solo fungo; un prodotto commerciale con Xylaria (miscela con altre piante) non ha mostrato tossicità a 90 giorni fino a 4.500 mg/kg al giorno nei ratti, ma gli autori hanno legami con l'azienda e il dato non riguarda il fungo da solo.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, bambini, malattie di fegato e rene: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Chi usa antidepressivi: nelle meta-analisi Wuling è stato studiato in aggiunta, ma non esistono studi di interazione; parlarne con il medico prima di aggiungerlo o sospendere farmaci.",
+        "fonti": [
+          "zheng2016"
+        ]
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Antidepressivi (sertralina, mianserina, mirtazapina, paroxetina): negli RCT è stato dato in aggiunta con beneficio; non esistono studi farmacocinetici o di interazione. L'inibizione della MAO-A è stata osservata solo in vitro con un composto isolato e non è un'interazione documentata nell'uomo.",
+        "fonti": [
+          "zheng2016",
+          "huang2019-30975503"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "RCT nei pazienti con epilessia: eventi avversi per lo più lievi, senza differenze fra i gruppi. RCT sull'insonnia: eventi avversi 10,10% contro 6,73% (non significativo). Meta-analisi sulla depressione: meno reazioni avverse degli antidepressivi in monoterapia.",
+        "fonti": [
+          "peng2015",
+          "lin2013-23178661",
+          "zheng2016"
+        ]
+      },
+      {
+        "testo": "Un prodotto commerciale con miscela di micelio di X. nigripes, Cuscuta chinensis e Panax notoginseng non ha provocato tossicità a 90 giorni fino a 4.500 mg/kg al giorno nel ratto; gli autori sono legati all'azienda produttrice e non riguarda il fungo da solo.",
+        "fonti": [
+          "shanmugasundaram2026"
+        ]
+      }
+    ],
+    "note": "Il rischio più documentato non è una tossicità intrinseca ma l'identità: il Wulingshen di commercio è composto da più specie di Xylaria e i prodotti commerciali differiscono per attività. Il rischio da acido bongkrekico riguarda altri funghi (Auricularia deteriorata), non Xylaria."
+  },
+  "termini": [
+    "polisaccaridi",
+    "ergosterolo",
+    "metaboliti-fungini",
+    "melanine",
+    "fenoli",
+    "natura-neutra",
+    "sapore-dolce",
+    "meridiano-cuore",
+    "meridiano-rene"
+  ],
+  "slug": "xylaria-nigripes"
+}

@@ -1,0 +1,220 @@
+{
+  "nomeScientifico": "Calvatia gigantea",
+  "autoreTassonomico": "(Batsch) Lloyd (da verificare: nei titoli compare anche «Langermannia gigantea (Batsch: Pers.) Rostk.»)",
+  "famiglia": "Lycoperdaceae (Agaricales)",
+  "sinonimi": [
+    {
+      "nome": "Langermannia gigantea",
+      "nota": "Nome che compare nel titolo di uno studio sullo sviluppo della gleba; la sinonimia completa con Calvatia gigantea non è riassunta nelle fonti lette: da verificare con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Giant puffball"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il puffball gigante. Non è confermato in PubMed il nome «Lycoperdon giganteum» (le ricerche con quel nome restituiscono gli stessi articoli per mappatura dei termini, non una prova indipendente). Nomi italiani come «calvacina» o «calvatina» non sono confermati. Il nome cinese «Ma Bo» designa, nelle fonti lette, la polvere di Lasiosphaera fenzlii; il suo rapporto con Calvatia gigantea non è confermato e va verificato in una farmacopea cinese o nei testi classici: i dati su L. fenzlii non sono attribuiti a questa scheda. Calvatia craniiformis, C. nipponica, C. excipuliformis e Calostoma sono specie diverse: i loro dati sono esclusi.",
+  "fontiNota": [
+    "gube2007",
+    "krakhmalnyi2023",
+    "cicha2024"
+  ],
+  "sintesi": "Grande puffball commestibile, citato come fungo edule e medicinale in medicina tradizionale; una fonte moderna ne descrive l'uso per le ferite nella medicina cinese. Non è stato trovato in PubMed alcun riscontro dell'uso emostatico o antisettico tradizionale dei puffball in Europa e in America del Nord per questa specie, né alcun testo classico. La ricerca è preclinica: un estratto topico accelera la guarigione di ferite diabetiche nel topo, un estratto metanolico riduce la glicemia nel ratto (ma la specie dello studio è incerta), un estratto agisce su cellule di cancro del polmone in vitro. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti (da verificare).",
+    "substrato": "Da verificare.",
+    "distribuzione": "Fungo selvatico commestibile segnalato in Pakistan nord-occidentale e in Turchia; la presenza in Israele non è confermata per questa specie.",
+    "coltivazione": "Non documentata nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Usato per estratti e polisaccaridi."
+    },
+    {
+      "parte": "Basidiospore",
+      "nota": "Usate come particelle di riferimento per i conteggi cellulari: non è un uso medicinale."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una fonte moderna del 2024 lo descrive come usato nella medicina tradizionale cinese per il trattamento delle ferite, senza forma, dose o preparazione nel riassunto; il testo classico cinese non è stato letto. Una revisione lo definisce fungo edule e medicinale di valore tradizionale senza specificare gli usi. Certezza media-bassa.",
+      "usi": [
+        {
+          "uso": "Trattamento delle ferite, secondo una fonte moderna (testo classico non letto).",
+          "aree": [
+            "cutaneo"
+          ],
+          "fonti": [
+            "ding2024"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in PubMed dell'uso emostatico o antisettico dei puffball in Europa, America del Nord e Cina per questa specie; nessun testo classico letto (Shennong Bencao Jing, Bencao Gangmu, Zhonghua Bencao, Farmacopea cinese, Dioscoride, Plinio, erbari rinascimentali, Donguibogam, Honzo): da cercare in edizioni storiche.",
+    "Una fonte sulla medicina popolare dei Khanty (Siberia) cita un «puff-ball» senza indicare la specie: non attribuita.",
+    "Natura, sapore e meridiano secondo la medicina cinese, preparazione e dose tradizionali: non trovati.",
+    "Nomi italiano, cinese e giapponese: non confermati. Rapporto con «Ma Bo»: da verificare.",
+    "Oncologia: solo uno studio su cellule di carcinoma polmonare in vitro; nessun dato sull'uomo.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Ecologia, habitat e substrato: non descritti nelle fonti lette.",
+    "Metalli pesanti e allergie: nessun dato per questa specie nei riassunti letti.",
+    "Fonti lette solo come riassunto; alcuni riassunti sono troncati o assenti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride CGPA1",
+        "classe": "Polisaccaridi",
+        "note": "Omogeneo e idrosolubile, 11,69 kDa, isolato dal corpo fruttifero; riassunto troncato, composizione monosaccaridica non letta.",
+        "fonti": [
+          "meng2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Amminoacidi liberi",
+        "classe": "Amminoacidi",
+        "note": "Totale 199,65 mg/100 g; essenziali 113,69 mg/100 g; non essenziali 85,96 mg/100 g (UPLC-MS/MS).",
+        "fonti": [
+          "kivrak2014"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Polifenoli e altri composti",
+        "classe": "Fenoli",
+        "note": "Composizione chimica e attività antiossidante in un campione turco; i valori non sono nel riassunto troncato.",
+        "fonti": [
+          "kivrak2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Nanoparticelle d'argento da estratto",
+        "classe": "Altro",
+        "note": "Preparate dall'estratto di C. gigantea e di Mycena leaiana, con attività antibatterica in vitro su patogeni multiresistenti; il composto attivo non è identificato.",
+        "fonti": [
+          "khan2023"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo diabetico l'estratto topico riduce IL-1β e TNF-α nella ferita e modifica il microbioma della ferita; sulle cellule A549 l'estratto agisce su proteine del ciclo cellulare e dell'apoptosi (CCND1, CCND2, CDK4, p21, Akt, Bax, Bcl-2, p53, caspasi-3 e -9). Dati preclinici.",
+        "fonti": [
+          "ding2024",
+          "eroglu2016"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi db/db diabetici: un estratto topico accelera la guarigione delle ferite, favorisce la riepitelizzazione, riduce IL-1β e TNF-α e modifica il microbioma della ferita (aumento di Escherichia-Shigella); dose e durata non riportate. Ratti con diabete da alloxano: un estratto metanolico riduce la glicemia del 29,3% a 400 mg/kg contro il 15% della glibenclamide a 5 mg/kg (IC50 in vitro sull'α-amilasi 0,46 µg/mL contro 45 µg/mL dell'acarbosio); la specie dello studio è però identificata morfologicamente come Lycoperdon umbrinum, con sequenza ITS al 98% con C. gigantea: identità da verificare.",
+        "fonti": [
+          "ding2024",
+          "ogbole2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule A549 di carcinoma del polmone: l'estratto inibisce la proliferazione (valori IC50 non letti, riassunto troncato). Nanoparticelle d'argento da estratto: attività antibatterica in vitro.",
+        "fonti": [
+          "eroglu2016",
+          "khan2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione sul puffball gigante riporta attività antiossidante, antitumorale, antimicrobica, antidiabetica e di guarigione delle ferite su dati prevalentemente sperimentali; nessuno studio sull'uomo citato nel riassunto.",
+        "fonti": [
+          "cicha2024"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cutaneo",
+        "livello": "preclinica",
+        "sintesi": "Guarigione accelerata di ferite diabetiche con estratto topico nel topo.",
+        "fonti": [
+          "ding2024"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della glicemia nel ratto con alloxano; identità della specie dello studio incerta.",
+        "fonti": [
+          "ogbole2019"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Inibizione della proliferazione di cellule A549 in vitro; nessun dato in vivo né sull'uomo.",
+        "fonti": [
+          "eroglu2016"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Studi preclinici con dosi spesso non riportate nel riassunto.",
+      "Identità della specie incerta in uno studio antidiabetico.",
+      "Nessun riscontro dell'uso emostatico o antisettico tradizionale in PubMed.",
+      "Riassunti troncati o assenti in alcune fonti; fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Descritto come fungo selvatico commestibile in Pakistan e in Turchia. Nelle fonti lette non esistono studi sull'uomo né dati di tossicità, di allergia o di metalli per questa specie; i puffball si confondono con altre specie.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: solo uno studio su cellule in vitro. Non usare estratti al posto delle cure né insieme ad esse senza parlarne con l'oncologo.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata. Il riassunto sul ratto diabetico confronta l'estratto con la glibenclamide ma non studia l'associazione.",
+        "fonti": [
+          "ogbole2019"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso o dato di tossicità riportato per questa specie nei riassunti letti.",
+        "fonti": []
+      }
+    ],
+    "note": "Rischio di scambio: i puffball si confondono facilmente fra loro (una fonte cita la difficoltà di classificazione morfologica di altre specie) e uno studio con morfologia da Lycoperdon umbrinum aveva sequenza vicina a C. gigantea. Un lavoro su un'altra specie (C. excipuliformis) tratta l'inalazione delle spore: non è attribuito a questa scheda."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "calvatia-gigantea"
+}
