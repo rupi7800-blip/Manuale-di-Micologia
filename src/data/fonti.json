@@ -17497,5 +17497,164 @@
     "pmid": "6685576",
     "verifica": "pubmed",
     "id": "suzuki1983"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang M, Zhao P, Xiong M, et al. Antidiabetic activity of perylenequinonoid-rich extract from Shiraia bambusicola in KK-Ay mice with spontaneous type 2 diabetes mellitus. J Ethnopharmacol. 2016;191:71-81.",
+    "anno": "2016",
+    "doi": "10.1016/j.jep.2016.06.018",
+    "pmid": "27286915",
+    "verifica": "pubmed",
+    "id": "huang2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang T, Dong Z, Zhou D, et al. Structure and immunostimulating activity of a galactofuranose-rich polysaccharide from the bamboo parasite medicinal fungus Shiraia bambusicola. J Ethnopharmacol. 2020;257:112833.",
+    "anno": "2020",
+    "doi": "10.1016/j.jep.2020.112833",
+    "pmid": "32289476",
+    "verifica": "pubmed",
+    "id": "wang2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang S, Qiu D, Liu J, Li Z. Active components of fungus Shiraia bambusicola can specifically induce BGC823 gastric cancer cell apoptosis. Cell J. 2016;18(2):149-158.",
+    "anno": "2016",
+    "doi": "10.22074/cellj.2016.4309",
+    "pmid": "27540519",
+    "verifica": "pubmed",
+    "id": "zhang2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen Y, Zhang YX, Li MH, et al. Antiangiogenic activity of 11,11'-dideoxyverticillin, a natural product isolated from the fungus Shiraia bambusicola. Biochem Biophys Res Commun. 2005;329(4):1334-1342.",
+    "anno": "2005",
+    "doi": "10.1016/j.bbrc.2005.02.115",
+    "pmid": "15766573",
+    "verifica": "pubmed",
+    "id": "chen2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li T, Hou X, Deng H, et al. Liposomal hypocrellin B as a potential photosensitizer for age-related macular degeneration: pharmacokinetics, photodynamic efficacy, and skin phototoxicity in vivo. Photochem Photobiol Sci. 2015;14(5):972-981.",
+    "anno": "2015",
+    "doi": "10.1039/c4pp00412d",
+    "pmid": "25793654",
+    "verifica": "pubmed",
+    "id": "li2015b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhao N, Lin X, Qi SS, Luo ZM, Chen SL, Yan SZ. De novo transcriptome assembly in Shiraia bambusicola to investigate putative genes involved in the biosynthesis of hypocrellin A. Int J Mol Sci. 2016;17(3):311.",
+    "anno": "2016",
+    "doi": "10.3390/ijms17030311",
+    "pmid": "26927096",
+    "verifica": "pubmed",
+    "id": "zhao2016-26927096"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zhenjun D, Lown JW. Hypocrellins and their use in photosensitization. Photochem Photobiol. 1990;52(3):609-616.",
+    "anno": "1990",
+    "doi": "10.1111/j.1751-1097.1990.tb01807.x",
+    "pmid": "2284353",
+    "verifica": "pubmed",
+    "id": "dong1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou D, Li P, Dong Z, et al. Structure and immunoregulatory activity of β-d-galactofuranose-containing polysaccharides from the medicinal fungus Shiraia bambusicola. Int J Biol Macromol. 2019 (volume e pagine da verificare).",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.01.179",
+    "pmid": "30710588",
+    "verifica": "pubmed",
+    "id": "zhou2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shen WH, Cong RP, Li XP, et al. Effects of branched-chain amino acids on Shiraia perylenequinone production in mycelium cultures. Microb Cell Fact. 2023 (volume e pagine da verificare).",
+    "anno": "2023",
+    "doi": "10.1186/s12934-023-02066-6",
+    "pmid": "36964527",
+    "verifica": "pubmed",
+    "id": "shen2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Y, Chen G, Ma H, Guo M. Antiproliferative and Enzyme Docking Analysis of Engleromycin from Engleromyces goetzei. Molecules. 2019;24(1):166. [pagine non presenti nei metadati; 166 ricavato dal DOI, da verificare]",
+    "anno": "2019",
+    "doi": "10.3390/molecules24010166",
+    "pmid": "30621140",
+    "verifica": "pubmed",
+    "id": "zhang2019-30621140"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jun N, Yi-Ting C, Yu-Ting G, Cheng-Fa Z, Li-Juan L, Rong S, et al. Antioxidant, anti-inflammatory, and anticancer function of Engleromyces goetzei Henn aqueous extract on human intestinal Caco-2 cells treated with t-BHP. Food Sci Nutr. 2023;11(6):3450-3463. [ordine e cognomi degli autori da verificare: nei metadati il cognome risulta 'Jun', nome 'Ni']",
+    "anno": "2023",
+    "doi": "10.1002/fsn3.3335",
+    "pmid": "37324905",
+    "verifica": "pubmed",
+    "id": "jun2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Zhang L, Li GT, Li ZH, Dong ZJ, Li Y, Liu JK. Identification and Cytotoxic Activities of Two New Trichothecenes and a New Cuparane-Type Sesquiterpenoid from the Cultures of the Mushroom Engleromyces goetzii. Nat Prod Bioprospect. 2015;5(1):47-53.",
+    "anno": "2015",
+    "doi": "10.1007/s13659-014-0051-1",
+    "pmid": "25633363",
+    "verifica": "pubmed",
+    "id": "wang2015a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Zhang L, Wang F, Li ZH, Dong ZJ, Liu JK. New Diterpenes from Cultures of the Fungus Engleromyces goetzii and Their CETP Inhibitory Activity. Nat Prod Bioprospect. 2015;5(2):69-75.",
+    "anno": "2015",
+    "doi": "10.1007/s13659-015-0055-5",
+    "pmid": "25850378",
+    "verifica": "pubmed",
+    "id": "wang2015b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Liu JK. Secondary metabolites from higher fungi in China and their biological activity. Drug Discov Ther. 2007;1(2):94-103.",
+    "anno": "2007",
+    "pmid": "22504394",
+    "verifica": "pubmed",
+    "id": "liu2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Solek P, Shemedyuk N, Shemedyuk A, et al. Risk of wild fungi treatment failure: Phallus impudicus-induced telomere damage triggers p21/p53 and p16-dependent cell cycle arrest and may contribute to male fertility reduction in vitro. Ecotoxicol Environ Saf. 2021;209:111782.",
+    "anno": "2021",
+    "doi": "10.1016/j.ecoenv.2020.111782",
+    "pmid": "33321417",
+    "verifica": "pubmed",
+    "id": "solek2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Pranskuniene Z, Dauliute R, Pranskunas A, Bernatoniene J. Ethnopharmaceutical knowledge in Samogitia region of Lithuania: where old traditions overlap with modern medicine. J Ethnobiol Ethnomed. 2018;14(1):70.",
+    "anno": "2018",
+    "doi": "10.1186/s13002-018-0268-x",
+    "pmid": "30458833",
+    "verifica": "pubmed",
+    "id": "pranskuniene2018"
   }
 ]
