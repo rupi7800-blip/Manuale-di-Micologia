@@ -17566,12 +17566,13 @@
     "doi": "10.1111/j.1751-1097.1990.tb01807.x",
     "pmid": "2284353",
     "verifica": "pubmed",
-    "id": "dong1990"
+    "id": "dong1990",
+    "nota": "Autore come indicizzato da PubMed («Zhenjun D»); nel testo della scheda: «Zhenjun 1990»."
   },
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Zhou D, Li P, Dong Z, et al. Structure and immunoregulatory activity of β-d-galactofuranose-containing polysaccharides from the medicinal fungus Shiraia bambusicola. Int J Biol Macromol. 2019 (volume e pagine da verificare).",
+    "citazione": "Zhou D, Li P, Dong Z, et al. Structure and immunoregulatory activity of β-d-galactofuranose-containing polysaccharides from the medicinal fungus Shiraia bambusicola. Int J Biol Macromol. 2019;129:530-537.",
     "anno": "2019",
     "doi": "10.1016/j.ijbiomac.2019.01.179",
     "pmid": "30710588",
@@ -17580,8 +17581,8 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "preclinico",
-    "citazione": "Shen WH, Cong RP, Li XP, et al. Effects of branched-chain amino acids on Shiraia perylenequinone production in mycelium cultures. Microb Cell Fact. 2023 (volume e pagine da verificare).",
+    "categoria": "altro",
+    "citazione": "Shen WH, Cong RP, Li XP, et al. Effects of branched-chain amino acids on Shiraia perylenequinone production in mycelium cultures. Microb Cell Fact. 2023;22(1):57.",
     "anno": "2023",
     "doi": "10.1186/s12934-023-02066-6",
     "pmid": "36964527",
@@ -17591,7 +17592,7 @@
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Zhang Y, Chen G, Ma H, Guo M. Antiproliferative and Enzyme Docking Analysis of Engleromycin from Engleromyces goetzei. Molecules. 2019;24(1):166. [pagine non presenti nei metadati; 166 ricavato dal DOI, da verificare]",
+    "citazione": "Zhang Y, Chen G, Ma H, Guo M. Antiproliferative and Enzyme Docking Analysis of Engleromycin from Engleromyces goetzei. Molecules. 2019;24(1):166.",
     "anno": "2019",
     "doi": "10.3390/molecules24010166",
     "pmid": "30621140",
@@ -17601,12 +17602,13 @@
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Jun N, Yi-Ting C, Yu-Ting G, Cheng-Fa Z, Li-Juan L, Rong S, et al. Antioxidant, anti-inflammatory, and anticancer function of Engleromyces goetzei Henn aqueous extract on human intestinal Caco-2 cells treated with t-BHP. Food Sci Nutr. 2023;11(6):3450-3463. [ordine e cognomi degli autori da verificare: nei metadati il cognome risulta 'Jun', nome 'Ni']",
+    "citazione": "Jun N, Yi-Ting C, Yu-Ting G, Cheng-Fa Z, Li-Juan L, Rong S, et al. Antioxidant, anti-inflammatory, and anticancer function of Engleromyces goetzei Henn aqueous extract on human intestinal Caco-2 cells treated with t-BHP. Food Sci Nutr. 2023;11(6):3450-3463.",
     "anno": "2023",
     "doi": "10.1002/fsn3.3335",
     "pmid": "37324905",
     "verifica": "pubmed",
-    "id": "jun2023"
+    "id": "jun2023",
+    "nota": "Autori come indicizzati da PubMed (nomi cinesi con nome e cognome probabilmente invertiti); nel testo della scheda: «Jun 2023»."
   },
   {
     "tipo": "moderna",
@@ -17649,7 +17651,7 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "osservazionale",
+    "categoria": "altro",
     "citazione": "Pranskuniene Z, Dauliute R, Pranskunas A, Bernatoniene J. Ethnopharmaceutical knowledge in Samogitia region of Lithuania: where old traditions overlap with modern medicine. J Ethnobiol Ethnomed. 2018;14(1):70.",
     "anno": "2018",
     "doi": "10.1186/s13002-018-0268-x",

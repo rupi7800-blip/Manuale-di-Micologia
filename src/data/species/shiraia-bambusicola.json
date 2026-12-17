@@ -11,7 +11,7 @@
   },
   "notaTassonomica": "Hypocrella bambusae è una specie diversa: molti studi sulle ipocrelline riguardano quella e i loro dati non vanno attribuiti a questa scheda. Rubroshiraia bambusae è un altro genere. I nomi comuni (per esempio cinese zhuhuang, 竹黄) non sono confermati dalle fonti lette.",
   "fontiNota": [],
-  "sintesi": "Fungo parassita dei rametti di bambù, il cui stroma è usato nella medicina tradizionale cinese per artrite, sciatica, bronchite e, più di recente descritto, diabete. Gli studi sono tutti preclinici: estratti e polisaccaridi attivano i macrofagi in provetta, un estratto ricco di pigmenti migliora la glicemia in topi diabetici, un composto isolato blocca la formazione di vasi in provetta e nel topo. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo parassita dei rametti di bambù, il cui stroma, secondo i riassunti moderni, è usato nella medicina tradizionale cinese per artrite, sciatica, bronchite e diabete. Gli studi sono tutti preclinici: polisaccaridi attivano i macrofagi in provetta, un estratto ricco di pigmenti migliora la glicemia in topi diabetici, un composto isolato blocca la formazione di vasi in provetta e nel topo. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Parassita dei rametti di bambù; lo stroma cresce sulla pianta ospite.",
     "substrato": "Bambù (riassunto di Wang 2020).",
@@ -25,17 +25,16 @@
     },
     {
       "parte": "Micelio in coltura",
-      "nota": "Fonte di ipocrelline e polisaccaridi negli studi di laboratorio (Zhao 2016; Shen 2023)."
+      "nota": "Usato negli studi di laboratorio come fonte di ipocrelline (Zhao 2016; Shen 2023)."
     }
   ],
   "forme": [
-    "corpo-fruttifero",
-    "estratto-acquoso"
+    "corpo-fruttifero"
   ],
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "I riassunti moderni lo descrivono come medicinale della medicina cinese per artrite reumatica, dolore addominale da freddo, sciatica, traumi, bronchite cronica e disturbi dell'infanzia (Wang 2020), pertosse e tracheite (Zhao 2016), e come farmaco «amaro e freddo» usato per il diabete (Huang 2016). Una rassegna del 1990 parla di «lunga storia» come medicinale tradizionale in Cina (Dong 1990). Non è citato alcun testo classico, né preparazione né dose.",
+      "sintesi": "I riassunti moderni lo descrivono come medicinale della medicina cinese per artrite reumatica, dolore addominale da freddo, sciatica, traumi, bronchite cronica e disturbi dell'infanzia (Wang 2020), pertosse e tracheite (Zhao 2016), e come farmaco «amaro e freddo» usato per il diabete (Huang 2016). Una rassegna del 1990 parla di «lunga storia» come medicinale tradizionale in Cina (Zhenjun 1990). Non è citato alcun testo classico, né preparazione né dose.",
       "usi": [
         {
           "uso": "Bronchite cronica, pertosse e tracheite",
@@ -65,7 +64,7 @@
     "Nomi italiano, inglese, cinese e giapponese: non confermati dalle fonti lette.",
     "Studi sull'uomo: nessuno trovato.",
     "Oncologia: solo studi in provetta e su animali; nessuna indicazione d'uso.",
-    "Ipocrelline e fotodinamica: la maggior parte degli studi non permette di dire che il composto provenga da questa specie e non da Hypocrella bambusae; per questo non sono usati qui.",
+    "Ipocrelline e fotodinamica: la maggior parte degli studi non permette di dire che il composto provenga da questa specie e non da Hypocrella bambusae; per questo non sono usati qui, salvo la rassegna del 1990 che cita le due specie insieme.",
     "Sicurezza: nessuno studio tossicologico sull'estratto del fungo."
   ],
   "ricerca": {
@@ -90,7 +89,7 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "11,11'-diidrossi-verticillina",
+        "nome": "11,11'-didesossiverticillina",
         "classe": "Metabolita fungino",
         "note": "Riportato dal riassunto come potente antitumorale in vitro e in vivo; inibisce la proliferazione di cellule endoteliali umane (HUVEC) con IC50 di 0,17 µM (stimolate da VEGF) e 0,39 µM (stimolate da siero).",
         "fonti": [
@@ -122,7 +121,7 @@
         ]
       },
       {
-        "testo": "11,11'-diidrossi-verticillina: riduce la proliferazione e la migrazione delle cellule endoteliali, ne blocca la formazione di tubuli e riduce la fosforilazione dei recettori del VEGF.",
+        "testo": "11,11'-didesossiverticillina: riduce la proliferazione e la migrazione delle cellule endoteliali, ne blocca la formazione di tubuli e riduce la fosforilazione dei recettori del VEGF.",
         "fonti": [
           "chen2005"
         ],
@@ -154,7 +153,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "11,11'-diidrossi-verticillina: blocca la crescita di vasi indotta da VEGF in un modello su gel in topi (Matrigel) e in anelli aortici di ratto, oltre che in provetta.",
+        "sintesi": "11,11'-didesossiverticillina: blocca la crescita di vasi indotta da VEGF in un modello su gel in topi (Matrigel) e in anelli aortici di ratto, oltre che in provetta.",
         "fonti": [
           "chen2005"
         ],
@@ -200,13 +199,13 @@
     ],
     "limiti": [
       "Nessuno studio sull'uomo.",
-      "Gli studi sulle ipocrelline spesso non distinguono la specie di origine (Shiraia o Hypocrella): non usati in questa scheda.",
+      "Gli studi sulle ipocrelline spesso non distinguono la specie di origine (Shiraia o Hypocrella): non usati in questa scheda, salvo la rassegna del 1990 che cita entrambe le specie.",
       "Gli usi tradizionali provengono da riassunti moderni, senza testi classici né dosi.",
       "Estratti e preparazioni degli studi non corrispondono a prodotti in commercio."
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessuno studio tossicologico sull'estratto. Le ipocrelline sono pigmenti fotosensibilizzanti (Li 2015, Dong 1990), ma i dati sulla fototossicità riguardano una formulazione liposomiale di ipocrellina B nel topo e non il fungo.",
+    "sintesi": "Nessuno studio tossicologico sull'estratto. Le ipocrelline sono pigmenti fotosensibilizzanti (Li 2015b, Zhenjun 1990), ma i dati sulla fototossicità riguardano una formulazione liposomiale di ipocrellina B nel topo e non il fungo.",
     "controindicazioni": [
       {
         "testo": "Dati non disponibili su gravidanza, allattamento, bambini e malattie del fegato o del rene.",
@@ -224,7 +223,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Nessun effetto avverso nell'uomo documentato. Una formulazione liposomiale di ipocrellina B a 4 mg/kg ha causato una reazione infiammatoria all'orecchio irradiato in 2 topi su 200 (Li 2015).",
+        "testo": "Nessun effetto avverso nell'uomo documentato. Una formulazione liposomiale di ipocrellina B a 4 mg/kg ha causato una reazione infiammatoria all'orecchio irradiato in 2 topi su 200 (Li 2015b).",
         "fonti": [
           "li2015b"
         ]

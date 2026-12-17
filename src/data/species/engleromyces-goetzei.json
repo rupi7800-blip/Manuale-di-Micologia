@@ -14,13 +14,13 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Engleromyces sinensis è una specie distinta: i suoi dati non vanno attribuiti a questa scheda. Nomi comuni non trovati nelle fonti lette.",
+  "notaTassonomica": "Engleromyces sinensis è una specie distinta: i suoi dati non vanno attribuiti a questa scheda. Dubbio non verificato: il fungo studiato in Cina (Tibet, Sichuan, Yunnan) con la grafia «goetzii» potrebbe non coincidere con quello del Kenya; la provenienza dei dati cinesi (Wang 2015a e 2015b) va confermata con una fonte tassonomica. Nomi comuni non trovati nelle fonti lette.",
   "fontiNota": [],
-  "sintesi": "Fungo che cresce sui culmi di bambù di montagna, noto negli studi per l'engleromicina, composto che in provetta blocca la crescita di cellule tumorali e inibisce la topoisomerasi II. Gli studi sono solo di laboratorio. Contiene anche tricoteceni (classe di micotossine) isolati da colture: per sicurezza va trattato come potenzialmente tossico. Nessuno studio sull'uomo e nessuna indicazione d'uso.",
+  "sintesi": "Fungo che cresce sui culmi di bambù di montagna, noto negli studi per l'engleromicina, composto che in provetta blocca la crescita di cellule tumorali e un saggio in provetta suggerisce che inibisca la topoisomerasi II. Gli studi sono solo di laboratorio. Le sue colture producono anche tricoteceni (classe di micotossine): per sicurezza va trattato come potenzialmente tossico. Nessuno studio sull'uomo e nessuna indicazione d'uso.",
   "ecologia": {
     "habitat": "Cresce naturalmente su culmi di bambù di montagna (riassunto di Wang 2015b).",
     "substrato": "Culmi di bambù.",
-    "distribuzione": "Zone di Tibet, Sichuan e Yunnan in Cina secondo Wang 2015a; Kenya secondo Zhang 2019, che lo definisce erba tradizionale.",
+    "distribuzione": "Tibet, Sichuan e Yunnan in Cina secondo Wang 2015a (identità della specie da confermare, vedi nota tassonomica); Kenya secondo Zhang 2019 (engleromicina), che lo definisce erba tradizionale.",
     "coltivazione": "Non documentata; i composti sono stati isolati da colture di micelio."
   },
   "partiUsate": [
@@ -35,11 +35,11 @@
   ],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: i riassunti moderni dicono solo che in Tibet, Sichuan e Yunnan è usato contro infezioni, infiammazioni e cancro (Wang 2015a), che in Kenya è «erba tradizionale usata per molti anni» (Zhang 2019) e che l'estratto acquoso è un «antico tè erbale» (Jun 2023), senza parte usata, preparazione o dose. Testi classici non letti.",
+    "Uso tradizionale: i riassunti moderni dicono solo che in Tibet, Sichuan e Yunnan è usato contro infezioni, infiammazioni e cancro (Wang 2015a), che in Kenya è «erba tradizionale usata per molti anni» (Zhang 2019 (engleromicina)) e che l'estratto acquoso è un «antico tè erbale» (Jun 2023), senza parte usata, preparazione o dose. Testi classici non letti.",
     "Oncologia: solo studi in provetta; nessuna indicazione d'uso.",
     "Studi su animali e sull'uomo: nessuno trovato.",
     "Tossicità: nessun dato; i tricoteceni isolati sono una classe di micotossine, il rischio non è valutato.",
-    "Famiglia, nomi comuni e sinonimi: non confermati dalle fonti registrate."
+    "Famiglia, nomi comuni e sinonimi: non confermati dalle fonti registrate. Identità della specie nel materiale cinese («goetzii») rispetto a quello del Kenya: non verificata."
   ],
   "ricerca": {
     "composti": [
@@ -47,7 +47,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Engleromicina",
         "classe": "Metabolita fungino",
-        "note": "Isolata da questo fungo nel 1980 secondo Zhang 2019. In provetta inibisce la crescita di cellule SGC-7901 (IC50 26,77 µM), HT-29 (7,73 µM), HeLa (7,00 µM) e A549 (3,14 µM) e inibisce la topoisomerasi II.",
+        "note": "Isolata da questo fungo nel 1980 secondo Zhang 2019 (engleromicina). In provetta inibisce la crescita di cellule SGC-7901 (IC50 26,77 µM), HT-29 (7,73 µM), HeLa (7,00 µM) e A549 (3,14 µM) e un saggio in provetta suggerisce che inibisca la topoisomerasi II.",
         "fonti": [
           "zhang2019-30621140"
         ],
@@ -57,7 +57,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Tricoteceni (tra cui trichotecinolo A e B)",
         "classe": "Sesquiterpenoidi",
-        "note": "Isolati dalle colture insieme a due nuovi composti, engleromiconi A e B; il trichotecinolo A ha mostrato IC50 di 0,006 µM su cellule di cancro al seno MCF-7. Il riassunto non riporta dati di tossicità.",
+        "note": "Isolati dalle colture insieme a tre composti nuovi (i tricoteceni engleromiconi A e B e il sesquiterpenoide infuscolo F); il trichotecinolo A ha mostrato IC50 di 0,006 µM su cellule di cancro al seno MCF-7. Il riassunto non riporta dati di tossicità.",
         "fonti": [
           "wang2015a"
         ],
@@ -75,7 +75,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Engleromicina: inibisce la topoisomerasi II in provetta e, nel docking molecolare, si lega come la doxorubicina.",
+        "testo": "Engleromicina: un saggio in provetta suggerisce l'inibizione della topoisomerasi II; il docking molecolare la colloca nel sito di legame come la doxorubicina.",
         "fonti": [
           "zhang2019-30621140"
         ],
@@ -150,7 +150,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "L'engleromicina inibisce la topoisomerasi II in provetta (Zhang 2019): un'interazione con farmaci che agiscono sullo stesso bersaglio non è stata studiata.",
+        "testo": "L'engleromicina un saggio in provetta suggerisce che inibisca la topoisomerasi II (Zhang 2019 (engleromicina)): un'interazione con farmaci che agiscono sullo stesso bersaglio non è stata studiata.",
         "fonti": [
           "zhang2019-30621140"
         ]

@@ -13,11 +13,11 @@
   },
   "notaTassonomica": "Phallus rubicundus, P. hadriani e altre specie del genere sono distinte: i loro dati non vanno attribuiti a questa scheda. I nomi italiani non sono confermati dalle fonti lette. La famiglia è quella del genere secondo fonti non lette per questa specie: da verificare.",
   "fontiNota": [],
-  "sintesi": "Fungo dall'odore fetido, citato nella medicina popolare dell'Europa orientale: in un'indagine in Lituania è il fungo medicinale più nominato (71% dei 28 intervistati). Le ricerche di laboratorio sono poche: estratti con attività antivirale in provetta contro l'influenza e, al contrario, un estratto alcolico dannoso per cellule germinali maschili in provetta. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo citato nella medicina popolare dell'Europa orientale: in un'indagine in Lituania è il fungo medicinale più nominato (71% dei 28 intervistati). Le ricerche di laboratorio sono poche: estratti con attività antivirale in provetta contro l'influenza e, al contrario, un estratto alcolico dannoso per cellule germinali maschili in provetta. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti registrati.",
     "substrato": "Non descritto nei riassunti registrati.",
-    "distribuzione": "Raccolto per gli studi in Siberia occidentale (Makarevich 2024); usi popolari documentati in Lituania, Russia, Estonia e Ucraina (Pranskuniene 2018; Prakofjewa 2024).",
+    "distribuzione": "Il materiale per lo studio di Makarevich 2024 è stato raccolto in Siberia occidentale; l'areale della specie non è descritto nelle fonti registrate. Gli usi popolari sono documentati in Lituania (Pranskuniene 2018) e nell'ovest dell'ex Unione Sovietica (Prakofjewa 2024).",
     "coltivazione": "Non documentata da fonti registrate in questa scheda; una coltura di micelio è stata usata per l'estratto acquoso di Makarevich 2024."
   },
   "partiUsate": [
@@ -41,9 +41,9 @@
     "Uso tradizionale: è documentato come uso medicinale popolare nell'ovest dell'ex Unione Sovietica (Prakofjewa 2024, interviste e fonti storiche, anche negli erbari sovietici) e come fungo medicinale più citato in Samogizia, Lituania (Pranskuniene 2018), ma i riassunti non dicono per quali disturbi, con quale parte o preparazione né in che dose. Testi classici, cinesi, kampo e italiani non letti.",
     "Nomi italiani: non confermati dalle fonti lette.",
     "Oncologia: nessuno studio antitumorale trovato su questa specie; nessuna indicazione d'uso.",
-    "Studi sull'uomo e su animali: nessuno trovato.",
+    "Studi clinici o di efficacia sull'uomo e studi su animali: nessuno trovato.",
     "Composti bioattivi: non caratterizzati; i polisaccaridi attivi noti riguardano un altro fungo (Dictyophora).",
-    "Fonti storiche del 1962-1968 sull'odore e sull'uovo del fungo: letti solo i titoli."
+    "Fonti storiche sulla chimica del fungo (anni 1960): non registrate, nessuna informazione ricavata."
   ],
   "ricerca": {
     "composti": [
@@ -97,7 +97,7 @@
     ],
     "evidenzePerArea": [],
     "limiti": [
-      "Nessuno studio sull'uomo o su animali.",
+      "Nessuno studio clinico o di efficacia sull'uomo e nessuno su animali.",
       "Dati di laboratorio senza dosi; estratti di tipo diverso con effetti opposti (antivirale e tossico per cellule germinali).",
       "Le fonti sull'uso tradizionale sono indagini etnografiche, senza dettagli di preparazione."
     ]
