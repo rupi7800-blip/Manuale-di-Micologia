@@ -1,0 +1,282 @@
+{
+  "nomeScientifico": "Monascus purpureus",
+  "autoreTassonomico": "Went",
+  "famiglia": "Monascaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Red yeast rice (il riso fermentato)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Scheda del riso rosso fermentato. Monascus ruber, M. pilosus, M. kaoliang e M. sanguineus sono specie distinte e i loro dati non vanno attribuiti a questa scheda; molti studi clinici non indicano la specie usata e i prodotti in commercio non sempre dichiarano quale sia. Nomi italiano, cinese e giapponese non confermati dalle fonti lette. La famiglia è quella riportata da una rassegna, non da una fonte tassonomica.",
+  "fontiNota": [],
+  "sintesi": "Fungo usato per fermentare il riso, che ne diventa rosso e contiene monacoline, tra cui la monacolina K, identica alla lovastatina (una statina). Studi sull'uomo, in genere piccoli e brevi, mostrano una riduzione del colesterolo LDL; due grandi studi in Cina con l'estratto Xuezhikang hanno visto meno eventi coronarici. I prodotti sono molto variabili e alcuni contengono citrinina, una micotossina; in Giappone un integratore di riso rosso è stato associato a lesioni renali e a morti possibilmente correlate. È un fungo con evidenza clinica sui lipidi, ma anche con rischi reali: non è privo di effetti avversi.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti registrati: è noto soprattutto come coltura sul riso.",
+    "substrato": "Riso cotto fermentato dal fungo.",
+    "distribuzione": "Prodotto tradizionale dell'Asia orientale secondo le rassegne lette.",
+    "coltivazione": "Fermentazione del riso in ambito alimentare e industriale; il contenuto di monacoline varia molto tra i prodotti (Gordon 2010)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Riso fermentato",
+      "nota": "Il prodotto è il riso fermentato dal fungo, non un corpo fruttifero: contiene monacoline e altri composti (Zhu 2019)."
+    }
+  ],
+  "forme": [
+    "polvere"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Le rassegne moderne lo descrivono come prodotto della medicina popolare cinese per la circolazione del sangue, la digestione, la diarrea e la debolezza degli arti (Zhu 2019), con uso per circolazione e digestione da circa 1200 anni (McCarty 2015). I testi classici non sono stati letti e non sono riportate preparazioni o dosi.",
+      "usi": [
+        {
+          "uso": "Circolazione del sangue (stasi)",
+          "aree": [
+            "cardiovascolare"
+          ],
+          "fonti": [
+            "zhu2019",
+            "mccarty2015"
+          ]
+        },
+        {
+          "uso": "Digestione e diarrea",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "zhu2019",
+            "mccarty2015"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Testi classici cinesi, uso giapponese, coreano e altri: non letti nell'originale.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Oncologia: solo studi in provetta e su animali; nessuno studio su pazienti oncologici; nessuna indicazione d'uso.",
+    "Sicurezza in gravidanza, allattamento, bambini e malattie del rene o del fegato: nessun dato specifico nei riassunti letti.",
+    "Interazioni oltre quelle con le statine: non verificate.",
+    "Specie dei prodotti negli studi clinici: spesso non dichiarata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Monacolina K (lovastatina)",
+        "classe": "Monacolina",
+        "note": "Inibisce la sintesi del colesterolo ed è strutturalmente identica alla lovastatina (Liasi 2024). Nelle 12 formulazioni commerciali analizzate da Gordon 2010 le monacoline totali variavano da 0,31 a 11,15 mg per capsula e la monacolina K da 0,10 a 10,09 mg.",
+        "fonti": [
+          "liasi2024",
+          "gordon2010"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Citrinina",
+        "classe": "Micotossina",
+        "note": "Micotossina nefrotossica negli animali; in 4 prodotti su 12 analizzati da Gordon 2010 era presente a livelli elevati.",
+        "fonti": [
+          "gordon2010"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Azafiloni (monapuroni)",
+        "classe": "Pigmenti",
+        "note": "Composti nuovi con attività citotossica su cellule tumorali in provetta.",
+        "fonti": [
+          "li2010-20336024"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La monacolina K inibisce la sintesi del colesterolo, come la lovastatina (Liasi 2024).",
+        "fonti": [
+          "liasi2024"
+        ]
+      },
+      {
+        "testo": "Su xenotrapianti di tumore prostatico in topi SCID il riso rosso ha ridotto il volume tumorale più della lovastatina alla stessa dose presente nel riso, indicando un contributo di altri composti (Hong 2011).",
+        "fonti": [
+          "hong2011"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in Giappone: 18 pazienti con dislipidemia lieve hanno ricevuto 200 mg al giorno di riso rosso (2 mg di monacolina K) o solo dieta per 8 settimane; il colesterolo LDL è sceso di 0,96 mmol/L contro 0,20 (p=0,030), con calo anche di pressione e apolipoproteina B e nessun effetto avverso grave su muscoli, fegato e rene. Studio molto piccolo.",
+        "fonti": [
+          "minamizuka2021"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato in doppio cieco con un integratore di nattochinasi e Monascus (113 persone, 120 giorni): rispetto al placebo il colesterolo totale è sceso di 0,52 mmol/L e l'LDL di 0,43 mmol/L, senza effetto su trigliceridi, HDL e spessore della parete della carotide e senza effetti avversi attribuiti all'intervento. La specie di Monascus non è indicata.",
+        "fonti": [
+          "liu2023-37836525"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Xuezhikang (estratto parziale di riso rosso) nello studio cinese di prevenzione coronarica secondaria: in 591 diabetici con malattia coronarica, in media 4 anni, gli eventi coronarici sono scesi da 18,6% a 9,2% (riduzione del rischio 50,8%) e la mortalità per tutte le cause del 44,1%. L'estratto non coincide con il riso rosso intero.",
+        "fonti": [
+          "zhao2007"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Stesso studio in 1530 anziani ipertesi con infarto precedente (in media 4,5 anni): eventi coronarici ridotti del 38,2% e morti coronariche del 29,2% con Xuezhikang.",
+        "fonti": [
+          "li2009"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica di 12 studi randomizzati su monacolina K (769 adulti, da 2 a 10 mg al giorno, fino a 12 settimane): tutti riportano un calo di LDL e colesterolo totale; 3 studi riferiscono effetti avversi e gli autori consigliano controlli periodici.",
+        "fonti": [
+          "liasi2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica di 10 studi randomizzati in Cina (905 persone): riso rosso e simvastatina non hanno mostrato differenze significative sui lipidi; studi piccoli, servono studi più ampi e con esiti clinici.",
+        "fonti": [
+          "ong2016"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Tre casi in Giappone di danno renale acuto con sindrome di Fanconi dopo 2 settimane-7 mesi di un integratore a base di riso rosso (Beni Koji Choleste Help); nel riassunto si parla di 76 morti possibilmente correlate e 492 ricoveri nel Paese. Miglioramento dopo la sospensione e il trattamento con prednisolone.",
+        "fonti": [
+          "chikasue2025"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Esame dei sistemi di segnalazione degli eventi avversi (FAERS, CAERS) e delle metanalisi: i casi di sintomi muscolari e di disturbi epatici attribuiti al riso rosso sono rari, in linea con le metanalisi. L'EFSA ha segnalato un problema di sicurezza già a 3 mg al giorno di monacolina e nel 2023 ha approvato dosi inferiori a 3 mg al giorno.",
+        "fonti": [
+          "norata2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule di cancro del colon: il riso rosso riduce la crescita cellulare più della monacolina K da sola (Hong 2008).",
+        "fonti": [
+          "hong2008"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi SCID con tumore prostatico (M. purpureus Went dichiarato nel riassunto): il riso rosso ha ridotto il volume dei tumori, più della lovastatina alla stessa dose.",
+        "fonti": [
+          "hong2011"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cardiovascolare",
+        "livello": "clinica-moderata",
+        "sintesi": "Studi randomizzati e revisioni mostrano riduzione del colesterolo LDL; gli studi con esiti clinici riguardano l'estratto Xuezhikang. Studi piccoli e brevi; specie e contenuto di monacolina K spesso non dichiarati.",
+        "fonti": [
+          "liasi2024",
+          "ong2016",
+          "minamizuka2021",
+          "liu2023-37836525",
+          "zhao2007",
+          "li2009"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo studi in provetta e su animali; nessuno studio su pazienti oncologici; nessuna indicazione d'uso.",
+        "fonti": [
+          "hong2008",
+          "hong2011",
+          "li2010-20336024"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Studi clinici piccoli e brevi (8-12 settimane per la monacolina K), spesso senza indicazione della specie.",
+      "Esiti clinici (eventi coronarici, mortalità) solo per Xuezhikang, estratto parziale non coincidente con il riso rosso intero.",
+      "Contenuto di monacolina K e di citrinina non standardizzato tra prodotti (Gordon 2010).",
+      "Nessuno studio clinico oncologico.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "La monacolina K è identica alla lovastatina: valgono le cautele delle statine. I prodotti sono molto variabili e alcuni contengono citrinina, micotossina nefrotossica negli animali. Un integratore di riso rosso in Giappone è stato associato a lesioni renali gravi e a morti possibilmente correlate; la causa non è chiarita nei riassunti letti.",
+    "controindicazioni": [
+      {
+        "testo": "Chi assume statine o ha avuto effetti avversi da statine: la monacolina K è lovastatina, con le stesse cautele.",
+        "fonti": [
+          "liasi2024"
+        ]
+      },
+      {
+        "testo": "Malattie del rene: i casi giapponesi di sindrome di Fanconi consigliano prudenza; non è stabilita una controindicazione specifica.",
+        "fonti": [
+          "chikasue2025"
+        ]
+      },
+      {
+        "testo": "Gravidanza e allattamento: nessun dato specifico nei riassunti letti.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Per l'identità con la lovastatina, associare riso rosso a una statina espone al rischio di effetti muscolari e al doppio dosaggio di statina; interazioni con altri farmaci non verificate nei riassunti letti.",
+        "fonti": [
+          "liasi2024"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Effetti avversi dichiarati in 3 studi su 12 nella revisione sistematica sulla monacolina K; i dati di segnalazione (FAERS, CAERS) mostrano casi rari di sintomi muscolari e di danno epatico.",
+        "fonti": [
+          "liasi2024",
+          "norata2024"
+        ]
+      },
+      {
+        "testo": "Sindrome di Fanconi e danno renale acuto con un integratore giapponese di riso rosso, con 76 morti possibilmente correlate e 492 ricoveri riferiti nel riassunto di Chikasue 2025.",
+        "fonti": [
+          "chikasue2025"
+        ]
+      },
+      {
+        "testo": "Contaminazione da citrinina in 4 prodotti su 12 (Gordon 2010).",
+        "fonti": [
+          "gordon2010"
+        ]
+      }
+    ],
+    "note": "Il rischio è legato soprattutto alla variabilità dei prodotti e alla citrinina, non a una tossicità accertata del fungo; il nesso causale dei casi giapponesi non è stabilito nei riassunti letti. Non presentare il riso rosso come alternativa a un farmaco prescritto."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "cardiovascolare",
+    "digestivo",
+    "oncologico"
+  ],
+  "slug": "monascus-purpureus"
+}

@@ -17658,5 +17658,322 @@
     "pmid": "30458833",
     "verifica": "pubmed",
     "id": "pranskuniene2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Cicero AFG, Fogacci F, Stoian AP, Toth PP. Red Yeast Rice for the Improvement of Lipid Profiles in Mild-to-Moderate Hypercholesterolemia: A Narrative Review. Nutrients. 2023;15(10):pagine da-verificare.",
+    "anno": "2023",
+    "doi": "10.3390/nu15102288",
+    "pmid": "37242171",
+    "verifica": "pubmed",
+    "id": "cicero2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Ong YC, Aziz Z. Systematic review of red yeast rice compared with simvastatin in dyslipidaemia. J Clin Pharm Ther. 2016;41(2):170-9.",
+    "anno": "2016",
+    "doi": "10.1111/jcpt.12374",
+    "pmid": "26956355",
+    "verifica": "pubmed",
+    "id": "ong2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Liasi E, Kantilafti M, Hadjimbei E, Chrysostomou S. Monacolin K supplementation in patients with hypercholesterolemia: A systematic review of clinical trials. Semergen. 2024;50(4):102156.",
+    "anno": "2024",
+    "doi": "10.1016/j.semerg.2023.102156",
+    "pmid": "38310834",
+    "verifica": "pubmed",
+    "id": "liasi2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Norata GD, Banach M. The Impact of Red Yeast Rice Extract Use on the Occurrence of Muscle Symptoms and Liver Dysfunction: An Update from the Adverse Event Reporting Systems and Available Meta-Analyses. Nutrients. 2024;16(3):444.",
+    "anno": "2024",
+    "doi": "10.3390/nu16030444",
+    "pmid": "38337728",
+    "verifica": "pubmed",
+    "id": "norata2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gordon RY, Cooperman T, Obermeyer W, Becker DJ. Marked variability of monacolin levels in commercial red yeast rice products: buyer beware! Arch Intern Med. 2010;170(19):1722-7.",
+    "anno": "2010",
+    "doi": "10.1001/archinternmed.2010.382",
+    "pmid": "20975018",
+    "verifica": "pubmed",
+    "id": "gordon2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Minamizuka T, Koshizaka M, Shoji M, Yamaga M, Hayashi A, Ide K, et al. Low dose red yeast rice with monacolin K lowers LDL cholesterol and blood pressure in Japanese with mild dyslipidemia: A multicenter, randomized trial. Asia Pac J Clin Nutr. 2021;30(3):424-435.",
+    "anno": "2021",
+    "doi": "10.6133/apjcn.202109_30(3).0009",
+    "pmid": "34587702",
+    "verifica": "pubmed",
+    "id": "minamizuka2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Liu X, Zeng X, Mahe J, Guo K, He P, Yang Q, et al. The Effect of Nattokinase-Monascus Supplements on Dyslipidemia: A Four-Month Randomized, Double-Blind, Placebo-Controlled Clinical Trial. Nutrients. 2023;15(19):4239.",
+    "anno": "2023",
+    "doi": "10.3390/nu15194239",
+    "pmid": "37836525",
+    "verifica": "pubmed",
+    "id": "liu2023-37836525"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Zhao SP, Lu ZL, Du BM, Chen Z, Wu YF, Yu XH, et al. Xuezhikang, an extract of cholestin, reduces cardiovascular events in type 2 diabetes patients with coronary heart disease: subgroup analysis of patients with type 2 diabetes from China coronary secondary prevention study (CCSPS). J Cardiovasc Pharmacol. 2007;49(2):81-4.",
+    "anno": "2007",
+    "doi": "10.1097/FJC.0b013e31802d3a58",
+    "pmid": "17312447",
+    "verifica": "pubmed",
+    "id": "zhao2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Li JJ, Lu ZL, Kou WR, Chen Z, Wu YF, Yu XH, et al. Beneficial impact of Xuezhikang on cardiovascular events and mortality in elderly hypertensive patients with previous myocardial infarction from the China Coronary Secondary Prevention Study (CCSPS). J Clin Pharmacol. 2009;49(8):947-56.",
+    "anno": "2009",
+    "doi": "10.1177/0091270009337509",
+    "pmid": "19602720",
+    "verifica": "pubmed",
+    "id": "li2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Chikasue A, Taguchi K, Iwatani R, Kimura K, Okuda S, Uesugi N, Fukami K. Three Cases of Red Yeast Rice-Containing Supplement-Induced Acute Kidney Injury and Fanconi Syndrome. Am J Kidney Dis. 2025;85(4):522-526.",
+    "anno": "2025",
+    "doi": "10.1053/j.ajkd.2024.08.007",
+    "pmid": "39424254",
+    "verifica": "pubmed",
+    "id": "chikasue2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hong MY, Seeram NP, Zhang Y, Heber D. Anticancer effects of Chinese red yeast rice versus monacolin K alone on colon cancer cells. J Nutr Biochem. 2008;19(7):448-58.",
+    "anno": "2008",
+    "doi": "10.1016/j.jnutbio.2007.05.012",
+    "pmid": "17869085",
+    "verifica": "pubmed",
+    "id": "hong2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hong MY, Henning S, Moro A, Seeram NP, Zhang Y, Heber D. Chinese red yeast rice inhibition of prostate tumor growth in SCID mice. Cancer Prev Res (Phila). 2011;4(4):608-15.",
+    "anno": "2011",
+    "doi": "10.1158/1940-6207.CAPR-10-0219",
+    "pmid": "21278313",
+    "verifica": "pubmed",
+    "id": "hong2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li JJ, Shang XY, Li LL, Liu MT, Zheng JQ, Jin ZL. New cytotoxic azaphilones from Monascus purpureus-fermented rice (red yeast rice). Molecules. 2010;15(3):1958-66.",
+    "anno": "2010",
+    "doi": "10.3390/molecules15031958",
+    "pmid": "20336024",
+    "verifica": "pubmed",
+    "id": "li2010-20336024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zhu B, Qi F, Wu J, Yin G, Hua J, Zhang Q, et al. Red Yeast Rice: A Systematic Review of the Traditional Uses, Chemistry, Pharmacology, and Quality Control of an Important Chinese Folk Medicine. Front Pharmacol. 2019;10:1449.",
+    "anno": "2019",
+    "doi": "10.3389/fphar.2019.01449",
+    "pmid": "31849687",
+    "verifica": "pubmed",
+    "id": "zhu2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "McCarty MF, O'Keefe JH, DiNicolantonio JJ. Red Yeast Rice Plus Berberine: Practical Strategy for Promoting Vascular and Metabolic Health. Altern Ther Health Med. 2015;21 Suppl 2:40-5.",
+    "anno": "2015",
+    "pmid": "26308759",
+    "verifica": "pubmed",
+    "id": "mccarty2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Shaleha RR, Yuliana A, Amin S, Levita J, Sumiwi SA. Monascus purpureus Red Yeast Rice: A Review of the in vitro and in vivo Pharmacological Activities, Studies in Humans, and Case Reports. Clin Pharmacol. 2025;17:269-289.",
+    "anno": "2025",
+    "doi": "10.2147/CPAA.S542721",
+    "pmid": "40927271",
+    "verifica": "pubmed",
+    "id": "shaleha2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao L, Han J, Si J, Wang J, Wang H, Sun Y, et al. Cryptoporic acid E from Cryptoporus volvatus inhibits influenza virus replication in vitro. Antiviral Res. 2017;143:106-112.",
+    "anno": "2017",
+    "doi": "10.1016/j.antiviral.2017.02.010",
+    "pmid": "28232246",
+    "verifica": "pubmed",
+    "id": "gao2017-28232246"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu JP, Wu K, Li JY, Guan Y, Sun YH, Ma WJ, et al. Cryptoporus volvatus polysaccharides attenuate LPS-induced expression of pro-inflammatory factors via the TLR2 signaling pathway in human alveolar epi[...] [titolo troncato nel metadato: da completare]. Pharm Biol. 2016;54(2):347-353.",
+    "anno": "2016",
+    "doi": "10.3109/13880209.2015.1042981",
+    "pmid": "25963228",
+    "verifica": "pubmed",
+    "id": "zhu2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou LY, Yu XH, Lu B, Hua Y. Bioassay-Guided Isolation of Cytotoxic Isocryptoporic Acids from Cryptoporus volvatus. Molecules. 2016;21(12):1692.",
+    "anno": "2016",
+    "doi": "10.3390/molecules21121692",
+    "pmid": "27941653",
+    "verifica": "pubmed",
+    "id": "zhou2016-27941653"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Matsunaga S, Furuya-Suguri H, Nishiwaki S, Yoshizawa S, Suganuma M, Hashimoto T, et al. Differential effects of cryptoporic acids D and E, inhibitors of superoxide anion radical release, on tumor promotion of okadaic acid in mouse skin. Carcinogenesis. 1991;12(6):1129-1131.",
+    "anno": "1991",
+    "doi": "10.1093/carcin/12.6.1129",
+    "pmid": "1646082",
+    "verifica": "pubmed",
+    "id": "matsunaga1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Narisawa T, Fukaura Y, Kotanagi H, Asakawa Y. Inhibitory effect of cryptoporic acid E, a product from fungus Cryptoporus volvatus, on colon carcinogenesis induced with N-methyl-N-nitrosourea in rats. Jpn J Cancer Res. 1992;83(8):830-834.",
+    "anno": "1992",
+    "doi": "10.1111/j.1349-7006.1992.tb01987.x",
+    "pmid": "1399820",
+    "verifica": "pubmed",
+    "id": "narisawa1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao XY, Xie QM, Chen JQ, Ke CK. Inhibitory effects of cryptoporus polysaccharide on airway constriction, eosinophil release, and chemotaxis in guinea pigs. Acta Pharmacol Sin. 2004;25(4):503-507.",
+    "anno": "2004",
+    "pmid": "15066221",
+    "verifica": "pubmed",
+    "id": "zhao2004a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yao HY, Zhang LH, Shen J, Shen HJ, Jia YL, Yan XF, et al. Cyptoporus polysaccharide prevents lipopolysaccharide-induced acute lung injury associated with down-regulating Toll-like receptor 2 expression. J Ethnopharmacol. 2011;137(3):1267-1274.",
+    "anno": "2011",
+    "doi": "10.1016/j.jep.2011.07.058",
+    "pmid": "21875662",
+    "verifica": "pubmed",
+    "id": "yao2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Li JY, Liu YY, Zhang M, Wang ZX, Vadim K, Li M, et al. The Medicinal Fungi Cryptoporus (Agaricomycetes): An Integrated Review of Taxonomic Advances, Chemodiversity Profiling, and Multidimensional Pharmacological Exploration. Int J Med Mushrooms. 2026;28(2):33-45.",
+    "anno": "2026",
+    "doi": "10.1615/IntJMedMushrooms.2025061285",
+    "pmid": "41662657",
+    "verifica": "pubmed",
+    "id": "li2026-41662657"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Duan C, Ge X, Wang J, Wei Z, Feng WH, Wang J. Ergosterol peroxide exhibits antiviral and immunomodulatory abilities against porcine deltacoronavirus (PDCoV) via suppression of NF-κB and p38/MAPK signaling pathways in vitro. Int Immunopharmacol. 2021;93:107317.",
+    "anno": "2021",
+    "doi": "10.1016/j.intimp.2020.107317",
+    "pmid": "33493866",
+    "verifica": "pubmed",
+    "id": "duan2021a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Choi J, Lupala AS, Kim JS, Dai YC, Lim YW, et al. Cryptoporus densiflorus, sp. nov. (Polyporaceae), from East Asia and a reassessment of species distributions in Cryptoporus. Mycologia. 2026;118(5):1074-1086.",
+    "anno": "2026",
+    "doi": "10.1080/00275514.2026.2672914",
+    "pmid": "42296009",
+    "verifica": "pubmed",
+    "id": "choi2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xie QM, Deng JF, Deng YM, Shao CS, Zhang H, Ke CK, et al. Effects of cryptoporus polysaccharide on rat allergic rhinitis associated with inhibiting eotaxin mRNA expression. J Ethnopharmacol. 2006;107(3):424-430.",
+    "anno": "2006",
+    "doi": "10.1016/j.jep.2006.03.040",
+    "pmid": "16765544",
+    "verifica": "pubmed",
+    "id": "xie2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Vanden Hoek TL, Erickson T, Hryhorczuk D, Narasimhan K. Jack o'lantern mushroom poisoning. Ann Emerg Med. 1991;20(5):559-61.",
+    "anno": "1991",
+    "doi": "10.1016/s0196-0644(05)81617-8",
+    "pmid": "2024797",
+    "verifica": "pubmed",
+    "id": "vandenhoek1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Engler M, Anke T, Sterner O. Production of antibiotics by Collybia nivalis, Omphalotus olearis, a Favolaschia and a Pterula species on natural substrates. Z Naturforsch C J Biosci. 1998;53(5-6):318-24.",
+    "anno": "1998",
+    "doi": "10.1515/znc-1998-5-604",
+    "pmid": "9705612",
+    "verifica": "pubmed",
+    "id": "engler1998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Schobert R, Biersack B, Knauer S, Ocker M. Conjugates of the fungal cytotoxin illudin M with improved tumour specificity. Bioorg Med Chem. 2008;16(18):8592-7.",
+    "anno": "2008",
+    "doi": "10.1016/j.bmc.2008.08.015",
+    "pmid": "18715789",
+    "verifica": "pubmed",
+    "id": "schobert2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yamaç M, Öztürk SE, Cantürk Z, Dikmen M. Comparative Analysis of Antioxidant and Anticancer Activities of Fruiting Bodies, Mycelial Biomass and Culture Liquid of Omphalotus olearius OBCC 2503 (Agaricomycetes) from Turkey. Int J Med Mushrooms. 2022;24(10):61-72.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022045033",
+    "pmid": "36374830",
+    "verifica": "pubmed",
+    "id": "yamac2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Baekelandt M. Irofulven (MGI Pharma). Curr Opin Investig Drugs. 2002;3(10):1517-26.",
+    "anno": "2002",
+    "pmid": "12431030",
+    "verifica": "pubmed",
+    "id": "baekelandt2002"
   }
 ]

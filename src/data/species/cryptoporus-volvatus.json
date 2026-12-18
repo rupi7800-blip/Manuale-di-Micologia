@@ -1,0 +1,212 @@
+{
+  "nomeScientifico": "Cryptoporus volvatus",
+  "autoreTassonomico": "(Peck) Hubb.",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Cryptoporus sinensis, C. qinlingensis e C. densiflorus sono specie distinte (Li 2026; Choi 2026): non sono sinonimi confermati e i loro dati non vanno attribuiti a questa scheda. Nomi comuni non confermati dalle fonti lette.",
+  "fontiNota": [],
+  "sintesi": "Fungo poliporoide con un uso tradizionale cinese per asma e infiammazioni delle vie respiratorie. Non ci sono studi sull'uomo: una revisione del 2026 dice che l'evidenza clinica manca. Gli studi sugli animali mostrano che i polisaccaridi riducono la reazione asmatica nelle cavie; gli acidi criptoporici hanno effetti contrastanti nei tumori della pelle del topo e citotossici in provetta. Nessun dato di sicurezza.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti registrati.",
+    "substrato": "Non descritto nei riassunti registrati.",
+    "distribuzione": "Cresce spontaneamente in Cina secondo Zhu 2016; la revisione di Li 2026 parla di distribuzione transcontinentale del genere.",
+    "coltivazione": "Non documentata da fonti registrate in questa scheda."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da cui si preparano estratti acquosi e polisaccaridi negli studi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Il riassunto di Li 2026 e quello di Zhu 2016 riportano l'uso tradizionale per disturbi respiratori e infiammatori, in particolare asma e bronchite. Non è citato alcun testo classico e mancano parte usata, preparazione e dose.",
+      "usi": [
+        {
+          "uso": "Asma e bronchite",
+          "aree": [
+            "respiratorio"
+          ],
+          "fonti": [
+            "li2026-41662657",
+            "zhu2016"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Testi classici cinesi (Bencao e altri), kampo, coreano: non letti; nome cinese non confermato.",
+    "Studi sull'uomo: nessuno trovato (Li 2026: «clinical evidence remains lacking»).",
+    "Sicurezza: nessuno studio di tossicità, controindicazioni o interazioni trovato.",
+    "Oncologia: solo studi preclinici; nessuna indicazione d'uso.",
+    "Nomi comuni italiano, inglese e giapponese: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "terpenoidi",
+        "nome": "Acidi criptoporici (D, E e altri) e isocriptoporici",
+        "classe": "Sesquiterpenoidi drimanici",
+        "note": "Li 2026 riporta 44 sesquiterpenoidi drimanici caratterizzati nel genere. L'acido E inibisce in provetta il rilascio di anione superossido e, in cellule MDCK, ha attività contro virus influenzali; gli acidi isocriptoporici sono citotossici su cinque linee tumorali.",
+        "fonti": [
+          "li2026-41662657",
+          "gao2017-28232246",
+          "zhou2016-27941653",
+          "matsunaga1991"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi di Cryptoporus (CP)",
+        "classe": "Polisaccaridi",
+        "note": "Effetti antiasmatici e antinfiammatori in animali e cellule.",
+        "fonti": [
+          "zhao2004a",
+          "yao2011",
+          "zhu2016",
+          "xie2006"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Ergosterolo perossido",
+        "classe": "Sterolo",
+        "note": "Attività antivirale in provetta e nel maiale contro coronavirus suini, riportata da Duan 2021.",
+        "fonti": [
+          "duan2021a"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I polisaccaridi riducono in cellule alveolari umane stimolate con LPS i fattori infiammatori attraverso TLR2 (Zhu 2016).",
+        "fonti": [
+          "zhu2016"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Cavie con asma da ovoalbumina: il polisaccaride per bocca (3, 9 e 27 mg/kg al giorno per 10 giorni) ha ridotto in modo dose-dipendente la reazione asmatica precoce (resistenza polmonare ridotta del 34,8%, 74,4% e 79,6%) e quella tardiva (eosinofili nel lavaggio bronchiale ridotti del 3,1%, 16,9% e 20,1%).",
+        "fonti": [
+          "zhao2004a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Lesione polmonare acuta da LPS nell'animale: il polisaccaride riduce leucociti e mediatori infiammatori, con minore attivazione di TLR2 e NF-κB.",
+        "fonti": [
+          "yao2011"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule epiteliali alveolari umane: i polisaccaridi riducono i fattori infiammatori attraverso TLR2.",
+        "fonti": [
+          "zhu2016"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Pelle di topo, tumori indotti da DMBA e promossi da acido okadaico: l'acido criptoporico E (1,2 e 5,9 µmol) ha ridotto i topi con tumori dal 73,3% al 53,3% e al 20,0%; l'acido D, invece, ha leggermente aumentato la promozione tumorale e ha attivato la proteina chinasi C in provetta.",
+        "fonti": [
+          "matsunaga1991"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto, tumori del colon indotti chimicamente: l'acido criptoporico E nella dieta ha avuto un effetto inibitorio; i dettagli quantitativi non sono stati letti.",
+        "fonti": [
+          "narisawa1992"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Acidi isocriptoporici: citotossici su cinque linee tumorali; uno dei composti ha mostrato un'attività paragonabile al cisplatino, gli altri deboli.",
+        "fonti": [
+          "zhou2016-27941653"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione del 2026 su tassonomia, chimica e farmacologia del genere: gli studi in provetta e sugli animali confermano gli usi tradizionali respiratori e infiammatori, ma l'evidenza clinica manca.",
+        "fonti": [
+          "li2026-41662657"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Solo studi su animali e cellule; nessuno studio sull'uomo.",
+        "fonti": [
+          "zhao2004a",
+          "yao2011",
+          "li2026-41662657"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Esiti contrastanti nel topo (l'acido E protettivo, l'acido D che promuove) e citotossicità in provetta; nessuna indicazione d'uso.",
+        "fonti": [
+          "matsunaga1991",
+          "zhou2016-27941653",
+          "narisawa1992"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti studi vengono dagli stessi gruppi di ricerca e le fonti sono lette come riassunto, alcune troncate.",
+      "Tassonomia del genere in evoluzione (Choi 2026)."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità, controindicazioni o interazioni nelle fonti lette. Un composto del fungo, l'acido criptoporico D, ha potenziato la promozione tumorale nel topo: l'assenza di dati non è prova di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Dati non disponibili su gravidanza, allattamento, bambini e malattie del fegato o del rene.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo documentato; l'acido criptoporico D ha leggermente aumentato la promozione tumorale nel topo (Matsunaga 1991).",
+        "fonti": [
+          "matsunaga1991"
+        ]
+      }
+    ],
+    "note": "Non è un fungo con indicazioni d'uso."
+  },
+  "termini": [
+    "terpenoidi",
+    "polisaccaridi",
+    "steroli",
+    "respiratorio",
+    "oncologico"
+  ],
+  "slug": "cryptoporus-volvatus"
+}

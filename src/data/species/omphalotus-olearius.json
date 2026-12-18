@@ -1,0 +1,133 @@
+{
+  "nomeScientifico": "Omphalotus olearius",
+  "autoreTassonomico": "(DC.) Singer",
+  "famiglia": "Non confermata dalle fonti registrate",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Scheda di sicurezza: è un fungo tossico, non medicinale e senza indicazioni d'uso. Omphalotus illudens, O. japonicus e altre specie del genere sono distinte: i loro dati e quelli del farmaco irofulven (derivato dall'illudina S di O. illudens) non vanno attribuiti a questa scheda. Il nome inglese «jack o'lantern» è usato per specie del genere nelle fonti sugli avvelenamenti e non identifica con certezza O. olearius. Nomi italiano, cinese e giapponese non confermati dalle fonti lette.",
+  "fontiNota": [],
+  "sintesi": "Fungo lignicolo tossico che causa avvelenamenti con sintomi gastrointestinali: in un'indagine di 10 anni in Sardegna meridionale è tra le specie tossiche più frequenti nei casi (22%). In provetta produce composti molto citotossici, le illudine, ma questo non ne fa un fungo medicinale. Nessuna indicazione d'uso, né in oncologia né altrove.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti registrati.",
+    "substrato": "Non descritto nei riassunti registrati.",
+    "distribuzione": "Citato tra le specie tossiche più rappresentate nella Sardegna meridionale (La Rosa 2024); l'areale non è descritto nelle fonti registrate.",
+    "coltivazione": "Non applicabile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Nessuna",
+      "nota": "Fungo tossico: nessuna parte è usata a scopo alimentare o medico. I composti sono stati isolati da colture del fungo (Engler 1998; Schobert 2008)."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro per questa specie nelle fonti lette; testi classici non letti.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Oncologia: gli studi riguardano composti isolati o estratti in provetta; nessuna indicazione d'uso. Il farmaco sperimentale irofulven deriva da O. illudens, non da questa specie.",
+    "Tossina responsabile dell'avvelenamento, dose tossica e decorso tipico: non documentati con dati nei riassunti letti.",
+    "Rischio di scambio con funghi commestibili di aspetto simile: segnalato solo in modo generico nelle fonti lette.",
+    "Interazioni con farmaci: nessun dato."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "terpenoidi",
+        "nome": "Illudina S",
+        "classe": "Sesquiterpenoide citotossico",
+        "note": "Isolata da colture di O. olearius su substrati naturali insieme ad altri antibiotici, in un riassunto che tratta più funghi (Engler 1998).",
+        "fonti": [
+          "engler1998"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Illudina M",
+        "classe": "Sesquiterpenoide citotossico",
+        "note": "Isolata in quantità di grammi da brodi di coltura di O. olearius; usata per sintetizzare coniugati con migliore selettività per cellule tumorali in provetta (Schobert 2008).",
+        "fonti": [
+          "schobert2008"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Indagine retrospettiva di 10 anni (2011-2021) in Sardegna meridionale: 164 casi di avvelenamento, 81 da specie tossiche; O. olearius e Agaricus xanthodermus le specie tossiche più rappresentate (22% e 18%). Dati epidemiologici, senza informazioni sulla gravità.",
+        "fonti": [
+          "larosa2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie di sette adulti che hanno mangiato funghi «jack o'lantern» (specie non dichiarata nel riassunto): nausea, vomito e crampi addominali in tutti, diarrea in tre, debolezza e vertigini in quattro, sudorazione in due; transaminasi lievemente alte in tre e ipokaliemia in uno; tutti dimessi il giorno dopo con liquidi e carbone attivo.",
+        "fonti": [
+          "vandenhoek1991"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di corpo fruttifero, micelio e colture liquide di O. olearius: effetto antiproliferativo su cellule A549, Caco2 e MCF-7 e tossicità su Artemia salina; nessuna indicazione d'uso.",
+        "fonti": [
+          "yamac2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Coniugati dell'illudina M con acidi e altre molecole: due di essi hanno mantenuto la citotossicità con migliore selettività per cellule di tumore del pancreas e del colon rispetto a fibroblasti normali.",
+        "fonti": [
+          "schobert2008"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio clinico su O. olearius; il dato sull'uomo è una serie di 7 casi con specie non dichiarata e una casistica epidemiologica.",
+      "Nessuna dose tossica o dato di tossicità sperimentale.",
+      "L'attribuzione dell'illudina S a questa specie viene da un riassunto che tratta più funghi."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo tossico: l'avvelenamento causa nausea, vomito, crampi e diarrea, con lieve aumento degli enzimi epatici e calo del potassio in alcuni casi di una piccola serie. Non consumarlo.",
+    "controindicazioni": [
+      {
+        "testo": "Fungo tossico: non consumarlo in nessun caso.",
+        "fonti": []
+      },
+      {
+        "testo": "Per gravidanza, allattamento, bambini e malattie di fegato e rene mancano dati; in caso di ingestione rivolgersi a un centro antiveleni.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Sintomi gastrointestinali, debolezza, vertigini e sudorazione; transaminasi lievemente alte e ipokaliemia in alcuni dei sette casi della serie (specie non dichiarata).",
+        "fonti": [
+          "vandenhoek1991"
+        ]
+      },
+      {
+        "testo": "È tra le specie tossiche più frequenti nei casi di avvelenamento in Sardegna meridionale (22% dei casi da specie tossiche identificate nello studio di La Rosa 2024, secondo il riassunto).",
+        "fonti": [
+          "larosa2024"
+        ]
+      }
+    ],
+    "note": "Non è un fungo medicinale e il suo consumo non è indicato. Il farmaco irofulven, derivato dall'illudina S di O. illudens, è stato studiato in oncologia (Baekelandt 2002) ma non va collegato a questo fungo né ne indica un uso."
+  },
+  "termini": [
+    "terpenoidi",
+    "oncologico"
+  ],
+  "slug": "omphalotus-olearius"
+}
