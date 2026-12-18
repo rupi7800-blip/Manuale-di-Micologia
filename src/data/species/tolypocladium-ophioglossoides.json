@@ -1,0 +1,297 @@
+{
+  "nomeScientifico": "Tolypocladium ophioglossoides",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Ophiocordycipitaceae",
+  "sinonimi": [
+    {
+      "nome": "Cordyceps ophioglossoides",
+      "nota": "Nome usato nei lavori degli anni 1977-2004 per il fungo da cui provengono i composti studiati; la sinonimia formale non è confermata da una fonte tassonomica letta."
+    },
+    {
+      "nome": "Elaphocordyceps ophioglossoides",
+      "nota": "Nome compare in un lavoro il cui riassunto non è disponibile; combinazione non confermata."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il genere Tolypocladium appartiene alle Ophiocordycipitaceae e comprende anche parassiti di funghi simili ai tartufi (Yu 2021, riassunto della revisione del genere; non cita la specie). I lavori più antichi usano il nome Cordyceps ophioglossoides: la corrispondenza con l'attuale nome va confermata. Autore tassonomico non presente nei riassunti letti. Nomi comuni in italiano, inglese, cinese e giapponese non confermati. Non attribuire a questa scheda i dati di Ophiocordyceps sinensis, Cordyceps militaris o Tolypocladium inflatum.",
+  "fontiNota": [
+    "yu2021"
+  ],
+  "sintesi": "Fungo parassita di tartufi del genere Elaphomyces. La ricerca è tutta preclinica: polisaccaridi legati a proteine e un glucano (CO-N, SN-C, CO-1) hanno frenato tumori trapiantati nel topo in studi giapponesi degli anni 1984-1989; un estratto di micelio ha protetto il ratto da perdita di memoria indotta da beta-amiloide; il cordicepolo C ha indotto apoptosi in cellule di carcinoma del fegato in coltura. Due fonti moderne citano un uso tradizionale (cinese per i disturbi della menopausa, kampo per le perdite uterine), senza testo originale né dose. Nessuno studio clinico, nessun dato di tossicità; nei campioni selvatici sono stati misurati arsenico e una specie arsenicale organica di cui la tossicità non è valutata.",
+  "ecologia": {
+    "habitat": "Parassita di tartufi del genere Elaphomyces, in ambiente sotterraneo (Yu 2021, riassunto del genere).",
+    "substrato": "Corpi fruttiferi di Elaphomyces come ospite (Braeuer 2021: campioni selvatici con l'ospite Elaphomyces asperulus).",
+    "distribuzione": "Non descritta nei riassunti letti.",
+    "coltivazione": "Cresce in coltura sommersa in laboratorio (Kneifel 1977); la coltivazione come alimento o integratore non è descritta."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio",
+      "nota": "Usato in colture e per gli estratti degli studi su memoria, cordicepolo C e polisaccaridi (Jin 2004; Sun 2014; Ohmori 1989); non equivale al corpo fruttifero selvatico."
+    },
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Analizzato in campioni selvatici per arsenico (Braeuer 2021); la parte usata nella medicina tradizionale non è descritta."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Un lavoro del 2020 definisce la specie «rara e preziosa» e «largamente usata nella medicina cinese» per i disturbi della sindrome postmenopausale; è un'affermazione introduttiva, senza testo classico, preparazione né dose.",
+      "usi": [
+        {
+          "uso": "Sindrome postmenopausale (affermazione moderna, certezza bassa; fonte primaria e testo classico non identificati).",
+          "aree": [
+            "ginecologico"
+          ],
+          "fonti": [
+            "chen2020-32805368"
+          ]
+        }
+      ]
+    },
+    {
+      "tradizione": "kampo",
+      "sintesi": "Un articolo del 1993 la descrive come uno dei vecchi farmaci «kanpoh» giapponesi usati in decotto per la metrorragia; il testo kampo originale, la dose e le proprietà non sono state lette.",
+      "usi": [
+        {
+          "uso": "Metrorragia, in decotto (citata da una fonte moderna; certezza media).",
+          "aree": [
+            "ginecologico"
+          ],
+          "fonti": [
+            "ikeda1993"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nei testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, europei, russi e sciamanici nelle fonti lette; i due usi riportati vengono da fonti moderne senza testo originale.",
+    "Nomi comuni italiano, inglese, cinese, giapponese: non confermati. Autore tassonomico non confermato.",
+    "Oncologia: solo studi preclinici su topi e cellule, in gran parte degli anni 1984-1989, con numero di animali e dosi non riportati nei riassunti; nessun dato sull'uomo.",
+    "Studi sull'uomo: nessun RCT, studio osservazionale su esiti, caso clinico o revisione sistematica su questa specie.",
+    "Tossicità acuta e cronica, interazioni, gravidanza e rischio per chi è in terapia oncologica: nessun dato trovato.",
+    "Distribuzione geografica e habitat selvatico: non descritti nei riassunti letti.",
+    "Tre lavori del 1988 e del 2010 senza riassunto in PubMed non sono stati usati.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "CO-N (galattosaminoglicano legato a proteina) e SN-C",
+        "classe": "Polisaccaridi",
+        "note": "CO-N è la frazione ottenuta da SN-C; il legame con la proteina è di tipo Gal β(1-3)GalNAc-Ser/Thr (Kawaguchi 1986). Studiati come antitumorali nel topo (Ohmori 1986; Ohmori 1989).",
+        "fonti": [
+          "ohmori1986",
+          "ohmori1989",
+          "kawaguchi1986"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "CO-1 (glucano insolubile in acqua)",
+        "classe": "Polisaccaridi",
+        "note": "Catena di β-D-glucopiranosio legati (1→3) con ramificazioni al C-6 ogni due residui, massa media 632.000; inibisce il Sarcoma 180 solido nel topo (Yamada 1984).",
+        "fonti": [
+          "yamada1984"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Cordicepolo C",
+        "classe": "Sesquiterpeni",
+        "note": "Sesquiterpene con un gruppo idroperossido isolato dal micelio in coltura; induce apoptosi in cellule HepG2 in provetta (Sun 2014). La struttura del cordicepolo A è stata rivista (Reddy 2016).",
+        "fonti": [
+          "sun2014-24694607",
+          "reddy2016"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ofiocordina (balanolo)",
+        "classe": "Antibiotico antifungino",
+        "note": "Isolata da colture sommerse; inibisce alcuni funghi e non i batteri (Kneifel 1977). Il confronto con il balanolo indica lo stesso composto (Boros 1994).",
+        "fonti": [
+          "kneifel1977",
+          "boros1994"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Arsenocolina-O-solfato",
+        "classe": "Specie arsenicale organica",
+        "note": "Fino al 56% dell'arsenico estratto nei campioni selvatici; la sua tossicità non è valutata nel riassunto (Braeuer 2021).",
+        "fonti": [
+          "braeuer2021"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il cordicepolo C induce in cellule HepG2 un'apoptosi indipendente dalle caspasi, con rilascio di AIF ed Endo G, aumento di Bax e indipendente da p53; non danneggia la linea di fegato normale L-02 (dato in vitro).",
+        "fonti": [
+          "sun2014-24694607"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "SN-C non cambia l'ipersensibilità ritardata nel topo sano ma la ripristina nel topo con tumore; gli autori ipotizzano un effetto antitumorale diretto e mediato dall'ospite (dato animale).",
+        "fonti": [
+          "ohmori1986"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con Sarcoma 180 sottocutaneo, carcinoma di Ehrlich ascitico e tumore singenico X-5563: SN-C per via intraperitoneale ha frenato la crescita e prolungato la vita; numero di animali e dose non riportati nel riassunto. Nessuna indicazione d'uso.",
+        "fonti": [
+          "ohmori1986"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "CO-N nel topo: frena il Sarcoma 180 intraperitoneale, prolunga la vita con tumori ascitici (Ehrlich, IMC), frena l'Ehrlich solido per via intratumorale e il carcinoma mammario MM46 per via endovenosa a basse dosi; effetto citocida in vitro su cellule IMC e P388D1. Numero di animali e dosi non riportati.",
+        "fonti": [
+          "ohmori1989"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "CO-N di peso molecolare diverso su Ehrlich ascitico e MM46 solido nel topo: la frazione ad alto peso molecolare è più attiva.",
+        "fonti": [
+          "ohmori1989b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Il glucano CO-1 inibisce il Sarcoma 180 solido nel topo; il derivato ottenuto per degradazione di Smith è più attivo.",
+        "fonti": [
+          "yamada1984"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cordicepolo C su cellule HepG2 di carcinoma epatocellulare: apoptosi indipendente dalle caspasi; la linea epatica normale L-02 non è danneggiata. Esperimento in provetta.",
+        "fonti": [
+          "sun2014-24694607"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con perdita di memoria spaziale indotta da beta-amiloide (25-35) iniettata nel cervello: l'estratto metanolico di micelio per via intraperitoneale per 30 giorni ha prevenuto la perdita nel test del labirinto ad acqua; in provetta ha protetto cellule neuronali SK-N-SH e ha mostrato attività antiossidante. Numero di animali e dose non riportati nel riassunto.",
+        "fonti": [
+          "jin2004"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Pazienti con granulomatosi di Wegener: i valori della reazione sierologica con CO-N correlano con l'attività clinica. È uno strumento diagnostico di laboratorio, non un uso terapeutico del fungo; numero di pazienti non riportato nel riassunto.",
+        "fonti": [
+          "ikeda1993"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Ofiocordina: inibisce alcuni funghi, non i batteri; l'effetto è annullato da ammonio, nitrati e alcuni amminoacidi.",
+        "fonti": [
+          "kneifel1977"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi frenano tumori trapiantati nel topo e il cordicepolo C induce apoptosi in cellule HepG2; nessuno studio sull'uomo e nessuna indicazione d'uso.",
+        "fonti": [
+          "ohmori1986",
+          "ohmori1989",
+          "yamada1984",
+          "sun2014-24694607"
+        ],
+        "onco": true
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Un estratto di micelio ha protetto il ratto dalla perdita di memoria indotta da beta-amiloide; unico studio, senza dosi nel riassunto.",
+        "fonti": [
+          "jin2004"
+        ]
+      },
+      {
+        "area": "ginecologico",
+        "livello": "tradizionale",
+        "sintesi": "Uso cinese per la sindrome postmenopausale e uso kampo per la metrorragia, citati da fonti moderne senza testo originale né dose; nessuno studio sull'uomo.",
+        "fonti": [
+          "chen2020-32805368",
+          "ikeda1993"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sull'uomo.",
+      "Gli studi sui polisaccaridi sono degli anni 1984-1989, con il nome Cordyceps ophioglossoides, e senza numero di animali né dosi nei riassunti.",
+      "Quasi tutti i dati riguardano micelio o colture di laboratorio, non il corpo fruttifero selvatico.",
+      "Il valore diagnostico di CO-N in una malattia non è un uso del fungo.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità acuta o cronica, nessuna interazione documentata e nessuno studio sull'uomo. Il rischio documentato è chimico: arsenico nei campioni selvatici e una specie arsenicale organica di cui la tossicità non è valutata.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono preclinici e non indicano alcun uso; nessun dato per chi è in terapia.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Campioni selvatici: arsenico totale 0,070-3,44 mg/kg di sostanza secca; fino al 56% dell'arsenico estratto è arsenocolina-O-solfato, di cui il riassunto non valuta la tossicità.",
+        "fonti": [
+          "braeuer2021"
+        ]
+      },
+      {
+        "testo": "Nessun effetto avverso nell'uomo documentato, perché non esistono studi sull'uomo.",
+        "fonti": []
+      }
+    ],
+    "note": "Nei lavori compaiono tre nomi (Cordyceps, Elaphocordyceps, Tolypocladium ophioglossoides) per lo stesso fungo: un prodotto con nome diverso può essere un'altra specie. I dati di micelio e colture non vanno estesi al fungo selvatico né all'uso alimentare."
+  },
+  "termini": [
+    "polisaccaridi",
+    "terpenoidi"
+  ],
+  "slug": "tolypocladium-ophioglossoides"
+}

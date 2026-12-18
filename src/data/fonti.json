@@ -18698,5 +18698,144 @@
     "pmid": "27116430",
     "verifica": "pubmed",
     "id": "dogan2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Ikeda M, Tsuru S, Ohmori T, Kitahara S, Inouye T, Healy GB. CO-N reaction--a new serological activity index--on Wegener's granulomatosis. J Laryngol Otol. 1993;107(7):607-10.",
+    "anno": "1993",
+    "doi": "10.1017/s0022215100123849",
+    "pmid": "15125278",
+    "verifica": "pubmed",
+    "id": "ikeda1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chen XA, He X, Zhang M, Mao XM, Li YQ. An efficient genetic transformation system for Chinese medicine fungus Tolypocladium ophioglossoides. J Microbiol Methods. 2020;176:106032.",
+    "anno": "2020",
+    "doi": "10.1016/j.mimet.2020.106032",
+    "pmid": "32805368",
+    "verifica": "pubmed",
+    "id": "chen2020-32805368"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Braeuer S, Borovička J, Glabonjat RA, Steiner L, Goessler W. Arsenocholine-O-sulfate: A novel compound as major arsenic species in the parasitic mushroom Tolypocladium ophioglossoides. Chemosphere. 2021;265:128886.",
+    "anno": "2021",
+    "doi": "10.1016/j.chemosphere.2020.128886",
+    "pmid": "33228987",
+    "verifica": "pubmed",
+    "id": "braeuer2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin DQ, Park BC, Lee JS, Choi HD, Lee YS, Yang JH, Kim JA. Mycelial extract of Cordyceps ophioglossoides prevents neuronal cell death and ameliorates beta-amyloid peptide-induced memory deficits in rats. Biol Pharm Bull. 2004;27(7):1126-9.",
+    "anno": "2004",
+    "doi": "10.1248/bpb.27.1126",
+    "pmid": "15256753",
+    "verifica": "pubmed",
+    "id": "jin2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun YS, Lv LX, Zhao Z, He X, You L, Liu JK, Li YQ. Cordycepol C induces caspase-independent apoptosis in human hepatocellular carcinoma HepG2 cells. Biol Pharm Bull. 2014;37(4):608-17.",
+    "anno": "2014",
+    "doi": "10.1248/bpb.b13-00877",
+    "pmid": "24694607",
+    "verifica": "pubmed",
+    "id": "sun2014-24694607"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ohmori T, Tamura K, Fukui K, Kawanishi G, Mitsuyama M, Nomoto K, Miyazaki T. Isolation of galactosaminoglycan moiety (CO-N) from protein-bound polysaccharide of Cordyceps ophioglossoides and its effects against murine tumors. Chem Pharm Bull (Tokyo). 1989;37(4):1019-22.",
+    "anno": "1989",
+    "doi": "10.1248/cpb.37.1019",
+    "pmid": "2766404",
+    "verifica": "pubmed",
+    "id": "ohmori1989"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ohmori T, Tamura K, Tsuru S, Nomoto K. Antitumor activity of protein-bound polysaccharide from Cordyceps ophioglossoides in mice. Jpn J Cancer Res. 1986;77(12):1256-63.",
+    "anno": "1986",
+    "pmid": "3102430",
+    "verifica": "pubmed",
+    "id": "ohmori1986"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ohmori T, Tamura K, Ohgane N, Nakamura T, Kawanishi G, Yamada H, Nomoto K. The correlation between molecular weight and antitumor activity of galactosaminoglycan (CO-N) from Cordyceps ophioglossoides. Chem Pharm Bull (Tokyo). 1989;37(5):1337-40.",
+    "anno": "1989",
+    "doi": "10.1248/cpb.37.1337",
+    "pmid": "2630099",
+    "verifica": "pubmed",
+    "id": "ohmori1989b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yamada H, Kawaguchi N, Ohmori T, Takeshita Y, Taneya S, Miyazaki T. Structure and antitumor activity of an alkali-soluble polysaccharide from Cordyceps ophioglossoides. Carbohydr Res. 1984;125(1):107-15.",
+    "anno": "1984",
+    "doi": "10.1016/0008-6215(84)85146-0",
+    "pmid": "6704989",
+    "verifica": "pubmed",
+    "id": "yamada1984"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kneifel H, König WA, Loeffler W, Müller R. Ophiocordin, an antifungal antibiotic of Cordyceps ophioglossoides. Arch Microbiol. 1977;113(1-2):121-30.",
+    "anno": "1977",
+    "doi": "10.1007/BF00428591",
+    "pmid": "560831",
+    "verifica": "pubmed",
+    "id": "kneifel1977"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Yu FM, Thilini Chethana KW, Wei DP, Liu JW, Zhao Q, Tang SM, Li L, Hyde KD. Comprehensive Review of Tolypocladium and Description of a Novel Lineage from Southwest China. Pathogens. 2021;10(11):1389.",
+    "anno": "2021",
+    "doi": "10.3390/pathogens10111389",
+    "pmid": "34832545",
+    "verifica": "pubmed",
+    "id": "yu2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kawaguchi N, Ohmori T, Takeshita Y, Kawanishi G, Katayama S, Yamada H. Occurrence of Gal beta (1----3) GalNAc-Ser/Thr in the linkage region of polygalactosamine containing fungal glycoprotein from Cordyceps ophioglossoides. Biochem Biophys Res Commun. 1986;140(1):350-6.",
+    "anno": "1986",
+    "doi": "10.1016/0006-291x(86)91097-1",
+    "pmid": "3778454",
+    "verifica": "pubmed",
+    "id": "kawaguchi1986"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Boros C, Hamilton SM, Katz B, Kulanthaivel P. Comparison of balanol from Verticillium balanoides and ophiocordin from Cordyceps ophioglossoides. J Antibiot (Tokyo). 1994;47(9):1010-6.",
+    "anno": "1994",
+    "doi": "10.7164/antibiotics.47.1010",
+    "pmid": "7928689",
+    "verifica": "pubmed",
+    "id": "boros1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Reddy DS, Kutateladze AG. Structure Revision of an Acorane Sesquiterpene Cordycepol A. Org Lett. 2016;18(19):4860-4863.",
+    "anno": "2016",
+    "doi": "10.1021/acs.orglett.6b02341",
+    "pmid": "27611774",
+    "verifica": "pubmed",
+    "id": "reddy2016"
   }
 ]
