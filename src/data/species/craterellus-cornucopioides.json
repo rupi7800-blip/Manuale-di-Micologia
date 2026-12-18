@@ -4,27 +4,26 @@
   "famiglia": "Da verificare (non riportata nei riassunti letti)",
   "sinonimi": [
     {
-      "nome": "Craterellus fallax",
+      "nome": "Craterellus fallax (sinonimo storico, oggi specie distinta)",
       "nota": "In passato sinonimizzata con C. cornucopioides; Matheny 2010 la separa come specie distinta sulle sequenze ITS. I suoi dati non vanno attribuiti a questa scheda."
     }
   ],
   "nomiComuni": {
     "it": [],
     "en": [
-      "Black trumpet",
-      "Horn of plenty"
+      "Black trumpet"
     ],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il nome (L.) Pers. e i nomi inglesi «black trumpet» e «horn of plenty» compaiono nel titolo di Adamska 2024. Matheny 2010 distingue tre specie nel complesso delle trombette nere (C. fallax, C. cornucopioides e una terza non identificata). Il nome italiano «trombetta dei morti» non è confermato dalle fonti lette; nomi cinese e giapponese non confermati; famiglia non confermata.",
+  "notaTassonomica": "Il nome (L.) Pers. e il nome inglese «black trumpet» compaiono nel titolo di Adamska 2024. Matheny 2010 distingue tre specie nel complesso delle trombette nere (C. fallax, C. cornucopioides e una terza non identificata). Il nome italiano «trombetta dei morti» non è confermato dalle fonti lette; nomi cinese e giapponese non confermati; famiglia non confermata.",
   "fontiNota": [
     "adamska2024",
     "matheny2010"
   ],
-  "sintesi": "Fungo commestibile (trombetta nera). La ricerca è quasi tutta preclinica: un polisaccaride con struttura a tripla elica ha protetto topi con difese immunitarie abbassate dalla ciclofosfamide; un lavoro turco ha trovato attività antimicrobica alta e una selettività per cellule di tumore del seno in provetta. Esiste un caso clinico di occlusione intestinale da fitobezoar (massa di funghi non digeriti) in un trapiantato di fegato dopo aver mangiato il fungo selvatico. Nessuno studio clinico di efficacia e nessun uso tradizionale documentato.",
+  "sintesi": "Fungo usato come alimento (in inglese «black trumpet», Adamska 2024). La ricerca è quasi tutta preclinica: un polisaccaride con struttura a tripla elica ha protetto topi con difese immunitarie abbassate dalla ciclofosfamide; un lavoro turco ha trovato attività antimicrobica alta e una selettività per cellule di tumore del seno in provetta. Esiste un caso clinico di occlusione intestinale da fitobezoar (massa di funghi non digeriti) in un trapiantato di fegato dopo aver mangiato il fungo selvatico. Nessuno studio clinico di efficacia e nessun uso tradizionale documentato.",
   "ecologia": {
-    "habitat": "Non descritto nei riassunti verificati; Matheny 2010 la descrive come simbionte ectomicorrizico nel complesso delle trombette nere.",
+    "habitat": "Non descritto nei riassunti verificati. (Matheny 2010 descrive l'ecologia ectomicorrizica di C. fallax, specie distinta: il dato non si attribuisce a questa scheda.)",
     "substrato": "Non descritto nei riassunti verificati.",
     "distribuzione": "Non descritta nei riassunti verificati; campioni studiati in Turchia (Dinçer 2023) e Cina (Guo 2019).",
     "coltivazione": "Non descritta."
@@ -105,7 +104,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Selettività su cellule di tumore del seno in provetta e protezione immunitaria nel topo con ciclofosfamide; nessuna indicazione d'uso.",
+        "sintesi": "Selettività su cellule di tumore del seno in provetta e protezione immunitaria nel topo con ciclofosfamide (modello senza tumore); nessuna indicazione d'uso.",
         "fonti": [
           "dincer2023",
           "guo2019b"
@@ -121,10 +120,10 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessun dato di tossicità nelle fonti lette. Un caso clinico documenta un fitobezoar con occlusione intestinale in un trapiantato di fegato dopo il consumo del fungo selvatico.",
+    "sintesi": "Nessuno studio di tossicità nelle fonti lette. Un caso clinico documenta un fitobezoar con occlusione intestinale in un trapiantato di fegato dopo il consumo del fungo selvatico.",
     "controindicazioni": [
       {
-        "testo": "Persone con trapianto o con interventi addominali (anastomosi): un caso di occlusione intestinale da fitobezoar di questo fungo dopo averlo mangiato (Sotiropoulou 2026).",
+        "testo": "Segnalazione isolata: occlusione intestinale da fitobezoar in un trapiantato di fegato dopo aver mangiato il fungo (Sotiropoulou 2026); non è noto se il rischio riguardi altri pazienti. Gli autori raccomandano una consulenza dietetica individuale nei trapiantati.",
         "fonti": [
           "sotiropoulou2026"
         ]

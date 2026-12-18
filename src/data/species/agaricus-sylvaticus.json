@@ -14,11 +14,11 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Nei lavori brasiliani compaiono accanto Agaricus sylvaticus e Agaricus blazei: la revisione di Jeitler 2020 li tratta come due funghi diversi (due studi ciascuno). I dati di A. blazei/subrufescens (scheda separata) non vanno attribuiti a questa scheda. Autore, famiglia e nomi comuni (italiano, inglese, cinese, giapponese) non confermati dalle fonti lette.",
+  "notaTassonomica": "Nei lavori brasiliani compaiono accanto Agaricus sylvaticus e Agaricus blazei: la revisione di Jeitler 2020 li tratta come due funghi diversi (secondo la revisione, due studi ciascuno). I dati di A. blazei/subrufescens (scheda separata) non vanno attribuiti a questa scheda. Autore, famiglia e nomi comuni (italiano, inglese, cinese, giapponese) non confermati dalle fonti lette.",
   "fontiNota": [
     "jeitler2020"
   ],
-  "sintesi": "Fungo studiato soprattutto in Brasile come integratore in persone con tumore. Gli studi sull'uomo sono piccoli e di supporto, non di efficacia antitumorale: in 46 donne con tumore del seno in chemioterapia un integratore ha migliorato i sintomi digestivi e lo stato nutrizionale; in 56 pazienti con tumore del colon-retto operati lo stesso integratore ha ridotto leggermente glicemia, colesterolo e pressione e migliorato i valori del sangue, con una riduzione delle piastrine rimasta nei limiti normali. I quattro lavori sui 56 pazienti sembrano riguardare lo stesso campione. Un test su un campione del fungo ha mostrato una debole mutagenicità in Salmonella, e il rame nei campioni cinesi è risultato alto. Nessun uso tradizionale documentato.",
+  "sintesi": "Fungo studiato soprattutto in Brasile come integratore in persone con tumore. Gli studi sull'uomo sono piccoli e di supporto, non di efficacia antitumorale: in 46 donne con tumore del seno in chemioterapia un integratore ha ridotto lo scarso appetito e, secondo gli autori, migliorato lo stato nutrizionale; in 56 pazienti con tumore del colon-retto operati lo stesso integratore ha ridotto glicemia, colesterolo e pressione (l'entità è riportata solo per la glicemia, di pochi mg/dL) e migliorato i valori del sangue, con una riduzione delle piastrine rimasta nei limiti normali. I quattro lavori sui 56 pazienti sembrano riguardare lo stesso campione; il rame è risultato alto in un campione selvatico cinese. Un test su un campione del fungo ha mostrato una debole mutagenicità in Salmonella. Nessun uso tradizionale documentato.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti verificati.",
     "substrato": "Non descritto nei riassunti verificati.",
@@ -67,7 +67,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato, controllato con placebo, in doppio cieco, su 46 donne con tumore del seno di stadio II-III in chemioterapia: integratore a 2,1 g al giorno o placebo. Nel gruppo con il fungo miglioramento dei parametri clinici e delle funzioni gastrointestinali; scarso appetito ridotto del 20%, senza cambiamenti nella funzione intestinale (92,8%) né in nausea e vomito (80%) secondo il riassunto. Gli autori concludono un miglioramento dello stato nutrizionale. Non misura l'effetto sul tumore.",
+        "sintesi": "Studio randomizzato, controllato con placebo, in doppio cieco, su 46 donne con tumore del seno di stadio II-III in chemioterapia: integratore a 2,1 g al giorno o placebo. Nel gruppo con il fungo miglioramento dei parametri clinici e delle funzioni gastrointestinali; scarso appetito ridotto del 20%; il riassunto riporta anche «nessun cambiamento» nella funzione intestinale (92,8%) e in nausea e vomito (80%), mentre la conclusione degli autori parla di riduzione di funzione intestinale alterata, nausea, vomito e anoressia: i dati non sono del tutto chiari. Gli autori concludono un miglioramento dello stato nutrizionale. Non misura l'effetto sul tumore.",
         "fonti": [
           "valadares2013"
         ],
@@ -84,7 +84,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Stesso campione di 56 pazienti: nel gruppo con il fungo riduzione significativa di glicemia a digiuno (p = 0,02), colesterolo totale (p = 0,01), creatinina (p = 0,05), AST (p = 0,05), ALT (p = 0,04), IgA (p = 0,0001), IgM (p = 0,02) e della pressione sistolica e diastolica (p = 0,0001); nessuna variazione nel placebo. Il riassunto non riporta la durata.",
+        "sintesi": "Probabilmente lo stesso campione di 56 pazienti (30 mg/kg al giorno): nel gruppo con il fungo riduzione significativa di glicemia a digiuno (p = 0,02), colesterolo totale (p = 0,01), creatinina (p = 0,05), AST (p = 0,05), ALT (p = 0,04), IgA (p = 0,0001), IgM (p = 0,02) e della pressione sistolica e diastolica (p = 0,0001); nessuna variazione nel placebo. Il riassunto non riporta la durata.",
         "fonti": [
           "fortes2011"
         ],
@@ -92,7 +92,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Stesso campione di 56 pazienti: qualità della vita valutata con questionari in modo qualitativo e descrittivo, senza statistiche nel riassunto; il gruppo con il fungo ha riferito più attività fisica, umore migliore, meno dolore e disturbi del sonno e meno sintomi intestinali (stipsi, diarrea, nausea, distensione); non osservato nel placebo.",
+        "sintesi": "Probabilmente lo stesso campione di 56 pazienti, per 6 mesi: qualità della vita valutata con questionari in modo qualitativo e descrittivo, senza statistiche nel riassunto; il gruppo con il fungo ha riferito più attività fisica, umore migliore, meno dolore e disturbi del sonno e meno sintomi intestinali (stipsi, diarrea, nausea, distensione); non osservato nel placebo.",
         "fonti": [
           "fortes2010"
         ],
@@ -137,7 +137,7 @@
       {
         "area": "metabolico",
         "livello": "clinica-preliminare",
-        "sintesi": "Nel campione di 56 pazienti con tumore del colon-retto glicemia, colesterolo e pressione sono scesi di poco rispetto al placebo; popolazione molto specifica, nessun dato su persone senza tumore.",
+        "sintesi": "Nel campione di 56 pazienti con tumore del colon-retto glicemia, colesterolo e pressione sono risultati ridotti rispetto al placebo (entità riportata solo per la glicemia, di pochi mg/dL); popolazione molto specifica, nessun dato su persone senza tumore.",
         "fonti": [
           "fortes2011",
           "fortes2009",
@@ -157,15 +157,15 @@
       }
     ],
     "limiti": [
-      "I quattro lavori sui 56 pazienti con tumore del colon-retto (Fortes 2008, 2009, 2010 e 2011) riportano lo stesso campione, la stessa dose (30 mg/kg al giorno), lo stesso indice di massa corporea medio (24,65) e gli stessi valori di glicemia: probabilmente sono analisi diverse di uno stesso studio e non prove indipendenti.",
+      "I quattro lavori sui 56 pazienti con tumore del colon-retto (Fortes 2008, 2009, 2010 e 2011) concordano per numero di pazienti (56) e per la dose (30 mg/kg al giorno); per l'indice di massa corporea medio (24,65) e per i valori di glicemia i dati sono riportati solo in Fortes 2008: probabilmente sono analisi diverse di uno stesso studio e non prove indipendenti.",
       "Studi piccoli, di un solo gruppo di ricerca brasiliano; qualità metodologica giudicata insufficiente dalla revisione di Jeitler 2020.",
       "Gli esiti sono nutrizionali, di laboratorio e di sintomi, non di sopravvivenza né di controllo del tumore.",
-      "Il riassunto di un lavoro riporta la durata e di altri no; la forma del prodotto non è descritta.",
+      "La durata (6 mesi) è riportata solo in alcuni dei lavori; la forma del prodotto non è descritta.",
       "Fonti lette solo come riassunto."
     ]
   },
   "sicurezza": {
-    "sintesi": "Negli studi sull'uomo non sono riportati effetti avversi gravi nei riassunti, ma la sicurezza non è stata valutata in modo formale. Segnali da considerare: riduzione delle piastrine (rimasta nei limiti normali), debole mutagenicità in Salmonella in un solo campione del 1982, rame alto in campioni di aree urbane inquinate.",
+    "sintesi": "Negli studi sull'uomo non sono riportati effetti avversi gravi nei riassunti, ma la sicurezza non è stata valutata in modo formale. Segnali da considerare: riduzione delle piastrine (rimasta nei limiti normali), debole mutagenicità in Salmonella in un solo campione del 1982, rame alto (181,5 mg/kg di sostanza secca) in un campione selvatico cinese (Chen 2009).",
     "controindicazioni": [
       {
         "testo": "Pazienti oncologici: gli studi sono piccoli e di supporto, senza dati su interazioni con i farmaci antitumorali; non sostituisce le terapie e va discusso con l'oncologo (Jeitler 2020 chiede studi di sicurezza e interazioni).",
@@ -181,8 +181,10 @@
         ]
       },
       {
-        "testo": "Gravidanza, allattamento, bambini (se non in studio), malattie di fegato e rene: nessun dato.",
-        "fonti": []
+        "testo": "Gravidanza, allattamento, bambini (un solo piccolo studio su bambini con HIV, con dati solo di laboratorio, Figueira 2014), malattie di fegato e rene: nessun dato.",
+        "fonti": [
+          "figueira2014"
+        ]
       }
     ],
     "interazioni": [
@@ -209,13 +211,13 @@
         ]
       },
       {
-        "testo": "Rame fino a 181,5 mg/kg di sostanza secca in campioni cinesi; il lavoro raccomanda di evitare il consumo di funghi cresciuti in aree urbane inquinate.",
+        "testo": "Rame fino a 181,5 mg/kg di sostanza secca in Agaricus silvaticus (campione selvatico cinese; il lavoro non precisa se urbano o rurale); in generale gli autori raccomandano di evitare il consumo di funghi cresciuti in aree urbane inquinate.",
         "fonti": [
           "chen2009-19452115"
         ]
       }
     ],
-    "note": "Non attribuire a questa scheda i dati di Agaricus blazei/subrufescens. Non esistono nelle fonti lette avvelenamenti da questa specie, ma il rischio di scambio con Agaricus tossici (per esempio con odore di inchiostro o di fenolo) non è stato studiato nelle fonti lette."
+    "note": "Non attribuire a questa scheda i dati di Agaricus blazei/subrufescens. Non esistono nelle fonti lette avvelenamenti da questa specie, ma il rischio di scambio con altri Agaricus tossici non è stato studiato nelle fonti lette."
   },
   "termini": [
     "metaboliti-fungini"
