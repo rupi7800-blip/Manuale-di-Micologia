@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Gyrophora esculenta",
-      "nota": "Nome usato nei titoli di alcuni lavori giapponesi e coreani (Choi 2000; Sone 1996); la ricerca va estesa a questo sinonimo."
+      "nota": "Nome usato nel titolo di Sone 1996 («Gyrophora esculenta Miyoshi»); la ricerca va estesa a questo sinonimo."
     }
   ],
   "nomiComuni": {
@@ -28,7 +28,7 @@
   "partiUsate": [
     {
       "parte": "Tallo",
-      "nota": "I polisaccaridi si estraggono con acqua calda (Zhang 2016; Wang 2014); gli studi sui composti lichenici usano i corpi fruttiferi."
+      "nota": "I polisaccaridi si estraggono con acqua calda (Zhang 2016; Wang 2014); gli studi sui composti lichenici parlano di «corpi fruttiferi» (termine usato dalle fonti per il lichene)."
     }
   ],
   "forme": [
@@ -127,7 +127,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Ratti, polisaccaride UEP: inibizione dose-dipendente della trombosi nel modello arterovenoso, tempo di sanguinamento prolungato, effetto preventivo per bocca su morte e paralisi da trombosi.",
+        "sintesi": "Polisaccaride UEP: nel ratto inibizione dose-dipendente della trombosi nel modello arterovenoso e tempo di sanguinamento prolungato; per bocca effetto preventivo su morte e paralisi da trombosi (specie animale di quest'ultimo modello non indicata nel riassunto).",
         "fonti": [
           "wang2014-24708975"
         ]
@@ -164,7 +164,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto acquoso con inibizione della telomerasi in cellule HL-60 e effetto antiproliferativo su cellule gastriche SNU-1.",
+        "sintesi": "Tra numerose specie di funghi e licheni saggiate, l'estratto acquoso mostra inibizione della telomerasi in cellule HL-60 ed effetto antiproliferativo su cellule gastriche SNU-1.",
         "fonti": [
           "xu2014-24940901"
         ],

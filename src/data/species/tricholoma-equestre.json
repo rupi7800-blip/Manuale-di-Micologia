@@ -21,11 +21,11 @@
     "moukha2013",
     "nieminen2008"
   ],
-  "sintesi": "Fungo che in Europa è stato a lungo raccolto e mangiato, finché dal 1993 in Francia e dal 2001 in Polonia sono stati descritti casi di rabdomiolisi (distruzione del muscolo) dopo pasti abbondanti e ripetuti, con casi mortali in alcune serie. Il dibattito è aperto: una revisione sistematica del 2018 conclude che non può essere considerato tossico, un'indagine su 1545 raccoglitori polacchi ne difende il consumo in quantità ragionevoli, mentre le serie di casi e dei centri antiveleni riportano mortalità elevata. Nessuna miotossina è stata isolata. Non è un fungo medicinale e il suo consumo non è indicato. In oncologia esiste un solo dato in provetta su un composto, senza alcuna indicazione d'uso.",
+  "sintesi": "Fungo che in Europa è stato a lungo raccolto e mangiato, finché dal 1993 in Francia e dal 2001 in Polonia (Saviuc 2006) sono stati descritti casi di rabdomiolisi (distruzione del muscolo) dopo pasti abbondanti e ripetuti, con casi mortali in alcune serie. Il dibattito è aperto: una revisione sistematica del 2018 conclude che non può essere considerato tossico, un'indagine su 1545 raccoglitori polacchi ne difende la commestibilità (stessi autori, Rzymski e Klimaszyk), mentre le serie di casi e dei centri antiveleni riportano mortalità elevata. Nessuna miotossina è stata isolata. Non è un fungo medicinale e il suo consumo non è indicato. In oncologia esiste un solo dato in provetta su un composto, senza alcuna indicazione d'uso.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti registrati.",
     "substrato": "Non descritto nei riassunti registrati.",
-    "distribuzione": "I casi clinici letti vengono da Polonia, Francia e Lituania; l'areale non è descritto nelle fonti registrate.",
+    "distribuzione": "I casi clinici letti vengono da Polonia e Francia; l'areale non è descritto nelle fonti registrate.",
     "coltivazione": "Non applicabile."
   },
   "partiUsate": [
@@ -79,21 +79,21 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Serie dei centri antiveleni di Danzica e Biała Podlaska (2001-2010): debolezza muscolare, nausea, sudorazione e, nei casi peggiori, insufficienza respiratoria acuta; aumento di CK, AST e ALT; mortalità 20%; la gravità segue la quantità ingerita; miocardite e aritmie.",
+        "sintesi": "Serie dei centri antiveleni di Danzica e Biała Podlaska (2001-2010): debolezza muscolare, nausea, sudorazione e, nei casi peggiori, insufficienza respiratoria acuta; aumento di CK, AST e ALT; mortalità 20% (numero di casi non riportato nel riassunto); la gravità segue la quantità ingerita; miocardite e aritmie.",
         "fonti": [
           "seinanand2010"
         ]
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio osservazionale su 56 pazienti polacchi che lo avevano mangiato per scelta (43 una sola volta, 70-150 g; 13 per più giorni, 300-1200 g): nessun aumento significativo di CK, AST e ALT, anche nei 27 pazienti in terapia con statine e nei 7 con fibrati. Gli autori scrivono che i pazienti con statine o fibrati possono mangiarlo in quantità ragionevoli: dato di uno studio piccolo, senza controllo, che non cambia il giudizio di questa scheda.",
+        "sintesi": "Studio osservazionale su 56 pazienti polacchi che lo avevano mangiato per scelta (43 una sola volta, 70-150 g; 13 per più giorni, 300-1200 g): nessun aumento significativo di CK, AST e ALT, anche nei 27 pazienti in terapia con statine e nei 7 con fibrati. Gli autori ne traggono conclusioni favorevoli al consumo anche in terapia con statine o fibrati; lo studio è piccolo e senza gruppo di controllo.",
         "fonti": [
           "chodorowski2005"
         ]
       },
       {
         "tipo": "umano",
-        "sintesi": "Indagine su 1545 raccoglitori polacchi: secondo il riassunto 10 volontari hanno mangiato 300 g di fungo identificato con metodi molecolari senza alterazioni degli esami del sangue, e nel database polacco degli avvelenamenti dell'ultimo decennio non risultano casi di rabdomiolisi; gli autori difendono il consumo in quantità ragionevoli da parte di persone sane. È un'indagine, non uno studio di sicurezza.",
+        "sintesi": "Indagine su 1545 raccoglitori polacchi: secondo il riassunto 10 volontari hanno mangiato 300 g di fungo identificato con metodi molecolari senza alterazioni degli esami del sangue, e nel database polacco degli avvelenamenti dell'ultimo decennio non risultano casi di rabdomiolisi; gli autori ne difendono la commestibilità per le persone sane. È un'indagine, non uno studio di sicurezza.",
         "fonti": [
           "klimaszyk2018"
         ]
@@ -152,10 +152,10 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Non è un fungo medicinale e il suo consumo non è indicato. Le fonti sono in contrasto: casi e serie di rabdomiolisi grave dopo pasti abbondanti e ripetuti, con mortalità elevata in alcune serie, contro una revisione sistematica e un'indagine che difendono il consumo in quantità ragionevoli. Il rischio si lega alla quantità e alla ripetizione dei pasti; in caso di debolezza muscolare dopo averlo mangiato rivolgersi subito a un medico o a un centro antiveleni.",
+    "sintesi": "Non è un fungo medicinale e il suo consumo non è indicato. Le fonti sono in contrasto: casi e serie di rabdomiolisi grave dopo pasti abbondanti e ripetuti, con mortalità elevata in alcune serie, contro una revisione sistematica e un'indagine che ne difendono la commestibilità (stessi autori, Rzymski e Klimaszyk). Nei casi descritti i sintomi sono comparsi dopo pasti abbondanti e ripetuti; nessuna fonte stabilisce una quantità sicura; in caso di debolezza muscolare dopo averlo mangiato rivolgersi subito a un medico o a un centro antiveleni.",
     "controindicazioni": [
       {
-        "testo": "Il consumo non è indicato: sono documentati casi gravi di rabdomiolisi dopo 100-400 g per pasto ripetuti per più giorni.",
+        "testo": "Il consumo non è indicato: sono documentati casi gravi di rabdomiolisi dopo pasti ripetuti per più giorni (100-300 g per nove pasti consecutivi in Chodorowski 2002; circa 1000 g in 3-4 giorni in Anand 2009).",
         "fonti": [
           "chodorowski2002",
           "anand2009"
@@ -209,9 +209,16 @@
           "nieminen2005",
           "chodorowski2004"
         ]
+      },
+      {
+        "testo": "Il fungo accumula mercurio; secondo i riassunti, nelle aree non inquinate le concentrazioni misurate sono basse (Siric 2020; Mackiewicz 2012). Dati locali, non generalizzabili.",
+        "fonti": [
+          "siric2020",
+          "mackiewicz2012"
+        ]
       }
     ],
-    "note": "Il dibattito è aperto: Rzymski 2018 e Klimaszyk 2018 difendono la commestibilità, le serie di casi riportano rabdomiolisi grave. La confusione con specie affini e la mancanza di identificazione molecolare nei casi complicano il giudizio. Il rischio da mercurio nelle aree non inquinate è basso secondo Siric 2020."
+    "note": "Il dibattito è aperto: Rzymski 2018 e Klimaszyk 2018 (stessi autori) difendono la commestibilità, le serie di casi riportano rabdomiolisi grave. La confusione con specie affini e la mancanza di identificazione molecolare nei casi complicano il giudizio. Il mercurio è trattato tra gli effetti avversi."
   },
   "termini": [],
   "slug": "tricholoma-equestre"

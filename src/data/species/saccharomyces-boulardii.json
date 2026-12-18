@@ -32,9 +32,9 @@
     "Uso tradizionale: nessun riscontro nelle fonti lette; è un lievito probiotico selezionato, senza tradizione medica documentata. Testi classici non applicabili e non letti.",
     "Oncologia: nessuno studio specifico su S. boulardii in pazienti oncologici letto. Una metanalisi in rete sul tumore del colon-retto non isola questo lievito (Wu 2026); chemioterapia, mucosite e rischio infettivo nei pazienti oncologici non sono documentati nelle fonti lette.",
     "Famiglia, autore della specie, nome italiano, habitat e composizione chimica del lievito: non confermati o non letti.",
-    "Sinonimia: la forma «Saccharomyces cerevisiae var. boulardii» non è stata trovata nelle fonti lette; il rapporto con S. cerevisiae è discusso (Pais 2020).",
+    "Sinonimia: la forma «Saccharomyces cerevisiae var. boulardii» non è stata trovata nelle fonti lette (Villot 2019 usa «Saccharomyces cerevisiae boulardii» nel titolo); il rapporto con S. cerevisiae è discusso (Pais 2020).",
     "Molte metanalisi su diarrea e infezioni riuniscono più probiotici (batteri e lieviti): il contributo specifico di S. boulardii non è sempre separabile.",
-    "Fungemia: il metodo microbiologico dei laboratori non distingue S. cerevisiae da S. boulardii (Wombwell 2021): l'attribuzione dei casi al probiotico è spesso indiretta.",
+    "Fungemia: nello studio di Wombwell 2021 i metodi di laboratorio non distinguono S. cerevisiae da S. boulardii; l'attribuzione dei casi al probiotico è spesso indiretta.",
     "Malattie infiammatorie croniche intestinali e interazioni con antimicotici: nessuno studio specifico letto.",
     "Fonti lette solo come riassunto."
   ],
@@ -71,7 +71,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Metanalisi di 10 studi randomizzati cinesi (1125 bambini con gastroenterite acuta) con S. boulardii CNCM I-745: durata della diarrea ridotta di 1,63 giorni (SMD -1,63) e guarigione più frequente (RR 1,47); ben tollerato. Tutti gli studi sono stati condotti in Cina.",
+        "sintesi": "Metanalisi di 10 studi randomizzati cinesi (1125 bambini con gastroenterite acuta) con S. boulardii CNCM I-745: durata della diarrea più breve (differenza media standardizzata -1,63) e guarigione più frequente (RR 1,47); ben tollerato. Tutti gli studi sono stati condotti in Cina.",
         "fonti": [
           "mcfarland2025"
         ]
@@ -92,7 +92,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Aggiornamento 2026 sulle raccomandazioni pediatriche ESPGHAN: S. boulardii è tra i probiotici raccomandati per prevenire la diarrea associata ad antibiotici e può essere considerato nella gastroenterite acuta; le prove recenti non hanno cambiato le raccomandazioni.",
+        "sintesi": "Revisione 2026 sui probiotici in pediatria, che richiama le raccomandazioni ESPGHAN: S. boulardii è tra i probiotici raccomandati per prevenire la diarrea associata ad antibiotici e può essere considerato nella gastroenterite acuta; le prove recenti non hanno cambiato le raccomandazioni.",
         "fonti": [
           "zemla2026"
         ]
@@ -106,7 +106,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "La revisione Cochrane 2019 sui probiotici per prevenire la diarrea da antibiotici nei bambini riunisce probiotici diversi: il dato non è separato per S. boulardii.",
+        "sintesi": "La revisione Cochrane 2019 sui probiotici per prevenire la diarrea da antibiotici nei bambini (33 studi) riunisce probiotici diversi e il dato non è separato per S. boulardii; nelle conclusioni indica L. rhamnosus o S. boulardii a dosi alte (almeno 5 miliardi di UFC al giorno) come da confermare con uno studio multicentrico ampio. Nessun evento avverso grave attribuibile ai probiotici nei bambini inclusi.",
         "fonti": [
           "guo2019-31039287"
         ]
@@ -169,7 +169,7 @@
     ],
     "limiti": [
       "Le revisioni sull'uomo spesso riuniscono più probiotici; solo alcune isolano S. boulardii.",
-      "Gli studi cinesi sulla gastroenterite pediatrica sono tutti condotti in Cina.",
+      "La metanalisi sulla gastroenterite pediatrica include solo studi condotti in Cina: risultati poco generalizzabili ad altre popolazioni.",
       "La sperimentazione su C. difficile ha 120 pazienti, un solo studio; la cura clinica è uguale nei due gruppi.",
       "Fungemia: metodi di laboratorio che non distinguono S. cerevisiae da S. boulardii.",
       "Nessuno studio specifico in pazienti oncologici.",
@@ -177,10 +177,10 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Nei pazienti in buona salute gli studi riportano effetti indesiderati simili al placebo o minori. Il rischio documentato è la fungemia (lievito nel sangue) nei pazienti gravi, immunodepressi o con catetere venoso centrale o nutrizione parenterale o enterale: in questi casi l'uso richiede cautela.",
+    "sintesi": "Nei pazienti in buona salute gli studi riportano effetti indesiderati simili al placebo o minori. Il rischio documentato è la fungemia (lievito nel sangue) nei pazienti gravi, immunodepressi o con catetere venoso centrale o nutrizione parenterale o enterale: in questi casi l'uso richiede cautela. La fungemia può essere mortale: mortalità complessiva 36,1% nella revisione di 108 casi (Vinayagamoorthy 2023).",
     "controindicazioni": [
       {
-        "testo": "Pazienti in condizioni critiche o gravemente immunodepressi, o con catetere venoso centrale: usare con cautela perché possono comparire rare infezioni sistemiche.",
+        "testo": "Pazienti in condizioni critiche o gravemente immunodepressi, o con catetere venoso centrale: usare con cautela perché possono comparire rare infezioni sistemiche (fungemia), anche gravi.",
         "fonti": [
           "williams2010",
           "vinayagamoorthy2023",
