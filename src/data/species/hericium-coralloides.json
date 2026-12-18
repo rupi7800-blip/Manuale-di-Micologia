@@ -1,0 +1,254 @@
+{
+  "nomeScientifico": "Hericium coralloides",
+  "autoreTassonomico": "(Scop.) Pers.",
+  "famiglia": "Hericiaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Coral tooth mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome inglese «coral tooth mushroom» compare nel titolo di Zhang 2019 (estratto in topi). Autore tassonomico, basionimo e anno non confermati da una fonte tassonomica: la forma «(Scop.) Pers.» viene dal riassunto di una revisione (Chekushkina 2026). I dati di Hericium erinaceus, H. americanum e H. abietis non vanno attribuiti a questa scheda. Nomi italiano, cinese e giapponese non confermati dalle fonti lette.",
+  "fontiNota": [
+    "chekushkina2026",
+    "zhangc2017"
+  ],
+  "sintesi": "Fungo corallo del genere Hericium, studiato soprattutto negli ultimi anni. La ricerca è tutta preclinica: polisaccaridi con effetti su cognizione, metabolismo e longevità in topi, zebrafish e vermi; composti come le corallocine che inducono NGF e BDNF in cellule nervose in coltura; estratti di micelio che frenano cellule di tumore del colon in provetta. L'unico dato legato all'uomo è un esperimento su cellule del sangue di persone anziane in provetta. Nessuno studio clinico, nessun uso tradizionale documentato in PubMed e nessun dato di sicurezza nell'uomo.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti registrati.",
+    "substrato": "Non descritto nei riassunti registrati.",
+    "distribuzione": "Non descritta nelle fonti registrate.",
+    "coltivazione": "Le fonti usano micelio in coltura sommersa e corpi fruttiferi; Smith 2025 confronta ceppi di Hericium in coltura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei polisaccaridi HCP e degli estratti per gli studi su cognizione e metabolismo (Guan 2024; Wang 2026)."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Usato per estratti ricchi di citochinine e per le erinacine in coltura; non equivale al corpo fruttifero."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; una fonte lo definisce genericamente «fungo edibile e medicinale tradizionale» senza indicare la tradizione. Testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, europei, russi e sciamanici non confermati.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Oncologia: solo studi in provetta su estratti di micelio e composti isolati; nessun dato su animali con tumori né sull'uomo.",
+    "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato.",
+    "Dosi e numero di animali dei studi sui topi: non riportati nei riassunti.",
+    "Tossicità acuta e cronica, interazioni e dati sui metalli: non trovati o non specifici della specie.",
+    "Fonti lette solo come riassunto; alcuni riassunti troncati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi HCP (galattano, eteroglicano, glucano)",
+        "classe": "Polisaccaridi",
+        "note": "Frazioni dei corpi fruttiferi con masse molecolari diverse; l'attività è stata studiata soprattutto su topi e cellule (Guan 2024; Wang 2026; Zhao 2026).",
+        "fonti": [
+          "guan2024",
+          "wangM2026",
+          "zhao2026-41251781"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Corallocine A-C",
+        "classe": "Benzofuranoni e isoindolinoni",
+        "note": "Inducono NGF e/o BDNF in astrociti umani 1321N1 in coltura; la corallocina B inibisce la crescita di cellule HUVEC, MCF-7 e KB-3-1 (Wittstein 2016).",
+        "fonti": [
+          "wittstein2016"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Citochinine (zeatina e derivati)",
+        "classe": "Fitormoni",
+        "note": "Nel micelio; la frazione e l'estratto grezzo frenano cellule di tumore del colon in coltura (Garmanchuk 2022; Vedenicheva 2021).",
+        "fonti": [
+          "garmanchuk2022",
+          "vedenicheva2021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Erinacine A, C e P",
+        "classe": "Diterpenoidi",
+        "note": "Nelle colture di micelio; il ceppo DAOMC 251017 di H. coralloides ha prodotto le concentrazioni più alte di erinacine A e P tra i ceppi confrontati (Smith 2025).",
+        "fonti": [
+          "smith2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Lovastatina ed ergotioneina",
+        "classe": "Metaboliti secondari",
+        "note": "Indicati dalla revisione di Chekushkina 2026 come i metaboliti più studiati, con attività contro la steatosi epatica; studi primari non letti.",
+        "fonti": [
+          "chekushkina2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo con modello di Alzheimer l'estratto riduce beta-amiloide e tau fosforilata, attiva Nrf2 e modifica il microbiota (dati animali, dosi non riportate nei riassunti).",
+        "fonti": [
+          "guan2023",
+          "guan2024"
+        ]
+      },
+      {
+        "testo": "Nel topo con dieta grassa e stress cronico il polisaccaride agisce sulla via BDNF/TrkB/mTORC1 (dato animale).",
+        "fonti": [
+          "wangS2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule mononucleate del sangue di persone anziane trattate in provetta con estratto di H. coralloides e stimolate con rinovirus, influenza o LPS: con i virus gli interferoni di tipo I e II calano e aumentano IL-1β, IL-6 e IL-8; con polvere di acaro calano IL-5 e IL-13. Esperimento in provetta su cellule umane, non uno studio clinico.",
+        "fonti": [
+          "williams2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con modello di Alzheimer (APP/PS1) trattati per 8 settimane: miglioramento cognitivo e minore beta-amiloide e tau fosforilata con il polisaccaride e con l'estratto; dosi e numeri non riportati nei riassunti.",
+        "fonti": [
+          "guan2023",
+          "guan2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta grassa e stress cronico: il polisaccaride migliora lipidi e sintomi depressivi; zebrafish con diabete di tipo 2: minore iperglicemia; topi invecchiati con D-galattosio: più enzimi antiossidanti con l'estratto; Caenorhabditis elegans: vita media più lunga con la dose più alta (modello non di mammifero).",
+        "fonti": [
+          "wangS2026",
+          "wangM2026",
+          "zhangJ2019",
+          "zhao2026-41251781"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di micelio su cellule di adenocarcinoma del colon Colo 205: IC50 di 0,17 µg/mL per l'estratto grezzo e 0,21 µg/mL per la frazione di citochinine, i valori più bassi tra sette specie confrontate. Nessuna indicazione d'uso.",
+        "fonti": [
+          "garmanchuk2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Frazioni purificate di citochinine su cellule HepG2: effetto citotossico con apoptosi; l'estratto grezzo non aveva effetto citotossico in quello studio. Corallocina B su cellule MCF-7 e KB-3-1: effetto antiproliferativo.",
+        "fonti": [
+          "vedenicheva2021",
+          "wittstein2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione 2026: gli studi clinici su H. coralloides sono ancora da fare; descrive lovastatina ed ergotioneina e l'effetto contro la steatosi epatica in studi non clinici.",
+        "fonti": [
+          "chekushkina2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Miglioramento cognitivo in topi con modello di Alzheimer e induzione di NGF e BDNF in astrociti in coltura; nessun dato nell'uomo.",
+        "fonti": [
+          "guan2023",
+          "guan2024",
+          "wittstein2016"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Minore glicemia e lipidi in zebrafish e topi con modelli dietetici; nessun dato nell'uomo.",
+        "fonti": [
+          "wangM2026",
+          "wangS2026"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Effetti su citochine e interferoni in cellule del sangue di anziani in provetta, con risultati misti; nessuno studio sull'uomo.",
+        "fonti": [
+          "williams2023"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo studi in provetta su estratti di micelio e composti isolati; nessuna indicazione d'uso.",
+        "fonti": [
+          "garmanchuk2022",
+          "vedenicheva2021",
+          "wittstein2016"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti studi sui topi senza dose né numero di animali nei riassunti.",
+      "Parte dei dati riguarda il micelio o ceppi in coltura, non il fungo raccolto.",
+      "Alcuni lavori trattano più specie di Hericium: i risultati vanno attribuiti solo alla specie e al ceppo dichiarati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza nell'uomo e nessuno studio sulla tossicità acuta o cronica negli animali nelle fonti lette. In provetta estratti di micelio e alcuni composti sono citotossici per cellule tumorali.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono solo in provetta e non indicano alcun uso.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo documentato perché non esistono studi sull'uomo.",
+        "fonti": []
+      },
+      {
+        "testo": "In provetta, effetto citotossico su cellule HepG2 e tumorali di estratti e frazioni; in coltura, una miscela di acidi grassi del fungo è tossica per il nematode C. elegans (dati non estendibili all'uomo).",
+        "fonti": [
+          "garmanchuk2022",
+          "vedenicheva2021"
+        ]
+      }
+    ],
+    "note": "I risultati sulla tossicità vengono solo da provette e vermi. Non attribuire a questa specie i dati di Hericium erinaceus, che ha una letteratura più ampia."
+  },
+  "termini": [
+    "polisaccaridi",
+    "terpenoidi"
+  ],
+  "slug": "hericium-coralloides"
+}

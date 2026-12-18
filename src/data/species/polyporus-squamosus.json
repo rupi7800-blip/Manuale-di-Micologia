@@ -1,0 +1,216 @@
+{
+  "nomeScientifico": "Polyporus squamosus",
+  "autoreTassonomico": "(Huds.) Fr.",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Cerioporus squamosus",
+      "nota": "Nome usato in alcuni lavori recenti (Petrović 2025); accettazione tassonomica non verificata con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Dryad's saddle mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome inglese «dryad's saddle» compare in Dogan 2016. Nei risultati di ricerca compaiono funghi «saddle» di altri generi (per esempio Helvella): non vanno attribuiti a questa scheda. I dati di Polyporus umbellatus e di altri Polyporus non sono attribuiti a questa specie. Il nome italiano «pesce d'albero» non è confermato dalle fonti lette; nomi cinese e giapponese non confermati.",
+  "fontiNota": [
+    "dogan2016"
+  ],
+  "sintesi": "Fungo lignicolo comune, descritto in alcune fonti come specie edibile. La ricerca è tutta preclinica e in gran parte su estratti: l'estratto etanolico aumenta la fagocitosi dei granulociti umani in provetta, un estratto di micelio sopprime le risposte allergiche e di rigetto nel topo, una lectina isolata (PSL1a) è citotossica in coltura. Nessuno studio sull'uomo, nessun uso tradizionale documentato per questa specie e nessun dato di tossicità; la sicurezza alimentare è una conclusione degli autori di un lavoro in provetta.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti registrati.",
+    "substrato": "Non descritto nei riassunti registrati.",
+    "distribuzione": "Gli studi usano campioni di Romania, Anatolia, Repubblica Ceca e altri paesi europei.",
+    "coltivazione": "Non descritta; un lavoro usa micelio in coltura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Usato per estratti, composizione e analisi dei metalli (Mocan 2018; Sarıkürkçü 2020)."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "L'estratto PS-64 è di micelio (Babakhin 1997); non equivale al corpo fruttifero."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici o uso popolare di questa specie; un riferimento generico a funghi selvatici dell'Europa orientale non la nomina.",
+    "Nomi italiano, cinese e giapponese: non confermati.",
+    "Oncologia: solo studi in provetta su estratti, in parte di più specie insieme, e su una lectina isolata; nessun dato sull'uomo.",
+    "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato.",
+    "Un lavoro del 1990 su attività coleretica e colagoga negli animali ha riassunto non disponibile: non usato.",
+    "Tossicità acuta e cronica negli animali, interazioni, rischio per chi è in terapia oncologica: non trovati.",
+    "Molti studi trattano più specie insieme e i valori non sono attribuibili a questa specie.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "lectine",
+        "nome": "Lectina PSL1a",
+        "classe": "Lectina",
+        "note": "Purificata dal corpo fruttifero (Mo 2000); la forma isolata è citotossica su cellule di mammifero e ha attività proteasica (Manna 2017). Dato su una proteina isolata, non sul fungo intero.",
+        "fonti": [
+          "mo2000",
+          "manna2017"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "α-glucani e β-glucani",
+        "classe": "Polisaccaridi",
+        "note": "In un estratto polisaccaridico di Cerioporus squamosus 15,38% di α-glucani e 7,91% di β-glucani; gli autori lo definiscono un profilo insolito (Petrović 2025).",
+        "fonti": [
+          "petrovic2025-40143191"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La lectina PSL1a isolata provoca in cellule HeLa distacco, inibizione della sintesi proteica e apoptosi, con attività dipendente da una proteasi cisteinica (dato in vitro su proteina isolata).",
+        "fonti": [
+          "manna2017"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti etanolici di 27 polipori su neutrofili umani isolati: Polyporus squamosus tra i cinque che aumentano la fagocitosi (141%); citotossicità su cellule Caco-2 e HT-29 non attribuita con certezza a questa specie. Gli autori lo ritengono edibile e probabilmente sicuro: è una loro conclusione, senza dati sull'uomo.",
+        "fonti": [
+          "doskocil2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti in esano, acetato di etile e metanolo di cinque funghi, tra cui P. squamosus, su cellule tumorali A549, HeLa, HT29, Hep3B e MCF7: effetto antiproliferativo a dosi basse; i valori sono aggregati per le cinque specie.",
+        "fonti": [
+          "sebin2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi tra i più attivi contro tutti i ceppi batterici testati; valori di MIC specifici per questa specie non riportati nel riassunto.",
+        "fonti": [
+          "hassan2019"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto PS-64 da micelio nel topo (1,5, 15 e 150 mg/kg prima dell'immunizzazione): risposte IgE e IgG all'ovoalbumina ridotte in modo dose-dipendente; ridotte l'ipersensibilità ritardata e il rigetto di innesto cutaneo, con effetto paragonato alla ciclosporina A. È un effetto immunosoppressore, non un beneficio terapeutico; l'estratto non ha cambiato il rilascio di istamina in basofili di pazienti allergici.",
+        "fonti": [
+          "babakhin1997"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Modello di ferita: una miscela con 5% di estratto polisaccaridico, dexpantenolo e acido ialuronico ha chiuso il 60% delle ferite a 11 giorni, senza differenza statisticamente significativa dal controllo; più espressi VEGF e collagene. L'effetto del solo estratto non è separabile.",
+        "fonti": [
+          "petrovic2025-40143191"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Analisi di composizione di un campione romeno (carboidrati, proteine, trealosio, acidi organici, fenoli) e attività antiossidante degli estratti; analisi dei metalli in un campione di Ankara entro i limiti di riferimento per i metalli studiati, con l'avvertenza che il sito di raccolta conta.",
+        "fonti": [
+          "mocan2018",
+          "sarikurkcu2020"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Fagocitosi aumentata in provetta con estratto etanolico, e un estratto di micelio immunosoppressore nel topo: effetti in direzioni diverse, solo preclinici.",
+        "fonti": [
+          "doskocil2016",
+          "babakhin1997"
+        ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "preclinica",
+        "sintesi": "Un solo studio su ferite nel topo con una miscela di tre componenti e senza differenza significativa dal controllo.",
+        "fonti": [
+          "petrovic2025-40143191"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo studi in provetta su estratti, in parte di più specie, e sulla lectina isolata; nessuna indicazione d'uso.",
+        "fonti": [
+          "doskocil2016",
+          "sebin2023",
+          "manna2017"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti studi trattano più specie insieme e i valori non sono attribuibili a questa specie.",
+      "Corpo fruttifero, micelio, estratti e lectina isolata non sono confrontabili tra loro.",
+      "La lectina PSL1a non equivale al fungo intero: i dati di citotossicità non si trasferiscono al consumo.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza nell'uomo né studi di tossicità sugli animali. Alcune fonti lo descrivono come edibile e probabilmente sicuro, ma è una conclusione di autori di studi in provetta, senza dati sul consumo. Un estratto di micelio ha mostrato effetto immunosoppressore nel topo.",
+    "controindicazioni": [
+      {
+        "testo": "Persone che assumono immunosoppressori o con malattie immunitarie: un estratto di micelio ha ridotto in modo dose-dipendente le risposte immunitarie e il rigetto di innesto nel topo; nessun dato nell'uomo.",
+        "fonti": [
+          "babakhin1997"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono solo in provetta e non indicano alcun uso.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Possibile interferenza con farmaci immunosoppressori, per l'effetto immunosoppressore dell'estratto di micelio nel topo; ipotesi non dimostrata nell'uomo.",
+        "fonti": [
+          "babakhin1997"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "La lectina isolata PSL1a è citotossica su cellule di mammifero in coltura; il riassunto non dice se la lectina del fungo intero sia assorbita o dannosa per via orale.",
+        "fonti": [
+          "manna2017"
+        ]
+      },
+      {
+        "testo": "Nessuna tossicità acuta o cronica negli animali trovata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "note": "I metalli misurati in un campione di Ankara raccolto in un'area ad alto traffico erano entro i limiti di riferimento (Sarıkürkçü 2020): dato locale, il luogo di raccolta conta. Non confondere con funghi «saddle» di altri generi."
+  },
+  "termini": [
+    "polisaccaridi",
+    "lectine"
+  ],
+  "slug": "polyporus-squamosus"
+}
