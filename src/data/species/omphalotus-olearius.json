@@ -10,8 +10,10 @@
     "ja": []
   },
   "notaTassonomica": "Scheda di sicurezza: è un fungo tossico, non medicinale e senza indicazioni d'uso. Omphalotus illudens, O. japonicus e altre specie del genere sono distinte: i loro dati e quelli del farmaco irofulven (derivato dall'illudina S di O. illudens) non vanno attribuiti a questa scheda. Il nome inglese «jack o'lantern» è usato per specie del genere nelle fonti sugli avvelenamenti e non identifica con certezza O. olearius. Nomi italiano, cinese e giapponese non confermati dalle fonti lette.",
-  "fontiNota": [],
-  "sintesi": "Fungo lignicolo tossico che causa avvelenamenti con sintomi gastrointestinali: in un'indagine di 10 anni in Sardegna meridionale è tra le specie tossiche più frequenti nei casi (22%). In provetta produce composti molto citotossici, le illudine, ma questo non ne fa un fungo medicinale. Nessuna indicazione d'uso, né in oncologia né altrove.",
+  "fontiNota": [
+    "baekelandt2002"
+  ],
+  "sintesi": "Fungo tossico: in un'indagine di 10 anni in Sardegna meridionale è tra le specie tossiche più frequenti nei casi (22%). Colture del fungo producono in laboratorio composti molto citotossici, le illudine, ma questo non ne fa un fungo medicinale. I sintomi di avvelenamento descritti nelle fonti lette vengono da una serie di 7 casi di funghi «jack o'lantern» di specie non dichiarata (nausea, vomito, crampi). Nessuna indicazione d'uso, né in oncologia né altrove.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti registrati.",
     "substrato": "Non descritto nei riassunti registrati.",
@@ -97,7 +99,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo tossico: l'avvelenamento causa nausea, vomito, crampi e diarrea, con lieve aumento degli enzimi epatici e calo del potassio in alcuni casi di una piccola serie. Non consumarlo.",
+    "sintesi": "Fungo tossico: non consumarlo. Nelle fonti lette i sintomi descritti (nausea, vomito, crampi, diarrea; in alcuni casi lieve aumento degli enzimi epatici e calo del potassio) vengono da una serie di 7 casi da funghi «jack o'lantern» di specie non dichiarata.",
     "controindicazioni": [
       {
         "testo": "Fungo tossico: non consumarlo in nessun caso.",
@@ -123,7 +125,7 @@
         ]
       }
     ],
-    "note": "Non è un fungo medicinale e il suo consumo non è indicato. Il farmaco irofulven, derivato dall'illudina S di O. illudens, è stato studiato in oncologia (Baekelandt 2002) ma non va collegato a questo fungo né ne indica un uso."
+    "note": "Non è un fungo medicinale e il suo consumo non è indicato. Il farmaco irofulven, derivato dall'illudina S (che il riassunto di Baekelandt 2002 collega a O. illudens), è stato studiato in oncologia (Baekelandt 2002) ma non va collegato a questo fungo né ne indica un uso."
   },
   "termini": [
     "terpenoidi",

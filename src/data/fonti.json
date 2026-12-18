@@ -17662,7 +17662,7 @@
   {
     "tipo": "moderna",
     "categoria": "revisione",
-    "citazione": "Cicero AFG, Fogacci F, Stoian AP, Toth PP. Red Yeast Rice for the Improvement of Lipid Profiles in Mild-to-Moderate Hypercholesterolemia: A Narrative Review. Nutrients. 2023;15(10):pagine da-verificare.",
+    "citazione": "Cicero AFG, Fogacci F, Stoian AP, Toth PP. Red Yeast Rice for the Improvement of Lipid Profiles in Mild-to-Moderate Hypercholesterolemia: A Narrative Review. Nutrients. 2023;15(10):2288.",
     "anno": "2023",
     "doi": "10.3390/nu15102288",
     "pmid": "37242171",
@@ -17810,16 +17810,6 @@
   },
   {
     "tipo": "moderna",
-    "categoria": "revisione",
-    "citazione": "Shaleha RR, Yuliana A, Amin S, Levita J, Sumiwi SA. Monascus purpureus Red Yeast Rice: A Review of the in vitro and in vivo Pharmacological Activities, Studies in Humans, and Case Reports. Clin Pharmacol. 2025;17:269-289.",
-    "anno": "2025",
-    "doi": "10.2147/CPAA.S542721",
-    "pmid": "40927271",
-    "verifica": "pubmed",
-    "id": "shaleha2025"
-  },
-  {
-    "tipo": "moderna",
     "categoria": "preclinico",
     "citazione": "Gao L, Han J, Si J, Wang J, Wang H, Sun Y, et al. Cryptoporic acid E from Cryptoporus volvatus inhibits influenza virus replication in vitro. Antiviral Res. 2017;143:106-112.",
     "anno": "2017",
@@ -17831,7 +17821,7 @@
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Zhu JP, Wu K, Li JY, Guan Y, Sun YH, Ma WJ, et al. Cryptoporus volvatus polysaccharides attenuate LPS-induced expression of pro-inflammatory factors via the TLR2 signaling pathway in human alveolar epi[...] [titolo troncato nel metadato: da completare]. Pharm Biol. 2016;54(2):347-353.",
+    "citazione": "Zhu JP, Wu K, Li JY, Guan Y, Sun YH, Ma WJ, et al. Cryptoporus volvatus polysaccharides attenuate LPS-induced expression of pro-inflammatory factors via the TLR2 signaling pathway in human alveolar epithelial cells. Pharm Biol. 2016;54(2):347-353.",
     "anno": "2016",
     "doi": "10.3109/13880209.2015.1042981",
     "pmid": "25963228",
@@ -17975,5 +17965,15 @@
     "pmid": "12431030",
     "verifica": "pubmed",
     "id": "baekelandt2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Duan C, Wang J, Liu Y, Zhang J, Si J, Hao Z, et al. Antiviral effects of ergosterol peroxide in a pig model of porcine deltacoronavirus (PDCoV) infection involves modulation of apoptosis and tight junction in the small intestine. Vet Res. 2021;52(1):86.",
+    "anno": "2021",
+    "doi": "10.1186/s13567-021-00955-5",
+    "pmid": "34127062",
+    "verifica": "pubmed",
+    "id": "duan2021b"
   }
 ]

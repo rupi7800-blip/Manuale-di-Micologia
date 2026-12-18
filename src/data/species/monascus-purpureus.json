@@ -5,15 +5,13 @@
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "Red yeast rice (il riso fermentato)"
-    ],
+    "en": [],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Scheda del riso rosso fermentato. Monascus ruber, M. pilosus, M. kaoliang e M. sanguineus sono specie distinte e i loro dati non vanno attribuiti a questa scheda; molti studi clinici non indicano la specie usata e i prodotti in commercio non sempre dichiarano quale sia. Nomi italiano, cinese e giapponese non confermati dalle fonti lette. La famiglia è quella riportata da una rassegna, non da una fonte tassonomica.",
+  "notaTassonomica": "Scheda del riso rosso fermentato (in inglese «red yeast rice»: è il nome del prodotto, non del fungo). Monascus ruber, M. pilosus, M. kaoliang e M. sanguineus sono specie distinte e i loro dati non vanno attribuiti a questa scheda; molti studi clinici non indicano la specie usata e i prodotti in commercio non sempre dichiarano quale sia. Nomi italiano, cinese e giapponese non confermati dalle fonti lette. La famiglia è quella riportata da una rassegna, non da una fonte tassonomica.",
   "fontiNota": [],
-  "sintesi": "Fungo usato per fermentare il riso, che ne diventa rosso e contiene monacoline, tra cui la monacolina K, identica alla lovastatina (una statina). Studi sull'uomo, in genere piccoli e brevi, mostrano una riduzione del colesterolo LDL; due grandi studi in Cina con l'estratto Xuezhikang hanno visto meno eventi coronarici. I prodotti sono molto variabili e alcuni contengono citrinina, una micotossina; in Giappone un integratore di riso rosso è stato associato a lesioni renali e a morti possibilmente correlate. È un fungo con evidenza clinica sui lipidi, ma anche con rischi reali: non è privo di effetti avversi.",
+  "sintesi": "Fungo usato per fermentare il riso, che ne diventa rosso e contiene monacoline, tra cui la monacolina K, identica alla lovastatina (una statina). Studi sull'uomo, in genere piccoli e brevi, mostrano una riduzione del colesterolo LDL; analisi di sottogruppi di un grande studio cinese (CCSPS) con l'estratto Xuezhikang hanno visto meno eventi coronarici. I prodotti sono molto variabili e alcuni contengono citrinina, una micotossina; in Giappone un integratore di riso rosso è stato associato a lesioni renali e a morti possibilmente correlate. I prodotti di riso rosso con monacolina K hanno evidenza clinica sull'LDL, ma la specie usata spesso non è dichiarata e i rischi sono reali.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti registrati: è noto soprattutto come coltura sul riso.",
     "substrato": "Riso cotto fermentato dal fungo.",
@@ -35,7 +33,7 @@
       "sintesi": "Le rassegne moderne lo descrivono come prodotto della medicina popolare cinese per la circolazione del sangue, la digestione, la diarrea e la debolezza degli arti (Zhu 2019), con uso per circolazione e digestione da circa 1200 anni (McCarty 2015). I testi classici non sono stati letti e non sono riportate preparazioni o dosi.",
       "usi": [
         {
-          "uso": "Circolazione del sangue (stasi)",
+          "uso": "Circolazione del sangue",
           "aree": [
             "cardiovascolare"
           ],
@@ -122,7 +120,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato in doppio cieco con un integratore di nattochinasi e Monascus (113 persone, 120 giorni): rispetto al placebo il colesterolo totale è sceso di 0,52 mmol/L e l'LDL di 0,43 mmol/L, senza effetto su trigliceridi, HDL e spessore della parete della carotide e senza effetti avversi attribuiti all'intervento. La specie di Monascus non è indicata.",
+        "sintesi": "Studio randomizzato in doppio cieco con un integratore di nattochinasi e Monascus (113 persone, 120 giorni): rispetto al placebo il colesterolo totale è sceso di 0,52 mmol/L e l'LDL di 0,43 mmol/L, senza effetto su trigliceridi, HDL e spessore della parete della carotide e senza effetti avversi attribuiti all'intervento. La specie di Monascus non è indicata e l'effetto non è separabile da quello della nattochinasi.",
         "fonti": [
           "liu2023-37836525"
         ]
@@ -164,7 +162,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Esame dei sistemi di segnalazione degli eventi avversi (FAERS, CAERS) e delle metanalisi: i casi di sintomi muscolari e di disturbi epatici attribuiti al riso rosso sono rari, in linea con le metanalisi. L'EFSA ha segnalato un problema di sicurezza già a 3 mg al giorno di monacolina e nel 2023 ha approvato dosi inferiori a 3 mg al giorno.",
+        "sintesi": "Esame dei sistemi di segnalazione degli eventi avversi (FAERS, CAERS) e delle metanalisi: i casi di sintomi muscolari e di disturbi epatici attribuiti al riso rosso sono rari, in linea con le metanalisi. Secondo il riassunto, l'EFSA ha segnalato un problema di sicurezza già a 3 mg al giorno di monacolina e nel giugno 2023 ha approvato l'uso di dosi inferiori a 3 mg al giorno.",
         "fonti": [
           "norata2024"
         ]
@@ -190,14 +188,14 @@
       {
         "area": "cardiovascolare",
         "livello": "clinica-moderata",
-        "sintesi": "Studi randomizzati e revisioni mostrano riduzione del colesterolo LDL; gli studi con esiti clinici riguardano l'estratto Xuezhikang. Studi piccoli e brevi; specie e contenuto di monacolina K spesso non dichiarati.",
+        "sintesi": "Evidenza moderata solo per la riduzione dell'LDL (esito surrogato) in studi randomizzati con prodotti a contenuto noto di monacolina K; gli esiti clinici (eventi coronarici, mortalità) riguardano solo l'estratto Xuezhikang. Studi piccoli e brevi; specie e contenuto spesso non dichiarati.",
         "fonti": [
           "liasi2024",
           "ong2016",
           "minamizuka2021",
-          "liu2023-37836525",
           "zhao2007",
-          "li2009"
+          "li2009",
+          "cicero2023"
         ]
       },
       {
@@ -270,7 +268,7 @@
         ]
       }
     ],
-    "note": "Il rischio è legato soprattutto alla variabilità dei prodotti e alla citrinina, non a una tossicità accertata del fungo; il nesso causale dei casi giapponesi non è stabilito nei riassunti letti. Non presentare il riso rosso come alternativa a un farmaco prescritto."
+    "note": "Le fonti lette non permettono di stabilire quanto il rischio dipenda dal fungo, dalla citrinina (prodotta anche da Monascus) o da altri contaminanti; il nesso causale dei casi giapponesi non è stabilito nei riassunti letti. Non presentare il riso rosso come alternativa a un farmaco prescritto."
   },
   "termini": [
     "metaboliti-fungini",

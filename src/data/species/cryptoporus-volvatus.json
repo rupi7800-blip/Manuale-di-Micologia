@@ -10,12 +10,15 @@
     "ja": []
   },
   "notaTassonomica": "Cryptoporus sinensis, C. qinlingensis e C. densiflorus sono specie distinte (Li 2026; Choi 2026): non sono sinonimi confermati e i loro dati non vanno attribuiti a questa scheda. Nomi comuni non confermati dalle fonti lette.",
-  "fontiNota": [],
+  "fontiNota": [
+    "li2026-41662657",
+    "choi2026"
+  ],
   "sintesi": "Fungo poliporoide con un uso tradizionale cinese per asma e infiammazioni delle vie respiratorie. Non ci sono studi sull'uomo: una revisione del 2026 dice che l'evidenza clinica manca. Gli studi sugli animali mostrano che i polisaccaridi riducono la reazione asmatica nelle cavie; gli acidi criptoporici hanno effetti contrastanti nei tumori della pelle del topo e citotossici in provetta. Nessun dato di sicurezza.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti registrati.",
     "substrato": "Non descritto nei riassunti registrati.",
-    "distribuzione": "Cresce spontaneamente in Cina secondo Zhu 2016; la revisione di Li 2026 parla di distribuzione transcontinentale del genere.",
+    "distribuzione": "Cresce spontaneamente in Cina secondo Zhu 2016, ma dopo Choi 2026 i vecchi dati asiatici su «C. volvatus» comprendono più specie; la revisione di Li 2026 parla di distribuzione transcontinentale del genere.",
     "coltivazione": "Non documentata da fonti registrate in questa scheda."
   },
   "partiUsate": [
@@ -51,7 +54,8 @@
     "Studi sull'uomo: nessuno trovato (Li 2026: «clinical evidence remains lacking»).",
     "Sicurezza: nessuno studio di tossicità, controindicazioni o interazioni trovato.",
     "Oncologia: solo studi preclinici; nessuna indicazione d'uso.",
-    "Nomi comuni italiano, inglese e giapponese: non confermati."
+    "Nomi comuni italiano, inglese e giapponese: non confermati.",
+    "Identità delle raccolte cinesi degli studi: i vecchi dati asiatici su «C. volvatus» possono riguardare altre specie del genere (Choi 2026); non verificato."
   ],
   "ricerca": {
     "composti": [
@@ -84,9 +88,10 @@
         "slug": "steroli",
         "nome": "Ergosterolo perossido",
         "classe": "Sterolo",
-        "note": "Attività antivirale in provetta e nel maiale contro coronavirus suini, riportata da Duan 2021.",
+        "note": "Isolato da C. volvatus; attività antivirale contro un coronavirus suino in provetta (Duan 2021a) e nel suinetto (Duan 2021b). Composto presente anche in molti altri funghi.",
         "fonti": [
-          "duan2021a"
+          "duan2021a",
+          "duan2021b"
         ]
       }
     ],
@@ -146,11 +151,10 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisione del 2026 su tassonomia, chimica e farmacologia del genere: gli studi in provetta e sugli animali confermano gli usi tradizionali respiratori e infiammatori, ma l'evidenza clinica manca.",
+        "sintesi": "Revisione del 2026 su tassonomia, chimica e farmacologia del genere: gli studi in provetta e sugli animali sono coerenti con gli usi tradizionali respiratori e infiammatori, ma l'evidenza clinica manca; la revisione riguarda l'intero genere.",
         "fonti": [
           "li2026-41662657"
-        ],
-        "onco": true
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -179,7 +183,7 @@
     "limiti": [
       "Nessuno studio sull'uomo.",
       "Molti studi vengono dagli stessi gruppi di ricerca e le fonti sono lette come riassunto, alcune troncate.",
-      "Tassonomia del genere in evoluzione (Choi 2026)."
+      "Tassonomia del genere in evoluzione: Choi 2026 riferisce che i vecchi dati asiatici su «C. volvatus» comprendono più specie, quindi l'identità delle raccolte cinesi degli studi (Zhu 2016, Zhao 2004, Yao 2011 e altri) è da verificare."
     ]
   },
   "sicurezza": {
