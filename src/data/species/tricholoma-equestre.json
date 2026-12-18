@@ -1,0 +1,218 @@
+{
+  "nomeScientifico": "Tricholoma equestre",
+  "autoreTassonomico": "(L.) P. Kumm.",
+  "famiglia": "Non confermata dalle fonti registrate",
+  "sinonimi": [
+    {
+      "nome": "Tricholoma flavovirens",
+      "nota": "Nome usato per lo stesso fungo in alcuni studi (Nieminen 2008) e in un'analisi molecolare di ceppi europei (Moukha 2013). Autore e validità del nome non verificati."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Yellow knight"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Scheda di sicurezza e di documentazione di un dibattito aperto: non è un fungo medicinale e il suo consumo non è indicato. Secondo Moukha 2013, un'analisi molecolare di ceppi europei raggruppa i funghi chiamati T. equestre, T. flavovirens e T. auratum; Rzymski 2018 sottolinea che molti casi clinici non hanno identificazione molecolare della specie. I dati di specie affini (T. auratum, T. terreum, T. portentosum, T. sejunctum) non vanno attribuiti a questa scheda. Nome italiano, cinese e giapponese non confermati dalle fonti lette. Il nome inglese «yellow knight» è confermato da Rzymski 2018 e Klimaszyk 2018.",
+  "fontiNota": [
+    "moukha2013",
+    "nieminen2008"
+  ],
+  "sintesi": "Fungo che in Europa è stato a lungo raccolto e mangiato, finché dal 1993 in Francia e dal 2001 in Polonia sono stati descritti casi di rabdomiolisi (distruzione del muscolo) dopo pasti abbondanti e ripetuti, con casi mortali in alcune serie. Il dibattito è aperto: una revisione sistematica del 2018 conclude che non può essere considerato tossico, un'indagine su 1545 raccoglitori polacchi ne difende il consumo in quantità ragionevoli, mentre le serie di casi e dei centri antiveleni riportano mortalità elevata. Nessuna miotossina è stata isolata. Non è un fungo medicinale e il suo consumo non è indicato. In oncologia esiste un solo dato in provetta su un composto, senza alcuna indicazione d'uso.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti registrati.",
+    "substrato": "Non descritto nei riassunti registrati.",
+    "distribuzione": "I casi clinici letti vengono da Polonia, Francia e Lituania; l'areale non è descritto nelle fonti registrate.",
+    "coltivazione": "Non applicabile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Nessuna",
+      "nota": "Non è un fungo medicinale. In Europa il corpo fruttifero è stato raccolto e mangiato (Klimaszyk 2018; Rzymski 2018); il consumo non è indicato."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: l'uso come alimento popolare in Polonia e Francia non è un uso medicinale; nessun uso medicinale in medicina cinese, giapponese, coreana, ayurvedica, europea antica, tibetana, russa o sciamanica trovato nelle fonti lette. Testi classici non letti.",
+    "Oncologia: un solo composto studiato in provetta (flavomannina-6,6'-dimetiletere su cellule Caco-2); nessuno studio su animali con tumori né su pazienti oncologici. Nessuna indicazione d'uso.",
+    "Miotossina: nessun composto responsabile è stato isolato e identificato nelle fonti lette; Karlson-Stiber 2003 ne ipotizza soltanto la presenza.",
+    "Identificazione della specie nei casi clinici: spesso non confermata con metodi molecolari (Rzymski 2018).",
+    "Famiglia, nomi italiano, cinese e giapponese, habitat: non confermati.",
+    "Nefrotossicità: una revisione la associa ai funghi nefrotossici emergenti in Europa, ma i casi letti non riportano danno renale; dato non verificato e non incluso.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Flavomannina-6,6'-dimetiletere",
+        "classe": "Antracene",
+        "note": "Composto isolato dal fungo; in provetta inibisce la crescita di cellule Caco-2 di adenocarcinoma del colon (IC50 96 µg/mL a 24 ore e 78 µg/mL a 48 ore), con arresto in G0/G1 e aumento della proteina p27, senza apoptosi né frammentazione del DNA. Dato solo in provetta.",
+        "fonti": [
+          "pachonpena2009"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Miotossina non identificata",
+        "classe": "Ipotesi",
+        "note": "Karlson-Stiber 2003 afferma che il fungo potrebbe contenere una miotossina; nelle fonti lette nessun composto è stato isolato e identificato.",
+        "fonti": [
+          "karlson2003"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Casi clinici: madre e figlio che avevano mangiato 100-300 g in nove pasti consecutivi, sintomi circa 48 ore dopo l'ultimo pasto, CK massima 18.150 e 48.136 U/L, guarigione in 23 giorni (Chodorowski 2002); quattro casi (tre adulti e un bambino) dopo circa 1000 g in 3-4 giorni, con insufficienza respiratoria in due e decesso di una persona di 72 anni (Anand 2009).",
+        "fonti": [
+          "chodorowski2002",
+          "anand2009"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie dei centri antiveleni di Danzica e Biała Podlaska (2001-2010): debolezza muscolare, nausea, sudorazione e, nei casi peggiori, insufficienza respiratoria acuta; aumento di CK, AST e ALT; mortalità 20%; la gravità segue la quantità ingerita; miocardite e aritmie.",
+        "fonti": [
+          "seinanand2010"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio osservazionale su 56 pazienti polacchi che lo avevano mangiato per scelta (43 una sola volta, 70-150 g; 13 per più giorni, 300-1200 g): nessun aumento significativo di CK, AST e ALT, anche nei 27 pazienti in terapia con statine e nei 7 con fibrati. Gli autori scrivono che i pazienti con statine o fibrati possono mangiarlo in quantità ragionevoli: dato di uno studio piccolo, senza controllo, che non cambia il giudizio di questa scheda.",
+        "fonti": [
+          "chodorowski2005"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Indagine su 1545 raccoglitori polacchi: secondo il riassunto 10 volontari hanno mangiato 300 g di fungo identificato con metodi molecolari senza alterazioni degli esami del sangue, e nel database polacco degli avvelenamenti dell'ultimo decennio non risultano casi di rabdomiolisi; gli autori difendono il consumo in quantità ragionevoli da parte di persone sane. È un'indagine, non uno studio di sicurezza.",
+        "fonti": [
+          "klimaszyk2018"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica del 2018: manca un consenso scientifico; gli autori concludono che T. equestre non può essere considerato una specie tossica e chiedono l'identificazione molecolare dei casi.",
+        "fonti": [
+          "rzymski2018"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni cliniche su sindromi da funghi: descrivono la rabdomiolisi tardiva con ingestioni ripetute di Tricholoma e la possibile presenza di una miotossina (lettura del solo riassunto).",
+        "fonti": [
+          "saviuc2006",
+          "karlson2003"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Risultati discordanti nel topo: dosi molto alte (grammi per kg al giorno) hanno aumentato CK e dato segni epatici e cardiaci, con un effetto non specifico della specie perché osservato anche con altri funghi; un altro studio con polvere ed estratti non ha mostrato aumenti di CK. Numeri di animali non sempre riportati nei riassunti.",
+        "fonti": [
+          "nieminen2008",
+          "nieminen2005",
+          "chodorowski2004"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Flavomannina-6,6'-dimetiletere su cellule Caco-2: crescita inibita con arresto del ciclo cellulare, senza apoptosi. Nessuna indicazione d'uso.",
+        "fonti": [
+          "pachonpena2009"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un solo composto studiato in provetta su cellule di colon-retto; nessuna indicazione d'uso.",
+        "fonti": [
+          "pachonpena2009"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Identità della specie non confermata con metodi molecolari in molti casi clinici (Rzymski 2018).",
+      "Casi clinici di piccole dimensioni, con possibili cause concorrenti; le serie dei centri antiveleni non sono confronti controllati.",
+      "Studi sull'uomo di sicurezza piccoli e non controllati.",
+      "Nessun composto miotossico isolato.",
+      "Studi su animali con dosi molto alte e numero di animali non sempre dichiarato.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non è un fungo medicinale e il suo consumo non è indicato. Le fonti sono in contrasto: casi e serie di rabdomiolisi grave dopo pasti abbondanti e ripetuti, con mortalità elevata in alcune serie, contro una revisione sistematica e un'indagine che difendono il consumo in quantità ragionevoli. Il rischio si lega alla quantità e alla ripetizione dei pasti; in caso di debolezza muscolare dopo averlo mangiato rivolgersi subito a un medico o a un centro antiveleni.",
+    "controindicazioni": [
+      {
+        "testo": "Il consumo non è indicato: sono documentati casi gravi di rabdomiolisi dopo 100-400 g per pasto ripetuti per più giorni.",
+        "fonti": [
+          "chodorowski2002",
+          "anand2009"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono un solo studio in provetta e non indicano alcun uso.",
+        "fonti": [],
+        "onco": true
+      },
+      {
+        "testo": "Gravidanza, allattamento, malattie di muscolo, fegato, rene e cuore: nessun dato specifico oltre ai casi clinici; un bambino è compreso nella serie di Anand 2009.",
+        "fonti": [
+          "anand2009"
+        ]
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata. In 56 pazienti, di cui 27 con statine e 7 con fibrati, non è emerso un aumento significativo degli enzimi muscolari; lo studio è piccolo e non controllato.",
+        "fonti": [
+          "chodorowski2005"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Rabdomiolisi tardiva, con debolezza muscolare, dolori, sudorazione e nausea; esordio dopo circa 48 ore dall'ultimo pasto nella serie di Chodorowski 2002.",
+        "fonti": [
+          "chodorowski2002"
+        ]
+      },
+      {
+        "testo": "Insufficienza respiratoria acuta e, nei casi gravi, morte: un decesso in una persona di 72 anni (Anand 2009); mortalità 20% nella serie dei centri antiveleni polacchi 2001-2010.",
+        "fonti": [
+          "anand2009",
+          "seinanand2010"
+        ]
+      },
+      {
+        "testo": "Miocardite e aritmie nella serie dei centri antiveleni.",
+        "fonti": [
+          "seinanand2010"
+        ]
+      },
+      {
+        "testo": "Negli animali, con dosi molto alte: aumento di CK in alcuni studi, non in altri.",
+        "fonti": [
+          "nieminen2008",
+          "nieminen2005",
+          "chodorowski2004"
+        ]
+      }
+    ],
+    "note": "Il dibattito è aperto: Rzymski 2018 e Klimaszyk 2018 difendono la commestibilità, le serie di casi riportano rabdomiolisi grave. La confusione con specie affini e la mancanza di identificazione molecolare nei casi complicano il giudizio. Il rischio da mercurio nelle aree non inquinate è basso secondo Siric 2020."
+  },
+  "termini": [],
+  "slug": "tricholoma-equestre"
+}

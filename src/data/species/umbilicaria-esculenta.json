@@ -1,0 +1,315 @@
+{
+  "nomeScientifico": "Umbilicaria esculenta",
+  "autoreTassonomico": "(Miyoshi) Minks",
+  "famiglia": "Non confermata dalle fonti registrate",
+  "sinonimi": [
+    {
+      "nome": "Gyrophora esculenta",
+      "nota": "Nome usato nei titoli di alcuni lavori giapponesi e coreani (Choi 2000; Sone 1996); la ricerca va estesa a questo sinonimo."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un lichene (simbiosi tra un fungo e un'alga), non un fungo in senso stretto. Altre specie del genere (U. hirsuta, U. polyphylla, U. decussata e altre) hanno chimica diversa e i loro dati non vanno attribuiti a questa scheda; U. muehlenbergii è una specie distinta (Cao 2015). Il nome giapponese «Iwatake» compare nel titolo di Sone 1996. Nomi italiano, inglese, cinese e coreano non confermati dalle fonti lette.",
+  "fontiNota": [
+    "cao2015"
+  ],
+  "sintesi": "Lichene alimentare dell'Asia nordorientale, descritto da una fonte moderna come cibo tonico in Cina da diversi secoli. Tutta la ricerca è preclinica: polisaccaridi che stimolano i macrofagi in provetta, effetto antitrombotico e antiaggregante in topi e ratti, riduzione della glicemia nel topo, effetti su cellule di melanoma e della pelle in provetta. Nessuno studio sull'uomo e nessun dato di sicurezza. Le interazioni con anticoagulanti e ipoglicemizzanti sono solo ipotesi.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti registrati.",
+    "substrato": "Non descritto nei riassunti registrati.",
+    "distribuzione": "Sim 2022 lo descrive come lichene alimentare diffuso in Cina, Giappone e Corea.",
+    "coltivazione": "Alcuni studi usano materiale raccolto o coltivato sul monte Huangshan in Cina (Zhang 2016); non è chiaro se sia selvatico o coltivato. Cao 2015 descrive la riproduzione vegetativa."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo",
+      "nota": "I polisaccaridi si estraggono con acqua calda (Zhang 2016; Wang 2014); gli studi sui composti lichenici usano i corpi fruttiferi."
+    }
+  ],
+  "forme": [
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Zhang 2016 lo descrive come cibo tonico in Cina da diversi secoli; Wang 2014 lo cita come alimento tradizionale. Sono affermazioni di fonti moderne: testi originali non letti, nessuna preparazione né dose.",
+      "usi": [
+        {
+          "uso": "Cibo tonico",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "zhang2016-27997616",
+            "wang2014-24708975"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale nei testi classici: nessun riscontro nelle fonti lette per testi cinesi, kampo e coreani; le descrizioni di uso alimentare vengono da fonti moderne.",
+    "Studi giapponesi del 1968-1969 sui polisaccaridi di Gyrophora esculenta: i titoli sono stati letti ma non i riassunti, quindi non inclusi.",
+    "Nomi italiano, inglese, cinese e coreano, famiglia, habitat e substrato: non confermati.",
+    "Oncologia: solo studi in provetta e un dato animale su Sarcoma 180 senza descrizione del modello nel riassunto; nessun dato clinico.",
+    "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato.",
+    "Dosi e numero di animali di molti studi: non riportati nei riassunti.",
+    "L'acido girofòrico è riportato in altre specie del genere, non confermato in U. esculenta.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (UEP, UP2 e altre frazioni)",
+        "classe": "Polisaccaridi",
+        "note": "UP2: mannosio, glucosio e galattosio nel rapporto 1,7:1,0:1,2, peso molecolare circa 3,33×10^5 Da (Zhang 2016); frazioni e proprietà diverse in altri lavori (Shi 2021; Du 2015).",
+        "fonti": [
+          "zhang2016-27997616",
+          "shi2021",
+          "du2015"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Glucano GE-3 e suo solfato",
+        "classe": "Glucano",
+        "note": "Il solfato inibisce in vitro la replicazione dell'HIV; dato di laboratorio del 1989, senza uso indicato.",
+        "fonti": [
+          "hirabayashi1989"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido lecanorico e derivati",
+        "classe": "Acidi lichenici",
+        "note": "Isolati dai corpi fruttiferi (Qiu 2001); quantità non lette.",
+        "fonti": [
+          "qiu2001"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I polisaccaridi stimolano in provetta i macrofagi RAW264.7: proliferazione, fagocitosi e rilascio di ossido nitrico (dati in vitro).",
+        "fonti": [
+          "zhang2016-27997616",
+          "wang2019-30339998",
+          "du2015",
+          "shi2021"
+        ]
+      },
+      {
+        "testo": "L'estratto metanolico inibisce in provetta l'aggregazione piastrinica indotta da ADP; nel topo prolunga il tempo di sanguinamento ed è descritto come antiaggregante, non anticoagulante.",
+        "fonti": [
+          "kim2006"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride UEP prolunga in provetta l'APTT e nel ratto inibisce in modo dose-dipendente la trombosi arterovenosa.",
+        "fonti": [
+          "wang2014-24708975"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi, estratto metanolico per bocca: protezione dalla morte o dalla paralisi per trombosi indotta da collagene ed epinefrina a dosi superiori a 100 mg/kg (aspirina di confronto 10-20 mg/kg); tempo di sanguinamento prolungato. IC50 in provetta per l'aggregazione da ADP: 2,4 mg/mL.",
+        "fonti": [
+          "kim2006"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti, polisaccaride UEP: inibizione dose-dipendente della trombosi nel modello arterovenoso, tempo di sanguinamento prolungato, effetto preventivo per bocca su morte e paralisi da trombosi.",
+        "fonti": [
+          "wang2014-24708975"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS: il polisaccaride migliora colon e fegato tramite le vie NF-κB e Nrf2; dosi e numeri non riportati nel riassunto.",
+        "fonti": [
+          "wang2024-38691832"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi: estratto con riduzione della glicemia dopo carico di maltosio e saccarosio; inibizione di enzimi intestinali.",
+        "fonti": [
+          "choi2000"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Secondo il riassunto, un galattomannano e un β-1,6-glucano hanno mostrato attività moderata contro il Sarcoma 180; modello animale non descritto nel riassunto.",
+        "fonti": [
+          "sone1996"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaride PUE su cellule di melanoma A875 e A375: inibizione della crescita e apoptosi mediata da ROS e caspasi-3 e -9; nessuna tossicità evidente per cellule endoteliali normali.",
+        "fonti": [
+          "sun2018-29311483"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto acquoso con inibizione della telomerasi in cellule HL-60 e effetto antiproliferativo su cellule gastriche SNU-1.",
+        "fonti": [
+          "xu2014-24940901"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto su cellule HaCaT e su tessuto cutaneo umano ex vivo: riduzione di MMP-1 e delle specie reattive dell'ossigeno indotte dai raggi UV. Esperimento in provetta su cellule e tessuto, non uno studio sull'uomo.",
+        "fonti": [
+          "sim2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi su macrofagi RAW264.7 e cellule dendritiche: attivazione con rilascio di ossido nitrico e citochine; fagocitosi massima a 200 µg/mL in una frazione.",
+        "fonti": [
+          "zhang2016-27997616",
+          "wang2019-30339998",
+          "du2015",
+          "shi2021",
+          "kim2010"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico dei corpi fruttiferi: inibizione moderata dell'acetilcolinesterasi (22,4%); estratto con inibizione della beta-glucosidasi.",
+        "fonti": [
+          "lee2009",
+          "lee2000"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Effetto antitrombotico e antiaggregante in topi e ratti con estratto metanolico e polisaccaride; nessun dato nell'uomo.",
+        "fonti": [
+          "kim2006",
+          "wang2014-24708975"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Stimolazione dei macrofagi in provetta con polisaccaridi; nessun dato nell'uomo.",
+        "fonti": [
+          "zhang2016-27997616",
+          "wang2019-30339998",
+          "du2015",
+          "shi2021"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della glicemia nel topo dopo carico di zuccheri; nessun dato nell'uomo.",
+        "fonti": [
+          "choi2000"
+        ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di MMP-1 in cellule cutanee e tessuto umano ex vivo esposti ai raggi UV; solo laboratorio.",
+        "fonti": [
+          "sim2022"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo studi in provetta (melanoma, telomerasi) e un dato animale su Sarcoma 180 con modello non descritto; nessuna indicazione d'uso.",
+        "fonti": [
+          "sun2018-29311483",
+          "xu2014-24940901",
+          "sone1996"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti studi animali senza dose né numero di animali nel riassunto.",
+      "Una parte dei dati usa polisaccaridi isolati o estratti metanolici, non il lichene mangiato.",
+      "Studi giapponesi del 1968-1969 non letti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza nell'uomo: non esistono studi e l'uso alimentare tradizionale non è un dato di sicurezza. Nei modelli animali l'estratto e il polisaccaride prolungano il tempo di sanguinamento.",
+    "controindicazioni": [
+      {
+        "testo": "Persone che assumono anticoagulanti o antiaggreganti, o con disturbi della coagulazione o interventi programmati: cautela per l'effetto sul sanguinamento osservato negli animali (ipotesi, non dimostrato nell'uomo).",
+        "fonti": [
+          "kim2006",
+          "wang2014-24708975"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergia: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono solo in provetta e in un modello animale; non indicano alcun uso.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Possibile effetto additivo con anticoagulanti e antiaggreganti: ipotesi basata sul tempo di sanguinamento prolungato in topi e ratti; non dimostrata nell'uomo.",
+        "fonti": [
+          "kim2006",
+          "wang2014-24708975"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Possibile effetto additivo con farmaci ipoglicemizzanti: ipotesi basata sulla riduzione della glicemia nel topo; non dimostrata nell'uomo.",
+        "fonti": [
+          "choi2000"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo documentato perché non esistono studi sull'uomo.",
+        "fonti": []
+      },
+      {
+        "testo": "Negli animali: tempo di sanguinamento prolungato.",
+        "fonti": [
+          "kim2006",
+          "wang2014-24708975"
+        ]
+      }
+    ],
+    "note": "Nessuna fonte letta descrive tossicità intrinseca, contaminazione da metalli pesanti o bioaccumulo per questa specie; i licheni in genere accumulano inquinanti dall'ambiente, ma il dato non è stato cercato per U. esculenta."
+  },
+  "termini": [
+    "lichene",
+    "polisaccaridi",
+    "acidi-lichenici"
+  ],
+  "slug": "umbilicaria-esculenta"
+}

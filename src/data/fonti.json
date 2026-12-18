@@ -17975,5 +17975,528 @@
     "pmid": "34127062",
     "verifica": "pubmed",
     "id": "duan2021b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "McFarland LV. Systematic review and meta-analysis of Saccharomyces boulardii in adult patients. World J Gastroenterol. 2010;16(18):2202-22 (pagine abbreviate nei metadati: da-verificare).",
+    "anno": "2010",
+    "doi": "10.3748/wjg.v16.i18.2202",
+    "pmid": "20458757",
+    "verifica": "pubmed",
+    "id": "mcfarland2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Chang HK, Shi LB, Song HX, Li P. Saccharomyces boulardii as an Adjunct to Helicobacter pylori Eradication Therapy: A Systematic Review and Meta-Analysis. J Dig Dis. 2026;27(7-8):270-286.",
+    "anno": "2026",
+    "doi": "10.1111/1751-2980.70071",
+    "pmid": "42764401",
+    "verifica": "pubmed",
+    "id": "chang2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "McFarland LV, Li T. Efficacy and safety of Saccharomyces boulardii CNCM I-745 for the treatment of pediatric acute diarrhea in China: a systematic review and meta-analysis. Front Cell Infect Microbiol. 2025;15:1587792.",
+    "anno": "2025",
+    "doi": "10.3389/fcimb.2025.1587792",
+    "pmid": "40535538",
+    "verifica": "pubmed",
+    "id": "mcfarland2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Chitapanarux T, Wiracha U, Winichakoon P, Salee P, Traisathit P. Efficacy and safety of Saccharomyces boulardii as adjunct therapy with Vancomycin in treating Clostridioides difficile infection: A randomized controlled trial. Sci Rep. 2025;15(1):19326.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-04986-2",
+    "pmid": "40457042",
+    "verifica": "pubmed",
+    "id": "chitapanarux2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Tung JM, Dolovich LR, Lee CH. Prevention of Clostridium difficile infection with Saccharomyces boulardii: a systematic review. Can J Gastroenterol. 2009;23(12):817-821.",
+    "anno": "2009",
+    "doi": "10.1155/2009/915847",
+    "pmid": "20011734",
+    "verifica": "pubmed",
+    "id": "tung2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zemła M, Kotowska-Bąbol M, Szajewska H. An update on probiotics in paediatrics. Curr Opin Clin Nutr Metab Care. 2026;29(3):320-326.",
+    "anno": "2026",
+    "doi": "10.1097/MCO.0000000000001192",
+    "pmid": "41334956",
+    "verifica": "pubmed",
+    "id": "zemla2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Sniffen JC, McFarland LV, Evans CT, Goldstein EJC. Choosing an appropriate probiotic product for your patient: An evidence-based practical guide. PLoS One. 2018;13(12):e0209205.",
+    "anno": "2018",
+    "doi": "10.1371/journal.pone.0209205",
+    "pmid": "30586435",
+    "verifica": "pubmed",
+    "id": "sniffen2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Guo Q, Goldenberg JZ, Humphrey C, El Dib R, Johnston BC. Probiotics for the prevention of pediatric antibiotic-associated diarrhea. Cochrane Database Syst Rev. 2019;4:CD004827.",
+    "anno": "2019",
+    "doi": "10.1002/14651858.CD004827.pub5",
+    "pmid": "31039287",
+    "verifica": "pubmed",
+    "id": "guo2019-31039287"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Vinayagamoorthy K, Pentapati KC, Prakash H. Epidemiology of Saccharomyces fungemia: A systematic review. Med Mycol. 2023;61(2):myad014 (pagine non presenti nei metadati: da-verificare).",
+    "anno": "2023",
+    "doi": "10.1093/mmy/myad014",
+    "pmid": "36806741",
+    "verifica": "pubmed",
+    "id": "vinayagamoorthy2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Wombwell E, Bransteitter B, Gillen LR. Incidence of Saccharomyces cerevisiae fungemia in hospitalised patients administered Saccharomyces boulardii probiotic. Mycoses. 2021;64(12):1521-1526.",
+    "anno": "2021",
+    "doi": "10.1111/myc.13375",
+    "pmid": "34585799",
+    "verifica": "pubmed",
+    "id": "wombwell2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Poncelet A, Ruelle L, Konopnicki D, Miendje Deyi VY, Dauby N. Saccharomyces cerevisiae fungemia: Risk factors, outcome and links with S. boulardii-containing probiotic administration. Infect Dis Now. 2021;51(3):293-295.",
+    "anno": "2021",
+    "doi": "10.1016/j.idnow.2020.12.003",
+    "pmid": "33934809",
+    "verifica": "pubmed",
+    "id": "poncelet2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Hennequin C, Kauffmann-Lacroix C, Jobert A, Viard JP, Ricour C, Jacquemin JL, Berche P. Possible role of catheters in Saccharomyces boulardii fungemia. Eur J Clin Microbiol Infect Dis. 2000;19(1):16-20.",
+    "anno": "2000",
+    "doi": "10.1007/s100960050003",
+    "pmid": "10706174",
+    "verifica": "pubmed",
+    "id": "hennequin2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Dholakia V, Sain S, Jena SS, Nundy S. Probiotic paradox: Saccharomyces cerevisiae fungemia after S. boulardii use in severe pancreatitis. IDCases. 2026;43:e02452.",
+    "anno": "2026",
+    "doi": "10.1016/j.idcr.2025.e02452",
+    "pmid": "41476631",
+    "verifica": "pubmed",
+    "id": "dholakia2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Abo Loha C, Livio F. [Pharmacovigilance update]. Rev Med Suisse. 2019;15(N° 632-633):92-95. (articolo in francese)",
+    "anno": "2019",
+    "pmid": "30629378",
+    "verifica": "pubmed",
+    "id": "aboloha2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Williams NT. Probiotics. Am J Health Syst Pharm. 2010;67(6):449-458.",
+    "anno": "2010",
+    "doi": "10.2146/ajhp090168",
+    "pmid": "20208051",
+    "verifica": "pubmed",
+    "id": "williams2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Pais P, Almeida V, Yılmaz M, Teixeira MC. Saccharomyces boulardii: What Makes It Tick as Successful Probiotic? J Fungi (Basel). 2020;6(2):78.",
+    "anno": "2020",
+    "doi": "10.3390/jof6020078",
+    "pmid": "32512834",
+    "verifica": "pubmed",
+    "id": "pais2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lacotte PA, Simons A, Bouttier S, Malet-Villemagne J, Nicolas V, Janoir C. Inhibition of In Vitro Clostridioides difficile Biofilm Formation by the Probiotic Yeast Saccharomyces boulardii CNCM I-745 through Modification of the Extracellular Matrix Composition. Microorganisms. 2022;10(6):1082.",
+    "anno": "2022",
+    "doi": "10.3390/microorganisms10061082",
+    "pmid": "35744599",
+    "verifica": "pubmed",
+    "id": "lacotte2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Roy Sarkar S, Mitra Mazumder P, Chatterjee K, Sarkar A, Adhikary M, Mukhopadhyay K, Banerjee S. Saccharomyces boulardii ameliorates gut dysbiosis associated cognitive decline. Physiol Behav. 2021;236:113411.",
+    "anno": "2021",
+    "doi": "10.1016/j.physbeh.2021.113411",
+    "pmid": "33811908",
+    "verifica": "pubmed",
+    "id": "roysarkar2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mohammadi G, Babaei F, Golpour F, Rashidi FS, Ghafghazi S, Dargahi L, Nassiri-Asl M. Saccharomyces boulardii Ameliorates LPS-Induced Amyloidogenesis in Rats. Probiotics Antimicrob Proteins. 2025;17(6):4922-4929.",
+    "anno": "2025",
+    "doi": "10.1007/s12602-024-10445-7",
+    "pmid": "39739163",
+    "verifica": "pubmed",
+    "id": "mohammadi2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Villot C, Ma T, Renaud DL, Ghaffari MH, Gibson DJ, Skidmore A, Chevaux E, Guan LL, Steele MA. Saccharomyces cerevisiae boulardii CNCM I-1079 affects health, growth, and fecal microbiota in milk-fed veal calves. J Dairy Sci. 2019;102(8):7011-7025.",
+    "anno": "2019",
+    "doi": "10.3168/jds.2018-16149",
+    "pmid": "31155261",
+    "verifica": "pubmed",
+    "id": "villot2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Wu Y, Song S, Li W, Xu Y, Li M. The role of various probiotics during colorectal cancer treatment: a systematic review and network meta-analysis. Food Funct. 2026;17(24):10783-10799.",
+    "anno": "2026",
+    "doi": "10.1039/d5fo05211d",
+    "pmid": "42986227",
+    "verifica": "pubmed",
+    "id": "wu2026-42986227"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Rzymski P, Klimaszyk P. Is the Yellow Knight Mushroom Edible or Not? A Systematic Review and Critical Viewpoints on the Toxicity of Tricholoma equestre. Compr Rev Food Sci Food Saf. 2018;17(5):1309-1324.",
+    "anno": "2018",
+    "doi": "10.1111/1541-4337.12374",
+    "pmid": "33350153",
+    "verifica": "pubmed",
+    "id": "rzymski2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Klimaszyk P, Rzymski P. The Yellow Knight Fights Back: Toxicological, Epidemiological, and Survey Studies Defend Edibility of Tricholoma equestre. Toxins (Basel). 2018;10(11):468.",
+    "anno": "2018",
+    "doi": "10.3390/toxins10110468",
+    "pmid": "30428584",
+    "verifica": "pubmed",
+    "id": "klimaszyk2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Chodorowski Z, Waldman W, Sein Anand J. Acute poisoning with Tricholoma equestre. Przegl Lek. 2002;59(4-5):386-7.",
+    "anno": "2002",
+    "pmid": "12184017",
+    "verifica": "pubmed",
+    "id": "chodorowski2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Anand JS, Chwaluk P, Sut M. Acute poisoning with Tricholoma equestre. Przegl Lek. 2009;66(6):339-40.",
+    "anno": "2009",
+    "pmid": "19788144",
+    "verifica": "pubmed",
+    "id": "anand2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Sein Anand J, Chwaluk P. Acute intoxication with Tricholoma equestre--clinical course. Przegl Lek. 2010;67(8):617-8.",
+    "anno": "2010",
+    "pmid": "21384788",
+    "verifica": "pubmed",
+    "id": "seinanand2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Chodorowski Z, Sein Anand J, Madaliński M, Rutkowski B, Cylkowska B, Rutkowski P, et al. Enzymatic examination of potential interaction between statins or fibrates and consumed Tricholoma equestre. Przegl Lek. 2005;62(6):468-70.",
+    "anno": "2005",
+    "pmid": "16225097",
+    "verifica": "pubmed",
+    "id": "chodorowski2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pachón-Peña G, Reyes-Zurita FJ, Deffieux G, Azqueta A, López de Cerain A, Centelles JJ, et al. Antiproliferative effect of flavomannin-6,6'-dimethylether from Tricholoma equestre on Caco-2 cells. Toxicology. 2009;264(3):192-7.",
+    "anno": "2009",
+    "doi": "10.1016/j.tox.2009.08.009",
+    "pmid": "19686795",
+    "verifica": "pubmed",
+    "id": "pachonpena2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Moukha S, Férandon C, Beroard E, Guinberteau J, Castandet B, Callac P, et al. A molecular contribution to the assessment of the Tricholoma equestre species complex. Fungal Biol. 2013;117(2):145-55.",
+    "anno": "2013",
+    "doi": "10.1016/j.funbio.2013.01.003",
+    "pmid": "23452952",
+    "verifica": "pubmed",
+    "id": "moukha2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nieminen P, Kärjä V, Mustonen AM. Indications of hepatic and cardiac toxicity caused by subchronic Tricholoma flavovirens consumption. Food Chem Toxicol. 2008;46(2):781-6.",
+    "anno": "2008",
+    "doi": "10.1016/j.fct.2007.10.014",
+    "pmid": "18055085",
+    "verifica": "pubmed",
+    "id": "nieminen2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nieminen P, Mustonen AM, Kirsi M. Increased plasma creatine kinase activities triggered by edible wild mushrooms. Food Chem Toxicol. 2005;43(1):133-8.",
+    "anno": "2005",
+    "doi": "10.1016/j.fct.2004.09.002",
+    "pmid": "15582205",
+    "verifica": "pubmed",
+    "id": "nieminen2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chodorowski Z, Sznitowska M, Wiśniewski M, Sein Anand J, Waldman W, Ronikier A. [Tricholoma equestre--animal toxicity study]. Przegl Lek. 2004;61(4):351-2.",
+    "anno": "2004",
+    "pmid": "15521600",
+    "verifica": "pubmed",
+    "id": "chodorowski2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Saviuc P, Danel V. New syndromes in mushroom poisoning. Toxicol Rev. 2006;25(3):199-209.",
+    "anno": "2006",
+    "doi": "10.2165/00139709-200625030-00004",
+    "pmid": "17192123",
+    "verifica": "pubmed",
+    "id": "saviuc2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Maćkiewicz D, Falandysz J. Total mercury in Yellow Knights (Tricholoma equestre) mushrooms and beneath soils. Bull Environ Contam Toxicol. 2012;89(4):755-8.",
+    "anno": "2012",
+    "doi": "10.1007/s00128-012-0757-x",
+    "pmid": "22869392",
+    "verifica": "pubmed",
+    "id": "mackiewicz2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Širić I, Falandysz J. Contamination, bioconcentration and distribution of mercury in Tricholoma spp. mushrooms from southern and northern regions of Europe. Chemosphere. 2020;251:126614.",
+    "anno": "2020",
+    "doi": "10.1016/j.chemosphere.2020.126614",
+    "pmid": "32443241",
+    "verifica": "pubmed",
+    "id": "siric2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang BW, Xu JL, Zhang H, Zhang Q, Lu J, Wang JH. Structure Elucidation of a Polysaccharide from Umbilicaria esculenta and Its Immunostimulatory Activity. PLoS One. 2016;11(12):e0168472.",
+    "anno": "2016",
+    "doi": "10.1371/journal.pone.0168472",
+    "pmid": "27997616",
+    "verifica": "pubmed",
+    "id": "zhang2016-27997616"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Shao J, Yao S, Zhang S, Yan J, Wang H, et al. Study on the antithrombotic activity of Umbilicaria esculenta polysaccharide. Carbohydr Polym. 2014;105:231-6.",
+    "anno": "2014",
+    "doi": "10.1016/j.carbpol.2014.01.082",
+    "pmid": "24708975",
+    "verifica": "pubmed",
+    "id": "wang2014-24708975"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim MS, Lee KA. Antithrombotic activity of methanolic extract of Umbilicaria esculenta. J Ethnopharmacol. 2006;105(3):342-5.",
+    "anno": "2006",
+    "doi": "10.1016/j.jep.2005.11.011",
+    "pmid": "16384677",
+    "verifica": "pubmed",
+    "id": "kim2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sim WJ, Kim Y, Jo DU, Seo JW, Chung S, Choi HK, et al. Umbilicaria esculenta Extract Exhibits Antiwrinkle Activity by Suppressing ErbB2 Phosphorylation. J Med Food. 2022;25(7):770-777.",
+    "anno": "2022",
+    "doi": "10.1089/jmf.2021.K.0133",
+    "pmid": "35834632",
+    "verifica": "pubmed",
+    "id": "sim2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun Y, Li J, Zhang Y, Tu Y, Huang C, Tao J, et al. The Polysaccharide Extracted from Umbilicaria esculenta Inhibits Proliferation of Melanoma Cells through ROS-Activated Mitochondrial Apoptosis Pathway. Biol Pharm Bull. 2018;41(1):57-64.",
+    "anno": "2018",
+    "doi": "10.1248/bpb.b17-00562",
+    "pmid": "29311483",
+    "verifica": "pubmed",
+    "id": "sun2018-29311483"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Zhang Y, Shao J, Ren X, Jia J, Li B. Study on the immunomodulatory activity of a novel polysaccharide from the lichen Umbilicaria Esculenta. Int J Biol Macromol. 2019;121:846-851.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2018.10.080",
+    "pmid": "30339998",
+    "verifica": "pubmed",
+    "id": "wang2019-30339998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Du YQ, Liu Y, Wang JH. Polysaccharides from Umbilicaria esculenta cultivated in Huangshan Mountain and immunomodulatory activity. Int J Biol Macromol. 2015;72:1272-6.",
+    "anno": "2015",
+    "doi": "10.1016/j.ijbiomac.2014.09.057",
+    "pmid": "25316425",
+    "verifica": "pubmed",
+    "id": "du2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shi Y, Ye YF, Zhang BW, Liu Y, Wang JH. Purification, structural characterization and immunostimulatory activity of polysaccharides from Umbilicaria esculenta. Int J Biol Macromol. 2021;181:743-751.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2021.03.176",
+    "pmid": "33798575",
+    "verifica": "pubmed",
+    "id": "shi2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Q, Liu Y, Gao L, Zhang L, Wang J. Study on the Protective Effect and Mechanism of Umbilicaria esculenta Polysaccharide in DSS-Induced Mice Colitis and Secondary Liver Injury. J Agric Food Chem. 2024;72(19):10923-10935.",
+    "anno": "2024",
+    "doi": "10.1021/acs.jafc.4c00290",
+    "pmid": "38691832",
+    "verifica": "pubmed",
+    "id": "wang2024-38691832"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Choi HJ, Kim NJ, Kim DH. Inhibitory effects of crude drugs on alpha-glucosidase. Arch Pharm Res. 2000;23(3):261-6.",
+    "anno": "2000",
+    "doi": "10.1007/BF02976457",
+    "pmid": "10896060",
+    "verifica": "pubmed",
+    "id": "choi2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee KA, Kim MS. Glucosidase inhibitor from Umbilicaria esculenta. Can J Microbiol. 2000;46(11):1077-81.",
+    "anno": "2000",
+    "doi": "10.1139/w00-091",
+    "pmid": "11109498",
+    "verifica": "pubmed",
+    "id": "lee2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hirabayashi K, Iwata S, Ito M, Shigeta S, Narui T, Mori T, et al. Inhibitory effect of a lichen polysaccharide sulfate, GE-3-S, on the replication of human immunodeficiency virus (HIV) in vitro. Chem Pharm Bull (Tokyo). 1989;37(9):2410-2.",
+    "anno": "1989",
+    "doi": "10.1248/cpb.37.2410",
+    "pmid": "2575016",
+    "verifica": "pubmed",
+    "id": "hirabayashi1989"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sone Y, Isoda-Johmura M, Misaki A. Isolation and chemical characterization of polysaccharides from Iwatake, Gyrophora esculenta Miyoshi. Biosci Biotechnol Biochem. 1996;60(2):213-5.",
+    "anno": "1996",
+    "doi": "10.1271/bbb.60.213",
+    "pmid": "9063967",
+    "verifica": "pubmed",
+    "id": "sone1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu B, Li C, Sung C. Telomerase inhibitory effects of medicinal mushrooms and lichens, and their anticancer activity. Int J Med Mushrooms. 2014;16(1):17-28.",
+    "anno": "2014",
+    "doi": "10.1615/intjmedmushr.v16.i1.20",
+    "pmid": "24940901",
+    "verifica": "pubmed",
+    "id": "xu2014-24940901"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim HS, Kim JY, Lee HK, Kim MS, Lee SR, Kang JS, et al. Dendritic cell activation by glucan isolated from umbilicaria esculenta. Immune Netw. 2010;10(6):188-97.",
+    "anno": "2010",
+    "doi": "10.4110/in.2010.10.6.188",
+    "pmid": "21286379",
+    "verifica": "pubmed",
+    "id": "kim2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee JS, Min GH, Lee JS. Nutritional and Physicochemical Characteristics of the Antidementia Acetylcholinesterase-Inhibiting Methanol Extracts from Umbilicaria esculenta. Mycobiology. 2009;37(3):203-6.",
+    "anno": "2009",
+    "doi": "10.4489/MYCO.2009.37.3.203",
+    "pmid": "23983533",
+    "verifica": "pubmed",
+    "id": "lee2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Qiu C, Ding Y. [Studies on chemical constituents of Umbilicaria esculenta (Miyoshi) minks]. Zhongguo Zhong Yao Za Zhi. 2001;26(9):608-10.",
+    "anno": "2001",
+    "pmid": "12776427",
+    "verifica": "pubmed",
+    "id": "qiu2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Cao S, Zhang F, Liu C, Hao Z, Tian Y, Zhu L, et al. Distribution patterns of haplotypes for symbionts from Umbilicaria esculenta and U. muehlenbergii reflect the importance of reproductive strategy in shaping population genetic structure. BMC Microbiol. 2015;15:212.",
+    "anno": "2015",
+    "doi": "10.1186/s12866-015-0527-0",
+    "pmid": "26471277",
+    "verifica": "pubmed",
+    "id": "cao2015"
   }
 ]

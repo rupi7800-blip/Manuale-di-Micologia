@@ -1,0 +1,265 @@
+{
+  "nomeScientifico": "Saccharomyces boulardii",
+  "autoreTassonomico": "Non confermato dalle fonti registrate",
+  "famiglia": "Non confermata dalle fonti registrate",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "È un lievito probiotico, non un fungo medicinale tradizionale. Secondo Pais 2020 è geneticamente vicino a Saccharomyces cerevisiae e se sia una specie distinta o una variante di S. cerevisiae è discusso da tempo. Le sperimentazioni cliniche usano di solito ceppi precisi (per esempio CNCM I-745): i risultati di un ceppo o di un prodotto non vanno estesi ad altri. Nomi italiano, cinese e giapponese non confermati dalle fonti lette.",
+  "fontiNota": [
+    "pais2020"
+  ],
+  "sintesi": "Lievito usato come probiotico per via orale. Le prove cliniche riguardano soprattutto l'apparato digerente: prevenzione della diarrea da antibiotici, gastroenterite acuta dei bambini, terapia contro Helicobacter pylori (riduzione degli effetti indesiderati e lieve aumento dell'eradicazione) e, in una sperimentazione recente, ricadute di infezione da Clostridioides difficile. Molte revisioni riuniscono più probiotici e non isolano questo lievito. Il rischio principale documentato è la fungemia (lievito nel sangue) nei pazienti gravi, con catetere venoso centrale o nutrizione artificiale. Nessuno studio specifico nei pazienti oncologici.",
+  "ecologia": {
+    "habitat": "Non descritto nelle fonti registrate.",
+    "substrato": "Non descritto nelle fonti registrate.",
+    "distribuzione": "Non descritta nelle fonti registrate.",
+    "coltivazione": "Pais 2020 descrive come proprietà del lievito la temperatura ottimale di crescita, la resistenza all'ambiente gastrico e la vitalità a pH basso; non descrive la produzione industriale."
+  },
+  "partiUsate": [
+    {
+      "parte": "Cellule vive del lievito",
+      "nota": "Usate come probiotico orale in capsule o bustine (Pais 2020; Chitapanarux 2025)."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; è un lievito probiotico selezionato, senza tradizione medica documentata. Testi classici non applicabili e non letti.",
+    "Oncologia: nessuno studio specifico su S. boulardii in pazienti oncologici letto. Una metanalisi in rete sul tumore del colon-retto non isola questo lievito (Wu 2026); chemioterapia, mucosite e rischio infettivo nei pazienti oncologici non sono documentati nelle fonti lette.",
+    "Famiglia, autore della specie, nome italiano, habitat e composizione chimica del lievito: non confermati o non letti.",
+    "Sinonimia: la forma «Saccharomyces cerevisiae var. boulardii» non è stata trovata nelle fonti lette; il rapporto con S. cerevisiae è discusso (Pais 2020).",
+    "Molte metanalisi su diarrea e infezioni riuniscono più probiotici (batteri e lieviti): il contributo specifico di S. boulardii non è sempre separabile.",
+    "Fungemia: il metodo microbiologico dei laboratori non distingue S. cerevisiae da S. boulardii (Wombwell 2021): l'attribuzione dei casi al probiotico è spesso indiretta.",
+    "Malattie infiammatorie croniche intestinali e interazioni con antimicotici: nessuno studio specifico letto.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [],
+    "meccanismi": [
+      {
+        "testo": "Pais 2020 riassume un'attività probiotica a più vie: migliore barriera intestinale, esclusione competitiva dei patogeni, produzione di peptidi antimicrobici, modulazione immunitaria ed effetti trofici.",
+        "fonti": [
+          "pais2020"
+        ]
+      },
+      {
+        "testo": "In vitro, la co-coltura con S. boulardii CNCM I-745 riduce il biofilm di Clostridioides difficile; secondo il riassunto l'effetto richiede il contatto diretto e non si osserva con S. cerevisiae.",
+        "fonti": [
+          "lacotte2022"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Metanalisi del 2010 su adulti (27 studi, 5029 pazienti): secondo il riassunto efficacia e sicurezza in 84% dei bracci; per la diarrea associata ad antibiotici RR 0,47 (IC95% 0,35-0,63). Gli autori raccomandano il lievito per diarrea da antibiotici e del viaggiatore e lo indicano come promettente per le ricadute di C. difficile.",
+        "fonti": [
+          "mcfarland2010"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione del 2026 su 19 studi randomizzati (H. pylori): l'aggiunta di S. boulardii alla terapia di eradicazione ha RR 1,07 negli adulti e 1,12 nei bambini; eventi avversi 19,7% contro 36,0% (RR 0,51). Certezza moderata per l'eradicazione, bassa per gli eventi avversi. Dose più usata 5×10^9-1×10^10 UFC al giorno per 10-14 giorni.",
+        "fonti": [
+          "chang2026"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Metanalisi di 10 studi randomizzati cinesi (1125 bambini con gastroenterite acuta) con S. boulardii CNCM I-745: durata della diarrea ridotta di 1,63 giorni (SMD -1,63) e guarigione più frequente (RR 1,47); ben tollerato. Tutti gli studi sono stati condotti in Cina.",
+        "fonti": [
+          "mcfarland2025"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Sperimentazione randomizzata su 120 pazienti con infezione da C. difficile (vancomicina più S. boulardii 250 mg o placebo): cura clinica 98,4% contro 98,3% (nessuna differenza); cura globale 96,6% contro 85,3% (p=0,044); ricadute 1,7% contro 13,1% (p=0,032); nessuna differenza negli eventi avversi.",
+        "fonti": [
+          "chitapanarux2025"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica del 2009 su infezione da C. difficile: nel riassunto il beneficio sulle ricadute è limitato a uno studio su pazienti con infezione ricorrente; per la prevenzione primaria la potenza statistica era insufficiente.",
+        "fonti": [
+          "tung2009"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Aggiornamento 2026 sulle raccomandazioni pediatriche ESPGHAN: S. boulardii è tra i probiotici raccomandati per prevenire la diarrea associata ad antibiotici e può essere considerato nella gastroenterite acuta; le prove recenti non hanno cambiato le raccomandazioni.",
+        "fonti": [
+          "zemla2026"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Guida pratica del 2018 sui probiotici: per S. boulardii I-745 indica prove forti nella prevenzione della diarrea da antibiotici (lettura del solo riassunto).",
+        "fonti": [
+          "sniffen2018"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "La revisione Cochrane 2019 sui probiotici per prevenire la diarrea da antibiotici nei bambini riunisce probiotici diversi: il dato non è separato per S. boulardii.",
+        "fonti": [
+          "guo2019-31039287"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Metanalisi in rete 2026 su probiotici nel tumore del colon-retto: S. boulardii compare tra i probiotici confrontati per le complicanze infettive dopo l'intervento, ma il confronto non isola questo lievito dagli altri probiotici. Nessuna indicazione d'uso.",
+        "fonti": [
+          "wu2026-42986227"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi trattati con ampicillina e S. boulardii: ripristino della flora intestinale, minore infiammazione e miglioramento della memoria; ratti con amiloidogenesi indotta da LPS: S. boulardii riduce la proteina APP e migliora la memoria. Studi preclinici con numeri di animali non riportati nei riassunti.",
+        "fonti": [
+          "roysarkar2021",
+          "mohammadi2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Vitelli da latte con il ceppo CNCM I-1079: meno diarrea nei trattati rispetto ai controlli; specie zootecnica, non estendibile all'uomo.",
+        "fonti": [
+          "villot2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Biofilm di C. difficile ridotto dalla co-coltura con S. boulardii CNCM I-745 (non con S. cerevisiae).",
+        "fonti": [
+          "lacotte2022"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "digestivo",
+        "livello": "clinica-moderata",
+        "sintesi": "Evidenza moderata limitata a indicazioni precise: prevenzione della diarrea da antibiotici, gastroenterite acuta dei bambini e terapia contro H. pylori (meno effetti indesiderati e lieve aumento dell'eradicazione). Per le ricadute di C. difficile c'è una sperimentazione randomizzata e prove più incerte nelle revisioni. Molte revisioni riuniscono più probiotici e la qualità delle prove è variabile; i risultati valgono per i ceppi e i prodotti studiati.",
+        "fonti": [
+          "mcfarland2010",
+          "chang2026",
+          "mcfarland2025",
+          "chitapanarux2025",
+          "tung2009",
+          "zemla2026",
+          "sniffen2018"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Solo studi nel topo e nel ratto (memoria dopo antibiotici o amiloidogenesi indotta); nessun dato nell'uomo.",
+        "fonti": [
+          "roysarkar2021",
+          "mohammadi2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Le revisioni sull'uomo spesso riuniscono più probiotici; solo alcune isolano S. boulardii.",
+      "Gli studi cinesi sulla gastroenterite pediatrica sono tutti condotti in Cina.",
+      "La sperimentazione su C. difficile ha 120 pazienti, un solo studio; la cura clinica è uguale nei due gruppi.",
+      "Fungemia: metodi di laboratorio che non distinguono S. cerevisiae da S. boulardii.",
+      "Nessuno studio specifico in pazienti oncologici.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei pazienti in buona salute gli studi riportano effetti indesiderati simili al placebo o minori. Il rischio documentato è la fungemia (lievito nel sangue) nei pazienti gravi, immunodepressi o con catetere venoso centrale o nutrizione parenterale o enterale: in questi casi l'uso richiede cautela.",
+    "controindicazioni": [
+      {
+        "testo": "Pazienti in condizioni critiche o gravemente immunodepressi, o con catetere venoso centrale: usare con cautela perché possono comparire rare infezioni sistemiche.",
+        "fonti": [
+          "williams2010",
+          "vinayagamoorthy2023",
+          "poncelet2021"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici immunodepressi: nelle fonti lette non ci sono studi specifici; vale la cautela indicata per gli immunodepressi.",
+        "fonti": [
+          "williams2010"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Età avanzata: in una serie di 10 casi di fungemia da Saccharomyces tre pazienti avevano almeno 80 anni e nessun fattore di rischio classico; gli autori propongono l'età avanzata come controindicazione.",
+        "fonti": [
+          "poncelet2021"
+        ]
+      },
+      {
+        "testo": "Gestione di bustine e capsule: gli autori di una serie di 4 casi con catetere consigliano di aprirle con i guanti, fuori dalla stanza del paziente, per evitare la contaminazione del catetere.",
+        "fonti": [
+          "hennequin2000"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, malattie di fegato e rene: nessun dato specifico nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette; le interazioni con antimicotici non sono state studiate nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Fungemia da Saccharomyces: in una revisione di 108 casi, 73 (67,6%) avevano assunto S. boulardii; fattori di rischio: ricovero in terapia intensiva, nutrizione parenterale o enterale, diabete. Mortalità complessiva 36,1%, senza differenza significativa tra pazienti trattati e non trattati con il probiotico.",
+        "fonti": [
+          "vinayagamoorthy2023"
+        ]
+      },
+      {
+        "testo": "In una coorte ospedaliera, 16.404 su 46.729 pazienti hanno ricevuto S. boulardii; 18 casi di fungemia (0,11%), con rischio più alto in terapia intensiva (OR 6,55). I metodi non distinguono S. cerevisiae da S. boulardii.",
+        "fonti": [
+          "wombwell2021"
+        ]
+      },
+      {
+        "testo": "Serie di 10 casi di fungemia: mortalità 50%; la maggior parte con nutrizione artificiale e catetere centrale; S. boulardii era stato somministrato in 6 casi.",
+        "fonti": [
+          "poncelet2021"
+        ]
+      },
+      {
+        "testo": "Quattro casi con catetere vascolare, di cui uno con shock settico senza altra causa; un caso in terapia intensiva dopo pancreatite necrotizzante con fungemia guarita con caspofungina e rimozione del catetere.",
+        "fonti": [
+          "hennequin2000",
+          "dholakia2026"
+        ]
+      },
+      {
+        "testo": "Aggiornamento di farmacovigilanza svizzera del 2018: rischio di fungemia nei pazienti fragili.",
+        "fonti": [
+          "aboloha2019"
+        ]
+      },
+      {
+        "testo": "Negli studi sulla terapia per H. pylori gli eventi avversi con S. boulardii sono meno frequenti rispetto al controllo; nella sperimentazione su C. difficile nessuna differenza rispetto al placebo.",
+        "fonti": [
+          "chang2026",
+          "chitapanarux2025"
+        ]
+      }
+    ],
+    "note": "Il rischio documentato è soprattutto infettivo (fungemia in pazienti gravi), non una tossicità intrinseca del lievito. I dati vengono da casi, serie e una coorte di un singolo centro: l'incidenza non è generalizzabile."
+  },
+  "termini": [],
+  "slug": "saccharomyces-boulardii"
+}
