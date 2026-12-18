@@ -1,0 +1,163 @@
+{
+  "nomeScientifico": "Craterellus cornucopioides",
+  "autoreTassonomico": "(L.) Pers.",
+  "famiglia": "Da verificare (non riportata nei riassunti letti)",
+  "sinonimi": [
+    {
+      "nome": "Craterellus fallax",
+      "nota": "In passato sinonimizzata con C. cornucopioides; Matheny 2010 la separa come specie distinta sulle sequenze ITS. I suoi dati non vanno attribuiti a questa scheda."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Black trumpet",
+      "Horn of plenty"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome (L.) Pers. e i nomi inglesi «black trumpet» e «horn of plenty» compaiono nel titolo di Adamska 2024. Matheny 2010 distingue tre specie nel complesso delle trombette nere (C. fallax, C. cornucopioides e una terza non identificata). Il nome italiano «trombetta dei morti» non è confermato dalle fonti lette; nomi cinese e giapponese non confermati; famiglia non confermata.",
+  "fontiNota": [
+    "adamska2024",
+    "matheny2010"
+  ],
+  "sintesi": "Fungo commestibile (trombetta nera). La ricerca è quasi tutta preclinica: un polisaccaride con struttura a tripla elica ha protetto topi con difese immunitarie abbassate dalla ciclofosfamide; un lavoro turco ha trovato attività antimicrobica alta e una selettività per cellule di tumore del seno in provetta. Esiste un caso clinico di occlusione intestinale da fitobezoar (massa di funghi non digeriti) in un trapiantato di fegato dopo aver mangiato il fungo selvatico. Nessuno studio clinico di efficacia e nessun uso tradizionale documentato.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti verificati; Matheny 2010 la descrive come simbionte ectomicorrizico nel complesso delle trombette nere.",
+    "substrato": "Non descritto nei riassunti verificati.",
+    "distribuzione": "Non descritta nei riassunti verificati; campioni studiati in Turchia (Dinçer 2023) e Cina (Guo 2019).",
+    "coltivazione": "Non descritta."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte del polisaccaride CCP e degli estratti dei lavori citati."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici o usi popolari medicinali di questa specie.",
+    "Nomi italiano, cinese e giapponese; famiglia: non confermati.",
+    "Oncologia: solo un lavoro in provetta su linee cellulari; nessun dato animale con tumori né sull'uomo.",
+    "Studi sull'uomo: nessuno studio clinico di efficacia né osservazionale; un solo caso clinico di sicurezza.",
+    "Tossicità acuta e cronica, interazioni, gravidanza: nessun dato.",
+    "Altri studi trovati (altri polisaccaridi, composti volatili, metalli, composizione) non sono stati verificati su PubMed e non sono usati.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride CCP",
+        "classe": "Polisaccaridi",
+        "note": "Polisaccaride con struttura a tripla elica estratto dal fungo; studiato in topi con immunosoppressione da ciclofosfamide (Guo 2019).",
+        "fonti": [
+          "guo2019b"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nei topi immunosoppressi con ciclofosfamide il polisaccaride CCP aumenta l'espressione di TLR4 e della via NF-κB nei macrofagi peritoneali e la produzione di citochine (IL-2, IL-6, TNF-α, IFN-α) (dato animale).",
+        "fonti": [
+          "guo2019b"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico: uomo di 60 anni con due trapianti di fegato (2012 e 2022) con occlusione dell'intestino tenue da fitobezoar composto da Craterellus cornucopioides dopo aver mangiato funghi selvatici; trattato con intervento chirurgico, dimesso al 14° giorno. Non è uno studio di efficacia.",
+        "fonti": [
+          "sotiropoulou2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi BALB/c immunosoppressi con ciclofosfamide, trattati in prevenzione con il polisaccaride CCP a 120 e 240 mg/kg al giorno: aumento degli indici di milza e timo, più attività delle cellule NK e fagocitosi dei macrofagi, protezione dall'immunosoppressione. Numero di animali non riportato nel riassunto. Nessuna indicazione d'uso con la chemioterapia.",
+        "fonti": [
+          "guo2019b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Sette funghi turchi (tra cui C. cornucopioides e Lepista nuda): C. cornucopioides e L. nuda hanno la più alta attività antimicrobica; C. cornucopioides mostra una selettività citotossica maggiore sulla linea di tumore del seno MCF-7 rispetto alla linea normale testata. I valori per singola specie non sono nel riassunto. Nessuna indicazione d'uso.",
+        "fonti": [
+          "dincer2023"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride isolato ha attivato le difese del topo con ciclofosfamide; nessun dato nell'uomo.",
+        "fonti": [
+          "guo2019b"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Selettività su cellule di tumore del seno in provetta e protezione immunitaria nel topo con ciclofosfamide; nessuna indicazione d'uso.",
+        "fonti": [
+          "dincer2023",
+          "guo2019b"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico di efficacia.",
+      "Il polisaccaride CCP è una frazione isolata: i dati non si trasferiscono al fungo intero né al consumo.",
+      "Un lavoro confronta sette specie e i valori per singola specie non sono nel riassunto.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità nelle fonti lette. Un caso clinico documenta un fitobezoar con occlusione intestinale in un trapiantato di fegato dopo il consumo del fungo selvatico.",
+    "controindicazioni": [
+      {
+        "testo": "Persone con trapianto o con interventi addominali (anastomosi): un caso di occlusione intestinale da fitobezoar di questo fungo dopo averlo mangiato (Sotiropoulou 2026).",
+        "fonti": [
+          "sotiropoulou2026"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono preclinici e non indicano alcun uso; nessun dato per chi è in terapia.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Un caso di occlusione dell'intestino tenue da fitobezoar in un trapiantato di fegato dopo aver mangiato il fungo selvatico; risolto con intervento e dimissione al 14° giorno.",
+        "fonti": [
+          "sotiropoulou2026"
+        ]
+      }
+    ],
+    "note": "Gli autori del caso clinico raccomandano una consulenza dietetica individuale nei trapiantati. Non attribuire a questa scheda i dati di Craterellus fallax né di altri Craterellus e Cantharellus."
+  },
+  "termini": [
+    "polisaccaridi"
+  ],
+  "slug": "craterellus-cornucopioides"
+}

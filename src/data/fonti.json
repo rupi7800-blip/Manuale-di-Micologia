@@ -18987,5 +18987,142 @@
     "pmid": "27481157",
     "verifica": "pubmed",
     "id": "greeshma2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Valadares F, Garbi Novaes MRC, Cañete R. Effect of Agaricus sylvaticus supplementation on nutritional status and adverse events of chemotherapy of breast cancer: a randomized, placebo-controlled, double-blind clinical trial. Indian J Pharmacol. 2013;45(3):217-22.",
+    "anno": "2013",
+    "doi": "10.4103/0253-7613.111894",
+    "pmid": "23833361",
+    "verifica": "pubmed",
+    "id": "valadares2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Fortes RC, Recôva VL, Melo AL, Novaes MRCG. Effects of dietary supplementation with medicinal fungus in fasting glycemia levels of patients with colorectal cancer: a randomized, double-blind, placebo-controlled clinical study. Nutr Hosp. 2008;23(6):591-8.",
+    "anno": "2008",
+    "pmid": "19132268",
+    "verifica": "pubmed",
+    "id": "fortes2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Fortes RC, Novaes MRCG, Recôva VL, Melo AL. Immunological, hematological, and glycemia effects of dietary supplementation with Agaricus sylvaticus on patients' colorectal cancer. Exp Biol Med (Maywood). 2009;234(1):53-62.",
+    "anno": "2009",
+    "doi": "10.3181/0806-RM-193",
+    "pmid": "18997106",
+    "verifica": "pubmed",
+    "id": "fortes2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Costa Fortes R, Lacorte Recôva V, Lima Melo A, Carvalho Garbi Novaes MR. Life quality of postsurgical patients with colorectal cancer after supplemented diet with Agaricus sylvaticus fungus. Nutr Hosp. 2010;25(4):586-96.",
+    "anno": "2010",
+    "pmid": "20694295",
+    "verifica": "pubmed",
+    "id": "fortes2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Costa Fortes R, Carvalho Garbi Novaes MR. The effects of Agaricus sylvaticus fungi dietary supplementation on the metabolism and blood pressure of patients with colorectal cancer during post surgical phase. Nutr Hosp. 2011;26(1):176-86.",
+    "anno": "2011",
+    "pmid": "21519745",
+    "verifica": "pubmed",
+    "id": "fortes2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Figueira MS, Sá LA, Vasconcelos AS, Moreira DR, Laurindo PS, Ribeiro DR, et al. Nutritional supplementation with the mushroom Agaricus sylvaticus reduces oxidative stress in children with HIV. Can J Infect Dis Med Microbiol. 2014;25(5):257-64.",
+    "anno": "2014",
+    "doi": "10.1155/2014/609016",
+    "pmid": "25371688",
+    "verifica": "pubmed",
+    "id": "figueira2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Jeitler M, Michalsen A, Frings D, Hübner M, Fischer M, Koppold-Liebscher DA, et al. Significance of Medicinal Mushrooms in Integrative Oncology: A Narrative Review. Front Pharmacol. 2020;11:580656.",
+    "anno": "2020",
+    "doi": "10.3389/fphar.2020.580656",
+    "pmid": "33424591",
+    "verifica": "pubmed",
+    "id": "jeitler2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sterner O, Bergman R, Kesler E, Magnusson G, Nilsson L, Wickberg B, et al. Mutagens in larger fungi. I. Forty-eight species screened for mutagenic activity in the Salmonella/microsome assay. Mutat Res. 1982;101(4):269-81.",
+    "anno": "1982",
+    "doi": "10.1016/0165-1218(82)90120-3",
+    "pmid": "7050680",
+    "verifica": "pubmed",
+    "id": "sterner1982"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chen XH, Zhou HB, Qiu GZ. Analysis of several heavy metals in wild edible mushrooms from regions of China. Bull Environ Contam Toxicol. 2009;83(2):280-5.",
+    "anno": "2009",
+    "doi": "10.1007/s00128-009-9767-8",
+    "pmid": "19452115",
+    "verifica": "pubmed",
+    "id": "chen2009-19452115"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Sotiropoulou A, Martin D, Vionnet J, Kefleyesus A. Unusual cause of small bowel obstruction in a liver transplant recipient: a case report and focused literature review. Front Surg. 2026;13:1824834.",
+    "anno": "2026",
+    "doi": "10.3389/fsurg.2026.1824834",
+    "pmid": "42339171",
+    "verifica": "pubmed",
+    "id": "sotiropoulou2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo MZ, Meng M, Feng CC, Wang X, Wang CL. A novel polysaccharide obtained from Craterellus cornucopioides enhances immunomodulatory activity in immunosuppressive mice models via regulation of the TLR4-NF-κB pathway. Food Funct. 2019;10(8):4792-4801.",
+    "anno": "2019",
+    "doi": "10.1039/c9fo00201d",
+    "pmid": "31314026",
+    "verifica": "pubmed",
+    "id": "guo2019b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dinçer E, Işık H, Hepokur C, Tutar U, Çelik C. Cytotoxic, Antioxidant, Antibiofilm, and Antimicrobial Activities of Mushroom Species from Turkey. Int J Med Mushrooms. 2023;25(6):75-86.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023047802",
+    "pmid": "37522534",
+    "verifica": "pubmed",
+    "id": "dincer2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Matheny PB, Austin EA, Birkebak JM, Wolfenbarger AD. Craterellus fallax, a Black Trumpet mushroom from eastern North America with a broad host range. Mycorrhiza. 2010;20(8):569-575.",
+    "anno": "2010",
+    "doi": "10.1007/s00572-010-0326-2",
+    "pmid": "20602121",
+    "verifica": "pubmed",
+    "id": "matheny2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Adamska I, Felisiak K. Black Trumpet [Craterellus cornucopioides (L.) Pers.]-Bioactive Properties and Prospects for Application in Medicine and Production of Health-Promoting Food. Nutrients. 2024;16(9).",
+    "anno": "2024",
+    "doi": "10.3390/nu16091325",
+    "pmid": "38732570",
+    "verifica": "pubmed",
+    "id": "adamska2024"
   }
 ]

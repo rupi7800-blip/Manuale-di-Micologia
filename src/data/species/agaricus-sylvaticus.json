@@ -1,0 +1,224 @@
+{
+  "nomeScientifico": "Agaricus sylvaticus",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Da verificare (non riportata nei riassunti letti)",
+  "sinonimi": [
+    {
+      "nome": "Agaricus silvaticus",
+      "nota": "Grafia alternativa usata nel riassunto di Sterner 1982 e di Chen 2009; non confermata da una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Nei lavori brasiliani compaiono accanto Agaricus sylvaticus e Agaricus blazei: la revisione di Jeitler 2020 li tratta come due funghi diversi (due studi ciascuno). I dati di A. blazei/subrufescens (scheda separata) non vanno attribuiti a questa scheda. Autore, famiglia e nomi comuni (italiano, inglese, cinese, giapponese) non confermati dalle fonti lette.",
+  "fontiNota": [
+    "jeitler2020"
+  ],
+  "sintesi": "Fungo studiato soprattutto in Brasile come integratore in persone con tumore. Gli studi sull'uomo sono piccoli e di supporto, non di efficacia antitumorale: in 46 donne con tumore del seno in chemioterapia un integratore ha migliorato i sintomi digestivi e lo stato nutrizionale; in 56 pazienti con tumore del colon-retto operati lo stesso integratore ha ridotto leggermente glicemia, colesterolo e pressione e migliorato i valori del sangue, con una riduzione delle piastrine rimasta nei limiti normali. I quattro lavori sui 56 pazienti sembrano riguardare lo stesso campione. Un test su un campione del fungo ha mostrato una debole mutagenicità in Salmonella, e il rame nei campioni cinesi è risultato alto. Nessun uso tradizionale documentato.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti verificati.",
+    "substrato": "Non descritto nei riassunti verificati.",
+    "distribuzione": "Coltivato in Brasile (Fortes 2010); campioni selvatici analizzati in Cina (Chen 2009).",
+    "coltivazione": "Coltivato in Brasile per gli studi clinici (Fortes 2010); il substrato non è descritto nei riassunti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Non specificata",
+      "nota": "Negli studi sull'uomo il fungo è dato come integratore alimentare; la forma (polvere del corpo fruttifero o altro) non è descritta nei riassunti."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici o usi popolari di questa specie.",
+    "Nomi comuni, autore tassonomico e famiglia: non confermati.",
+    "Oncologia: gli studi sull'uomo riguardano nutrizione, qualità della vita ed effetti avversi delle terapie; nessuno studio di sopravvivenza o di efficacia antitumorale diretta con questo fungo nei riassunti letti.",
+    "Interazioni con farmaci (anche antitumorali), gravidanza, allergie: nessun dato.",
+    "Identità del materiale negli studi brasiliani rispetto ad Agaricus blazei: non verificata.",
+    "Studi preclinici (ratti, cellule) trovati dall'agente di ricerca non sono stati verificati su PubMed e non sono usati.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "β-nitraminoalanina",
+        "classe": "Amminoacido non proteico",
+        "note": "Metabolita riportato in Agaricus silvaticus e risultato mutageno nel test di Salmonella; non è stato trovato nella raccolta testata da Sterner 1982, quindi la mutagenicità osservata può dipendere da altri composti.",
+        "fonti": [
+          "sterner1982"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Rame (elemento)",
+        "classe": "Metallo",
+        "note": "Il contenuto di rame più alto (181,5 mg/kg di sostanza secca) è stato misurato in Agaricus silvaticus tra 11 specie cinesi (Chen 2009).",
+        "fonti": [
+          "chen2009-19452115"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato, controllato con placebo, in doppio cieco, su 46 donne con tumore del seno di stadio II-III in chemioterapia: integratore a 2,1 g al giorno o placebo. Nel gruppo con il fungo miglioramento dei parametri clinici e delle funzioni gastrointestinali; scarso appetito ridotto del 20%, senza cambiamenti nella funzione intestinale (92,8%) né in nausea e vomito (80%) secondo il riassunto. Gli autori concludono un miglioramento dello stato nutrizionale. Non misura l'effetto sul tumore.",
+        "fonti": [
+          "valadares2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato, controllato con placebo, su 56 pazienti con tumore del colon-retto operati (stadi I-III): integratore a 30 mg/kg al giorno per 6 mesi. Nel gruppo con il fungo aumento significativo di emoglobina, ematocrito, eritrociti e neutrofili e riduzione delle piastrine (p = 0,03) rimasta nei limiti normali; glicemia a digiuno da 95,92 a 92,86 mg/dL (p = 0,01), mentre nel placebo saliva da 94,36 a 98,52 mg/dL. I valori sono piccoli e restano nella norma.",
+        "fonti": [
+          "fortes2009",
+          "fortes2008"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Stesso campione di 56 pazienti: nel gruppo con il fungo riduzione significativa di glicemia a digiuno (p = 0,02), colesterolo totale (p = 0,01), creatinina (p = 0,05), AST (p = 0,05), ALT (p = 0,04), IgA (p = 0,0001), IgM (p = 0,02) e della pressione sistolica e diastolica (p = 0,0001); nessuna variazione nel placebo. Il riassunto non riporta la durata.",
+        "fonti": [
+          "fortes2011"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Stesso campione di 56 pazienti: qualità della vita valutata con questionari in modo qualitativo e descrittivo, senza statistiche nel riassunto; il gruppo con il fungo ha riferito più attività fisica, umore migliore, meno dolore e disturbi del sonno e meno sintomi intestinali (stipsi, diarrea, nausea, distensione); non osservato nel placebo.",
+        "fonti": [
+          "fortes2010"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio non randomizzato su 24 bambini di 2-8 anni: 10 con HIV in terapia antiretrovirale ricevono l'integratore per 3 mesi, 14 sieronegativi non ricevono nulla. Nei bambini con HIV, dopo l'integratore, riduzione dei marcatori di stress ossidativo (TBARS e nitriti/nitrati) e aumento della capacità antiossidante. Sono dati di laboratorio, senza esiti clinici.",
+        "fonti": [
+          "figueira2014"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione narrativa di otto studi randomizzati su funghi medicinali come supporto alle terapie oncologiche, di cui due con Agaricus sylvaticus: suggerisce benefici su qualità della vita ed effetti avversi delle terapie; eventi avversi poco riportati (reazioni gastrointestinali e riduzione delle piastrine); qualità metodologica di molti studi insufficiente; servono studi di sicurezza e interazioni.",
+        "fonti": [
+          "jeitler2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Test di mutagenicità in Salmonella/microsoma su 48 specie di funghi: 37 hanno mostrato un'attività significativa ma in genere debole, tra cui Agaricus silvaticus. Gli autori ritengono prematuro dare raccomandazioni sul rischio per la salute; la β-nitraminoalanina non era presente nella raccolta testata.",
+        "fonti": [
+          "sterner1982"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Due serie di studi randomizzati piccoli (46 donne con tumore del seno e 56 pazienti con tumore del colon-retto) su nutrizione, sintomi, qualità della vita ed effetti avversi delle terapie; nessuna prova di effetto antitumorale diretto né di sopravvivenza, qualità metodologica limitata; non sostituisce le terapie.",
+        "fonti": [
+          "valadares2013",
+          "fortes2009",
+          "fortes2010",
+          "jeitler2020"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Nel campione di 56 pazienti con tumore del colon-retto glicemia, colesterolo e pressione sono scesi di poco rispetto al placebo; popolazione molto specifica, nessun dato su persone senza tumore.",
+        "fonti": [
+          "fortes2011",
+          "fortes2009",
+          "fortes2008"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "clinica-preliminare",
+        "sintesi": "Nei 56 pazienti riduzione delle immunoglobuline IgA e IgM e aumento dei neutrofili; il significato clinico non è chiaro.",
+        "fonti": [
+          "fortes2011",
+          "fortes2009"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "I quattro lavori sui 56 pazienti con tumore del colon-retto (Fortes 2008, 2009, 2010 e 2011) riportano lo stesso campione, la stessa dose (30 mg/kg al giorno), lo stesso indice di massa corporea medio (24,65) e gli stessi valori di glicemia: probabilmente sono analisi diverse di uno stesso studio e non prove indipendenti.",
+      "Studi piccoli, di un solo gruppo di ricerca brasiliano; qualità metodologica giudicata insufficiente dalla revisione di Jeitler 2020.",
+      "Gli esiti sono nutrizionali, di laboratorio e di sintomi, non di sopravvivenza né di controllo del tumore.",
+      "Il riassunto di un lavoro riporta la durata e di altri no; la forma del prodotto non è descritta.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Negli studi sull'uomo non sono riportati effetti avversi gravi nei riassunti, ma la sicurezza non è stata valutata in modo formale. Segnali da considerare: riduzione delle piastrine (rimasta nei limiti normali), debole mutagenicità in Salmonella in un solo campione del 1982, rame alto in campioni di aree urbane inquinate.",
+    "controindicazioni": [
+      {
+        "testo": "Pazienti oncologici: gli studi sono piccoli e di supporto, senza dati su interazioni con i farmaci antitumorali; non sostituisce le terapie e va discusso con l'oncologo (Jeitler 2020 chiede studi di sicurezza e interazioni).",
+        "fonti": [
+          "jeitler2020"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Persone con piastrine basse o in terapia con farmaci che agiscono sulla coagulazione: nei pazienti la conta delle piastrine è scesa, pur restando nella norma (Fortes 2009); nessun dato specifico su questo rischio.",
+        "fonti": [
+          "fortes2009"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini (se non in studio), malattie di fegato e rene: nessun dato.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata; la revisione di Jeitler 2020 indica la necessità di studiarle, soprattutto con le terapie oncologiche.",
+        "fonti": [
+          "jeitler2020"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Riduzione significativa delle piastrine (p = 0,03) rimasta nei limiti normali nei pazienti con tumore del colon-retto che assumevano il fungo (Fortes 2009); la revisione cita anche reazioni gastrointestinali in alcuni casi.",
+        "fonti": [
+          "fortes2009",
+          "jeitler2020"
+        ]
+      },
+      {
+        "testo": "Debole mutagenicità in Salmonella/microsoma in una raccolta di Agaricus silvaticus (1982); gli autori ritengono prematuro dare raccomandazioni di rischio e il composto sospetto non era presente.",
+        "fonti": [
+          "sterner1982"
+        ]
+      },
+      {
+        "testo": "Rame fino a 181,5 mg/kg di sostanza secca in campioni cinesi; il lavoro raccomanda di evitare il consumo di funghi cresciuti in aree urbane inquinate.",
+        "fonti": [
+          "chen2009-19452115"
+        ]
+      }
+    ],
+    "note": "Non attribuire a questa scheda i dati di Agaricus blazei/subrufescens. Non esistono nelle fonti lette avvelenamenti da questa specie, ma il rischio di scambio con Agaricus tossici (per esempio con odore di inchiostro o di fenolo) non è stato studiato nelle fonti lette."
+  },
+  "termini": [
+    "metaboliti-fungini"
+  ],
+  "slug": "agaricus-sylvaticus"
+}
