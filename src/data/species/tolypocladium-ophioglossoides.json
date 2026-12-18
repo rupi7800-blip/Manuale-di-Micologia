@@ -9,7 +9,7 @@
     },
     {
       "nome": "Elaphocordyceps ophioglossoides",
-      "nota": "Nome compare in un lavoro il cui riassunto non è disponibile; combinazione non confermata."
+      "nota": "Il nome compare in un lavoro il cui riassunto non è disponibile; combinazione non confermata."
     }
   ],
   "nomiComuni": {
@@ -18,13 +18,13 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il genere Tolypocladium appartiene alle Ophiocordycipitaceae e comprende anche parassiti di funghi simili ai tartufi (Yu 2021, riassunto della revisione del genere; non cita la specie). I lavori più antichi usano il nome Cordyceps ophioglossoides: la corrispondenza con l'attuale nome va confermata. Autore tassonomico non presente nei riassunti letti. Nomi comuni in italiano, inglese, cinese e giapponese non confermati. Non attribuire a questa scheda i dati di Ophiocordyceps sinensis, Cordyceps militaris o Tolypocladium inflatum.",
+  "notaTassonomica": "Il genere Tolypocladium appartiene alle Ophiocordycipitaceae e comprende anche parassiti di funghi ipogei (falsi tartufi) (Yu 2021, riassunto della revisione del genere; non cita la specie). I lavori più antichi usano il nome Cordyceps ophioglossoides: la corrispondenza con l'attuale nome va confermata. Autore tassonomico non presente nei riassunti letti. Nomi comuni in italiano, inglese, cinese e giapponese non confermati. Non attribuire a questa scheda i dati di Ophiocordyceps sinensis, Cordyceps militaris o Tolypocladium inflatum.",
   "fontiNota": [
     "yu2021"
   ],
-  "sintesi": "Fungo parassita di tartufi del genere Elaphomyces. La ricerca è tutta preclinica: polisaccaridi legati a proteine e un glucano (CO-N, SN-C, CO-1) hanno frenato tumori trapiantati nel topo in studi giapponesi degli anni 1984-1989; un estratto di micelio ha protetto il ratto da perdita di memoria indotta da beta-amiloide; il cordicepolo C ha indotto apoptosi in cellule di carcinoma del fegato in coltura. Due fonti moderne citano un uso tradizionale (cinese per i disturbi della menopausa, kampo per le perdite uterine), senza testo originale né dose. Nessuno studio clinico, nessun dato di tossicità; nei campioni selvatici sono stati misurati arsenico e una specie arsenicale organica di cui la tossicità non è valutata.",
+  "sintesi": "Fungo parassita di funghi ipogei del genere Elaphomyces (falsi tartufi). La ricerca è tutta preclinica: un polisaccaride legato a proteine (SN-C), la sua frazione galattosaminoglicanica (CO-N) e un glucano (CO-1) hanno frenato tumori trapiantati nel topo in studi giapponesi degli anni 1984-1989, pubblicati con il nome Cordyceps ophioglossoides, la cui corrispondenza con questa specie non è confermata da una fonte tassonomica; un estratto di micelio ha protetto il ratto da perdita di memoria indotta da beta-amiloide; il cordicepolo C ha indotto apoptosi in cellule di carcinoma del fegato in coltura. Due fonti moderne citano un uso tradizionale (cinese per i disturbi della menopausa, kampo per le perdite uterine), senza testo originale né dose. Nessuno studio clinico, nessun dato di tossicità; nei campioni selvatici sono stati misurati arsenico e una specie arsenicale organica la cui tossicità non è valutata.",
   "ecologia": {
-    "habitat": "Parassita di tartufi del genere Elaphomyces, in ambiente sotterraneo (Yu 2021, riassunto del genere).",
+    "habitat": "Parassita di funghi ipogei del genere Elaphomyces (Braeuer 2021: campioni con l'ospite Elaphomyces asperulus); Yu 2021 descrive questa ecologia per il genere, non per la specie.",
     "substrato": "Corpi fruttiferi di Elaphomyces come ospite (Braeuer 2021: campioni selvatici con l'ospite Elaphomyces asperulus).",
     "distribuzione": "Non descritta nei riassunti letti.",
     "coltivazione": "Cresce in coltura sommersa in laboratorio (Kneifel 1977); la coltivazione come alimento o integratore non è descritta."
@@ -32,7 +32,7 @@
   "partiUsate": [
     {
       "parte": "Micelio",
-      "nota": "Usato in colture e per gli estratti degli studi su memoria, cordicepolo C e polisaccaridi (Jin 2004; Sun 2014; Ohmori 1989); non equivale al corpo fruttifero selvatico."
+      "nota": "Usato per gli estratti degli studi su memoria e cordicepolo C (Jin 2004; Sun 2014); i polisaccaridi provengono da colture (Ohmori 1989; Yamada 1984); non equivale al corpo fruttifero selvatico."
     },
     {
       "parte": "Corpo fruttifero",
@@ -61,7 +61,7 @@
       "sintesi": "Un articolo del 1993 la descrive come uno dei vecchi farmaci «kanpoh» giapponesi usati in decotto per la metrorragia; il testo kampo originale, la dose e le proprietà non sono state lette.",
       "usi": [
         {
-          "uso": "Metrorragia, in decotto (citata da una fonte moderna; certezza media).",
+          "uso": "Metrorragia, in decotto (citazione moderna in un articolo di sierologia; certezza bassa; testo kampo originale non identificato).",
           "aree": [
             "ginecologico"
           ],
@@ -76,7 +76,7 @@
     "Uso tradizionale: nessun riscontro nei testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, europei, russi e sciamanici nelle fonti lette; i due usi riportati vengono da fonti moderne senza testo originale.",
     "Nomi comuni italiano, inglese, cinese, giapponese: non confermati. Autore tassonomico non confermato.",
     "Oncologia: solo studi preclinici su topi e cellule, in gran parte degli anni 1984-1989, con numero di animali e dosi non riportati nei riassunti; nessun dato sull'uomo.",
-    "Studi sull'uomo: nessun RCT, studio osservazionale su esiti, caso clinico o revisione sistematica su questa specie.",
+    "Studi sull'uomo: nessuno studio randomizzato controllato, studio osservazionale su esiti, caso clinico o revisione sistematica su questa specie; l'unico lavoro su pazienti (Ikeda 1993) usa CO-N come reagente diagnostico.",
     "Tossicità acuta e cronica, interazioni, gravidanza e rischio per chi è in terapia oncologica: nessun dato trovato.",
     "Distribuzione geografica e habitat selvatico: non descritti nei riassunti letti.",
     "Tre lavori del 1988 e del 2010 senza riassunto in PubMed non sono stati usati.",
@@ -86,9 +86,9 @@
     "composti": [
       {
         "slug": "polisaccaridi",
-        "nome": "CO-N (galattosaminoglicano legato a proteina) e SN-C",
+        "nome": "SN-C (polisaccaride legato a proteine) e CO-N (galattosaminoglicano)",
         "classe": "Polisaccaridi",
-        "note": "CO-N è la frazione ottenuta da SN-C; il legame con la proteina è di tipo Gal β(1-3)GalNAc-Ser/Thr (Kawaguchi 1986). Studiati come antitumorali nel topo (Ohmori 1986; Ohmori 1989).",
+        "note": "CO-N è la parte galattosaminoglicanica isolata da SN-C (Ohmori 1989); il legame con la proteina è di tipo Gal β(1→3)GalNAc-Ser/Thr (Kawaguchi 1986). Studiati come antitumorali nel topo (Ohmori 1986; Ohmori 1989).",
         "fonti": [
           "ohmori1986",
           "ohmori1989",
@@ -100,7 +100,7 @@
         "slug": "polisaccaridi",
         "nome": "CO-1 (glucano insolubile in acqua)",
         "classe": "Polisaccaridi",
-        "note": "Catena di β-D-glucopiranosio legati (1→3) con ramificazioni al C-6 ogni due residui, massa media 632.000; inibisce il Sarcoma 180 solido nel topo (Yamada 1984).",
+        "note": "Catena di β-D-glucopiranosio legati (1→3) con ramificazioni al C-6 ogni due residui, massa molecolare media di circa 632.000 Da; inibisce il Sarcoma 180 solido nel topo (Yamada 1984).",
         "fonti": [
           "yamada1984"
         ],
@@ -110,10 +110,9 @@
         "slug": "terpenoidi",
         "nome": "Cordicepolo C",
         "classe": "Sesquiterpeni",
-        "note": "Sesquiterpene con un gruppo idroperossido isolato dal micelio in coltura; induce apoptosi in cellule HepG2 in provetta (Sun 2014). La struttura del cordicepolo A è stata rivista (Reddy 2016).",
+        "note": "Sesquiterpene con un gruppo idroperossido isolato dal micelio in coltura; induce apoptosi in cellule HepG2 in provetta (Sun 2014).",
         "fonti": [
-          "sun2014-24694607",
-          "reddy2016"
+          "sun2014-24694607"
         ],
         "onco": true
       },
@@ -139,7 +138,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il cordicepolo C induce in cellule HepG2 un'apoptosi indipendente dalle caspasi, con rilascio di AIF ed Endo G, aumento di Bax e indipendente da p53; non danneggia la linea di fegato normale L-02 (dato in vitro).",
+        "testo": "Il cordicepolo C induce in cellule HepG2 un'apoptosi indipendente dalle caspasi, con rilascio di AIF ed Endo G, aumento di Bax, senza dipendere da p53; non danneggia la linea di fegato normale L-02 (dato in vitro).",
         "fonti": [
           "sun2014-24694607"
         ],
@@ -256,7 +255,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessun dato di tossicità acuta o cronica, nessuna interazione documentata e nessuno studio sull'uomo. Il rischio documentato è chimico: arsenico nei campioni selvatici e una specie arsenicale organica di cui la tossicità non è valutata.",
+    "sintesi": "Nessun dato di tossicità acuta o cronica, nessuna interazione documentata e nessuno studio sull'uomo con assunzione del fungo. L'unico dato pertinente è chimico: arsenico misurato nei campioni selvatici e una specie arsenicale organica la cui tossicità non è valutata.",
     "controindicazioni": [
       {
         "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
@@ -283,7 +282,7 @@
         ]
       },
       {
-        "testo": "Nessun effetto avverso nell'uomo documentato, perché non esistono studi sull'uomo.",
+        "testo": "Nessun effetto avverso nell'uomo documentato, non esistono studi sull'assunzione del fungo da parte dell'uomo.",
         "fonti": []
       }
     ],
