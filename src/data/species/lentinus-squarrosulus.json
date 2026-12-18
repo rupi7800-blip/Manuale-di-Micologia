@@ -1,0 +1,218 @@
+{
+  "nomeScientifico": "Lentinus squarrosulus",
+  "autoreTassonomico": "Mont.",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Pleurotus squarrosulus",
+      "nota": "Nome usato in alcuni lavori; la sinonimia non è confermata da una fonte tassonomica letta."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "La famiglia Polyporaceae è indicata nel riassunto di Ugbogu 2019. Nei lavori compaiono anche il nome Pleurotus squarrosulus e varietà descritte come nuove: i dati di varietà, ibridi e di altre specie di Lentinus o Pleurotus non vanno attribuiti a questa scheda. Nomi comuni in italiano, inglese, cinese e giapponese non confermati.",
+  "fontiNota": [
+    "ugbogu2019"
+  ],
+  "sintesi": "Fungo edibile selvatico, indicato come usato nella medicina popolare per ulcera, anemia, tosse e febbre. La ricerca è tutta preclinica: un estratto di micelio ha protetto la mucosa gastrica del ratto, peptidi del fungo sono citotossici su cellule di tumore del polmone in provetta e hanno potenziato l'effetto del cisplatino in coltura. Un estratto acquoso nel ratto non ha causato morti fino a 5000 mg/kg in un'unica dose, ma in 14 giorni ha modificato creatinina, transaminasi e lipidi. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Non descritto con una fonte nei riassunti verificati.",
+    "substrato": "Non descritto con una fonte nei riassunti verificati.",
+    "distribuzione": "Il riassunto di Omar 2015 la dice comune in Asia; è citata in Camerun (Teke 2018) e in Nigeria (Ugbogu 2019, campione selvatico).",
+    "coltivazione": "Il micelio cresce in coltura liquida (Omar 2015); la coltivazione del fungo non è descritta nei riassunti verificati."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Usato per l'estratto acquoso bollito dello studio di tossicità (Ugbogu 2019) e per i peptidi (Khine 2021; Prateep 2017)."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Estratto acquoso di micelio degli studi su ulcera e antiossidanti (Omar 2011; Omar 2015); non equivale al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Il riassunto di uno studio nigeriano di tossicologia dice che il fungo è usato nell'etnomedicina per ulcera, anemia, tosse e febbre; non indica area, preparazione, dose né fonte primaria.",
+      "usi": [
+        {
+          "uso": "Ulcera, anemia, tosse e febbre (etnomedicina, citata da una fonte moderna; certezza media).",
+          "aree": [
+            "digestivo",
+            "respiratorio"
+          ],
+          "fonti": [
+            "ugbogu2019"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, tibetano, europeo, russo, sciamanico) letto; un'indagine camerunese la elenca tra le specie medicinali senza specificare l'uso (Teke 2018).",
+    "Nomi comuni italiano, inglese, cinese e giapponese: non confermati.",
+    "Oncologia: solo esperimenti in provetta su cellule di tumore del polmone; nessun modello tumorale animale né dato sull'uomo, né sul rischio per chi è in chemioterapia.",
+    "Studi sull'uomo: nessuno studio randomizzato controllato, osservazionale o caso clinico trovato.",
+    "Numero di animali non riportato nei riassunti degli studi sul ratto.",
+    "Altri studi trovati (polisaccaridi, prebiotici in vitro, inibizione di enzimi, enzimi ligninolitici) non sono stati verificati su PubMed e non sono usati.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Peptidi del fungo",
+        "classe": "Peptidi",
+        "note": "Frazioni purificate dall'estratto acquoso; citotossiche su cellule di tumore del polmone in provetta, dato su frazioni isolate e non sul fungo intero (Khine 2021; Prateep 2017).",
+        "fonti": [
+          "khine2021",
+          "prateep2017"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti volatili dell'estratto acquoso bollito",
+        "classe": "Miscela (analisi GC-MS)",
+        "note": "L'analisi ha trovato tra l'altro 1-tetradecene, fitolo e acido fumarico; il significato biologico non è valutato (Ugbogu 2019).",
+        "fonti": [
+          "ugbogu2019"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I peptidi (20 µg/mL) riducono la proteina antiapoptotica Bcl-2 di circa 0,5 volte e aumentano BAX di circa 4,5 volte in cellule di tumore del polmone (dato in vitro).",
+        "fonti": [
+          "prateep2017"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un peptide purificato, in provetta, aumenta l'apoptosi indotta da cisplatino in cellule di tumore del polmone con riduzione delle integrine; non ha ridotto la vitalità di cellule normali (papilla dermica e renali). Dato in provetta, non indica alcun uso con la chemioterapia.",
+        "fonti": [
+          "khine2021"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Sprague-Dawley con ulcera gastrica: estratto acquoso di micelio a 250 mg/kg con protezione della mucosa maggiore di cimetidina 50 mg/kg; guarigione dell'82%, 90% e 100% a 24, 48 e 72 ore; associato a minori IL-1β sierica e NF-κB nei tessuti. Numero di animali non riportato nel riassunto.",
+        "fonti": [
+          "omar2011"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti normali trattati per 28 giorni con estratto di micelio a 250 e 500 mg/kg: aumento della capacità antiossidante del siero (CUPRAC) e della glutatione perossidasi; riduzione della xantina ossidasi con la dose maggiore. È un dato su marcatori di laboratorio.",
+        "fonti": [
+          "omar2015"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Tossicità di un estratto acquoso bollito di fungo selvatico secco nel ratto: nessuna morte né segno di tossicità fino a 5000 mg/kg in una dose; per 14 giorni a 500, 1000 e 1500 mg/kg variazioni significative di creatinina, AST, ALT, colesterolo totale, trigliceridi e colesterolo HDL, senza alterazioni istologiche di fegato e rene. Gli autori concludono che è sicuro alle dosi testate: è una loro conclusione su animali e non un dato sull'uomo.",
+        "fonti": [
+          "ugbogu2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Peptidi parzialmente purificati su cellule di tumore del polmone H460, H292 e H23: IC50 di circa 26,84, 2,80 e 18,84 µg/mL. Nessuna indicazione d'uso.",
+        "fonti": [
+          "prateep2017"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Peptide purificato (5 µg/mL per 24 ore) prima del cisplatino 5 µM: minore vitalità di cellule di tumore del polmone e più apoptosi, con meno colonie dopo il trattamento; nessun effetto su cellule normali testate. Esperimento in provetta.",
+        "fonti": [
+          "khine2021"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Un solo studio sul ratto con ulcera gastrica e un estratto di micelio; nessun dato nell'uomo.",
+        "fonti": [
+          "omar2011"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo esperimenti in provetta su cellule di tumore del polmone con peptidi isolati; nessuna indicazione d'uso.",
+        "fonti": [
+          "khine2021",
+          "prateep2017"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Estratto di micelio ed estratto del corpo fruttifero non sono confrontabili tra loro.",
+      "I dati sui peptidi riguardano frazioni isolate, non il fungo intero.",
+      "Numero di animali non riportato nei riassunti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato sull'uomo. Nel ratto un estratto acquoso non ha causato morti fino a 5000 mg/kg in dose singola, ma a 14 giorni ha modificato creatinina, transaminasi e lipidi (significato clinico non valutato).",
+    "controindicazioni": [
+      {
+        "testo": "Malattie di fegato e rene: nel ratto l'estratto ha modificato creatinina e transaminasi (Ugbogu 2019); nessun dato nell'uomo.",
+        "fonti": [
+          "ugbogu2019"
+        ]
+      },
+      {
+        "testo": "Gravidanza, allattamento, bambini: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici in chemioterapia: i dati sul cancro sono solo in provetta e non indicano alcun uso; nessun dato di sicurezza con i farmaci.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel ratto, a 14 giorni, variazioni significative di creatinina, AST, ALT, colesterolo totale, trigliceridi e colesterolo HDL con 500, 1000 e 1500 mg/kg; istologia di fegato e rene normale (Ugbogu 2019).",
+        "fonti": [
+          "ugbogu2019"
+        ]
+      },
+      {
+        "testo": "Nessun effetto avverso nell'uomo documentato: non esistono studi sull'assunzione del fungo da parte dell'uomo.",
+        "fonti": []
+      }
+    ],
+    "note": "Non attribuire a questa scheda i dati di ibridi, varietà o di altre specie di Lentinus e Pleurotus studiate insieme."
+  },
+  "termini": [
+    "metaboliti-fungini"
+  ],
+  "slug": "lentinus-squarrosulus"
+}

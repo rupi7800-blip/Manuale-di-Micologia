@@ -1,0 +1,197 @@
+{
+  "nomeScientifico": "Hypsizygus ulmarius",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Da verificare (non riportata nei riassunti letti)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Elm oyster mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome inglese «elm oyster mushroom» compare nel titolo di Greeshma 2016. Autore, famiglia e sinonimi (compreso Pleurotus ulmarius) non confermati da una fonte tassonomica. «Elm mushroom» o «elm oyster» sono nomi usati anche per Pleurotus citrinopileatus, specie diversa: i suoi dati non vanno attribuiti a questa scheda. I dati di Hypsizygus marmoreus (scheda separata) sono esclusi. Nomi italiano, cinese e giapponese non confermati.",
+  "fontiNota": [
+    "greeshma2016"
+  ],
+  "sintesi": "Fungo edibile coltivato, noto come «elm oyster mushroom». La ricerca è tutta preclinica e in gran parte di un solo gruppo indiano: un polisaccaride del corpo fruttifero (HUP) ha migliorato memoria e antiossidanti nel topo invecchiato con D-galattosio e ha abbassato la glicemia nel ratto diabetico; estratti hanno frenato un tumore ascitico nel topo; un complesso del polisaccaride con il ferro ha inibito cellule di tumore del seno triplo negativo in provetta. Nessuno studio sull'uomo, nessun uso tradizionale documentato e nessun dato di tossicità.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti verificati.",
+    "substrato": "Non descritto nei riassunti verificati.",
+    "distribuzione": "Non descritta nei riassunti verificati.",
+    "coltivazione": "Descritta come fungo coltivato (Greeshma 2016: micelio in coltura e corpi fruttiferi)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte del polisaccaride HUP (Govindan 2025; Govindan 2026b) e degli estratti etanolici (Greeshma 2016)."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Estratto etanolico di micelio coltivato (Greeshma 2016); non equivale al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per testi classici o usi popolari di questa specie.",
+    "Nomi italiano, cinese e giapponese; autore tassonomico, famiglia e sinonimi: non confermati.",
+    "Oncologia: un tumore ascitico nel topo con estratti (dosi non riportate) e cellule di tumore del seno in provetta con un complesso ferro-polisaccaride; nessun dato sull'uomo.",
+    "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato.",
+    "Tossicità acuta e cronica, interazioni, allergie e gravidanza: nessun dato trovato.",
+    "Numero di animali non riportato nei riassunti degli studi sui roditori; gli studi sul polisaccaride HUP vengono dallo stesso gruppo di ricerca.",
+    "Altri studi trovati (coltivazione, composizione nutrizionale, enzimi, decolorazione di coloranti) non sono stati verificati su PubMed e non sono usati.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride HUP",
+        "classe": "Polisaccaridi",
+        "note": "Dal corpo fruttifero; massa molecolare media 2,076 × 10³ Da, composto soprattutto da glucosio e galattosio con xilosio, ramnosio, fucosio e mannosio in quantità minori (Govindan 2025).",
+        "fonti": [
+          "govindan2025"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Complesso HUP-Fe(III)",
+        "classe": "Polisaccaride-ferro",
+        "note": "Derivato sintetizzato in laboratorio con 7,56% di ferro; non è il fungo né il polisaccaride nativo, quindi i dati non vanno estesi all'alimento (Govindan 2026).",
+        "fonti": [
+          "govindan2026-42300318"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Fenoli, alcaloidi, proteine, tannini e polisaccaridi degli estratti",
+        "classe": "Miscela",
+        "note": "Negli estratti etanolici di corpo fruttifero e micelio polisaccaridi e fenoli sono i più abbondanti; i singoli composti non sono identificati (Greeshma 2016).",
+        "fonti": [
+          "greeshma2016"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo invecchiato con D-galattosio il polisaccaride HUP aumenta gli enzimi antiossidanti nel siero e nel cervello, riduce l'acetilcolinesterasi e riporta alla norma enzimi mitocondriali del cervello (dato animale).",
+        "fonti": [
+          "govindan2025"
+        ]
+      },
+      {
+        "testo": "Nel ratto diabetico HUP aumenta gli enzimi della glicolisi e riduce quelli della gluconeogenesi (dato animale).",
+        "fonti": [
+          "govindan2026b"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con invecchiamento indotto da D-galattosio: il polisaccaride HUP a 200 e 400 mg/kg migliora apprendimento e memoria, aumenta gli enzimi antiossidanti e riduce i marcatori di danno ossidativo; 400 mg/kg è la dose più efficace. Numero di animali non riportato nel riassunto.",
+        "fonti": [
+          "govindan2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti diabetici (streptozotocina 65 mg/kg e nicotinammide 110 mg/kg) trattati per 30 giorni con HUP a 200 e 400 mg/kg o glibenclamide 6 mg/kg: riduzione della glicemia in modo dose-dipendente, più antiossidanti e meno perossidazione dei lipidi. Numero di animali non riportato.",
+        "fonti": [
+          "govindan2026b"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratti etanolici di corpo fruttifero e micelio: attività antiossidante in vitro (DPPH 88% e ABTS 85% a 1000 µg/mL per il corpo fruttifero), effetto antinfiammatorio nell'edema della zampa (micelio più attivo, con diclofenac come riferimento) e attività antitumorale nel topo con linfoma ascitico di Dalton. Dosi e numero di animali non riportati nel riassunto. Nessuna indicazione d'uso.",
+        "fonti": [
+          "greeshma2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Complesso HUP-Fe(III): allunga APTT e TT senza cambiare il PT; inibisce linee di tumore del seno triplo negativo con arresto del ciclo cellulare in G2/M e danno mitocondriale; attività antibatterica moderata-alta. Esperimento in provetta su un derivato sintetico.",
+        "fonti": [
+          "govindan2026-42300318"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Miglioramento di memoria e antiossidanti nel topo invecchiato con D-galattosio con un polisaccaride; nessun dato nell'uomo.",
+        "fonti": [
+          "govindan2025"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Minore glicemia nel ratto diabetico con il polisaccaride HUP; nessun dato nell'uomo.",
+        "fonti": [
+          "govindan2026b"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti attivi su un tumore ascitico nel topo e un complesso ferro-polisaccaride sintetico attivo su cellule in coltura; nessuna indicazione d'uso.",
+        "fonti": [
+          "greeshma2016",
+          "govindan2026-42300318"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Gli studi sul polisaccaride HUP vengono dallo stesso gruppo di ricerca e non sono stati replicati in fonti indipendenti nelle ricerche fatte.",
+      "Il complesso con il ferro è un derivato sintetico, non il fungo.",
+      "Numero di animali e dosi spesso non riportati nei riassunti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza sull'uomo né studio di tossicità nelle fonti lette. Negli studi sui roditori i riassunti non descrivono effetti avversi, ma non sono dati di tossicità formale.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato.",
+        "fonti": []
+      },
+      {
+        "testo": "Pazienti oncologici: i dati sul cancro sono preclinici e non indicano alcun uso; nessun dato per chi è in terapia.",
+        "fonti": [],
+        "onco": true
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con farmaci documentata nelle fonti lette; il complesso HUP-Fe(III) ha allungato APTT e TT in provetta, dato non valutato come interazione.",
+        "fonti": [
+          "govindan2026-42300318"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo documentato: non esistono studi sull'assunzione del fungo da parte dell'uomo.",
+        "fonti": []
+      }
+    ],
+    "note": "Il nome «elm oyster» o «elm mushroom» è usato anche per Pleurotus citrinopileatus, specie diversa: non attribuire a questa scheda i suoi dati."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "hypsizygus-ulmarius"
+}
