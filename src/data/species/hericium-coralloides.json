@@ -11,12 +11,13 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il nome inglese «coral tooth mushroom» compare nel titolo di Zhang 2019 (estratto in topi). Autore tassonomico, basionimo e anno non confermati da una fonte tassonomica: la forma «(Scop.) Pers.» viene dal riassunto di una revisione (Chekushkina 2026). I dati di Hericium erinaceus, H. americanum e H. abietis non vanno attribuiti a questa scheda. Nomi italiano, cinese e giapponese non confermati dalle fonti lette.",
+  "notaTassonomica": "Il nome inglese «coral tooth mushroom» compare nel titolo di Zhang J 2019 (estratto in topi). Famiglia Hericiaceae dal titolo di Zhang C 2017 (genoma mitocondriale). Autore tassonomico, basionimo e anno non confermati da una fonte tassonomica: la forma «(Scop.) Pers.» viene dal riassunto di una revisione (Chekushkina 2026). I dati di Hericium erinaceus, H. americanum e H. abietis non vanno attribuiti a questa scheda. Nomi italiano, cinese e giapponese non confermati dalle fonti lette.",
   "fontiNota": [
     "chekushkina2026",
-    "zhangc2017"
+    "zhangc2017",
+    "zhangJ2019"
   ],
-  "sintesi": "Fungo corallo del genere Hericium, studiato soprattutto negli ultimi anni. La ricerca è tutta preclinica: polisaccaridi con effetti su cognizione, metabolismo e longevità in topi, zebrafish e vermi; composti come le corallocine che inducono NGF e BDNF in cellule nervose in coltura; estratti di micelio che frenano cellule di tumore del colon in provetta. L'unico dato legato all'uomo è un esperimento su cellule del sangue di persone anziane in provetta. Nessuno studio clinico, nessun uso tradizionale documentato in PubMed e nessun dato di sicurezza nell'uomo.",
+  "sintesi": "Fungo del genere Hericium, studiato soprattutto negli ultimi anni. La ricerca è tutta preclinica: polisaccaridi ed estratti con effetti su cognizione e metabolismo in topi e zebrafish, su marcatori di invecchiamento in topi e sulla durata della vita del verme C. elegans; composti come le corallocine che inducono NGF e BDNF in una linea cellulare di astrocitoma umano in coltura; estratti di micelio che frenano cellule di tumore del colon in provetta. L'unico dato legato all'uomo è un esperimento su cellule del sangue di persone anziane in provetta. Nessuno studio clinico, nessun uso tradizionale documentato in PubMed e nessun dato di sicurezza nell'uomo.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti registrati.",
     "substrato": "Non descritto nei riassunti registrati.",
@@ -26,7 +27,7 @@
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
-      "nota": "Fonte dei polisaccaridi HCP e degli estratti per gli studi su cognizione e metabolismo (Guan 2024; Wang 2026)."
+      "nota": "Fonte dei polisaccaridi HCP e degli estratti per gli studi su cognizione e metabolismo (Guan 2024; Wang M 2026; Wang S 2026)."
     },
     {
       "parte": "Micelio",
@@ -40,7 +41,7 @@
     "Nomi italiano, cinese e giapponese: non confermati.",
     "Oncologia: solo studi in provetta su estratti di micelio e composti isolati; nessun dato su animali con tumori né sull'uomo.",
     "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato.",
-    "Dosi e numero di animali dei studi sui topi: non riportati nei riassunti.",
+    "Dosi e numero di animali degli studi sui topi: non riportati nei riassunti.",
     "Tossicità acuta e cronica, interazioni e dati sui metalli: non trovati o non specifici della specie.",
     "Fonti lette solo come riassunto; alcuni riassunti troncati."
   ],
@@ -50,7 +51,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaridi HCP (galattano, eteroglicano, glucano)",
         "classe": "Polisaccaridi",
-        "note": "Frazioni dei corpi fruttiferi con masse molecolari diverse; l'attività è stata studiata soprattutto su topi e cellule (Guan 2024; Wang 2026; Zhao 2026).",
+        "note": "Frazioni dei corpi fruttiferi con masse molecolari diverse; l'attività è stata studiata soprattutto su topi e cellule (Guan 2024; Wang M 2026; Zhao 2026).",
         "fonti": [
           "guan2024",
           "wangM2026",
@@ -61,7 +62,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Corallocine A-C",
         "classe": "Benzofuranoni e isoindolinoni",
-        "note": "Inducono NGF e/o BDNF in astrociti umani 1321N1 in coltura; la corallocina B inibisce la crescita di cellule HUVEC, MCF-7 e KB-3-1 (Wittstein 2016).",
+        "note": "Inducono NGF e/o BDNF in cellule di astrocitoma umano 1321N1 in coltura; la corallocina B inibisce la crescita di cellule HUVEC, MCF-7 e KB-3-1 (Wittstein 2016).",
         "fonti": [
           "wittstein2016"
         ],
@@ -71,7 +72,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Citochinine (zeatina e derivati)",
         "classe": "Fitormoni",
-        "note": "Nel micelio; la frazione e l'estratto grezzo frenano cellule di tumore del colon in coltura (Garmanchuk 2022; Vedenicheva 2021).",
+        "note": "Nel micelio; la frazione e l'estratto grezzo frenano cellule di tumore del colon Colo 205 in coltura (Garmanchuk 2022); frazioni purificate sono citotossiche su cellule HepG2, mentre l'estratto grezzo non lo era (Vedenicheva 2021).",
         "fonti": [
           "garmanchuk2022",
           "vedenicheva2021"
@@ -82,7 +83,7 @@
         "slug": "terpenoidi",
         "nome": "Erinacine A, C e P",
         "classe": "Diterpenoidi",
-        "note": "Nelle colture di micelio; il ceppo DAOMC 251017 di H. coralloides ha prodotto le concentrazioni più alte di erinacine A e P tra i ceppi confrontati (Smith 2025).",
+        "note": "Nelle colture di micelio di cinque ceppi di Hericium (A, C e P presenti in tutti); il ceppo DAOMC 251017 di H. coralloides ha prodotto le concentrazioni più alte di erinacine A e P tra i ceppi confrontati (Smith 2025).",
         "fonti": [
           "smith2025"
         ]
@@ -106,7 +107,7 @@
         ]
       },
       {
-        "testo": "Nel topo con dieta grassa e stress cronico il polisaccaride agisce sulla via BDNF/TrkB/mTORC1 (dato animale).",
+        "testo": "Nel topo con dieta grassa e stress cronico il polisaccaride abbassa il 2-idrossiglutarato e attiva la via BDNF/TrkB/mTORC1 (dato animale).",
         "fonti": [
           "wangS2026"
         ]
@@ -130,11 +131,29 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con dieta grassa e stress cronico: il polisaccaride migliora lipidi e sintomi depressivi; zebrafish con diabete di tipo 2: minore iperglicemia; topi invecchiati con D-galattosio: più enzimi antiossidanti con l'estratto; Caenorhabditis elegans: vita media più lunga con la dose più alta (modello non di mammifero).",
+        "sintesi": "Topi con dieta grassa e stress cronico: il polisaccaride migliora lipidi e sintomi depressivi (dato animale).",
         "fonti": [
-          "wangS2026",
-          "wangM2026",
-          "zhangJ2019",
+          "wangS2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Zebrafish con diabete di tipo 2: minore iperglicemia con un polisaccaride del fungo.",
+        "fonti": [
+          "wangM2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi invecchiati con D-galattosio (modello di invecchiamento, non misura della longevità): più enzimi antiossidanti con l'estratto in acetato di etile.",
+        "fonti": [
+          "zhangJ2019"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Polisaccaride con attività anti-invecchiamento; nel verme Caenorhabditis elegans la vita media è più lunga con la dose più alta (modello non di mammifero).",
+        "fonti": [
           "zhao2026-41251781"
         ]
       },
@@ -167,7 +186,7 @@
       {
         "area": "neurocognitivo",
         "livello": "preclinica",
-        "sintesi": "Miglioramento cognitivo in topi con modello di Alzheimer e induzione di NGF e BDNF in astrociti in coltura; nessun dato nell'uomo.",
+        "sintesi": "Miglioramento cognitivo in topi con modello di Alzheimer e induzione di NGF e BDNF in una linea di astrocitoma in coltura; nessun dato nell'uomo.",
         "fonti": [
           "guan2023",
           "guan2024",
@@ -237,14 +256,14 @@
         "fonti": []
       },
       {
-        "testo": "In provetta, effetto citotossico su cellule HepG2 e tumorali di estratti e frazioni; in coltura, una miscela di acidi grassi del fungo è tossica per il nematode C. elegans (dati non estendibili all'uomo).",
+        "testo": "In provetta, effetto citotossico su cellule HepG2 e tumorali di frazioni purificate ed estratti (dati non estendibili all'uomo).",
         "fonti": [
           "garmanchuk2022",
           "vedenicheva2021"
         ]
       }
     ],
-    "note": "I risultati sulla tossicità vengono solo da provette e vermi. Non attribuire a questa specie i dati di Hericium erinaceus, che ha una letteratura più ampia."
+    "note": "I risultati sulla tossicità vengono solo da studi in provetta. Non attribuire a questa specie i dati di Hericium erinaceus, che ha una letteratura più ampia."
   },
   "termini": [
     "polisaccaridi",

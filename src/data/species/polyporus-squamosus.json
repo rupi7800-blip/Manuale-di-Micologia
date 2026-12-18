@@ -16,15 +16,15 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il nome inglese «dryad's saddle» compare in Dogan 2016. Nei risultati di ricerca compaiono funghi «saddle» di altri generi (per esempio Helvella): non vanno attribuiti a questa scheda. I dati di Polyporus umbellatus e di altri Polyporus non sono attribuiti a questa specie. Il nome italiano «pesce d'albero» non è confermato dalle fonti lette; nomi cinese e giapponese non confermati.",
+  "notaTassonomica": "Il nome inglese «dryad's saddle» compare in Dogan 2016. Nei risultati di ricerca compaiono funghi «saddle» di altri generi (per esempio Helvella): non vanno attribuiti a questa scheda. I dati di Polyporus umbellatus e di altri Polyporus non sono attribuiti a questa specie. Nomi italiano, cinese e giapponese non confermati dalle fonti lette. Famiglia Polyporaceae non verificata con una fonte tassonomica.",
   "fontiNota": [
     "dogan2016"
   ],
-  "sintesi": "Fungo lignicolo comune, descritto in alcune fonti come specie edibile. La ricerca è tutta preclinica e in gran parte su estratti: l'estratto etanolico aumenta la fagocitosi dei granulociti umani in provetta, un estratto di micelio sopprime le risposte allergiche e di rigetto nel topo, una lectina isolata (PSL1a) è citotossica in coltura. Nessuno studio sull'uomo, nessun uso tradizionale documentato per questa specie e nessun dato di tossicità; la sicurezza alimentare è una conclusione degli autori di un lavoro in provetta.",
+  "sintesi": "Poliporo descritto in alcune fonti come specie edibile (Dogan 2016; Doskocil 2016). La ricerca è tutta preclinica e in gran parte su estratti: l'estratto etanolico aumenta la fagocitosi dei granulociti umani in provetta, un estratto di micelio sopprime le risposte allergiche e di rigetto nel topo, una lectina isolata (PSL1a) è citotossica in coltura. Nessuno studio sull'uomo, nessun uso tradizionale documentato per questa specie e nessun dato di tossicità; la sicurezza alimentare è una conclusione degli autori di un lavoro in provetta.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti registrati.",
     "substrato": "Non descritto nei riassunti registrati.",
-    "distribuzione": "Gli studi usano campioni di Romania, Anatolia, Repubblica Ceca e altri paesi europei.",
+    "distribuzione": "Areale non descritto nelle fonti lette. I campioni studiati provengono da Romania (Mocan 2018), Ankara (Sarıkürkçü 2020), Europa centrale (Doskocil 2016) e Ohio, USA (Hassan 2019).",
     "coltivazione": "Non descritta; un lavoro usa micelio in coltura."
   },
   "partiUsate": [
@@ -55,7 +55,7 @@
         "slug": "lectine",
         "nome": "Lectina PSL1a",
         "classe": "Lectina",
-        "note": "Purificata dal corpo fruttifero (Mo 2000); la forma isolata è citotossica su cellule di mammifero e ha attività proteasica (Manna 2017). Dato su una proteina isolata, non sul fungo intero.",
+        "note": "Lectina specifica per Neu5Acα2-6Gal purificata dal corpo fruttifero (Mo 2000), in seguito chiamata PSL1a; la forma isolata è citotossica su cellule di mammifero e ha attività proteasica (Manna 2017). Dato su una proteina isolata, non sul fungo intero.",
         "fonti": [
           "mo2000",
           "manna2017"
@@ -92,7 +92,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti in esano, acetato di etile e metanolo di cinque funghi, tra cui P. squamosus, su cellule tumorali A549, HeLa, HT29, Hep3B e MCF7: effetto antiproliferativo a dosi basse; i valori sono aggregati per le cinque specie.",
+        "sintesi": "Estratti in esano, acetato di etile e metanolo di cinque funghi, tra cui P. squamosus, su cellule tumorali A549, HeLa, HT29, Hep3B e MCF7: effetto antiproliferativo a basse concentrazioni; i valori sono aggregati per le cinque specie.",
         "fonti": [
           "sebin2023"
         ],
@@ -107,14 +107,14 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Estratto PS-64 da micelio nel topo (1,5, 15 e 150 mg/kg prima dell'immunizzazione): risposte IgE e IgG all'ovoalbumina ridotte in modo dose-dipendente; ridotte l'ipersensibilità ritardata e il rigetto di innesto cutaneo, con effetto paragonato alla ciclosporina A. È un effetto immunosoppressore, non un beneficio terapeutico; l'estratto non ha cambiato il rilascio di istamina in basofili di pazienti allergici.",
+        "sintesi": "Estratto PS-64 da micelio nel topo (1,5, 15 e 150 mg/kg prima dell'immunizzazione): risposte IgE e IgG all'ovoalbumina ridotte in modo dose-dipendente; ridotte l'ipersensibilità ritardata e il rigetto di innesto cutaneo, con effetto paragonato alla ciclosporina A. È un effetto immunosoppressore in un modello animale e non costituisce un'indicazione d'uso; l'estratto non ha cambiato il rilascio di istamina in basofili di pazienti allergici.",
         "fonti": [
           "babakhin1997"
         ]
       },
       {
         "tipo": "animale",
-        "sintesi": "Modello di ferita: una miscela con 5% di estratto polisaccaridico, dexpantenolo e acido ialuronico ha chiuso il 60% delle ferite a 11 giorni, senza differenza statisticamente significativa dal controllo; più espressi VEGF e collagene. L'effetto del solo estratto non è separabile.",
+        "sintesi": "Modello animale di ferita (specie non indicata nel riassunto): una miscela con 5% di estratto polisaccaridico, dexpantenolo e acido ialuronico aveva il 60% delle ferite trattate completamente chiuse al giorno 11, senza differenza statisticamente significativa dal controllo; più espressi VEGF e collagene. L'effetto del solo estratto non è separabile.",
         "fonti": [
           "petrovic2025-40143191"
         ]
@@ -141,7 +141,7 @@
       {
         "area": "cutaneo",
         "livello": "preclinica",
-        "sintesi": "Un solo studio su ferite nel topo con una miscela di tre componenti e senza differenza significativa dal controllo.",
+        "sintesi": "Un solo studio su ferite in un modello animale con una miscela di tre componenti e senza differenza significativa dal controllo.",
         "fonti": [
           "petrovic2025-40143191"
         ]
@@ -206,7 +206,7 @@
         "fonti": []
       }
     ],
-    "note": "I metalli misurati in un campione di Ankara raccolto in un'area ad alto traffico erano entro i limiti di riferimento (Sarıkürkçü 2020): dato locale, il luogo di raccolta conta. Non confondere con funghi «saddle» di altri generi."
+    "note": "I metalli misurati in un campione di Ankara raccolto nel campus universitario di Ankara, area con insediamenti e traffico intenso erano entro i limiti di riferimento (Sarıkürkçü 2020): dato locale, il luogo di raccolta conta. Non confondere con funghi «saddle» di altri generi."
   },
   "termini": [
     "polisaccaridi",
