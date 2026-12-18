@@ -15,7 +15,10 @@
   },
   "notaTassonomica": "I nomi inglesi compaiono nei titoli e nei riassunti di Lachter 2012 («yellow brain»), Chen 2006 («yellow jelly mushroom») e Song 2026 («golden jelly fungus»). L'autore è scritto «Retz.:Fr.» in Lo 2006 e «Ritz.:Fr.» in Lachter 2012: non confermato da una fonte tassonomica. Famiglia e sinonimi non confermati. I dati di Tremella fuciformis (già in catalogo) non vanno attribuiti a questa scheda. Nomi italiano, cinese e giapponese non confermati.",
   "fontiNota": [
-    "lachter2012"
+    "lachter2012",
+    "lo2006",
+    "chen2006",
+    "song2026"
   ],
   "sintesi": "Fungo gelatinoso giallo, indicato come alimento e rimedio popolare in alcuni paesi asiatici (tonico del corpo e dei polmoni, da fonti moderne). L'unico studio sull'uomo, controllato su 52 pazienti con Helicobacter pylori, non ha mostrato eradicazione dell'infezione con il micelio in compresse, con sollievo dei sintomi simile alla terapia standard e meno effetti avversi. Il resto è preclinico: abbassamento della glicemia nel ratto diabetico, effetti sulle cellule immunitarie del ratto, un estratto etanolico che induce apoptosi in cellule di tumore del polmone in provetta, un polisaccaride con effetti su cellule in coltura legati all'idratazione della pelle. Nessun dato di tossicità specifico.",
   "ecologia": {
@@ -31,7 +34,7 @@
     },
     {
       "parte": "Micelio",
-      "nota": "Compresse di micelio in coltura sommersa da 1 g nello studio sull'uomo (Lachter 2012); biomassa in coltura nei ratti (Lo 2006; Lo 2012). Non equivale al corpo fruttifero."
+      "nota": "Compresse di micelio da 1 g (coltura sommersa) nello studio sull'uomo (Lachter 2012); biomassa in coltura nei ratti (Lo 2006; Lo 2012). Non equivale al corpo fruttifero."
     }
   ],
   "forme": [
@@ -42,7 +45,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Un lavoro del 2006 la descrive come alimento tonico usato da molto tempo nella società cinese per migliorare la condizione del corpo; è un'affermazione di fonte moderna, senza testo classico, preparazione né dose.",
+      "sintesi": "Un lavoro del 2006 la descrive come alimento tonico usato da molto tempo nella società cinese per migliorare la condizione del corpo; è un'affermazione di fonte moderna, senza testo classico, preparazione né dose; non risulta come medicina cinese classica nelle fonti lette.",
       "usi": [
         {
           "uso": "Alimento tonico per migliorare la condizione del corpo (uso popolare cinese; fonte moderna; certezza media).",
@@ -111,7 +114,7 @@
         "onco": true
       },
       {
-        "testo": "In cellule di tumore di Leydig di topo MA-10 il fungo riduce la produzione di progesterone indotta da hCG, bloccando la via PKA e gli enzimi P450scc e 3β-HSD, senza tossicità; aumenta la proteina StAR (dato in vitro).",
+        "testo": "In cellule di tumore di Leydig di topo MA-10 un preparato del fungo (tipo non precisato nel riassunto) riduce la produzione di progesterone indotta da hCG, con inibizione della via PKA e degli enzimi P450scc e 3β-HSD, senza tossicità; aumenta la proteina StAR (dato in vitro).",
         "fonti": [
           "chen2006"
         ]
@@ -120,7 +123,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio controllato prospettico (articolo classificato come randomizzato controllato) su 52 pazienti con infezione da Helicobacter pylori: 10 giorni di micelio in compresse (Tm 2 g, tutti i regimi due volte al giorno), Tm con omeprazolo 20 mg, oppure terapia tripla standard. Test del respiro dopo tre settimane: eradicazione nel 70% (n = 14) con la terapia standard; un solo paziente con eradicazione tra quelli trattati con Tm, con o senza omeprazolo. Meno effetti avversi con Tm e sollievo dei sintomi equivalente; il titolo parla di efficacia soggettiva ma non oggettiva. Gli autori indicano la breve durata come limite.",
+        "sintesi": "Studio controllato prospettico (articolo classificato come randomizzato controllato) su 52 pazienti con infezione da Helicobacter pylori: 10 giorni di micelio di T. mesenterica (Tm) in compresse da 1 g, da solo o con omeprazolo 20 mg, oppure terapia tripla standard (omeprazolo, claritromicina, amoxicillina); regimi due volte al giorno. Sono dati dello studio, non una dose consigliata. Test del respiro dopo tre settimane: eradicazione nel 70% (n = 14) con la terapia standard; un solo paziente con eradicazione tra quelli trattati con Tm, con o senza omeprazolo. Meno effetti avversi con Tm e sollievo dei sintomi equivalente; il titolo parla di efficacia soggettiva ma non oggettiva. Gli autori indicano la breve durata come limite.",
         "fonti": [
           "lachter2012"
         ]
@@ -141,7 +144,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto etanolico su cellule di tumore del polmone A549: crescita quasi del tutto inibita; apoptosi (Annexin V positivo nel 32,8% delle cellule). I polisaccaridi extracellulari e intracellulari non avevano lo stesso effetto. Nessuna indicazione d'uso.",
+        "sintesi": "Estratto etanolico su cellule di tumore del polmone A549: crescita quasi del tutto inibita; apoptosi (32,8% di cellule positive all'annessina V). I polisaccaridi extracellulari e intracellulari non avevano lo stesso effetto. Nessuna indicazione d'uso.",
         "fonti": [
           "chen2008-18460809"
         ],
@@ -156,7 +159,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Polisaccaride TMP su cellule in coltura, confrontato con il polisaccaride di Tremella fuciformis e con l'acido ialuronico: più acquaporina-3 (55% e 57% a 25 e 50 µg/mL), HAS2 (22% a 25 µg/mL) e filaggrina (22% a 25 µg/mL); gli autori ricordano che servono studi in vivo.",
+        "sintesi": "Polisaccaride TMP su cellule in coltura, confrontato con il polisaccaride di Tremella fuciformis e con l'acido ialuronico: aumento dell'espressione di acquaporina-3 (55% e 57% a 25 e 50 µg/mL), di HAS2 (22% a 25 µg/mL) e di filaggrina (22% a 25 µg/mL); gli autori ricordano che servono studi in vivo.",
         "fonti": [
           "song2026"
         ]
@@ -176,8 +179,7 @@
         "livello": "preclinica",
         "sintesi": "Minore glicemia nel ratto diabetico con corpo fruttifero, biomassa e GXM; nessun dato nell'uomo.",
         "fonti": [
-          "lo2006",
-          "lo2012"
+          "lo2006"
         ]
       },
       {
@@ -247,15 +249,9 @@
         "fonti": [
           "lachter2012"
         ]
-      },
-      {
-        "testo": "In provetta, nessun effetto tossico sulle cellule MA-10 (Chen 2006).",
-        "fonti": [
-          "chen2006"
-        ]
       }
     ],
-    "note": "Il profilo di sicurezza sull'uomo si basa su un solo studio breve su 52 pazienti. Non attribuire a questa scheda i dati di Tremella fuciformis."
+    "note": "Il profilo di sicurezza sull'uomo si basa su un solo studio breve su 52 pazienti. In provetta il fungo non ha mostrato tossicità sulle cellule MA-10 (Chen 2006). Non attribuire a questa scheda i dati di Tremella fuciformis."
   },
   "termini": [
     "polisaccaridi"

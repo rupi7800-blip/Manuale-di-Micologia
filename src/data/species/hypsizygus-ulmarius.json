@@ -11,11 +11,11 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il nome inglese «elm oyster mushroom» compare nel titolo di Greeshma 2016. Autore, famiglia e sinonimi (compreso Pleurotus ulmarius) non confermati da una fonte tassonomica. «Elm mushroom» o «elm oyster» sono nomi usati anche per Pleurotus citrinopileatus, specie diversa: i suoi dati non vanno attribuiti a questa scheda. I dati di Hypsizygus marmoreus (scheda separata) sono esclusi. Nomi italiano, cinese e giapponese non confermati.",
+  "notaTassonomica": "Il nome inglese «elm oyster mushroom» compare nel titolo di Greeshma 2016. Autore, famiglia e sinonimi (compreso Pleurotus ulmarius) non confermati da una fonte tassonomica. Il nome «elm mushroom» sarebbe usato anche per Pleurotus citrinopileatus, specie diversa (da verificare): i suoi dati non vanno attribuiti a questa scheda. I dati di Hypsizygus marmoreus (scheda separata) sono esclusi. Nomi italiano, cinese e giapponese non confermati.",
   "fontiNota": [
     "greeshma2016"
   ],
-  "sintesi": "Fungo edibile coltivato, noto come «elm oyster mushroom». La ricerca è tutta preclinica e in gran parte di un solo gruppo indiano: un polisaccaride del corpo fruttifero (HUP) ha migliorato memoria e antiossidanti nel topo invecchiato con D-galattosio e ha abbassato la glicemia nel ratto diabetico; estratti hanno frenato un tumore ascitico nel topo; un complesso del polisaccaride con il ferro ha inibito cellule di tumore del seno triplo negativo in provetta. Nessuno studio sull'uomo, nessun uso tradizionale documentato e nessun dato di tossicità.",
+  "sintesi": "Fungo commestibile coltivato, noto come «elm oyster mushroom». La ricerca è tutta preclinica e in gran parte di un solo gruppo indiano: un polisaccaride del corpo fruttifero (HUP) ha migliorato memoria e antiossidanti nel topo invecchiato con D-galattosio e ha abbassato la glicemia nel ratto diabetico; estratti hanno frenato un tumore ascitico nel topo; un complesso sintetico del polisaccaride con il ferro (derivato di laboratorio, non il fungo) ha inibito cellule di tumore del seno triplo negativo in provetta. Nessuno studio sull'uomo, nessun uso tradizionale documentato e nessun dato di tossicità.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti verificati.",
     "substrato": "Non descritto nei riassunti verificati.",
@@ -25,7 +25,7 @@
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
-      "nota": "Fonte del polisaccaride HUP (Govindan 2025; Govindan 2026b) e degli estratti etanolici (Greeshma 2016)."
+      "nota": "Fonte del polisaccaride HUP (Govindan 2025; per Govindan 2026b il riassunto non indica la parte usata) e degli estratti etanolici (Greeshma 2016)."
     },
     {
       "parte": "Micelio",
@@ -52,7 +52,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaride HUP",
         "classe": "Polisaccaridi",
-        "note": "Dal corpo fruttifero; massa molecolare media 2,076 × 10³ Da, composto soprattutto da glucosio e galattosio con xilosio, ramnosio, fucosio e mannosio in quantità minori (Govindan 2025).",
+        "note": "Dal corpo fruttifero; massa molecolare media di 2,076 × 10³ Da come riportato, composto soprattutto da glucosio e galattosio con xilosio, ramnosio, fucosio e mannosio in quantità minori (Govindan 2025).",
         "fonti": [
           "govindan2025"
         ]
@@ -61,7 +61,7 @@
         "slug": "polisaccaridi",
         "nome": "Complesso HUP-Fe(III)",
         "classe": "Polisaccaride-ferro",
-        "note": "Derivato sintetizzato in laboratorio con 7,56% di ferro; non è il fungo né il polisaccaride nativo, quindi i dati non vanno estesi all'alimento (Govindan 2026).",
+        "note": "Derivato sintetizzato in laboratorio con 7,56% di ferro; non è il fungo né il polisaccaride nativo, quindi i dati non vanno estesi all'alimento (Govindan 2026, complesso ferro-polisaccaride).",
         "fonti": [
           "govindan2026-42300318"
         ],
@@ -187,7 +187,7 @@
         "fonti": []
       }
     ],
-    "note": "Il nome «elm oyster» o «elm mushroom» è usato anche per Pleurotus citrinopileatus, specie diversa: non attribuire a questa scheda i suoi dati."
+    "note": "Il nome «elm mushroom» sarebbe usato anche per Pleurotus citrinopileatus, specie diversa (da verificare): non attribuire a questa scheda i suoi dati."
   },
   "termini": [
     "polisaccaridi",

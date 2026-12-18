@@ -16,9 +16,10 @@
   },
   "notaTassonomica": "La famiglia Polyporaceae è indicata nel riassunto di Ugbogu 2019. Nei lavori compaiono anche il nome Pleurotus squarrosulus e varietà descritte come nuove: i dati di varietà, ibridi e di altre specie di Lentinus o Pleurotus non vanno attribuiti a questa scheda. Nomi comuni in italiano, inglese, cinese e giapponese non confermati.",
   "fontiNota": [
-    "ugbogu2019"
+    "ugbogu2019",
+    "teke2018"
   ],
-  "sintesi": "Fungo edibile selvatico, indicato come usato nella medicina popolare per ulcera, anemia, tosse e febbre. La ricerca è tutta preclinica: un estratto di micelio ha protetto la mucosa gastrica del ratto, peptidi del fungo sono citotossici su cellule di tumore del polmone in provetta e hanno potenziato l'effetto del cisplatino in coltura. Un estratto acquoso nel ratto non ha causato morti fino a 5000 mg/kg in un'unica dose, ma in 14 giorni ha modificato creatinina, transaminasi e lipidi. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo commestibile selvatico, indicato come usato nella medicina popolare per ulcera, anemia, tosse e febbre. La ricerca è tutta preclinica: un estratto di micelio ha protetto la mucosa gastrica del ratto, peptidi del fungo sono citotossici su cellule di tumore del polmone in provetta e un peptide purificato ha potenziato l'effetto del cisplatino in coltura. Un estratto acquoso nel ratto non ha causato morti fino a 5000 mg/kg in un'unica dose, ma in 14 giorni ha modificato creatinina, transaminasi e lipidi. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Non descritto con una fonte nei riassunti verificati.",
     "substrato": "Non descritto con una fonte nei riassunti verificati.",
@@ -80,7 +81,7 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Composti volatili dell'estratto acquoso bollito",
+        "nome": "Composti identificati con GC-MS nell'estratto acquoso bollito",
         "classe": "Miscela (analisi GC-MS)",
         "note": "L'analisi ha trovato tra l'altro 1-tetradecene, fitolo e acido fumarico; il significato biologico non è valutato (Ugbogu 2019).",
         "fonti": [
@@ -90,7 +91,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "I peptidi (20 µg/mL) riducono la proteina antiapoptotica Bcl-2 di circa 0,5 volte e aumentano BAX di circa 4,5 volte in cellule di tumore del polmone (dato in vitro).",
+        "testo": "I peptidi (20 µg/mL) riducono la proteina antiapoptotica Bcl-2 a circa la metà e aumentano BAX di circa 4,5 volte in cellule di tumore del polmone (dato in vitro).",
         "fonti": [
           "prateep2017"
         ],
