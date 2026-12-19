@@ -5,8 +5,8 @@ name: Avvisa Revisioni scientifiche
 # Questo flusso non modifica nulla in questa piattaforma.
 on:
   push:
-    branches: ["ccr-ebb90d36-by36ch"]
-    paths: ["src/data/fonti.json", "src/data/species/**"]
+    branches: ["ccr-ebb90d36-by36ch", "ccr-4e942d40-72kjb5"]
+    paths: ["src/data/fonti.json", "src/data/species/**", ".github/workflows/avvisa-revisioni-scientifiche.yml"]
   workflow_dispatch:
 jobs:
   avvisa:
