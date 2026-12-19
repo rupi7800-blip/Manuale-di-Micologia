@@ -5,8 +5,8 @@ name: Avvisa Revisioni scientifiche
 # Questo flusso non modifica nulla in questa piattaforma.
 on:
   push:
-    branches: ["ccr-ebb90d36-by36ch", "ccr-4e942d40-72kjb5"]
-    paths: ["src/data/fonti.json", "src/data/species/**", ".github/workflows/avvisa-revisioni-scientifiche.yml"]
+    branches: ["ccr-ebb90d36-by36ch"]
+    paths: ["src/data/fonti.json", "src/data/species/**"]
   workflow_dispatch:
 jobs:
   avvisa:
@@ -22,4 +22,3 @@ jobs:
             -d "{\"event_type\":\"piattaforma-aggiornata\",\"client_payload\":{\"piattaforma\":\"manuale-di-micologia\",\"commit\":\"${GITHUB_SHA}\"}}")
           if [ "$codice" != "204" ]; then echo "::error::Avviso rifiutato da GitHub (codice $codice): $(head -c 200 risposta.txt)"; exit 1; fi
           echo "Avviso inviato (204)."
-# nuova prova 17:19
