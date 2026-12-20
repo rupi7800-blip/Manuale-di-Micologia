@@ -61,7 +61,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'illudina M, isolata dalle colture di O. olearius, è citotossica in provetta su cellule di tumore del pancreas (Panc-1) e del colon (HT-29) e su fibroblasti umani non tumorali; il lavoro descrive soprattutto coniugati sintetici (esteri con acido docosaesaenoico, clorambucile, endotal e un bipiridile) che conservano la citotossicità con migliore specificità per le cellule tumorali: i coniugati non si attribuiscono al fungo. Il riassunto non nomina il bersaglio molecolare (dato in provetta, composto purificato; nessuna indicazione d'uso).",
+        "testo": "L'illudina M, isolata dalle colture di O. olearius, è citotossica in provetta su cellule di tumore del pancreas (Panc-1) e del colon (HT-29) e su fibroblasti umani non tumorali; il lavoro descrive soprattutto coniugati sintetici (esteri con acido docosaesaenoico, clorambucile, endotall e un bipiridile) che conservano la citotossicità con migliore specificità per le cellule tumorali: i coniugati non si attribuiscono al fungo. Il riassunto non nomina il bersaglio molecolare (dato in provetta, composto purificato; nessuna indicazione d'uso).",
         "fonti": [
           "schobert2008"
         ],
@@ -70,7 +70,7 @@
       {
         "testo": "L'estratto in esano di O. olearius (studio su cinque funghi turchi) inibisce in provetta l'acetilcolinesterasi (71,58 ± 0,28%) e la butirrilcolinesterasi (67,30 ± 0,15%); la concentrazione di saggio non è nel riassunto (dato in provetta, estratto grezzo; nessuna indicazione d'uso).",
         "fonti": [
-          "ayan2021"
+          "cayan2021"
         ]
       }
     ],

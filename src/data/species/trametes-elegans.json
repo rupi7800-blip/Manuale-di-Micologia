@@ -14,9 +14,11 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Fungo del legno a carie bianca, citato in Africa e in studi su enzimi. Non confondere con Trametes versicolor.",
+  "notaTassonomica": "Fungo del legno a carie bianca, citato in Africa e in studi su enzimi. Non confondere con Trametes versicolor. Identità da verificare: Carlson 2014 distingue nel complesso di T. elegans tre specie (T. elegans con materiale di Porto Rico, Belize e Filippine, T. aesculi e T. repanda) e Olou 2020 ripristina il nome T. palisotii per le popolazioni tropicali africane prima chiamate T. elegans; i dati di materiale africano vanno letti con cautela.",
   "fontiNota": [
-    "gebreyohannes2023b"
+    "gebreyohannes2023b",
+    "carlson2014",
+    "olou2020"
   ],
   "sintesi": "Fungo del legno a carie bianca, studiato in laboratorio per attività antibatterica, antibiofilm, antiossidante e antiparassitaria. Nessuno studio sull'uomo e nessun uso tradizionale documentato.",
   "ecologia": {
@@ -39,10 +41,10 @@
     "Uso tradizionale: nessun uso tradizionale documentato nelle fonti consultate.",
     "Nomi comuni non trovati; autorità e famiglia da confermare; il nome Lenzites elegans richiede verifica.",
     "Oncologia: nessuno studio clinico; solo dati di laboratorio.",
-    "Poche fonti utili (4), una solo di chimica.",
+    "Poche fonti utili, di cui una solo di chimica; per il ceppo PP17-06 (ridtibud2023) l'origine non è inquadrata nella distribuzione della scheda.",
     "Studi sull'uomo: nessuno trovato nelle fonti consultate.",
     "Attività antibatterica, antibiofilm e antiparassitaria: il manuale non ha un'area per le infezioni, perciò non è inserita tra le aree di evidenza; resta descritta negli studi.",
-    "Meccanismi: nessun bersaglio molecolare umano documentato; nei riassunti letti compaiono solo enzimi del fungo (manganese perossidasi, laccasi) in saggi ambientali. Identità della specie incerta: Carlson 2014 la descrive come complesso con T. aesculi e T. repanda e Olou 2020 indica che popolazioni africane già chiamate T. elegans sono T. palisotii: i dati di materiale africano vanno letti con cautela."
+    "Meccanismi: nessun bersaglio molecolare umano documentato; nei riassunti letti compaiono solo enzimi del fungo (manganese perossidasi, laccasi) in saggi ambientali."
   ],
   "ricerca": {
     "composti": [

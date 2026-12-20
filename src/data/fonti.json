@@ -19165,7 +19165,7 @@
     "verifica": "pubmed"
   },
   {
-    "id": "vnyols2014",
+    "id": "vanyolos2014",
     "tipo": "moderna",
     "categoria": "preclinico",
     "citazione": "Ványolós A, Orbán-Gyapai O, Hohmann J. Xanthine oxidase inhibitory activity of Hungarian wild-growing mushrooms. Phytother Res. 2014;28(8):1204-10.",
@@ -19185,7 +19185,7 @@
     "verifica": "pubmed"
   },
   {
-    "id": "ayan2021",
+    "id": "cayan2021",
     "tipo": "moderna",
     "categoria": "preclinico",
     "citazione": "Çayan F, Tel-Çayan G, Deveci E, Duru ME. HPLC-DAD characterization of phenolic profile and in vitro antioxidant, anticholinesterase, and antidiabetic activities of five mushroom species from Turkey. 3 Biotech. 2021;11(6):273.",
@@ -19202,6 +19202,26 @@
     "anno": "2023",
     "doi": "10.1007/s00284-023-03464-0",
     "pmid": "37735278",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "carlson2014",
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Carlson A, Justo A, Hibbett DS. Species delimitation in Trametes: a comparison of ITS, RPB1, RPB2 and TEF1 gene phylogenies. Mycologia. 2014;106(4):735-45.",
+    "anno": "2014",
+    "doi": "10.3852/13-275",
+    "pmid": "24898532",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "olou2020",
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Olou BA, Krah FS, Piepenbring M, Yorou NS, Langer E. Diversity of Trametes (Polyporales, Basidiomycota) in tropical Benin and description of new species Trametes parvispora. MycoKeys. 2020;65:25-47.",
+    "anno": "2020",
+    "doi": "10.3897/mycokeys.65.47574",
+    "pmid": "32206024",
     "verifica": "pubmed"
   }
 ]

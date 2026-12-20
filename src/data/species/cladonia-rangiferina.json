@@ -113,13 +113,13 @@
     ],
     "meccanismi": [
       {
-        "testo": "Estratto etanolico arricchito in depsidoni, nel ratto con danno epatico da alcol: gli autori indicano effetti antiossidanti, antinfiammatori e antiapoptotici, valutati con marcatori di stress ossidativo e con western blot sull'espressione di geni dell'apoptosi; il titolo del lavoro cita il citocromo P450 2E1 come bersaglio dello stress ossidativo, ma il riassunto non descrive come sia stato misurato. L'attivo non è identificato: è un estratto, non un composto purificato (dato animale).",
+        "testo": "Estratto etanolico arricchito in depsidoni, nell'animale con danno epatico da alcol (specie non indicata nel riassunto): gli autori indicano effetti antiossidanti, antinfiammatori e antiapoptotici, valutati con marcatori di stress ossidativo e con western blot sull'espressione di geni dell'apoptosi; il titolo del lavoro cita il citocromo P450 2E1 come bersaglio dello stress ossidativo, ma il riassunto non descrive come sia stato misurato. L'attivo non è identificato: è un estratto, non un composto purificato (dato animale).",
         "fonti": [
           "shukla2020"
         ]
       },
       {
-        "testo": "Estratto di Lichen rangiferinus (sinonimo indicato dagli autori di C. rangiferina) nel ratto con danno epatico da etanolo: riporta i marcatori di danno epatico verso valori normali e meno danno alle cellule endoteliali attorno alla vena centrale e meno vacuoli lipidici negli epatociti; potere riducente significativo in provetta. Il meccanismo molecolare non è indicato (dato animale).",
+        "testo": "Estratto di Lichen rangiferinus (che gli autori indicano come sinonimo di C. rangiferina) nel ratto con danno epatico da etanolo: riporta i marcatori di danno epatico verso valori normali e meno danno alle cellule endoteliali attorno alla vena centrale e meno vacuoli lipidici negli epatociti; potere riducente significativo in provetta. Il meccanismo molecolare non è indicato (dato animale).",
         "fonti": [
           "shukla2019"
         ]

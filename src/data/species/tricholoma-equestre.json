@@ -44,7 +44,8 @@
     "Famiglia, nomi italiano, cinese e giapponese, habitat: non confermati.",
     "Nefrotossicità: una revisione la associa ai funghi nefrotossici emergenti in Europa, ma i casi letti non riportano danno renale; dato non verificato e non incluso.",
     "Fonti lette solo come riassunto.",
-    "Meccanismi: il meccanismo della rabdomiolisi non è identificato in alcun riassunto letto; nessun bersaglio molecolare della tossicità muscolare. Dei 37 lavori elencati su T. equestre ne sono stati letti circa 20."
+    "Meccanismi: il meccanismo della rabdomiolisi non è identificato in alcun riassunto letto; nessun bersaglio molecolare della tossicità muscolare.",
+    "Letteratura su T. equestre: circa 20 dei 37 lavori elencati sono stati letti; gli altri non sono usati."
   ],
   "ricerca": {
     "composti": [
@@ -70,14 +71,14 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il flavomannin-6,6'-dimetiletere purificato da T. equestre riduce in provetta la crescita di cellule di adenocarcinoma del colon Caco-2 (IC50 96 ± 3 µg/mL a 24 ore e 78 ± 7 µg/mL a 48 ore): blocco del ciclo cellulare in fase G0/G1 e aumento del livello della proteina p27 (inibitore delle chinasi ciclina-dipendenti, in western blot), senza apoptosi né frammentazione del DNA. Il dato riguarda il composto e non il fungo intero; nessuna indicazione d'uso (dato in provetta).",
+        "testo": "La flavomannina-6,6'-dimetiletere purificata da T. equestre riduce in provetta la crescita di cellule di adenocarcinoma del colon Caco-2 (IC50 96 ± 3 µg/mL a 24 ore e 78 ± 7 µg/mL a 48 ore): blocco del ciclo cellulare in fase G0/G1 e aumento del livello della proteina p27 (inibitore delle chinasi ciclina-dipendenti, in western blot), senza apoptosi né frammentazione del DNA. Il dato riguarda il composto e non il fungo intero; nessuna indicazione d'uso (dato in provetta).",
         "fonti": [
           "pachonpena2009"
         ],
         "onco": true
       },
       {
-        "testo": "Nel topo il fungo essiccato di T. flavovirens (indicato dagli autori come T. equestre) a 9 g/kg/giorno aumenta la creatina chinasi plasmatica, ma lo stesso avviene con Boletus edulis: gli autori lo ritengono un effetto aspecifico che richiede sensibilità individuale e grandi quantità; nessun meccanismo molecolare (dato animale, 4 volontari umani nello stesso lavoro).",
+        "testo": "Nel topo il fungo essiccato di T. flavovirens (indicato dagli autori come T. equestre) a 9 g/kg/giorno aumenta la creatina chinasi plasmatica, ma lo stesso avviene con Boletus edulis: gli autori lo ritengono un effetto aspecifico che richiede sensibilità individuale e grandi quantità; nessun meccanismo molecolare (dato animale).",
         "fonti": [
           "nieminen2005"
         ]

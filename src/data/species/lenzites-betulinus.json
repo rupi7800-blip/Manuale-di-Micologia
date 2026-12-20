@@ -105,16 +105,17 @@
         ]
       },
       {
-        "testo": "I betulinani A e B, due benzochinoni isolati dall'estratto metanolico, inibiscono la perossidazione dei lipidi con IC50 di 0,46 e 2,88 µg/mL: bersaglio i lipidi ossidati, in un sistema che comprende microsomi di fegato (dato in provetta, composti purificati).",
+        "testo": "I betulinani A e B, due benzochinoni isolati dall'estratto metanolico, inibiscono la perossidazione dei lipidi con IC50 di 0,46 e 2,88 µg/mL (sistema con microsomi di fegato); nessun bersaglio molecolare specifico (dato in provetta, composti purificati).",
         "fonti": [
           "lee1996"
         ]
       },
       {
-        "testo": "Micelio (anche arricchito con selenio): l'estratto etanolico elimina il radicale DPPH con efficacia doppia rispetto a Trametes hirsuta, ha attività fungistatica ma non fungicida su micromiceti e citotossicità bassa su cellule HeLa e LS174; il selenio aumenta antiossidante e citotossicità e riduce l'attività antifungina (dato in provetta).",
+        "testo": "Micelio (anche arricchito con selenio): l'estratto etanolico elimina il radicale DPPH con efficacia doppia rispetto a Trametes hirsuta, ha attività fungistatica ma non fungicida su micromiceti e citotossicità bassa su cellule HeLa e LS174; il selenio aumenta antiossidante e citotossicità e riduce l'attività antifungina (dato in provetta). Nessuna indicazione d'uso.",
         "fonti": [
           "milovanovic2015"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Estratto etanolico su cellule di tumore mammario MDA-MB-231 (saggio MTT): IC50 51,46 µg/mL, inibizione dell'83,15% a 200 µg/mL; il riassunto non descrive il meccanismo molecolare e non indica un uso (dato in provetta).",

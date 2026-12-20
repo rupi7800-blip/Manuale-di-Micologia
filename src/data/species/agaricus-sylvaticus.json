@@ -39,7 +39,7 @@
     "Oncologia: gli studi sull'uomo riguardano nutrizione, qualità della vita ed effetti avversi delle terapie; nessuno studio di sopravvivenza o di efficacia antitumorale diretta con questo fungo nei riassunti letti.",
     "Interazioni con farmaci (anche antitumorali), gravidanza, allergie: nessun dato.",
     "Identità del materiale negli studi brasiliani rispetto ad Agaricus blazei: non verificata.",
-    "Studi preclinici (ratti, cellule) trovati dall'agente di ricerca non sono stati verificati su PubMed e non sono usati.",
+    "Studi preclinici: alcuni (ratto, coniglio, topo, pesce zebra) sono riportati e verificati solo in «Meccanismi»; altri trovati dall'agente di ricerca non sono stati verificati su PubMed e non sono usati.",
     "Fonti lette solo come riassunto.",
     "Meccanismi: nei riassunti letti non è identificato alcun bersaglio molecolare specifico di Agaricus sylvaticus; gli studi riportano solo marcatori di stress ossidativo, parametri del sangue e biochimici. Nessun dato sulle vie di segnale o sui recettori."
   ],
@@ -73,13 +73,13 @@
         "onco": true
       },
       {
-        "testo": "Nei conigli con dieta ricca di colesterolo la soluzione acquosa del fungo riduce TBARS (marcatore di perossidazione dei lipidi) e acido urico rispetto al gruppo con solo colesterolo e l'area dell'aorta con placche (6,6% contro 47,0%), mentre il colesterolo resta alto e la capacità antiossidante totale è ridotta in entrambi i gruppi: l'effetto non passa quindi dal colesterolo (dato animale; bersaglio molecolare non identificato).",
+        "testo": "Nei conigli con dieta ricca di colesterolo la soluzione acquosa del fungo riduce TBARS (marcatore di perossidazione dei lipidi) e acido urico rispetto al gruppo con solo colesterolo e l'area dell'aorta con placche (6,6% contro 47,0%), mentre il colesterolo resta alto e la capacità antiossidante totale è ridotta in entrambi i gruppi: quindi l'effetto non sembra dipendere dal colesterolo (dato animale; bersaglio molecolare non identificato).",
         "fonti": [
           "percario2008"
         ]
       },
       {
-        "testo": "Nel topo infettato da Plasmodium berghei il fungo intero riduce la parassitemia dal settimo al decimo giorno e aumenta la capacità antiossidante (TEAC) del polmone; TBARS e nitriti/nitrati non differiscono dal controllo negativo (dato animale; bersaglio molecolare non identificato).",
+        "testo": "Nel topo maschio infettato da Plasmodium berghei la supplementazione con il fungo (gruppo separato da quello con N-acetilcisteina) riduce la parassitemia dal settimo al decimo giorno e aumenta la capacità antiossidante (TEAC) del polmone; TBARS e nitriti/nitrati non differiscono dal controllo negativo (dato animale; bersaglio molecolare non identificato).",
         "fonti": [
           "quadrosgomes2015"
         ]
@@ -97,13 +97,13 @@
         ]
       },
       {
-        "testo": "Nell'uomo (bambini con HIV in terapia antiretrovirale, studio non randomizzato) il fungo riduce i marcatori di stress ossidativo TBARS e nitriti/nitrati e aumenta la capacità antiossidante (DPPH, TEAC): sono marcatori di laboratorio, non un bersaglio molecolare identificato (dato umano).",
+        "testo": "Nell'uomo (bambini con HIV in terapia antiretrovirale) i marcatori di stress ossidativo diminuiscono e la capacità antiossidante aumenta con il fungo; nessun bersaglio molecolare indagato (vedi studi).",
         "fonti": [
           "figueira2014"
         ]
       },
       {
-        "testo": "Nell'uomo (studi sui 56 pazienti con tumore del colon-retto) il fungo si associa a riduzione di glicemia, colesterolo, creatinina, AST, ALT, IgA e IgM, aumento di emoglobina, ematocrito, eritrociti e neutrofili e riduzione delle piastrine entro i valori normali; i riassunti non indagano un meccanismo né un bersaglio molecolare (dato umano).",
+        "testo": "Nell'uomo (studi sui 56 pazienti con tumore del colon-retto) non è stato indagato alcun meccanismo né bersaglio molecolare: gli esiti di laboratorio sono descritti in «studi».",
         "fonti": [
           "fortes2011",
           "fortes2009"
