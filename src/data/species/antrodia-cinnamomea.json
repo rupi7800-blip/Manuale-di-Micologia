@@ -81,7 +81,8 @@
     "Testi classici taiwanesi o cinesi: non verificati.",
     "Nome giapponese: non trovato.",
     "L'uso del fungo selvatico e il rapporto con l'uso del micelio non sono chiariti.",
-    "Oncologia: nessun risultato di studi clinici sull'antroquinonolo verificato; la fase II citata da una rassegna del 2019 non è stata rintracciata."
+    "Oncologia: nessun risultato di studi clinici sull'antroquinonolo verificato; la fase II citata da una rassegna del 2019 non è stata rintracciata.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -116,6 +117,67 @@
         "testo": "Secondo la fonte, il 4-acetilantroquinonolo B ha ridotto la crescita del tumore del colon nel topo in un modello sperimentale; i dettagli degli esiti non sono stati letti.",
         "fonti": [
           "chang2015"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di triterpenoidi (ACT) e il suo monomero acido deidrosulfurenico (DSA) ripristinano l'espressione e l'attività di ALDH2 e riducono stress ossidativo e ipertrofia cardiaca nei topi e nei cardiomiociti neonatali, in modo dipendente da ALDH2; il DSA si lega alla proteina SNW1, che con il fattore RXR favorisce la trascrizione di ALDH2. Modello: animale e in provetta. Bersagli molecolari: ALDH2, SNW1, RXR.",
+        "fonti": [
+          "ma2024-39591904"
+        ]
+      },
+      {
+        "testo": "L'antroquinonolo (composto purificato) si lega alla farnesiltransferasi e alla geranilgeranil-transferasi I, inibisce la loro attività e riduce l'attivazione di Ras e Rho, con aumento di LC3B e autofagia in cellule tumorali; dati solo in provetta. Bersagli molecolari: farnesiltransferasi, geranilgeraniltransferasi I, Ras, Rho, LC3B.",
+        "fonti": [
+          "ho2014"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'antroquinonolo (composto purificato) riduce i geni delle cellule staminali tumorali e il segnale β-catenina/TCF nelle cellule di tumore del colon; l'attivazione dell'asse PI3K/AKT/β-catenina regola questi geni e il docking suggerisce un'interazione con PI3K. Dati solo in provetta. Bersagli molecolari: β-catenina/TCF, PI3K, AKT, β-catenina.",
+        "fonti": [
+          "lin2017"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'antroquinonolo (composto purificato) riduce la proliferazione delle cellule di tumore polmonare A549 e induce apoptosi, con calo delle proteine PI3K e mTOR e delle proteine Bcl-2, attivazione di caspasi-3 e clivaggio di PARP. Dati solo in provetta. Bersagli molecolari: PI3K, mTOR, Bcl-2, caspasi-3, PARP, cdc2.",
+        "fonti": [
+          "kumar2011"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'antroquinonolo (composto purificato) aumenta l'attività delle DNA metiltransferasi, favorisce la metilazione del gene Tlr4 e riduce così l'attivazione di NF-κB e la produzione di IL-1β nei macrofagi M1. Dati solo in provetta. Bersagli molecolari: DNA metiltransferasi, TLR4, NF-κB, IL-1β.",
+        "fonti": [
+          "bin2025"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico (ACEE, miscela e non composto purificato) riduce JAK2 e STAT3 fosforilato nelle cellule di carcinoma polmonare di Lewis in provetta e frena la crescita tumorale nei topi, con apoptosi (p53, Bax, caspasi-3, PARP, survivin, Bcl-2). Bersagli molecolari: JAK2, STAT3, p53, Bax, caspasi-3, PARP, survivin, Bcl-2.",
+        "fonti": [
+          "huang2019-30914735"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto etanolico (ACEE, miscela e non composto purificato) blocca la fosforilazione di VEGFR2 e riduce JAK2 e STAT3 nelle cellule endoteliali HUVEC stimolate con VEGF (in provetta); nei topi riduce la microvascolarizzazione nei Matrigel e le metastasi polmonari (CD31, VEGFR2). Bersagli molecolari: VEGFR2, JAK2, STAT3, CD31.",
+        "fonti": [
+          "huang2018-29609012"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'antrodina C (composto purificato dal micelio) induce apoptosi in cellule di tumore colorettale HCT-116 attivando la via ROS/AKT/ERK/p38, con induzione di TNFα e acetilazione dell'istone H3K9K14 sul suo promotore; in provetta e nello xenotrapianto murino. Bersagli molecolari: TNFα, AKT, ERK, p38, Bax, caspasi-3, caspasi-9, Bcl-2, ciclina D1, istone H3K9K14ac.",
+        "fonti": [
+          "hsieh2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di A. cinnamomea (ACEE, miscela) induce il fattore di stress del reticolo CHOP e TRB3, defosforila Akt e mTOR e causa morte cellulare autofagica in cellule di tumore colorettale HCT116 in provetta; riduce la crescita tumorale nei topi nudi. Bersagli molecolari: CHOP, TRB3, Akt, mTOR.",
+        "fonti": [
+          "tsai2018"
         ],
         "onco": true
       }

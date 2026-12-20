@@ -44,7 +44,8 @@
     "Agaritina: nessun dato umano sull'esposizione o sulla cancerogenicità.",
     "Cadmio e piombo nel prodotto commerciale: valori non letti nei riassunti.",
     "Gravidanza, bambini, insufficienza renale o epatica: nessun dato.",
-    "Confusione con A. xanthodermus: nessuno studio specifico sulla confusione."
+    "Confusione con A. xanthodermus: nessuno studio specifico sulla confusione.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -99,6 +100,51 @@
           "rutckeviski2022"
         ],
         "onco": true
+      },
+      {
+        "testo": "Tre peptidi antiossidanti (FPEF, LGFD, MGFGL), purificati dal fungo, in cellule HepG2 esposte a H2O2 (in provetta) riducono ROS e MDA e aumentano i geni bersaglio di Nrf2 (HO-1, NQO-1). Il legame a Keap1 è stimato con il docking, quindi è una previsione computazionale. Dato in provetta; nessun dato sull'uomo. Bersagli molecolari: Keap1, Nrf2 (geni bersaglio HO-1 e NQO-1).",
+        "fonti": [
+          "wang2026-42858970"
+        ]
+      },
+      {
+        "testo": "Modulatori del recettore AhR, derivati benzotiazolici e 6-metilisochinolina, identificati e isolati dal fungo: in una linea con gene reporter luciferasi e in cellule Caco-2 inducono la trascrizione di CYP1A1 (in provetta). Nei topi l'alimentazione con funghi riduce l'espressione dei geni bersaglio di AhR nell'intestino tenue (animale). Nessun dato sull'uomo. Bersagli molecolari: recettore AhR (aryl hydrocarbon receptor), CYP1A1 (gene bersaglio).",
+        "fonti": [
+          "tian2019"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride di parete cellulare Abwp, purificato dal gambo del fungo, in cellule B16 di melanoma murino trattate con TNF-α riduce p38 MAPK e NF-κB e blocca l'ingresso nel nucleo di NF-κB-p65 (in provetta). In topi con trapianto di B16 riduce crescita e invasione polmonare del melanoma e l'espressione di PCNA, N-caderina, MMP-9 e Snail (animale). Nessun dato sull'uomo. Bersagli molecolari: p38 MAPK, NF-κB (p65, traslocazione nucleare), MMP-9, Snail, N-caderina, PCNA.",
+        "fonti": [
+          "wu2023-37356609"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Attivazione dei recettori PPAR in saggi con gene reporter per i tre sottotipi (in provetta): l'attività dell'estratto è dovuta soprattutto all'acido linoleico, acido grasso alimentare identificato come ligando principale; un composto minore potrebbe contribuire. Lo studio non dimostra l'effetto anti-obesità. Bersagli molecolari: recettori PPAR (tre sottotipi).",
+        "fonti": [
+          "phamngoc2021"
+        ]
+      },
+      {
+        "testo": "Lectine fungine con legame ai glicani (Galβ1-3GalNAc): su nove linee tumorali l'attività antiproliferativa dipende dal legame ai glicani. La lectina ABL del fungo appartiene al gruppo a effetto più debole e differenziale. Dato in provetta; il meccanismo specifico di ABL non è descritto nel riassunto. Bersagli molecolari: glicani Galβ1-3GalNAc (glicoligandi delle lectine).",
+        "fonti": [
+          "sabotic2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La lectina ABA del fungo, specifica per GalNAcα1, si lega a più glicotopi (Galβ1-3GalNAcα1, GalNAcα1-Ser/Thr e Galβ1-3/4GlcNAcβ1) con saggi ELLSA e di inibizione. Gli autori propongono questo legame come meccanismo di attacco ai glicani bersaglio e alle cellule maligne. Dato in provetta sui glicani; non è dimostrato un effetto sulle cellule o sull'uomo. Bersagli molecolari: glicotopi Galβ1-3GalNAcα1, GalNAcα1-Ser/Thr e Galβ1-3/4GlcNAcβ1.",
+        "fonti": [
+          "wu2010"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Estratto metanolico del fungo contro Eimeria papillata (parassita del pollo): in provetta inibisce la sporulazione degli oocisti (83,44% a 72 h e 87,97% a 96 h a 200 mg/mL, più dell'amprolium). Il docking di composti maggiori su enoil-ACP reduttasi e lattato deidrogenasi è solo una previsione computazionale. Studio su parassita, non sull'uomo: nessuna indicazione d'uso. Bersagli molecolari: enoil-ACP reduttasi (ENR, predetto con docking), lattato deidrogenasi (LDH, predetto con docking).",
+        "fonti": [
+          "alshaebi2026"
+        ]
       }
     ],
     "studi": [

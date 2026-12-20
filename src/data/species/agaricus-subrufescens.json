@@ -74,7 +74,8 @@
     "Nessun uso tradizionale verificato: la tradizione attribuita al fungo è in gran parte commerciale e recente.",
     "Famiglia e nome giapponese sono forme standard da confermare su fonti primarie.",
     "Nessuna revisione sistematica o meta-analisi dedicata.",
-    "Sicurezza: non sono stati verificati su PubMed i dati sull'agaritina (composto con dubbi di genotossicità) né gli avvisi regolatori giapponesi sui prodotti a base di A. blazei; vanno cercati in fonti primarie prima di dichiarare il profilo di sicurezza."
+    "Sicurezza: non sono stati verificati su PubMed i dati sull'agaritina (composto con dubbi di genotossicità) né gli avvisi regolatori giapponesi sui prodotti a base di A. blazei; vanno cercati in fonti primarie prima di dichiarare il profilo di sicurezza.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -98,6 +99,71 @@
           "hetland2020"
         ],
         "onco": true
+      },
+      {
+        "testo": "In cellule HUVEC e TIB-67 in provetta, un estratto di micelio di A. blazei (sinonimo indicato nella scheda) inibisce l'attivazione di Erk1/2, Akt e p38 indotta da LDL ossidate e aumenta la trascrizione di GPX3, SNCA ed eNOS. Il dato riguarda un estratto, non il fungo intero. Bersagli molecolari: Erk1/2, Akt, p38, GPX3, SNCA, eNOS.",
+        "fonti": [
+          "dong2012"
+        ]
+      },
+      {
+        "testo": "In cellule leucemiche THP-1 in provetta, un estratto di A. blazei induce apoptosi tramite generazione di ROS, attivazione prolungata di JNK e via mitocondriale, e riduce l'attivazione costitutiva di NF-κB con calo di IAP-1 e IAP-2. Bersagli molecolari: JNK, NF-κB, caspasi, citocromo c, Bax, Bad, IAP-1, IAP-2.",
+        "fonti": [
+          "kim2011"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In cellule U937 in provetta, un estratto di A. blazei (A. blazei Murill) induce apoptosi con calo di proteine antiapoptotiche (Bcl-2, XIAP, cIAP-2), attivazione della caspasi-3 e taglio di PARP; la sovraespressione di Bcl-2 riduce l'effetto e l'estratto riduce anche Akt. Bersagli molecolari: Bcl-2, XIAP, cIAP-2, caspasi-3, PARP, Akt.",
+        "fonti": [
+          "jin2007"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'agaritina, composto purificato da A. blazei (idrazinico), in cellule U937 in provetta induce apoptosi con attivazione di caspasi-3, -8 e -9 e rilascio di citocromo c; il blocco della caspasi-3 o della granzima B riduce l'annessina V. Il composto è dichiarato come purificato, non come fungo intero. Bersagli molecolari: caspasi-3, caspasi-8, caspasi-9, citocromo c, granzima B.",
+        "fonti": [
+          "akiyama2011"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nelle PBMC umane attivate con PHA in provetta, il 4-idrossi-17-metilincisterolo, composto purificato da A. blazei, riduce Ca2+ intracellulare, PKCθ, NF-AT e NF-κB e la produzione di IL-2, IL-4, TNF-α e IFN-γ. Bersagli molecolari: NF-AT, NF-κB, PKCθ, Ca2+ intracellulare, IL-2, IL-4, TNF-α, IFN-γ.",
+        "fonti": [
+          "tsai2013-23533483"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride pAbM di A. blazei è un agonista selettivo di TLR2: nelle cellule MDSC Gr-1+ CD11b+ sposta il fenotipo da M2 a M1 (più iNOS, meno arginasi 1). Nei topi con tumore l'effetto antitumorale dipende da queste cellule e manca nei topi TLR2-/-; la parte in provetta è riportata solo nel riassunto. Bersagli molecolari: TLR2, iNOS, arginasi 1, IL-12.",
+        "fonti": [
+          "liu2015-26194418"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi C57BL/6, BALB/c e C3H/HeJ l'assunzione orale di A. blazei aumenta la citotossicità delle cellule NK; l'attivazione dipende da IL-12 e IFN-γ (inibita da anticorpi anti-IL-12 e anti-IL-18), e in provetta la stessa via è attivata da cellule DC-ricche. Bersagli molecolari: IL-12, IFN-γ, IL-18, cellule NK.",
+        "fonti": [
+          "yuminamochi2007"
+        ]
+      },
+      {
+        "testo": "Nei polli intossicati da cadmio (dato animale, non mammifero), il polisaccaride ABP di A. blazei riduce l'apoptosi dei linfociti (Bax/Bcl-2, caspasi-3) e la via TLR4 (MyD88, TRIF, NF-κB, IRF3) con calo delle citochine infiammatorie. Bersagli molecolari: TLR4, MyD88, TRIF, NF-κB, IRF3, caspasi-3, Bax, Bcl-2.",
+        "fonti": [
+          "liu2017-28283953"
+        ]
+      },
+      {
+        "testo": "Nelle cellule K562 (leucemia mieloide cronica) in provetta, l'estratto FA-2-b-β di A. blazei riduce la fosforilazione di PI3K/AKT. La rete di predizione (45 componenti, 129 bersagli) è solo un'ipotesi computazionale e non è una prova di meccanismo. Bersagli molecolari: PI3K, AKT.",
+        "fonti": [
+          "wang2025-40714917"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In cellule dendritiche in provetta, A. subrufescens è l'unica specie tra sette testate a indurre la maturazione completa delle DC, mentre tutte e sette le specie sono captate per endocitosi (via lectine di tipo C); il ruolo di dectin-1 riguarda le sette specie e non è attribuibile da solo ad A. subrufescens.",
+        "fonti": [
+          "wilbers2016"
+        ]
       }
     ],
     "studi": [

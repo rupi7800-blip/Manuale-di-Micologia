@@ -81,7 +81,8 @@
     "Oncologia: solo studi in vitro su estratti non standardizzati di funghi diversi; nessun dato su animali con tumore né su pazienti.",
     "Interazioni con antidiabetici e chemioterapici: nessuna fonte umana trovata.",
     "Riassunti assenti per diversi studi del 1816-1968 (titolo soltanto): non inclusi. Alcuni dati su metalli e antiossidanti riguardano più funghi insieme.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -128,6 +129,24 @@
         "testo": "Nel topo diabetico (streptozotocina) il fungo nella dieta (62,5 g/kg) e in acqua (2,5 g/L) contrasta l'iperglicemia; l'estratto acquoso (1 mg/mL) aumenta il trasporto del glucosio nel muscolo e in vitro stimola la secrezione di insulina da cellule BRIN-BD11, con attività termostabile e non attribuibile a una lectina. Dati preclinici.",
         "fonti": [
           "gray1998"
+        ]
+      },
+      {
+        "testo": "La lectina di A. campestris stimola in provetta la secrezione di insulina e glucagone da isole pancreatiche di ratto isolate, in presenza di glucosio 2 mM. Il riassunto propone che l'effetto dipenda dal legame della lectina ai recettori oligosaccaridici delle membrane delle cellule insulari: il legame è descritto per la lectina PHA-B di A. bisporus, non per quella di A. campestris. Composto: lectina; modello in provetta. Bersagli molecolari: recettori oligosaccaridici di membrana delle isole pancreatiche (sito di legame della lectina).",
+        "fonti": [
+          "ewart1975"
+        ]
+      },
+      {
+        "testo": "Gli estratti etanolici analizzati, tra cui quello di A. campestris, eliminano l'acido ipocloroso (HOCl) e inibiscono in modo dipendente dalla concentrazione l'ossidazione del guaiacolo catalizzata dalla mieloperossidasi (MPO) in un test senza cellule; proteggono dal danno da HOCl il triptofano dell'LDL. Non modificano l'attività MPO di neutrofili umani isolati. Composto: estratto etanolico; modello in provetta. Bersagli molecolari: mieloperossidasi (MPO), acido ipocloroso (HOCl).",
+        "fonti": [
+          "schaffer2004"
+        ]
+      },
+      {
+        "testo": "Gli estratti di A. campestris ottenuti con estrazione ottimizzata (reti neurali e algoritmo genetico) hanno un'attività anticolinesterasica più forte di quella degli estratti di A. bisporus. Il riassunto non indica quale colinesterasi sia inibita né il meccanismo di inibizione. Composto: estratti non standardizzati; modello in provetta (test di attività). Bersagli molecolari: colinesterasi (isoforma non specificata nel riassunto).",
+        "fonti": [
+          "gurgen2025"
         ]
       }
     ],

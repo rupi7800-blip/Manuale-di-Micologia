@@ -19223,5 +19223,445 @@
     "doi": "10.3897/mycokeys.65.47574",
     "pmid": "32206024",
     "verifica": "pubmed"
+  },
+  {
+    "id": "wang2026-42858970",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Qin C, Ma X, Zhang Y, Chen D, Zhang W, et al. Structure, stability, and antioxidative mechanism of novel antioxidant peptides from Agaricus bisporus prepared by three-step purification. Food Res Int. 2026;244:120421.",
+    "anno": "2026",
+    "doi": "10.1016/j.foodres.2026.120421",
+    "pmid": "42858970",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tian2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tian Y, Gui W, Smith PB, Koo I, Murray IA, Cantorna MT, et al. Isolation and Identification of Aryl Hydrocarbon Receptor Modulators in White Button Mushrooms (Agaricus bisporus). J Agric Food Chem. 2019;67(33):9286-94.",
+    "anno": "2019",
+    "doi": "10.1021/acs.jafc.9b03212",
+    "pmid": "31339733",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wu2023-37356609",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu QC, Zhang YY, Li YB, Alitongbieke G, Xue Y, Li XM, et al. A novel cell-wall polysaccharide derived from the stipe of Agaricus bisporus inhibits mouse melanoma proliferation and metastasis. Arch Biochem Biophys. 2023;744:109678.",
+    "anno": "2023",
+    "doi": "10.1016/j.abb.2023.109678",
+    "pmid": "37356609",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "phamngoc2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pham Ngoc L, Helmus R, Ehlers AW, Swart K, Besselink H, de Rijke E, et al. Effect-directed analysis and chemical identification of agonists of peroxisome proliferator-activated receptors in white button mushroom. Food Funct. 2021;12(1):133-43.",
+    "anno": "2021",
+    "doi": "10.1039/d0fo02071k",
+    "pmid": "33283804",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sabotic2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sabotič J, Puerta A, González-Bakker A, Karničar K, Erzar E, Tumpej T, et al. Fungal lectins show differential antiproliferative activity against cancer cell lines. Int J Biol Macromol. 2025;294:139220.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2024.139220",
+    "pmid": "39732261",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wu2010",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu AM, Liu JH, Gong YP, Li CC, Chang ET. Multiple recognition systems adopting four different glycotopes at the same domain for the Agaricus bisporus agglutinin-glycan interactions. FEBS Lett. 2010;584(16):3561-6.",
+    "anno": "2010",
+    "doi": "10.1016/j.febslet.2010.07.021",
+    "pmid": "20643131",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "alshaebi2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Al-Shaebi EM, Dkhil MA, Albeshr M, Elabed S, Santourlidis S, Alharbi HM, et al. Integrated Experimental and Computational Evaluation of the Gut-Targeted Anticoccidial Potential of Agaricus bisporus Methanolic Extract. Biomed Chromatogr. 2026;40(6):e70450.",
+    "anno": "2026",
+    "doi": "10.1002/bmc.70450",
+    "pmid": "42050801",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "dong2012",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong S, Furutani Y, Suto Y, Furutani M, Zhu Y, Yoneyama M, et al. Estrogen-like activity and dual roles in cell signaling of an Agaricus blazei Murrill mycelia-dikaryon extract. Microbiol Res. 2012;167(4):231-7.",
+    "anno": "2012",
+    "doi": "10.1016/j.micres.2011.09.003",
+    "pmid": "22015258",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kim2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim MO, Moon DO, Jung JM, Lee WS, Choi YH, Kim GY. Agaricus blazei Extract Induces Apoptosis through ROS-Dependent JNK Activation Involving the Mitochondrial Pathway and Suppression of Constitutive NF-κB in THP-1 Cells. Evid Based Complement Alternat Med. 2011;2011:838172.",
+    "anno": "2011",
+    "doi": "10.1093/ecam/nep176",
+    "pmid": "19861509",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jin2007",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin CY, Moon DO, Choi YH, Lee JD, Kim GY. Bcl-2 and caspase-3 are major regulators in Agaricus blazei-induced human leukemic U937 cell apoptosis through dephoshorylation of Akt. Biol Pharm Bull. 2007;30(8):1432-7.",
+    "anno": "2007",
+    "doi": "10.1248/bpb.30.1432",
+    "pmid": "17666799",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "akiyama2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Akiyama H, Endo M, Matsui T, Katsuda I, Emi N, Kawamoto Y, et al. Agaritine from Agaricus blazei Murrill induces apoptosis in the leukemic cell line U937. Biochim Biophys Acta. 2011;1810(5):519-25.",
+    "anno": "2011",
+    "doi": "10.1016/j.bbagen.2011.02.010",
+    "pmid": "21382445",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tsai2013-23533483",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tsai WJ, Yang SC, Huang YL, Chen CC, Chuang KA, Kuo YC. 4-Hydroxy-17-methylincisterol from Agaricus blazei Decreased Cytokine Production and Cell Proliferation in Human Peripheral Blood Mononuclear Cells via Inhibition of NF-AT and NF-κB Activation. Evid Based Complement Alternat Med. 2013;2013:435916.",
+    "anno": "2013",
+    "doi": "10.1155/2013/435916",
+    "pmid": "23533483",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu2015-26194418",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Zhang L, Zhu X, Wang Y, Liu W, Gong W. Polysaccharide Agaricus blazei Murill stimulates myeloid derived suppressor cell differentiation from M2 to M1 type, which mediates inhibition of tumour immune-evasion via the Toll-like receptor 2 pathway. Immunology. 2015;146(3):379-91.",
+    "anno": "2015",
+    "doi": "10.1111/imm.12508",
+    "pmid": "26194418",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yuminamochi2007",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yuminamochi E, Koike T, Takeda K, Horiuchi I, Okumura K. Interleukin-12- and interferon-gamma-mediated natural killer cell activation by Agaricus blazei Murill. Immunology. 2007;121(2):197-206.",
+    "anno": "2007",
+    "doi": "10.1111/j.1365-2567.2006.02558.x",
+    "pmid": "17346284",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu2017-28283953",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu W, Ge M, Hu X, Lv A, Ma D, Huang X, et al. The Effects of Agaricus blazei Murill Polysaccharides on Cadmium-Induced Apoptosis and the TLR4 Signaling Pathway of Peripheral Blood Lymphocytes in Chicken. Biol Trace Elem Res. 2017;180(1):153-163.",
+    "anno": "2017",
+    "doi": "10.1007/s12011-017-0969-3",
+    "pmid": "28283953",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2025-40714917",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang D, Zhu H, Ge W, Sun Y. Network Pharmacology and In Vitro Experiments Reveal the Mechanism of Agaricus blazei Murill Extract in Treating Chronic Myeloid Leukemia. Chem Biodivers. 2025;22(11):e00758.",
+    "anno": "2025",
+    "doi": "10.1002/cbdv.202500758",
+    "pmid": "40714917",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wilbers2016",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wilbers RH, Westerhof LB, van de Velde J, Smant G, van Raaij DR, Sonnenberg AS, et al. Physical Interaction of T Cells with Dendritic Cells Is Not Required for the Immunomodulatory Effects of the Edible Mushroom Agaricus subrufescens. Front Immunol. 2016;7:519.",
+    "anno": "2016",
+    "doi": "10.3389/fimmu.2016.00519",
+    "pmid": "27920777",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yang2009",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang N, Li DF, Feng L, et al. Structural basis for the tumor cell apoptosis-inducing activity of an antitumor lectin from the edible mushroom Agrocybe aegerita. J Mol Biol, 2009;387(3):694-705.",
+    "anno": "2009",
+    "doi": "10.1016/j.jmb.2009.02.002",
+    "pmid": "19361423",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liang2009",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liang Y, Feng L, Tong X, et al. Importance of nuclear localization for the apoptosis-induced activity of a fungal galectin AAL (Agrocybe aegerita lectin). Biochem Biophys Res Commun, 2009;386(3):437-42.",
+    "anno": "2009",
+    "doi": "10.1016/j.bbrc.2009.06.054",
+    "pmid": "19527691",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liang2010",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liang Y, Lin JC, Wang K, et al. A nuclear ligand MRG15 involved in the proapoptotic activity of medicinal fungal galectin AAL (Agrocybe aegerita lectin). Biochim Biophys Acta, 2010;1800(4):474-80.",
+    "anno": "2010",
+    "doi": "10.1016/j.bbagen.2010.01.010",
+    "pmid": "20122994",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tayyrov2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tayyrov A, Azevedo S, Herzog R, et al. Heterologous Production and Functional Characterization of Ageritin, a Novel Type of Ribotoxin Highly Expressed during Fruiting of the Edible Mushroom Agrocybe aegerita. Appl Environ Microbiol, 2019;null(null):null.",
+    "anno": "2019",
+    "doi": "10.1128/AEM.01549-19",
+    "pmid": "31444206",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yu2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu W, Lan X, Cai J, et al. Critical role of IL-1β in the pathogenesis of Agrocybe aegerita galectin-induced liver injury through recruiting T cell to liver. Biochem Biophys Res Commun, 2020 Jan 8;null(null):null.",
+    "anno": "2020",
+    "doi": "10.1016/j.bbrc.2019.10.087",
+    "pmid": "31676068",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "letschert2006",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Letschert K, Faulstich H, Keller D, Keppler D. Molecular characterization and inhibition of amanitin uptake into human hepatocytes. Toxicol Sci. 2006;91(1):140-9.",
+    "anno": "2006",
+    "doi": "10.1093/toxsci/kfj141",
+    "pmid": "16495352",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "fehrenbach2003",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fehrenbach T, Cui Y, Faulstich H, Keppler D. Characterization of the transport of the bicyclic peptide phalloidin by human hepatic transport proteins. Naunyn Schmiedebergs Arch Pharmacol. 2003;368(5):415-20.",
+    "anno": "2003",
+    "doi": "10.1007/s00210-003-0814-4",
+    "pmid": "14530907",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "magdalan2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Magdalan J, Piotrowska A, Gomułkiewicz A, Sozański T, Podhorska-Okołów M, Szeląg A, Dzięgiel P. Benzylpenicyllin and acetylcysteine protection from α-amanitin-induced apoptosis in human hepatocyte cultures. Exp Toxicol Pathol. 2011;63(4):311-5.",
+    "anno": "2011",
+    "doi": "10.1016/j.etp.2010.02.004",
+    "pmid": "20207116",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "magdalan2010",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Magdalan J, Ostrowska A, Piotrowska A, Izykowska I, Nowak M, Gomułkiewicz A, Podhorska-Okołów M, Szelag A, Dziegiel P. Alpha-Amanitin induced apoptosis in primary cultured dog hepatocytes. Folia Histochem Cytobiol. 2010;48(1):58-62.",
+    "anno": "2010",
+    "doi": "10.2478/v10042-010-0010-6",
+    "pmid": "20529816",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2018-30399359",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang M, Chen Y, Guo Z, Yang C, Qi J, Fu Y, et al. Changes in the mitochondrial proteome in human hepatocytes in response to alpha-amanitin hepatotoxicity. Toxicon. 2018;156:34-40.",
+    "anno": "2018",
+    "doi": "10.1016/j.toxicon.2018.11.002",
+    "pmid": "30399359",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2023-37992955",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang H, Yang G, Zhang X, Zhang H, Liu Y, Wang C, et al. Cannabidiol protects the liver from α-Amanitin-induced apoptosis and oxidative stress through the regulation of Nrf2. Food Chem Toxicol. 2023;182:114196.",
+    "anno": "2023",
+    "doi": "10.1016/j.fct.2023.114196",
+    "pmid": "37992955",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2025-40467002",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wang H, Zhang X, Li X, Zhang X, Sun T, Wang Y, et al. Understanding α-amanitin hepatotoxicity: Mechanisms from cellular models. Toxicology. 2025;517:154208.",
+    "anno": "2025",
+    "doi": "10.1016/j.tox.2025.154208",
+    "pmid": "40467002",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "halacheva1988",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Halacheva K, Zhelev Z, Pajpanova T, Hubenova A, Spassova M, Alexiev C, et al. Lysine-orotate potentiates the toxicity of an extract of the mushroom Amanita phalloides. Toxicon. 1988;26(6):571-6.",
+    "anno": "1988",
+    "doi": "10.1016/0041-0101(88)90237-1",
+    "pmid": "3140423",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ho2014",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antroquinonol blocks Ras and Rho signaling via the inhibition of protein isoprenyltransferase activity in cancer cells. Biomed Pharmacother. 2014;68(8):1007-14.",
+    "anno": "2014",
+    "doi": "10.1016/j.biopha.2014.09.008",
+    "pmid": "25312820",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lin2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antroquinonol, a Ubiquinone Derivative from the Mushroom Antrodia camphorata, Inhibits Colon Cancer Stem Cell-like Properties: Insights into the Molecular Mechanism and Inhibitory Targets. J Agric Food Chem. 2017;65(1):51-59.",
+    "anno": "2017",
+    "doi": "10.1021/acs.jafc.6b04101",
+    "pmid": "27997180",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "bin2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antroquinonol reduces IL-1β production in macrophages through enhancing the DNA methylation of Tlr4. Front Nutr. 2025;12:1742566.",
+    "anno": "2025",
+    "doi": "10.3389/fnut.2025.1742566",
+    "pmid": "41509543",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "huang2019-30914735",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antrodia cinnamomea induces anti-tumor activity by inhibiting the STAT3 signaling pathway in lung cancer cells. Sci Rep. 2019;9(1):5145.",
+    "anno": "2019",
+    "doi": "10.1038/s41598-019-41653-9",
+    "pmid": "30914735",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "huang2018-29609012",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antrodia cinnamomea produces anti-angiogenic effects by inhibiting the VEGFR2 signaling pathway. J Ethnopharmacol. 2018;220:239-249.",
+    "anno": "2018",
+    "doi": "10.1016/j.jep.2018.03.041",
+    "pmid": "29609012",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hsieh2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antrodin C Isolated from Antrodia Cinnamomea Induced Apoptosis through ROS/AKT/ERK/P38 Signaling Pathway and Epigenetic Histone Acetylation of TNFα in Colorectal Cancer Cells. Antioxidants (Basel). 2023;12(3):null.",
+    "anno": "2023",
+    "doi": "10.3390/antiox12030764",
+    "pmid": "36979011",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tsai2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Antrodia cinnamomea induces autophagic cell death via the CHOP/TRB3/Akt/mTOR pathway in colorectal cancer cells. Sci Rep. 2018;8(1):17424.",
+    "anno": "2018",
+    "doi": "10.1038/s41598-018-35780-y",
+    "pmid": "30479369",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chang2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chang CC, Cheng JJ, Lee IJ, et al. Purification, structural elucidation, and anti-inflammatory activity of xylosyl galactofucan from Armillaria mellea. Int J Biol Macromol. 2018;114:584-591.",
+    "anno": "2018",
+    "doi": "10.1016/j.ijbiomac.2018.02.033",
+    "pmid": "29452183",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tan2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tan R, Zhu H, Wang X, et al. Preliminary structural characterization and potential glucose metabolism-regulating effects of Armillaria mellea mycelial polysaccharide in insulin-resistant HepG2 cells. Int J Biol Macromol. 2026;383(Pt 1):154399.",
+    "anno": "2026",
+    "doi": "10.1016/j.ijbiomac.2026.154399",
+    "pmid": "42785414",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "benkherouf2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Benkherouf AY, Taina KR, Meera P, Aalto AJ, Li XG, Soini SL, et al. Extrasynaptic δ-GABAA receptors are high-affinity muscimol receptors. J Neurochem. 2019;149(1):41-53.",
+    "anno": "2019",
+    "doi": "10.1111/jnc.14646",
+    "pmid": "30565258",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "akk2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Akk G, Germann AL, Sugasawa Y, Pierce SR, Evers AS, Steinbach JH. Enhancement of muscimol binding and gating by allosteric modulators of the GABAA receptor: relating occupancy to state functions. Mol Pharmacol. 2020;98(4):303-313.",
+    "anno": "2020",
+    "doi": "10.1124/molpharm.120.000066",
+    "pmid": "32873746",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zinkand1992",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zinkand WC, Moore WC, Thompson C, Salama AI, Patel J. Ibotenic acid mediates neurotoxicity and phosphoinositide hydrolysis by independent receptor mechanisms. Mol Chem Neuropathol. 1992;16(1-2):1-10.",
+    "anno": "1992",
+    "doi": "10.1007/BF03159956",
+    "pmid": "1325800",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "coyle2020",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Coyle JT, Schwarcz R. The discovery and characterization of targeted perikaryal-specific brain lesions with excitotoxins. Front Neurosci. 2020;14:927.",
+    "anno": "2020",
+    "doi": "10.3389/fnins.2020.00927",
+    "pmid": "33013307",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ruthes2013",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ruthes AC, Carbonero ER, Córdova MM, Baggio CH, Sassaki GL, Gorin PAJ, et al. Fucomannogalactan and glucan from mushroom Amanita muscaria: structure and inflammatory pain inhibition. Carbohydr Polym. 2013;98(1):761-9.",
+    "anno": "2013",
+    "doi": "10.1016/j.carbpol.2013.06.061",
+    "pmid": "23987410",
+    "verifica": "pubmed"
   }
 ]

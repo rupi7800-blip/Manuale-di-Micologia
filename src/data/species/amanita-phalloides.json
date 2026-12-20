@@ -63,7 +63,8 @@
     "Studi sull'uomo: nessuno studio randomizzato sul trattamento; solo serie retrospettive, casi clinici e revisioni, con possibile distorsione di selezione e forti differenze di mortalità tra le serie.",
     "Oncologia: nessun uso oncologico del fungo; gli studi sui coniugati anticorpo-amanitina riguardano derivati di laboratorio, non il fungo, e sono preclinici.",
     "Dati su fallotossine e viratossine: solo citati, non letti nel dettaglio.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -93,6 +94,54 @@
         "fonti": [
           "garcia2015",
           "mengs2012"
+        ]
+      },
+      {
+        "testo": "Le amatossine (in particolare l'α-amanitina, composto purificato del fungo) entrano negli epatociti umani tramite il trasportatore OATP1B3; in cellule MDCKII che esprimono OATP1B3 il trasporto ha Km 3,7 µM. Il lavoro usa un derivato marcato (O-metil-deidrossimetil-α-amanitina), non l'α-amanitina stessa. Rifampicina, silibinina, penicillina G e altre sostanze inibiscono questo trasporto in provetta. Bersagli molecolari: OATP1B3.",
+        "fonti": [
+          "letschert2006"
+        ]
+      },
+      {
+        "testo": "La faloidina (fallotossina purificata di A. phalloides, non il fungo intero) entra nelle cellule HEK293 che esprimono OATP1B1 (SLC21A6), con Km 39 µM; la ciclosporina A è l'inibitore più potente (Ki 51 nM). L'α-amanitina inibisce poco questo trasporto. Il dato è in provetta. Bersagli molecolari: OATP1B1.",
+        "fonti": [
+          "fehrenbach2003"
+        ]
+      },
+      {
+        "testo": "In epatociti umani in coltura (in provetta), l'α-amanitina a 2 µM induce apoptosi dipendente da p53 e caspasi-3. Benzilpenicillina e N-acetilcisteina riducono apoptosi e perdita di vitalità cellulare in provetta. Bersagli molecolari: p53, caspasi-3.",
+        "fonti": [
+          "magdalan2011"
+        ]
+      },
+      {
+        "testo": "In epatociti canini in coltura primaria (in provetta, specie non umana) l'α-amanitina induce apoptosi, con frammentazione del DNA e calo di vitalità nel tempo. Gli autori ipotizzano che l'apoptosi contribuisca al danno epatico, soprattutto nelle prime fasi. Il riassunto non nomina bersagli molecolari.",
+        "fonti": [
+          "magdalan2010"
+        ]
+      },
+      {
+        "testo": "In epatociti umani in provetta, l'α-amanitina (2 µM) riduce le proteine mitocondriali TOMM40 e citocromo c, che passa nel citosol, e distrugge il potenziale di membrana mitocondriale. La silibinina, composto purificato, ripristina il potenziale in provetta. Bersagli molecolari: TOMM40, citocromo c, potenziale di membrana mitocondriale.",
+        "fonti": [
+          "wang2018-30399359"
+        ]
+      },
+      {
+        "testo": "Nei topi C57BL/6J e nelle cellule epatiche L-02 (in provetta) l'α-amanitina causa stress ossidativo, apoptosi e danno al DNA del fegato. Il cannabidiolo, composto purificato e non la specie, aumenta Nrf2 e gli enzimi antiossidanti, riduce il danno e aumenta la sopravvivenza dei topi. Bersagli molecolari: Nrf2, enzimi antiossidanti.",
+        "fonti": [
+          "wang2023-37992955"
+        ]
+      },
+      {
+        "testo": "Revisione di studi su modelli cellulari: l'α-amanitina danneggia gli epatociti con più vie, tra cui inibizione della RNA polimerasi II, stress ossidativo, apoptosi e autofagia, risposta infiammatoria, stress del reticolo endoplasmatico e via della N-glicosilazione. Il riassunto non specifica i bersagli di queste ultime due vie. Bersagli molecolari: RNA polimerasi II, stress del reticolo endoplasmatico, via della N-glicosilazione.",
+        "fonti": [
+          "wang2025-40467002"
+        ]
+      },
+      {
+        "testo": "Nei topi il lisina-orotato aumenta circa 40 volte la tossicità di un estratto grezzo di A. phalloides. Forma un complesso stabile con l'α-amanitina (dimostrato con cromatografia su lastra e su colonna). Non aumenta la tossicità delle falloidine. Il dato è animale, con verifica chimica in provetta; il lisina-orotato non va usato come epatoprotettore.",
+        "fonti": [
+          "halacheva1988"
         ]
       }
     ],

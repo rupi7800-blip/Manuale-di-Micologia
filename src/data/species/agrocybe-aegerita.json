@@ -94,7 +94,8 @@
     "Tossicità: il riassunto dello studio sul topo non chiarisce la specie della DL50 né il rapporto con il consumo alimentare; un altro studio sul ratto ha un riassunto contraddittorio: servono i testi completi.",
     "Metalli pesanti: uno studio indica alti fattori di bioconcentrazione per cadmio, ma senza valori assoluti né limiti di legge nel riassunto.",
     "Allergie alimentari: nessuna fonte specifica trovata.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -157,6 +158,64 @@
           "atta2025",
           "wu2026-41365410",
           "zhu2022b"
+        ]
+      },
+      {
+        "testo": "La lectina AAL (galectina fungina di A. aegerita, dato su proteina purificata) induce apoptosi in cellule tumorali HeLa in provetta; l'attività richiede la dimerizzazione e una tasca idrofobica (Leu33, Leu35, Phe93, Ile144) indipendente dal legame ai carboidrati, mentre il galattosio e il glucosio sono ligandi glucidici funzionali. Bersagli molecolari: dimero di AAL (dimerizzazione), tasca idrofobica di AAL (Leu33, Leu35, Phe93, Ile144), ligandi glucidici (galattosio e glucosio).",
+        "fonti": [
+          "yang2009"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La lectina AAL, in cellule HeLa in provetta, entra nel nucleo e induce apoptosi quando si localizza soprattutto nel nucleo; la localizzazione nucleare è necessaria ma non sufficiente per l'attività apoptotica (dato su proteina purificata, mutanti inclusi).",
+        "fonti": [
+          "liang2009"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In cellule HeLa in provetta la lectina AAL (dato su proteina purificata) lega GRP78, MRG15, EEF2 e Hsp70; MRG15 è un ligando nucleare necessario all'apoptosi, perché il suo knockdown riduce la sensibilità delle cellule all'AAL, e l'attività è bloccata dal lattosio. Bersagli molecolari: GRP78, MRG15 (ligando nucleare), EEF2, Hsp70.",
+        "fonti": [
+          "liang2010"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'ageritina, ribotossina purificata dal fungo (dato su proteina purificata), inibisce la crescita in provetta di Botrytis cinerea (57%) e Alternaria alternata (57%) su piastra e rilascia il frammento di Endo dai ribosomi fungini isolati: l'azione antifungina è attribuita al danno ai ribosomi, con inibizione anche in mezzo liquido (fino al 35,7% per B. cinerea). Bersagli molecolari: rRNA ribosomiale fungino (loop sarcina-ricina, frammento di Endo).",
+        "fonti": [
+          "ragucci2023"
+        ]
+      },
+      {
+        "testo": "L'ageritina ricombinante, prodotta in E. coli (proteina non estratta dal fungo), è tossica per le larve di Aedes aegypti e per l'attività ribosomiale in provetta; la tossicità per gli insetti è mediata dal taglio ribonucleolitico dell'rRNA. Questo è un meccanismo di tossicità per insetti, senza indicazione d'uso. Bersagli molecolari: ribosomi (bersaglio intracellulare molto conservato), rRNA (taglio ribonucleolitico).",
+        "fonti": [
+          "tayyrov2019"
+        ]
+      },
+      {
+        "testo": "Il fuco-galattoglucano AAP-0.2A, polisaccaride neutro purificato da A. aegerita (dato su composto purificato), attiva le vie NF-κB/NLRP3 e HIF-1α/p53 nei macrofagi e li sposta dal fenotipo M2 al fenotipo M1 (dati in provetta); in coltura condizionata inibisce la proliferazione e induce apoptosi delle cellule CT26 di carcinoma del colon. Bersagli molecolari: NF-κB, NLRP3, HIF-1α, p53.",
+        "fonti": [
+          "li2025-40784381"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La galectina AAGL di A. aegerita, iniettata per via endovenosa nel topo, causa danno epatico acuto con infiltrazione di linfociti T, NKT e NK; il meccanismo passa per l'IL-1β, che richiama i linfociti T nel fegato, e per le vie NF-κB e p38 (dati nel topo; la identità con la lectina AAL non è dichiarata nel riassunto). Bersagli molecolari: IL-1β, NF-κB, p38 (MAPK), CXCL9.",
+        "fonti": [
+          "yu2020"
+        ]
+      },
+      {
+        "testo": "Estratti etanolico e acquoso di A. aegerita (dato su estratti, non su composti purificati) riducono l'acido urico sierico nel topo iperuricemico con inibizione della xantina ossidasi epatica e aumento dell'espressione di OAT1 renale. Bersagli molecolari: xantina ossidasi (XOD) epatica, OAT1 renale (trasportatore anionico).",
+        "fonti": [
+          "yong2018-29867500"
+        ]
+      },
+      {
+        "testo": "Il composto 6-idrossi-1H-indolo-3-carbaldeide (HHC), selezionato per docking da una banca dati interna per A. aegerita, inibisce la xantina ossidasi in provetta; il riassunto non dice se HHC sia stato isolato dal fungo (dato su composto, non sull'estratto). Bersagli molecolari: xantina ossidasi (XOD).",
+        "fonti": [
+          "yong2018-29867500"
         ]
       }
     ],

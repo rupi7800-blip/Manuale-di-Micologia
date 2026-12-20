@@ -71,7 +71,8 @@
     "Oncologia: solo studi su cellule e animali; nessuno studio clinico su pazienti oncologici.",
     "Sicurezza: la frequenza di scambio con Galerina e altre specie velenose non è documentata da studi; nessun dato sulla tossicità cronica o sul micelio.",
     "Studi sull'uomo: nessuno sperimentale; solo casi di intossicazione.",
-    "Un lavoro del 2026 su una «hazel mushroom» (saponine) non specifica la specie di Armillaria: non attribuito."
+    "Un lavoro del 2026 su una «hazel mushroom» (saponine) non specifica la specie di Armillaria: non attribuito.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -122,6 +123,61 @@
           "li2022-35924065",
           "an2017",
           "li2021-34068650"
+        ]
+      },
+      {
+        "testo": "I melleolidi, esteri sesquiterpenici purificati dal fungo, inibiscono la 5-lipossigenasi umana (ALOX5) in provetta: agiscono come accettori di Michael sui cisteine della superficie dell'enzima e interferiscono con i complessi 5-LO/FLAP, che servono alla sintesi dei leucotrieni. Dato di laboratorio con enzima umano; non provato nell'uomo. Bersagli molecolari: 5-lipossigenasi (ALOX5), FLAP (5-LO-activating protein), Cys159 di 5-LO.",
+        "fonti": [
+          "konig2019"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride AMP, purificato dal corpo fruttifero, in cellule di carcinoma polmonare A549 in provetta fa perdere il potenziale di membrana mitocondriale, libera il citocromo c e attiva le caspasi 3 e 9, con apoptosi. Dato solo su cellule tumorali; nessun dato sull'uomo. Bersagli molecolari: potenziale di membrana mitocondriale, citocromo c, caspasi-3, caspasi-9.",
+        "fonti": [
+          "wu2012"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La frazione polisaccaridica acida AMPA, purificata dal polisaccaride grezzo, in macrofagi RAW264.7 in provetta attiva la via TLR4/MyD88/NF-κB; lo stesso lavoro riporta in topi immunosoppressi da ciclofosfamide un'espressione proteica coerente nella milza. Dato di laboratorio e animale; nessun dato sull'uomo. Bersagli molecolari: TLR4, MyD88, NF-κB.",
+        "fonti": [
+          "li2023b"
+        ]
+      },
+      {
+        "testo": "Il galattofucano AMPS-III, polisaccaride purificato dal fungo, riduce in macrofagi RAW264.7 e cellule endoteliali EAhy926 il rilascio di TNF-α e di MCP-1 (CCL2) stimolato da LPS o TNF-α. Le citochine sono letture dell'effetto; il bersaglio a monte non è descritto nel riassunto. Dato in provetta. Bersagli molecolari: TNF-α (lettura), MCP-1 / CCL2 (lettura).",
+        "fonti": [
+          "chang2018"
+        ]
+      },
+      {
+        "testo": "Estratti etanolico e acquoso del fungo (non purificati) in topi iperuricemici riducono l'acido urico sierico; secondo lo stesso riassunto, aumenta l'espressione proteica del trasportatore renale OAT1 e si riduce il CNT2 nell'intestino, mentre il GLUT9 scende con l'estratto acquoso. Il meccanismo sul bersaglio è di tipo associativo: dato animale. Bersagli molecolari: OAT1 (trasportatore anionico renale), CNT2 (trasportatore di nucleosidi intestinale).",
+        "fonti": [
+          "yong2018"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride AMPSc, ottenuto dal micelio e precipitato con etanolo al 70%, in topi con modello di Alzheimer indotto da AlCl3 e D-galattosio aumenta l'acetilcolina e la colina acetiltransferasi (ChAT) e riduce l'acetilcolinesterasi (AChE) nel siero e nell'ipotalamo. Dato animale. Bersagli molecolari: acetilcolinesterasi (AChE), colina acetiltransferasi (ChAT).",
+        "fonti": [
+          "an2017"
+        ]
+      },
+      {
+        "testo": "Il liquido di fermentazione del micelio (non purificato), in ratti con insonnia da p-clorofenilalanina, aumenta il contenuto di serotonina (5-idrossitriptamina) nell'ippocampo e l'espressione dei recettori 5-HT1A e 5-HT2A. Dato animale; il riassunto non descrive il meccanismo a monte. Bersagli molecolari: serotonina (5-HT), recettore 5-HT1A, recettore 5-HT2A.",
+        "fonti": [
+          "yao2022"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride AMMP, frazione purificata dal micelio, in cellule HepG2 resistenti all'insulina in provetta regola l'espressione di geni chiave della via PI3K/Akt. Dato di laboratorio; nessun dato sull'uomo. Bersagli molecolari: via di segnale PI3K/Akt.",
+        "fonti": [
+          "tan2026"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride AMMP, frazione purificata dal micelio, inibisce in modo moderato e competitivo-reversibile in provetta gli enzimi α-amilasi e α-glucosidasi, con potenza inferiore all'acarbosio. Dato su enzimi isolati; non è un effetto dimostrato nell'uomo. Bersagli molecolari: α-amilasi, α-glucosidasi.",
+        "fonti": [
+          "tan2026"
         ]
       }
     ],
