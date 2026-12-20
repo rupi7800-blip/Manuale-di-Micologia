@@ -64,7 +64,8 @@
     "Studi sull'uomo: nessuno studio randomizzato controllato, osservazionale o caso clinico trovato.",
     "Numero di animali non riportato nei riassunti degli studi sul ratto.",
     "Altri studi trovati (polisaccaridi, prebiotici in vitro, inibizione di enzimi, enzimi ligninolitici) non sono stati verificati su PubMed e non sono usati.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -103,6 +104,42 @@
           "khine2021"
         ],
         "onco": true
+      },
+      {
+        "testo": "In provetta, l'estratto in cloroformio/metanolo (CME) del fungo inibisce l'α-glucosidasi più dell'estratto acquoso (AE); l'AE inibisce la lipasi con IC50 di 22,28 ± 0,65 μg/mL, contro 2,28 μg/mL del farmaco di riferimento orlistat. L'α-amilasi non è inibita in modo rilevante. Sono estratti grezzi, non composti purificati; la parte del fungo non è indicata nel riassunto. Bersagli molecolari: α-glucosidasi, lipasi.",
+        "fonti": [
+          "abiodun2022"
+        ]
+      },
+      {
+        "testo": "Nei ratti Sprague-Dawley trattati per 28 giorni con estratto acquoso di micelio a 250 e 500 mg/kg, l'attività della glutatione perossidasi aumenta nel siero e nel fegato, mentre la xantina ossidasi cala con 500 mg/kg. Sono attività enzimatiche misurate, non la prova di un bersaglio diretto. Bersagli molecolari: xantina ossidasi, glutatione perossidasi.",
+        "fonti": [
+          "omar2015"
+        ]
+      },
+      {
+        "testo": "Nei ratti con ulcera gastrica, l'estratto acquoso di micelio a 250 mg/kg protegge la mucosa; il riassunto lega la guarigione a una minore NF-κB nei tessuti. È un'associazione misurata, non una dimostrazione di causa; l'IL-1β sierica è un marcatore e non un bersaglio. Il riassunto non indica il numero di animali. Fonte: Lentinus squarrosulus (Mont.). Bersagli molecolari: NF-κB.",
+        "fonti": [
+          "omar2011"
+        ]
+      },
+      {
+        "testo": "In provetta, un glucano isolato dall'estratto alcalino del corpo fruttifero (β-glucano purificato, non l'estratto intero) attiva macrofagi, splenociti e timociti alla concentrazione ottimale di 10 μg/mL. Il riassunto non nomina recettori né vie di segnale. Fonte: Lentinus squarrosulus (Mont.) Singer.",
+        "fonti": [
+          "bhunia2011"
+        ]
+      },
+      {
+        "testo": "In provetta, un idrolizzato proteico del fungo (miscela di peptidi sotto 6,5 kDa, non un composto puro) inibisce la tirosinasi come i controlli positivi acido kojico e un peptide di semi di cotogna. Il peptide LILGGSSS, identificato nell'idrolizzato, interagisce con la tirosinasi con legami a idrogeno su residui specifici; il metodo non è descritto nel riassunto. Bersagli molecolari: tirosinasi.",
+        "fonti": [
+          "kriangkrai2024"
+        ]
+      },
+      {
+        "testo": "In provetta, la polvere digerita del fungo (frazione resistente alla digestione) favorisce batteri probiotici come Bifidobacterium e, nelle feci di cinque volontari, riduce il rapporto Firmicutes/Bacteroidetes. Non è un bersaglio molecolare: è un effetto sulla flora intestinale, misurato in provetta.",
+        "fonti": [
+          "ayimbila2022"
+        ]
       }
     ],
     "studi": [

@@ -87,7 +87,8 @@
     "Nomi italiano, cinese e giapponese: non confermati.",
     "Studi sull'uomo: nessuno studio con la sola specie; l'unico studio (aperto, senza gruppo di controllo, 119 pazienti con sinusite) riguarda una combinazione omeopatica con Luffa operculata e dicromato di potassio.",
     "Tossicità: nessun dato di tossicità acuta o a dosi ripetute sulla specie; gravidanza, bambini, insufficienza epatica o renale non studiati.",
-    "Dosi e numero di animali spesso non riportati nei riassunti; fonti lette solo come riassunto; di 144 record PubMed ne è stata letta una parte (i primi 40 più ricerche tematiche)."
+    "Dosi e numero di animali spesso non riportati nei riassunti; fonti lette solo come riassunto; di 144 record PubMed ne è stata letta una parte (i primi 40 più ricerche tematiche).",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -174,6 +175,36 @@
         "testo": "Per l'attività contro il micobatterio della tubercolosi, uno studio in vitro propone il legame di acido stictico e fukinanolide A all'enzima FabG4 (simulazione al computer); il lavoro ha ricevuto una correzione pubblicata.",
         "fonti": [
           "nguyen2026-41704445"
+        ]
+      },
+      {
+        "testo": "Nei talli interi essiccati in laboratorio (non in provetta), la riduzione del GSSG a GSH si correla al ripristino dell'attività della glucosio-6-fosfato deidrogenasi (G6PDH), enzima della via del pentoso fosfato; L. pulmonaria recupera il GSH solo con reidratazione in acqua liquida. È un meccanismo fisiologico di tolleranza alla disidratazione, non un effetto dopo l'assunzione. Lo studio confronta tre specie di licheni (nel riassunto la specie è indicata come «L. pulmonaria»), quindi la correlazione riguarda il gruppo. Bersagli molecolari: glucosio-6-fosfato deidrogenasi (G6PDH).",
+        "fonti": [
+          "kranner2002"
+        ]
+      },
+      {
+        "testo": "Nei talli disidratati al buio, la violaxantina de-epossidasi si attiva solo dopo una disidratazione lenta e produce zeaxantina, che impedisce la fotoinibizione quando il tallo viene illuminato dopo la reidratazione. È un meccanismo fisiologico di protezione, non un effetto d'uso. Modello: talli interi in laboratorio, non in provetta. Bersagli molecolari: violaxantina de-epossidasi.",
+        "fonti": [
+          "fernandezmarin2010"
+        ]
+      },
+      {
+        "testo": "Nei talli disidratati, l'inattivazione del fotosistema II si accompagna a una forte riduzione della fluorescenza basale (F0), cioè a una dissipazione termica dell'energia che aumenta la fototolleranza. Il riassunto non identifica la molecola che causa la dissipazione, oltre a un complesso pigmento-proteina. È un meccanismo fisiologico, misurato su talli interi in laboratorio, non in provetta. Bersagli molecolari: fotosistema II (PSII).",
+        "fonti": [
+          "heber2010"
+        ]
+      },
+      {
+        "testo": "Nei talli in laboratorio, esposizione a UV-B e disidratazione inducono geni per enzimi antiossidanti, proteine da shock termico ed enzimi del metabolismo secondario. Il riassunto non nomina bersagli specifici, quindi il campo resta vuoto. Meccanismo fisiologico di tolleranza allo stress, ottenuto con analisi del trascrittoma su talli in laboratorio, non in provetta.",
+        "fonti": [
+          "leksin2026"
+        ]
+      },
+      {
+        "testo": "Nel ratto con ulcera da indometacina, l'alcol rizonilico, composto purificato isolato dall'estratto acetonico di L. pulmonaria, riduce l'attività gastrica della mieloperossidasi (MPO). Gli autori attribuiscono l'effetto gastroprotettivo alle proprietà antiossidanti e alla riduzione dell'infiltrazione dei neutrofili (questi ultimi non sono un bersaglio molecolare). Nello stesso studio la rizonaldeide, un altro composto, aumenta le lesioni. Bersagli molecolari: mieloperossidasi (MPO).",
+        "fonti": [
+          "atalay2015"
         ]
       }
     ],

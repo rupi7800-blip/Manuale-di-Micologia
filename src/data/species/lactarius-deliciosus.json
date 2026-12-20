@@ -51,7 +51,8 @@
     "Radiocesio: nessuno studio specifico per L. deliciosus trovato.",
     "Mercurio specifico per L. deliciosus: valore non presente nel riassunto letto.",
     "Allergia a L. deliciosus: nessuna fonte trovata; interazioni con farmaci non cercate né documentate.",
-    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati."
+    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -109,6 +110,66 @@
           "dong2024-39187112"
         ],
         "onco": true
+      },
+      {
+        "testo": "La frazione polisaccaridica purificata LDP-1 (corpi fruttiferi di esemplari selvatici), in provetta su cellule RAW 264.7, fa degradare IκB-α e aumentare NF-κB nel nucleo, cioè attiva la via NF-κB; il recettore a monte non è riportato. Le citochine TNF-α, IL-1β e IL-6 sono marcatori dell'effetto, non bersagli. Bersagli molecolari: via di segnale NF-κB, IκB-α.",
+        "fonti": [
+          "cheng2019"
+        ]
+      },
+      {
+        "testo": "Nei topi con tumore trapiantato, il polisaccaride purificato LDP agisce tramite il microbiota intestinale (aumento di Lactobacillus e della biosintesi di zeatina mediata dall'adenina) e antagonizza in modo competitivo il recettore A2A, con più attività di linfociti T CD4+ e CD8+; è un modello animale, non umano. Bersagli molecolari: recettore A2A.",
+        "fonti": [
+          "dong2024-39187112"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride LDG-B (16 kDa, dai corpi fruttiferi), in provetta su macrofagi e cellule B, nell'analisi KEGG arricchisce le vie MAPK, JAK-STAT e NF-κB: sono vie predette dal trascrittoma, non bersagli dimostrati nel riassunto. Bersagli molecolari: via MAPK (predetta), via JAK-STAT (predetta), via NF-κB (predetta).",
+        "fonti": [
+          "hou2016"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride LDG-A, con attività antitumorale nel topo, nell'analisi trascrittomica dei macrofagi arricchisce le vie JAK-STAT, MAPK, delle chemochine, VEGF e TGF-β: sono vie arricchite dai dati, non bersagli dimostrati. Il modello è l'analisi su cellule (macrofagi e cellule B), non precisato nel riassunto. Bersagli molecolari: via JAK-STAT (arricchita), via MAPK (arricchita), via delle chemochine (arricchita), via VEGF (arricchita), via TGF-β (arricchita).",
+        "fonti": [
+          "hou2019"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Estratti metanolico ed etanolico di L. deliciosus (non purificati, nessun composto indicato), in provetta su cellule MCF-7, abbassano i geni glicolitici e del ciclo di Krebs e invertono l'effetto Warburg, con arresto G0/G1 e apoptosi. Il bersaglio a monte non è riportato nel riassunto. Bersagli molecolari: SLC2A1 (GLUT1), HK2, IDH1, OGDH.",
+        "fonti": [
+          "gulum2026"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto ottenuto con microonde e solventi eutettici (LDE, non purificato) in provetta su cellule Caco-2 aumenta l'attività della caspasi-3, con alterazione del potenziale mitocondriale, insieme ad arresto G0/G1 e apoptosi. Bersagli molecolari: caspasi-3.",
+        "fonti": [
+          "bidooki2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Lo stesso estratto LDE (non purificato), in provetta su cellule Caco-2, riduce l'espressione di NOS2 (sintasi dell'ossido nitrico inducibile) e i livelli di ROS: effetto antinfiammatorio e antiossidante, senza un bersaglio a monte indicato. Bersagli molecolari: NOS2.",
+        "fonti": [
+          "bidooki2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei ratti con danno epatorenale da CCl4, la supplementazione con L. deliciosus attenua le lesioni di fegato e rene; è un modello animale. Il riassunto non riporta bersagli molecolari: sono misurati marcatori (MPO, ADA; nell'altro studio SOD, GSH, MDA, GST), che non sono bersagli.",
+        "fonti": [
+          "dogan2022",
+          "hasar2020"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride purificato LDP-CP (dal micelio) protegge in provetta le cellule PC12 dal danno ossidativo da H2O2, con migliore vitalità e livelli di LDH, SOD e GSH; questi sono marcatori, e il bersaglio a monte non è nel riassunto.",
+        "fonti": [
+          "li2022-35487375"
+        ]
       }
     ],
     "studi": [

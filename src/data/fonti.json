@@ -21209,5 +21209,295 @@
     "doi": "10.1016/j.jep.2025.119417",
     "pmid": "39884483",
     "verifica": "pubmed"
+  },
+  {
+    "id": "hou2016",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hou Y, Liu L, Ding X, Zhao D, Hou W. Structure elucidation, proliferation effect on macrophage and its mechanism of a new heteropolysaccharide from Lactarius deliciosus Gray. Carbohydr Polym. 2016;152:648-657.",
+    "anno": "2016",
+    "doi": "10.1016/j.carbpol.2016.07.064",
+    "pmid": "27516315",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hasar2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hasar S, Dogan A, Demirel K. Determination of Tissue Protective and Antioxidant Activities of Two Medicinal Mushrooms from Turkey against CCl4-lnduced Experimental Oxidative Stress in Rats. Int J Med Mushrooms. 2020;22(7):671-681.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020035054",
+    "pmid": "32865924",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jen2024-39057342",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jen CI, Ng LT. Physicochemical Properties of Different Sulfated Polysaccharide Components from Laetiporus sulphureus and Their Anti-Proliferative Effects on MDA-MB-231 Breast Cancer Cells. J Fungi (Basel). 2024;10(7).",
+    "anno": "2024",
+    "doi": "10.3390/jof10070457",
+    "pmid": "39057342",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tateno2003",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tateno H, Goldstein IJ. Molecular cloning, expression, and characterization of novel hemolytic lectins from the mushroom Laetiporus sulphureus, which show homology to bacterial toxins. J Biol Chem. 2003;278(42):40455-63.",
+    "anno": "2003",
+    "doi": "10.1074/jbc.M306836200",
+    "pmid": "12900403",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "he2026-42134124",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "He J, Chen H, Wei Z, Xu Y, Liu S, Wei Q, et al. Unveiling the antioxidant potential of a Laetiporus sulphureus peptide fraction: from Nrf2/HO-1-mediated cytoprotection to in silico screening of novel candidates. Food Chem. 2026;518:149605.",
+    "anno": "2026",
+    "doi": "10.1016/j.foodchem.2026.149605",
+    "pmid": "42134124",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2022-36619719",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang D, Jia Y, Sun X, et al. The Dectin-1 Receptor Signaling Pathway Mediates the Remyelination Effect of Lentinan through Suppression of Neuroinflammation and Conversion of Microglia. J Immunol Res. 2022;2022:3002304.",
+    "anno": "2022",
+    "doi": "10.1155/2022/3002304",
+    "pmid": "36619719",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wangk2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang K, Liu Y, Zhang Z, et al. Insights into oral lentinan immunomodulation: Dectin-1-mediated lymphatic transport from Peyer's patch M cells to mononuclear phagocytes. Carbohydr Polym. 2024;346:122586.",
+    "anno": "2024",
+    "doi": "10.1016/j.carbpol.2024.122586",
+    "pmid": "39245482",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu2019-30472806",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Zhao J, Zhao Y, et al. Therapeutic effects of lentinan on inflammatory bowel disease and colitis-associated cancer. J Cell Mol Med. 2019;23(2):750-760.",
+    "anno": "2019",
+    "doi": "10.1111/jcmm.13897",
+    "pmid": "30472806",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ahn2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ahn H, Jeon E, Kim JC, et al. Lentinan from shiitake selectively attenuates AIM2 and non-canonical inflammasome activation while inducing pro-inflammatory cytokine production. Sci Rep. 2017;7(1):1314.",
+    "anno": "2017",
+    "doi": "10.1038/s41598-017-01462-4",
+    "pmid": "28465544",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhou2009",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou LD, Zhang QH, Zhang Y, et al. The shiitake mushroom-derived immuno-stimulant lentinan protects against murine malaria blood-stage infection by evoking adaptive immune-responses. Int Immunopharmacol. 2009;9(4):455-462.",
+    "anno": "2009",
+    "doi": "10.1016/j.intimp.2009.01.010",
+    "pmid": "19189863",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen2016-27093515",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen Q, Peng H, Dong L, et al. Activation of the NRF2-ARE signalling pathway by the Lentinula edodes polysaccharose LNT alleviates ROS-mediated cisplatin nephrotoxicity. Int Immunopharmacol. 2016;36:1-8.",
+    "anno": "2016",
+    "doi": "10.1016/j.intimp.2016.04.007",
+    "pmid": "27093515",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "xu2016-27353254",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu H, Zou S, Xu X, et al. Anti-tumor effect of β-glucan from Lentinus edodes and the underlying mechanism. Sci Rep. 2016;6:28802.",
+    "anno": "2016",
+    "doi": "10.1038/srep28802",
+    "pmid": "27353254",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yukawa2012",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yukawa H, Ishikawa S, Kawanishi T, et al. Direct cytotoxicity of Lentinula edodes mycelia extract on human hepatocellular carcinoma cell line. Biol Pharm Bull. 2012;35(7):1014-1021.",
+    "anno": "2012",
+    "doi": "10.1248/bpb.b110657",
+    "pmid": "22791146",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wangj2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Li W, Huang X, et al. A polysaccharide from Lentinus edodes inhibits human colon cancer cell proliferation and suppresses tumor growth in athymic nude mice. Oncotarget. 2017;8(1):610-623.",
+    "anno": "2017",
+    "doi": "10.18632/oncotarget.13481",
+    "pmid": "27888812",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wangx2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Wang W, Wang L, et al. Lentinan modulates intestinal microbiota and enhances barrier integrity in a piglet model challenged with lipopolysaccharide. Food Funct. 2019;10(1):479-489.",
+    "anno": "2019",
+    "doi": "10.1039/c8fo02438c",
+    "pmid": "30638239",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "abiodun2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Abiodun OO, Alege AM, Ezurike PU, Nkumah A, Adelowo O, Oke TA. Lentinus squarrosulus Mont. Mushroom: Molecular Identification, In vitro Anti-Diabetic, Anti-Obesity, and Cytotoxicity Assessment. Turk J Pharm Sci. 2022;19(6):642-648.",
+    "anno": "2022",
+    "doi": "10.4274/tjps.galenos.2021.72798",
+    "pmid": "36544286",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "bhunia2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bhunia SK, Dey B, Maity KK, Patra S, Mandal S, Maiti S, et al. Isolation and characterization of an immunoenhancing glucan from alkaline extract of an edible mushroom, Lentinus squarrosulus (Mont.) Singer. Carbohydr Res. 2011;346(13):2039-44.",
+    "anno": "2011",
+    "doi": "10.1016/j.carres.2011.05.029",
+    "pmid": "21722881",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kriangkrai2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kriangkrai W, Kantasa T, Sagasae W, Inpad C, Kaewkong W, Roytrakul S, et al. Discovery of superior bioactive peptides of two edible Lentinus mushrooms protein hydrolysate in biological activities: tyrosinase inhibitory and antioxidant activity. Food Sci Biotechnol. 2024;33(13):3105-3117.",
+    "anno": "2024",
+    "doi": "10.1007/s10068-024-01563-7",
+    "pmid": "39220303",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ayimbila2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ayimbila F, Siriwong S, Nakphaichit M, Keawsompong S. In vitro gastrointestinal digestion of Lentinus squarrosulus powder and impact on human fecal microbiota. Sci Rep. 2022;12(1):2655.",
+    "anno": "2022",
+    "doi": "10.1038/s41598-022-06648-z",
+    "pmid": "35173256",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "veeraperumal2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Veeraperumal S, Qiu HM, Tan CS, Ng ST, et al. Restitution of epithelial cells during intestinal mucosal wound healing: The effect of a polysaccharide from the sclerotium of Lignosus rhinocerotis (Cooke) Ryvarden. J Ethnopharmacol. 2021 (volume e pagine non disponibili nei metadati PubMed).",
+    "anno": "2021",
+    "doi": "10.1016/j.jep.2021.114024",
+    "pmid": "33727110",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wu2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu B, Wang Y, Zeng L, Li W, et al. Comparative Analysis of the Metabolites and Biological Activity of Cultivated and Wild Lignosus rhinocerotis. Biomed Res Int. 2022 (volume e pagine non disponibili nei metadati PubMed).",
+    "anno": "2022",
+    "doi": "10.1155/2022/5752575",
+    "pmid": "36164453",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tan2022-36374978",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tan YH, Lim CSY, Wong KH, Sabaratnam V. Cytoprotective Effects of the Tiger's Milk Mushroom Lignosus rhinocerotis (Agaricomycetes) Sclerotia against Oxidative Stress in PC12 Cells. Int J Med Mushrooms. 2022 (volume e pagine non disponibili nei metadati PubMed).",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022045352",
+    "pmid": "36374978",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lim2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lim HS, Simon SE, Yow YY, Saidur R, et al. Photoprotective activities of Lignosus rhinocerus in UV-irradiated human keratinocytes. J Ethnopharmacol. 2022 (volume e pagine non disponibili nei metadati PubMed).",
+    "anno": "2022",
+    "doi": "10.1016/j.jep.2022.115621",
+    "pmid": "35987413",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yahya2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yahya TSANT, Azmi NC, Yee FS, Chyang PJ, et al. The Effects of Tiger Milk Mushroom Lignosus rhinocerus TM02® (Agaricomycetes) on Leukemogenicity Tyrosine Kinase Cell Lines. Int J Med Mushrooms. 2024 (volume e pagine non disponibili nei metadati PubMed).",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024052325",
+    "pmid": "38505903",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "bushra2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bushra SMR, Safuan S, Abu Bakar R, Lima MA, et al. Structural elucidation and anti-asthmatic effects of semi-crystalline polysaccharides from Lignosus rhinocerotis (Cooke) Ryvarden. Int J Biol Macromol. 2025 (volume e pagine non disponibili nei metadati PubMed).",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.140103",
+    "pmid": "39842582",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kuang2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kuang TA, David P, Kushairi N, Nallathamby N, et al. Association of Brain-Derived Neurotrophic Factor with Neurite Outgrowth in HT-22 Hippocampal Neurons Stimulated by Medicinal Mushrooms Hericium erinaceus and Lignosus rhinocerotis (Agaricomycetes). Int J Med Mushrooms. 2026 (volume e pagine non disponibili nei metadati PubMed).",
+    "anno": "2026",
+    "doi": "10.1615/IntJMedMushrooms.2026063851",
+    "pmid": "42868556",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kranner2002",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kranner I. Glutathione status correlates with different degrees of desiccation tolerance in three lichens. New Phytol. 2002;154(2):451-460.",
+    "anno": "2002",
+    "doi": "10.1046/j.1469-8137.2002.00376.x",
+    "pmid": "33873437",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "fernandezmarin2010",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Fernández-Marín B, Becerril JM, García-Plazaola JI. Unravelling the roles of desiccation-induced xanthophyll cycle activity in darkness: a case study in Lobaria pulmonaria. Planta. 2010;231(6):1335-1342.",
+    "anno": "2010",
+    "doi": "10.1007/s00425-010-1129-6",
+    "pmid": "20229251",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "heber2010",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Heber U, Bilger W, Türk R, Lange OL. Photoprotection of reaction centres in photosynthetic organisms: mechanisms of thermal energy dissipation in desiccated thalli of the lichen Lobaria pulmonaria. New Phytol. 2010;185(2):459-470.",
+    "anno": "2010",
+    "doi": "10.1111/j.1469-8137.2009.03064.x",
+    "pmid": "19863730",
+    "verifica": "pubmed"
   }
 ]

@@ -86,7 +86,8 @@
     "Studi sull'uomo: nessuno trovato.",
     "Nome cinese, famiglia e autore del basionimo: non confermati.",
     "Gran parte degli studi nigeriani viene da un solo gruppo di ricerca con il modello del tetracloruro di carbonio.",
-    "Fonti lette solo come riassunto; la letteratura PubMed è più ampia (oltre 100 voci per Pleurotus tuber-regium) e ne ho letta una parte."
+    "Fonti lette solo come riassunto; la letteratura PubMed è più ampia (oltre 100 voci per Pleurotus tuber-regium) e ne ho letta una parte.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -147,6 +148,25 @@
           "okolo2020b",
           "okolo2018",
           "abdullah2022a"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In topi con colite da DSS, il polisaccaride estratto dal micelio (PTRP; purificazione non descritta nel riassunto) riduce le citochine pro-infiammatorie e l'attività della mieloperossidasi, aumenta la capacità antiossidante e modifica il microbiota intestinale, con più acidi grassi a catena corta. Il riassunto non nomina recettori, enzimi o vie di segnale: bersagli non determinati. Dato animale. La fonte scrive la specie come Pleurotus tuber-regium.",
+        "fonti": [
+          "mo2024"
+        ]
+      },
+      {
+        "testo": "Nei ratti diabetici indotti con streptozotocina e dieta grassa, i polisaccaridi estratti da tre ceppi (20 mg/kg per 8 settimane; purificazione non descritta) riducono glicemia a digiuno e HbA1c, ripristinano l'insulina e abbassano i lipidi plasmatici. Nel fegato riducono la malondialdeide e ripristinano le attività di superossido dismutasi e glutatione perossidasi: sono misure di marcatori, non bersagli dimostrati, quindi bersagli vuoti. Dato animale. La fonte scrive la specie come Pleurotus tuber-regium.",
+        "fonti": [
+          "huang2012"
+        ]
+      },
+      {
+        "testo": "In provetta, sulle cellule di mammella MDA-MB-231, la frazione proteica PS60 dello sclerozio (non purificata; separata in tre picchi Q1, Q2 e Q3 per cromatografia) è citotossica con IC50 sotto 1 µg/mL. Le proteine identificate come citotossiche sono una chinesina simile e la cheratina di tipo 1 citoscheletrica: il riassunto non indica il bersaglio di queste proteine, quindi bersagli vuoti. Dato in provetta, non in vivo. La fonte scrive la specie come Pleurotus tuber-regium.",
+        "fonti": [
+          "abdullah2022b"
         ],
         "onco": true
       }

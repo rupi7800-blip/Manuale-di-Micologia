@@ -67,7 +67,8 @@
     "Fonti classiche cinesi e giapponesi sull'uso medicinale: non verificate.",
     "Habitat e substrato naturali non verificati su fonti lette.",
     "Il kanji e il nome cinese sono forme standard, da confermare.",
-    "Interazioni: non sono state trovate su PubMed segnalazioni sul legame dell'AHCC con gli enzimi epatici del citocromo P450; l'assenza di risultati non esclude interazioni con farmaci."
+    "Interazioni: non sono state trovate su PubMed segnalazioni sul legame dell'AHCC con gli enzimi epatici del citocromo P450; l'assenza di risultati non esclude interazioni con farmaci.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -105,6 +106,70 @@
           "merchandreyes2023"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il lentinano purificato attiva il recettore dectin-1: nel modello animale di demielinizzazione l'effetto rimielinizzante scompare con la laminarina, inibitore specifico di dectin-1. Il riassunto non dettaglia le prove in provetta sulla microglia. La fonte scrive «Lentinus edodes». Bersagli molecolari: recettore dectin-1.",
+        "fonti": [
+          "zhang2022-36619719"
+        ]
+      },
+      {
+        "testo": "Dopo somministrazione orale il lentinano purificato è captato dalle cellule M delle placche di Peyer, e il recettore dectin-1 media la sua presa da parte dei fagociti mononucleati. Dati in provetta e in vivo, con specie animale non precisata. Il riassunto indica solo «lentinan», senza specie. Bersagli molecolari: recettore dectin-1.",
+        "fonti": [
+          "wangk2024"
+        ]
+      },
+      {
+        "testo": "Nel topo con colite indotta da DSS e nel modello di cancro colorettale associato alla colite, il lentinano riduce l'infiammazione; l'effetto è ipotizzato come inibizione della via TLR4/NF-κB («possibly» nel riassunto, quindi non dimostrato). Il riassunto indica solo «lentinan», senza specie. L'articolo ha un Corrigendum (PMID 36588279) il cui contenuto non è consultabile. Bersagli molecolari: TLR4, NF-κB.",
+        "fonti": [
+          "liu2019-30472806"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il lentinano da shiitake inibisce selettivamente l'attivazione dell'inflammasoma AIM2 nei macrofagi murini in provetta, e riduce la morte da LPS nel topo con inflammasoma non canonico. La fonte scrive «Lentinula edodes». Il meccanismo TLR4 riportato nello stesso lavoro è descritto come aumento di citochine e geni dell'inflammasoma, non come inibizione. Bersagli molecolari: inflammasoma AIM2.",
+        "fonti": [
+          "ahn2017"
+        ]
+      },
+      {
+        "testo": "Nel topo infettato da Plasmodium yoelii, il lentinano aumenta l'espressione di TLR2 e TLR4 sulle cellule dendritiche, che maturano e producono IL-12, e riduce i linfociti T regolatori; il dato è in provetta e nel topo. La fonte scrive «Lentinus edodes». Bersagli molecolari: TLR2, TLR4.",
+        "fonti": [
+          "zhou2009"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride LNT (lentinano, dichiarato «Lentinula edodes» nella fonte) attiva Nrf2 e il suo trasferimento nel nucleo in cellule renali HK-2 in provetta, con induzione di HO-1 e NQO1; nel topo riduce la nefrotossicità da cisplatino. Bersagli molecolari: Nrf2.",
+        "fonti": [
+          "chen2016-27093515"
+        ]
+      },
+      {
+        "testo": "Il β-glucano LNT purificato da Lentinus edodes (la fonte usa questo nome) attiva la via apoptotica caspasi-dipendente nel topo con tumore S-180, e la via p53 nelle cellule in provetta. Non è chiaro dal riassunto quanto delle due vie sia diretto sul tumore. Bersagli molecolari: p53, caspasi-3, caspasi-9, Bcl-2.",
+        "fonti": [
+          "xu2016-27353254"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Una frazione polisaccaridica (LEP) di estratto di micelio di Lentinula edodes induce apoptosi in cellule HepG2 in provetta, con prevalenza della via dei recettori di morte. Non è dichiarato che si tratti di AHCC; si tratta di estratto o frazione, non di composto purificato. Bersagli molecolari: caspasi-3, caspasi-8, via dei recettori di morte.",
+        "fonti": [
+          "yukawa2012"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride acquoso SLNT (frazione estratta in acqua da Lentinus edodes) induce apoptosi in cellule HT-29 in provetta con attivazione di caspasi-3, -8 e -9 e riduzione di NF-κB; nel topo nudo riduce la crescita tumorale. Non è un composto purificato. Bersagli molecolari: caspasi-3, caspasi-8, caspasi-9, NF-κB.",
+        "fonti": [
+          "wangj2017"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei suinetti con endotossina (LPS) il lentinano attenua la segnalazione infiammatoria intestinale di TLR4 e NOD. Dato animale. Il riassunto indica «mushroom polysaccharide» senza nominare la specie, quindi l'attribuzione a Lentinula edodes resta da confermare. Bersagli molecolari: TLR4, NOD.",
+        "fonti": [
+          "wangx2019"
+        ]
       }
     ],
     "studi": [

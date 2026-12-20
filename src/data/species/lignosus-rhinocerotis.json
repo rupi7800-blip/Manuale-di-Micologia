@@ -116,7 +116,8 @@
     "Uso tradizionale in medicina cinese, in Kampo o coreana: nessuna fonte primaria; uso presso gli Orang Asli: nessuna fonte etnografica primaria letta.",
     "Oncologia: nessuno studio clinico su pazienti con tumore attivo; l'unico studio sull'uomo riguarda donne in remissione e valuta la qualità di vita.",
     "Habitat e substrato naturali non documentati; contaminanti (metalli pesanti, micotossine) nei prodotti commerciali non trovati; interazioni e gravidanza non valutate.",
-    "Cognizione: nessuno studio umano; il dato sull'asma nell'uomo, citato da una rassegna, non è stato rintracciato in PubMed."
+    "Cognizione: nessuno studio umano; il dato sull'asma nell'uomo, citato da una rassegna, non è stato rintracciato in PubMed.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -152,6 +153,63 @@
         "testo": "Lo sclerozio imita in cellule PC12 l'attività del fattore di crescita nervoso nella crescita dei neuriti (studio in vitro).",
         "fonti": [
           "seow2015"
+        ]
+      },
+      {
+        "testo": "Nei macrofagi RAW264.7 stimolati con LPS, il pretrattamento con l'estratto a freddo (CWE) e con le frazioni ad alto e medio peso molecolare di TM02 riduce l'attività della COX-2 (in provetta; estratti e frazioni grezzi, non purificati). La fonte usa la grafia «Lignosus rhinocerus». Il razionale dello studio è il legame tra COX-2, metastasi e resistenza all'apoptosi; questi esiti non sono misurati. Bersagli molecolari: COX-2 (ciclossigenasi-2).",
+        "fonti": [
+          "ng2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il β-glucano estratto con enzimi dallo sclerozio (composto purificato, dichiarato come β-glucano) promuove migrazione e proliferazione di cellule epiteliali intestinali IEC-6 in provetta e ne aumenta l'espressione proteica di Cdc42, Rac1, RhoA e Par-3; gli autori concludono per l'attivazione della via dipendente da Rho. Bersagli molecolari: Cdc42, Rac1, RhoA, Par-3, via di segnale Rho.",
+        "fonti": [
+          "veeraperumal2021"
+        ]
+      },
+      {
+        "testo": "Nelle cellule MRC-5 stimolate con LPS, la frazione polisaccaridica della forma selvatica (PLRW) attenua il danno e riduce la risposta infiammatoria inibendo la via NLRP3 (in provetta; polisaccaridi estratti, non purificati). La fonte usa la grafia «Lignosus rhinocerotis»; il riassunto non indica un effetto in vivo e il confronto con la forma coltivata riguarda l'attività antiossidante e antinfiammatoria in provetta. Bersagli molecolari: NLRP3.",
+        "fonti": [
+          "wu2022"
+        ]
+      },
+      {
+        "testo": "Nelle cellule PC12 esposte a H2O2, gli estratti acquoso ed etanolico di sclerozio riducono l'attività di caspasi-3/7 nel modello di co-trattamento, pur non riducendo la formazione di ROS (in provetta; estratti grezzi; origine della cultivar non specificata nel riassunto). Bersagli molecolari: caspasi-3/7.",
+        "fonti": [
+          "tan2022-36374978"
+        ]
+      },
+      {
+        "testo": "Nelle cellule HaCaT irradiate con UVB, l'estratto metanolico della cultivar coltivata TM02 aumenta l'espressione delle proteine BCL-2 e BCL-XL e riduce il rilascio di citocromo c dai mitocondri; aumenta anche l'espressione genica di REV1 e SPINK5, legati alla riparazione del DNA e alla barriera cutanea (in provetta; estratto grezzo, non purificato). La fonte usa la grafia «Lignosus rhinocerus». Bersagli molecolari: BCL-2, BCL-XL, citocromo c (rilascio mitocondriale), REV1, SPINK5.",
+        "fonti": [
+          "lim2022"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride di L. rhinocerotis degradato con ultrasuoni e H2O2/Vc (U-H/V), non il polisaccaride nativo, inibisce la proliferazione di cellule HepG2 inducendo apoptosi (in provetta; polisaccaride modificato dal trattamento, non nativo). I bersagli molecolari non sono identificati nel riassunto.",
+        "fonti": [
+          "cai2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nelle cellule Ba/F3 che esprimono MPL W515L o BCR/ABL, l'estratto a freddo della cultivar TM02 (CWE) riduce la migrazione cellulare del 49,5% e del 67,5% alle concentrazioni di 125 e 500 µg/mL (in provetta; estratto grezzo). Il riassunto non chiarisce l'abbinamento tra concentrazione e linea cellulare, e i bersagli a monte non sono identificati.",
+        "fonti": [
+          "yahya2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi BALB/c con asma allergica da ovalbumina, il polisaccaride semicristallino LRP riduce l'espressione genica dell'iNOS nel polmone (animale; polisaccaride purificato e caratterizzato; origine della materia prima non specificata nel riassunto). Gli autori dichiarano che i meccanismi precisi restano da chiarire. Bersagli molecolari: iNOS (ossido nitrico sintasi inducibile).",
+        "fonti": [
+          "bushra2025"
+        ]
+      },
+      {
+        "testo": "Nelle cellule HT-22 di ippocampo di topo, l'estratto acquoso caldo di sclerozio aumenta l'espressione dell'mRNA e della proteina BDNF e favorisce la crescita dei neuriti (in provetta; estratto grezzo). La fonte studia anche Hericium erinaceus; i dati sul Lignosus rhinocerotis sono riportati separatamente. Bersagli molecolari: BDNF.",
+        "fonti": [
+          "kuang2026"
         ]
       }
     ],

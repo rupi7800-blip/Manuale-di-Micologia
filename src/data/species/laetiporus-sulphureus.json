@@ -74,7 +74,8 @@
     "Studi sull'uomo: nessuno (RCT, osservazionali) trovato.",
     "Sicurezza: reazioni gastrointestinali e allergiche non cercate con query specifica efficace; differenze legate al substrato (eucalipto, tasso, conifere, robinia) non documentate in PubMed.",
     "Il caso pediatrico del 1988 è senza riassunto: dose, preparazione, decorso e diagnosi non verificati.",
-    "Antimicrobico: i valori dei riassunti riguardano in parte altre specie (Agrocybe aegerita, L. conifericola): non attribuiti."
+    "Antimicrobico: i valori dei riassunti riguardano in parte altre specie (Agrocybe aegerita, L. conifericola): non attribuiti.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -126,6 +127,46 @@
           "ali2026"
         ],
         "onco": true
+      },
+      {
+        "testo": "La frazione F2 dei polisaccaridi solfati (SPS, purificata, 23,8 kDa) inibisce in provetta la segnalazione mediata da EGFR nelle cellule MDA-MB-231 (riduce la fosforilazione di ERK1/2, Akt e GSK-3β e l'attivazione di NF-κB e β-catenina), con arresto in G0/G1. Bersagli molecolari: EGFR, ERK1/2, Akt, GSK-3β, NF-κB, β-catenina.",
+        "fonti": [
+          "jen2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La stessa frazione F2 (SPS purificato) modula in provetta, nelle cellule MDA-MB-231, proteine della progressione del ciclo cellulare, dei punti di controllo e della replicazione del DNA, oltre alla via di segnale TGF-β; il riassunto non dice quali proteine siano coinvolte. Bersagli molecolari: Via di segnale TGF-β.",
+        "fonti": [
+          "jen2024-39057342"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'acido eburicoico, triterpene purificato dal fungo (non estratto), riduce in provetta nei macrofagi RAW 264.7 stimolati con LPS la fosforilazione di PI3K, Akt, mTOR e della subunità p65 di NF-κB, con calo di NO, PGE2 e citochine infiammatorie. Bersagli molecolari: PI3K, Akt, mTOR, NF-κB (subunità p65).",
+        "fonti": [
+          "wang2017"
+        ]
+      },
+      {
+        "testo": "La lectina LSL (nativa e ricombinante, purificata dal fungo) ha un dominio che lega lattosio e N-acetillattosamina e un modulo formante pori; l'emolisi è dimostrata in provetta. Il riassunto non identifica alcun recettore di membrana: la formazione di pori è un'ipotesi basata sulla somiglianza strutturale con tossine batteriche.",
+        "fonti": [
+          "tateno2003",
+          "mancheno2005"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico del micelio (estratto non purificato, composto attivo non identificato) induce in provetta, nelle cellule HepG2 e Huh7, apoptosi e blocco del ciclo cellulare; il western blot mostra aumento di Bax e caspasi-9 e -3 clivate (dati dal riassunto, non dal testo completo). Bersagli molecolari: p53, p21, p27, Bcl-2.",
+        "fonti": [
+          "demattheis2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La frazione peptidica A1 (peptidi sotto 10 kDa, ottenuti per idrolisi enzimatica del fungo; non un composto purificato) attiva in provetta la via Nrf2/HO-1 nelle cellule CAL-27 esposte a perossido di idrogeno, con protezione dallo stress ossidativo. I legami dei tripeptidi con Nrf2/HO-1 sono solo in silico, non dati sperimentali. Bersagli molecolari: Nrf2, HO-1.",
+        "fonti": [
+          "he2026-42134124"
+        ]
       }
     ],
     "studi": [

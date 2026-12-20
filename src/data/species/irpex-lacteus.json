@@ -63,7 +63,8 @@
     "Studi sull'uomo: nessuno studio randomizzato od osservazionale sull'effetto del fungo; solo casi clinici di infezione o colonizzazione. Nessuna revisione sistematica.",
     "Oncologia: solo studi in vitro; i valori di citotossicità di alcuni composti non sono nei riassunti letti.",
     "Numero di animali e dosi mancano nei riassunti di diversi studi sul polisaccaride: da verificare nei testi completi.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -155,6 +156,48 @@
           "wang2019-31278714",
           "ji2025",
           "ji2026"
+        ]
+      },
+      {
+        "testo": "Nel ratto con ovaio policistico indotto da letrozolo, il polisaccaride ILP (1000 mg/kg) rallenta la via del TGF-β1/Smad e riduce nell'ovaio α-SMA e CTGF, con effetti fibrotici ridotti; il riassunto segnala anche un aumento di enzimi antiossidanti, che non è un bersaglio ma un marcatore. ILP è una preparazione polisaccaridica, non purificata nel riassunto. Dato animale. Bersagli molecolari: via TGF-β1/Smad.",
+        "fonti": [
+          "zhou2023-37554783"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride purificato ILN3A (2264 kDa, secondo il riassunto) riduce nel ratto con glomerulonefrite a membrana la proteinuria e, nella corteccia renale, ripristina il livello del NF-κB; il riassunto non descrive il bersaglio a monte dell'NF-κB. Lo studio in provetta riporta che ILN3A inibisce la proliferazione delle cellule mesangiali. Dato animale, con parte in provetta. Bersagli molecolari: NF-κB.",
+        "fonti": [
+          "wang2016-26656595"
+        ]
+      },
+      {
+        "testo": "Le piridine purificate irpelactedina A (composto 1) e irpelactedina C (composto 3) inibiscono in provetta l'enzima di conversione dell'angiotensina (ACE), con IC50 di 31,49 e 80,96 µg/mL. Il riassunto riporta anche un docking molecolare che colloca il composto 1 nel sito attivo dell'ACE: è un dato in silico, non sperimentale. Il riassunto non riporta uso o effetto in vivo. Bersagli molecolari: enzima di conversione dell'angiotensina (ACE).",
+        "fonti": [
+          "yu2025-39865445"
+        ]
+      },
+      {
+        "testo": "Tre sesquiterpenoidi azulenoidi purificati (composti 3, 5 e 6) riducono in provetta l'attività dei trigliceridi, con EC50 di 43,8, 37,9 e 39,7 µmol/L, contro 37,6 µmol/L della lovastatina usata come controllo positivo. Il riassunto non indica il tipo di cellule né il bersaglio molecolare.",
+        "fonti": [
+          "liu2025-39694395"
+        ]
+      },
+      {
+        "testo": "Cinque triterpenoidi purificati (irpeksine A-E) riducono in provetta la produzione di ossido nitrico (NO) in macrofagi RAW 264.7 attivati con LPS, con IC50 da 2,2 a 19,6 µM. L'NO è un marcatore dell'infiammazione, non un bersaglio, e il riassunto non indica il bersaglio molecolare a monte: per questo bersagli è vuoto.",
+        "fonti": [
+          "tang2018"
+        ]
+      },
+      {
+        "testo": "La preparazione ILP, ricca di glucosio, galattosio e mannosio, in macrofagi RAW264.7 stimolati con LPS riduce ROS, TNF-α e IL-8 e, in un modello in provetta di barriera intestinale, modifica marcatori della via TLR4/MyD88/NF-κB. Il riassunto non dimostra un legame diretto con TLR4, quindi il bersaglio indicato è la via e non il recettore. Bersagli molecolari: via TLR4/MyD88/NF-κB.",
+        "fonti": [
+          "cheng2026-43089112"
+        ]
+      },
+      {
+        "testo": "I tre peptidi isolati (SP1, SP2, SP3) riducono in provetta la proliferazione delle cellule HK-2 indotta da TGF-β1 e nel topo con nefrite cronica riducono proteinuria, azoto ureico e danno renale. Il riassunto non indica il bersaglio a monte della via TGF-β1, quindi bersagli è vuoto. Dato animale, con parte in provetta.",
+        "fonti": [
+          "han2020"
         ]
       }
     ],
