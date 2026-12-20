@@ -19973,5 +19973,334 @@
     "pmid": "37418356",
     "verifica": "pubmed",
     "doi": "10.1371/journal.pone.0274479"
+  },
+  {
+    "id": "li2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li J, Zhong L, Zhu H, Wang F. The protective effect of cordycepin on D-galactosamine/lipopolysaccharide-induced acute liver injury. Mediators Inflamm. 2017;2017:3946706.",
+    "anno": "2017",
+    "doi": "10.1155/2017/3946706",
+    "pmid": "28522898",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2025-39689748",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Deng Y, Feng M, Chen J, Zhong M, Han Z, et al. Cordycepin extracted from Cordyceps militaris mitigated CUMS-induced depression of rats via targeting GSK3β/β-catenin signaling pathway. J Ethnopharmacol. 2025;340:119249.",
+    "anno": "2025",
+    "doi": "10.1016/j.jep.2024.119249",
+    "pmid": "39689748",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kanno2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kanno T, Tada R, Nakasone T, Okamatsu S, Iwakura Y, Tamura K, et al. Cordyceps militaris fruit body activates myeloid dendritic cells via a Dectin-1-mediated pathway. Mol Immunol. 2024;175:112-120.",
+    "anno": "2024",
+    "doi": "10.1016/j.molimm.2024.09.011",
+    "pmid": "39341081",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kanno2024b",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kanno T, Tada R, Nakasone T, Okamatsu S, Iwakura Y, Tamura K, et al. Hot Water Extract of the Caterpillar Medicinal Mushroom Cordyceps militaris (Ascomycetes) Fruiting Body Activates Myeloid Dendritic Cells through A Dectin-1-Mediated Pathway. Int J Med Mushrooms. 2024;26(12):1-10.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024055210",
+    "pmid": "39704615",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zheng2020-32730909",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng Q, Sun J, Li W, Li S, Zhang K. Cordycepin induces apoptosis in human tongue cancer cells in vitro and has antitumor effects in vivo. Arch Oral Biol. 2020;118:104846.",
+    "anno": "2020",
+    "doi": "10.1016/j.archoralbio.2020.104846",
+    "pmid": "32730909",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "gao2013",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao L, Zhang W, Sun Y, Yang Q, Ren J, Liu J, et al. Cryptoporus volvatus extract inhibits porcine reproductive and respiratory syndrome virus (PRRSV) in vitro and in vivo. PLoS One. 2013;8(5):e63767.",
+    "anno": "2013",
+    "doi": "10.1371/journal.pone.0063767",
+    "pmid": "23704937",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu2022-35215995",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Wang X, Wang J, Zhang J, Duan C, Wang J. Ergosterol Peroxide Inhibits Porcine Epidemic Diarrhea Virus Infection in Vero Cells by Suppressing ROS Generation and p53 Activation. Viruses. 2022;14(2):null.",
+    "anno": "2022",
+    "doi": "10.3390/v14020402",
+    "pmid": "35215995",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jin2003a",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin SH, Xie QM, Chen JQ. [Inhibition of Cryptoporus volvatus ferment substance on release of leukotriene B4, C4 and D4 from neutrophils in rats in vitro]. Zhejiang Da Xue Xue Bao Yi Xue Ban. 2003;32(4):292-5.",
+    "anno": "2003",
+    "doi": "10.3785/j.issn.1008-9292.2003.04.006",
+    "pmid": "12970928",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhou2022-35249872",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou L, Zhao Z, Xiong F, Chen Y, Sun Y. [Anti-tumor mechanism of sesquiterpenoids from Cryptoporus volvatus based on molecular docking]. Nan Fang Yi Ke Da Xue Xue Bao. 2022;42(1):71-77.",
+    "anno": "2022",
+    "doi": "10.12122/j.issn.1673-4254.2022.01.08",
+    "pmid": "35249872",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "deng201829274416",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Deng C, Fu H, Shang J, Chen J, Xu X. Dectin-1 mediates the immunoenhancement effect of the polysaccharide from Dictyophora indusiata. Int J Biol Macromol. 2018;109:369-74.",
+    "anno": "2018",
+    "doi": "10.1016/j.ijbiomac.2017.12.113",
+    "pmid": "29274416",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang201931449863",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Ji X, Yan M, Chen X, Kang M, Teng L, Wu X, Chen J, Deng C. Protective effect and mechanism of polysaccharide from Dictyophora indusiata on dextran sodium sulfate-induced colitis in C57BL/6 mice. Int J Biol Macromol. 2019;140:973-84.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.08.198",
+    "pmid": "31449863",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kalin2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kalın ŞN, Altay A, Budak H. Effect of evernic acid on human breast cancer MCF-7 and MDA-MB-453 cell lines via thioredoxin reductase 1: A molecular approach. J Appl Toxicol. 2023;43(8):1148-1158.",
+    "anno": "2023",
+    "doi": "10.1002/jat.4451",
+    "pmid": "36807289",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ensoy2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ensoy M, Parıltı DN, Alkan AH, İlhan KNK, Mutlu P, Dedeoğlu BG, et al. Evernic Acid: A Low-Toxic and Selective Alternative to Chemotherapeutic Agents in the Treatment of Ovarian Cancer. Arch Pharm (Weinheim). 2025;358(5):e70015.",
+    "anno": "2025",
+    "doi": "10.1002/ardp.70015",
+    "pmid": "40405479",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "fernandezmoriano2017-28450128",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fernández-Moriano C, Divakar PK, Crespo A, Gómez-Serranillos MP. Protective effects of lichen metabolites evernic and usnic acids against redox impairment-mediated cytotoxicity in central nervous system-like cells. Food Chem Toxicol. 2017;105:262-277.",
+    "anno": "2017",
+    "doi": "10.1016/j.fct.2017.04.030",
+    "pmid": "28450128",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lee2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee S, Suh YJ, Yang S, Hong DG, Ishigami A, Kim H, et al. Neuroprotective and Anti-Inflammatory Effects of Evernic Acid in an MPTP-Induced Parkinson's Disease Model. Int J Mol Sci. 2021;22(4):null.",
+    "anno": "2021",
+    "doi": "10.3390/ijms22042098",
+    "pmid": "33672606",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "pulat2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pulat S, Zhou R, Ji M, Noh MG, Ha HH, Paik MJ, et al. Atraric acid and atranorin inhibit breast cancer energy metabolism and immune evasion through PI3K/AKT/Bcl-xL. Phytomedicine. 2025;149:157560.",
+    "anno": "2025",
+    "doi": "10.1016/j.phymed.2025.157560",
+    "pmid": "41297322",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2023-36964308",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang HY, Lin X, Huang GG, Zhou R, Lei SY, Ren J, et al. Atranorin inhibits NLRP3 inflammasome activation by targeting ASC and protects NLRP3 inflammasome-driven diseases. Acta Pharmacol Sin. 2023;44(8):1687-1700.",
+    "anno": "2023",
+    "doi": "10.1038/s41401-023-01054-1",
+    "pmid": "36964308",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yokouchi2015",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yokouchi Y, Imaoka M, Niino N, Kiyosawa N, Sayama A, Jindo T. (+)-Usnic acid-induced myocardial toxicity in rats. Toxicol Pathol. 2015;43(3):424-434.",
+    "anno": "2015",
+    "doi": "10.1177/0192623313504308",
+    "pmid": "24178575",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2025-40210026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Q, Wang S, Cui L, Zhang Y, Waterhouse GIN, Sun-Waterhouse D, et al. Flammulina velutipes polysaccharide exerts immunomodulatory function involving RSAD2 to regulate the NF-κB/MAPK signaling pathway in RAW264.7 macrophage cells and in mouse spleen cells. Int J Biol Macromol. 2025;309(Pt 3):142985.",
+    "anno": "2025",
+    "pmid": "40210026",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.ijbiomac.2025.142985"
+  },
+  {
+    "id": "chen2024-38465397",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen X, Zhang J, Wang Y, Hu Q, Zhao R, Zhong L, et al. Structure and immunostimulatory activity studies on two novel Flammulina velutipes polysaccharides: revealing potential impacts of →6)-α-D-Glcp(1→ on the TLR-4/MyD88/NF-κB pathway. Food Funct. 2024;15(7):3507-3521.",
+    "anno": "2024",
+    "pmid": "38465397",
+    "verifica": "pubmed",
+    "doi": "10.1039/d3fo05468c"
+  },
+  {
+    "id": "meng2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meng Y, Yan J, Yang G, Han Z, Tai G, Cheng H, et al. Structural characterization and macrophage activation of a hetero-galactan isolated from Flammulina velutipes. Carbohydr Polym. 2018;183:207-218.",
+    "anno": "2018",
+    "pmid": "29352876",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.carbpol.2017.12.017"
+  },
+  {
+    "id": "zhang2025-39889991",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Chen X, Zhan Q, Wang Y, Meng K, Hu Q, et al. Studying on the structure-activity relationship of Flammulina velutipes polysaccharides via ultrasonic degradation: Insights into molecular weight, chain conformation, and anti-inflammatory activity. Int J Biol Macromol. 2025;302:140480.",
+    "anno": "2025",
+    "pmid": "39889991",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.ijbiomac.2025.140480"
+  },
+  {
+    "id": "liu2023-36610568",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Li H, Ren P, Che Y, Zhou J, Wang W, et al. Polysaccharide from Flammulina velutipes residues protects mice from Pb poisoning by activating Akt/GSK3β/Nrf-2/HO-1 signaling pathway and modulating gut microbiota. Int J Biol Macromol. 2023;230:123154.",
+    "anno": "2023",
+    "pmid": "36610568",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.ijbiomac.2023.123154"
+  },
+  {
+    "id": "zhao2021-34137411",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao R, Ji Y, Chen X, Hu Q, Zhao L. Polysaccharide from Flammulina velutipes attenuates markers of metabolic syndrome by modulating the gut microbiota and lipid metabolism in high fat diet-fed mice. Food Funct. 2021;12(15):6964-6980.",
+    "anno": "2021",
+    "pmid": "34137411",
+    "verifica": "pubmed",
+    "doi": "10.1039/d1fo00534k"
+  },
+  {
+    "id": "liang2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liang Q, Zhao Q, Hao X, Wang J, Ma C, Xi X, et al. The Effect of Flammulina velutipes Polysaccharide on Immunization Analyzed by Intestinal Flora and Proteomics. Front Nutr. 2022;9:841230.",
+    "anno": "2022",
+    "pmid": "35155543",
+    "verifica": "pubmed",
+    "doi": "10.3389/fnut.2022.841230"
+  },
+  {
+    "id": "chang2014",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chang YC, Chow YH, Sun HL, Liu YF, Lee YT, Lue KH, et al. Alleviation of respiratory syncytial virus replication and inflammation by fungal immunomodulatory protein FIP-fve from Flammulina velutipes. Antiviral Res. 2014;110:124-31.",
+    "anno": "2014",
+    "pmid": "25131377",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.antiviral.2014.08.006"
+  },
+  {
+    "id": "fukushima2001",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fukushima M, Ohashi T, Fujiwara Y, Sonoyama K, Nakano M. Cholesterol-lowering effects of maitake (Grifola frondosa) fiber, shiitake (Lentinus edodes) fiber, and enokitake (Flammulina velutipes) fiber in rats. Exp Biol Med (Maywood). 2001;226(8):758-65.",
+    "anno": "2001",
+    "pmid": "11520942",
+    "verifica": "pubmed",
+    "doi": "10.1177/153537020222600808"
+  },
+  {
+    "id": "choe2015",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Choe JH, Yi YJ, Lee MS, Seo DW, Yun BS, Lee SM. Methyl 9-Oxo-(10E,12E)-octadecadienoate Isolated from Fomes fomentarius Attenuates Lipopolysaccharide-Induced Inflammatory Response by Blocking Phosphorylation of STAT3 in Murine Macrophages. Mycobiology. 2015;43(3):319-26.",
+    "anno": "2015",
+    "doi": "10.5941/MYCO.2015.43.3.319",
+    "pmid": "26539049",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "seo2015",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Seo DW, Yi YJ, Lee MS, Yun BS, Lee SM. Differential Modulation of Lipopolysaccharide-Induced Inflammatory Cytokine Production by and Antioxidant Activity of Fomentariol in RAW264.7 Cells. Mycobiology. 2015;43(4):450-7.",
+    "anno": "2015",
+    "doi": "10.5941/MYCO.2015.43.4.450",
+    "pmid": "26839505",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "park2004",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Park YM, Kim IT, Park HJ, Choi JW, Park KY, Lee JD, et al. Anti-inflammatory and anti-nociceptive effects of the methanol extract of Fomes fomentarius. Biol Pharm Bull. 2004;27(10):1588-93.",
+    "anno": "2004",
+    "doi": "10.1248/bpb.27.1588",
+    "pmid": "15467201",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "gao2009",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao HL, Lei LS, Yu CL, Zhu ZG, Chen NN, Wu SG. [Immunomodulatory effects of Fomes fomentarius polysaccharides: an experimental study in mice] (titolo tradotto dall'inglese; articolo in cinese). Nan Fang Yi Ke Da Xue Xue Bao. 2009;29(3):458-61.",
+    "anno": "2009",
+    "pmid": "19304524",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu202540858170",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu W, Cao R, Shen Y, Lu Y, Li S, Li S, Su G, Xu J. A TME-responsive polysaccharide nanoplatform integrating synergetic therapy for cancer. Int J Biol Macromol. 2025;327(Pt 1):147113.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.147113",
+    "pmid": "40858170",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "golovchenko202032353551",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Golovchenko VV, Naranmandakh S, Ganbaatar J, Prilepskii AY, Burygin GL, Chizhov AO, Shashkov AS. Structural investigation and comparative cytotoxic activity of water-soluble polysaccharides from fruit bodies of the medicinal fungus quinine conk. Phytochemistry. 2020;175:112313.",
+    "anno": "2020",
+    "doi": "10.1016/j.phytochem.2020.112313",
+    "pmid": "32353551",
+    "verifica": "pubmed"
   }
 ]

@@ -79,7 +79,8 @@
   "lacune": [
     "Testi classici: non verificati. La specie compare nella farmacopea moderna cinese, ma non è stata consultata.",
     "Nomi giapponese e cinese: forme standard, da confermare su una fonte primaria.",
-    "Oncologia: nessuno studio clinico in pazienti oncologici incluso. Una ricerca PubMed mirata (Cordyceps, tumori, studi randomizzati) non ha restituito studi randomizzati su C. militaris; la cordicepina è studiata soprattutto in laboratorio. La ricerca non è stata esaustiva."
+    "Oncologia: nessuno studio clinico in pazienti oncologici incluso. Una ricerca PubMed mirata (Cordyceps, tumori, studi randomizzati) non ha restituito studi randomizzati su C. militaris; la cordicepina è studiata soprattutto in laboratorio. La ricerca non è stata esaustiva.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -108,6 +109,32 @@
         "fonti": [
           "phull2022"
         ]
+      },
+      {
+        "testo": "La cordicepina (composto purificato, indicato come principale principio attivo di C. militaris) riduce l'infiltrazione di neutrofili e macrofagi e la produzione di citochine proinfiammatorie nel fegato di topi con danno acuto indotto da D-galattosamina/LPS; l'effetto è attribuito, senza certezza («possibilmente»), alla soppressione della segnalazione TLR4 e NF-κB. Modello animale (topi, dose 200 mg/kg). Bersagli molecolari: TLR4, NF-κB.",
+        "fonti": [
+          "li2017"
+        ]
+      },
+      {
+        "testo": "La cordicepina estratta da C. militaris (composto purificato) aumenta i livelli di p-GSK3β, β-catenina e β-catenina nucleare nel cervello di ratti con stress cronico imprevedibile, con effetto antidepressivo; l'aumento si accompagna a una maggiore trascrizione di geni a valle (PKM, LDHA, ciclina D1, c-Myc). Modello animale (ratti); il dato non è stato osservato nell'uomo. Bersagli molecolari: GSK3β, β-catenina.",
+        "fonti": [
+          "wang2025-39689748"
+        ]
+      },
+      {
+        "testo": "L'estratto di corpo fruttifero di C. militaris (Ryukyu-kaso, che contiene 1,3-β-glucano; non è un composto purificato) stimola le cellule dendritiche midollari di topo a produrre citochine proinfiammatorie e immunoregolatorie attraverso il recettore Dectin-1: l'effetto scompare in cellule di topi knockout per Dectin-1. Modello in provetta (cellule di topo). Bersagli molecolari: Dectin-1.",
+        "fonti": [
+          "kanno2024",
+          "kanno2024b"
+        ]
+      },
+      {
+        "testo": "La cordicepina (composto purificato) induce apoptosi nelle cellule di carcinoma della lingua CAL-27 attraverso la via mitocondriale: aumentano Bax, caspasi-3, caspasi-9 e caspasi-12 e diminuisce la Bcl-2; cresce anche la produzione di ROS. In topi xenotrapiantati la crescita tumorale è ridotta. Dato in provetta; il riassunto non dichiara la provenienza della cordicepina. Bersagli molecolari: Bcl-2, Bax, caspasi-3, caspasi-9, caspasi-12.",
+        "fonti": [
+          "zheng2020-32730909"
+        ],
+        "onco": true
       }
     ],
     "studi": [

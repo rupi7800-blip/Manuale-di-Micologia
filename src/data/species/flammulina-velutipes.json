@@ -80,7 +80,8 @@
     "Scambio con Galerina marginata nei raccolti selvatici: una fonte conferma le amatossine in Galerina, ma nessuna documenta la confusione con questa specie; da confermare con fonti micologiche.",
     "Richiami alimentari e dati CDC/FDA aggiornati: non verificati direttamente.",
     "Ergotioneina, velutina e proflamina: non verificate per questa specie.",
-    "Tassonomia (F. velutipes, F. filiformis, F. rossica) non risolta."
+    "Tassonomia (F. velutipes, F. filiformis, F. rossica) non risolta.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -116,6 +117,67 @@
         "fonti": [
           "ozgen2026",
           "ye2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride FVP-1 di F. velutipes (grado di purezza non dichiarato) aumenta citochine e COX-2/iNOS in macrofagi RAW264.7 e splenociti di topo; l'effetto dipende dal recettore RSAD2 e dalla via NF-κB/MAPK. Studio in provetta su cellule di topo. Bersagli molecolari: RSAD2, NF-κB, MAPK, COX-2, iNOS.",
+        "fonti": [
+          "wang2025-40210026"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride FVPH2 di F. velutipes, con minor contenuto di →6)-α-D-Glcp(1→ e maggiore ramificazione, attiva le cellule RAW264.7 tramite la via TLR-4/MyD88/NF-κB. Studio in provetta. Bersagli molecolari: TLR-4, MyD88, NF-κB.",
+        "fonti": [
+          "chen2024-38465397"
+        ]
+      },
+      {
+        "testo": "Il galattano eterogeneo purificato WFVP-N-b1 è riconosciuto dal recettore TLR4 nei macrofagi RAW264.7 e attiva MAPK, Akt e NF-κB (degradazione di IκB-α, traslocazione di p65) e l'autofagia. Studio in provetta. Bersagli molecolari: TLR4, MAPK, Akt, IκB-α, NF-κB p65.",
+        "fonti": [
+          "meng2018"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride FVP2 di F. velutipes, ottenuto per degradazione ultrasonica, riduce in cellule RAW264.7 stimolate con LPS l'espressione trascrizionale di TLR4, MyD88, NF-κB e NLRP3. Studio in provetta. Bersagli molecolari: TLR4, MyD88, NF-κB, NLRP3.",
+        "fonti": [
+          "zhang2025-39889991"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride dei residui di coltivazione (FVRP) in topi intossicati da piombo attiva la via Akt/GSK3β/Nrf-2/HO-1 e riduce l'apoptosi nel rene. Studio sul topo. Bersagli molecolari: Akt, GSK3β, Nrf-2, HO-1.",
+        "fonti": [
+          "liu2023-36610568"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride FVP somministrato per gavage a topi con dieta ad alto contenuto di grassi aumenta l'espressione di Ampkα1 e Ppara nel fegato e nel tessuto adiposo, insieme alla modulazione del microbiota. Studio sul topo. Bersagli molecolari: Ampkα1, Ppara.",
+        "fonti": [
+          "zhao2021-34137411"
+        ]
+      },
+      {
+        "testo": "Nei topi immunosoppressi il polisaccaride FVP modula, secondo l'analisi proteomica, proteine immunitarie come TFRC e RSAD2: è un dato di espressione proteica, non la prova di un bersaglio diretto. Studio sul topo. Bersagli molecolari: TFRC, RSAD2.",
+        "fonti": [
+          "liang2022"
+        ]
+      },
+      {
+        "testo": "La proteina purificata FIP-fve riduce l'espressione di IL-6 stimolata dal virus respiratorio sinciziale nei topi BALB/c (per via orale) e nelle cellule HEp-2 in provetta, con calo della replicazione virale. Bersagli molecolari: IL-6.",
+        "fonti": [
+          "chang2014"
+        ]
+      },
+      {
+        "testo": "La fibra di enokitake (non un composto purificato) somministrata ai ratti per 4 settimane aumenta l'mRNA del recettore LDL epatico e l'escrezione fecale di colesterolo. Studio sul ratto. Bersagli molecolari: LDL receptor.",
+        "fonti": [
+          "fukushima2001"
+        ]
+      },
+      {
+        "testo": "La flammutossina (FTX), proteina purificata da F. filiformis, aumenta la produzione di ROS e induce apoptosi in cellule HepG2 in provetta; il bersaglio molecolare non è indicato nel riassunto.",
+        "fonti": [
+          "wu2023"
         ],
         "onco": true
       }

@@ -55,7 +55,8 @@
     "Sicurezza: nessuno studio di tossicità, controindicazioni o interazioni trovato.",
     "Oncologia: solo studi preclinici; nessuna indicazione d'uso.",
     "Nomi comuni italiano, inglese e giapponese: non confermati.",
-    "Identità delle raccolte cinesi degli studi: i vecchi dati asiatici su «C. volvatus» possono riguardare altre specie del genere (Choi 2026); non verificato."
+    "Identità delle raccolte cinesi degli studi: i vecchi dati asiatici su «C. volvatus» possono riguardare altre specie del genere (Choi 2026); non verificato.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -101,6 +102,61 @@
         "fonti": [
           "zhu2016"
         ]
+      },
+      {
+        "testo": "I polisaccaridi di Cryptoporus (CP) dal corpo fruttifero, nel topo con lesione polmonare acuta da LPS, riducono l'attivazione di TLR2 e NF-κB nel polmone, con meno leucociti e meno TNF-α e IL-1β. Dato animale; il polisaccaride non è purificato. Bersagli molecolari: TLR2, NF-κB.",
+        "fonti": [
+          "yao2011"
+        ]
+      },
+      {
+        "testo": "Ergosterolo perossido (EP), composto purificato dal corpo fruttifero di C. volvatus (il composto è presente anche in altri funghi), in cellule LLC-PK1 infettate da PDCoV riduce la fosforilazione di IκBα e della p38 MAPK. Dato in provetta. Bersagli molecolari: IκBα, p38 MAPK.",
+        "fonti": [
+          "duan2021a"
+        ]
+      },
+      {
+        "testo": "Ergosterolo perossido (EP), composto purificato da C. volvatus, nei suinetti infettati da PDCoV riduce l'attivazione di IκBα e NF-κB p65 e l'apoptosi nell'intestino; il silenziamento di p38 ha ridotto la replicazione virale, secondo gli autori tramite la via p38/MAPK. Dato animale (suinetti). Bersagli molecolari: IκBα, NF-κB p65, p38 MAPK.",
+        "fonti": [
+          "duan2021b"
+        ]
+      },
+      {
+        "testo": "Cryptoporic acid E (CAE), composto purificato da C. volvatus, in cellule MDCK inibisce l'attività dell'RNA polimerasi del virus influenzale e blocca la replicazione e la trascrizione dell'RNA virale; agisce anche direttamente sulle particelle virali. Dato in provetta. Bersagli molecolari: RNA polimerasi RNA-dipendente del virus influenzale.",
+        "fonti": [
+          "gao2017-28232246"
+        ]
+      },
+      {
+        "testo": "L'estratto acquoso del corpo fruttifero (non un composto purificato) inibisce in provetta l'RdRp del virus PRRS, interferendo con la sintesi di RNA e proteine virali; nei suini infettati riduce la carica virale e aumenta la sopravvivenza. Dato in provetta e animale. Bersagli molecolari: RdRp (RNA polimerasi RNA-dipendente) del PRRSV.",
+        "fonti": [
+          "gao2013"
+        ]
+      },
+      {
+        "testo": "Ergosterolo perossido (EP), composto purificato da C. volvatus (il composto è presente anche in altri funghi), in cellule Vero infettate da PEDV riduce la produzione di ROS e l'attivazione di p53, con meno apoptosi; l'effetto di ROS e p53 è stato confermato con NAC e PFT-α. Dato in provetta. Bersagli molecolari: ROS (specie reattive dell'ossigeno), p53.",
+        "fonti": [
+          "liu2022-35215995"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride di Cryptoporus (CP) per bocca, nel ratto con rinite allergica da ovalbumina, riduce la sintesi di mRNA di eotassina nella mucosa nasale (-35% alla dose di 27 mg/kg); l'abstract indica questa riduzione come possibile meccanismo, senza dimostrarla come unica causa. Dato animale. Bersagli molecolari: eotassina (mRNA).",
+        "fonti": [
+          "xie2006"
+        ]
+      },
+      {
+        "testo": "Il prodotto di fermentazione di C. volvatus (CVFS, non il corpo fruttifero) riduce in provetta, su neutrofili di ratto stimolati con A23187, il rilascio di leucotrieni B4, C4 e D4 in modo dose-dipendente. Dato in provetta. Bersagli molecolari: leucotrieni LTB4, LTC4 e LTD4 (rilascio dai neutrofili).",
+        "fonti": [
+          "jin2003a"
+        ]
+      },
+      {
+        "testo": "Predizione in silico (docking molecolare e simulazione dinamica), con verifica citotossica in provetta: i sesquiterpenoidi di C. volvatus si legano alla proteina Akt (struttura 1UNQ) e, secondo gli autori, ne causerebbero l'acetilazione della Lys-144, bloccando il legame di Akt con PIP3 e riducendo la proliferazione delle cellule tumorali. Il bersaglio è predetto, non dimostrato sperimentalmente. Bersagli molecolari: Akt (proteina chinasi B, struttura 1UNQ), PIP3 (legame con Akt).",
+        "fonti": [
+          "zhou2022-35249872"
+        ],
+        "onco": true
       }
     ],
     "studi": [

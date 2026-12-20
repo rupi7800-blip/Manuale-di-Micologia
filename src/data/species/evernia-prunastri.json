@@ -66,7 +66,8 @@
     "Oncologia: solo studi in vitro (estratti, acido evernico e una miscela con altre piante); nessun dato clinico, nessuna interazione con i farmaci antitumorali valutata nell'uomo.",
     "Studi sull'uomo: solo test cutanei per allergia da contatto e un caso di fotosensibilità; nessuno studio terapeutico.",
     "Tossicità sistemica del lichene intero, dose di sicurezza per l'uso alimentare, gravidanza, bambini, fegato e rene: non documentate.",
-    "Fonti lette solo come riassunto; numero di animali e dosi spesso non riportati."
+    "Fonti lette solo come riassunto; numero di animali e dosi spesso non riportati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -138,6 +139,64 @@
         "testo": "Antipertensivo nel ratto: l'estratto acquoso riduce la pressione nei ratti ipertesi da L-NAME ma non nei normotesi, con effetto vasorilassante attraverso la via sGC-cGMP (dato preclinico).",
         "fonti": [
           "amssayef2021"
+        ]
+      },
+      {
+        "testo": "Acido evernico (composto purificato) in cellule di tumore della mammella MCF-7 e MDA-MB-453, in provetta: riduce la crescita (IC50 di 33,79 e 121,40 µg/mL) inibendo l'attività della tioredossina reduttasi 1 (TrxR1), senza cambiare l'espressione di mRNA e proteine; non induce apoptosi. Nessuna indicazione d'uso. Bersagli molecolari: tioredossina reduttasi 1 (TrxR1), attività enzimatica.",
+        "fonti": [
+          "kalin2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Acido evernico (composto purificato) in cellule di tumore ovarico, in provetta: induce apoptosi inibendo BIRC5 e attivando CASP3, con arresto del ciclo in G2/M e calo del potenziale di membrana mitocondriale; sulle cellule ovariche normali non ha effetto citotossico significativo. Nessuna indicazione d'uso. Bersagli molecolari: BIRC5 (inibizione), CASP3 (attivazione).",
+        "fonti": [
+          "ensoy2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Acido evernico (composto purificato) in combinazione con temozolomide su cellule di glioblastoma U-87, in provetta: effetto additivo; riduce la trascrizione dei membri della via Wnt e aumenta la proteina WIF1, inibitore della via Wnt. L'estratto EprACN e l'acido evernico regolano proteine chiave delle vie MAP chinasi. Coinvolgimento di IL-17 e BDNF solo da dati di espressione genica, non confermato. Bersagli molecolari: via Wnt (trascrizione dei membri), WIF1 (proteina, aumentata), vie delle MAP chinasi (proteine regolate).",
+        "fonti": [
+          "shcherbakova2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Acido evernico (composto purificato) su cellule di tipo nervoso U373-MG e SH-SY5Y, in provetta: protegge dal danno da perossido d'idrogeno, riducendo ROS, perossidazione lipidica e apoptosi (attività della caspasi-3); aumenta l'espressione di enzimi antiossidanti di fase II. Il coinvolgimento della via Nrf2 è solo ipotizzato. Bersagli molecolari: via Nrf2 (coinvolgimento ipotizzato), enzimi antiossidanti di fase II (espressione), caspasi-3 (attività).",
+        "fonti": [
+          "fernandezmoriano2017-28450128"
+        ]
+      },
+      {
+        "testo": "Acido evernico (composto purificato) su neuroni primari e astrociti, in provetta: protegge dalla morte cellulare e dal danno mitocondriale indotti da MPP+ e riduce l'attivazione astrogliale inibendo la via NF-κB. Gli effetti nel topo MPTP (riduzione della perdita di neuroni dopaminergici) sono dati animali separati e non sono qui attribuiti a questo meccanismo. Bersagli molecolari: via NF-κB.",
+        "fonti": [
+          "lee2021"
+        ]
+      },
+      {
+        "testo": "Atranorina (composto purificato) su cellule di tumore della mammella, in provetta: riduce la fosforilazione di AKT disturbandone il legame con Bcl-xL, con calo di HK2 e VDAC1 e della glicolisi; inibisce anche le vie STAT e Wnt/β-catenina. Lo stesso studio testa l'acido atrarico, composto diverso e non attribuito qui alla specie. Dati animali (topo ortotopico) riportati dal riassunto ma non come meccanismo. Bersagli molecolari: AKT fosforilato (p-AKT), Bcl-xL (legame con p-AKT), HK2, VDAC1, vie STAT e Wnt/β-catenina.",
+        "fonti": [
+          "pulat2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Atranorina (composto purificato) in macrofagi e cellule dendritiche, in provetta: lega direttamente la proteina ASC e ne blocca l'oligomerizzazione, inibendo l'attivazione dell'inflammasoma NLRP3, la secrezione di citochine e la piroptosi. Nel topo (infiammazione acuta, gotta, colite) riduce IL-1β e IL-18: dato animale, non attribuito qui al meccanismo. Bersagli molecolari: ASC (legame diretto), oligomerizzazione di ASC, inflammasoma NLRP3 (attivazione).",
+        "fonti": [
+          "wang2023-36964308"
+        ]
+      },
+      {
+        "testo": "Acido usnico, enantiomeri (+) e (-), su cellule HepG2, in provetta: tossicità epatica, più forte per il (-)-acido usnico (IC50 di 16,0 contro 28,2 µg/mL a 48 h), con perdita di LDH e depolarizzazione della membrana mitocondriale. Silibina, squalene e N-acetilcisteina la attenuano solo in parte e fino a 48 h. Meccanismo di tossicità, non indicazione d'uso. Non si sa quale enantiomero sia presente nell'estratto di E. prunastri. Bersagli molecolari: potenziale di membrana mitocondriale (depolarizzazione), integrità di membrana (perdita di LDH).",
+        "fonti": [
+          "galanty2025"
+        ]
+      },
+      {
+        "testo": "Acido usnico, forma (+), somministrato per via orale per 14 giorni a ratti (dose non riportata nel riassunto): danno miocardico con mitocondri rigonfi, aumento dell'espressione della prohibitina e dei geni dello stress ossidativo, dello stress del reticolo endoplasmatico e della limitazione di aminoacidi. Meccanismo di tossicità, non indicazione d'uso. Bersagli molecolari: prohibitina (espressione aumentata), geni dello stress ossidativo, geni dello stress del reticolo endoplasmatico, geni della limitazione di aminoacidi.",
+        "fonti": [
+          "yokouchi2015"
         ]
       }
     ],

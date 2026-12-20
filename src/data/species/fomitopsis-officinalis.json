@@ -106,7 +106,8 @@
     "Nomi: il nome italiano «agarico del larice» non è confermato da fonti; nome cinese e giapponese non confermati (nelle fonti compare solo la trascrizione «A LI HONG»).",
     "Sinonimi storici (Polyporus officinalis, Agaricum officinale, Boletus laricis): non verificati. Famiglia da confermare.",
     "Attività contro virus (SARS-CoV-2, influenza): una rassegna dice che la specie è stata «testata contro COVID-19», senza dati; nessuno studio specifico trovato.",
-    "Sicurezza: nessuno studio di tossicità acuta o cronica; nessun dato su gravidanza, bambini, interazioni."
+    "Sicurezza: nessuno studio di tossicità acuta o cronica; nessun dato su gravidanza, bambini, interazioni.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -170,6 +171,61 @@
         "fonti": [
           "doar2026"
         ]
+      },
+      {
+        "testo": "Il polisaccaride FOBP90-1, purificato dai corpi fruttiferi, interagisce con TLR-2, TLR-4, PD-L1 e VEGFR-2 (interazioni rilevate con SPR, docking e cellule): nel pesce zebra transgenico con tumore l'effetto antitumorale è legato all'immunoattivazione e all'inibizione dell'angiogenesi. Modello animale (pesce zebra), con legame molecolare misurato anche in provetta; non è un dato sui mammiferi. Bersagli molecolari: TLR-2, TLR-4, PD-L1, VEGFR-2.",
+        "fonti": [
+          "liu2024-38788870"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride FOBP50-1, purificato dai corpi fruttiferi, interagisce con TLR-4, PD-1 e VEGF per attivare l'immunità e inibire l'angiogenesi nel pesce zebra transgenico. Le costanti di dissociazione misurate con SPR sono 4,69 × 10^-5 M (TLR-4), 7,98 × 10^-6 M (PD-1) e 3,04 × 10^-6 M (VEGF). Modello animale (pesce zebra) con misure di legame in provetta. Bersagli molecolari: TLR-4, PD-1, VEGF.",
+        "fonti": [
+          "shen2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In cellule di tumore gastrico MKN-45 una miscela di polisaccaridi e acidi triterpenici di Fomitopsis officinalis (Fomes officinalis Ames nel testo, estratto non purificato) blocca il ciclo in fase G1 e induce apoptosi attivando la caspasi 3 (dato sperimentale). CASP3 ed EGFR risultano bersagli dai calcoli di network pharmacology e docking: sono previsioni in silico, non verificate sperimentalmente per EGFR. Bersagli molecolari: CASP3, EGFR.",
+        "fonti": [
+          "guan2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nelle cellule HepG2 e LO2 la frazione cloroformica (Fo3) di residui di Fomitopsis officinalis induce apoptosi e attiva selettivamente le proteine della via NF-κB (immunoblot). Il bersaglio è la via NF-κB nel suo insieme, non una molecola singola; è un estratto non purificato. Modello in provetta. Bersagli molecolari: via NF-κB.",
+        "fonti": [
+          "altannavch2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nelle cellule mononucleate del sangue umano in provetta, il micelio di agarikon agisce sull'immunità innata attraverso gli assi IL-1 e NF-κB: in condizioni basali aumentano IL-1RA e diminuiscono i trascritti dei recettori toll-like; dopo stimolo con LPS aumenta TLR5. Dati trascrittomici di micelio (non di un composto purificato), in cellule umane non trattate in vivo. Bersagli molecolari: IL-1, NF-κB, IL-1RA, TLR5.",
+        "fonti": [
+          "doar2026"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride FOB di Fomitopsis officinalis, testato in provetta su macrofagi, aumenta i marcatori di attivazione CD40, CD80, CD86 e MHC-II e la produzione di ossido nitrico (NO). Sono marcatori di attivazione, non bersagli molecolari dimostrati. Il dato riguarda il polisaccaride; gli effetti di ferroptosi della nanopiattaforma con quercetina non sono qui attribuiti alla specie. Bersagli molecolari: CD40, CD80, CD86, MHC-II.",
+        "fonti": [
+          "liu202540858170"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un β-glucano ramificato purificato dai corpi fruttiferi di Fomitopsis officinalis (estrazione alcalina a freddo) è citotossico su cellule HeLa (IC50 318 ± 47 µg/mL) e induce la formazione di corpi apoptotici intorno alla maggior parte delle cellule tumorali a 200 µg/mL. Il bersaglio molecolare non è indicato nel riassunto; l'estratto in acqua calda non contiene la frazione attiva. Modello in provetta.",
+        "fonti": [
+          "golovchenko202032353551"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Le frazioni citochiniche purificate dal micelio di Fomitopsis officinalis (zeatina e isopentenil-adenina tra i composti dominanti) sono citotossiche su cellule HepG2 in provetta, mentre gli estratti grezzi no, e aumentano l'apoptosi. Il bersaglio molecolare non è identificato; gli autori ipotizzano un ruolo delle citochinine, senza dimostrarlo. Modello in provetta.",
+        "fonti": [
+          "vedenicheva2021"
+        ],
+        "onco": true
       }
     ],
     "studi": [

@@ -39,7 +39,8 @@
     "Oncologia: solo studi in provetta; nessuna indicazione d'uso.",
     "Studi su animali e sull'uomo: nessuno trovato.",
     "Tossicità: nessun dato; i tricoteceni isolati sono una classe di micotossine, il rischio non è valutato.",
-    "Famiglia, nomi comuni e sinonimi: non confermati dalle fonti registrate. Identità della specie nel materiale cinese («goetzii») rispetto a quello del Kenya: non verificata."
+    "Famiglia, nomi comuni e sinonimi: non confermati dalle fonti registrate. Identità della specie nel materiale cinese («goetzii») rispetto a quello del Kenya: non verificata.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -80,6 +81,26 @@
           "zhang2019-30621140"
         ],
         "onco": true
+      },
+      {
+        "testo": "Estratto acquoso della specie (non un composto purificato), in provetta su cellule Caco-2 sottoposte a stress ossidativo con t-BHP: il riassunto riporta effetti antiossidanti e antinfiammatori, misurati come specie reattive dell'ossigeno, malondialdeide, TNF-α e IL-1β e il marcatore di danno ossidativo al DNA 8-OHdG. Il riassunto non identifica vie di segnale né riporta valori numerici. Bersagli molecolari: TNF-α (marcatore dell'effetto antinfiammatorio), IL-1β (marcatore dell'effetto antinfiammatorio), 8-OHdG (marcatore di danno ossidativo al DNA).",
+        "fonti": [
+          "jun2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Trichotecinolo A, composto purificato dalle colture di micelio (non dal fungo raccolto): citotossicità in provetta sulla linea MCF-7 con IC50 di 0,006 µM, paragonabile al paclitaxel usato come controllo positivo. Il riassunto non riporta il bersaglio molecolare né il meccanismo.",
+        "fonti": [
+          "wang2015a"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Diterpeni purificati dalle colture di micelio (acidi engleromicenolici A e B, engleromicenolo e altri composti dei composti 1-6): valutati in provetta per l'attività di inibizione della proteina di trasferimento degli esteri del colesterolo (CETP). Il riassunto non dice quali composti siano attivi e non riporta valori. Bersagli molecolari: CETP (proteina di trasferimento degli esteri del colesterolo).",
+        "fonti": [
+          "wang2015b"
+        ]
       }
     ],
     "studi": [

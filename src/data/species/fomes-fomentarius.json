@@ -73,7 +73,8 @@
     "Oncologia: solo studi su cellule; nessun dato clinico. Rilevanti per i pazienti in chemioterapia sono due dati in vitro (potenziamento della doxorubicina e inversione della resistenza ai farmaci), non verificati sull'uomo.",
     "Studi sull'uomo: una rassegna cita studi clinici sulle fibre del fungo, ma non risulta quali: non utilizzabili.",
     "Sicurezza: manca una ricerca completa su tossicità cronica, genotossicità e allergie; alcune fonti sulla sicurezza non sono state lette.",
-    "Dati su una linea o un ceppo non si estendono automaticamente agli altri."
+    "Dati su una linea o un ceppo non si estendono automaticamente agli altri.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -147,6 +148,30 @@
           "chen2008"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il composto purificato metil 9-osso-(10E,12E)-ottadecadienoato (FF-8) riduce in macrofagi murini RAW 264.7 stimolati con LPS la produzione di NO e PGE2, abbassando l'espressione di iNOS e COX-2, e blocca la fosforilazione di STAT3; NF-κB, p38, JNK ed ERK non sono risultati coinvolti. Dato solo in provetta; in vivo non studiato. Bersagli molecolari: STAT3 (fosforilazione indotta da LPS), iNOS (espressione), COX-2 (espressione).",
+        "fonti": [
+          "choe2015"
+        ]
+      },
+      {
+        "testo": "Il composto purificato fomentariolo riduce in RAW 264.7 stimolate con LPS la produzione di NO, ROS, IL-1β e IL-6, ma non di TNF-α. L'effetto è possibilmente mediato dalla riduzione della via di segnale ERK, ipotesi non dimostrata direttamente. Dato solo in provetta. Bersagli molecolari: ERK (via di segnale extracellular signal-regulated kinase), IL-1β (produzione), IL-6 (produzione).",
+        "fonti": [
+          "seo2015"
+        ]
+      },
+      {
+        "testo": "L'estratto metanolico della specie (non un composto purificato) in RAW 264.7 stimolate con LPS riduce NO, PGE2 e TNF-α, abbassa iNOS e COX-2 e inibisce l'attivazione di NF-κB. Nei ratti e nei topi riduce l'edema da carragenina e ha effetto analgesico; il riassunto non descrive il meccanismo in vivo. Il dato di meccanismo è in provetta. Bersagli molecolari: NF-κB (attivazione), iNOS (espressione), COX-2 (espressione).",
+        "fonti": [
+          "park2004"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride del corpo fruttifero (FFP) nei topi aumenta la secrezione di TNF-α, IFN-γ e IL-2 da splenociti e il contenuto della fagocitosi dei macrofagi peritoneali a 25-100 mg/kg. I bersagli sono le citochine misurate; il riassunto non identifica recettori né vie di segnale. Bersagli molecolari: TNF-α (secrezione), IFN-γ (secrezione), IL-2 (secrezione).",
+        "fonti": [
+          "gao2009"
+        ]
       }
     ],
     "studi": [

@@ -95,7 +95,8 @@
     "Habitat e substrato selvatici: non documentati nelle fonti lette.",
     "Interazioni con farmaci: nessuna ricerca dedicata; una sola interazione in vitro (lapatinib).",
     "Gravidanza, allattamento, bambini, malattie di fegato e rene: nessun dato.",
-    "Fonti lette solo come riassunto; in molti studi animali dosi e numero di animali non sono riportati; i preparati di polisaccaridi non sono standardizzati."
+    "Fonti lette solo come riassunto; in molti studi animali dosi e numero di animali non sono riportati; i preparati di polisaccaridi non sono standardizzati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -166,6 +167,68 @@
           "wang2019b",
           "liu2024-38505967"
         ]
+      },
+      {
+        "testo": "Su macrofagi RAW 264.7 il polisaccaride DIP attiva la risposta immunitaria anche tramite il recettore Dectin-1, oltre che TLR4: l'effetto è bloccato da un anticorpo anti-Dectin-1. Dato in provetta, con polisaccaride estratto dal fungo. Bersagli molecolari: Dectin-1, MAPK, NF-κB p65.",
+        "fonti": [
+          "deng201829274416"
+        ]
+      },
+      {
+        "testo": "Su macrofagi RAW 264.7 il polisaccaride DIP induce NO, IL-1β, IL-6 e TNF-α tramite la via TLR4/NF-κB; anticorpi anti-TLR4 bloccano questa risposta. Dato in provetta. Bersagli molecolari: TLR4, NF-κB p65, iNOS.",
+        "fonti": [
+          "deng2016"
+        ]
+      },
+      {
+        "testo": "In macrofagi RAW 264.7 stimolati con LPS, il polisaccaride DIP inibisce la via TLR4/NF-κB e riduce l'attivazione dell'inflammasoma NLRP3 con la secrezione di IL-1β e IL-18. Dato in provetta. Bersagli molecolari: TLR4, NF-κB, NLRP3, caspasi-1, IL-1β, IL-18.",
+        "fonti": [
+          "wang2019b"
+        ]
+      },
+      {
+        "testo": "In un altro studio sui macrofagi RAW 264.7 lo stesso polisaccaride DIP favorisce il priming dell'inflammasoma NLRP3 via TLR4/NF-κB, senza il secondo passo di attivazione: effetto opposto al precedente sull'NLRP3. Dato in provetta. Bersagli molecolari: TLR4, IκB-α, NF-κB p65, NLRP3.",
+        "fonti": [
+          "liu2024-38505967"
+        ]
+      },
+      {
+        "testo": "Nei topi con infiammazione intestinale indotta da LPS, il polisaccaride DIP inibisce la via TLR4/JNK e aumenta l'espressione di ZO-1 e occludina. Studio sul topo. Bersagli molecolari: TLR4, JNK, ZO-1, occludina.",
+        "fonti": [
+          "zhang2025a"
+        ]
+      },
+      {
+        "testo": "Nei topi con colite indotta da DSS, il polisaccaride DIP migliora le proteine delle giunzioni strette e riduce la polarizzazione dei macrofagi M1, con minore stress ossidativo. Il riassunto non indica un bersaglio molecolare specifico. Studio sul topo. Bersagli molecolari: proteine delle giunzioni strette, macrofagi M1 (polarizzazione).",
+        "fonti": [
+          "wang201931449863"
+        ]
+      },
+      {
+        "testo": "Nei topi con stress cronico lieve, la polvere di D. indusiata aumenta l'espressione di Nrf2 e riduce quella di Keap1 nella corteccia frontale e nell'ippocampo. Il riassunto indica solo un possibile coinvolgimento della via Keap1-Nrf2, non dimostrato. Bersagli molecolari: Keap1, Nrf2, SOD, catalasi.",
+        "fonti": [
+          "prathumtet2026"
+        ]
+      },
+      {
+        "testo": "Estratti di D. indusiata (ricchi di fenoli, flavonoidi, polisaccaridi ed ergosterolo) inibiscono in provetta l'acetilcolinesterasi. Il riassunto precisa che la rilevanza di questo dato resta da studiare. Dato con estratti, non con composti purificati. Bersagli molecolari: acetilcolinesterasi.",
+        "fonti": [
+          "prathumtet2026"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride PDI, isolato da D. indusiata, in cellule di sarcoma murino S-180 aumenta bcl-2, riduce CDK4 e p53 e attiva la caspasi-3, con apoptosi. Dato in provetta. Bersagli molecolari: caspasi-3, Bcl-2, CDK4, p53.",
+        "fonti": [
+          "zhong2013"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride ZSP4, isolato da D. indusiata, riduce l'espressione di alfa-muscolo liscio actina (α-SMA) nei fibroblasti associati al tumore prostatico e ne riduce la funzione immunosoppressiva. Dato in provetta, su cellule umane. Bersagli molecolari: alfa-muscolo liscio actina (α-SMA).",
+        "fonti": [
+          "han2017"
+        ],
+        "onco": true
       }
     ],
     "studi": [
