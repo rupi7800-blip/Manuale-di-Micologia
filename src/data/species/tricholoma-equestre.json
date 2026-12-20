@@ -43,7 +43,8 @@
     "Identificazione della specie nei casi clinici: spesso non confermata con metodi molecolari (Rzymski 2018).",
     "Famiglia, nomi italiano, cinese e giapponese, habitat: non confermati.",
     "Nefrotossicità: una revisione la associa ai funghi nefrotossici emergenti in Europa, ma i casi letti non riportano danno renale; dato non verificato e non incluso.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: il meccanismo della rabdomiolisi non è identificato in alcun riassunto letto; nessun bersaglio molecolare della tossicità muscolare. Dei 37 lavori elencati su T. equestre ne sono stati letti circa 20."
   ],
   "ricerca": {
     "composti": [
@@ -67,7 +68,33 @@
         ]
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "Il flavomannin-6,6'-dimetiletere purificato da T. equestre riduce in provetta la crescita di cellule di adenocarcinoma del colon Caco-2 (IC50 96 ± 3 µg/mL a 24 ore e 78 ± 7 µg/mL a 48 ore): blocco del ciclo cellulare in fase G0/G1 e aumento del livello della proteina p27 (inibitore delle chinasi ciclina-dipendenti, in western blot), senza apoptosi né frammentazione del DNA. Il dato riguarda il composto e non il fungo intero; nessuna indicazione d'uso (dato in provetta).",
+        "fonti": [
+          "pachonpena2009"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel topo il fungo essiccato di T. flavovirens (indicato dagli autori come T. equestre) a 9 g/kg/giorno aumenta la creatina chinasi plasmatica, ma lo stesso avviene con Boletus edulis: gli autori lo ritengono un effetto aspecifico che richiede sensibilità individuale e grandi quantità; nessun meccanismo molecolare (dato animale, 4 volontari umani nello stesso lavoro).",
+        "fonti": [
+          "nieminen2005"
+        ]
+      },
+      {
+        "testo": "Nel topo il consumo subcronico di T. flavovirens (12 g/kg/giorno) aumenta CK, CK-MB e bilirubina e provoca infiltrati linfocitari nel pericardio: gli autori indicano effetti miotossici, cardiotossici ed epatotossici, senza indagare il meccanismo (dato animale).",
+        "fonti": [
+          "nieminen2008"
+        ]
+      },
+      {
+        "testo": "L'ipotesi di una miotossina non identificata alla base della rabdomiolisi tardiva umana resta senza composto isolato né bersaglio dimostrato nelle fonti lette (revisione di Karlson-Stiber 2003).",
+        "fonti": [
+          "karlson2003"
+        ]
+      }
+    ],
     "studi": [
       {
         "tipo": "umano",

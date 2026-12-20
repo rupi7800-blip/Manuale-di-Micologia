@@ -41,7 +41,8 @@
     "Oncologia: nessuno studio clinico; solo dati di laboratorio.",
     "Poche fonti utili (4), una solo di chimica.",
     "Studi sull'uomo: nessuno trovato nelle fonti consultate.",
-    "Attività antibatterica, antibiofilm e antiparassitaria: il manuale non ha un'area per le infezioni, perciò non è inserita tra le aree di evidenza; resta descritta negli studi."
+    "Attività antibatterica, antibiofilm e antiparassitaria: il manuale non ha un'area per le infezioni, perciò non è inserita tra le aree di evidenza; resta descritta negli studi.",
+    "Meccanismi: nessun bersaglio molecolare umano documentato; nei riassunti letti compaiono solo enzimi del fungo (manganese perossidasi, laccasi) in saggi ambientali. Identità della specie incerta: Carlson 2014 la descrive come complesso con T. aesculi e T. repanda e Olou 2020 indica che popolazioni africane già chiamate T. elegans sono T. palisotii: i dati di materiale africano vanno letti con cautela."
   ],
   "ricerca": {
     "composti": [
@@ -56,7 +57,20 @@
         "note": "Nei dosaggi di laboratorio gli estratti contengono fenoli, flavonoidi, polifenoli e saponine; l'estratto in cloroformio è ricco di acidi grassi (analisi per gascromatografia)."
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "Estratti in cloroformio di T. elegans da foreste del Kenya (250 µg/mL) riducono in provetta il biofilm di Staphylococcus aureus del 69,75 ± 0,01%; gli autori scrivono che il meccanismo d'azione va ancora determinato (dato in provetta, estratto grezzo; identificazione del fungo con metodi morfologici e molecolari).",
+        "fonti": [
+          "gebreyohannes2024"
+        ]
+      },
+      {
+        "testo": "Il ceppo PP17-06 di T. elegans decolora l'effluente di cartiera in provetta (63,6% in 10 giorni) con manganese perossidasi (massimo 3,27 U/L al sesto giorno), laccasi bassa (0,38 U/L) e nessuna lignina perossidasi; la biomassa morta decolora per biosorbimento (44,18%). Sono enzimi del fungo sul substrato ambientale, non bersagli molecolari nell'uomo (dato in provetta).",
+        "fonti": [
+          "ridtibud2023"
+        ]
+      }
+    ],
     "studi": [
       {
         "tipo": "in-vitro",

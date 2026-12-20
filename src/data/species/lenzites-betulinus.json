@@ -48,7 +48,8 @@
     "Studi sull'uomo: solo cellule del sangue di pazienti in provetta e un caso clinico di infezione; nessuno studio di assunzione.",
     "Oncologia: solo studi in vitro; nessun dato clinico.",
     "Dosi e preparazioni degli estratti non confrontabili; molti riassunti non indicano la parte usata.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: nei riassunti letti non è identificato alcun bersaglio molecolare; i dati sono attività antiossidanti chimiche, danno al DNA in cellule del sangue in provetta e citotossicità su linee tumorali, senza vie di segnale né recettori."
   ],
   "ricerca": {
     "composti": [
@@ -90,7 +91,39 @@
         ]
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "Estratti acetonico ed etanolico in provetta, saggio della cometa su linfociti: non aumentano il danno al DNA nei sani e lo riducono (percentuale di DNA danneggiato e indice di danno genetico, p < 0,0005) nei linfociti di 30 pazienti con sindrome coronarica acuta con danno indotto dalla terapia; gli autori lo collegano al profilo fenolico (acido clorogenico e quercetina i più abbondanti) senza dimostrare un bersaglio molecolare (dato in provetta su cellule umane).",
+        "fonti": [
+          "vukajlovic2024"
+        ]
+      },
+      {
+        "testo": "Due polisaccaridi purificati (LBPs-5 e LBPs-6, circa 3,2 e 6,2 kDa; β-piranosio) eliminano in provetta i radicali DPPH, ABTS e ossidrile con potere riducente debole, più forte per LBPs-6: attività antiossidante chimica, senza bersaglio cellulare (dato in provetta, composto purificato).",
+        "fonti": [
+          "guo2021-33731198"
+        ]
+      },
+      {
+        "testo": "I betulinani A e B, due benzochinoni isolati dall'estratto metanolico, inibiscono la perossidazione dei lipidi con IC50 di 0,46 e 2,88 µg/mL: bersaglio i lipidi ossidati, in un sistema che comprende microsomi di fegato (dato in provetta, composti purificati).",
+        "fonti": [
+          "lee1996"
+        ]
+      },
+      {
+        "testo": "Micelio (anche arricchito con selenio): l'estratto etanolico elimina il radicale DPPH con efficacia doppia rispetto a Trametes hirsuta, ha attività fungistatica ma non fungicida su micromiceti e citotossicità bassa su cellule HeLa e LS174; il selenio aumenta antiossidante e citotossicità e riduce l'attività antifungina (dato in provetta).",
+        "fonti": [
+          "milovanovic2015"
+        ]
+      },
+      {
+        "testo": "Estratto etanolico su cellule di tumore mammario MDA-MB-231 (saggio MTT): IC50 51,46 µg/mL, inibizione dell'83,15% a 200 µg/mL; il riassunto non descrive il meccanismo molecolare e non indica un uso (dato in provetta).",
+        "fonti": [
+          "liu2014"
+        ],
+        "onco": true
+      }
+    ],
     "studi": [
       {
         "tipo": "in-vitro",

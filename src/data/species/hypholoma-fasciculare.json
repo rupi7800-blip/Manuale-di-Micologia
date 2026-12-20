@@ -40,7 +40,8 @@
     "Oncologia: nessuno studio su questa specie; nessuna indicazione d'uso.",
     "Tossina responsabile: non identificata con certezza; lo studio giapponese sui principi tossici ha il riassunto non disponibile in PubMed (Suzuki 1983).",
     "Dose tossica nell'uomo, decorso tipico e trattamento specifico: non documentati oltre i pochi casi e le revisioni generali.",
-    "Fonti lette solo come riassunto; per alcune manca il riassunto."
+    "Fonti lette solo come riassunto; per alcune manca il riassunto.",
+    "Meccanismi: nessun bersaglio molecolare documentato per la tossicità nell'uomo (sintomi gastrointestinali, pancitopenia di un caso); per i fasciculoli e gli acidi fascicolici i riassunti letti non descrivono meccanismi. Fascicularelisina: una sola fonte (1980, provetta)."
   ],
   "ricerca": {
     "composti": [
@@ -64,7 +65,26 @@
         ]
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "La fascicularelisina, citolisina descritta da H. fasciculare, in provetta rompe i mastociti di ratto (90% delle cellule in 5 minuti a 37 °C) con degranulazione, e rilascia molecole marcatrici sia da liposomi di lecitina sia da liposomi di sfingomielina: l'azione si esercita sui lipidi di membrana (dato in provetta, 1980; nessun dato sull'uomo).",
+        "fonti": [
+          "seeger1980"
+        ]
+      },
+      {
+        "testo": "Estratti in provetta inibiscono la xantina ossidasi (IC50 67,76 ± 11,05 µg/mL per un estratto del fungo (il riassunto non dice quale), tra 188 estratti di 47 funghi); il composto responsabile non è identificato (dato in provetta, estratto grezzo; nessuna indicazione d'uso).",
+        "fonti": [
+          "vnyols2014"
+        ]
+      },
+      {
+        "testo": "Caso clinico: pancitopenia a insorgenza ritardata (circa 10 giorni) dopo l'ingestione di funghi selvatici compatibili con H. fasciculare; gli autori considerano come causa più plausibile una soppressione del midollo da tossina, esclusi altri esami. La tossina non è identificata né dimostrata e il riconoscimento della specie non è confermato (dato umano, un solo caso).",
+        "fonti": [
+          "byeon2026"
+        ]
+      }
+    ],
     "studi": [
       {
         "tipo": "umano",

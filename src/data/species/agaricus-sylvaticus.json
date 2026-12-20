@@ -40,7 +40,8 @@
     "Interazioni con farmaci (anche antitumorali), gravidanza, allergie: nessun dato.",
     "Identità del materiale negli studi brasiliani rispetto ad Agaricus blazei: non verificata.",
     "Studi preclinici (ratti, cellule) trovati dall'agente di ricerca non sono stati verificati su PubMed e non sono usati.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: nei riassunti letti non è identificato alcun bersaglio molecolare specifico di Agaricus sylvaticus; gli studi riportano solo marcatori di stress ossidativo, parametri del sangue e biochimici. Nessun dato sulle vie di segnale o sui recettori."
   ],
   "ricerca": {
     "composti": [
@@ -63,7 +64,53 @@
         ]
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "Nel ratto con tumore solido Walker 256 la dieta con il fungo modifica eritrociti, ematocrito, emoglobina, proteina C reattiva, urea e trigliceridi rispetto al placebo, senza differenze nei globuli bianchi: gli autori concludono una riduzione dell'anemia. Il riassunto non indaga un meccanismo molecolare: sono parametri del sangue, non bersagli (dato animale).",
+        "fonti": [
+          "taveira2008"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei conigli con dieta ricca di colesterolo la soluzione acquosa del fungo riduce TBARS (marcatore di perossidazione dei lipidi) e acido urico rispetto al gruppo con solo colesterolo e l'area dell'aorta con placche (6,6% contro 47,0%), mentre il colesterolo resta alto e la capacità antiossidante totale è ridotta in entrambi i gruppi: l'effetto non passa quindi dal colesterolo (dato animale; bersaglio molecolare non identificato).",
+        "fonti": [
+          "percario2008"
+        ]
+      },
+      {
+        "testo": "Nel topo infettato da Plasmodium berghei il fungo intero riduce la parassitemia dal settimo al decimo giorno e aumenta la capacità antiossidante (TEAC) del polmone; TBARS e nitriti/nitrati non differiscono dal controllo negativo (dato animale; bersaglio molecolare non identificato).",
+        "fonti": [
+          "quadrosgomes2015"
+        ]
+      },
+      {
+        "testo": "Nel ratto con diabete da streptozotocina la dieta con il fungo riporta verso i valori dei controlli colesterolo, HDL, trigliceridi, glicemia, GPT, fosfatasi alcalina, ferro, transferrina e urea e provoca iperplasia compensatoria delle isole di Langerhans (dato animale; bersaglio molecolare non identificato).",
+        "fonti": [
+          "mascaro2014"
+        ]
+      },
+      {
+        "testo": "Nel pesce zebra l'estratto etanolico inibisce la melanogenesi in modo dose-dipendente senza tossicità fino a 400-500 µg/mL; la tirosinasi compare solo tra le parole chiave del lavoro, non come bersaglio dimostrato nel riassunto (dato animale).",
+        "fonti": [
+          "pavic2021"
+        ]
+      },
+      {
+        "testo": "Nell'uomo (bambini con HIV in terapia antiretrovirale, studio non randomizzato) il fungo riduce i marcatori di stress ossidativo TBARS e nitriti/nitrati e aumenta la capacità antiossidante (DPPH, TEAC): sono marcatori di laboratorio, non un bersaglio molecolare identificato (dato umano).",
+        "fonti": [
+          "figueira2014"
+        ]
+      },
+      {
+        "testo": "Nell'uomo (studi sui 56 pazienti con tumore del colon-retto) il fungo si associa a riduzione di glicemia, colesterolo, creatinina, AST, ALT, IgA e IgM, aumento di emoglobina, ematocrito, eritrociti e neutrofili e riduzione delle piastrine entro i valori normali; i riassunti non indagano un meccanismo né un bersaglio molecolare (dato umano).",
+        "fonti": [
+          "fortes2011",
+          "fortes2009"
+        ],
+        "onco": true
+      }
+    ],
     "studi": [
       {
         "tipo": "umano",

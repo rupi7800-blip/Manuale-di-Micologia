@@ -68,7 +68,8 @@
     "Studi sull'uomo: nessuno studio clinico; dati umani solo sulla contaminazione radioattiva.",
     "Radionuclidi: i dati riguardano «licheni» in genere o l'intera catena lichene-renna-uomo, non la sola C. rangiferina.",
     "Acido usnico: la TLC non lo rilevava, ma con LC-MS è stato trovato (a bassa abbondanza); non sono noti dati di tossicità epatica per questa specie.",
-    "Fonti lette solo come riassunto; numero di animali e dosi spesso non riportati."
+    "Fonti lette solo come riassunto; numero di animali e dosi spesso non riportati.",
+    "Meccanismi: per l'acido usnico, l'atranorina e l'acido fumarprotocetrarico purificati non è documentato un meccanismo d'azione nei riassunti letti; i dati sull'estratto non si attribuiscono ai singoli composti. Nessuna fonte oncologica sul meccanismo di questa specie."
   ],
   "ricerca": {
     "composti": [
@@ -110,7 +111,26 @@
         ]
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "Estratto etanolico arricchito in depsidoni, nel ratto con danno epatico da alcol: gli autori indicano effetti antiossidanti, antinfiammatori e antiapoptotici, valutati con marcatori di stress ossidativo e con western blot sull'espressione di geni dell'apoptosi; il titolo del lavoro cita il citocromo P450 2E1 come bersaglio dello stress ossidativo, ma il riassunto non descrive come sia stato misurato. L'attivo non è identificato: è un estratto, non un composto purificato (dato animale).",
+        "fonti": [
+          "shukla2020"
+        ]
+      },
+      {
+        "testo": "Estratto di Lichen rangiferinus (sinonimo indicato dagli autori di C. rangiferina) nel ratto con danno epatico da etanolo: riporta i marcatori di danno epatico verso valori normali e meno danno alle cellule endoteliali attorno alla vena centrale e meno vacuoli lipidici negli epatociti; potere riducente significativo in provetta. Il meccanismo molecolare non è indicato (dato animale).",
+        "fonti": [
+          "shukla2019"
+        ]
+      },
+      {
+        "testo": "Estratto acetonico: in provetta degrada la proteina prionica patologica PrP(TSE) di criceto, topo e cervo di almeno due ordini di grandezza (immunoblot e amplificazione ciclica del ripiegamento errato); la degradazione è bloccata dal Pefabloc SC, inibitore delle serina proteasi, ma non da inibitori di altre proteasi: il bersaglio è quindi la PrP(TSE) e il mediatore è una serina proteasi non ancora caratterizzata. Il lavoro riguarda tre licheni testati con saggi separati; non indica un uso (dato in provetta).",
+        "fonti": [
+          "johnson2011"
+        ]
+      }
+    ],
     "studi": [
       {
         "tipo": "animale",

@@ -34,7 +34,8 @@
     "Oncologia: gli studi riguardano composti isolati o estratti in provetta; nessuna indicazione d'uso. Il farmaco sperimentale irofulven deriva da O. illudens, non da questa specie.",
     "Tossina responsabile dell'avvelenamento, dose tossica e decorso tipico: non documentati con dati nei riassunti letti.",
     "Rischio di scambio con funghi commestibili di aspetto simile: segnalato solo in modo generico nelle fonti lette.",
-    "Interazioni con farmaci: nessun dato."
+    "Interazioni con farmaci: nessun dato.",
+    "Meccanismi: il meccanismo di azione delle illudine sul DNA e sulle cellule non è descritto nei riassunti letti e non è riportato qui; nessun bersaglio molecolare documentato per la tossicità dell'avvelenamento nell'uomo."
   ],
   "ricerca": {
     "composti": [
@@ -58,7 +59,21 @@
         "onco": true
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "L'illudina M, isolata dalle colture di O. olearius, è citotossica in provetta su cellule di tumore del pancreas (Panc-1) e del colon (HT-29) e su fibroblasti umani non tumorali; il lavoro descrive soprattutto coniugati sintetici (esteri con acido docosaesaenoico, clorambucile, endotal e un bipiridile) che conservano la citotossicità con migliore specificità per le cellule tumorali: i coniugati non si attribuiscono al fungo. Il riassunto non nomina il bersaglio molecolare (dato in provetta, composto purificato; nessuna indicazione d'uso).",
+        "fonti": [
+          "schobert2008"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto in esano di O. olearius (studio su cinque funghi turchi) inibisce in provetta l'acetilcolinesterasi (71,58 ± 0,28%) e la butirrilcolinesterasi (67,30 ± 0,15%); la concentrazione di saggio non è nel riassunto (dato in provetta, estratto grezzo; nessuna indicazione d'uso).",
+        "fonti": [
+          "ayan2021"
+        ]
+      }
+    ],
     "studi": [
       {
         "tipo": "umano",

@@ -71,7 +71,8 @@
     "Studi sull'uomo: solo test cutanei su 200 pazienti, casi di inalazione e dati ambientali; nessuno studio clinico.",
     "Scambio con Scleroderma e Amanita: nessun articolo PubMed trovato.",
     "Sinonimi e famiglia non confermati.",
-    "Fonti lette solo come riassunto; molti studi su antiossidanti e antimicrobici riportano più specie insieme senza valori separati."
+    "Fonti lette solo come riassunto; molti studi su antiossidanti e antimicrobici riportano più specie insieme senza valori separati.",
+    "Meccanismi: nessun meccanismo molecolare documentato per questa specie nei riassunti letti; i lavori su estratti di più specie (antiossidanti, antivirali, anti-glioma) non sono attribuibili alla sola L. perlatum e non sono usati."
   ],
   "ricerca": {
     "composti": [
@@ -94,7 +95,14 @@
         ]
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "Il filtrato di coltura (non purificato) di L. perlatum mostra in provetta attività su Candida albicans, Candida tropicalis e Aspergillus fumigatus e su Alternaria solani, Botrytis cinerea e Verticillium dahliae; il riassunto non descrive né il composto attivo né il bersaglio (dato in provetta, 1990).",
+        "fonti": [
+          "pujol1990"
+        ]
+      }
+    ],
     "studi": [
       {
         "tipo": "umano",

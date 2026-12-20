@@ -19124,5 +19124,84 @@
     "pmid": "38732570",
     "verifica": "pubmed",
     "id": "adamska2024"
+  },
+  {
+    "id": "taveira2008",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Taveira VC, Novaes MRCG, Dos Anjos Reis M, da Silva MF. Hematologic and metabolic effects of dietary supplementation with Agaricus sylvaticus fungi on rats bearing solid walker 256 tumor. Exp Biol Med (Maywood). 2008;233(11):1341-7.",
+    "anno": "2008",
+    "doi": "10.3181/0803-RM-107",
+    "pmid": "18703747",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "percario2008",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Percario S, Odorizzi VF, Souza DRS, Pinhel MAS, Gennari JL, Gennari MS, et al. Edible mushroom Agaricus sylvaticus can prevent the onset of atheroma plaques in hipercholesterolemic rabbits. Cell Mol Biol (Noisy-le-grand). 2008;54 Suppl:OL1055-61.",
+    "anno": "2008",
+    "pmid": "19116085",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "quadrosgomes2015",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Quadros Gomes BA, da Silva LFD, Quadros Gomes AR, Moreira DR, Dolabela MF, Santos RS, et al. N-acetyl cysteine and mushroom Agaricus sylvaticus supplementation decreased parasitaemia and pulmonary oxidative stress in a mice model of malaria. Malar J. 2015;14:202.",
+    "anno": "2015",
+    "doi": "10.1186/s12936-015-0717-0",
+    "pmid": "25971771",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "mascaro2014",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mascaro MB, França CM, Esquerdo KF, Lara MAN, Wadt NSY, Bach EE. Effects of Dietary Supplementation with Agaricus sylvaticus Schaeffer on Glycemia and Cholesterol after Streptozotocin-Induced Diabetes in Rats. Evid Based Complement Alternat Med. 2014;2014:107629.",
+    "anno": "2014",
+    "doi": "10.1155/2014/107629",
+    "pmid": "24971142",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "vnyols2014",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ványolós A, Orbán-Gyapai O, Hohmann J. Xanthine oxidase inhibitory activity of Hungarian wild-growing mushrooms. Phytother Res. 2014;28(8):1204-10.",
+    "anno": "2014",
+    "doi": "10.1002/ptr.5115",
+    "pmid": "25098272",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "milovanovic2015",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Milovanovic IN, Stanojkovic TP, Stajic MM, Brceskic ID, Knezevic AZ, et al. Effect of Selenium Enrichment of Lenzites betulinus and Trametes hirsuta Mycelia on Antioxidant, Antifungal and Cytostatics Potential. Current pharmaceutical biotechnology. 2015;16(10):920-6.",
+    "anno": "2015",
+    "doi": "10.2174/1389201016666150618152531",
+    "pmid": "26087835",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ayan2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Çayan F, Tel-Çayan G, Deveci E, Duru ME. HPLC-DAD characterization of phenolic profile and in vitro antioxidant, anticholinesterase, and antidiabetic activities of five mushroom species from Turkey. 3 Biotech. 2021;11(6):273.",
+    "anno": "2021",
+    "doi": "10.1007/s13205-021-02819-3",
+    "pmid": "34055565",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ridtibud2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ridtibud S, Suwannasai N, Sawasdee A, Champreda V, Phosri C, Sarp S, et al. Screening of White-Rot Fungi Isolates for Decolorization of Pulp and Paper Mill Effluent and Assessment of Biodegradation and Biosorption Processes. Curr Microbiol. 2023;80(11):350.",
+    "anno": "2023",
+    "doi": "10.1007/s00284-023-03464-0",
+    "pmid": "37735278",
+    "verifica": "pubmed"
   }
 ]
