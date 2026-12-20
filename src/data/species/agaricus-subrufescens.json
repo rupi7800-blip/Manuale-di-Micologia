@@ -75,7 +75,7 @@
     "Famiglia e nome giapponese sono forme standard da confermare su fonti primarie.",
     "Nessuna revisione sistematica o meta-analisi dedicata.",
     "Sicurezza: non sono stati verificati su PubMed i dati sull'agaritina (composto con dubbi di genotossicità) né gli avvisi regolatori giapponesi sui prodotti a base di A. blazei; vanno cercati in fonti primarie prima di dichiarare il profilo di sicurezza.",
-    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
+    "Meccanismi: nessuno studio sull'uomo ha indagato i bersagli molecolari; i dati di meccanismo vengono dai soli riassunti preclinici (provetta o animale)."
   ],
   "ricerca": {
     "composti": [
@@ -128,7 +128,7 @@
         "onco": true
       },
       {
-        "testo": "Nelle PBMC umane attivate con PHA in provetta, il 4-idrossi-17-metilincisterolo, composto purificato da A. blazei, riduce Ca2+ intracellulare, PKCθ, NF-AT e NF-κB e la produzione di IL-2, IL-4, TNF-α e IFN-γ. Bersagli molecolari: NF-AT, NF-κB, PKCθ, Ca2+ intracellulare, IL-2, IL-4, TNF-α, IFN-γ.",
+        "testo": "Nelle PBMC umane attivate con PHA in provetta, il 4-idrossi-17-metilincisterolo, composto purificato da A. blazei, riduce Ca2+ intracellulare, PKCθ, NF-AT e NF-κB e la produzione di IL-2, IL-4, TNF-α e IFN-γ. Bersagli molecolari: NF-AT, NF-κB, PKCθ, Ca2+ intracellulare. Citochine misurate: IL-2, IL-4, TNF-α, IFN-γ.",
         "fonti": [
           "tsai2013-23533483"
         ]
@@ -141,7 +141,7 @@
         "onco": true
       },
       {
-        "testo": "Nei topi C57BL/6, BALB/c e C3H/HeJ l'assunzione orale di A. blazei aumenta la citotossicità delle cellule NK; l'attivazione dipende da IL-12 e IFN-γ (inibita da anticorpi anti-IL-12 e anti-IL-18), e in provetta la stessa via è attivata da cellule DC-ricche. Bersagli molecolari: IL-12, IFN-γ, IL-18, cellule NK.",
+        "testo": "Nei topi C57BL/6, BALB/c e C3H/HeJ l'assunzione orale di A. blazei aumenta la citotossicità delle cellule NK; l'attivazione dipende da IL-12 e IFN-γ (inibita da anticorpi anti-IL-12 e anti-IL-18), e in provetta la stessa via è attivata da cellule DC-ricche. Bersagli molecolari: via IL-12 / IL-18 / IFN-γ. Cellule effettrici: cellule NK.",
         "fonti": [
           "yuminamochi2007"
         ]

@@ -161,7 +161,7 @@
         ]
       },
       {
-        "testo": "La lectina AAL (galectina fungina di A. aegerita, dato su proteina purificata) induce apoptosi in cellule tumorali HeLa in provetta; l'attività richiede la dimerizzazione e una tasca idrofobica (Leu33, Leu35, Phe93, Ile144) indipendente dal legame ai carboidrati, mentre il galattosio e il glucosio sono ligandi glucidici funzionali. Bersagli molecolari: dimero di AAL (dimerizzazione), tasca idrofobica di AAL (Leu33, Leu35, Phe93, Ile144), ligandi glucidici (galattosio e glucosio).",
+        "testo": "La lectina AAL (galectina fungina di A. aegerita, dato su proteina purificata) induce apoptosi in cellule tumorali HeLa in provetta; l'attività richiede la dimerizzazione e una tasca idrofobica (Leu33, Leu35, Phe93, Ile144) indipendente dal legame ai carboidrati, mentre il galattosio e il glucosio sono ligandi glucidici funzionali. Bersaglio cellulare non riportato nel riassunto. Determinanti strutturali della lectina: dimerizzazione, tasca idrofobica (Leu33, Leu35, Phe93, Ile144).",
         "fonti": [
           "yang2009"
         ],
@@ -175,7 +175,7 @@
         "onco": true
       },
       {
-        "testo": "In cellule HeLa in provetta la lectina AAL (dato su proteina purificata) lega GRP78, MRG15, EEF2 e Hsp70; MRG15 è un ligando nucleare necessario all'apoptosi, perché il suo knockdown riduce la sensibilità delle cellule all'AAL, e l'attività è bloccata dal lattosio. Bersagli molecolari: GRP78, MRG15 (ligando nucleare), EEF2, Hsp70.",
+        "testo": "In cellule HeLa in provetta la lectina AAL (dato su proteina purificata) lega GRP78, MRG15, EEF2 e Hsp70; MRG15 è un ligando nucleare necessario all'apoptosi, perché il suo silenziamento riduce la sensibilità delle cellule all'AAL, e l'attività è bloccata dal lattosio. Bersagli molecolari: GRP78, MRG15 (ligando nucleare), EEF2, Hsp70.",
         "fonti": [
           "liang2010"
         ],
@@ -201,7 +201,7 @@
         "onco": true
       },
       {
-        "testo": "La galectina AAGL di A. aegerita, iniettata per via endovenosa nel topo, causa danno epatico acuto con infiltrazione di linfociti T, NKT e NK; il meccanismo passa per l'IL-1β, che richiama i linfociti T nel fegato, e per le vie NF-κB e p38 (dati nel topo; la identità con la lectina AAL non è dichiarata nel riassunto). Bersagli molecolari: IL-1β, NF-κB, p38 (MAPK), CXCL9.",
+        "testo": "La galectina AAGL di A. aegerita, iniettata per via endovenosa nel topo, causa danno epatico acuto con infiltrazione di linfociti T, NKT e NK; il meccanismo passa per l'IL-1β, che richiama i linfociti T nel fegato, e per le vie NF-κB e p38 (dati nel topo; l'identità con la lectina AAL non è dichiarata nel riassunto). Bersagli molecolari: IL-1β, NF-κB, p38 (MAPK), CXCL9.",
         "fonti": [
           "yu2020"
         ]

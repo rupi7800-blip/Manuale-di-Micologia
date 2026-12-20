@@ -103,7 +103,7 @@
         ]
       },
       {
-        "testo": "La faloidina (fallotossina purificata di A. phalloides, non il fungo intero) entra nelle cellule HEK293 che esprimono OATP1B1 (SLC21A6), con Km 39 µM; la ciclosporina A è l'inibitore più potente (Ki 51 nM). L'α-amanitina inibisce poco questo trasporto. Il dato è in provetta. Bersagli molecolari: OATP1B1.",
+        "testo": "La falloidina (fallotossina purificata di A. phalloides, non il fungo intero) entra nelle cellule HEK293 che esprimono OATP1B1 (SLC21A6), con Km 39 µM; la ciclosporina A è l'inibitore più potente (Ki 51 nM). L'α-amanitina inibisce poco questo trasporto. Il dato è in provetta. Bersagli molecolari: OATP1B1.",
         "fonti": [
           "fehrenbach2003"
         ]
@@ -127,13 +127,13 @@
         ]
       },
       {
-        "testo": "Nei topi C57BL/6J e nelle cellule epatiche L-02 (in provetta) l'α-amanitina causa stress ossidativo, apoptosi e danno al DNA del fegato. Il cannabidiolo, composto purificato e non la specie, aumenta Nrf2 e gli enzimi antiossidanti, riduce il danno e aumenta la sopravvivenza dei topi. Bersagli molecolari: Nrf2, enzimi antiossidanti.",
+        "testo": "Nei topi C57BL/6J e nelle cellule epatiche L-02 (in provetta) l'α-amanitina causa stress ossidativo, apoptosi e danno al DNA del fegato. Il cannabidiolo, composto purificato e non la specie, aumenta Nrf2 e gli enzimi antiossidanti, riduce il danno e aumenta la sopravvivenza dei topi. Bersagli molecolari: Nrf2, enzimi antiossidanti. Nessuna indicazione d'uso.",
         "fonti": [
           "wang2023-37992955"
         ]
       },
       {
-        "testo": "Revisione di studi su modelli cellulari: l'α-amanitina danneggia gli epatociti con più vie, tra cui inibizione della RNA polimerasi II, stress ossidativo, apoptosi e autofagia, risposta infiammatoria, stress del reticolo endoplasmatico e via della N-glicosilazione. Il riassunto non specifica i bersagli di queste ultime due vie. Bersagli molecolari: RNA polimerasi II, stress del reticolo endoplasmatico, via della N-glicosilazione.",
+        "testo": "Revisione di studi su modelli cellulari: l'α-amanitina danneggia gli epatociti con più vie, tra cui inibizione della RNA polimerasi II, stress ossidativo, apoptosi e autofagia, risposta infiammatoria, stress del reticolo endoplasmatico e via della N-glicosilazione. Il riassunto non specifica i bersagli di queste ultime due vie. Bersagli molecolari: RNA polimerasi II. Vie coinvolte senza bersaglio specificato: stress del reticolo endoplasmatico, N-glicosilazione.",
         "fonti": [
           "wang2025-40467002"
         ]

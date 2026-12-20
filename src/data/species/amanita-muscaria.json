@@ -95,43 +95,43 @@
         ]
       },
       {
-        "testo": "Il muscimolo (composto della specie, purificato) lega con altissima affinità i recettori GABA_A che contengono la subunità δ (K_D circa 1-1,6 nM): nei topi privi della subunità δ il legame ad alta affinità cala di oltre il 50%. Modello in-vitro (omogenati cerebrali di topo e cellule HEK293 con subunità ricombinanti), non umano. Bersagli molecolari: recettori GABA_A con subunità δ (combinazioni α4βδ e α6βδ).",
+        "testo": "Il muscimolo (composto della specie, purificato) lega con altissima affinità i recettori GABA-A che contengono la subunità δ (KD circa 1-1,6 nM): nei topi privi della subunità δ il legame ad alta affinità cala di oltre il 50%. Modello in provetta (omogenati cerebrali di topo e cellule HEK293 con subunità ricombinanti), non umano. Bersagli molecolari: recettori GABA-A con subunità δ (combinazioni α4βδ e α6βδ).",
         "fonti": [
           "benkherouf2019"
         ]
       },
       {
-        "testo": "Il muscimolo (composto purificato) agisce sui recettori GABA_A ricombinanti α1β3. Uno studio di modellazione (dati elettrofisiologici e di legame) prevede un aumento del legame del muscimolo in presenza di allopregnanolone (potenziatore allosterico) e di pregnenolone solfato (inibitore della funzione del recettore). Modello in-vitro. Bersagli molecolari: recettore GABA_A α1β3 ricombinante, siti allosterici degli steroidi allopregnanolone e pregnenolone solfato.",
+        "testo": "Il muscimolo (composto purificato) agisce sui recettori GABA-A ricombinanti α1β3. Uno studio di modellazione (dati elettrofisiologici e di legame) prevede un aumento del legame del muscimolo in presenza di allopregnanolone (potenziatore allosterico) e di pregnenolone solfato (inibitore della funzione del recettore). Modello in provetta. Bersagli molecolari: recettore GABA-A α1β3 ricombinante, siti allosterici degli steroidi allopregnanolone e pregnenolone solfato.",
         "fonti": [
           "akk2020"
         ]
       },
       {
-        "testo": "Nelle cellule RAW264.7 (macrofagi murini) stimolate con LPS, il muscimolo (composto purificato) riduce l'attività di NF-κB, aumenta l'espressione di IκB e riduce quella di pIKK. Modello in-vitro; il riassunto non riporta le concentrazioni di muscimolo. Bersagli molecolari: NF-κB, IκB, IKK fosforilata (pIKK).",
+        "testo": "Nelle cellule RAW264.7 (macrofagi murini) stimolate con LPS, il muscimolo (composto purificato) riduce l'attività di NF-κB, aumenta l'espressione di IκB e riduce quella di pIKK. Modello in provetta; il riassunto non riporta le concentrazioni di muscimolo. Bersagli molecolari: NF-κB, IκB, IKK fosforilata (pIKK).",
         "fonti": [
           "li2022-35856422"
         ]
       },
       {
-        "testo": "Nei topi con endotossiemia da LPS (10 mg/kg i.p.) il muscimolo (composto purificato) riduce TNF-α, IL-1β, IL-12 e NO prodotto da iNOS, aumenta IL-10 e la sopravvivenza; la protezione non è annullata dagli antagonisti dei recettori GABAergici e colinergici. Modello animale (topo); la dose di muscimolo non è nel riassunto. Bersagli molecolari: TNF-α, IL-1β, IL-12, IL-10, iNOS (ossido nitrico).",
+        "testo": "Nei topi con endotossiemia da LPS (10 mg/kg i.p.) il muscimolo (composto purificato) riduce TNF-α, IL-1β, IL-12 e NO prodotto da iNOS, aumenta IL-10 e la sopravvivenza; la protezione non è annullata dagli antagonisti dei recettori GABAergici e colinergici. Modello animale (topo); la dose di muscimolo non è nel riassunto. Bersagli molecolari: iNOS. Marcatori misurati: TNF-α, IL-1β, IL-12, IL-10, ossido nitrico.",
         "fonti": [
           "li2022-35856422"
         ]
       },
       {
-        "testo": "L'acido ibotenico (composto presente nella specie; il riassunto non dice se purificato o sintetico) agisce sui recettori NMDA: la neurotossicità dipende dall'attivazione NMDA, è potenziata dalla glicina e bloccata dal MK-801. Agisce anche sui recettori metabotropici trans-ACPD, che stimolano l'idrolisi dei fosfoinositidi senza causare neurotossicità. Modello in-vitro (neuroni corticali di ratto in coltura, ricavato dal MeSH: il riassunto non lo dice esplicitamente). Bersagli molecolari: recettore NMDA, sito della glicina del recettore NMDA, recettori metabotropici del glutammato (trans-ACPD), idrolisi dei fosfoinositidi (PI). Nessuna indicazione d'uso.",
+        "testo": "L'acido ibotenico (composto presente nella specie; il riassunto non dice se purificato o sintetico) agisce sui recettori NMDA: la neurotossicità dipende dall'attivazione NMDA, è potenziata dalla glicina e bloccata dal MK-801. Agisce anche sui recettori metabotropici trans-ACPD, che stimolano l'idrolisi dei fosfoinositidi senza causare neurotossicità. Modello in provetta (neuroni corticali di ratto in coltura, ricavato dal MeSH: il riassunto non lo dice esplicitamente). Bersagli molecolari: recettore NMDA, sito della glicina del recettore NMDA, recettori metabotropici del glutammato (trans-ACPD), idrolisi dei fosfoinositidi (PI). Nessuna indicazione d'uso.",
         "fonti": [
           "zinkand1992"
         ]
       },
       {
-        "testo": "Revisione sulle eccitotossine: l'acido ibotenico, isolato dal fungo Amanita muscaria, è un potente agonista glutamatergico; le lesioni cerebrali da esso causate sono mediate dai recettori NMDA, secondo esperimenti con antagonisti specifici. Modello animale (iniezioni cerebrali); la revisione non riporta dati propri di specie. Bersagli molecolari: recettore NMDA. Nessuna indicazione d'uso.",
+        "testo": "Revisione sulle eccitotossine: l'acido ibotenico, isolato dal fungo Amanita muscaria, è un potente agonista glutammatergico; le lesioni cerebrali da esso causate sono mediate dai recettori NMDA, secondo esperimenti con antagonisti specifici. Modello animale (iniezioni cerebrali); la revisione non riporta dati propri di specie. Bersagli molecolari: recettore NMDA. Nessuna indicazione d'uso.",
         "fonti": [
           "coyle2020"
         ]
       },
       {
-        "testo": "Il α-galattano (GAL-Am) e il β-glucano (GLC-Am), polisaccaridi purificati dai corpi fruttiferi, riducono in provetta la proliferazione e la capacità clonogena di cellule di melanoma B16-F10, senza effetto sui fibroblasti BALB/3T3 non tumorali. Il bersaglio molecolare non è descritto nel riassunto. Modello in-vitro; nessun dato sull'uomo. Nessuna indicazione d'uso.",
+        "testo": "L'α-galattano (GAL-Am) e il β-glucano (GLC-Am), polisaccaridi purificati dai corpi fruttiferi, riducono in provetta la proliferazione e la capacità clonogena di cellule di melanoma B16-F10, senza effetto sui fibroblasti BALB/3T3 non tumorali. Il bersaglio molecolare non è descritto nel riassunto. Modello in provetta; nessun dato sull'uomo. Nessuna indicazione d'uso.",
         "fonti": [
           "zavadinack2021"
         ],

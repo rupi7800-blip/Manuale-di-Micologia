@@ -82,7 +82,7 @@
     "Nome giapponese: non trovato.",
     "L'uso del fungo selvatico e il rapporto con l'uso del micelio non sono chiariti.",
     "Oncologia: nessun risultato di studi clinici sull'antroquinonolo verificato; la fase II citata da una rassegna del 2019 non è stata rintracciata.",
-    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
+    "Meccanismi: nessuno studio sull'uomo ha indagato i bersagli molecolari; i dati di meccanismo vengono dai soli riassunti preclinici (provetta o animale)."
   ],
   "ricerca": {
     "composti": [
@@ -134,7 +134,7 @@
         "onco": true
       },
       {
-        "testo": "L'antroquinonolo (composto purificato) riduce i geni delle cellule staminali tumorali e il segnale β-catenina/TCF nelle cellule di tumore del colon; l'attivazione dell'asse PI3K/AKT/β-catenina regola questi geni e il docking suggerisce un'interazione con PI3K. Dati solo in provetta. Bersagli molecolari: β-catenina/TCF, PI3K, AKT, β-catenina.",
+        "testo": "L'antroquinonolo (composto purificato) riduce i geni delle cellule staminali tumorali e il segnale β-catenina/TCF nelle cellule di tumore del colon; l'attivazione dell'asse PI3K/AKT/β-catenina regola questi geni e il docking suggerisce un'interazione con PI3K. Dati solo in provetta. Bersagli molecolari: β-catenina/TCF, PI3K, AKT.",
         "fonti": [
           "lin2017"
         ],
@@ -154,7 +154,7 @@
         ]
       },
       {
-        "testo": "L'estratto etanolico (ACEE, miscela e non composto purificato) riduce JAK2 e STAT3 fosforilato nelle cellule di carcinoma polmonare di Lewis in provetta e frena la crescita tumorale nei topi, con apoptosi (p53, Bax, caspasi-3, PARP, survivin, Bcl-2). Bersagli molecolari: JAK2, STAT3, p53, Bax, caspasi-3, PARP, survivin, Bcl-2.",
+        "testo": "L'estratto etanolico (ACEE, miscela e non composto purificato) riduce JAK2 e STAT3 fosforilato nelle cellule di carcinoma polmonare di Lewis in provetta e frena la crescita tumorale nei topi, con apoptosi (p53, Bax, caspasi-3, PARP, survivina, Bcl-2). Bersagli molecolari: JAK2, STAT3, p53, Bax, caspasi-3, PARP, survivina, Bcl-2.",
         "fonti": [
           "huang2019-30914735"
         ],
