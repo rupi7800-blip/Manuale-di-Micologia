@@ -187,7 +187,7 @@
         "onco": true
       },
       {
-        "testo": "In cellule di tumore gastrico MKN-45 una miscela di polisaccaridi e acidi triterpenici di Fomitopsis officinalis (Fomes officinalis Ames nel testo, estratto non purificato) blocca il ciclo in fase G1 e induce apoptosi attivando la caspasi 3 (dato sperimentale). CASP3 ed EGFR risultano bersagli dai calcoli di network pharmacology e docking: sono previsioni in silico, non verificate sperimentalmente per EGFR. Bersagli molecolari: CASP3, EGFR.",
+        "testo": "In cellule di tumore gastrico MKN-45 una miscela di polisaccaridi e acidi triterpenici di Fomitopsis officinalis (Fomes officinalis Ames nel testo, estratto non purificato) blocca il ciclo in fase G1 e induce apoptosi attivando la caspasi 3 (dato sperimentale). CASP3 ed EGFR risultano bersagli dai calcoli di network pharmacology e docking: sono previsioni in silico, non verificate sperimentalmente per EGFR. Bersagli molecolari: CASP3 (attivazione osservata), EGFR (predetto al calcolatore).",
         "fonti": [
           "guan2025"
         ],
@@ -201,13 +201,13 @@
         "onco": true
       },
       {
-        "testo": "Nelle cellule mononucleate del sangue umano in provetta, il micelio di agarikon agisce sull'immunità innata attraverso gli assi IL-1 e NF-κB: in condizioni basali aumentano IL-1RA e diminuiscono i trascritti dei recettori toll-like; dopo stimolo con LPS aumenta TLR5. Dati trascrittomici di micelio (non di un composto purificato), in cellule umane non trattate in vivo. Bersagli molecolari: IL-1, NF-κB, IL-1RA, TLR5.",
+        "testo": "Nelle cellule mononucleate del sangue umano in provetta, il micelio di agarikon agisce sull'immunità innata attraverso gli assi IL-1 e NF-κB: in condizioni basali aumentano IL-1RA e diminuiscono i trascritti dei recettori toll-like; dopo stimolo con LPS aumenta TLR5. Dati trascrittomici di micelio (non di un composto purificato), in cellule umane non trattate in vivo. Bersagli molecolari (dato trascrittomico): NF-κB, TLR5.",
         "fonti": [
           "doar2026"
         ]
       },
       {
-        "testo": "Il polisaccaride FOB di Fomitopsis officinalis, testato in provetta su macrofagi, aumenta i marcatori di attivazione CD40, CD80, CD86 e MHC-II e la produzione di ossido nitrico (NO). Sono marcatori di attivazione, non bersagli molecolari dimostrati. Il dato riguarda il polisaccaride; gli effetti di ferroptosi della nanopiattaforma con quercetina non sono qui attribuiti alla specie. Bersagli molecolari: CD40, CD80, CD86, MHC-II.",
+        "testo": "Il polisaccaride FOB di Fomitopsis officinalis, testato in provetta su macrofagi, aumenta i marcatori di attivazione CD40, CD80, CD86 e MHC-II e la produzione di ossido nitrico (NO). Sono marcatori di attivazione, non bersagli molecolari dimostrati. Il dato riguarda il polisaccaride; gli effetti di ferroptosi della nanopiattaforma con quercetina non sono qui attribuiti alla specie. Marcatori di attivazione misurati: CD40, CD80, CD86, MHC-II.",
         "fonti": [
           "liu202540858170"
         ],

@@ -121,7 +121,7 @@
         "onco": true
       },
       {
-        "testo": "Il polisaccaride FVP-1 di F. velutipes (grado di purezza non dichiarato) aumenta citochine e COX-2/iNOS in macrofagi RAW264.7 e splenociti di topo; l'effetto dipende dal recettore RSAD2 e dalla via NF-κB/MAPK. Studio in provetta su cellule di topo. Bersagli molecolari: RSAD2, NF-κB, MAPK, COX-2, iNOS.",
+        "testo": "Il polisaccaride FVP-1 di F. velutipes (grado di purezza non dichiarato) aumenta citochine e COX-2/iNOS in macrofagi RAW264.7 e splenociti di topo; l'effetto dipende dalla proteina RSAD2 (viperina) e dalla via NF-κB/MAPK. Studio in provetta su cellule di topo. Bersagli molecolari: RSAD2, NF-κB, MAPK, COX-2, iNOS.",
         "fonti": [
           "wang2025-40210026"
         ]
@@ -157,13 +157,13 @@
         ]
       },
       {
-        "testo": "Nei topi immunosoppressi il polisaccaride FVP modula, secondo l'analisi proteomica, proteine immunitarie come TFRC e RSAD2: è un dato di espressione proteica, non la prova di un bersaglio diretto. Studio sul topo. Bersagli molecolari: TFRC, RSAD2.",
+        "testo": "Nei topi immunosoppressi il polisaccaride FVP modula, secondo l'analisi proteomica, proteine immunitarie come TFRC e RSAD2: è un dato di espressione proteica, non la prova di un bersaglio diretto. Studio sul topo. Proteine modulate (dato proteomico, non bersagli dimostrati): TFRC, RSAD2.",
         "fonti": [
           "liang2022"
         ]
       },
       {
-        "testo": "La proteina purificata FIP-fve riduce l'espressione di IL-6 stimolata dal virus respiratorio sinciziale nei topi BALB/c (per via orale) e nelle cellule HEp-2 in provetta, con calo della replicazione virale. Bersagli molecolari: IL-6.",
+        "testo": "La proteina purificata FIP-fve riduce l'espressione di IL-6 stimolata dal virus respiratorio sinciziale nei topi BALB/c (per via orale) e nelle cellule HEp-2 in provetta, con calo della replicazione virale. Nessun bersaglio molecolare identificato; citochina misurata: IL-6.",
         "fonti": [
           "chang2014"
         ]

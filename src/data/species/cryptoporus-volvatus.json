@@ -134,25 +134,25 @@
         ]
       },
       {
-        "testo": "Ergosterolo perossido (EP), composto purificato da C. volvatus (il composto è presente anche in altri funghi), in cellule Vero infettate da PEDV riduce la produzione di ROS e l'attivazione di p53, con meno apoptosi; l'effetto di ROS e p53 è stato confermato con NAC e PFT-α. Dato in provetta. Bersagli molecolari: ROS (specie reattive dell'ossigeno), p53.",
+        "testo": "Ergosterolo perossido (EP), composto purificato da C. volvatus (il composto è presente anche in altri funghi), in cellule Vero infettate da PEDV riduce la produzione di ROS e l'attivazione di p53, con meno apoptosi; l'effetto di ROS e p53 è stato confermato con NAC e PFT-α. Dato in provetta. Bersagli molecolari: p53. Marcatore misurato: specie reattive dell'ossigeno (ROS).",
         "fonti": [
           "liu2022-35215995"
         ]
       },
       {
-        "testo": "Il polisaccaride di Cryptoporus (CP) per bocca, nel ratto con rinite allergica da ovalbumina, riduce la sintesi di mRNA di eotassina nella mucosa nasale (-35% alla dose di 27 mg/kg); l'abstract indica questa riduzione come possibile meccanismo, senza dimostrarla come unica causa. Dato animale. Bersagli molecolari: eotassina (mRNA).",
+        "testo": "Il polisaccaride di Cryptoporus (CP) per bocca, nel ratto con rinite allergica da ovalbumina, riduce la sintesi di mRNA di eotassina nella mucosa nasale (-35% alla dose di 27 mg/kg); l'abstract indica questa riduzione come possibile meccanismo, senza dimostrarla come unica causa. Dato animale. Bersaglio non identificato; marcatore misurato: eotassina (mRNA).",
         "fonti": [
           "xie2006"
         ]
       },
       {
-        "testo": "Il prodotto di fermentazione di C. volvatus (CVFS, non il corpo fruttifero) riduce in provetta, su neutrofili di ratto stimolati con A23187, il rilascio di leucotrieni B4, C4 e D4 in modo dose-dipendente. Dato in provetta. Bersagli molecolari: leucotrieni LTB4, LTC4 e LTD4 (rilascio dai neutrofili).",
+        "testo": "Il prodotto di fermentazione di C. volvatus (CVFS, non il corpo fruttifero) riduce in provetta, su neutrofili di ratto stimolati con A23187, il rilascio di leucotrieni B4, C4 e D4 in modo dose-dipendente. Dato in provetta. Bersaglio non identificato; mediatori misurati: leucotrieni LTB4, LTC4 e LTD4.",
         "fonti": [
           "jin2003a"
         ]
       },
       {
-        "testo": "Predizione in silico (docking molecolare e simulazione dinamica), con verifica citotossica in provetta: i sesquiterpenoidi di C. volvatus si legano alla proteina Akt (struttura 1UNQ) e, secondo gli autori, ne causerebbero l'acetilazione della Lys-144, bloccando il legame di Akt con PIP3 e riducendo la proliferazione delle cellule tumorali. Il bersaglio è predetto, non dimostrato sperimentalmente. Bersagli molecolari: Akt (proteina chinasi B, struttura 1UNQ), PIP3 (legame con Akt).",
+        "testo": "Predizione in silico (docking molecolare e simulazione dinamica), con verifica citotossica in provetta: i sesquiterpenoidi di C. volvatus si legano alla proteina Akt (struttura 1UNQ) e, secondo gli autori, ne causerebbero l'acetilazione della Lys-144, bloccando il legame di Akt con PIP3 e riducendo la proliferazione delle cellule tumorali. Il bersaglio è predetto, non dimostrato sperimentalmente. Bersagli molecolari (predetti al calcolatore): Akt (proteina chinasi B, struttura 1UNQ).",
         "fonti": [
           "zhou2022-35249872"
         ],

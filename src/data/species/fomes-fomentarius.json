@@ -156,7 +156,7 @@
         ]
       },
       {
-        "testo": "Il composto purificato fomentariolo riduce in RAW 264.7 stimolate con LPS la produzione di NO, ROS, IL-1β e IL-6, ma non di TNF-α. L'effetto è possibilmente mediato dalla riduzione della via di segnale ERK, ipotesi non dimostrata direttamente. Dato solo in provetta. Bersagli molecolari: ERK (via di segnale extracellular signal-regulated kinase), IL-1β (produzione), IL-6 (produzione).",
+        "testo": "Il composto purificato fomentariolo riduce in RAW 264.7 stimolate con LPS la produzione di NO, ROS, IL-1β e IL-6, ma non di TNF-α. L'effetto è possibilmente mediato dalla riduzione della via di segnale ERK, ipotesi non dimostrata direttamente. Dato solo in provetta. Bersaglio molecolare (ipotizzato): via ERK. Citochine misurate: IL-1β, IL-6.",
         "fonti": [
           "seo2015"
         ]
@@ -168,7 +168,7 @@
         ]
       },
       {
-        "testo": "Il polisaccaride del corpo fruttifero (FFP) nei topi aumenta la secrezione di TNF-α, IFN-γ e IL-2 da splenociti e il contenuto della fagocitosi dei macrofagi peritoneali a 25-100 mg/kg. I bersagli sono le citochine misurate; il riassunto non identifica recettori né vie di segnale. Bersagli molecolari: TNF-α (secrezione), IFN-γ (secrezione), IL-2 (secrezione).",
+        "testo": "Il polisaccaride del corpo fruttifero (FFP) nei topi aumenta la secrezione di TNF-α, IFN-γ e IL-2 da splenociti e il contenuto della fagocitosi dei macrofagi peritoneali a 25-100 mg/kg. Il riassunto non identifica recettori né vie di segnale; citochine misurate: TNF-α, IFN-γ, IL-2.",
         "fonti": [
           "gao2009"
         ]

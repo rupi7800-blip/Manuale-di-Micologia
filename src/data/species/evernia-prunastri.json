@@ -188,13 +188,13 @@
         ]
       },
       {
-        "testo": "Acido usnico, enantiomeri (+) e (-), su cellule HepG2, in provetta: tossicità epatica, più forte per il (-)-acido usnico (IC50 di 16,0 contro 28,2 µg/mL a 48 h), con perdita di LDH e depolarizzazione della membrana mitocondriale. Silibina, squalene e N-acetilcisteina la attenuano solo in parte e fino a 48 h. Meccanismo di tossicità, non indicazione d'uso. Non si sa quale enantiomero sia presente nell'estratto di E. prunastri. Bersagli molecolari: potenziale di membrana mitocondriale (depolarizzazione), integrità di membrana (perdita di LDH).",
+        "testo": "Acido usnico, enantiomeri (+) e (-), su cellule HepG2, in provetta: tossicità epatica, più forte per il (-)-acido usnico (IC50 di 16,0 contro 28,2 µg/mL a 48 h), con perdita di LDH e depolarizzazione della membrana mitocondriale. Silibina, squalene e N-acetilcisteina la attenuano solo in parte e fino a 48 h. Meccanismo di tossicità, non indicazione d'uso. Non si sa quale enantiomero sia presente nell'estratto di E. prunastri. Esiti di tossicità misurati: depolarizzazione della membrana mitocondriale, perdita di LDH.",
         "fonti": [
           "galanty2025"
         ]
       },
       {
-        "testo": "Acido usnico, forma (+), somministrato per via orale per 14 giorni a ratti (dose non riportata nel riassunto): danno miocardico con mitocondri rigonfi, aumento dell'espressione della prohibitina e dei geni dello stress ossidativo, dello stress del reticolo endoplasmatico e della limitazione di aminoacidi. Meccanismo di tossicità, non indicazione d'uso. Bersagli molecolari: prohibitina (espressione aumentata), geni dello stress ossidativo, geni dello stress del reticolo endoplasmatico, geni della limitazione di aminoacidi.",
+        "testo": "Acido usnico, forma (+), somministrato per via orale per 14 giorni a ratti (dose non riportata nel riassunto): danno miocardico con mitocondri rigonfi, aumento dell'espressione della prohibitina e dei geni dello stress ossidativo, dello stress del reticolo endoplasmatico e della limitazione di aminoacidi. Meccanismo di tossicità, non indicazione d'uso. Marcatore di espressione: prohibitina (aumentata). Nessun bersaglio molecolare identificato.",
         "fonti": [
           "yokouchi2015"
         ]

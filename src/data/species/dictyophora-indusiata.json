@@ -181,7 +181,7 @@
         ]
       },
       {
-        "testo": "In macrofagi RAW 264.7 stimolati con LPS, il polisaccaride DIP inibisce la via TLR4/NF-κB e riduce l'attivazione dell'inflammasoma NLRP3 con la secrezione di IL-1β e IL-18. Dato in provetta. Bersagli molecolari: TLR4, NF-κB, NLRP3, caspasi-1, IL-1β, IL-18.",
+        "testo": "In macrofagi RAW 264.7 stimolati con LPS, il polisaccaride DIP inibisce la via TLR4/NF-κB e riduce l'attivazione dell'inflammasoma NLRP3 con la secrezione di IL-1β e IL-18. Dato in provetta. Bersagli molecolari: TLR4, NF-κB, NLRP3, caspasi-1. Citochine misurate: IL-1β, IL-18.",
         "fonti": [
           "wang2019b"
         ]
@@ -199,7 +199,7 @@
         ]
       },
       {
-        "testo": "Nei topi con colite indotta da DSS, il polisaccaride DIP migliora le proteine delle giunzioni strette e riduce la polarizzazione dei macrofagi M1, con minore stress ossidativo. Il riassunto non indica un bersaglio molecolare specifico. Studio sul topo. Bersagli molecolari: proteine delle giunzioni strette, macrofagi M1 (polarizzazione).",
+        "testo": "Nei topi con colite indotta da DSS, il polisaccaride DIP migliora le proteine delle giunzioni strette e riduce la polarizzazione dei macrofagi M1, con minore stress ossidativo. Il riassunto non indica un bersaglio molecolare specifico. Studio sul topo. Marcatori misurati: proteine delle giunzioni strette, polarizzazione dei macrofagi M1.",
         "fonti": [
           "wang201931449863"
         ]

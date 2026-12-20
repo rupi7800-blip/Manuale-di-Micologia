@@ -111,7 +111,7 @@
         ]
       },
       {
-        "testo": "La cordicepina (composto purificato, indicato come principale principio attivo di C. militaris) riduce l'infiltrazione di neutrofili e macrofagi e la produzione di citochine proinfiammatorie nel fegato di topi con danno acuto indotto da D-galattosamina/LPS; l'effetto è attribuito, senza certezza («possibilmente»), alla soppressione della segnalazione TLR4 e NF-κB. Modello animale (topi, dose 200 mg/kg). Bersagli molecolari: TLR4, NF-κB.",
+        "testo": "La cordicepina (composto purificato, indicato come principale principio attivo di C. militaris) riduce l'infiltrazione di neutrofili e macrofagi e la produzione di citochine proinfiammatorie nel fegato di topi con danno acuto indotto da D-galattosamina/LPS; l'effetto è attribuito, senza certezza («possibilmente»), alla soppressione della segnalazione TLR4 e NF-κB. Modello animale (topi, dose 200 mg/kg). Bersagli molecolari (ipotizzati): TLR4, NF-κB.",
         "fonti": [
           "li2017"
         ]
@@ -130,7 +130,7 @@
         ]
       },
       {
-        "testo": "La cordicepina (composto purificato) induce apoptosi nelle cellule di carcinoma della lingua CAL-27 attraverso la via mitocondriale: aumentano Bax, caspasi-3, caspasi-9 e caspasi-12 e diminuisce la Bcl-2; cresce anche la produzione di ROS. In topi xenotrapiantati la crescita tumorale è ridotta. Dato in provetta; il riassunto non dichiara la provenienza della cordicepina. Bersagli molecolari: Bcl-2, Bax, caspasi-3, caspasi-9, caspasi-12.",
+        "testo": "La cordicepina (composto purificato) induce apoptosi nelle cellule di carcinoma della lingua CAL-27 attraverso la via mitocondriale: aumentano Bax, caspasi-3, caspasi-9 e caspasi-12 e diminuisce la Bcl-2; cresce anche la produzione di ROS. In topi xenotrapiantati la crescita tumorale è ridotta. Dato in provetta e animale (xenotrapianto); il riassunto non dichiara la provenienza della cordicepina. Bersagli molecolari: Bcl-2, Bax, caspasi-3, caspasi-9, caspasi-12.",
         "fonti": [
           "zheng2020-32730909"
         ],

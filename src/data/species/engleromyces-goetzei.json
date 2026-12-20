@@ -83,11 +83,10 @@
         "onco": true
       },
       {
-        "testo": "Estratto acquoso della specie (non un composto purificato), in provetta su cellule Caco-2 sottoposte a stress ossidativo con t-BHP: il riassunto riporta effetti antiossidanti e antinfiammatori, misurati come specie reattive dell'ossigeno, malondialdeide, TNF-α e IL-1β e il marcatore di danno ossidativo al DNA 8-OHdG. Il riassunto non identifica vie di segnale né riporta valori numerici. Bersagli molecolari: TNF-α (marcatore dell'effetto antinfiammatorio), IL-1β (marcatore dell'effetto antinfiammatorio), 8-OHdG (marcatore di danno ossidativo al DNA).",
+        "testo": "Estratto acquoso della specie (non un composto purificato), in provetta su cellule Caco-2 sottoposte a stress ossidativo con t-BHP: il riassunto riporta effetti antiossidanti e antinfiammatori, misurati come specie reattive dell'ossigeno, malondialdeide, TNF-α e IL-1β e il marcatore di danno ossidativo al DNA 8-OHdG. Il riassunto non identifica vie di segnale né riporta valori numerici. Nessun bersaglio molecolare identificato; marcatori misurati: TNF-α, IL-1β, 8-OHdG (danno ossidativo al DNA).",
         "fonti": [
           "jun2023"
-        ],
-        "onco": true
+        ]
       },
       {
         "testo": "Trichotecinolo A, composto purificato dalle colture di micelio (non dal fungo raccolto): citotossicità in provetta sulla linea MCF-7 con IC50 di 0,006 µM, paragonabile al paclitaxel usato come controllo positivo. Il riassunto non riporta il bersaglio molecolare né il meccanismo.",
