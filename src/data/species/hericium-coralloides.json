@@ -43,7 +43,8 @@
     "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato.",
     "Dosi e numero di animali degli studi sui topi: non riportati nei riassunti.",
     "Tossicità acuta e cronica, interazioni e dati sui metalli: non trovati o non specifici della specie.",
-    "Fonti lette solo come riassunto; alcuni riassunti troncati."
+    "Fonti lette solo come riassunto; alcuni riassunti troncati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -110,6 +111,43 @@
         "testo": "Nel topo con dieta grassa e stress cronico il polisaccaride abbassa il 2-idrossiglutarato e attiva la via BDNF/TrkB/mTORC1 (dato animale).",
         "fonti": [
           "wangS2026"
+        ]
+      },
+      {
+        "testo": "In provetta, il polisaccaride purificato HCP-2b (eteroglicano da corpi fruttiferi, 9,93 kDa) inibisce l'alfa-glucosidasi e l'alfa-amilasi e rallenta la diffusione del glucosio. Dato in provetta su enzimi isolati, non su cellule. Bersagli molecolari: alfa-glucosidasi, alfa-amilasi.",
+        "fonti": [
+          "wangM2026"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride purificato HCP-2b aumenta l'espressione di Akt, P-Akt, IRS-1, PI3K e GLUT4 (western blot) e attiva la via PI3K/Akt. Nel zebrafish con diabete di tipo 2, gli inibitori di PI3K e Akt attenuano l'effetto ipoglicemizzante. Il riassunto non indica la linea cellulare usata per il western blot. Bersagli molecolari: PI3K, Akt, IRS-1, GLUT4.",
+        "fonti": [
+          "wangM2026"
+        ]
+      },
+      {
+        "testo": "Nel topo con modello di Alzheimer APP/PS1, il polisaccaride purificato HCP aumenta il flusso autofagico e favorisce la polarizzazione M2 delle microglia, riducendo placche di beta-amiloide e neuroinfiammazione (dato animale; dosi e numero di animali non riportati nel riassunto). Bersagli molecolari: autofagia (flusso autofagico).",
+        "fonti": [
+          "guan2024"
+        ]
+      },
+      {
+        "testo": "In provetta, le corallocine A-C (composti purificati isolati da H. coralloides) inducono NGF e/o BDNF in cellule di astrocitoma umano 1321N1 in coltura. Il bersaglio molecolare non è indicato nel riassunto.",
+        "fonti": [
+          "wittstein2016"
+        ]
+      },
+      {
+        "testo": "In provetta, la corallocina B (composto purificato isolato da H. coralloides) ha attività antiproliferativa su cellule HUVEC (endoteliali, non tumorali), MCF-7 e KB-3-1. Meccanismo e bersaglio non descritti nel riassunto. Nessuna indicazione d'uso.",
+        "fonti": [
+          "wittstein2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, in cellule mononucleate del sangue di persone anziane, un estratto di H. coralloides (tipo di estrazione non specificato; lo studio confronta anche Trametes versicolor) riduce gli interferoni di tipo I e II in presenza di virus e IL-5 e IL-13 con polvere di acaro. Il riassunto non identifica un bersaglio molecolare.",
+        "fonti": [
+          "williams2023"
         ]
       }
     ],

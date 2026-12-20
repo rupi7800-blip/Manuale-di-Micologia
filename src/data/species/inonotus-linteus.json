@@ -123,7 +123,8 @@
     "Habitat selvatico, substrato naturale e distribuzione precisa: non descritti nei riassunti letti.",
     "Dosi e numero di animali di molti studi preclinici non sono nei riassunti letti.",
     "Sicurezza a lungo termine, gravidanza, allattamento, bambini e interazioni con farmaci: nessun dato nelle fonti lette.",
-    "Fonti lette solo come riassunto; alcuni riassunti sono letti solo in parte."
+    "Fonti lette solo come riassunto; alcuni riassunti sono letti solo in parte.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -196,6 +197,68 @@
         "fonti": [
           "min2026",
           "li2023-37797793"
+        ]
+      },
+      {
+        "testo": "Nei macrofagi RAW 264.7 stimolati con LPS, i polisaccaridi di P. linteus (la fonte usa il nome Phellinus linteus; estrazione non descritta nel riassunto) riducono la traslocazione di NF-κB e associano questo effetto a meno fosforilazione di IκBα e più fosforilazione di AMPKα. Modello: in provetta. Bersagli molecolari: NF-κB, IκBα, AMPKα.",
+        "fonti": [
+          "xie2019-30731160"
+        ]
+      },
+      {
+        "testo": "Nei macrofagi RAW 264.7 stimolati con LPS, la frazione butanolica di P. linteus (PLBF; la fonte usa il nome Phellinus linteus; frazione, non composto puro) inibisce la traslocazione nucleare della subunità p65 di NF-κB, con minore fosforilazione e degradazione di IκBα. Il riassunto riporta anche una riduzione dei ROS prodotti dalla NADPH ossidasi e un ruolo dei ROS nell'attivazione di NF-κB e delle MAPK (p38, JNK). Modello: in provetta. Bersagli molecolari: NF-κB p65, IκBα.",
+        "fonti": [
+          "kim2007"
+        ]
+      },
+      {
+        "testo": "L'inotilone, composto isolato da P. linteus (la fonte usa il nome Phellinus linteus), riduce in provetta nei macrofagi RAW 264.7 stimolati con LPS l'espressione di iNOS, NF-κB e MMP-9, e la fosforilazione di ERK, JNK e p38. Il riassunto riporta anche, nell'edema alla zampa del topo indotto da carragenina, una riduzione di iNOS, COX-2, NF-κB e MMP-9: è un dato animale che non è stato inserito come meccanismo separato. Modello: in provetta. Bersagli molecolari: iNOS, NF-κB, MMP-9.",
+        "fonti": [
+          "huang2012-22590514"
+        ]
+      },
+      {
+        "testo": "Nei topi BALB/c con asma indotta da ovoalbumina, l'estratto etanolico di P. linteus (PLE; la fonte usa il nome Phellinus linteus) riduce nel tessuto polmonare l'attivazione di NF-κB e di p38 MAPK, con attenuazione delle citochine Th2 (IL-4, IL-5, IL-13). Modello: animale. Bersagli molecolari: NF-κB, p38 MAPK.",
+        "fonti": [
+          "yan2014"
+        ]
+      },
+      {
+        "testo": "Il proteoglicano (PG) purificato da P. linteus (la fonte usa il nome Phellinus linteus) induce in provetta, su cellule dendritiche murine, la maturazione attraverso TLR2 e TLR4: il blocco con anticorpi anti-TLR2 o anti-TLR4 riduce l'effetto, che il riassunto suggerisce passi da questi recettori. Il riassunto riporta anche l'attivazione di ERK1/2, p38 e NF-κB p65. Modello: in provetta. Bersagli molecolari: TLR2, TLR4.",
+        "fonti": [
+          "kim2004"
+        ]
+      },
+      {
+        "testo": "Nei topi ICR con danno polmonare acuto da LPS, il 3,4-diidrossibenzalacetone (DBL), composto indicato come costituente di P. linteus (la fonte usa il nome Phellinus linteus; isolamento non descritto nel riassunto), riduce l'infiammazione e l'attività di MMP-2 e MMP-9, e aumenta SOD, catalasi e GPx. Il riassunto riporta, nel tessuto polmonare, il blocco di MAPK, PI3K/AKT, TLR4 e NF-κB. Modello: animale. Bersagli molecolari: MAPK, PI3K, AKT, TLR4, NF-κB.",
+        "fonti": [
+          "chao2017"
+        ]
+      },
+      {
+        "testo": "In cellule di carcinoma prostatico LNCaP in provetta, P. linteus (la fonte usa il nome Phellinus linteus; preparato non descritto nel riassunto) potenzia in combinazione con la doxorubicina l'apoptosi: si clivano le caspasi-8 e -3 e BID, e l'inibitore delle caspasi zVAD-fmk blocca l'apoptosi; il riassunto riporta anche l'attivazione di JNK. Da solo, a basse dosi, né P. linteus né la doxorubicina inducono apoptosi. Modello: in provetta. Bersagli molecolari: caspasi-8, caspasi-3, BID.",
+        "fonti": [
+          "collins2006"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nelle cellule epidermoidi KB in provetta, l'hispolon, componente attivo isolato per bioassay-guided da un estratto etanolico di P. linteus (la fonte usa il nome Phellinus linteus (Berkeley & Curtis) Teng), induce apoptosi per via mitocondriale: collasso del potenziale di membrana mitocondriale, rilascio di citocromo c e attivazione della caspasi-3. Modello: in provetta. Bersagli molecolari: citocromo c, caspasi-3.",
+        "fonti": [
+          "chen2006-16563677"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei ratti, un estratto di P. linteus (la fonte usa il nome Phellinus linteus; solvente non descritto nel riassunto) provoca vasodilatazione nelle arterie mesenteriche isolate, indipendente dall'endotelio. La caribdotossina, bloccante dei canali IKCa, la riduce, mentre apamina e iberiotossina no. Nelle cellule muscolari lisce vascolari isolate l'estratto iperpolarizza la membrana e riduce la fosforilazione della catena leggera della miosina (MLC20). Modello: animale (tessuto isolato di ratto). Bersagli molecolari: canale IKCa.",
+        "fonti": [
+          "kwon2020"
+        ]
+      },
+      {
+        "testo": "In cheratinociti HaCaT in provetta, le nanovescicole simili a esosomi isolate da P. linteus (FELNV; la fonte usa il nome Phellinus linteus; frazione, non composto puro) trasportano il microRNA miR-CM1, che riduce l'espressione di Mical2 e favorisce COL1A2, mentre riduce MMP1 nelle cellule cutanee. Il riassunto collega questo effetto alla riduzione del fotoinvecchiamento indotto dai raggi UV; la prova sui volontari riguarda l'effetto antiage e non il meccanismo. Modello: in provetta. Bersagli molecolari: Mical2, COL1A2, MMP1.",
+        "fonti": [
+          "han2022"
         ]
       }
     ],

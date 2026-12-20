@@ -101,7 +101,8 @@
     "Dosi e numero di animali non riportati in molti riassunti; gran parte degli studi viene da pochi gruppi cinesi.",
     "Metalli pesanti: uno studio misura metalli in 15 funghi selvatici, ma il dato non è separabile per I. hispidus.",
     "Correzione (PMID 36421319) di wang2022-36009965 non letta.",
-    "Fonti lette solo come riassunto; di 40 record ne sono stati letti i metadati e il riassunto, molti altri non sono stati inclusi."
+    "Fonti lette solo come riassunto; di 40 record ne sono stati letti i metadati e il riassunto, molti altri non sono stati inclusi.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -180,6 +181,70 @@
         "fonti": [
           "zhang2022-36079733",
           "li2025-41033475"
+        ]
+      },
+      {
+        "testo": "La frazione PSP-1 (complesso polisaccaride-proteina, frazione attiva ottenuta per frazionamento guidato dall'attività dal micelio coltivato, non un composto puro) induce apoptosi in cellule HepG2 con arresto del ciclo cellulare, attraverso una via mitocondriale dipendente dalle caspasi (in provetta). Nel modello in vivo di carcinoma epatico, la dose di 100 mg/kg riduce il tumore del 36,9% (specie animale non indicata nel riassunto). Bersagli molecolari: caspasi.",
+        "fonti": [
+          "guo2027"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Le nanoparticelle di selenio biosintetizzate da I. hispidus in fermentazione (un prodotto del fungo, non il fungo né un estratto) inducono in cellule HepG2 e MCF-7 soprattutto apoptosi precoce, con attivazione della via intrinseca (in provetta). Il riassunto non nomina i bersagli molecolari.",
+        "fonti": [
+          "liu2027"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto acquoso (WE, miscela, non un composto puro) di I. hispidus inibisce la ferroptosi nelle cellule ovariche di ratti con PCOS indotta da propionato di testosterone, riducendo ACSL4, HIF-1α e TFRC e aumentando GPX4 (western blot, modello animale). Bersagli molecolari: ACSL4, HIF-1α, TFRC, GPX4.",
+        "fonti": [
+          "zhao2026"
+        ]
+      },
+      {
+        "testo": "La coniferaldeide (composto puro, individuato con la farmacologia di rete nell'estratto acquoso) riduce i ROS e l'apoptosi delle cellule KGN indotte da testosterone (in provetta). Il riassunto non nomina le proteine bersaglio, quindi l'elenco dei bersagli è vuoto.",
+        "fonti": [
+          "zhao2026b"
+        ]
+      },
+      {
+        "testo": "L'estratto di etere di petrolio (MP, miscela, non un composto puro) di I. hispidus, nel ratto con dismenorrea indotta da benzoato di estradiolo e ossitocina, attiva PPARγ favorendone la defosforilazione e sopprime l'inflammasoma NLRP3. Bersagli molecolari: PPARγ, NLRP3.",
+        "fonti": [
+          "wang2026-41679349"
+        ]
+      },
+      {
+        "testo": "Lo stesso estratto MP (miscela) regola l'asse PI3K/Akt/NF-κB e inibisce la via RhoA/ROCK, riducendo la fosforilazione dei bersagli a valle MYPT1 e MLC, nel modello di dismenorrea (il riassunto non separa il modello per questa via). Bersagli molecolari: PI3K, Akt, NF-κB, RhoA, ROCK, MYPT1, MLC.",
+        "fonti": [
+          "wang2026-41679349"
+        ]
+      },
+      {
+        "testo": "L'idispidina (composto puro; il riassunto non indica da quale specie provenga il campione) attenua in cellule MES23.5 gli effetti dell'MPP+ su JNK, Bcl-2/Bax, caspasi-9, caspasi-3 e PARP, cioè la morte mitocondriale dipendente dalle caspasi (in provetta). Bersagli molecolari: JNK, Bcl-2, Bax, caspasi-9, caspasi-3, PARP.",
+        "fonti": [
+          "lai2023"
+        ]
+      },
+      {
+        "testo": "L'idispidina (composto; il riassunto non indica la specie di origine del campione) in cellule di carcinoma prostatico PC3 e DU145 attiva le vie MAPK (p38, ERK, JNK) e NF-κB e riduce la fosforilazione di AKT, con apoptosi e ferroptosi (in provetta). Bersagli molecolari: p38, ERK, JNK, NF-κB, AKT.",
+        "fonti": [
+          "wang2024-38821596"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'idispidina purificata da I. hispidus (resa 3,6%) riduce in modo dose-dipendente la vitalità di cellule di osteosarcoma Saos2 (in provetta). I cinque bersagli dello studio di docking non sono nominati nel riassunto e la parte di docking è solo in silico, quindi il meccanismo molecolare resta non definito.",
+        "fonti": [
+          "benarous2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'idispidina applicata per via topica riduce, nel topo con danno cutaneo da UVB, l'infiammazione e la formazione di trappole extracellulari dei neutrofili (NET), con ridotta espressione cutanea di NLRP3 e PAD4 (modello animale; in HL-60 in provetta riduce i segnali ROS legati ai NET). Il riassunto non indica la specie di origine del campione. Bersagli molecolari: NLRP3, PAD4.",
+        "fonti": [
+          "arakaki2026"
         ]
       }
     ],

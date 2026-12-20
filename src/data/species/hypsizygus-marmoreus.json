@@ -60,7 +60,8 @@
     "Dosi per l'uomo e consumo giornaliero: nessun dato.",
     "Interazioni con farmaci (anticoagulanti, chemioterapici): nessuna ricerca dedicata.",
     "Un riassunto sul cisplatino nel topo è stato corretto dopo la pubblicazione: i dati vanno controllati nel testo corretto.",
-    "Fonti lette solo come riassunto; di circa 143 record di PubMed ne sono stati letti circa 40."
+    "Fonti lette solo come riassunto; di circa 143 record di PubMed ne sono stati letti circa 40.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -141,6 +142,37 @@
           "liu2018",
           "liu2018b",
           "abusidu2026"
+        ]
+      },
+      {
+        "testo": "In macrofagi in provetta, la frazione insolubile in acqua delle varietà di H. marmoreus (beta-glucani insolubili, non isolati come composto puro) attiva il recettore dectin-1b. Studio su tredici funghi: il dato è riportato per singola varietà. L'attività delle frazioni solubili in acqua è attribuita ad agonisti TLR2 e TLR4 di origine batterica, dato riferito ai funghi in generale e non separato per H. marmoreus. Bersagli molecolari: dectin-1b.",
+        "fonti": [
+          "zhang2019-31701990"
+        ]
+      },
+      {
+        "testo": "La proteina ricombinante FIP-hma, prodotta in Escherichia coli e purificata (non il fungo intero), aumenta in macrofagi RAW 264.7 in provetta iNOS, IL-6, IL-1β e TNF-α. Il recettore o l'enzima bersaglio non è identificato nel riassunto, quindi i bersagli sono vuoti.",
+        "fonti": [
+          "yu2023"
+        ]
+      },
+      {
+        "testo": "Le frazioni proteoglicaniche F1 e F2, purificate dal corpo fruttifero con estrazione alcalina e acida (non il fungo intero), stimolano macrofagi RAW264.7 in provetta a rilasciare ossido nitrico, PGE2 e citochine. Il bersaglio recettoriale non è identificato nel riassunto, quindi i bersagli sono vuoti.",
+        "fonti": [
+          "bao2011"
+        ]
+      },
+      {
+        "testo": "La glicoproteina HM-3A, purificata dal corpo fruttifero (non il fungo intero), in provetta stimola cellule mononucleate umane a secernere IFN-γ e TNF-α. La crescita inibita delle cellule leucemiche U937 è attribuita a queste citochine (test di neutralizzazione con anticorpi), senza un bersaglio recettoriale identificato.",
+        "fonti": [
+          "tsai2013"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi apoE-/- la polvere di H. marmoreus (gruppo bunashimeji) al 3% della dieta riduce il colesterolo totale sierico e le lesioni aterosclerotiche dell'aorta. Lo studio dichiara che il meccanismo non è chiarito e va indagato.",
+        "fonti": [
+          "mori2008-19083429"
         ]
       }
     ],

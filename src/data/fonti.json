@@ -20760,5 +20760,454 @@
     "doi": "10.1016/j.canlet.2009.02.032",
     "pmid": "19332363",
     "verifica": "pubmed"
+  },
+  {
+    "id": "masuda2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Masuda Y, Nakayama Y, Shimizu R, Naito K, Miyamoto E, Tanaka A, et al. Maitake α-glucan promotes differentiation of monocytic myeloid-derived suppressor cells into M1 macrophages. Life Sci. 2023;317:121453.",
+    "anno": "2023",
+    "doi": "10.1016/j.lfs.2023.121453",
+    "pmid": "36709912",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "masuda2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Masuda Y, Nakayama Y, Mukae T, Tanaka A, Naito K, Konishi M. Maturation of dendritic cells by maitake α-glucan enhances anti-cancer effect of dendritic cell vaccination. Int Immunopharmacol. 2019;67:408-416.",
+    "anno": "2019",
+    "doi": "10.1016/j.intimp.2018.12.039",
+    "pmid": "30586664",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tsao2013",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tsao YW, Kuan YC, Wang JL, Sheu F. Characterization of a novel maitake (Grifola frondosa) protein that activates natural killer and dendritic cells and enhances antitumor immunity in mice. J Agric Food Chem. 2013;61(41):9828-38.",
+    "anno": "2013",
+    "doi": "10.1021/jf4031184",
+    "pmid": "24020458",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "alonso2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alonso EN, Ferronato MJ, Fermento ME, Gandini NA, Romero AL, Guevara JA, et al. Antitumoral and antimetastatic activity of Maitake D-Fraction in triple-negative breast cancer cells. Oncotarget. 2018;9(34):23396-23412.",
+    "anno": "2018",
+    "doi": "10.18632/oncotarget.25174",
+    "pmid": "29805742",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kodama2005",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kodama N, Asakawa A, Inui A, Masuda Y, Nanba H. Enhancement of cytotoxicity of NK cells by D-Fraction, a polysaccharide from Grifola frondosa. Oncol Rep. 2005;13(3):497-502.",
+    "anno": "2005",
+    "pmid": "15706424",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "alexander2013",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alexander B, Fishman AI, Eshghi M, Choudhury M, Konno S. Induction of cell death in renal cell carcinoma with combination of D-fraction and vitamin C. Integr Cancer Ther. 2013;12(5):442-8.",
+    "anno": "2013",
+    "doi": "10.1177/1534735412473643",
+    "pmid": "23341484",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2020-31960464",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang D, Xu D, Zhang Y, Zhao D, Wang M. A novel oligosaccharide isolated from Hericium erinaceus and its protection against LPS-induced Caco-2 cells via the TLR4/NF-κB pathway. J Food Biochem. 2020;44(3):e13135.",
+    "anno": "2020",
+    "doi": "10.1111/jfbc.13135",
+    "pmid": "31960464",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wu2024-38825293",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu L, Hu Z, Lv Y, Ge C, Luo X, Zhan S, Huang W, Shen X, Yu D, Liu B. Hericium erinaceus polysaccharides ameliorate nonalcoholic fatty liver disease via gut microbiota and tryptophan metabolism regulation in an aged laying hen model. Int J Biol Macromol. 2024;273(Pt 1):132735.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.132735",
+    "pmid": "38825293",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "atmaca2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Atmaca H, Çamli Pulat Ç, Ilhan S, Kalyoncu F. Hericium erinaceus Extract Induces Apoptosis via PI3K/AKT and RAS/MAPK Signaling Pathways in Prostate Cancer Cells. Chem Biodivers. 2024;21(12):e202400905.",
+    "anno": "2024",
+    "doi": "10.1002/cbdv.202400905",
+    "pmid": "39183463",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lu2025-39942052",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lu H, Yang S, Li W, Zheng B, Zeng S, Chen H. Hericium erinaceus Protein Alleviates High-Fat Diet-Induced Hepatic Lipid Accumulation and Oxidative Stress In Vivo. Foods. 2025;14(3):459.",
+    "anno": "2025",
+    "doi": "10.3390/foods14030459",
+    "pmid": "39942052",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chau2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chau SC, Chong PS, Jin H, Tsui KC, Khairuddin S, Tse ACK, Lew SY, Tipoe GL, Lee CW, Fung ML, Wong KH, Lim LW. Hericium erinaceus Promotes Anti-Inflammatory Effects and Regulation of Metabolites in an Animal Model of Cerebellar Ataxia. Int J Mol Sci. 2023;24(7):6089.",
+    "anno": "2023",
+    "doi": "10.3390/ijms24076089",
+    "pmid": "37047062",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lee2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee KF, Hsieh YY, Tung SY, Teng CC, Cheng KC, Hsieh MC, Huang CY, Lee KC, Lee LY, Chen WP, Chen CC, Kuo HC. The Cerebral Protective Effect of Novel Erinacines from Hericium erinaceus Mycelium on In Vivo Mild Traumatic Brain Injury Animal Model and Primary Mixed Glial Cells via Nrf2-Dependent Pathways. Antioxidants (Basel). 2024;13(3):371.",
+    "anno": "2024",
+    "doi": "10.3390/antiox13030371",
+    "pmid": "38539904",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lee2019-31680958",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee KC, Lee KF, Tung SY, Huang WS, Lee LY, Chen WP, Chen CC, Teng CC, Shen CH, Hsieh MC, Kuo HC. Induction Apoptosis of Erinacine A in Human Colorectal Cancer Cells Involving the Expression of TNFR, Fas, and Fas Ligand via the JNK/p300/p50 Signaling Pathway With Histone Acetylation. Front Pharmacol. 2019;10:1174.",
+    "anno": "2019",
+    "doi": "10.3389/fphar.2019.01174",
+    "pmid": "31680958",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tung2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tung SY, Lee KF, Hsieh YY, Cheng KC, Lee KC, Lee LY, Chen WP, Chen CC, Teng CC, Hsieh MC, Huang CY, Kuo HC. A Novel Erinacine S Derivative from Hericium erinaceus Overcomes Chemoresistance in Colorectal Cancer Cells by Enhancing TRAIL/TNFR1/DR5 Expression through Histone Acetylation. Int J Med Sci. 2025;22(16):4278-4294.",
+    "anno": "2025",
+    "doi": "10.7150/ijms.119894",
+    "pmid": "41209562",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "mori2010",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mori K, Kikuchi H, Obara Y, Iwashita M, Azumi Y, Kinugasa S, Inatomi S, Oshima Y, Nakahata N. Inhibitory effect of hericenone B from Hericium erinaceus on collagen-induced platelet aggregation. Phytomedicine. 2010;17(14):1082-5.",
+    "anno": "2010",
+    "doi": "10.1016/j.phymed.2010.05.004",
+    "pmid": "20637576",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hiraki2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hiraki E, Furuta S, Kuwahara R, Takemoto N, Nagata T, Akasaka T, Shirouchi B, Sato M, Ohnuki K, Shimizu K. Anti-obesity activity of Yamabushitake (Hericium erinaceus) powder in ovariectomized mice, and its potentially active compounds. J Nat Med. 2017;71(3):482-491.",
+    "anno": "2017",
+    "doi": "10.1007/s11418-017-1075-8",
+    "pmid": "28181079",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2019-31701990",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Tyler HL, Haron MH, Jackson CR, Pasco DS, Pugh ND. Macrophage activation by edible mushrooms is due to the collaborative interaction of toll-like receptor agonists and dectin-1b activating beta glucans derived from colonizing microorganisms. Food Funct. 2019;10(12):8208-8217.",
+    "anno": "2019",
+    "doi": "10.1039/c9fo01707k",
+    "pmid": "31701990",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yu2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu S, Wang Y, Wu Y, Bao D, Bing W, Li Y, Chen H. Characterization, recombinant production, and bioactivity of a novel immunomodulatory protein from Hypsizygus marmoreus. Molecules. 2023;28(12).",
+    "anno": "2023",
+    "doi": "10.3390/molecules28124796",
+    "pmid": "37375351",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "bao2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bao HH, Tarbasa M, Chae HM, You SG. Molecular properties of water-unextractable proteoglycans from Hypsizygus marmoreus and their in vitro immunomodulatory activities. Molecules. 2011;17(1):207-26.",
+    "anno": "2011",
+    "doi": "10.3390/molecules17010207",
+    "pmid": "22202808",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "mori2008-19083429",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mori K, Kobayashi C, Tomita T, Inatomi S, Ikeda M. Antiatherosclerotic effect of the edible mushrooms Pleurotus eryngii (Eringi), Grifola frondosa (Maitake), and Hypsizygus marmoreus (Bunashimeji) in apolipoprotein E-deficient mice. Nutr Res. 2008;28(5):335-42.",
+    "anno": "2008",
+    "doi": "10.1016/j.nutres.2008.03.010",
+    "pmid": "19083429",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "guo2027",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo H, Wei B, Wang Z, Liu L, Normakhamatov N. Growth inhibition of hepatocellular carcinoma by the polysaccharide-protein complex from Inonotus hispidus mycelia and the mechanisms. J Sci Food Agric. 2027;107(1):232-246.",
+    "anno": "2027",
+    "doi": "10.1002/jsfa.70970",
+    "pmid": "42596063",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhao2026b",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao J, Khadbaatar S, Bao H, Liang H, Hu D, Tu Q. Unveiling the mechanisms of Inonotus hispidus against polycystic ovary syndrome: An integrated metabolomics and network pharmacology approach in vivo and vitro. J Steroid Biochem Mol Biol. 2026;255:106881.",
+    "anno": "2026",
+    "doi": "10.1016/j.jsbmb.2025.106881",
+    "pmid": "41161612",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2026-41679349",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Q, Bao H, Zhao J, Liang H. Integrative metabolomics and network pharmacology reveal the therapeutic mechanisms of Inonotus hispidus (Bull.) P. Karst. extract against primary dysmenorrhea. J Steroid Biochem Mol Biol. 2026;259:106957.",
+    "anno": "2026",
+    "doi": "10.1016/j.jsbmb.2026.106957",
+    "pmid": "41679349",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lai2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lai MC, Liu WY, Liou SS, Liu IM. Hispidin in the Medicinal Fungus Protects Dopaminergic Neurons from JNK Activation-Regulated Mitochondrial-Dependent Apoptosis in an MPP+-Induced In Vitro Model of Parkinson's Disease. Nutrients. 2023;15(3).",
+    "anno": "2023",
+    "doi": "10.3390/nu15030549",
+    "pmid": "36771255",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2024-38821596",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang YJ, Hao YY, Lee DH, Guo XY, Sun HN, Kwon T. Hispidin Increases Cell Apoptosis and Ferroptosis in Prostate Cancer Cells Through Phosphatidylinositol-3-Kinase and Mitogen-activated Protein Kinase Signaling Pathway. Anticancer Res. 2024;44(6):2533-2544.",
+    "anno": "2024",
+    "doi": "10.21873/anticanres.17059",
+    "pmid": "38821596",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "arakaki2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Arakaki Y, Tominaga K, Hiramoto K, Imai M, Morita A, Tsutsumi T, et al. Hispidin Ameliorates Acute Ultraviolet B-Induced Skin Inflammation by Targeting Reactive Oxygen Species-Dependent Neutrophil Extracellular Trap Formation. Int J Mol Sci. 2026;27(8).",
+    "anno": "2026",
+    "doi": "10.3390/ijms27083667",
+    "pmid": "42074303",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "xie2019-30731160",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xie Z, Wang Y, Huang J, Qian N, Shen G, Chen L. Anti-inflammatory activity of polysaccharides from Phellinus linteus by regulating the NF-κB translocation in LPS-stimulated RAW264.7 macrophages. Int J Biol Macromol. 2019;129:61-67.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.02.023",
+    "pmid": "30731160",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kim2007",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim HG, Yoon DH, Lee WH, Han SK, Shrestha B, Kim CH, et al. Phellinus linteus inhibits inflammatory mediators by suppressing redox-based NF-kappaB and MAPKs activation in lipopolysaccharide-induced RAW 264.7 macrophage. J Ethnopharmacol. 2007;114(3):307-15.",
+    "anno": "2007",
+    "doi": "10.1016/j.jep.2007.08.011",
+    "pmid": "17936530",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "huang2012-22590514",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang GJ, Huang SS, Deng JS. Anti-inflammatory activities of inotilone from Phellinus linteus through the inhibition of MMP-9, NF-κB, and MAPK activation in vitro and in vivo. PLoS One. 2012;7(5):e35922.",
+    "anno": "2012",
+    "doi": "10.1371/journal.pone.0035922",
+    "pmid": "22590514",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kim2004",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim GY, Han MG, Song YS, Shin BC, Shin YI, Lee HJ, et al. Proteoglycan isolated from Phellinus linteus induces toll-like receptors 2- and 4-mediated maturation of murine dendritic cells via activation of ERK, p38, and NF-kappaB. Biol Pharm Bull. 2004;27(10):1656-62.",
+    "anno": "2004",
+    "doi": "10.1248/bpb.27.1656",
+    "pmid": "15467214",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chao2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chao W, Deng JS, Huang SS, Li PY, Liang YC, Huang GJ. 3, 4-dihydroxybenzalacetone attenuates lipopolysaccharide-induced inflammation in acute lung injury via down-regulation of MMP-2 and MMP-9 activities through suppressing ROS-mediated MAPK and PI3K/AKT signaling pathways. Int Immunopharmacol. 2017;50:77-86.",
+    "anno": "2017",
+    "doi": "10.1016/j.intimp.2017.06.014",
+    "pmid": "28644965",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "collins2006",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Collins L, Zhu T, Guo J, Xiao ZJ, Chen CY. Phellinus linteus sensitises apoptosis induced by doxorubicin in prostate cancer. Br J Cancer. 2006;95(3):282-8.",
+    "anno": "2006",
+    "doi": "10.1038/sj.bjc.6603277",
+    "pmid": "16868541",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen2006-16563677",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen W, He FY, Li YQ. The apoptosis effect of hispolon from Phellinus linteus (Berkeley & Curtis) Teng on human epidermoid KB cells. J Ethnopharmacol. 2006;105(1-2):280-5.",
+    "anno": "2006",
+    "doi": "10.1016/j.jep.2006.01.026",
+    "pmid": "16563677",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kwon2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kwon Y, Haam CE, Byeon S, Choi SJ, Shin DH, Choi SK, Lee YH. Vasodilatory Effect of Phellinus linteus Extract in Rat Mesenteric Arteries. Molecules. 2020;25(14).",
+    "anno": "2020",
+    "doi": "10.3390/molecules25143160",
+    "pmid": "32664327",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "han2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han J, Wu T, Jin J, Li Z, Cheng W, Dai X, et al. Exosome-like nanovesicles derived from Phellinus linteus inhibit Mical2 expression through cross-kingdom regulation and inhibit ultraviolet-induced skin aging. J Nanobiotechnology. 2022;20(1):455.",
+    "anno": "2022",
+    "doi": "10.1186/s12951-022-01657-6",
+    "pmid": "36271377",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "maza2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Maza PAMA, Lee JH, Kim YS, Sun GM, Sung YJ, Ponomarenko LP, et al. Inotodiol From Inonotus obliquus Chaga Mushroom Induces Atypical Maturation in Dendritic Cells. Front Immunol. 2021;12:650841.",
+    "anno": "2021",
+    "doi": "10.3389/fimmu.2021.650841",
+    "pmid": "33777049",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2019-31128995",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang SD, Yu L, Wang P, Kou P, Li J, Wang LT, et al. Inotodiol inhibits cells migration and invasion and induces apoptosis via p53-dependent pathway in HeLa cells. Phytomedicine. 2019;60:152957.",
+    "anno": "2019",
+    "doi": "10.1016/j.phymed.2019.152957",
+    "pmid": "31128995",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2025-40907438",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Yi X, Zhang J, Yao Y, Zhang M, Chen H. Mechanism studies on α-glucosidase inhibition and glycemic regulation of inotodiol from Inonotus obliquus. Bioorg Chem. 2025;165:108926.",
+    "anno": "2025",
+    "doi": "10.1016/j.bioorg.2025.108926",
+    "pmid": "40907438",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wold2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wold CW, Christopoulos PF, Arias MA, Dzovor DE, Øynebråten I, Corthay A, et al. Fungal polysaccharides from Inonotus obliquus are agonists for Toll-like receptors and induce macrophage anti-cancer activity. Commun Biol. 2024;7(1):222.",
+    "anno": "2024",
+    "doi": "10.1038/s42003-024-05853-y",
+    "pmid": "38396285",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sang2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sang R, Sun F, Zhou H, Wang M, Li H, Li C, et al. Immunomodulatory effects of Inonotus obliquus polysaccharide on splenic lymphocytes infected with Toxoplasma gondii via NF-κB and MAPKs pathways. Immunopharmacol Immunotoxicol. 2022;44(1):129-138.",
+    "anno": "2022",
+    "doi": "10.1080/08923973.2021.2017453",
+    "pmid": "34918603",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "han2019-30878614",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han Y, Nan S, Fan J, Chen Q, Zhang Y. Inonotus obliquus polysaccharides protect against Alzheimer's disease by regulating Nrf2 signaling and exerting antioxidative and antiapoptotic effects. Int J Biol Macromol. 2019;131:769-778.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.03.033",
+    "pmid": "30878614",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jiang2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang S, Shi F, Lin H, Ying Y, Luo L, Huang D, et al. Inonotus obliquus polysaccharides induces apoptosis of lung cancer cells and alters energy metabolism via the LKB1/AMPK axis. Int J Biol Macromol. 2020;151:1277-1286.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2019.10.174",
+    "pmid": "31751687",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2021-33640441",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Z, Liang X, Tong L, Lv Y, Yi H, Gong P, et al. Effect of Inonotus obliquus (Fr.) Pilat extract on the regulation of glycolipid metabolism via PI3K/Akt and AMPK/ACC pathways in mice. J Ethnopharmacol. 2021;273:113963.",
+    "anno": "2021",
+    "doi": "10.1016/j.jep.2021.113963",
+    "pmid": "33640441",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "you2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "You CL, Lee SJ, Lee J, Vuong TA, Lee HY, Jeong SY, et al. Inonotus obliquus upregulates muscle regeneration and augments function through muscle oxidative metabolism. Int J Biol Sci. 2023;19(15):4898-4914.",
+    "anno": "2023",
+    "doi": "10.7150/ijbs.84970",
+    "pmid": "37781506",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lin2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lin B, Bai G, Zhang Y, Wang Y, Chen S. Betulinic acid from Inonotus obliquus ameliorates T2DM by modulating short-chain fatty acids producing bacteria and amino acids metabolism in db/db mice. J Ethnopharmacol. 2025;342:119417.",
+    "anno": "2025",
+    "doi": "10.1016/j.jep.2025.119417",
+    "pmid": "39884483",
+    "verifica": "pubmed"
   }
 ]

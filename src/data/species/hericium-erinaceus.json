@@ -94,7 +94,8 @@
   "lacune": [
     "Attestazioni su un uso storico da parte dei yamabushi (asceti di montagna giapponesi) e dei monaci buddhisti: diffuse nella letteratura divulgativa, ma non verificate su fonti primarie. Non vanno riportate come fatto.",
     "Fonti classiche cinesi anteriori al Novecento: non individuate. Occorre una ricerca sui testi storici prima di affermare un uso antico.",
-    "Uso in Kampo e nelle altre tradizioni: da raccogliere."
+    "Uso in Kampo e nelle altre tradizioni: da raccogliere.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -136,6 +137,69 @@
         "fonti": [
           "szucko2023",
           "friedman2015"
+        ]
+      },
+      {
+        "testo": "Un oligosaccaride purificato dal micelio (WEP-1, composto purificato) protegge in provetta le cellule Caco-2 esposte a LPS tramite la via TLR4/NF-κB; nei ratti riduce il danno alla mucosa del colon indotto dall'acido acetico. Il legame diretto a TLR4 non è dimostrato. Bersagli molecolari: TLR4, NF-κB.",
+        "fonti": [
+          "wang2020-31960464"
+        ]
+      },
+      {
+        "testo": "Polisaccaridi estratti da H. erinaceus (grado di purezza non precisato) nelle galline ovaiole anziane, modello animale e non umano: i metaboliti intestinali del triptofano attivano AhR e rinforzano la barriera intestinale (ZO-1, occludina); così riducono l'attivazione epatica della via LPS/TLR4/MyD88/NF-κB. Bersagli molecolari: AhR, TLR4, MyD88, NF-κB.",
+        "fonti": [
+          "wu2024-38825293"
+        ]
+      },
+      {
+        "testo": "Estratto etanolico di H. erinaceus (non purificato) su cellule di cancro alla prostata, in provetta: sopprime le vie PI3K/AKT e RAS/MAPK, riduce le proteine fosforilate e induce apoptosi. Bersagli molecolari: PI3K/AKT, RAS/MAPK.",
+        "fonti": [
+          "atmaca2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Proteina di H. erinaceus (la fonte non dice se purificata; nel testo la sigla HEP indica la proteina) nei topi alimentati con dieta ricca di grassi: aumenta l'espressione di PPARα nel fegato, con aumento dei geni dell'ossidazione degli acidi grassi, e riduce l'attività della lipasi pancreatica intestinale. Bersagli molecolari: PPARα, lipasi pancreatica.",
+        "fonti": [
+          "lu2025-39942052"
+        ]
+      },
+      {
+        "testo": "Estratto di H. erinaceus (25 mg/kg, grado di purezza non precisato) nei ratti con atassia cerebellare indotta da 3-AP: effetto neuroprotettivo che la fonte collega, in via potenziale, alla segnalazione TGFB2-Smad3. Bersagli molecolari: TGFB2/Smad3.",
+        "fonti": [
+          "chau2023"
+        ]
+      },
+      {
+        "testo": "Micelio di H. erinaceus ed erinacina C (composto dal micelio, che la fonte chiama derivato; purezza non precisata) nei ratti con trauma cerebrale lieve: l'erinacina C riduce l'infiammazione cerebrale attraverso la via Nrf2, che aumenta enzimi antiossidanti (catalasi, superossido dismutasi). Bersagli molecolari: Nrf2.",
+        "fonti": [
+          "lee2024"
+        ]
+      },
+      {
+        "testo": "Erinacina A (estratto dal micelio coltivato) su cellule di cancro del colon-retto DLD-1, in provetta, e nel topo con xenotrapianto: coinvolge JNK, NF-κB p50 e p300 nell'attivazione delle vie apoptotiche dei recettori di morte (TNFR, Fas, FasL) e riduce Bcl-2 e Bcl-XL. Bersagli molecolari: JNK1/2, NF-κB p50, p300, Bcl-2, Bcl-XL.",
+        "fonti": [
+          "lee2019-31680958"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Erinacina S (diterpenoide dal micelio, che la fonte chiama derivato) su cellule di cancro del colon-retto resistenti alla chemioterapia, in provetta e nel topo con xenotrapianto: inattiva la via CXCR4/PI3K/Akt/HIF-1 e aumenta l'espressione di TRAIL, TNFR1 e DR5. Bersagli molecolari: CXCR4, PI3K/Akt, HIF-1, TRAIL, TNFR1, DR5.",
+        "fonti": [
+          "tung2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Hericenone B (isolato per frazionamento dell'estratto etanolico) inibisce in provetta l'aggregazione piastrinica indotta dal collagene, sia in piastrine di coniglio sia umane, senza bloccare gli altri agonisti testati. Secondo gli autori agisce sul segnale dall'integrina α2/β1 al rilascio di acido arachidonico: ipotesi non verificata direttamente. Bersagli molecolari: integrina α2/β1.",
+        "fonti": [
+          "mori2010"
+        ]
+      },
+      {
+        "testo": "In provetta l'estratto etanolico di H. erinaceus e quattro hericenoni (C, D, F, G), isolati dall'estratto, inibiscono la lipasi; la fonte chiama la specie 'Yamabushitake (Hericium erinaceus)'. Nei topi ovariectomizzati la polvere del fungo riduce il grasso corporeo e aumenta i lipidi fecali. Bersagli molecolari: lipasi.",
+        "fonti": [
+          "hiraki2017"
         ]
       }
     ],

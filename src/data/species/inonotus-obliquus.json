@@ -89,7 +89,8 @@
   "lacune": [
     "Fonti storiche primarie russe e siberiane: non verificate. Le notizie divulgative sulla datazione, anche letteraria, non sono state riportate come fatto.",
     "Nomi in cinese e giapponese: forme standard, da confermare su fonte primaria.",
-    "Interazioni con anticoagulanti e ipoglicemizzanti: nessun dato clinico trovato in PubMed."
+    "Interazioni con anticoagulanti e ipoglicemizzanti: nessun dato clinico trovato in PubMed.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -130,6 +131,69 @@
         "testo": "L'acido trametenolico riduce la fibrosi renale in topi tramite TGF-beta1 e polarizzazione dei macrofagi.",
         "fonti": [
           "han2026"
+        ]
+      },
+      {
+        "testo": "Inotodiolo, triterpenoide purificato dalla specie, attiva la via PI3K/Akt e induce la maturazione atipica delle cellule dendritiche di midollo osseo di topo in provetta, in modo indipendente da NF-κB; nei topi l'iniezione induce la maturazione delle DC splenice. Bersagli molecolari: PI3K, Akt.",
+        "fonti": [
+          "maza2021"
+        ]
+      },
+      {
+        "testo": "Inotodiolo purificato induce apoptosi di cellule HeLa in provetta, con aumento di Bax e caspasi-3 attivata e riduzione di Bcl-2; l'effetto anti-tumorale dipende da p53, come mostra il silenziamento con siRNA. Riduce anche migrazione e invasione, con calo di MMP-2 e MMP-9. Bersagli molecolari: p53, Bax, Bcl-2, caspasi-3, MMP-2, MMP-9.",
+        "fonti": [
+          "zhang2019-31128995"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Inotodiolo purificato inibisce in modo reversibile e non competitivo l'α-glucosidasi in provetta (IC50 1,09 mmol/L; con simulazione molecolare, che è in silico). In cellule HepG2 resistenti all'insulina aumenta il consumo di glucosio e la sintesi di glicogeno tramite la via IRS1/PI3K/Akt–GSK3β. Bersagli molecolari: α-glucosidasi, IRS1, PI3K, Akt, GSK3β.",
+        "fonti": [
+          "wang2025-40907438"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi AcF1 e AcF3, isolati dalla specie (grado di purezza non riportato nel riassunto), sono agonisti forti di TLR2 e TLR4 e deboli di Dectin-1; in provetta attivano macrofagi di topo e umani e ne aumentano l'attività anti-tumorale, verificata anche in vivo. Bersagli molecolari: TLR2, TLR4, Dectin-1.",
+        "fonti": [
+          "wold2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride IOP isolato dalla specie (purezza non riportata nel riassunto) riduce in provetta, su linfociti splenici di topo infettati da Toxoplasma gondii, l'espressione di TLR2 e TLR4 e la fosforilazione di NF-κB p65 e IκBα, e inibisce le vie p38 e JNK. Bersagli molecolari: TLR2, TLR4, NF-κB, IκBα, p38 MAPK, JNK.",
+        "fonti": [
+          "sang2022"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride IOPS isolato dalla specie (peso molecolare 111,9 kDa; purezza non riportata) in cellule HT22 in provetta riduce Bax e Keap1 e aumenta Bcl-2, con effetto antiossidante e antiapoptotico. In topi APP/PS1 aumenta Nrf2 e i suoi bersagli a valle, tra cui HO-1 e SOD-1. Bersagli molecolari: Nrf2, Keap1, HO-1, Bax, Bcl-2.",
+        "fonti": [
+          "han2019-30878614"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride IOP, da estratto contenente circa il 70% di polisaccaridi (non composto purificato), attiva AMPK tramite LKB1 nelle cellule di cancro polmonare che esprimono LKB1; riduce Bcl-2, aumenta Bax e attiva caspasi-3 e PARP. In topi con allotrapianto di cellule LLC1 riduce la crescita tumorale. Bersagli molecolari: LKB1, AMPK, Bcl-2, Bax, caspasi-3, PARP.",
+        "fonti": [
+          "jiang2020"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Estratto della specie (non composto purificato; contiene β-glucani, triterpenoidi e polifenoli) migliora glicemia e lipidi in topi C57BL/6 con diabete di tipo 2 indotto. Nel fegato aumentano PI3K, Akt e AMPK fosforilati e ACC, mentre calano SREBP-1c e FAS. Bersagli molecolari: PI3K, Akt, AMPK, ACC, SREBP-1c, FAS.",
+        "fonti": [
+          "zhang2021-33640441"
+        ]
+      },
+      {
+        "testo": "Estratto della specie (tipo non specificato nel riassunto; non purificato) attiva AKT nei mioblasti C2C12 in provetta, riducendo le ubiquitina ligasi E3 specifiche del muscolo indotte dal desametasone. Nei topi aumenta la rigenerazione muscolare e PGC-1α; il ruolo di AKT è anche previsto dalla farmacologia di rete. Bersagli molecolari: AKT, PGC-1α, ubiquitina ligasi E3 muscolo-specifiche.",
+        "fonti": [
+          "you2023"
+        ]
+      },
+      {
+        "testo": "L'acido betulinico, composto purificato, è indicato nel riassunto come componente di I. obliquus (metodo di purificazione non riportato). In topi db/db riduce glicemia, lipidi e danno epatico; la farmacologia di rete indica il PPAR, ma l'attività sul PPAR resta un'ipotesi, mentre l'effetto su microbiota e metaboliti è misurato. Bersagli molecolari: PPAR.",
+        "fonti": [
+          "lin2025"
         ]
       }
     ],

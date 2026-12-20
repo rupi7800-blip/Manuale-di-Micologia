@@ -69,7 +69,8 @@
   "lacune": [
     "I «libri antichi» citati dalla rassegna non sono identificati per titolo.",
     "Famiglia e nome giapponese sono standard, ma da confermare su fonte primaria.",
-    "Habitat e coltivazione non verificati sulle fonti lette."
+    "Habitat e coltivazione non verificati sulle fonti lette.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -95,6 +96,55 @@
           "he2017",
           "wu2021"
         ]
+      },
+      {
+        "testo": "Il α-glucano YM-2A, purificato dal Maitake (composto dichiarato), induce in topi con tumore la differenziazione delle cellule soppressorie mieloidi monocitiche in macrofagi M1 attivanti; in provetta, su queste cellule isolate, la differenziazione dipende da dectin-1. Modello animale con controllo in provetta. Bersagli molecolari: Dectin-1.",
+        "fonti": [
+          "masuda2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Lo stesso α-glucano YM-2A (purificato, composto dichiarato) matura le cellule dendritiche. Gli studi con anticorpi neutralizzanti indicano che la maturazione è mediata in parte dalla via dipendente da dectin-1; i dati vengono da cellule in provetta e da topi con tumore. Bersagli molecolari: Dectin-1.",
+        "fonti": [
+          "masuda2019"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La proteina GFP, non glucanica e purificata dai corpi fruttiferi (composto dichiarato), attiva in provetta la maturazione di cellule dendritiche midollari murine in modo dipendente da TLR4; nello stesso studio induce IFN-γ in splenociti e cellule NK e ha effetto antitumorale in topi. Bersagli molecolari: TLR4.",
+        "fonti": [
+          "tsao2013"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La D-frazione (proteoglucano purificato dal Maitake, composto dichiarato) aumenta in provetta, su cellule di tumore mammario triplo negativo MDA-MB-231, l'adesione cellula-cellula: aumenta le proteine E-caderina e la localizzazione di β-catenina alla membrana. In topi xenotrapiantati riduce la crescita tumorale e le metastasi polmonari. Bersagli molecolari: E-caderina, beta-catenina.",
+        "fonti": [
+          "alonso2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nelle stesse cellule MDA-MB-231 in provetta la D-frazione riduce l'attività proteolitica di MMP-2 e MMP-9, con minore motilità e invasione. Bersagli molecolari: MMP-2, MMP-9.",
+        "fonti": [
+          "alonso2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La D-frazione (proteoglucano purificato, composto dichiarato) potenzia la citotossicità delle cellule NK nei topi con tumore mammario, tramite la produzione di IL-12 da parte dei macrofagi; aumenta anche l'espressione del recettore IL-12 beta1 sulle NK. Dato ex vivo su topi, non su cellule umane. Bersagli molecolari: Recettore IL-12 beta1 (sulle cellule NK).",
+        "fonti": [
+          "kodama2005"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In cellule di carcinoma renale ACHN in provetta, la combinazione di D-frazione (300 µg/mL) e vitamina C (200 µM) riduce Bcl-2, aumenta Bax e attiva PARP per proteolisi, con stress ossidativo e arresto in G1. L'effetto è attribuito alla combinazione: la D-frazione da sola, a queste concentrazioni, era inefficace. Bersagli molecolari: Bcl-2, Bax, PARP.",
+        "fonti": [
+          "alexander2013"
+        ],
+        "onco": true
       }
     ],
     "studi": [

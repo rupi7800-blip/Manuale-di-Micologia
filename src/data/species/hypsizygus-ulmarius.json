@@ -44,7 +44,8 @@
     "Tossicità acuta e cronica, interazioni, allergie e gravidanza: nessun dato trovato.",
     "Numero di animali non riportato nei riassunti degli studi sui roditori; gli studi sul polisaccaride HUP vengono dallo stesso gruppo di ricerca.",
     "Altri studi trovati (coltivazione, composizione nutrizionale, enzimi, decolorazione di coloranti) non sono stati verificati su PubMed e non sono usati.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -88,6 +89,25 @@
         "testo": "Nel ratto diabetico HUP aumenta gli enzimi della glicolisi e riduce quelli della gluconeogenesi (dato animale).",
         "fonti": [
           "govindan2026b"
+        ]
+      },
+      {
+        "testo": "Estratto etanolico (non un composto isolato) di micelio e di corpo fruttifero: nell'edema della zampa indotto da carragenina e formalina, in modelli animali (specie non indicata nel riassunto), il micelio è più attivo del corpo fruttifero. Il riassunto non descrive il meccanismo; il diclofenac è il riferimento.",
+        "fonti": [
+          "greeshma2016"
+        ]
+      },
+      {
+        "testo": "Estratto etanolico (non un composto isolato) di micelio e di corpo fruttifero: effetto antitumorale in modelli animali con linfoma ascitico di Dalton. Il riassunto non nomina la specie animale, non riporta dosi e non descrive il meccanismo.",
+        "fonti": [
+          "greeshma2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Estratto etanolico (non un composto isolato) di corpo fruttifero e di micelio: attività antiossidante in provetta (eliminazione di radicali DPPH, ABTS e idrossile). I radicali sono il sistema di prova, non un bersaglio molecolare. Le percentuali non sono attribuite a un radicale preciso, perché la frase del riassunto è ambigua.",
+        "fonti": [
+          "greeshma2016"
         ]
       }
     ],
