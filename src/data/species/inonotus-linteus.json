@@ -243,7 +243,7 @@
         "onco": true
       },
       {
-        "testo": "Nelle cellule epidermoidi KB in provetta, l'hispolon, componente attivo isolato per bioassay-guided da un estratto etanolico di P. linteus (la fonte usa il nome Phellinus linteus (Berkeley & Curtis) Teng), induce apoptosi per via mitocondriale: collasso del potenziale di membrana mitocondriale, rilascio di citocromo c e attivazione della caspasi-3. Modello: in provetta. Bersagli molecolari: citocromo c, caspasi-3.",
+        "testo": "Nelle cellule epidermoidi KB in provetta, l'hispolon, componente attivo isolato con frazionamento guidato dall'attività biologica da un estratto etanolico di P. linteus (la fonte usa il nome Phellinus linteus (Berkeley & Curtis) Teng), induce apoptosi per via mitocondriale: collasso del potenziale di membrana mitocondriale, rilascio di citocromo c e attivazione della caspasi-3. Modello: in provetta. Bersagli molecolari: citocromo c, caspasi-3.",
         "fonti": [
           "chen2006-16563677"
         ],
@@ -256,7 +256,7 @@
         ]
       },
       {
-        "testo": "In cheratinociti HaCaT in provetta, le nanovescicole simili a esosomi isolate da P. linteus (FELNV; la fonte usa il nome Phellinus linteus; frazione, non composto puro) trasportano il microRNA miR-CM1, che riduce l'espressione di Mical2 e favorisce COL1A2, mentre riduce MMP1 nelle cellule cutanee. Il riassunto collega questo effetto alla riduzione del fotoinvecchiamento indotto dai raggi UV; la prova sui volontari riguarda l'effetto antiage e non il meccanismo. Modello: in provetta. Bersagli molecolari: Mical2, COL1A2, MMP1.",
+        "testo": "In cheratinociti HaCaT in provetta, le nanovescicole simili a esosomi isolate da P. linteus (FELNV; la fonte usa il nome Phellinus linteus; frazione, non composto puro) trasportano il microRNA miR-CM1, che riduce l'espressione di Mical2 e favorisce COL1A2, mentre riduce MMP1 nelle cellule cutanee. Il riassunto collega questo effetto alla riduzione del fotoinvecchiamento indotto dai raggi UV; la prova sui volontari, di cui il riassunto non riporta il disegno, riguarda l'effetto antinvecchiamento e non il meccanismo. Modello: in provetta. Bersagli molecolari: Mical2. Espressione misurata: COL1A2, MMP1.",
         "fonti": [
           "han2022"
         ]
@@ -328,6 +328,13 @@
           "bentharavithana2025"
         ],
         "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Prova su volontari (disegno non riportato nel riassunto) sull'attività antinvecchiamento cutaneo di P. linteus (Phellinus linteus nella fonte); lo stesso lavoro studia in provetta le nanovescicole simili a esosomi.",
+        "fonti": [
+          "han2022"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -405,7 +412,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata. Nella coorte sul pancreas il fungo era usato con la chemioterapia adiuvante, ma lo studio non valuta interazioni.",
+        "testo": "Nessuna interazione con farmaci documentata nell'uomo; un dato in provetta indica un aumento dell'apoptosi in combinazione con la doxorubicina. Nella coorte sul pancreas il fungo era usato con la chemioterapia adiuvante, ma lo studio non valuta interazioni.",
         "fonti": [
           "kim2025"
         ],

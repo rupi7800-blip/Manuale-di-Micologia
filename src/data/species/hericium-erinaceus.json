@@ -184,7 +184,7 @@
         "onco": true
       },
       {
-        "testo": "Erinacina S (diterpenoide dal micelio, che la fonte chiama derivato) su cellule di cancro del colon-retto resistenti alla chemioterapia, in provetta e nel topo con xenotrapianto: inattiva la via CXCR4/PI3K/Akt/HIF-1 e aumenta l'espressione di TRAIL, TNFR1 e DR5. Bersagli molecolari: CXCR4, PI3K/Akt, HIF-1, TRAIL, TNFR1, DR5.",
+        "testo": "Un nuovo derivato dell'erinacina S (il titolo della fonte lo chiama «derivato»; non è l'erinacina S), isolato dal micelio su cellule di cancro del colon-retto resistenti alla chemioterapia, in provetta e nel topo con xenotrapianto: inattiva la via CXCR4/PI3K/Akt/HIF-1 e aumenta l'espressione di TRAIL, TNFR1 e DR5. Bersagli molecolari: CXCR4, PI3K/Akt, HIF-1, TNFR1, DR5. Espressione misurata: TRAIL.",
         "fonti": [
           "tung2025"
         ],
@@ -278,9 +278,12 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Effetti antitumorali solo in cellule (erinacina A su linee di tumore gastrico e leucemia); gli studi clinici sul fungo riguardano funzioni cognitive e umore, nessuno è oncologico.",
+        "sintesi": "Effetti antitumorali solo preclinici: cellule (erinacina A su linee di tumore gastrico e leucemia; cellule di prostata) e topi con xenotrapianto di tumore del colon-retto (derivato dell'erinacina S); gli studi clinici sul fungo riguardano funzioni cognitive e umore, nessuno è oncologico.",
         "fonti": [
-          "menon2025"
+          "atmaca2024",
+          "lee2019-31680958",
+          "menon2025",
+          "tung2025"
         ]
       }
     ],

@@ -134,7 +134,7 @@
         ]
       },
       {
-        "testo": "Inotodiolo, triterpenoide purificato dalla specie, attiva la via PI3K/Akt e induce la maturazione atipica delle cellule dendritiche di midollo osseo di topo in provetta, in modo indipendente da NF-κB; nei topi l'iniezione induce la maturazione delle DC splenice. Bersagli molecolari: PI3K, Akt.",
+        "testo": "Inotodiolo, triterpenoide purificato dalla specie, attiva la via PI3K/Akt e induce la maturazione atipica delle cellule dendritiche di midollo osseo di topo in provetta, in modo indipendente da NF-κB; nei topi l'iniezione induce la maturazione delle DC spleniche. Bersagli molecolari: PI3K, Akt.",
         "fonti": [
           "maza2021"
         ]
@@ -191,7 +191,7 @@
         ]
       },
       {
-        "testo": "L'acido betulinico, composto purificato, è indicato nel riassunto come componente di I. obliquus (metodo di purificazione non riportato). In topi db/db riduce glicemia, lipidi e danno epatico; la farmacologia di rete indica il PPAR, ma l'attività sul PPAR resta un'ipotesi, mentre l'effetto su microbiota e metaboliti è misurato. Bersagli molecolari: PPAR.",
+        "testo": "L'acido betulinico, composto purificato, è indicato nel riassunto come componente di I. obliquus (metodo di purificazione non riportato). In topi db/db riduce glicemia, lipidi e danno epatico; la farmacologia di rete indica il PPAR, ma l'attività sul PPAR resta un'ipotesi, mentre l'effetto su microbiota e metaboliti è misurato. Bersaglio ipotizzato (previsione della farmacologia di rete, non dimostrato): PPAR.",
         "fonti": [
           "lin2025"
         ]
@@ -282,8 +282,7 @@
         "fonti": [
           "kwon2022",
           "lee2020-32419395"
-        ],
-        "onco": true
+        ]
       },
       {
         "testo": "Gravidanza e allattamento: non esistono dati; per precauzione se ne sconsiglia l'uso.",

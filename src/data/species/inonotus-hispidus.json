@@ -222,27 +222,27 @@
         ]
       },
       {
-        "testo": "L'idispidina (composto puro; il riassunto non indica da quale specie provenga il campione) attenua in cellule MES23.5 gli effetti dell'MPP+ su JNK, Bcl-2/Bax, caspasi-9, caspasi-3 e PARP, cioè la morte mitocondriale dipendente dalle caspasi (in provetta). Bersagli molecolari: JNK, Bcl-2, Bax, caspasi-9, caspasi-3, PARP.",
+        "testo": "L'hispidina (composto puro; il riassunto non indica da quale specie provenga il campione) attenua in cellule MES23.5 gli effetti dell'MPP+ su JNK, Bcl-2/Bax, caspasi-9, caspasi-3 e PARP, cioè la morte mitocondriale dipendente dalle caspasi (in provetta). Bersagli molecolari: JNK, Bcl-2, Bax, caspasi-9, caspasi-3, PARP.",
         "fonti": [
           "lai2023"
         ]
       },
       {
-        "testo": "L'idispidina (composto; il riassunto non indica la specie di origine del campione) in cellule di carcinoma prostatico PC3 e DU145 attiva le vie MAPK (p38, ERK, JNK) e NF-κB e riduce la fosforilazione di AKT, con apoptosi e ferroptosi (in provetta). Bersagli molecolari: p38, ERK, JNK, NF-κB, AKT.",
+        "testo": "L'hispidina (composto; il riassunto non indica la specie di origine del campione) in cellule di carcinoma prostatico PC3 e DU145 attiva le vie MAPK (p38, ERK, JNK) e NF-κB e riduce la fosforilazione di AKT, con apoptosi e ferroptosi (in provetta). Bersagli molecolari: p38, ERK, JNK, NF-κB, AKT.",
         "fonti": [
           "wang2024-38821596"
         ],
         "onco": true
       },
       {
-        "testo": "L'idispidina purificata da I. hispidus (resa 3,6%) riduce in modo dose-dipendente la vitalità di cellule di osteosarcoma Saos2 (in provetta). I cinque bersagli dello studio di docking non sono nominati nel riassunto e la parte di docking è solo in silico, quindi il meccanismo molecolare resta non definito.",
+        "testo": "L'hispidina purificata da I. hispidus (resa 3,6%) riduce in modo dose-dipendente la vitalità di cellule di osteosarcoma Saos2 (in provetta). I cinque bersagli dello studio di docking non sono nominati nel riassunto e la parte di docking è solo in silico, quindi il meccanismo molecolare resta non definito.",
         "fonti": [
           "benarous2024"
         ],
         "onco": true
       },
       {
-        "testo": "L'idispidina applicata per via topica riduce, nel topo con danno cutaneo da UVB, l'infiammazione e la formazione di trappole extracellulari dei neutrofili (NET), con ridotta espressione cutanea di NLRP3 e PAD4 (modello animale; in HL-60 in provetta riduce i segnali ROS legati ai NET). Il riassunto non indica la specie di origine del campione. Bersagli molecolari: NLRP3, PAD4.",
+        "testo": "L'hispidina applicata per via topica riduce, nel topo con danno cutaneo da UVB, l'infiammazione e la formazione di trappole extracellulari dei neutrofili (NET), con ridotta espressione cutanea di NLRP3 e PAD4 (modello animale; in HL-60 in provetta riduce i segnali ROS legati ai NET). Il riassunto non indica la specie di origine del campione. Bersagli molecolari: NLRP3, PAD4.",
         "fonti": [
           "arakaki2026"
         ]

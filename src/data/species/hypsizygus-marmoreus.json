@@ -145,7 +145,7 @@
         ]
       },
       {
-        "testo": "In macrofagi in provetta, la frazione insolubile in acqua delle varietà di H. marmoreus (beta-glucani insolubili, non isolati come composto puro) attiva il recettore dectin-1b. Studio su tredici funghi: il dato è riportato per singola varietà. L'attività delle frazioni solubili in acqua è attribuita ad agonisti TLR2 e TLR4 di origine batterica, dato riferito ai funghi in generale e non separato per H. marmoreus. Bersagli molecolari: dectin-1b.",
+        "testo": "In macrofagi in provetta, la frazione insolubile in acqua delle varietà di H. marmoreus (beta-glucani insolubili, non isolati come composto puro) attiva dectin-1b. Gli autori attribuiscono questi beta-glucani a lieviti colonizzatori e l'attività delle frazioni solubili ad agonisti TLR2 e TLR4 di batteri colonizzatori: non sono quindi dati del fungo in sé. Studio su tredici funghi, riportato per singola varietà. Bersagli molecolari: dectin-1b.",
         "fonti": [
           "zhang2019-31701990"
         ]
