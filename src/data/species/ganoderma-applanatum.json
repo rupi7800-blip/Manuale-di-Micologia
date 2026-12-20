@@ -83,7 +83,8 @@
     "Studi sull'uomo: nessuno trovato.",
     "Sicurezza: nessun dato clinico, di epatotossicità o di interazioni (anticoagulanti); l'assenza di dati non equivale a sicurezza.",
     "Studi su «G. lipsiense»: non attribuiti a G. applanatum finché la sinonimia non è verificata.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -127,6 +128,51 @@
           "rijia2025"
         ],
         "onco": true
+      },
+      {
+        "testo": "La frazione polisaccaridica GAP (non purificata) induce in provetta, su cellule MCF-7 di tumore della mammella, autofagia precoce attraverso la via MAPK/ERK: p-ERK1/2 diminuisce, mentre p38 e JNK aumentano. LC3 e Beclin-1 sono marcatori di autofagia misurati nel lavoro. Bersagli molecolari: ERK1/2, p38 MAPK, JNK, LC3, Beclin-1.",
+        "fonti": [
+          "hanyu2020"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride purificato GAP-3S (polisaccaride omogeneo, non un estratto grezzo) induce in provetta, su cellule MCF-7, apoptosi attraverso la via mitocondriale intrinseca, con perdita del potenziale di membrana mitocondriale e accumulo di ROS, con attivazione di caspasi-3 e caspasi-9. Bersagli molecolari: Bax, Bcl-2, PARP, caspasi-3, caspasi-9, p38, JNK, ERK.",
+        "fonti": [
+          "zhen2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto di G. applanatum (composizione e solvente non riportati nel riassunto) induce in provetta, su cellule SGC-7901 di tumore gastrico, apoptosi con aumento di p53, Bax, JNK e c-jun, riduzione di Bcl-2, rilascio del citocromo c dai mitocondri e attivazione della caspasi-3. Bersagli molecolari: p53, Bax, Bcl-2, JNK, c-jun, caspasi-3, citocromo c.",
+        "fonti": [
+          "ma201121465494"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La triterpenoide purificata ganoapplanilactone C (GATC), isolata da G. applanatum, nel pesce zebra alimentato con dieta ricca di grassi (modello animale, non umano) riduce i lipidi e attiva la via AMPK/mTOR, con effetto epatoprotettivo; il riassunto non riporta un confronto diretto con l'estratto grezzo. Bersagli molecolari: AMPK, mTOR.",
+        "fonti": [
+          "guo2025-40563272"
+        ]
+      },
+      {
+        "testo": "Gli estratti etanolico (GAE) e acquoso (GAW) di G. applanatum, somministrati a topi con iperuricemia indotta, riducono l'acido urico sierico e agiscono sui trasportatori renali OAT1, GLUT9 e URAT1 e sul trasportatore intestinale CNT2 (miscele di estratto, non composti purificati; il riassunto parla di effetto mediato da questi bersagli, ma non di legame diretto). Bersagli molecolari: OAT1, GLUT9, URAT1, CNT2.",
+        "fonti": [
+          "yong2017"
+        ]
+      },
+      {
+        "testo": "L'estratto di terpeni di G. applanatum (GAT, non purificato) nel topo protegge il fegato dal danno da benzo(α)pirene, riduce ROS e MDA e attiva le difese antiossidanti; inibisce la traslocazione nucleare di NF-κB e l'espressione di IL-1β e COX-2 nel fegato (modello animale, non umano). Bersagli molecolari: NF-κB, IL-1β, COX-2, Cu/Zn-SOD, CAT, GPx, GST.",
+        "fonti": [
+          "ma201121787717"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi GAP e l'estratto etanolico GAE, somministrati a topi con colite indotta da DSS, ripristinano la barriera intestinale e riducono l'infiammazione intestinale modulando la microbiota (modello animale, non umano); il riassunto non nomina bersagli molecolari della barriera.",
+        "fonti": [
+          "li202234935013"
+        ]
       }
     ],
     "studi": [

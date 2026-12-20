@@ -20302,5 +20302,463 @@
     "doi": "10.1016/j.phytochem.2020.112313",
     "pmid": "32353551",
     "verifica": "pubmed"
+  },
+  {
+    "id": "wang2026-42477305",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang N, Zhou L, Jiang SL, et al. Acetyl group dictates macrophage immune activation by polysaccharide ME-2 via TLR4-NF-κB/MAPK pathways. J Nat Med. 2026;80(5):1339-1356.",
+    "anno": "2026",
+    "doi": "10.1007/s11418-026-02022-9",
+    "pmid": "42477305",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liang2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liang J, Jiang SL, Shang XW, et al. Detailed elucidation of a glucuronoxylogalactoglucomannan from Auricularia auricula-judae via liquid chromatography-electrospray mass spectrometry and 1/2D-NMR spectroscopy. Carbohydr Polym. 2026;391:125782.",
+    "anno": "2026",
+    "doi": "10.1016/j.carbpol.2026.125782",
+    "pmid": "42785838",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "perera2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Perera N, Yang FL, Chern J, et al. Carboxylic and O-acetyl moieties are essential for the immunostimulatory activity of glucuronoxylomannan: a novel TLR4 specific immunostimulator from Auricularia auricula-judae. Chem Commun (Camb). 2018;54(51):6995-6998.",
+    "anno": "2018",
+    "doi": "10.1039/c7cc09927d",
+    "pmid": "29799035",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "basso2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Basso AMM, De Castro RJA, de Castro TB, et al. Immunomodulatory activity of β-glucan-containing exopolysaccharides from Auricularia auricular in phagocytes and mice infected with Cryptococcus neoformans. Med Mycol. 2020;58(2):227-239.",
+    "anno": "2020",
+    "pmid": "31095342",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "mapoung2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mapoung S, Umsumarng S, Semmarath W, et al. Skin Wound-Healing Potential of Polysaccharides from Medicinal Mushroom Auricularia auricula-judae (Bull.). J Fungi (Basel). 2021;7(4):247.",
+    "anno": "2021",
+    "doi": "10.3390/jof7040247",
+    "pmid": "33806146",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhou2023-37558018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou Y, Jia Y, Xu N, et al. Auricularia auricula-judae (Bull.) polysaccharides improve obesity in mice by regulating gut microbiota and TLR4/JNK signaling pathway. Int J Biol Macromol. 2023;250:126172.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.126172",
+    "pmid": "37558018",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "xu2021-34787328",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu N, Zhou Y, Lu X, et al. Auricularia auricula-judae (Bull.) polysaccharides improve type 2 diabetes in HFD/STZ-induced mice by regulating the AKT/AMPK signaling pathways and the gut microbiota. J Food Sci. 2021;86(12):5479-5494.",
+    "anno": "2021",
+    "doi": "10.1111/1750-3841.15963",
+    "pmid": "34787328",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "shi2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shi Q, Li X, He J, et al. Effects of Auricularia auricula-judae (Bull.) Quél. polysaccharide acid hydrolysate on glucose metabolism in diabetic mice under oxidative stress. Phytomedicine. 2024;128:155485.",
+    "anno": "2024",
+    "doi": "10.1016/j.phymed.2024.155485",
+    "pmid": "38640854",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "shahar2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shahar O, Pereman I, Khamisie H, et al. Compounds originating from the edible mushroom Auricularia auricula-judae inhibit tropomyosin receptor kinase B activity. Heliyon. 2023;9(3):e13756.",
+    "anno": "2023",
+    "doi": "10.1016/j.heliyon.2023.e13756",
+    "pmid": "36895384",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yang2026-42928628",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang F, Tao J, Li X, et al. Auricularia auricula-judae Peptides Modulate Lipid Metabolic Disturbances and Gut Microbiota Composition in High-Fat-Diet-Fed Mice. Chem Biodivers. 2026;23(10):e71845.",
+    "anno": "2026",
+    "doi": "10.1002/cbdv.71845",
+    "pmid": "42928628",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sillapachaiyaporn202235761673",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sillapachaiyaporn C, Chuchawankul S, Nilkhet S, Moungkote N, Sarachana T, Ung AT, et al. Ergosterol isolated from cloud ear mushroom (Auricularia polytricha) attenuates bisphenol A-induced BV2 microglial cell inflammation. Food Res Int. 2022;157:111433.",
+    "anno": "2022",
+    "doi": "10.1016/j.foodres.2022.111433",
+    "pmid": "35761673",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "xu2021-34189750",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu JJ, Gong LL, Li YY, Zhou ZB, Yang WW, Wan CX, et al. Anti-inflammatory effect of a polysaccharide fraction from Craterellus cornucopioides in LPS-stimulated macrophages. J Food Biochem. 2021:e13842.",
+    "anno": "2021",
+    "pmid": "34189750",
+    "verifica": "pubmed",
+    "doi": "10.1111/jfbc.13842"
+  },
+  {
+    "id": "guo2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo M, Meng M, Zhao J, Wang X, Wang C. Immunomodulatory effects of the polysaccharide from Craterellus cornucopioides via activating the TLR4-NFκB signaling pathway in peritoneal macrophages of BALB/c mice. Int J Biol Macromol. 2020;160:871-879.",
+    "anno": "2020",
+    "pmid": "32504709",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.ijbiomac.2020.05.270"
+  },
+  {
+    "id": "zhang2022-36424922",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang C, Shu Y, Li Y, Guo M. Extraction and immunomodulatory activity of the polysaccharide obtained from Craterellus cornucopioides. Front Nutr. 2022;9:1017431.",
+    "anno": "2022",
+    "pmid": "36424922",
+    "verifica": "pubmed",
+    "doi": "10.3389/fnut.2022.1017431"
+  },
+  {
+    "id": "wang2026-41338497",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang F, Li Y, Feng X, Shu Y, Zhang C, Li L, et al. Gut microbiota and metabolomic: The potential mechanism underlying the female-specific protective effects of Craterellus cornucopioides polysaccharide against chemotherapy-induced intestinal injury. Int J Biol Macromol. 2026;336:149406.",
+    "anno": "2026",
+    "pmid": "41338497",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.ijbiomac.2025.149406"
+  },
+  {
+    "id": "yang2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang WW, Wang LM, Gong LL, Lu YM, Pan WJ, Wang Y, et al. Structural characterization and antioxidant activities of a novel polysaccharide fraction from the fruiting bodies of Craterellus cornucopioides. Int J Biol Macromol. 2018;117:473-482.",
+    "anno": "2018",
+    "pmid": "29857101",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.ijbiomac.2018.05.212"
+  },
+  {
+    "id": "gruter1990",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Grüter A, Friederich U, Würgler FE. Antimutagenic effects of mushrooms. Mutat Res. 1990;231(2):243-9.",
+    "anno": "1990",
+    "pmid": "2117251",
+    "verifica": "pubmed",
+    "doi": "10.1016/0027-5107(90)90030-8"
+  },
+  {
+    "id": "liu2020-32691027",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Duan X, Duan S, Li C, Hu B, Liu A, et al. Effects of in vitro digestion and fecal fermentation on the stability and metabolic behavior of polysaccharides from Craterellus cornucopioides. Food Funct. 2020;11(8):6899-6910.",
+    "anno": "2020",
+    "pmid": "32691027",
+    "verifica": "pubmed",
+    "doi": "10.1039/d0fo01430c"
+  },
+  {
+    "id": "song2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song M, Bao H, Bau T. FPOA induces the apoptosis of HepG2 cells. Exp Ther Med. 2018;15(3):2649-2654.",
+    "anno": "2018",
+    "doi": "10.3892/etm.2018.5718",
+    "pmid": "29456668",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2018-29805569",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Bau T, Bao H. FPOA induces apoptosis in HeLa human cervical cancer cells through a caspase-mediated pathway. Oncol Lett. 2018;15(6):8357-8362.",
+    "anno": "2018",
+    "doi": "10.3892/ol.2018.8380",
+    "pmid": "29805569",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu2022-34695707",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Liu W, Li M, Yuan T. Lanostane triterpenoids from the fruiting bodies of Fomitopsis pinicola and their anti-inflammatory activities. Phytochemistry. 2022;193:112985.",
+    "anno": "2022",
+    "doi": "10.1016/j.phytochem.2021.112985",
+    "pmid": "34695707",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wu2014-24566320",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu HT, Lu FH, Su YC, Ou HY, Hung HC, Wu JS, et al. In vivo and in vitro anti-tumor effects of fungal extracts. Molecules. 2014;19(2):2546-2556.",
+    "anno": "2014",
+    "doi": "10.3390/molecules19022546",
+    "pmid": "24566320",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "angelini2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Angelini P, Tirillini B, Bistocchi G, Arcangeli A, Rubini A, Pellegrino RM, et al. Overview of the Biological Activities of a Methanol Extract from Wild Red Belt Conk, Fomitopsis pinicola (Agaricomycetes), Fruiting Bodies from Central Italy. Int J Med Mushrooms. 2018;20(11):1047-1063.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018028595",
+    "pmid": "30806229",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhen2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhen D, Su L, Miao Y, Zhao F, Ren G, Mahfuz S, et al. Purification, partial characterization and inducing tumor cell apoptosis activity of a polysaccharide from Ganoderma applanatum. Int J Biol Macromol. 2018;115:10-17.",
+    "anno": "2018",
+    "doi": "10.1016/j.ijbiomac.2018.03.062",
+    "pmid": "29653168",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ma201121465494",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma J, Liu C, Chen Y, Jiang J, Qin Z. Cellular and molecular mechanisms of the Ganoderma applanatum extracts induces apoptosis on SGC-7901 gastric cancer cells. Cell Biochem Funct. 2011;29(3):175-82.",
+    "anno": "2011",
+    "doi": "10.1002/cbf.1735",
+    "pmid": "21465494",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "guo2025-40563272",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo Y, Zhang M, Xu J, Dong M, Chen X, Yang A, et al. Ganoapplanilactone C from Ganoderma applanatum Ameliorates Metabolic Dysfunction-Associated Steatotic Liver Disease via AMPK/mTOR-Mediated Lipid Regulation in Zebrafish. Antioxidants (Basel). 2025;14(6).",
+    "anno": "2025",
+    "doi": "10.3390/antiox14060637",
+    "pmid": "40563272",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yong2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yong T, Chen S, Xie Y, Chen D, Su J, Shuai O, et al. Hypouricemic Effects of Ganoderma applanatum in Hyperuricemia Mice through OAT1 and GLUT9. Front Pharmacol. 2017;8:996.",
+    "anno": "2017",
+    "doi": "10.3389/fphar.2017.00996",
+    "pmid": "29379442",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ma201121787717",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma JQ, Liu CM, Qin ZH, Jiang JH, Sun YZ. Ganoderma applanatum terpenes protect mouse liver against benzo(α)pyren-induced oxidative stress and inflammation. Environ Toxicol Pharmacol. 2011;31(3):460-8.",
+    "anno": "2011",
+    "doi": "10.1016/j.etap.2011.02.007",
+    "pmid": "21787717",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li202234935013",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li M, Yu L, Zhai Q, Liu B, Zhao J, Zhang H, et al. Ganoderma applanatum polysaccharides and ethanol extracts promote the recovery of colitis through intestinal barrier protection and gut microbiota modulations. Food Funct. 2022;13(2):688-701.",
+    "anno": "2022",
+    "doi": "10.1039/d1fo03677g",
+    "pmid": "34935013",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hua2007",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hua KF, Hsu HY, Chao LK, Chen ST, Yang WB, Hsu J, et al. Ganoderma lucidum polysaccharides enhance CD14 endocytosis of LPS and promote TLR4 signal transduction of cytokine expression. J Cell Physiol. 2007;212(2):537-50.",
+    "anno": "2007",
+    "pmid": "17474083",
+    "verifica": "pubmed",
+    "doi": "10.1002/jcp.21050"
+  },
+  {
+    "id": "hu2020-31775117",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu Z, Du R, Xiu L, Bian Z, Ma C, Sato N, et al. Protective effect of triterpenes of Ganoderma lucidum on lipopolysaccharide-induced inflammatory responses and acute liver injury. Cytokine. 2020;127:154917.",
+    "anno": "2020",
+    "pmid": "31775117",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.cyto.2019.154917"
+  },
+  {
+    "id": "burgel2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bürgel PHM, de Castro RJA, Basso AM, Coelho LC, Marina CLF, Siqueira IM, et al. Exopolysaccharides of Ganoderma lucidum Activate the NLRP3 Inflammasome, Modulating Phagocytes and the Response of Mice to Infection with Cryptococcus neoformans. Mycopathologia. 2025;190(3):49.",
+    "anno": "2025",
+    "pmid": "40450627",
+    "verifica": "pubmed",
+    "doi": "10.1007/s11046-025-00950-w"
+  },
+  {
+    "id": "li2021-33705858",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Xiao Y, Han L, Jia Y, Luo S, Zhang D, et al. Ganoderma lucidum polysaccharides ameliorated depression-like behaviors in the chronic social defeat stress depression model via modulation of Dectin-1 and the innate immune system. Brain Res Bull. 2021;171:16-24.",
+    "anno": "2021",
+    "pmid": "33705858",
+    "verifica": "pubmed",
+    "doi": "10.1016/j.brainresbull.2021.03.002"
+  },
+  {
+    "id": "lee2020-33142995",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee HA, Cho JH, Afinanisa Q, An GH, Han JG, Kang HJ, et al. Ganoderma lucidum Extract Reduces Insulin Resistance by Enhancing AMPK Activation in High-Fat Diet-Induced Obese Mice. Nutrients. 2020;12(11):null.",
+    "anno": "2020",
+    "pmid": "33142995",
+    "verifica": "pubmed",
+    "doi": "10.3390/nu12113338"
+  },
+  {
+    "id": "yuan2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yuan H, Xu Y, Luo Y, Zhang JR, Zhu XX, Xiao JH. Ganoderic acid D prevents oxidative stress-induced senescence by targeting 14-3-3ε to activate CaM/CaMKII/NRF2 signaling pathway in mesenchymal stem cells. Aging Cell. 2022;21(9):e13686.",
+    "anno": "2022",
+    "pmid": "35929187",
+    "verifica": "pubmed",
+    "doi": "10.1111/acel.13686"
+  },
+  {
+    "id": "zhong2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhong M, Huang J, Mao P, He C, Yuan D, Chen C, et al. Ganoderma lucidum polysaccharide inhibits the proliferation of leukemic cells through apoptosis. Acta Biochim Pol. 2022;69(3):639-645.",
+    "anno": "2022",
+    "pmid": "35763830",
+    "verifica": "pubmed",
+    "doi": "10.18388/abp.2020_6070"
+  },
+  {
+    "id": "pan2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pan H, Wang Y, Na K, Wang Y, Wang L, Li Z, et al. Autophagic flux disruption contributes to Ganoderma lucidum polysaccharide-induced apoptosis in human colorectal cancer cells via MAPK/ERK activation. Cell Death Dis. 2019;10(6):456.",
+    "anno": "2019",
+    "pmid": "31186406",
+    "verifica": "pubmed",
+    "doi": "10.1038/s41419-019-1653-7"
+  },
+  {
+    "id": "jiang2006",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang J, Slivova V, Sliva D. Ganoderma lucidum inhibits proliferation of human breast cancer cells by down-regulation of estrogen receptor and NF-kappaB signaling. Int J Oncol. 2006;29(3):695-703.",
+    "anno": "2006",
+    "pmid": "16865287",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2024-39619618",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li D, Lin Y, Lv X, Wu Y, Han C, Cao P, et al. Triterpenoids from Ganoderma lucidum inhibit cytochrome P450 enzymes interfering with the metabolic process of specific clinical drugs. Front Pharmacol. 2024;15:1485209.",
+    "anno": "2024",
+    "pmid": "39619618",
+    "verifica": "pubmed",
+    "doi": "10.3389/fphar.2024.1485209"
+  },
+  {
+    "id": "zhang2026-41786176",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang M, Wu J, Xu J, Hu X, Shi H, Huang W, et al. Isolation, structural characterization and immunoregulatory activity of a novel acidic polysaccharide from Ganoderma sinense. Int J Biol Macromol. 2026;352:151196.",
+    "anno": "2026",
+    "doi": "10.1016/j.ijbiomac.2026.151196",
+    "pmid": "41786176",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kuo2013",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kuo HP, Hsu SC, Ou CC, Li JW, Tseng HH, Chuang TC, et al. Ganoderma tsugae Extract Inhibits Growth of HER2-Overexpressing Cancer Cells via Modulation of HER2/PI3K/Akt Signaling Pathway. Evid Based Complement Alternat Med. 2013;2013:219472.",
+    "anno": "2013",
+    "doi": "10.1155/2013/219472",
+    "pmid": "23662119",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liao2006",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liao CH, Hsiao YM, Hsu CP, Lin MY, Wang JC, Huang YL, et al. Transcriptionally mediated inhibition of telomerase of fungal immunomodulatory protein from Ganoderma tsugae in A549 human lung adenocarcinoma cell line. Mol Carcinog. 2006;45(4):220-9.",
+    "anno": "2006",
+    "doi": "10.1002/mc.20161",
+    "pmid": "16402390",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liao2007",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liao CH, Hsiao YM, Sheu GT, Chang JT, Wang PH, Wu MF, et al. Nuclear translocation of telomerase reverse transcriptase and calcium signaling in repression of telomerase activity in human lung cancer cells by fungal immunomodulatory protein from Ganoderma tsugae. Biochem Pharmacol. 2007;74(10):1541-54.",
+    "anno": "2007",
+    "doi": "10.1016/j.bcp.2007.07.025",
+    "pmid": "17720143",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "huang2018-30301150",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang SY, Huang GJ, Wu HC, Kao MC, Huang WC. Ganoderma tsugae Inhibits the SREBP-1/AR Axis Leading to Suppression of Cell Growth and Activation of Apoptosis in Prostate Cancer Cells. Molecules. 2018;23(10):null.",
+    "anno": "2018",
+    "doi": "10.3390/molecules23102539",
+    "pmid": "30301150",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wu2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu MH, Lin CY, Hou CY, Sheu MT, Chang H. Micronized sacchachitin promotes satellite cell proliferation through TAK1-JNK-AP-1 signaling pathway predominantly by TLR2 activation. Chin Med. 2020;15(1):100.",
+    "anno": "2020",
+    "doi": "10.1186/s13020-020-00381-3",
+    "pmid": "33514380",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hsu2009",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hsu SC, Ou CC, Chuang TC, Li JW, Lee YJ, Wang V, et al. Ganoderma tsugae extract inhibits expression of epidermal growth factor receptor and angiogenesis in human epidermoid carcinoma cells: In vitro and in vivo. Cancer Lett. 2009;281(1):108-16.",
+    "anno": "2009",
+    "doi": "10.1016/j.canlet.2009.02.032",
+    "pmid": "19332363",
+    "verifica": "pubmed"
   }
 ]

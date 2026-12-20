@@ -72,7 +72,8 @@
     "Oncologia: nessuno studio su pazienti; solo cellule e topo.",
     "Il dato anticoagulante e antitrombinico non è stato cercato in modo specifico per questa specie: non attribuito.",
     "Dosi: i riassunti riportano mg/kg di peso corporeo nell'animale, non equivalenti a dosi alimentari; una frase su 2000 mg/kg «tossico» in un riassunto è ambigua e va verificata nel testo completo.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -121,6 +122,68 @@
           "arora2015"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il polisaccaride antitumorale APP, isolato dalla specie (221,7 kDa), induce la maturazione delle cellule dendritiche midollari attraverso l'attivazione di TLR4/MyD88/NF-κB (in provetta); nel topo 4T1 con ciclofosfamide a bassa dose riduce crescita tumorale e metastasi polmonari, dato animale separato. Bersagli molecolari: TLR4, MyD88, NF-κB.",
+        "fonti": [
+          "xu2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Estratto APE di A. polytricha, con anche l'estratto FVE di Flammulina velutipes studiato a parte, nel topo con colite da DSS: inibizione di TLR4/NF-κB e delle vie delle caspasi e attivazione di Keap1/Nrf2, con riduzione di apoptosi e infiammazione. Dato animale sull'estratto, non su un composto purificato. Bersagli molecolari: TLR4, NF-κB, caspasi, Keap1, Nrf2.",
+        "fonti": [
+          "nguepi2023"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride acido-estraibile (Ac-APS, arabinosio prevalente) nel modello animale di danno epatico alcolico: miglioramento dell'infiammazione mediante regolazione della via NF-κB; specie del modello e schema non dettagliati nel riassunto. Bersagli molecolari: NF-κB.",
+        "fonti": [
+          "shi2025"
+        ]
+      },
+      {
+        "testo": "Estratto etanolico (APE) e ergosterolo purificato dalla specie, in cellule BV2 di microglia stimolate con bisfenolo A: effetto antinfiammatorio regolato dalla via NF-κB, con aumento dell'attività di SOD-1 e riduzione dei ROS (in provetta). Bersagli molecolari: NF-κB, SOD-1.",
+        "fonti": [
+          "sillapachaiyaporn202235761673"
+        ]
+      },
+      {
+        "testo": "Ergosterolo purificato dalla specie in cellule HT-22 trattate con TNF-α (in provetta): aumento dell'espressione di SOD-1 e attivazione di Akt fosforilata; riduzione dell'espressione trascrizionale del gene Grin2b (subunità 2B del recettore NMDA) tramite sovraespressione di EGR-1. Dato su composto purificato, non sull'estratto intero. Bersagli molecolari: SOD-1, Akt fosforilata, Grin2b (subunità 2B del recettore NMDA), EGR-1.",
+        "fonti": [
+          "sillapachaiyaporn2022"
+        ]
+      },
+      {
+        "testo": "La frazione esanica della specie e i suoi composti purificati (ergosterolo, acido linoleico e due triacilgliceroli) inibiscono la proteasi dell'HIV-1 in un saggio enzimatico; è un dato in provetta senza dati su cellule o sull'uomo. Bersagli molecolari: proteasi dell'HIV-1 (HIV-1 PR).",
+        "fonti": [
+          "sillapachaiyaporn2019"
+        ]
+      },
+      {
+        "testo": "I polisaccaride-peptidi purificati APPI e APPII nel ratto con steatosi epatica (e in cellule HepG2): attivazione della via dell'adiponectina e aumento dei geni di ossidazione degli acidi grassi; il modello in cui è stato osservato il meccanismo non è separato nel riassunto. Bersagli molecolari: AMPK, PPARα, CPT1, ACOX1, via dell'adiponectina.",
+        "fonti": [
+          "zhao2019"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride idrolizzato enzimaticamente (EnAPS) nel topo con insufficienza renale da adenina: riduzione dell'apoptosi con diminuzione di Bax e caspasi-3 e aumento di Bcl-2 (dato animale). Bersagli molecolari: Bax, caspasi-3, Bcl-2.",
+        "fonti": [
+          "song2021"
+        ]
+      },
+      {
+        "testo": "Estratto metanolico della specie nel topo con carcinoma solido di Ehrlich: riduzione di iNOS, TNF-α e NF-κB e aumento di SOD; il riassunto riporta anche inibizione dell'angiogenesi e induzione dell'apoptosi, senza distinguere il ruolo dei singoli composti (dato animale). Bersagli molecolari: iNOS, TNF-α, NF-κB, SOD.",
+        "fonti": [
+          "elhusseiny2026"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La glicoproteina purificata APL (252 kDa) nel ratto con danno epatico da piombo: riduce l'accumulo di piombo nel fegato e nei reni e normalizza 41 proteine in vie di detossificazione e regolazione immunitaria; i bersagli molecolari singoli non sono nominati nel riassunto.",
+        "fonti": [
+          "zhao2023"
+        ]
       }
     ],
     "studi": [

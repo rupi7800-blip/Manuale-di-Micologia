@@ -72,7 +72,8 @@
     "Studi sull'uomo: nessuno trovato; una segnalazione di uno studio clinico su G. tsugae non è stata confermata.",
     "Sicurezza: nessun dato clinico, di epatotossicità o di interazioni.",
     "Alcuni studi mescolano G. tsugae e G. lucidum: i dati di questi studi non sono attribuiti.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -110,6 +111,74 @@
           "yu2012",
           "lin2006",
           "lin2006b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride acido GTP-2, purificato dal corpo fruttifero, nei topi ApoE-/- con dieta ricca di grassi regola la via del fattore nucleare kappa-B (NF-κB) inibendo la polarizzazione dei macrofagi verso il fenotipo M1 (modello animale). Bersagli molecolari: NF-κB, polarizzazione dei macrofagi M1.",
+        "fonti": [
+          "zhang2025b"
+        ]
+      },
+      {
+        "testo": "Il fucogalattano GTP-a2, purificato dal corpo fruttifero, nel topo con tumore del colon indotto da AOM/DSS regola i livelli di Aldh1a3 attraverso la via mTOR/PI3K/AKT, sia in vivo sia in provetta; inibisce anche la polarizzazione dei macrofagi verso il fenotipo M1-like. Bersagli molecolari: mTOR, PI3K, AKT, Aldh1a3, macrofagi M1-like.",
+        "fonti": [
+          "zhang2025-39843104"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto GTE blocca il ciclo cellulare nelle cellule tumorali con HER2 iperespresso interferendo con la via HER2/PI3K/Akt e riduce l'espressione della proteina HER2 (dati in provetta; la crescita tumorale è inibita anche in vivo). Bersagli molecolari: HER2, PI3K, Akt.",
+        "fonti": [
+          "kuo2013"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La proteina ricombinante reFIP-gts, prodotta in E. coli a partire da G. tsugae, sopprime la telomerasi nelle cellule di adenocarcinoma polmonare A549 riducendo la trascrizione di hTERT: il fattore c-myc non si lega più all'elemento E-box del promotore di hTERT (dati in provetta). Bersagli molecolari: hTERT, c-myc, telomerasi.",
+        "fonti": [
+          "liao2006"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La proteina ricombinante reFIP-gts entra nelle cellule A549, si localizza nel reticolo endoplasmatico, provoca stress del reticolo (CHOP/GADD153) e rilascio di calcio intracellulare; il chelante del calcio ripristina la riduzione dell'attività della telomerasi (dati in provetta). Bersagli molecolari: hTERT, CHOP/GADD153, calcio intracellulare.",
+        "fonti": [
+          "liao2007"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto etanolico GTEE nelle cellule di cancro della prostata inibisce SREBP-1 e la lipogenesi, riduce il recettore degli androgeni (AR) e il PSA, e attiva la via apoptotica dipendente dalle caspasi (dati in provetta). Bersagli molecolari: SREBP-1, recettore degli androgeni (AR), PSA, caspasi.",
+        "fonti": [
+          "huang2018-30301150"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il sacchachitin micronizzato, estratto da G. tsugae, a 200 µg/mL aumenta la proliferazione di cellule satelliti muscolari di ratto in coltura attraverso il recettore TLR2 e la via TAK1-JNK-AP-1 (dati in provetta; non è un dato sull'uomo). Bersagli molecolari: TLR2, TAK1, JNK, AP-1.",
+        "fonti": [
+          "wu2020"
+        ]
+      },
+      {
+        "testo": "L'estratto metanolico GTME riduce l'espressione del recettore del fattore di crescita epidermico (EGFR) e del VEGF nelle cellule di carcinoma epidermoide A-431, con effetto anche in vivo; di conseguenza diminuisce la formazione di tubi capillari da parte delle HUVEC. Bersagli molecolari: EGFR, VEGF.",
+        "fonti": [
+          "hsu2009"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di G. tsugae blocca il ciclo cellulare in fase G2/M nelle cellule di carcinoma colorettale, probabilmente riducendo ciclina A e B1 e aumentando p21 e p27 (dati in provetta); nei topi nudi causa la regressione del tumore. Bersagli molecolari: ciclina A, ciclina B1, p21, p27.",
+        "fonti": [
+          "hsu2008"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto etanolico GTEE nelle cellule di carcinoma dell'endometrio (HEC-1-A, KLE, AN3 CA) sopprime la via di segnale Akt, con arresto in fase G1/S e apoptosi mitocondriale (dati in provetta). Bersagli molecolari: Akt.",
+        "fonti": [
+          "tsai2021"
         ],
         "onco": true
       }

@@ -43,7 +43,8 @@
     "Studi sull'uomo: nessuno studio clinico di efficacia né osservazionale; un solo caso clinico di sicurezza.",
     "Tossicità acuta e cronica, interazioni, gravidanza: nessun dato.",
     "Altri studi trovati (altri polisaccaridi, composti volatili, metalli, composizione) non sono stati verificati su PubMed e non sono usati.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -65,6 +66,50 @@
           "guo2019b"
         ],
         "onco": true
+      },
+      {
+        "testo": "Nei macrofagi RAW264.7 stimolati con LPS, il polisaccaride purificato CCPP-1 riduce ROS, NO, TNF-α, IL-1β, IL-18 e iNOS; secondo gli autori l'effetto potrebbe dipendere dall'inibizione della via NF-κB e dell'attivazione dell'inflammasoma NLRP3 (dato in provetta, composto CCPP-1). Bersagli molecolari: NF-κB, inflammasoma NLRP3, iNOS.",
+        "fonti": [
+          "xu2021-34189750"
+        ]
+      },
+      {
+        "testo": "Macrofagi peritoneali di topo BALB/c trattati in provetta con 80 μg/mL del polisaccaride purificato CCP aumentano l'espressione del recettore TLR4 e dei suoi effettori MyD88, TAK1, IKKα/β fosforilate e MEK, attivando la via TLR4-NF-κB (dato in provetta, composto CCP). Bersagli molecolari: TLR4, MyD88, TAK1, IKKα/β, MEK, NF-κB p50.",
+        "fonti": [
+          "guo2020"
+        ]
+      },
+      {
+        "testo": "Nei topi immunosoppressi con ciclofosfamide, il polisaccaride purificato CCP2 aumenta la produzione di IL-2, IL-6 e IL-8 e, secondo gli autori, agisce sulla via TLR4-NF-κB p65 con TRAF6 e TRIF (dato animale, composto CCP2; il riassunto non dice da quali campioni vengono i dati di Western blot e RT-qPCR). Bersagli molecolari: TLR4, TRAF6, TRIF, NF-κB p65.",
+        "fonti": [
+          "zhang2022-36424922"
+        ]
+      },
+      {
+        "testo": "Nei topi trattati con ciclofosfamide, il polisaccaride CCP migliora gli indici antiossidanti (SOD, CAT, T-AOC), riduce TNF-α e MDA nell'intestino, aumenta le proteine di giunzione stretta (ZO-1, Claudina-1) e ripristina la barriera intestinale (dato animale, composto CCP; lavoro sul danno intestinale da chemioterapia, non sull'uso anticancro). Bersagli molecolari: SOD, CAT, ZO-1, Claudina-1.",
+        "fonti": [
+          "wang2026-41338497"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride purificato CCPP-1 elimina in provetta i radicali DPPH e ABTS; nei globuli rossi di topo esposti ad AAPH riduce i ROS intracellulari, ripristina l'attività di glutatione perossidasi (GPx) e catalasi (CAT) e riduce la MDA (dato in provetta, composto CCPP-1). Bersagli molecolari: glutatione perossidasi (GPx), catalasi (CAT).",
+        "fonti": [
+          "yang2018"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico termoresistente di C. cornucopioides (estratto grezzo, non purificato) riduce in Salmonella typhimurium la mutagenicità di aflatossina B1, benzo[a]pirene, ICR-191 e 2-nitrofluorene; il bersaglio non è identificato. Gli autori ipotizzano legame diretto al mutageno o inibizione dell'attivazione dei pro-mutageni (dato in provetta, 1990).",
+        "fonti": [
+          "gruter1990"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride CCP fermentato in coltura in provetta con microbiota fecale aumenta gli acidi grassi a catena corta (acetico, propionico, butirrico) e i batteri benefici (Bacteroidetes); l'effetto è sul microbiota, non su un bersaglio molecolare (dato in provetta, composto CCP).",
+        "fonti": [
+          "liu2020-32691027"
+        ]
       }
     ],
     "studi": [

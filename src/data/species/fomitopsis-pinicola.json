@@ -93,7 +93,8 @@
     "Sicurezza: nessun dato clinico, su allergie, gravidanza, bambini, insufficienza renale o epatica; nessun caso di intossicazione trovato.",
     "Interazioni con anticoagulanti, antidiabetici, chemioterapici: non documentate.",
     "Radionuclidi: valori specifici per la specie non estratti.",
-    "Fonti lette solo come riassunto; molte non riportano dosi o numero di animali."
+    "Fonti lette solo come riassunto; molte non riportano dosi o numero di animali.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -137,6 +138,53 @@
         "fonti": [
           "wang2014",
           "kuo2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, il composto purificato FPOA (acido 3-acetossilanosta-8,24-dien-21-oico, isolato da F. pinicola) induce apoptosi mitocondriale nelle cellule HepG2 di epatoma: aumenta il rapporto Bax/Bcl-2 e il rilascio di citocromo c, caspasi-9 e caspasi-3, e riduce la PARP. Il dato non è dell'intera specie né dell'estratto. Bersagli molecolari: Bcl-2, Bax, citocromo c, caspasi-9, caspasi-3, PARP.",
+        "fonti": [
+          "song2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, il composto purificato FPOA (acido 3-acetossilanosta-8,24-dien-21-oico) induce apoptosi nelle cellule HeLa di carcinoma cervicale attivando le caspasi-3 e -9 e aumentando Bax e riducendo Bcl-2; il riassunto indica il meccanismo via caspasi. Bersagli molecolari: caspasi-3, caspasi-9, Bax, Bcl-2.",
+        "fonti": [
+          "li2018-29805569"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, lanostani e altri terpenoidi isolati dai corpi fruttiferi inibiscono l'alfa-glucosidasi, enzima della digestione dei carboidrati; il composto 7 dello studio ha IC50 di 9,22 µM. I composti sono purificati e non nominati nel riassunto. Dato solo di laboratorio, senza modelli animali o umani. Bersagli molecolari: alfa-glucosidasi.",
+        "fonti": [
+          "yu2025"
+        ]
+      },
+      {
+        "testo": "In provetta, due lanostani purificati (acido pinicopsico F e 16α-idrossi-3-ossolanosta-7,9(11),24-trien-21-oico) riducono moderatamente la produzione di ossido nitrico indotta da LPS nelle cellule RAW 264.7 (IC50 24,5 e 25,7 µM). Il riassunto non nomina un bersaglio molecolare: l'ossido nitrico è un esito misurato, non un bersaglio.",
+        "fonti": [
+          "liu2022-34695707"
+        ]
+      },
+      {
+        "testo": "In provetta l'estratto etanolico di F. pinicola induce apoptosi cellulare; in topi con sarcoma S180 riduce la crescita tumorale del 54%. Il riassunto non nomina bersagli molecolari. La provenienza del materiale e la sua identità genetica non sono riportate.",
+        "fonti": [
+          "wu2014-24566320"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta un estratto metanolico di corpi fruttiferi dell'Italia centrale induce apoptosi nelle cellule leucemiche THP-1 dopo 24 ore; lo stesso estratto è tossico per le HT29 (adenocarcinoma del colon). Il riassunto non nomina bersagli molecolari; l'identità del materiale è confermata con sequenziamento (99% di identità con isolati europei).",
+        "fonti": [
+          "angelini2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta tre triterpenoidi purificati da F. pinicola (numerati 17, 22 e 35 nello studio; nomi non riportati nel riassunto) inducono apoptosi nelle cellule HL-60 misurata con citometria a flusso. Il riassunto non nomina bersagli molecolari.",
+        "fonti": [
+          "peng2019"
         ],
         "onco": true
       }

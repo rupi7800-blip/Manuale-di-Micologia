@@ -76,7 +76,8 @@
     "Oncologia: nessuno studio clinico su pazienti oncologici con Auricularia. Una meta-analisi su tumori gastrointestinali riguarda i polisaccaridi «Huaier», presentati nell'abstract come Auricularia ma attribuiti dalla rassegna di Narayanan a Trametes robiniophila: non è stata usata per questa specie.",
     "Tassonomia: rapporti tra A. auricula-judae, A. heimuer e A. cornea non risolti; famiglia da confermare in una banca dati di nomenclatura.",
     "Allergia, Listeria e consumo di funghi secchi: nessuna fonte specifica trovata.",
-    "Una ricerca dedicata sull'attività antiossidante non è stata completata (limite del servizio PubMed)."
+    "Una ricerca dedicata sull'attività antiossidante non è stata completata (limite del servizio PubMed).",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -105,6 +106,67 @@
         "testo": "Nel topo con dieta ricca di grassi e fruttosio i polisaccaridi riducono deficit di memoria, perdita neuronale, infiammazione e stress ossidativo e modificano il microbiota intestinale.",
         "fonti": [
           "fei2025"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride ME-2, purificato da A. auricula-judae e ricco di gruppi O-acetilici, si lega a TLR4 sulle cellule RAW264.7 in provetta e attiva le vie MAPK e NF-κB; l'attività dipende dai gruppi acetilici (la forma completamente deacetilata non si lega a TLR4). Il riassunto riporta anche un modello animale: nei topi trattati con ciclofosfamide ME-2 riduce l'immunosoppressione. Bersagli molecolari: TLR4, via MAPK, NF-κB.",
+        "fonti": [
+          "wang2026-42477305"
+        ]
+      },
+      {
+        "testo": "Il glucuronoxilogalattoglucomannano ME-3, purificato da A. auricula-judae, attiva i macrofagi in modo dose-dipendente tramite TLR2/4 e la via NF-κB. Il riassunto non specifica il sistema cellulare; il MeSH indica cellule RAW 264.7 e topi. Bersagli molecolari: TLR2, TLR4, NF-κB.",
+        "fonti": [
+          "liang2026"
+        ]
+      },
+      {
+        "testo": "Il glucuronoxilomannano AAPS, purificato da A. auricula-judae, si lega a TLR4 e attiva i macrofagi a secernere citochine proinfiammatorie; il riassunto definisce TLR4 un recettore «critico». Studio in provetta sui macrofagi. Bersagli molecolari: TLR4.",
+        "fonti": [
+          "perera2018"
+        ]
+      },
+      {
+        "testo": "Gli esopolisaccaridi di A. auricula ricchi di β-glucani (il titolo riporta il refuso «auricular») si legano al recettore Dectin-1 di macrofagi e cellule dendritiche e attivano la via Syk, con produzione di citochine; il modello primario è in provetta. Nei topi infettati da Cryptococcus neoformans la somministrazione orale ha migliorato la sopravvivenza. Bersagli molecolari: Dectin-1, Syk.",
+        "fonti": [
+          "basso2020"
+        ]
+      },
+      {
+        "testo": "Un estratto ricco di polisaccaridi di A. auricula-judae (AAP) riduce i ROS intracellulari indotti da UVB in fibroblasti umani e favorisce proliferazione e migrazione di fibroblasti e cheratinociti, con più sintesi di collagene e minore espressione di E-caderina. Modello primario in provetta; nel topo accelera la chiusura della ferita. Bersagli molecolari: ROS intracellulari, sintesi di collagene, E-caderina (espressione ridotta).",
+        "fonti": [
+          "mapoung2021"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi AAPs di A. auricula-judae (Bull.) nei topi obesi con dieta ricca di grassi riducono l'infiammazione e migliorano il metabolismo; inibiscono la via TLR4/JNK e attivano AKT e AMPK. Modello animale. Bersagli molecolari: TLR4, JNK, AKT, AMPK.",
+        "fonti": [
+          "zhou2023-37558018"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi AAPs di A. auricula-judae nei topi con diabete di tipo 2 (dieta ricca di grassi e streptozotocina) migliorano il metabolismo glicolipidico attivando le vie AKT e AMPK. Modello animale. Bersagli molecolari: AKT, AMPK.",
+        "fonti": [
+          "xu2021-34787328"
+        ]
+      },
+      {
+        "testo": "L'idrolizzato acido dei polisaccaridi di A. auricula-judae (Bull.) Quél., nei topi diabetici con stress ossidativo, migliora il metabolismo del glucosio modulando l'espressione di geni come la glucochinasi e regola la via del metabolismo del glutatione. Modello animale; i dati sono trascrittomici, quindi la glucochinasi è un gene modulato, non un bersaglio dimostrato. Bersagli molecolari: glucochinasi (GCK), espressione genica, via del metabolismo del glutatione.",
+        "fonti": [
+          "shi2024"
+        ]
+      },
+      {
+        "testo": "Un estratto in acetato di etile di A. auricula-judae inibisce l'autofosforilazione del recettore TrkB in cellule Ba/F3 che esprimono TrkB (in provetta); le sostanze attive non sono identificate nel riassunto. Il dato riguarda tumori TrkB-positivi, senza prove in pazienti. Bersagli molecolari: recettore TrkB (tirosin-chinasi), autofosforilazione.",
+        "fonti": [
+          "shahar2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I peptidi di A. auricula-judae (AAP, non polisaccaridi) nei topi alimentati con dieta ricca di grassi aumentano l'espressione epatica di geni della beta-ossidazione e del catabolismo del colesterolo e aumentano gli acidi biliari fecali. Modello animale. Bersagli molecolari: CPT1 (Cpt1), espressione genica, PPAR-α, espressione genica, ATGL, espressione genica, CYP7A1, espressione genica.",
+        "fonti": [
+          "yang2026-42928628"
         ]
       }
     ],

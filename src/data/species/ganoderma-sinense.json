@@ -77,7 +77,8 @@
     "Nomi italiano, giapponese e hanzi cinese: non confermati dalle fonti lette.",
     "Autore, famiglia e sinonimia con G. formosanum: da verificare.",
     "Uso in kampo, coreana, ayurveda, tibetana, sciamanica o locale: non trovato.",
-    "Molti riassunti non riportano dosi o numero di animali; molte fonti lette solo come riassunto."
+    "Molti riassunti non riportano dosi o numero di animali; molte fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -139,6 +140,58 @@
           "yue2013"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il polisaccaride acido GSPA60-3, purificato da G. sinense, attiva i macrofagi RAW264.7 in provetta attraverso TLR-2/TLR-4 e le vie MAPK/Akt/NF-κB, aumentando la secrezione di NO, iNOS, TNF-α, IL-6 e IL-1β. Bersagli molecolari: TLR-2, TLR-4, MAPK, Akt, NF-κB.",
+        "fonti": [
+          "zhang2026-41786176"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride GSBP-2, purificato da G. sinense, inibisce in provetta proliferazione, migrazione e invasione delle cellule MDA-MB-231 (tumore mammario triplo negativo) riducendo la transizione epiteliale-mesenchimale tramite la via PI3K/Akt e la regolazione di Snail1, ZEB1, VIM, CDH1, CDH2 e MMP9; riduce anche l'angiogenesi di cellule endoteliali umane (HUVEC) in provetta. Bersagli molecolari: PI3K/Akt, Snail1, ZEB1, VIM, CDH1, CDH2, MMP9.",
+        "fonti": [
+          "xie2024-38688342"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il meroterpenoide 2a, enantiomero di un composto isolato da G. sinense (applanatumolo I secondo il riassunto), protegge le cellule LO2 dal danno ossidativo indotto da H2O2 in provetta: aumenta Nrf2 e HO-1 tramite la via PI3K/Akt e riduce caspasi-3 attivata e PARP clivata. Bersagli molecolari: PI3K/Akt, Nrf2, HO-1, caspasi-3, PARP.",
+        "fonti": [
+          "gao2018"
+        ]
+      },
+      {
+        "testo": "Lo steroide 3, isolato da G. sinense, inibisce in modo non competitivo l'enzima IDH1 mutante in provetta e riduce D-2HG e la metilazione H3K9me3 nelle cellule HT1080 (EC50 per D-2HG 35,97 µM). Bersagli molecolari: IDH1 mutante.",
+        "fonti": [
+          "zheng2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Lo steroide 2 (6β-metossiergostan-triene-diolo) isolato da G. sinense inibisce l'esochinasi 2 (HK2) in provetta, come mostrato da microscale thermophoresis, test enzimatico e saggi cellulari: è il primo inibitore naturale di HK2 descritto nel riassunto. Bersagli molecolari: esochinasi 2 (HK2).",
+        "fonti": [
+          "bao2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Enantiomeri di fenoli farnesilici (ganosinensoli E-J) isolati da G. sinense inibiscono MTH1 in provetta; il legame con MTH1 nelle cellule è confermato da CETSA e da esperimenti con siRNA. Bersagli molecolari: MTH1.",
+        "fonti": [
+          "gao2017-29221173"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il lanostano 14, isolato dal micelio di G. sinense, inibisce in RAW264.7 stimolate con LPS la produzione di NO (IC50 0,6 µM) e, a 10 µM, la secrezione di TNF-α e IL-6; il meccanismo molecolare non è descritto nel riassunto. Bersagli molecolari: produzione di NO, TNF-α, IL-6.",
+        "fonti": [
+          "teng2023-37734511"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi GSP1 e GSP2, purificati da G. sinense, migliorano la cognizione in un modello murino di Alzheimer indotto con AlCl3 e D-galattosio; l'effetto di GSP1 è associato a cambiamenti del microbiota intestinale e della produzione di acidi grassi a catena corta (SCFA). I bersagli molecolari non sono identificati nel riassunto.",
+        "fonti": [
+          "li2026-42483925"
+        ]
       }
     ],
     "studi": [

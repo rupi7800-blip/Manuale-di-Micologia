@@ -157,7 +157,8 @@
     "Usi nella tradizione giapponese (reishi) e coreana (yeongji): attestazioni testuali primarie da raccogliere e verificare.",
     "Passi puntuali del Shennong Bencao Jing e del Bencao Gangmu: da controllare su edizioni critiche con numero di capitolo.",
     "Altre specie di Ganoderma storicamente impiegate (per esempio il zhi viola, G. sinense) non sono ancora schedate.",
-    "Il testo della Farmacopea della Repubblica Popolare Cinese non è stato consultato: la definizione di 靈芝 viene dagli standard di Hong Kong."
+    "Il testo della Farmacopea della Repubblica Popolare Cinese non è stato consultato: la definizione di 靈芝 viene dagli standard di Hong Kong.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -191,6 +192,69 @@
         "testo": "Secondo la rassegna di Paterson, molti effetti attribuiti al fungo non sono stati verificati scientificamente: le prove più convincenti riguardano saggi con composti puri, non gli estratti grezzi.",
         "fonti": [
           "paterson2006"
+        ]
+      },
+      {
+        "testo": "Il frazionato polisaccaridico EORP di G. lucidum (glicoproteina con fucosio, non purificata) aumenta in provetta l'espressione di CD14 e TLR4 sui macrofagi murini J774A.1 e favorisce l'endocitosi del LPS con superinduzione di IL-1β. Il riassunto non chiarisce il materiale come G. lucidum o G. lingzhi. Bersagli molecolari: CD14, TLR4, IL-1β.",
+        "fonti": [
+          "hua2007"
+        ]
+      },
+      {
+        "testo": "Il triterpene ganodermanontriol, purificato da G. lucidum, inibisce l'interazione TLR4-MyD88, la traslocazione nucleare e il legame al DNA di NF-κB e la fosforilazione di p38, ERK1/2 e JNK nei modelli infiammatori da LPS (modello in provetta; la linea cellulare non è indicata nel riassunto). Nel topo previene il danno epatico da LPS/D-galattosamina. Bersagli molecolari: TLR4, MyD88, NF-κB, p38 MAPK, ERK1/2, JNK.",
+        "fonti": [
+          "hu2020-31775117"
+        ]
+      },
+      {
+        "testo": "Gli esopolisaccaridi di G. lucidum (frazione insolubile in acqua, non purificata) inducono IL-1β nei macrofagi murini tramite dectin-1 e l'asse Syk/NF-κB, e attivano l'inflammasoma NLRP3 con caspasi-1 e, in misura minore, caspasi-8 (dato in provetta; nel topo infettato con Cryptococcus neoformans migliorano la sopravvivenza). Bersagli molecolari: dectin-1, Syk, NF-κB, NLRP3, caspasi-1, caspasi-8.",
+        "fonti": [
+          "burgel2025"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride GLP di G. lucidum (materiale non purificato, descritto dagli autori come agonista di Dectin-1) ha effetto antidepressivo nel topo sottoposto a stress sociale cronico. L'effetto è bloccato dalla laminarina, inibitore specifico di Dectin-1, e GLP aumenta l'espressione di Dectin-1 nell'ippocampo; il riassunto riporta anche la fosforilazione di GluA1 (S845). Bersagli molecolari: Dectin-1, GluA1 (fosforilazione S845).",
+        "fonti": [
+          "li2021-33705858"
+        ]
+      },
+      {
+        "testo": "L'estratto in polvere di G. lucidum (non purificato) nella dieta di topi con dieta ricca di grassi riduce insulino-resistenza e steatosi; l'effetto è attribuito all'attivazione di AMPK, con riduzione di FAS, SCD1 e SREBP1c e aumento di ACC, IR, IRS1, Akt e GLUT1/4 (modello animale). Bersagli molecolari: AMPK, ACC, recettore dell'insulina (IR), IRS1, Akt, GLUT1/4, FAS, SCD1, SREBP1c.",
+        "fonti": [
+          "lee2020-33142995"
+        ]
+      },
+      {
+        "testo": "L'acido ganoderico D, triterpenoide purificato da G. lucidum, attiva in provetta l'asse CaM/CaMKII/Nrf2 e si lega a 14-3-3ε (gene YWHAE) in cellule staminali mesenchimali amniotiche umane, prevenendo la senescenza indotta da stress ossidativo; il riassunto riporta anche un effetto antietà nei topi trattati con D-galattosio. Il dato non riguarda l'estratto grezzo. Bersagli molecolari: 14-3-3ε (YWHAE), CaM, CaMKII, Nrf2.",
+        "fonti": [
+          "yuan2022"
+        ]
+      },
+      {
+        "testo": "La frazione GLP5, β-glucano purificato dal corpo fruttifero di G. lucidum, riduce in provetta la proliferazione delle cellule Jurkat (leucemia T, IC50 34,5 mg/L) senza agire sulle HaCat; induce apoptosi con aumento di BAX e caspasi-3 clivata e riduzione di Bcl-2. Bersagli molecolari: caspasi-3 clivata, BAX, Bcl-2.",
+        "fonti": [
+          "zhong2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride GLP di G. lucidum blocca il flusso autofagico nelle cellule di cancro colorettale HT-29 e HCT116: riduce l'acidificazione lisosomiale e l'attività delle catepsine, impedisce la fusione autofagosoma-lisosoma e induce apoptosi attraverso l'attivazione di MAPK/ERK (dato in provetta; nel topo riduce la crescita tumorale). Bersagli molecolari: MAPK/ERK, catepsine lisosomiali, LC3, p62.",
+        "fonti": [
+          "pan2019"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di G. lucidum (tipo di estratto non precisato) riduce in provetta l'espressione del recettore degli estrogeni alfa (ERα) nelle cellule MCF-7 e l'attività di NF-κB, sia indotta da TNF-α sia costitutiva nelle MDA-MB-231, con calo di c-myc e della proliferazione. Bersagli molecolari: recettore degli estrogeni alfa (ERα), NF-κB, c-myc.",
+        "fonti": [
+          "jiang2006"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto diclorometanico e i triterpenoidi (lanostani) di G. lucidum inibiscono in provetta diversi CYP450 (1A2, 2D6, 3A4, 2A6, 2B6, 2C9, 2C19) e alterano il metabolismo di farmaci: è un meccanismo di interazione farmacologica, rilevante per la sicurezza e non per un uso. Il dato è in provetta; il riassunto riporta anche un test farmacocinetico nel ratto. Bersagli molecolari: CYP1A2, CYP2D6, CYP3A4, CYP2A6, CYP2B6, CYP2C9, CYP2C19.",
+        "fonti": [
+          "li2024-39619618"
         ]
       }
     ],
