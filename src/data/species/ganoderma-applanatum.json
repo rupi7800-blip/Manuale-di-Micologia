@@ -130,7 +130,7 @@
         "onco": true
       },
       {
-        "testo": "La frazione polisaccaridica GAP (non purificata) induce in provetta, su cellule MCF-7 di tumore della mammella, autofagia precoce attraverso la via MAPK/ERK: p-ERK1/2 diminuisce, mentre p38 e JNK aumentano. LC3 e Beclin-1 sono marcatori di autofagia misurati nel lavoro. Bersagli molecolari: ERK1/2, p38 MAPK, JNK, LC3, Beclin-1.",
+        "testo": "La frazione polisaccaridica GAP (non purificata) induce in provetta, su cellule MCF-7 di tumore della mammella, autofagia precoce attraverso la via MAPK/ERK: p-ERK1/2 diminuisce, mentre p38 e JNK aumentano. LC3 e Beclin-1 sono marcatori di autofagia misurati nel lavoro. Bersagli molecolari: ERK1/2, p38 MAPK, JNK. Marcatori o esiti misurati (non bersagli): LC3, Beclin-1.",
         "fonti": [
           "hanyu2020"
         ],
@@ -163,7 +163,7 @@
         ]
       },
       {
-        "testo": "L'estratto di terpeni di G. applanatum (GAT, non purificato) nel topo protegge il fegato dal danno da benzo(α)pirene, riduce ROS e MDA e attiva le difese antiossidanti; inibisce la traslocazione nucleare di NF-κB e l'espressione di IL-1β e COX-2 nel fegato (modello animale, non umano). Bersagli molecolari: NF-κB, IL-1β, COX-2, Cu/Zn-SOD, CAT, GPx, GST.",
+        "testo": "L'estratto di terpeni di G. applanatum (GAT, non purificato) nel topo protegge il fegato dal danno da benzo(α)pirene, riduce ROS e MDA e attiva le difese antiossidanti; inibisce la traslocazione nucleare di NF-κB e l'espressione di IL-1β e COX-2 nel fegato (modello animale, non umano). Bersagli molecolari: NF-κB, COX-2, Cu/Zn-SOD, CAT, GPx, GST. Marcatori o esiti misurati (non bersagli): IL-1β.",
         "fonti": [
           "ma201121787717"
         ]

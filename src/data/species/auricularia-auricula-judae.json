@@ -133,7 +133,7 @@
         ]
       },
       {
-        "testo": "Un estratto ricco di polisaccaridi di A. auricula-judae (AAP) riduce i ROS intracellulari indotti da UVB in fibroblasti umani e favorisce proliferazione e migrazione di fibroblasti e cheratinociti, con più sintesi di collagene e minore espressione di E-caderina. Modello primario in provetta; nel topo accelera la chiusura della ferita. Bersagli molecolari: ROS intracellulari, sintesi di collagene, E-caderina (espressione ridotta).",
+        "testo": "Un estratto ricco di polisaccaridi di A. auricula-judae (AAP) riduce i ROS intracellulari indotti da UVB in fibroblasti umani e favorisce proliferazione e migrazione di fibroblasti e cheratinociti, con più sintesi di collagene e minore espressione di E-caderina. Modello primario in provetta; nel topo accelera la chiusura della ferita. Bersaglio molecolare non identificato; esiti misurati: ROS intracellulari, sintesi di collagene, espressione di E-caderina.",
         "fonti": [
           "mapoung2021"
         ]
@@ -151,7 +151,7 @@
         ]
       },
       {
-        "testo": "L'idrolizzato acido dei polisaccaridi di A. auricula-judae (Bull.) Quél., nei topi diabetici con stress ossidativo, migliora il metabolismo del glucosio modulando l'espressione di geni come la glucochinasi e regola la via del metabolismo del glutatione. Modello animale; i dati sono trascrittomici, quindi la glucochinasi è un gene modulato, non un bersaglio dimostrato. Bersagli molecolari: glucochinasi (GCK), espressione genica, via del metabolismo del glutatione.",
+        "testo": "L'idrolizzato acido dei polisaccaridi di A. auricula-judae (Bull.) Quél., nei topi diabetici con stress ossidativo, migliora il metabolismo del glucosio modulando l'espressione di geni come la glucochinasi e regola la via del metabolismo del glutatione. Modello animale; i dati sono trascrittomici, quindi la glucochinasi è un gene modulato, non un bersaglio dimostrato. Nessun bersaglio molecolare dimostrato; geni modulati (dato trascrittomico): glucochinasi (GCK) e geni della via del metabolismo del glutatione.",
         "fonti": [
           "shi2024"
         ]
@@ -164,7 +164,7 @@
         "onco": true
       },
       {
-        "testo": "I peptidi di A. auricula-judae (AAP, non polisaccaridi) nei topi alimentati con dieta ricca di grassi aumentano l'espressione epatica di geni della beta-ossidazione e del catabolismo del colesterolo e aumentano gli acidi biliari fecali. Modello animale. Bersagli molecolari: CPT1 (Cpt1), espressione genica, PPAR-α, espressione genica, ATGL, espressione genica, CYP7A1, espressione genica.",
+        "testo": "I peptidi di A. auricula-judae (AAP, non polisaccaridi) nei topi alimentati con dieta ricca di grassi aumentano l'espressione epatica di geni della beta-ossidazione e del catabolismo del colesterolo e aumentano gli acidi biliari fecali. Modello animale. Nessun bersaglio molecolare dimostrato; geni con espressione aumentata: Cpt1, Ppara, Atgl, Cyp7a1.",
         "fonti": [
           "yang2026-42928628"
         ]

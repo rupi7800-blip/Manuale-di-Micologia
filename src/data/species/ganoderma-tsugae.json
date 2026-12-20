@@ -115,13 +115,13 @@
         "onco": true
       },
       {
-        "testo": "Il polisaccaride acido GTP-2, purificato dal corpo fruttifero, nei topi ApoE-/- con dieta ricca di grassi regola la via del fattore nucleare kappa-B (NF-κB) inibendo la polarizzazione dei macrofagi verso il fenotipo M1 (modello animale). Bersagli molecolari: NF-κB, polarizzazione dei macrofagi M1.",
+        "testo": "Il polisaccaride acido GTP-2, purificato dal corpo fruttifero, nei topi ApoE-/- con dieta ricca di grassi regola la via del fattore nucleare kappa-B (NF-κB) inibendo la polarizzazione dei macrofagi verso il fenotipo M1 (modello animale). Bersagli molecolari: NF-κB. Marcatori o esiti misurati (non bersagli): polarizzazione dei macrofagi M1.",
         "fonti": [
           "zhang2025b"
         ]
       },
       {
-        "testo": "Il fucogalattano GTP-a2, purificato dal corpo fruttifero, nel topo con tumore del colon indotto da AOM/DSS regola i livelli di Aldh1a3 attraverso la via mTOR/PI3K/AKT, sia in vivo sia in provetta; inibisce anche la polarizzazione dei macrofagi verso il fenotipo M1-like. Bersagli molecolari: mTOR, PI3K, AKT, Aldh1a3, macrofagi M1-like.",
+        "testo": "Il fucogalattano GTP-a2, purificato dal corpo fruttifero, nel topo con tumore del colon indotto da AOM/DSS regola i livelli di Aldh1a3 attraverso la via mTOR/PI3K/AKT, sia in vivo sia in provetta; inibisce anche la polarizzazione dei macrofagi verso il fenotipo M1-like. Bersagli molecolari: mTOR, PI3K, AKT, Aldh1a3. Marcatori o esiti misurati (non bersagli): macrofagi M1-like.",
         "fonti": [
           "zhang2025-39843104"
         ],
@@ -142,14 +142,14 @@
         "onco": true
       },
       {
-        "testo": "La proteina ricombinante reFIP-gts entra nelle cellule A549, si localizza nel reticolo endoplasmatico, provoca stress del reticolo (CHOP/GADD153) e rilascio di calcio intracellulare; il chelante del calcio ripristina la riduzione dell'attività della telomerasi (dati in provetta). Bersagli molecolari: hTERT, CHOP/GADD153, calcio intracellulare.",
+        "testo": "La proteina ricombinante reFIP-gts entra nelle cellule A549, si localizza nel reticolo endoplasmatico, provoca stress del reticolo (CHOP/GADD153) e rilascio di calcio intracellulare; il chelante del calcio ripristina la riduzione dell'attività della telomerasi (dati in provetta). Bersagli molecolari: hTERT, CHOP/GADD153. Marcatori o esiti misurati (non bersagli): calcio intracellulare.",
         "fonti": [
           "liao2007"
         ],
         "onco": true
       },
       {
-        "testo": "L'estratto etanolico GTEE nelle cellule di cancro della prostata inibisce SREBP-1 e la lipogenesi, riduce il recettore degli androgeni (AR) e il PSA, e attiva la via apoptotica dipendente dalle caspasi (dati in provetta). Bersagli molecolari: SREBP-1, recettore degli androgeni (AR), PSA, caspasi.",
+        "testo": "L'estratto etanolico GTEE nelle cellule di cancro della prostata inibisce SREBP-1 e la lipogenesi, riduce il recettore degli androgeni (AR) e il PSA, e attiva la via apoptotica dipendente dalle caspasi (dati in provetta). Bersagli molecolari: SREBP-1, recettore degli androgeni (AR), caspasi. Marcatori o esiti misurati (non bersagli): PSA.",
         "fonti": [
           "huang2018-30301150"
         ],

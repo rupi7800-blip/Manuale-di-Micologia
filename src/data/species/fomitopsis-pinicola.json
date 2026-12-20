@@ -23,7 +23,7 @@
     "haight2016",
     "liu2021-33841369"
   ],
-  "sintesi": "Poliporo legnoso a mensola, con una fascia rossa sul bordo, che causa la carie bruna di conifere e latifoglie in Eurasia. Nella medicina popolare europea e cinese gli sono attribuiti usi (tumori, febbre, reumatismi), ma le revisioni li riferiscono a gruppi di funghi e senza dettagli. Gli studi moderni sono tutti di laboratorio o sull'animale: triterpenoidi (acido pinicolico, pinicolasine) con effetti antinfiammatori e citotossici, estratti con effetto su glicemia e colite nel roditore. Su due modelli di tumore nel topo l'effetto è positivo, su un terzo assente. Non esiste alcuno studio clinico e mancano dati di sicurezza sull'uomo.",
+  "sintesi": "Poliporo legnoso a mensola, con una fascia rossa sul bordo, che causa la carie bruna di conifere e latifoglie in Eurasia. Nella medicina popolare europea e cinese gli sono attribuiti usi (tumori, febbre, reumatismi), ma le revisioni li riferiscono a gruppi di funghi e senza dettagli. Gli studi moderni sono tutti di laboratorio o sull'animale: triterpenoidi (acido pinicolico, pinicolasine) con effetti antinfiammatori e citotossici, estratti con effetto su glicemia e colite nel roditore. Nei modelli di tumore nel topo l'effetto è positivo in più lavori (sarcoma S180 in due lavori diversi, epatoma H22), mentre in un altro lavoro è assente. Non esiste alcuno studio clinico e mancano dati di sicurezza sull'uomo.",
   "ecologia": {
     "habitat": "Fungo saprotrofo su tronchi in decomposizione, nelle regioni temperate dell'emisfero boreale; foreste di conifere di Europa e Asia temperata.",
     "substrato": "Legno di conifere e latifoglie (betulla, abete rosso, abete, pino nero), con preferenza per le conifere.",
@@ -88,7 +88,7 @@
   "lacune": [
     "Uso in kampo, ayurveda, tradizione tibetana, sciamanica o russa come uso medicinale: non trovato.",
     "Nomi italiano, cinese, giapponese: non confermati.",
-    "Oncologia: solo studi su cellule e topi (due in vivo con esito positivo, uno senza effetto); nessun dato clinico.",
+    "Oncologia: solo studi su cellule e topi (più lavori in vivo con esito positivo, tra cui sarcoma S180 in due lavori diversi, e uno senza effetto); nessun dato clinico.",
     "Studi sull'uomo: nessuno trovato.",
     "Sicurezza: nessun dato clinico, su allergie, gravidanza, bambini, insufficienza renale o epatica; nessun caso di intossicazione trovato.",
     "Interazioni con anticoagulanti, antidiabetici, chemioterapici: non documentate.",
@@ -249,7 +249,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Citotossicità e apoptosi su linee tumorali; due modelli murini con inibizione del tumore (uno con composti di F. pinicola e F. officinalis) e uno senza effetto; nessun dato clinico.",
+        "sintesi": "Citotossicità e apoptosi su linee tumorali; più lavori sul topo con inibizione del tumore (sarcoma S180 in due lavori, epatoma H22; uno con composti di F. pinicola e F. officinalis) e uno senza effetto; nessun dato clinico.",
         "fonti": [
           "gao2017-29241162",
           "shi2017",
