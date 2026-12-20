@@ -170,8 +170,7 @@
         "testo": "L'estratto idroalcolico di B. edulis (non un composto isolato) su cellule Caco-2 riduce l'espressione di iNOS e di COX-2 come mRNA e come proteina; è un effetto antinfiammatorio in provetta, accanto a effetti antiproliferativi e redox già descritti. Bersagli molecolari: iNOS, COX-2.",
         "fonti": [
           "quero2024"
-        ],
-        "onco": true
+        ]
       },
       {
         "testo": "Un estratto di B. edulis ricco di composti fenolici riduce in cellule stimolate con LPS (in provetta) NO, iNOS, IL-6, IL-8, CXCL-1 e MMP-3 e MMP-13, e blocca la traslocazione nucleare di p65 (NF-κB): effetto antinfiammatorio e condroprotettivo. Bersagli molecolari: iNOS, IL-6, IL-8, CXCL-1, MMP-3, MMP-13, NF-κB p65.",
@@ -186,7 +185,7 @@
         ]
       },
       {
-        "testo": "L'ergotioneina (composto purificato presente in B. edulis; non il fungo intero) attiva LKB1, AMPK e GSK3β e favorisce l'ingresso di Nrf2 nel nucleo, riducendo ROS e apoptosi (Bax/Bcl-2) nel fegato di topi con danno da CCl4 (animale); in cellule AML-12 l'effetto dipende da LKB1, eliminato con knock-out (in provetta). Bersagli molecolari: LKB1, AMPK, GSK3β, Nrf2, Bax, Bcl-2.",
+        "testo": "L'ergotioneina (composto purificato presente in molti funghi; il riassunto cita B. edulis solo come contesto e non dice che lo studio usi quel fungo; non è un dato sul fungo intero) attiva LKB1, AMPK e GSK3β e favorisce l'ingresso di Nrf2 nel nucleo, riducendo ROS e apoptosi (Bax/Bcl-2) nel fegato di topi con danno da CCl4 (animale); in cellule AML-12 l'effetto dipende da LKB1, annullata dall'inattivazione genica di LKB1 (in provetta). Bersagli molecolari: LKB1, AMPK, GSK3β, Nrf2, Bax, Bcl-2.",
         "fonti": [
           "zhang202541171257"
         ]

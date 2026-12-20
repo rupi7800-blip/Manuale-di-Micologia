@@ -109,7 +109,7 @@
         "onco": true
       },
       {
-        "testo": "Le endopolisaccaridi (frazione c-EPS, non purificata) aumentano i livelli di TNF-α e di CCL2 nelle cellule mIMCD-3 di topo stimolate. Dato solo in provetta, su linea murina; non si sa se avvenga nell'uomo. Bersagli molecolari: TNF-α, CCL2 (chemochina ligando 2).",
+        "testo": "Gli endopolisaccaridi (frazione c-EPS, non purificata) aumentano i livelli di TNF-α e di CCL2 nelle cellule mIMCD-3 di topo stimolate. Dato solo in provetta, su linea murina; non si sa se avvenga nell'uomo. Bersagli molecolari: TNF-α, CCL2 (chemochina ligando 2).",
         "fonti": [
           "statkiewicz2017"
         ]
@@ -141,13 +141,13 @@
         "onco": true
       },
       {
-        "testo": "Un estratto di C. unicolor coltivato senza latte (CU1-II) ha attività antiossidante di spazzino dei radicali liberi, che gli autori ipotizzano legata all'alta attività di catalasi e superossido dismutasi; l'associazione è solo un'ipotesi. Dato in provetta, su estratto non purificato. Bersagli molecolari: catalasi, superossido dismutasi (SOD).",
+        "testo": "Un estratto di C. unicolor coltivato senza latte (CU1-II) ha attività di neutralizzazione dei radicali liberi, che gli autori ipotizzano legata all'alta attività di catalasi e superossido dismutasi; l'associazione è solo un'ipotesi. Dato in provetta, su estratto non purificato. Nessun bersaglio molecolare identificato; catalasi e superossido dismutasi sono attività enzimatiche misurate nell'estratto.",
         "fonti": [
           "piet2021"
         ]
       },
       {
-        "testo": "La sottofrazione S6 (a basso peso molecolare, non purificata) accelera la formazione del coagulo di fibrina in presenza di fibrinogeno e trombina, misurato con tromboelastometria in provetta. Nessuna indicazione d'uso. Bersagli molecolari: fibrinogeno, trombina.",
+        "testo": "La sottofrazione S6 (a basso peso molecolare, non purificata) accelera la formazione del coagulo di fibrina in presenza di fibrinogeno e trombina, misurato con tromboelastometria in provetta. Nessuna indicazione d'uso. Nessun bersaglio molecolare identificato; fibrinogeno e trombina sono i reagenti del saggio.",
         "fonti": [
           "stefaniuk2021"
         ]

@@ -162,7 +162,7 @@
         ]
       },
       {
-        "testo": "I polisaccaridi intracellulari del micelio coltivato in fermentazione liquida inibiscono l'alfa-amilasi in provetta; il dato è su estratti grezzi, senza IC50 nel riassunto e senza prove in vivo. Modello: in-vitro. Bersagli molecolari: α-amilasi.",
+        "testo": "I polisaccaridi intracellulari del micelio coltivato in fermentazione liquida inibiscono l'alfa-amilasi in provetta; il dato è su estratti grezzi, senza IC50 nel riassunto e senza prove in vivo. Modello: in provetta. Bersagli molecolari: α-amilasi.",
         "fonti": [
           "cao2019"
         ]

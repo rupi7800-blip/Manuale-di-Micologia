@@ -69,7 +69,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Dopo l'assunzione (dati sull'animale) la coprina è idrolizzata a 1-amminociclopropanolo, che inibisce l'aldeide deidrogenasi: se si beve alcol, l'acetaldeide si accumula nel sangue (reazione di tipo disolfiram).",
+        "testo": "Dopo l'assunzione (dati sull'animale) la coprina è idrolizzata a 1-amminociclopropanolo, che inibisce l'aldeide deidrogenasi: se si beve alcol, l'acetaldeide si accumula nel sangue (reazione di tipo disulfiram).",
         "fonti": [
           "tottmar1977",
           "hatfield1975",
@@ -77,13 +77,13 @@
         ]
       },
       {
-        "testo": "In provetta, il composto purificato 1-amminociclopropanolo, prodotto di idrolisi della coprina (non la coprina stessa), inattiva l'aldeide deidrogenasi dei leucociti umani con IC50 di 50 µM; la coprina è molto meno efficace. Modello: in-vitro, cellule umane. Bersagli molecolari: aldeide deidrogenasi (ALDH) dei leucociti umani. Nessuna indicazione d'uso.",
+        "testo": "In provetta, il composto purificato 1-amminociclopropanolo, prodotto di idrolisi della coprina (non la coprina stessa), inattiva l'aldeide deidrogenasi dei leucociti umani con IC50 di 50 µM; la coprina è molto meno efficace. Modello: in provetta, cellule umane. Bersagli molecolari: aldeide deidrogenasi (ALDH) dei leucociti umani. Nessuna indicazione d'uso.",
         "fonti": [
           "helander1988"
         ]
       },
       {
-        "testo": "Nel ratto, la coprina per via sistemica inibisce l'aldeide deidrogenasi epatica a basso Km e aumenta l'acetaldeide nel sangue dopo etanolo; a differenza del disolfiram, non riduce l'attività della dopamina beta-idrossilasi cardiaca. Modello: animale (ratto). Il dato sulla dopamina beta-idrossilasi è stato ottenuto con la coprina somministrata come composto purificato. Bersagli molecolari: aldeide deidrogenasi epatica a basso Km (inibita), dopamina beta-idrossilasi cardiaca (non inibita dalla coprina; inibita dal disolfiram). Nessuna indicazione d'uso.",
+        "testo": "Nel ratto, la coprina per via sistemica inibisce l'aldeide deidrogenasi epatica a basso Km e aumenta l'acetaldeide nel sangue dopo etanolo; a differenza del disulfiram, non riduce l'attività della dopamina beta-idrossilasi cardiaca. Modello: animale (ratto). Il dato sulla dopamina beta-idrossilasi è stato ottenuto con la coprina somministrata come composto purificato. Bersagli molecolari: aldeide deidrogenasi epatica a basso Km (inibita), dopamina beta-idrossilasi cardiaca (non inibita dalla coprina; inibita dal disulfiram). Nessuna indicazione d'uso.",
         "fonti": [
           "tottmar1979",
           "carlsson1978"
