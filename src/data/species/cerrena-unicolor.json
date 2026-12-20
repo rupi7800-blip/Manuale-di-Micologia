@@ -51,7 +51,8 @@
     "Oncologia: solo linee cellulari; nessun dato su animali né su pazienti, né sull'uso con la chemioterapia.",
     "Valori numerici di alcuni studi (laccasi su cellule di ovaio, di colon e di leucemia; frazioni su cellule di cervice) non letti perché i riassunti sono troncati.",
     "Ricerca incompleta: 119 record PubMed per il nome; letti i metadati di circa 60, per lo più studi sugli enzimi. Di altri tre record letti (attività antinematode, laccasi che degrada l'aflatossina B1, sesquiterpenoidi aromatici) non si riporta alcun dato.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -104,6 +105,57 @@
           "matuszewska2018",
           "mizerska2015",
           "matuszewska2019"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Le endopolisaccaridi (frazione c-EPS, non purificata) aumentano i livelli di TNF-α e di CCL2 nelle cellule mIMCD-3 di topo stimolate. Dato solo in provetta, su linea murina; non si sa se avvenga nell'uomo. Bersagli molecolari: TNF-α, CCL2 (chemochina ligando 2).",
+        "fonti": [
+          "statkiewicz2017"
+        ]
+      },
+      {
+        "testo": "La frazione di endopolisaccaridi c-EPL (non purificata) stimola i macrofagi derivati da linea THP-1 a secernere TNF-α e IL-6. Dato solo in provetta. Bersagli molecolari: TNF-α, IL-6.",
+        "fonti": [
+          "mizerska2015"
+        ]
+      },
+      {
+        "testo": "La laccasi purificata agisce soprattutto nella fase precoce della replicazione dell'herpes simplex virus di tipo 1 e, per l'EMCV, quando il virus è incubato con la laccasi prima e dopo l'adsorbimento. Il bersaglio molecolare non è stato identificato. Dato solo in provetta.",
+        "fonti": [
+          "mizerska2015"
+        ]
+      },
+      {
+        "testo": "La laccasi purificata induce apoptosi in cellule leucemiche Jurkat e RPMI 8226, mostrata con colorazione Annexin V/ioduro di propidio e con microscopia; il bersaglio molecolare non è identificato nel riassunto. Dato solo in provetta, su linee cellulari.",
+        "fonti": [
+          "matuszewska2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Le sottofrazioni a basso peso molecolare (miscele, non purificate) inducono morte cellulare programmata per apoptosi nelle cellule di carcinoma del colon HT-29. Il bersaglio molecolare non è identificato. Dato solo in provetta.",
+        "fonti": [
+          "matuszewska2019"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto di C. unicolor coltivato senza latte (CU1-II) ha attività antiossidante di spazzino dei radicali liberi, che gli autori ipotizzano legata all'alta attività di catalasi e superossido dismutasi; l'associazione è solo un'ipotesi. Dato in provetta, su estratto non purificato. Bersagli molecolari: catalasi, superossido dismutasi (SOD).",
+        "fonti": [
+          "piet2021"
+        ]
+      },
+      {
+        "testo": "La sottofrazione S6 (a basso peso molecolare, non purificata) accelera la formazione del coagulo di fibrina in presenza di fibrinogeno e trombina, misurato con tromboelastometria in provetta. Nessuna indicazione d'uso. Bersagli molecolari: fibrinogeno, trombina.",
+        "fonti": [
+          "stefaniuk2021"
+        ]
+      },
+      {
+        "testo": "La combinazione delle sottofrazioni S5 e S6 (1:1 e 1:3) aumenta l'inibizione dell'attività delle metalloproteinasi della matrice (MMP), che gli autori ipotizzano legata a un'attività antimetastatica. Dato solo in provetta, su frazioni non purificate; l'attività antimetastatica non è stata provata. Bersagli molecolari: metalloproteinasi della matrice (MMP).",
+        "fonti": [
+          "stefaniuk2021"
         ],
         "onco": true
       }

@@ -91,7 +91,8 @@
     "Oncologia: solo studi in vitro (acido protolichesterinico; estratti in uno screening di licheni); nessun dato su animali con tumore né su pazienti.",
     "Epatotossicità: nessun dato specifico su C. islandica; i dati su acido usnico e altri licheni non vanno attribuiti a questa specie.",
     "Dosi e preparazioni tradizionali: nessuna fonte letta.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -151,6 +152,70 @@
         "testo": "L'estratto acquoso aumenta la secrezione di IL-10 e IL-12p40 in cellule dendritiche umane (più IL-10), con effetto attribuito soprattutto al lichenan; nel ratto con artrite indotta da antigene l'estratto, dato per via sottocutanea, riduce l'artrite. Dati preclinici.",
         "fonti": [
           "freysdottir2008"
+        ]
+      },
+      {
+        "testo": "L'acido protolichesterinico, composto purificato da C. islandica, riduce in cellule A549 di carcinoma polmonare umano l'espressione della proteina LRRC8A (componente del canale di rilascio di osmoliti organici VSOAC) del 25% e il rilascio di taurina dopo gonfiore cellulare del 60%, senza agire tramite la 5-lipossigenasi. Modello in provetta. Bersagli molecolari: LRRC8A, canale VSOAC (rilascio di taurina).",
+        "fonti": [
+          "thorsteinsdottir2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'acido protolichesterinico, composto purificato da C. islandica, potenzia in cellule HeLa l'apoptosi indotta dalla doxorubicina, con attivazione delle caspasi-3, -8 e -9 e aumento di Bim e della forma tagliata di Bid. Modello in provetta; il docking molecolare sulla sintasi degli acidi grassi umana è solo un'ipotesi in silico e non è incluso tra i bersagli. Bersagli molecolari: caspasi-3, caspasi-8, caspasi-9, Bim, Bid.",
+        "fonti": [
+          "brisdelli2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'acido protolichesterinico, composto purificato da C. islandica, riduce la fosforilazione ossidativa e aumenta la glicolisi nelle linee tumorali T-47D (mammella) e AsPC-1 (pancreas), con alterazione della struttura mitocondriale; il composto viene eliminato attraverso la via dell'acido mercapturico, con aumento del glutatione e senza un aumento dei ROS. Il riassunto non indica un bersaglio molecolare specifico. Modello in provetta.",
+        "fonti": [
+          "johannsson2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'acido fumarprotocetrarico, depsidone purificato da C. islandica, protegge da stress ossidativo indotto da H2O2 in neuroni SH-SY5Y e astrociti U373-MG: riduce ROS, perossidazione lipidica e apoptosi (caspasi-3, rapporto Bax/Bcl-2) e aumenta catalasi, SOD-1 e HO-1; il coinvolgimento della via Nrf2 è indicato dagli autori come plausibile, non dimostrato. Modello in provetta. Bersagli molecolari: Nrf2 (ipotesi), caspasi-3, Bax, Bcl-2, catalasi, SOD-1, HO-1.",
+        "fonti": [
+          "fernandezmoriano2017"
+        ]
+      },
+      {
+        "testo": "L'acido protolichesterinico, composto purificato da C. islandica, riduce la sintesi di DNA e la vitalità di linee tumorali di mammella (T-47D, ZR-75-1) e di leucemia (K-562), e inibisce la proliferazione di linfociti stimolati. Il riassunto cita l'inibizione della 5-lipossigenasi come risultato di studi precedenti, non di questo lavoro. Modello in provetta. Bersagli molecolari: 5-lipossigenasi (5-LO, citata da studi precedenti).",
+        "fonti": [
+          "ogmundsdottir1998"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli acidi paraconici isolati da C. islandica (il riassunto non precisa quali) in cellule intestinali IEC-6 stimolate con LPS e IFN-γ riducono i ROS intracellulari, aumentano NQO1 e SOD-2 e favoriscono la chiusura di una ferita (E-caderina). Modello in provetta. Bersagli molecolari: NQO1, SOD-2, E-caderina.",
+        "fonti": [
+          "villicana2026"
+        ]
+      },
+      {
+        "testo": "Un estratto di C. islandica (non composto purificato; solvente non indicato nel riassunto) in cheratinociti umani stimolati riduce IL-6, IL-8, CXCL9, CXCL10 e CCL5, riduce MT1-MMP e inibisce la tirosinasi umana. Studio cosmetico in provetta, senza indicazioni d'uso. Modello in provetta. Bersagli molecolari: IL-6, IL-8, CXCL9, CXCL10, CCL5.",
+        "fonti": [
+          "groso2026"
+        ]
+      },
+      {
+        "testo": "L'estratto metanolico di C. islandica (non purificato) in linfociti umani esposti ad aflatossina B1 aumenta le attività di superossido dismutasi e glutatione perossidasi e riduce la malondialdeide; l'effetto antigenotossico è attribuito all'attività antiossidante. Modello in provetta. Bersagli molecolari: superossido dismutasi (SOD), glutatione perossidasi (GPx), malondialdeide (MDA, marcatore).",
+        "fonti": [
+          "kotan2011"
+        ]
+      },
+      {
+        "testo": "Il lichenan, polisaccaride (275 kDa) purificato da C. islandica, a 100 µg/mL induce la differenziazione terminale di cheratinociti umani primari; in estratti di membrana si lega a EGFR, integrina β4 e PDIA3. L'interazione con la via MAPK e con TGFβ1 è un'ipotesi degli autori. Modello in provetta. Bersagli molecolari: EGFR, integrina β4, PDIA3, via MAPK (ipotesi), TGFβ1 (ipotesi).",
+        "fonti": [
+          "zacharski2018"
+        ]
+      },
+      {
+        "testo": "L'acido protolichesterinico, composto isolato da C. islandica, inibisce la trascrittasi inversa dell'HIV-1 in provetta (IC50 circa 24 µM nello stesso studio, con altri due composti vegetali), come inibitore misto competitivo rispetto allo stampo-primer e non competitivo rispetto al TTP, con legame non specifico ai siti non di substrato. Modello in provetta, enzima purificato. Bersagli molecolari: trascrittasi inversa dell'HIV-1 (HIV-1 RT).",
+        "fonti": [
+          "pengsuparp1995"
         ]
       }
     ],

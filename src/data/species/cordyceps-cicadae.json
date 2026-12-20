@@ -94,7 +94,8 @@
     "Ossosporeina: quantità nel fungo e dose di rischio non riportate.",
     "Interazioni con farmaci: nessuna ricerca dedicata, in particolare con immunosoppressori, anticoagulanti e ipoglicemizzanti.",
     "Molti studi provengono dallo stesso produttore (Grape King Bio, Taiwan); il conflitto di interessi non è valutato nei riassunti.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -171,6 +172,60 @@
           "huang2020",
           "zheng2018-30233405",
           "wang2019-31353654"
+        ]
+      },
+      {
+        "testo": "Negli ratti spontaneamente ipertesi con danno renale, l'estratto di C. cicadae riduce la fibrosi e il danno delle cellule tubulari attraverso la via SIRT1/FOXO3a e la regolazione dell'autofagia (Beclin-1, LC3II, SQSTM1/p62); il lavoro include anche cellule NRK-52E esposte ad angiotensina II. Il composto di riferimento è il resveratrolo, non un composto della specie. Bersagli molecolari: SIRT1, FOXO3a, Beclin-1, LC3II, SQSTM1/p62.",
+        "fonti": [
+          "cai2021"
+        ]
+      },
+      {
+        "testo": "Nei ratti SHR con danno renale ipertensivo, C. cicadae riduce l'apoptosi delle cellule tubulari regolando la via SIRT1/p53 (p53 acetilata); nelle cellule tubulari in provetta esposte ad angiotensina II, l'inibizione di SIRT1 con EX527 annulla l'effetto. Il dato è quindi in animali e in cellule. Bersagli molecolari: SIRT1, p53 acetilata, caspasi-3.",
+        "fonti": [
+          "huang2020"
+        ]
+      },
+      {
+        "testo": "Nei topi MRL/lpr con nefrite lupica, C. cicadae (4 g/kg al giorno) riduce la fibrosi renale agendo sulla via PI3K/mTOR che regola l'autofagia; l'agonista PI3K 740 Y-P annulla l'effetto. Il dato è solo animale. Bersagli molecolari: PI3K, mTOR.",
+        "fonti": [
+          "yang2024"
+        ]
+      },
+      {
+        "testo": "Nei topi diabetici indotti da streptozotocina, il polisaccaride di C. cicadae (CCP) riduce l'infiammazione intestinale inibendo la via TLR4/NF-κB e aumenta le proteine delle giunzioni strette (ZO-1, occludina). Il polisaccaride è un estratto, non un composto purificato. Bersagli molecolari: TLR4, NF-κB, TNF-α, ZO-1, occludina.",
+        "fonti": [
+          "sun2025-39852351"
+        ]
+      },
+      {
+        "testo": "Nei topi db/db e nei podociti MPC5 in alta glucosio, il polisaccaride di C. cicadae (CCP) agisce sull'asse miR-30a-3p/TRIM16, riducendo apoptosi, transizione epitelio-mesenchimale e stress ossidativo; il legame fra miR-30a-3p e TRIM16 è stato confermato con un saggio di luciferasi. Dati in animali e cellule. Bersagli molecolari: miR-30a-3p, TRIM16.",
+        "fonti": [
+          "zheng2024"
+        ]
+      },
+      {
+        "testo": "La myriocina, composto purificato identificato in C. cicadae (non misurato come effetto del fungo intero), inibisce in provetta la via del TNF nelle cellule ARPE-19 e blocca la via necroptotica RIPK1/RIPK3/MLKL; nei topi con danno da iodato di sodio riduce il danno retinico. Il dato non è attribuibile al fungo intero. Bersagli molecolari: TNF, RIPK1, RIPK3, MLKL.",
+        "fonti": [
+          "ma2024-39002821"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride delle spore di C. cicadae (SPP) nei topi diabetici di tipo 2 migliora la tolleranza al glucosio; secondo gli autori può ridurre la resistenza all'insulina epatica attivando la via PI3K/Akt, con regolazione dei geni PI3K/Akt (mRNA). Il meccanismo è ipotizzato in animali, con verifica in cellule HepG2. Bersagli molecolari: PI3K, Akt.",
+        "fonti": [
+          "wang202336677586"
+        ]
+      },
+      {
+        "testo": "Negli ratti con invecchiamento indotto da d-galattosio, l'estratto di C. cicadae (CCe) agisce sulla via AMPK/SIRT1, con aumento di SOD e GPx e riduzione di MDA. Il riassunto indica la via come coinvolta, senza dati quantitativi sui bersagli nel testo letto. Bersagli molecolari: AMPK, SIRT1.",
+        "fonti": [
+          "liao2025"
+        ]
+      },
+      {
+        "testo": "In fibroblasti dermici umani in provetta, l'estratto acquoso di C. cicadae aumenta la sintesi di acido ialuronico, con aumento dell'espressione di HAS2 (sintasi dell'acido ialuronico 2) e di geni correlati all'EGF. Il dato è in cellule, non nell'uomo. Bersagli molecolari: HAS2, geni correlati all'EGF.",
+        "fonti": [
+          "shao2023"
         ]
       }
     ],

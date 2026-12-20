@@ -70,7 +70,9 @@
     "Ecologia, habitat e substrato: non descritti nelle fonti lette.",
     "Metalli pesanti e allergie: nessun dato per questa specie nei riassunti letti.",
     "Fonti lette solo come riassunto; alcuni riassunti sono troncati o assenti.",
-    "Confusione dei puffball giovani con specie tossiche (per esempio Amanita allo stadio di uovo, Scleroderma): non trattata nelle fonti lette, da verificare."
+    "Confusione dei puffball giovani con specie tossiche (per esempio Amanita allo stadio di uovo, Scleroderma): non trattata nelle fonti lette, da verificare.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo.",
+    "Identità del materiale dello studio antidiabetico (Ogbole 2019): riconosciuto per morfologia come Lycoperdon umbrinum, con corrispondenza genetica del 98% con Calvatia gigantea; l'attribuzione alla specie resta da confermare."
   ],
   "ricerca": {
     "composti": [
@@ -119,6 +121,18 @@
           "eroglu2016"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il polisaccaride CGPA1, purificato dal corpo fruttifero (composto dichiarato, non l'estratto grezzo), favorisce la migrazione delle cellule MSF in provetta e accelera la guarigione di ferite acute in vivo, con riepitelizzazione e deposito di collagene. Il riassunto non nomina recettori né vie di segnale. Dati in provetta e animali.",
+        "fonti": [
+          "meng2025"
+        ]
+      },
+      {
+        "testo": "Un estratto metanolico del corpo fruttifero (composto non purificato) mostra in provetta un'attività nel test dell'α-amilasi (IC50 0,46 µg/mL, contro 45 µg/mL dell'acarbosio) e riduce del 29,3% la glicemia nel ratto con diabete da alloxano a 400 mg/kg, contro il 15% della glibenclamide a 5 mg/kg. Attenzione: la specie dello studio è identificata morfologicamente come Lycoperdon umbrinum, con BLAST al 98% con C. gigantea; l'identità è da verificare (vedi lacune). Bersagli molecolari: α-amilasi.",
+        "fonti": [
+          "ogbole2019"
+        ]
       }
     ],
     "studi": [

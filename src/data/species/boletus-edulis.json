@@ -74,7 +74,8 @@
     "Studi sull'uomo: nessuno studio randomizzato trovato (verificare su Cochrane e ClinicalTrials.gov prima di affermare l'assenza); solo casi di allergia e uno studio osservazionale sulle intossicazioni.",
     "Sicurezza: nessun dato su gravidanza, bambini, insufficienza renale o epatica, né su interazioni con farmaci.",
     "Alcuni riassunti sono troncati (metalli, radiocesio) e tre articoli sull'allergia senza riassunto non sono inclusi; i valori di metalli e radioattività non sono estendibili ad altre aree.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -138,6 +139,70 @@
           "lemieszek2013"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il polisaccaride BP di B. edulis (composto polisaccaridico della specie) riduce l'espressione di RAGE e l'attivazione di MAPK, con meno ROS, nelle cellule LO2 esposte ad acido oleico (in provetta) e nel fegato di topi alimentati con dieta ricca di grassi (animale): effetto sulla lipotossicità epatica. Bersagli molecolari: RAGE, MAPK.",
+        "fonti": [
+          "zhao202641115475"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride a basso peso molecolare BEP di B. edulis, nel topo alimentato con dieta ricca di grassi, inibisce l'attivazione della via TLR4/MyD88/MAPK indotta da LPS nel fegato; l'effetto passa in parte dal microbiota intestinale, come mostra il trapianto di microbiota fecale (animale). Bersagli molecolari: TLR4, MyD88, MAPK.",
+        "fonti": [
+          "zhao202540210031"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride acido BEP di B. edulis (composto purificato) in cellule di mammella MDA-MB-231 e Ca761 causa collasso del potenziale mitocondriale, aumenta il rapporto Bax/Bcl-2, rilascia citocromo c e attiva caspasi-3 e caspasi-9: apoptosi per via mitocondriale (in provetta). Bersagli molecolari: Bax, Bcl-2, citocromo c, caspasi-3, caspasi-9.",
+        "fonti": [
+          "meng2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La frazione di RNA BE3 di B. edulis (composto purificato, non il fungo intero) modula in cellule HT-29 e LS180 la ciclina D1, la ciclina A, p21 e p27, causando accumulo in fase S, e silenzia la via di segnale MAPK/Erk (in provetta). Bersagli molecolari: ciclina D1, ciclina A, p21, p27, MAPK/Erk.",
+        "fonti": [
+          "lemieszek2017"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto idroalcolico di B. edulis (non un composto isolato) su cellule Caco-2 riduce l'espressione di iNOS e di COX-2 come mRNA e come proteina; è un effetto antinfiammatorio in provetta, accanto a effetti antiproliferativi e redox già descritti. Bersagli molecolari: iNOS, COX-2.",
+        "fonti": [
+          "quero2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto di B. edulis ricco di composti fenolici riduce in cellule stimolate con LPS (in provetta) NO, iNOS, IL-6, IL-8, CXCL-1 e MMP-3 e MMP-13, e blocca la traslocazione nucleare di p65 (NF-κB): effetto antinfiammatorio e condroprotettivo. Bersagli molecolari: iNOS, IL-6, IL-8, CXCL-1, MMP-3, MMP-13, NF-κB p65.",
+        "fonti": [
+          "paesa202540640296"
+        ]
+      },
+      {
+        "testo": "L'estratto in acetato di etile di B. edulis riduce i ROS intracellulari e l'espressione proteica di IL-6, IL-1β e TNF-α in provetta (tipo cellulare non indicato nel riassunto). I bersagli predetti dalla farmacologia di rete non sono nominati nel riassunto. Bersagli molecolari: IL-6, IL-1β, TNF-α.",
+        "fonti": [
+          "yuanhui202641847889"
+        ]
+      },
+      {
+        "testo": "L'ergotioneina (composto purificato presente in B. edulis; non il fungo intero) attiva LKB1, AMPK e GSK3β e favorisce l'ingresso di Nrf2 nel nucleo, riducendo ROS e apoptosi (Bax/Bcl-2) nel fegato di topi con danno da CCl4 (animale); in cellule AML-12 l'effetto dipende da LKB1, eliminato con knock-out (in provetta). Bersagli molecolari: LKB1, AMPK, GSK3β, Nrf2, Bax, Bcl-2.",
+        "fonti": [
+          "zhang202541171257"
+        ]
+      },
+      {
+        "testo": "La proteina BEAP di B. edulis (16,7 kDa, composto purificato) induce apoptosi e arresto in fase G1 in cellule A549 in provetta e riduce la crescita di tumori A549 in topi nudi (in vivo). Nel riassunto non sono nominati bersagli molecolari specifici.",
+        "fonti": [
+          "zhang2021-33508361"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto di B. edulis rafforza la via PI3K/AKT in cellule C2C12 (in provetta): gli inibitori di PI3K (LY294002) e di AKT annullano l'effetto. Nel topo con atrofia muscolare indotta da LPS il fungo rallenta l'atrofia (animale). La sesamina, indicata come componente attivo, è una predizione di farmacologia di rete e docking, non dimostrata in vivo. Bersagli molecolari: PI3K, AKT.",
+        "fonti": [
+          "zhang2025-40139578"
+        ]
       }
     ],
     "studi": [

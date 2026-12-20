@@ -76,7 +76,8 @@
     "Commestibilità solo da giovane: non trovata come indicazione nelle fonti lette; esse descrivono la rapida autolisi dopo la raccolta.",
     "Tossicità subcronica e cronica nei roditori: non trovata; un solo controllo a 24 ore.",
     "Uno studio sulla nefropatia diabetica con polisaccaride, segnalato come ritrattato, non è stato usato.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -133,6 +134,50 @@
           "zhao2022"
         ],
         "onco": true
+      },
+      {
+        "testo": "Nel topo con fibrosi epatica da CCl4, il polisaccaride CPa (polisaccaridi idrosolubili purificati da C. comatus) riduce infiammazione e apoptosi modulando le vie TLR4/MyD88/NF-κB, Bcl-2/Bax e caspasi; in provetta, nelle cellule stellate LX-2 la stessa via si accompagna a un'apoptosi accelerata delle cellule attivate. Modello: animale, con verifica in provetta. Bersagli molecolari: TLR4, MyD88, NF-κB, Bcl-2, Bax, caspasi.",
+        "fonti": [
+          "zhao2022"
+        ]
+      },
+      {
+        "testo": "Nel topo con danno epatico da alcol, i polisaccaridi ALPS e il polisaccaride modificato MPCC riducono la perossidazione lipidica e migliorano gli indici antiossidanti e il sistema di metabolismo dell'alcol. Il riassunto non nomina bersagli molecolari: il dato è a livello di marcatori biochimici. Modello: animale.",
+        "fonti": [
+          "zhao2018",
+          "zhao2019-30659878"
+        ]
+      },
+      {
+        "testo": "Nel ratto con danno epatico da dieta alcolica, il polisaccaride PS a 50 mg/kg riduce la vacuolizzazione epatica; i parametri misurati sono l'integrità della membrana mitocondriale, l'attività della citocromo c ossidasi e la caspasi-3. Il riassunto non descrive la via di segnale: sono marcatori, non una prova del meccanismo. Modello: animale. Bersagli molecolari: caspasi-3, citocromo c ossidasi.",
+        "fonti": [
+          "ozalp2014"
+        ]
+      },
+      {
+        "testo": "Nel ratto con diabete da streptozotocina, gli estratti del corpo fruttifero (etanolico in Ratnaningtyas 2022; in acetato di etile in Husen 2021) riducono la glicemia e l'attività della DPP-4 (-6,97% con 750 mg/kg dell'estratto etanolico) e aumentano il GLP-1 (+71,09% con 500 mg/kg). Sono estratti non standardizzati, non composti purificati; il dato è solo nel roditore. Bersagli molecolari: DPP-4, GLP-1.",
+        "fonti": [
+          "ratnaningtyas2022",
+          "husen2021"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi intracellulari del micelio coltivato in fermentazione liquida inibiscono l'alfa-amilasi in provetta; il dato è su estratti grezzi, senza IC50 nel riassunto e senza prove in vivo. Modello: in-vitro. Bersagli molecolari: α-amilasi.",
+        "fonti": [
+          "cao2019"
+        ]
+      },
+      {
+        "testo": "Nel ratto con artrite indotta da adiuvante completo di Freund, nanogel di C. comatus (250-750 mg/kg per 30 giorni) riducono TNF-α, IL-1β, IL-6, IgE e l'attività della COX-2. È un prodotto formulato (nanogel) e la composizione non è descritta nel riassunto: il dato non va esteso all'estratto grezzo. Modello: animale. Bersagli molecolari: COX-2, TNF-α, IL-1β, IL-6, IgE.",
+        "fonti": [
+          "ratnaningtyas2025"
+        ]
+      },
+      {
+        "testo": "Nel topo, i polisaccaridi di C. comatus (CCP) aumentano la diversità della flora intestinale e attenuano le alterazioni indotte dall'alcol (Firmicutes, Muribaculaceae, Lachnospiraceae). Il meccanismo è a livello di microbiota, senza bersaglio molecolare nel riassunto. Modello: animale.",
+        "fonti": [
+          "li2020-33312220"
+        ]
       }
     ],
     "studi": [

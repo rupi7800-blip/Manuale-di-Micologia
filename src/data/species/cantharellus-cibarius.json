@@ -58,7 +58,8 @@
     "Vitamina D2: nessun dato specifico nelle fonti lette; l'ergosterolo è presente come precursore.",
     "Rischio di scambio con Omphalotus olearius: solo un confronto analitico con un'altra specie di Cantharellus, nessun caso clinico documentato per C. cibarius.",
     "Interazioni con farmaci: nessuna ricerca dedicata; gravidanza, bambini, malattie di fegato e rene: nessun dato.",
-    "Fonti lette solo come riassunto; alcune senza dose o numero di animali."
+    "Fonti lette solo come riassunto; alcune senza dose o numero di animali.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -121,6 +122,44 @@
           "lemieszek2019b"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il mannano ramificato CC2a, frazione purificata da C. cibarius, inibisce in provetta la via NF-κB nelle cellule del colon LS180: impedisce la degradazione di IκBα, riduce la fosforilazione e l'accumulo nucleare di NF-κB e abbassa l'espressione dei geni bersaglio BAX, BCL2, CCND1, MMP9, MYC e BIRC5, tranne la proteina Bax. Bersagli molecolari: IκBα, NF-κB (fosforilazione e traslocazione nucleare), BAX, BCL2, CCND1, MMP9, MYC, BIRC5.",
+        "fonti": [
+          "lemieszek201931100403"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La frazione di piccoli RNA estratta da C. cibarius, non un composto purificato, è antiproliferativa in provetta sulle linee LS180 (IC50 11,1 µg/mL) e HT-29 (IC50 12,6 µg/mL): l'arresto del ciclo cellulare dipende da p53 e dal suo bersaglio p21, e l'effetto proapoptotico dall'aumento dell'espressione di p53. Bersagli molecolari: p53, p21.",
+        "fonti": [
+          "lemieszek2019b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il β-glucano acido WCCP-A-b (7,3 kDa), composto purificato da C. cibarius, attiva i macrofagi in provetta attraverso la via di segnale MAPK e aumenta la secrezione di NO, TNF-α e IL-6; il riassunto non precisa la linea cellulare. Bersagli molecolari: via di segnale MAPK.",
+        "fonti": [
+          "qu202133576436"
+        ]
+      },
+      {
+        "testo": "Il galattano lineare WCCP-N-b (18 kDa), composto purificato da C. cibarius, attiva i macrofagi RAW264.7 in provetta tramite TLR2, con attivazione delle vie MAPK e NF-κB; l'attività diminuisce con il peso molecolare. Bersagli molecolari: TLR2, via di segnale MAPK, NF-κB.",
+        "fonti": [
+          "yang201930926005"
+        ]
+      },
+      {
+        "testo": "L'estratto metanolico di C. cibarius, non un composto purificato, inibisce in provetta l'enzima di conversione dell'angiotensina I (ACE) con IC50 0,063 mg/mL. Bersagli molecolari: enzima di conversione dell'angiotensina I (ACE).",
+        "fonti": [
+          "kozarski201525943486"
+        ]
+      },
+      {
+        "testo": "L'acido acetilenico (10E,14Z)-9-ossoottadeca-10,14-dien-12-inoico, composto purificato isolato da C. cibarius, attiva in provetta PPAR-γ (EC50 1,88 µM) con un saggio a gene reporter; la fonte riporta anche la modulazione dei geni bersaglio di PPAR-γ. Bersagli molecolari: PPAR-γ.",
+        "fonti": [
+          "hong2012"
+        ]
       }
     ],
     "studi": [
