@@ -41,7 +41,8 @@
     "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico.",
     "Dosi e numero di animali dello studio sul ratto diabetico non riportati nel riassunto.",
     "Caloplaca e altri licheni gialli: la distinzione non è documentata nelle fonti lette.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -91,6 +92,70 @@
         "testo": "Il galattomannano interagisce con Dectin-2 e aumenta fagocitosi e secrezione di TNF-alfa e IL-1beta nei macrofagi RAW 264.7 (dato in vitro).",
         "fonti": [
           "rashid2019"
+        ]
+      },
+      {
+        "testo": "La parietina purificata dal lichene inibisce in provetta acetilcolinesterasi, butirrilcolinesterasi, lipasi e tirosinasi, con IC50 tra 0,013 e 0,003 µM secondo il riassunto (inibizione non competitiva per le prime tre, competitiva per la tirosinasi). Dato di laboratorio e di docking molecolare, senza uso indicato. Bersagli molecolari: acetilcolinesterasi (AChE), butirrilcolinesterasi (BChE), lipasi, tirosinasi.",
+        "fonti": [
+          "yenigun2024"
+        ]
+      },
+      {
+        "testo": "La parietina, attivata dalla luce a 428 nm, inibisce in provetta la crescita di Candida e Cryptococcus con effetto fungicida, per perossidazione lipidica mediata da specie reattive dell'ossigeno sulla membrana cellulare. La fonte designa il composto come parietina e non dichiara la sua origine; è un effetto antifungino in provetta, non un'indicazione d'uso.",
+        "fonti": [
+          "fiala2024"
+        ]
+      },
+      {
+        "testo": "Parietina libera e incapsulata in nanoparticelle PLGA, attivate dalla luce (resa quantica 0,4 per le nanoparticelle), riducono in provetta la proliferazione di cellule MDA-MB-231 (IC50 0,95 e 1,9 µM a 6 J/cm²); nel CAM (membrana corioallantoidea di embrione di pollo) riducono i vasi angiogenici. Il riassunto non riporta risultati su specie reattive dell'ossigeno, mitocondri o lisosomi, che pure dichiara di aver misurato; la fonte designa il composto come parietina e non nomina il lichene.",
+        "fonti": [
+          "ayoub2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Ipotesi degli autori: nel lichene la parietina aiuterebbe la tolleranza alla disidratazione stabilizzando le membrane del micobionte e con difesa antiossidante; nei talli senza parietina la perossidazione lipidica dopo disidratazione è più alta. Dato su talli interi in laboratorio, non in provetta né sull'uomo; nessun bersaglio molecolare identificato.",
+        "fonti": [
+          "daminova2024"
+        ]
+      },
+      {
+        "testo": "La parietina scherma la luce nella corteccia: secondo Solhaug e coll. (2010) assorbe l'81% della luce blu, il 27% della verde e l'1% della rossa, e Gauslaa e Ustvedt (2003) la indicano come schermo soprattutto per UV-B e blu. È un meccanismo fisico di fotoprotezione per l'alga simbionte, non un bersaglio molecolare, misurato su talli interi in laboratorio.",
+        "fonti": [
+          "solhaug2010",
+          "gauslaa2003"
+        ]
+      },
+      {
+        "testo": "L'arginasi purificata dai talli di X. parietina agisce da lectina: si lega alla parete cellulare dell'alga e ne inibisce l'ureasi glicosilata (dato in provetta sul fotobionte, non sul lichene intero). Legaz e coll. (2004) studiano anche Evernia prunastri: i dati qui riportati sono solo per X. parietina; Molina e coll. (1998) descrivono la perdita di citoplasma dei fotobionti. Bersagli molecolari: ureasi glicosilata della parete cellulare dell'alga (ligando della lectina).",
+        "fonti": [
+          "legaz2004",
+          "molina1998"
+        ]
+      },
+      {
+        "testo": "Nei ratti Wistar diabetici da streptozotocina (40 mg/g nel riassunto), un estratto metanolico polifenolico del lichene, non purificato, migliora lo stato antiossidante nel fegato e riduce la glicemia per 120 minuti. Secondo gli autori attiva gli enzimi antiossidanti; dose e numero di animali non sono riportati e il meccanismo molecolare non è studiato.",
+        "fonti": [
+          "ouahiba2018"
+        ]
+      },
+      {
+        "testo": "Il composto fisione, sinonimo della parietina secondo Gauslaa e Ustvedt (2003), in provetta su cellule HeLa attiva le caspasi 3/7 e riduce Bcl-2, con specie reattive dell'ossigeno e autofagia. Il riassunto non dice da quale fonte derivi il fisione e non nomina X. parietina: il dato non è attribuibile al lichene. Bersagli molecolari: Bcl-2, caspasi 3/7.",
+        "fonti": [
+          "trybus2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il fisione, sinonimo della parietina (fonte non riportata nel riassunto), riduce nei ratti con ischemia-riperfusione cerebrale e nelle cellule SH-SY5Y in provetta l'espressione di TLR4, NF-κB p65 fosforilato e IκB fosforilato. Il dato non è attribuibile al lichene, perché la fonte non nomina X. parietina. Bersagli molecolari: TLR4, NF-κB p65 (fosforilato), IκB (fosforilato).",
+        "fonti": [
+          "dong2021"
+        ]
+      },
+      {
+        "testo": "Il fisione e la reina (rhein), dal rabarbaro e testati separatamente, inibiscono il canale TRPV1; in cellule BV-2 di microglia riducono ossido nitrico e citochine, con soppressione della via CAMKK2/AKT e PI3K/AKT-NF-κB, e in larve di zebrafish riducono il reclutamento di neutrofili. La fonte non nomina X. parietina: il dato non è attribuibile al lichene. Bersagli molecolari: canale TRPV1, CAMKK2, AKT, PI3K, NF-κB.",
+        "fonti": [
+          "li2026-42357448"
         ]
       }
     ],

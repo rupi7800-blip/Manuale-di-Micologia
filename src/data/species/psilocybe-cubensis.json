@@ -42,7 +42,8 @@
     "Finanziamenti e conflitti di interesse degli studi clinici: non verificati.",
     "Quadro normativo: non descritto dalle fonti PubMed; da verificare con le autorità. Il manuale non presenta questi funghi come leciti.",
     "Dati su P. cubensis: pochi studi sull'uomo sul fungo intero; dimensioni dell'effetto di un RCT di microdosaggio non lette.",
-    "Nomi italiano, cinese e giapponese; autore e famiglia: non confermati."
+    "Nomi italiano, cinese e giapponese; autore e famiglia: non confermati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -65,6 +66,54 @@
         "fonti": [
           "vollenweider1998",
           "malcolm2022"
+        ]
+      },
+      {
+        "testo": "In provetta, con simulazioni di dinamica molecolare e calorimetria su membrane lipidiche artificiali, la psilocina (composto purificato, non il fungo) si accumula nel doppio strato e ne riduce lo spessore, come la serotonina. Gli autori sostengono un legame al recettore mediato dalla membrana; il legame diretto al 5-HT2A è indicato nel riassunto come ipotesi comune. Il riassunto non nomina la specie e usa «magic mushroom». Bersagli molecolari: recettore serotoninergico 5-HT2A (ipotesi citata nel riassunto).",
+        "fonti": [
+          "nguyen2022"
+        ]
+      },
+      {
+        "testo": "In provetta, su fette di ippocampo di ratto, l'estratto di P. cubensis (contiene psilocibina e psilocina; solvente non indicato) riduce l'attività spontanea dei neuroni CA1 in 38 casi su 50 e attenua la risposta eccitatoria al glutammato. La fonte attribuisce l'inibizione ai recettori 5-HT2, ma il ritanserin la blocca solo in metà dei neuroni testati. Il bersaglio della riduzione della risposta al glutammato non è identificato. Bersagli molecolari: recettori 5-HT2.",
+        "fonti": [
+          "moldavan2001"
+        ]
+      },
+      {
+        "testo": "In provetta, su microglia a riposo e attivata con LPS, psilocibina e psilocina (composti purificati) riducono l'espressione di TNF-α e aumentano il BDNF. Antagonisti selettivi indicano il ruolo di 5-HT2A, 5-HT2B, 5-HT7 e TrkB; il recettore AhR serve solo all'aumento di BDNF indotto dalla psilocina. TNF-α, IL-10 e BDNF sono marcatori misurati, non bersagli. Bersagli molecolari: recettore 5-HT2A, recettore 5-HT2B, recettore 5-HT7, recettore TrkB, recettore AhR.",
+        "fonti": [
+          "laabi2025"
+        ]
+      },
+      {
+        "testo": "In provetta, su linee cellulari di tipo microgliale, la psilocina (composto purificato, a concentrazioni non tossiche) non modifica la secrezione di TNF ma inibisce la fagocitosi, il rilascio di specie reattive dell'ossigeno e la produzione di ossido nitrico. L'effetto è simile a quello di due agonisti 5-HT2 selettivi, e il ruolo di questa famiglia di recettori è confermato con antagonisti (ciproeptadina, risperidone). Bersagli molecolari: recettori 5-HT2 (le tre isoforme espresse dalla microglia).",
+        "fonti": [
+          "wiens2024"
+        ]
+      },
+      {
+        "testo": "Nei ratti con trauma cranico cronico (modello animale), una singola iniezione di psilocibina purificata (1 mg/kg) ripristina il legame del recettore 5-HT2A misurato con PET e riduce il numero di cellule microgliali; il trauma riduceva il legame 5-HT2A. Il riassunto non include antagonisti, quindi il ruolo causale del recettore non è dimostrato. Bersagli molecolari: recettore 5-HT2A.",
+        "fonti": [
+          "allen2026"
+        ]
+      },
+      {
+        "testo": "Nei topi sottoposti a separazione materna precoce (modello animale), l'estratto di P. cubensis (20 mg/kg per via intraperitoneale) riporta l'espressione e la metilazione di Slc6a4 e Nr3c1 nell'ippocampo verso i valori di controllo. Il riassunto non dimostra un legame diretto del composto con il trasportatore della serotonina. Bersagli molecolari: trasportatore della serotonina SLC6A4 (espressione e metilazione del gene), recettore dei glucocorticoidi NR3C1 (espressione e metilazione del gene).",
+        "fonti": [
+          "jasemi2025"
+        ]
+      },
+      {
+        "testo": "In provetta, su cardiomiociti H9C2, estratti acquosi di P. cubensis (la fonte li confronta con quelli di Panaeolus cyanescens, con estratti separati) non aggravano l'ipertrofia indotta dall'endotelina-1 e proteggono dal danno e dalla morte cellulare indotti dal TNF-α. Il bersaglio a monte non è nel riassunto, quindi il bersaglio resta vuoto.",
+        "fonti": [
+          "nkadimeng2020"
+        ]
+      },
+      {
+        "testo": "In provetta, con sieri di persone sensibilizzate alle spore del fungo (IgE), gli estratti di spore e di micelio coltivato in laboratorio di P. cubensis condividono molti allergeni, ma le spore sono più allergeniche. Il meccanismo è immunologico (legame delle IgE agli allergeni) e non farmacologico; nel riassunto non è indicato alcun bersaglio molecolare della sostanza.",
+        "fonti": [
+          "helbling1993"
         ]
       }
     ],

@@ -22955,5 +22955,174 @@
     "doi": "10.3390/ijms26052253",
     "pmid": "40076875",
     "verifica": "pubmed"
+  },
+  {
+    "id": "fiala2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fiala J, Roach T, Holzinger A, Husiev Y, Delueg L, Hammerle F, et al. The Light-activated Effect of Natural Anthraquinone Parietin against Candida auris and Other Fungal Priority Pathogens. Planta Med. 2024;90(7-08):588-594.",
+    "anno": "2024",
+    "doi": "10.1055/a-2249-9110",
+    "pmid": "38843798",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ayoub2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ayoub AM, Atya MS, Abdelsalam AM, Schulze J, Amin MU, Engelhardt K, et al. Photoactive Parietin-loaded nanocarriers as an efficient therapeutic platform against triple-negative breast cancer. Int J Pharm. 2023;643:123217.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijpharm.2023.123217",
+    "pmid": "37429562",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "solhaug2010",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Solhaug KA, Larsson P, Gauslaa Y. Light screening in lichen cortices can be quantified by chlorophyll fluorescence techniques for both reflecting and absorbing pigments. Planta. 2010;231(5):1003-11.",
+    "anno": "2010",
+    "doi": "10.1007/s00425-010-1103-3",
+    "pmid": "20135325",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "legaz2004",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Legaz ME, Fontaniella B, Millanes AM, Carlos V. Secreted arginases from phylogenetically far-related lichen species act as cross-recognition factors for two different algal cells. Eur J Cell Biol. 2004;83(8):435-446.",
+    "anno": "2004",
+    "doi": "10.1078/0171-9335-00384",
+    "pmid": "15506567",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "molina1998",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Molina MC, Stocker-Wörgötter E, Turk R, Bajon C, Vicente C. Secreted, glycosylated arginase from Xanthoria parietina thallus induces loss of cytoplasmic material from Xanthoria photobionts. Cell Adhes Commun. 1998;6(6):481-490.",
+    "anno": "1998",
+    "doi": "10.3109/15419069809010796",
+    "pmid": "9929741",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "trybus2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Trybus W, Król T, Trybus E, Stachurska A. Physcion Induces Potential Anticancer Effects in Cervical Cancer Cells. Cells. 2021;10(8) (articolo n. non disponibile nei metadati PubMed).",
+    "anno": "2021",
+    "doi": "10.3390/cells10082029",
+    "pmid": "34440797",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "dong2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong X, Wang L, Song G, Cai X, Wang W, Chen J, et al. Physcion Protects Rats Against Cerebral Ischemia-Reperfusion Injury via Inhibition of TLR4/NF-kB Signaling Pathway. Drug Des Devel Ther. 2021;15:277-287.",
+    "anno": "2021",
+    "doi": "10.2147/DDDT.S267856",
+    "pmid": "33536742",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2026-42357448",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li S, He Y, Kam H, Chen H, Bian JS, et al. Discovery of Rhubarb Anthraquinones Physcion and Rhein as Functional Inhibitors of TRPV1 Against Lipopolysaccharide-Induced Neuroinflammation. Molecules. 2026;31(12) (articolo n. non disponibile nei metadati PubMed).",
+    "anno": "2026",
+    "doi": "10.3390/molecules31122049",
+    "pmid": "42357448",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen201525712886",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen YI, Tzeng CY, Cheng YW, Hsu TH, Ho WJ, Liang ZC, et al. The Involvement of Serotonin in the Hypoglycemic Effects Produced by Administration of the Aqueous Extract of Xylaria nigripes with Steroid-Induced Insulin-Resistant Rats. Phytother Res. 2015;29(5):770-6.",
+    "anno": "2015",
+    "doi": "10.1002/ptr.5314",
+    "pmid": "25712886",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "nguyen2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nguyen TQT, Lund FW, Zanjani AAH, Khandelia H. Magic mushroom extracts in lipid membranes. Biochim Biophys Acta Biomembr. 2022;1864(9):183957.",
+    "anno": "2022",
+    "doi": "10.1016/j.bbamem.2022.183957",
+    "pmid": "35561790",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "moldavan2001",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Moldavan MG, Grodzinskaya AA, Solomko EF, Lomberh ML, Wasser SP, Storozhuk VM. The effect of Psilocybe cubensis extract on hippocampal neurons in vitro. Fiziol Zh (1994). 2001;47(6):15-23.",
+    "anno": "2001",
+    "pmid": "11962085",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "laabi2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Laabi S, LeMmon C, Vogel C, Chacon M, Jimenez VM. Psilocybin and psilocin regulate microglial immunomodulation and support neuroplasticity via serotonergic and AhR signaling. Int Immunopharmacol. 2025;159:114940.",
+    "anno": "2025",
+    "doi": "10.1016/j.intimp.2025.114940",
+    "pmid": "40424654",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wiens2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wiens KR, Brooks NAH, Riar I, Greuel BK, Lindhout IA, Klegeris A. Psilocin, the Psychoactive Metabolite of Psilocybin, Modulates Select Neuroimmune Functions of Microglial Cells in a 5-HT2 Receptor-Dependent Manner. Molecules. 2024;29(21) (articolo n. non disponibile nei metadati PubMed).",
+    "anno": "2024",
+    "doi": "10.3390/molecules29215084",
+    "pmid": "39519725",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "allen2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Allen J, Jupp B, Baker TL, Haskali MB, Brkljača R, Plummer Z, et al. Psilocybin restores behavior and 5-HT2A signaling while reducing microglial density after chronic traumatic brain injury in rats. Cell Rep Med. 2026;7(7):102867.",
+    "anno": "2026",
+    "doi": "10.1016/j.xcrm.2026.102867",
+    "pmid": "42285092",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jasemi2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jasemi E, Razmi A, Vaseghi S, Amiri S, Najafi SMA. The effect of Psilocybe cubensis alkaloids on depressive-like behavior in mice exposed to maternal separation with respect to hippocampal gene expression and DNA methylation of Slc6a4 and Nr3c1. Behav Pharmacol. 2025;36(2-3):115-126.",
+    "anno": "2025",
+    "doi": "10.1097/FBP.0000000000000813",
+    "pmid": "39969076",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "nkadimeng2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nkadimeng SM, Steinmann CML, Eloff JN. Effects and safety of Psilocybe cubensis and Panaeolus cyanescens magic mushroom extracts on endothelin-1-induced hypertrophy and cell injury in cardiomyocytes. Sci Rep. 2020;10(1):22314.",
+    "anno": "2020",
+    "doi": "10.1038/s41598-020-79328-5",
+    "pmid": "33339902",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "helbling1993",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Helbling A, Horner WE, Lehrer SB. Comparison of Psilocybe cubensis spore and mycelium allergens. J Allergy Clin Immunol. 1993;91(5):1059-66.",
+    "anno": "1993",
+    "doi": "10.1016/0091-6749(93)90220-a",
+    "pmid": "8491938",
+    "verifica": "pubmed"
   }
 ]

@@ -92,7 +92,8 @@
     "Nome cinese in caratteri, «Leizhenzi» (compare come termine di ricerca in una revisione), nomi giapponese, coreano e italiano: non confermati.",
     "GABA: nessun dato in X. nigripes; il dato nelle fonti riguarda X. minima.",
     "Sicurezza: nessun dato di tossicità acuta o cronica per il solo X. nigripes; gravidanza, bambini, malattie di fegato e rene: nessun dato.",
-    "Fonti lette solo come riassunto; in vari studi animali dosi e numero di animali non sono riportati."
+    "Fonti lette solo come riassunto; in vari studi animali dosi e numero di animali non sono riportati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -181,6 +182,54 @@
           "huang2019-30975503",
           "zheng2025-39551280",
           "zhao2014-24600489"
+        ]
+      },
+      {
+        "testo": "L'ergosterolo perossido (XN-CP2), purificato dai corpi fruttiferi coltivati, riduce in provetta, nei macrofagi RAW264.7 stimolati con LPS, l'espressione di iNOS e COX-2 attraverso la via NF-κB. Dato di un composto purificato, non dell'intero fungo. Bersagli molecolari: NF-κB, iNOS, COX-2.",
+        "fonti": [
+          "liaw2017"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi idrosolubili non digeribili di due ceppi coltivati, estratti non purificati, riducono in provetta, nei macrofagi RAW264.7 con LPS, l'espressione di iNOS, COX-2 e NF-κB; il polisaccaride TXNP è più attivo di CXNP. La fonte misura anche NO, IL-1β, TNF-α e PGE2, che sono mediatori e non bersagli. Bersagli molecolari: NF-κB, iNOS, COX-2.",
+        "fonti": [
+          "chen2018-29763701"
+        ]
+      },
+      {
+        "testo": "Gli estratti acquoso (XN-H) ed etanolico (XN-E), non purificati, riducono in provetta, nei macrofagi peritoneali di topo con LPS, la fosforilazione di IκB-α, l'attivazione di NF-κB e l'espressione di iNOS e COX-2; la fonte lo indica come meccanismo possibile. L'estratto acquoso è più attivo. Bersagli molecolari: IκB-α, NF-κB, iNOS, COX-2.",
+        "fonti": [
+          "ko2011a"
+        ]
+      },
+      {
+        "testo": "La nigriterpene C (composto 3), sesquiterpene purificato dal brodo di fermentazione del fungo, riduce in provetta, nella microglia BV-2 stimolata con LPS, l'espressione di iNOS e COX-2 e la produzione di NO; le IC50 riportate sono 8,1 µM su iNOS e 16,6 µM su COX-2. Dato di un composto purificato. Bersagli molecolari: iNOS, COX-2.",
+        "fonti": [
+          "chang2017"
+        ]
+      },
+      {
+        "testo": "Gli estratti di micelio (acquoso caldo ed etanolico al 70%), non purificati, proteggono in provetta le cellule PC12 dal danno da perossido di idrogeno e regolano Bcl-2, Bax e caspasi-3 (aumento di Bcl-2, riduzione di Bax e caspasi-3). L'estratto etanolico è più attivo. Bersagli molecolari: Bcl-2, Bax, caspasi-3.",
+        "fonti": [
+          "divate2017"
+        ]
+      },
+      {
+        "testo": "Il Wuling powder, prodotto fermentato dal micelio di X. nigripes (nome commerciale Wuling capsule), agisce nei topi con impotenza appresa sulla via di mitofagia mediata da TSPO. Nel riassunto è nominata solo la TSPO, non le altre proteine della via. Dato di un prodotto, non del fungo intero. Bersagli molecolari: TSPO.",
+        "fonti": [
+          "li2016-27063986"
+        ]
+      },
+      {
+        "testo": "Nei ratti con insulino-resistenza indotta da steroidi, l'estratto acquoso di X. nigripes, non purificato, abbassa la glicemia e aumenta le proteine di segnale IRS-1 e GLUT4 (aumenti di 0,51 e 1,12 volte, Western blot). L'antagonista della serotonina α-p-clorofenilalanina ne blocca l'effetto; la fonte ipotizza un ruolo della serotonina. Bersagli molecolari: IRS-1, GLUT4.",
+        "fonti": [
+          "chen201525712886"
+        ]
+      },
+      {
+        "testo": "I xylaribrasilaidi A-D, sesquiterpenoidi purificati, proteggono in provetta le cellule PC12 dal glutammato, riducono l'apoptosi e il ROS intracellulare e aumentano l'attività di SOD e glutatione. Sono marcatori dello stress ossidativo, non bersagli molecolari: il bersaglio a monte non è nel riassunto.",
+        "fonti": [
+          "long2025"
         ]
       }
     ],
