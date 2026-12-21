@@ -44,7 +44,8 @@
     "Oncologia: nessuno studio su T. albuminosus trovato nelle ricerche fatte; i dati antitumorali del genere riguardano T. clypeatus.",
     "Studi sull'uomo: nessuno studio clinico.",
     "Alcuni studi sul ratto e sul topo non riportano nel riassunto specie, dose o numero di animali.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -111,6 +112,54 @@
         "testo": "Nel topo con danno epatico da tetracloruro di carbonio, i polisaccaridi del micelio riducono TGFβ1/Smad3, NF-κB e CYP2E1 e aumentano gli enzimi antiossidanti (dose non riportata nel riassunto).",
         "fonti": [
           "zhao2019-31575049"
+        ]
+      },
+      {
+        "testo": "Nel topo con danno epatico cronico da tetracloruro di carbonio, la frazione polisaccaridica MPT-W (frazione dei polisaccaridi del micelio, non un composto singolo) inibisce le vie TGFβ1/Smad3 e NF-κB, riduce livello e attività del CYP2E1 e attiva la via HO-1/Nrf2. Dose non riportata nel riassunto. Bersagli molecolari: via di segnale TGFβ1/Smad3, via di segnale NF-κB, CYP2E1 (livello e attività), via di segnale HO-1/Nrf2.",
+        "fonti": [
+          "zhao2019-31575049"
+        ]
+      },
+      {
+        "testo": "Nei topi iperlipidemici, l'esopolisaccaride acido ADES1 (frazione purificata, massa molecolare 2,43 kDa, non un composto singolo) riduce i lipidi sierici ed epatici e aumenta l'espressione della forma fosforilata di AMPKα. Dose non riportata nel riassunto. Bersagli molecolari: AMPKα (forma fosforilata, p-AMPKα).",
+        "fonti": [
+          "zhao2019b"
+        ]
+      },
+      {
+        "testo": "In provetta, i peptidi «umami» EVNYDFGGK e YDFGG, derivati dal fungo (il riassunto non dice se sono purificati o sintetizzati), inibiscono in modo competitivo l'enzima di conversione dell'angiotensina 1 (ACE1), con IC50 di 151,22 µM per EVNYDFGGK e 16,33 µM per YDFGG. Nelle cellule endoteliali EA.hy926 in provetta aumentano il rilascio di ossido nitrico. La fonte designa la specie come «Termitomyces albuminosus (Berk.) Heim». Bersagli molecolari: ACE1 (enzima di conversione dell'angiotensina 1).",
+        "fonti": [
+          "guo2025-41098761"
+        ]
+      },
+      {
+        "testo": "In provetta, l'epi-guaidiolo A, sesquiterpenoide ottenuto dal brodo di fermentazione della specie e studiato come composto isolato (non come estratto grezzo), inibisce l'acetilcolinesterasi in modo dose-dipendente. Il riassunto non riporta valori numerici di inibizione. Bersagli molecolari: acetilcolinesterasi.",
+        "fonti": [
+          "li2019-31426402"
+        ]
+      },
+      {
+        "testo": "In provetta, nelle cellule PC12, i cerebrosidi termitomycesphin G e H (composti purificati dalla specie) inducono la crescita dei neuriti; la G, con acido grasso a 16 atomi di carbonio, è più attiva della H (18 atomi). Il bersaglio molecolare non è indicato nel riassunto. La fonte designa la specie come «Termitomyces albuminosus (Berk.) Herm.».",
+        "fonti": [
+          "qu2012"
+        ]
+      },
+      {
+        "testo": "In provetta, i polisaccaridi TA-P (purificati per cromatografia a scambio anionico, non un estratto grezzo) favoriscono la proliferazione di linfociti T, linfociti B e cellule RAW264.7 e la secrezione di IgA e IgG. Il bersaglio molecolare non è indicato nel riassunto. Il lavoro studia anche TS-P di Tricholoma sinoportentosum, altra specie, esclusa da questa scheda.",
+        "fonti": [
+          "chen202337177371"
+        ]
+      },
+      {
+        "testo": "Nei modelli di iperlipidemia indotta da emulsione ricca di grassi, i polisaccaridi intracellulari idrolizzati EIPS, AIPS e IPS (frazioni ottenute per idrolisi, non composti purificati) riducono i lipidi epatici e sierici e lo stress ossidativo. Il bersaglio molecolare non è indicato nel riassunto; SOD, GSH-Px, CAT e MDA sono misurati come marcatori. La specie animale non è riportata nel riassunto.",
+        "fonti": [
+          "zhao2016"
+        ]
+      },
+      {
+        "testo": "Nel topo, il materiale secco del brodo di coltura sommersa (non purificato) e i suoi estratti grezzi di saponine e polisaccaridi riducono le contorsioni indotte dall'acido acetico, la fase tardiva del test della formalina e l'edema di orecchio e di zampa. Il meccanismo molecolare e il bersaglio non sono indicati nel riassunto: gli autori attribuiscono l'attività a saponine e polisaccaridi.",
+        "fonti": [
+          "lu2008"
         ]
       }
     ],

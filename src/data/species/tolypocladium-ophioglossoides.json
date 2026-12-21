@@ -80,7 +80,8 @@
     "Tossicità acuta e cronica, interazioni, gravidanza e rischio per chi è in terapia oncologica: nessun dato trovato.",
     "Distribuzione geografica e habitat selvatico: non descritti nei riassunti letti.",
     "Tre lavori del 1988 e del 2010 senza riassunto in PubMed non sono stati usati.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -148,6 +149,19 @@
         "testo": "SN-C non cambia l'ipersensibilità ritardata nel topo sano ma la ripristina nel topo con tumore; gli autori ipotizzano un effetto antitumorale diretto e mediato dall'ospite (dato animale).",
         "fonti": [
           "ohmori1986"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel lavoro la specie è chiamata Cordyceps ophioglossoides. L'estratto metanolico di micelio (non un composto purificato) ha ridotto i radicali dell'ossigeno (ROS) generati dalla beta-amiloide (25-35) in cellule neuronali SK-N-SH in provetta; gli autori parlano di attività antiossidante, senza identificare un bersaglio molecolare.",
+        "fonti": [
+          "jin2004"
+        ]
+      },
+      {
+        "testo": "Nel lavoro la specie è chiamata Cordyceps ophioglossoides. CO-N, un galattosaminoglicano purificato dal polisaccaride SN-C (sostanza purificata, non il fungo intero), si lega alla superficie delle cellule di Ehrlich in provetta (citometria a flusso con FITC-CO-N) e ha effetto citocida in provetta su cellule IMC e P388D1. Il bersaglio molecolare non è identificato nel riassunto.",
+        "fonti": [
+          "ohmori1989"
         ],
         "onco": true
       }

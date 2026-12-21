@@ -22508,5 +22508,114 @@
     "doi": "10.1016/0192-0561(93)90015-q",
     "pmid": "8262692",
     "verifica": "pubmed"
+  },
+  {
+    "id": "hao202742833450",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hao H, Tong Z, Wang Q, Xiao T, Zhang Y, Yue Y, et al. Flavonoid-associated microbial defense and Cellvibrio sp. C74 pretreatment collectively enhance straw degradation by Stropharia rugosoannulata. Bioresour Technol. 2027;464(Pt B):136013.",
+    "anno": "2027",
+    "doi": "10.1016/j.biortech.2026.136013",
+    "pmid": "42833450",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wangz202643140416",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Z, Duan Q, Zhu X, Liu Y, Li Y, Chen F, et al. Stropharia rugosoannulata polysaccharide partially rescues spermatogenic damage in surgically cryptorchid mice: a testicular transcriptomic-proteomic-metabolomic multi-omics characterization. Front Cell Dev Biol. 2026;14:2010868.",
+    "anno": "2026",
+    "doi": "10.3389/fcell.2026.2010868",
+    "pmid": "43140416",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen202337177371",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen X, Yang T, Huang Q, Li B, Ding X, Hou Y. Comparative Studies on the Structure and Biological Activities of Two New Polysaccharides from Tricholoma sinoportentosum (TS-P) and Termitomyces albuminosus (TA-P). Polymers. 2023;15(9) (articolo n. non disponibile nei metadati PubMed).",
+    "anno": "2023",
+    "doi": "10.3390/polym15092227",
+    "pmid": "37177371",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "oyetayo2009",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Oyetayo VO. Free radical scavenging and antimicrobial properties of extracts of wild mushrooms. Braz J Microbiol. 2009;40(2):380-6.",
+    "anno": "2009",
+    "doi": "10.1590/S1517-838220090002000031",
+    "pmid": "24031376",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "khowala1993",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Khowala S, Banerjee PC, Ghosh AK, Sengupta S. A hemolytic protein from cultured mycelia of mushroom, Termitomyces clypeatus. Indian J Exp Biol. 1993;31(1):45-9.",
+    "anno": "1993",
+    "pmid": "8500815",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sarkar2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sarkar A, Sabzevari O, Ebrahimi SES, et al. Evaluation of the Hepatoprotective Effect of the Lumpy Bracket Medicinal Mushroom Trametes gibbosa (Agaricomycetes) on CCl4-Induced Liver Injury in Rats. Int J Med Mushrooms. 2024;26(7):67-74.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024053967",
+    "pmid": "38884264",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen2023",
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chen J, Chi Y, Hao X, Ma L. Metabolic regulation mechanism of Trametes gibbosa CB1 on lignin. Int J Biol Macromol. 2023;240:124189.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.124189",
+    "pmid": "36990410",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li202235784473",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li C, Wang X, Chen T, Li W, Zhou X, Wang L, et al. Huaier Induces Immunogenic Cell Death Via CircCLASP1/PKR/eIF2α Signaling Pathway in Triple Negative Breast Cancer. Front Cell Dev Biol. 2022;10:913824.",
+    "anno": "2022",
+    "doi": "10.3389/fcell.2022.913824",
+    "pmid": "35784473",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "xu2020-32871763",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu DQ, Yuan XJ, Hirayama M, Toyoda H. Huaier Extract Induces Apoptosis in Hepatoblastoma Cells Via the MEK/ERK Signaling Pathway. In Vivo. 2020;34(5):2381-2388.",
+    "anno": "2020",
+    "doi": "10.21873/invivo.12051",
+    "pmid": "32871763",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2015-26229542",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang C, Zhang J, Li X, Sun N, Yu R, Zhao B, et al. Huaier Aqueous Extract Induces Hepatocellular Carcinoma Cells Arrest in S Phase via JNK Signaling Pathway. Evid Based Complement Alternat Med. 2015;2015:171356.",
+    "anno": "2015",
+    "doi": "10.1155/2015/171356",
+    "pmid": "26229542",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jin2024-37832810",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin H, Liu C, Liu X, Wang H, Zhang Y, Liu Y, et al. Huaier suppresses cisplatin resistance in non-small cell lung cancer by inhibiting the JNK/JUN/IL-8 signaling pathway. J Ethnopharmacol. 2024;319(Pt 2):117270.",
+    "anno": "2024",
+    "doi": "10.1016/j.jep.2023.117270",
+    "pmid": "37832810",
+    "verifica": "pubmed"
   }
 ]

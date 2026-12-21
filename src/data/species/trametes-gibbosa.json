@@ -48,7 +48,8 @@
     "Oncologia: nessuno studio clinico; solo dati di laboratorio.",
     "Dose e numero di animali dello studio sul topo diabetico non riportati nel riassunto.",
     "Il dato sulle cellule del colon riguarda lo scarto d'uva biotrasformato con il fungo, non il fungo puro.",
-    "Studi sull'uomo: nessuno trovato nelle fonti consultate."
+    "Studi sull'uomo: nessuno trovato nelle fonti consultate.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -68,6 +69,42 @@
         "testo": "Il polisaccaride TGP attiva in modo dose-dipendente il recettore TLR4 e aumenta l'interleuchina-8 in cellule HEK-Blue.",
         "fonti": [
           "bakhshi2023"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride TGP, frazione purificata per precipitazione con etanolo e dialisi, attiva in modo dose-dipendente il recettore TLR4 in cellule HEK-Blue hTLR4, con aumento dell'interleuchina-8 misurata nel test. Dato in provetta; nessun dato sull'uomo. Bersagli molecolari: TLR4.",
+        "fonti": [
+          "bakhshi2023"
+        ]
+      },
+      {
+        "testo": "Estratto etanolico: aumento della fagocitosi dei granulociti (neutrofili) umani isolati, del 181%, in provetta. Il bersaglio molecolare non è riportato nel riassunto. Dato in provetta, non sull'uomo.",
+        "fonti": [
+          "doskocil2016"
+        ]
+      },
+      {
+        "testo": "Estratto acquoso (acqua calda) del fungo: in provetta, nel test DPPH ha una maggiore attività di eliminazione dei radicali liberi rispetto all'estratto metanolico (CI50 414,33 μg/mL contro 936,92 μg/mL). Il meccanismo molecolare non è riportato nel riassunto.",
+        "fonti": [
+          "sarkar2024"
+        ]
+      },
+      {
+        "testo": "Estratto acquoso (acqua calda) del fungo, nei ratti con danno epatico da tetracloruro di carbonio (CCl4): le dosi di 500 e 1000 mg/kg danno una protezione del fegato paragonabile alla silimarina, con effetti migliori all'esame istologico. Il meccanismo molecolare non è riportato nel riassunto. Dato su animali, non sull'uomo.",
+        "fonti": [
+          "sarkar2024"
+        ]
+      },
+      {
+        "testo": "Estratto metanolico: effetto batteriostatico, con CMI da 4,0 a 20 mg/mL, dimostrato con i test di cinetica tempo-morte in provetta. Il bersaglio non è riportato nel riassunto.",
+        "fonti": [
+          "appiah2017"
+        ]
+      },
+      {
+        "testo": "Coltura del micelio del ceppo CB1, in provetta: la laccasi Lcc_1 (sovraespressa in un mutante) è coinvolta nella degradazione della lignina, che è il substrato e non un bersaglio medico. Funzione ecologica, senza implicazioni d'uso. Bersagli molecolari: laccasi Lcc_1.",
+        "fonti": [
+          "chen2023"
         ]
       }
     ],

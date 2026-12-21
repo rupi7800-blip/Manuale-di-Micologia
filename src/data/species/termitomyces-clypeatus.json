@@ -36,7 +36,8 @@
     "Oncologia: solo studi in vitro e nel topo; nessun dato clinico, nessuna interazione con chemioterapia.",
     "Dose dell'estratto nel topo non riportata nel riassunto.",
     "Altri lavori sugli enzimi di T. clypeatus non inclusi.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -67,6 +68,31 @@
           "majumder2016"
         ],
         "onco": true
+      },
+      {
+        "testo": "Nei topi Swiss albini con carcinoma ascitico di Ehrlich, un estratto acquoso (dosi non riportate nel riassunto) riduce il volume tumorale e aumenta la sopravvivenza. Il riassunto collega l'effetto a un miglior stato antiossidante (meno perossidazione lipidica; più glutatione, catalasi e superossido dismutasi), ma non indica un bersaglio molecolare a monte: catalasi e superossido dismutasi sono marcatori misurati, quindi l'elenco dei bersagli è vuoto. Dato in vivo sull'estratto grezzo, non su un composto purificato; non è un'indicazione d'uso.",
+        "fonti": [
+          "mondal2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta (ceppo non indicato nel riassunto), la sottofrazione A e i composti 3 (cerebroside B), 4 (ergosterolo) e 8 (piperina), isolati dall'estratto etanolico, hanno attività antibatterica moderata (MIC 64 µg/mL) su batteri multiresistenti che esprimono pompe di efflusso. Il riassunto descrive i composti come substrati di queste pompe, e la loro presenza potenzia ciprofloxacina, doxiciclina e amikacina. Il bersaglio è la pompa di efflusso batterica; la natura dell'interazione non è dettagliata. I composti 3, 4 e 8 sono purificati, la sottofrazione A no. Attività antibatterica in provetta: non è un'indicazione d'uso. Bersagli molecolari: pompe di efflusso batteriche.",
+        "fonti": [
+          "kuete2026"
+        ]
+      },
+      {
+        "testo": "Estratto grezzo di esemplari raccolti in Nigeria (solvente non indicato nel riassunto): in provetta, a 2 mg/mL, mostra un effetto di cattura del radicale superossido descritto come migliore. Il riassunto non dà un bersaglio molecolare, quindi l'elenco dei bersagli è vuoto. Dato chimico in provetta, non sull'uomo.",
+        "fonti": [
+          "oyetayo2009"
+        ]
+      },
+      {
+        "testo": "Un'emolisina proteica (lipoproteina) purificata dal micelio coltivato di T. clypeatus (come scritto nel riassunto) lisa i globuli rossi in provetta; eliminando i lipidi si perde l'attività emolitica. Il riassunto ipotizza, senza dimostrarlo, un'interazione con i fosfolipidi delle cellule del sangue; la specie dei globuli rossi non è indicata. Il bersaglio non è identificato come proteina, quindi l'elenco dei bersagli è vuoto. Dato di tossicità in provetta, utile per la sicurezza; non è un'indicazione d'uso.",
+        "fonti": [
+          "khowala1993"
+        ]
       }
     ],
     "studi": [

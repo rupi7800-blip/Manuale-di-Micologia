@@ -80,7 +80,8 @@
     "Interazioni farmacocinetiche: nessuno studio trovato; si conoscono solo associazioni testate negli studi.",
     "Una correzione è stata pubblicata per lo studio di tossicità sui polisaccaridi (shi2026): il contenuto della correzione non è stato letto.",
     "Psoriasi: lo studio di su2018 usa granuli chiamati Huaiqihuang; che siano il solo Huaier non è verificato (potrebbero essere una formula composta), per cui non è stata inserita un'area di evidenza cutanea.",
-    "Per i tumori diversi dal carcinoma epatocellulare dopo intervento l'evidenza è più debole (coorti retrospettive e meta-analisi di qualità bassa)."
+    "Per i tumori diversi dal carcinoma epatocellulare dopo intervento l'evidenza è più debole (coorti retrospettive e meta-analisi di qualità bassa).",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -129,6 +130,76 @@
           "hu2016",
           "chen2018b",
           "li2024-39299097"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride proteoglicano TPG-1, isolato dall'estratto acquoso e dichiarato purificato, attiva i macrofagi RAW264.7 attraverso TLR4, con attivazione di NF-κB e MAPK; in provetta. Nei topi nudi con tumore epatico (HepG2) l'effetto antitumorale è attribuito in parte a questa via. Il riassunto designa la specie come Trametes robiniophila Murr. (Huaier). Bersagli molecolari: TLR4, NF-κB, MAPK.",
+        "fonti": [
+          "yang2019"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La frazione polisaccaridica PS-T, dichiarata componente principale del granulato, favorisce la degradazione autofagica di PD-L1 nel carcinoma mammario triplo negativo e rende più efficace l'anti-PD-L1 nei topi; il riassunto non dice se PS-T sia purificato. Il riassunto designa il prodotto come «Huaier», senza nome botanico. Bersagli molecolari: PD-L1.",
+        "fonti": [
+          "zhou2026"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La frazione polisaccaridica PS-T aumenta miR-224-5p, che si lega alla regione 3'-UTR di ABCB1 e riduce la proteina P-gp, e così sensibilizza le cellule di epatoma all'oxaliplatino; in provetta e in xenotrapianti. Il microRNA è il regolatore, il bersaglio molecolare è ABCB1. Il titolo designa la specie come Trametes robiniophila Murr. Bersagli molecolari: ABCB1 (P-gp).",
+        "fonti": [
+          "gou2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto acquoso di Huaier (non dichiarato purificato) sensibilizza le cellule con mTOR attivato a rapamicina e cisplatino attraverso l'attivazione della via mTOR; in provetta e in topi con tumore. La fonte designa la specie come Trametes robiniophila Murr. (Huaier). La direzione dell'effetto su mTOR va confermata nel testo completo: vedi daVerificare. Bersagli molecolari: mTOR.",
+        "fonti": [
+          "hu2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto di Huaier (preparato non specificato) induce morte cellulare immunogena nel carcinoma mammario triplo negativo: lo stress del reticolo endoplasmatico attiva la via eIF2α, e il circRNA circCLASP1 si lega a PKR nel citoplasma impedendone la degradazione; in provetta e in topi con xenotrapianto. Il riassunto designa la specie come Trametes robiniophila Murr. (Huaier). Bersagli molecolari: PKR, eIF2α.",
+        "fonti": [
+          "li202235784473"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di Huaier (non purificato) riduce la fosforilazione di MEK ed ERK e induce apoptosi e arresto in fase S nelle cellule di epatoblastoma HepG2 e HuH-6; solo in provetta. Il riassunto usa il nome «Huaier» senza nome botanico. Bersagli molecolari: MEK, ERK.",
+        "fonti": [
+          "xu2020-32871763"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto acquoso di Huaier (non purificato) riduce l'attività di JNK, p38 ed ERK e induce arresto in fase S nelle cellule di carcinoma epatico HepG2 e Bel-7402; l'effetto dipende da JNK, dimostrato con l'inibitore SP600125. Solo in provetta. Il riassunto usa il nome «Huaier» senza nome botanico. Bersagli molecolari: JNK, p38, ERK.",
+        "fonti": [
+          "zhang2015-26229542"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di Huaier granulato (non dichiarato purificato) riduce l'espressione di MTDH e l'attivazione di JAK2/STAT3 e MAPK nelle cellule di carcinoma polmonare A549 e NCI-H1650, aumenta il rapporto Bax/Bcl-2 e attiva la caspasi-3; solo in provetta. Il riassunto usa «Huaier Granule extract» senza nome botanico. Bersagli molecolari: MTDH, JAK2, STAT3, MAPK, Bcl-2, caspasi-3.",
+        "fonti": [
+          "chen2018b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Huaier sopprime la resistenza al cisplatino nel carcinoma polmonare non a piccole cellule attraverso la via JNK/JUN; riduce NF-κB e AP-1, fattori di trascrizione che attivano IL-8, e il kaempferolo, composto identificato nel Huaier, lega e inibisce l'attività chinasica di JNK. Il dato su JNK è del composto, non dell'intero preparato; in provetta e in vivo. Il riassunto designa la specie come Huaier (Trametes robiniophila Murr.). Bersagli molecolari: JNK, c-Jun, NF-κB, AP-1.",
+        "fonti": [
+          "jin2024-37832810"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'equolo, metabolita prodotto da batteri del genere Adlercreutzia (composto dichiarato, non il fungo intero), inibisce la via MAPK e blocca il ciclo cellulare in G0/G1 tramite la via ciclina E1-CDK2/Rb: nei topi con tumore epatico e in provetta per la validazione. Il riassunto designa la specie come Trametes robiniophila Murr. (Huaier). Bersagli molecolari: MAPK, ciclina E1-CDK2, Rb.",
+        "fonti": [
+          "wei2026"
         ],
         "onco": true
       }

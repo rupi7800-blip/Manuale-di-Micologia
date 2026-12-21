@@ -42,7 +42,8 @@
     "Oncologia: nessuno studio clinico; solo dati di laboratorio.",
     "Molti studi riguardano l'acido trametenolico B isolato, non il fungo intero.",
     "Citotossicità su Artemia per estratti di funghi selvatici: valore per questa specie non riportato nel riassunto.",
-    "Studi sull'uomo: nessuno trovato nelle fonti consultate."
+    "Studi sull'uomo: nessuno trovato nelle fonti consultate.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -77,6 +78,25 @@
           "zhang2013",
           "zhang2014-25289403",
           "wang2019"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'acido trametenolico B, composto isolato dal fungo (non il fungo intero), agisce sulla via PI3K/Akt/mTOR e sull'apoptosi mitocondriale: in provetta, su cellule SH-SY5Y sottoposte a privazione di ossigeno e glucosio, riduce Bax e le caspasi-3 e -9 attivate e aumenta Bcl-2. Nei ratti con ischemia e riperfusione cerebrale, il composto riduce anche l'espressione di miR-10a (un microRNA, non una proteina). Gli stessi effetti sono descritti sia in provetta sia nel ratto. Dati preclinici, non umani. Bersagli molecolari: PI3K (PIK3CA), Akt, mTOR, Bcl-2, Bax, caspasi-9, caspasi-3.",
+        "fonti": [
+          "wang2019"
+        ]
+      },
+      {
+        "testo": "Le frazioni polisaccaridiche del micelio in fermentazione liquida (IP-3 è la più attiva; sono frazioni isolate, non un composto singolo) aumentano in provetta la fagocitosi dei macrofagi RAW264.7 e la secrezione di NO, TNF-α e IL-6, senza essere tossiche per le stesse cellule. Il recettore o la via di segnale a monte non sono indicati nel riassunto. Dati preclinici.",
+        "fonti": [
+          "dong2024-39065199"
+        ]
+      },
+      {
+        "testo": "La frazione polisaccaridica TLP-1, purificata su colonna ma non un composto singolo, stimola in provetta l'apoptosi delle cellule HepG-2 (epatoblastoma umano), con effetto minore sulle cellule epatiche normali L-02. Il bersaglio molecolare non è indicato nel riassunto. Dato in provetta, non sull'uomo.",
+        "fonti": [
+          "he2018"
         ],
         "onco": true
       }

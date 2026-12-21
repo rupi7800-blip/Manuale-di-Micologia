@@ -51,7 +51,8 @@
     "Cadmio nel corpo fruttifero consumato: non verificato; i dati riguardano il micelio in coltura.",
     "Rischio di scambio con altre specie, comprese eventuali specie tossiche o psicoattive: non trattato nelle fonti lette, da verificare.",
     "Dosi e numero di animali non riportati nei riassunti di molti studi.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -103,6 +104,24 @@
           "liu2025-40081691"
         ],
         "onco": true
+      },
+      {
+        "testo": "Una proteina purificata con dominio peptidasi A1 (SRP, 43,1 kDa, purezza >95%; non è un polisaccaride) inibisce in provetta l'enzima di conversione dell'angiotensina (ACE, IC50 108,84 µg/mL) con legame ad alta affinità. Nel pesce zebra, in un modello di ipertensione (animale), riduce la gittata cardiaca e allarga i vasi, con effetto simile al captopril alla concentrazione provata. La modulazione della segnalazione del calcio e dei recettori Toll-like deriva da analisi trascrittomiche e proteomiche integrative e non è verificata a valle. Bersagli molecolari: Enzima di conversione dell'angiotensina (ACE), Via di segnalazione del calcio, Via di segnalazione dei recettori Toll-like.",
+        "fonti": [
+          "liw2026"
+        ]
+      },
+      {
+        "testo": "Un flavone esogeno (composto di riferimento) ed estratto micelico grezzo di flavonoidi della specie inibiscono in provetta, a partire da 25 µg/mL, tre batteri del substrato (Sphingomonas sp. S125, Cellvibrio sp. C74, Sphingobacterium sp. S85). Si tratta di un'azione antimicrobica ipotizzata come difesa contro i microrganismi concorrenti, di tipo ecologico e non riferita all'uomo. Il bersaglio molecolare non è indicato nel riassunto.",
+        "fonti": [
+          "hao202742833450"
+        ]
+      },
+      {
+        "testo": "Nei topi con criptorchidismo chirurgico il polisaccaride SRP (purificazione non descritta nel riassunto; dose ottimale 400 mg/kg per gavaggio quotidiano per 35 giorni) ripristina in parte la spermatogenesi, agendo soprattutto nel testicolo con un rimodellamento metabolico. Il legame con la via dell'esosamina (HBP) e con la segnalazione O-GlcNAc è un'ipotesi correlazionale, non dimostrata causalmente: nel riassunto non è identificato alcun bersaglio molecolare.",
+        "fonti": [
+          "wangz202643140416"
+        ]
       }
     ],
     "studi": [
