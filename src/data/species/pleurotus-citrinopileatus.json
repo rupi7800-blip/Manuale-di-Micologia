@@ -145,7 +145,7 @@
         ]
       },
       {
-        "testo": "Nei topi con stitichezza da sucralfato, il galattoglucano PCP-g purificato sopprime la fosforilazione di AQP3 dipendente da PKA; il riassunto riporta anche la riduzione di ZO-1 e occludina, con più permeabilità della barriera intestinale. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: PKA, AQP3.",
+        "testo": "Nei topi con stitichezza da sucralfato, il galattoglucano PCP-g purificato sopprime la fosforilazione di AQP3 dipendente da PKA; il riassunto riporta anche la riduzione di ZO-1 e occludina, che secondo gli autori contribuisce all'aumento dell'acqua fecale. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: PKA, AQP3.",
         "fonti": [
           "gao2025-40727692"
         ]
@@ -163,7 +163,7 @@
         ]
       },
       {
-        "testo": "Nei topi immunosoppressi da ciclofosfamide, il polisaccaride CMP dal micelio (purezza non dichiarata nel riassunto) attiva Nrf2, Keap1, p62, HO-1 e NQO1 nella via p62/Keap1/Nrf2. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: Nrf2, Keap1, p62, HO-1, NQO1.",
+        "testo": "Nei topi immunosoppressi da ciclofosfamide, il polisaccaride CMP dal micelio (purezza non dichiarata nel riassunto) regola Nrf2, Keap1, p62, HO-1 e NQO1 nella via p62/Keap1/Nrf2. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: Nrf2, Keap1, p62, HO-1, NQO1.",
         "fonti": [
           "meng2023"
         ]
@@ -181,7 +181,7 @@
         ]
       },
       {
-        "testo": "In provetta su cellule H22 di epatoma, il polisaccaride PCP, purificato su colonna Sephadex G-150, induce apoptosi con arresto del ciclo cellulare in fase S. Il riassunto non nomina bersagli molecolari, quindi l'elenco è vuoto. Nei topi con tumore H22 il polisaccaride riduce la crescita tumorale: è un dato separato. La fonte usa il nome «Pleurotus citrinopileatus».",
+        "testo": "In provetta su cellule H22 di epatoma, il polisaccaride PCP, purificato su colonna Sephadex G-150, induce apoptosi con arresto del ciclo cellulare in fase S. Il riassunto non nomina bersagli molecolari, nessun bersaglio molecolare nominato. Nei topi con tumore H22 il polisaccaride riduce la crescita tumorale: è un dato separato. La fonte usa il nome «Pleurotus citrinopileatus».",
         "fonti": [
           "wang2021-33309662"
         ],
@@ -316,8 +316,7 @@
         "testo": "Nessuna interazione con farmaci documentata; per l'effetto sulla glicemia visto nel topo (formulazione combinata) non è escluso un effetto additivo con gli antidiabetici (ipotesi, nessun dato sull'uomo).",
         "fonti": [
           "yang2025-41300379"
-        ],
-        "onco": true
+        ]
       }
     ],
     "effettiAvversi": [

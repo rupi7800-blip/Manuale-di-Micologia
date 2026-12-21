@@ -138,14 +138,14 @@
         "onco": true
       },
       {
-        "testo": "In provetta, i glucani (frazioni polisaccaridiche ottenute dal micelio in coltura liquida e dai corpi fruttiferi) riducono la vitalità e l'adesione di cellule di cancro del colon, con effetto più forte nelle linee che esprimono molta galectina-3. La galectina-3 è una correlazione osservata, non un bersaglio dimostrato, quindi il campo bersagli è vuoto.",
+        "testo": "In provetta, i glucani (frazioni polisaccaridiche ottenute dal micelio in coltura liquida e dai corpi fruttiferi) riducono la vitalità e l'adesione di cellule di cancro del colon, con effetto più forte nelle linee che esprimono molta galectina-3. La galectina-3 è una correlazione osservata, non un bersaglio dimostrato, nessun bersaglio molecolare identificato.",
         "fonti": [
           "lavi2010"
         ],
         "onco": true
       },
       {
-        "testo": "In provetta, l'estratto grezzo acquoso (precipitato con etanolo, con circa l'11,75% di β-glucani) aumenta la produzione di ROS nei macrofagi derivati da THP-1 e riduce la proliferazione intracellulare di Cryptococcus neoformans a 100 µg/mL. Il bersaglio molecolare a monte non è indicato nel riassunto, quindi il campo bersagli è vuoto.",
+        "testo": "In provetta, l'estratto grezzo acquoso (precipitato con etanolo, con circa l'11,75% di β-glucani) aumenta la produzione di ROS nei macrofagi derivati da THP-1 e riduce la proliferazione intracellulare di Cryptococcus neoformans a 100 µg/mL. Il bersaglio molecolare a monte non è indicato nel riassunto, nessun bersaglio molecolare identificato.",
         "fonti": [
           "arromsava2025"
         ]
@@ -169,13 +169,13 @@
         ]
       },
       {
-        "testo": "In provetta, l'estratto (a 30 e 100 µg/mL) inibisce il rilascio di istamina da mastociti di ratto stimolati con composto 48/80. Nei topi BALB/c riduce starnuti e sfregamento nasale dopo 2 settimane di trattamento a 500 mg/kg. Il bersaglio molecolare non è identificato, quindi il campo bersagli è vuoto. Il riassunto designa la specie come «Usuhiratake (Pleurotus pulmonarius)».",
+        "testo": "In provetta, l'estratto (a 30 e 100 µg/mL) inibisce il rilascio di istamina da mastociti di ratto stimolati con composto 48/80. Nei topi BALB/c riduce starnuti e sfregamento nasale dopo 2 settimane di trattamento a 500 mg/kg. Il bersaglio molecolare non è identificato, nessun bersaglio molecolare identificato. Il riassunto designa la specie come «Usuhiratake (Pleurotus pulmonarius)».",
         "fonti": [
           "yatsuzuka2007"
         ]
       },
       {
-        "testo": "In provetta, una ribonucleasi purificata dai corpi fruttiferi (14,4 kDa, purificata e non l'estratto grezzo) ha attività ribonucleasica su tRNA di lievito e poli-C, poli-A, poli-G, e inibisce la traduzione in un sistema privo di cellule con lisato di reticolociti di coniglio (IC50 0,33 nM). Il bersaglio molecolare non è identificato, quindi il campo bersagli è vuoto. La somiglianza di sequenza N-terminale con proteine inattivanti i ribosomi (abrina) è un'analogia, non un dato di attività.",
+        "testo": "In provetta, una ribonucleasi purificata dai corpi fruttiferi (14,4 kDa, purificata e non l'estratto grezzo) ha attività ribonucleasica su tRNA di lievito e poli-C, poli-A, poli-G, e inibisce la traduzione in un sistema privo di cellule con lisato di reticolociti di coniglio (IC50 0,33 nM). Il bersaglio molecolare non è identificato, nessun bersaglio molecolare identificato. La somiglianza di sequenza N-terminale con proteine inattivanti i ribosomi (abrina) è un'analogia, non un dato di attività.",
         "fonti": [
           "ye2002"
         ]

@@ -28,7 +28,7 @@
     "kothattil2026",
     "meng2019-35515944"
   ],
-  "sintesi": "Fungo edule, descritto come prelibatezza giapponese e coltivato soprattutto in Giappone (circa il 99% della produzione giapponese è a segatura secondo uno studio) e in Asia orientale, descritto come alimentare e medicinale senza dettagli storici. Gli studi sono di laboratorio e sull'animale: polisaccaridi con effetto antiossidante, ipolipemizzante e antinfiammatorio, proteine con attività antitumorale su cellule di mammella e di cervice e su un xenotrapianto nel topo. Non sono stati trovati studi clinici nei riassunti letti. Il rischio documentato è professionale: polmonite da ipersensibilità da spore in chi lo coltiva in ambienti chiusi.",
+  "sintesi": "Fungo edule, descritto come prelibatezza giapponese e coltivato soprattutto in Giappone (circa il 99% della produzione giapponese è a segatura secondo uno studio) e in Asia orientale, descritto come alimentare e medicinale senza dettagli storici. Gli studi sono di laboratorio e sull'animale: polisaccaridi con effetto antiossidante, ipolipemizzante e antinfiammatorio, proteine con attività antitumorale su cellule di mammella e di cervice e su uno xenotrapianto nel topo. Non sono stati trovati studi clinici nei riassunti letti. Il rischio documentato è professionale: polmonite da ipersensibilità da spore in chi lo coltiva in ambienti chiusi.",
   "ecologia": {
     "habitat": "Una fonte lo definisce «emerging wild mushroom species»; l'habitat naturale non è descritto nei riassunti letti.",
     "substrato": "Legno: segatura di quercia con crusca e cereali, trucioli di salice e panelli di cotone, trucioli di legno duro e segatura (con stocchi di mais in parte come sostituto).",
@@ -57,7 +57,7 @@
   "tradizioni": [],
   "lacune": [
     "Uso tradizionale: le fonti lette parlano solo genericamente di fungo edule e medicinale in Cina, Giappone e Asia orientale, senza dettagli; nessun riscontro su kampo, mtc, medicina coreana o altre tradizioni.",
-    "Oncologia: solo studi su cellule MCF7 e HeLa e su un xenotrapianto nel topo; nessuno studio su pazienti.",
+    "Oncologia: solo studi su cellule MCF7 e HeLa e su uno xenotrapianto nel topo; nessuno studio su pazienti.",
     "Studi sull'uomo: nessuno studio clinico o di coorte trovato nei riassunti letti. L'unico dato sugli effetti del polisaccaride è su siero di volontari sani misurato ex vivo; i casi clinici riguardano la polmonite da ipersensibilità dei coltivatori (attribuita alle spore, con un caso da verificare).",
     "Nomi italiano, cinese e giapponese in kana/kanji: non confermati; famiglia e sinonimia da verificare.",
     "Allergia alimentare, gravidanza, bambini, malattie di fegato e rene: nessun dato.",
@@ -150,8 +150,7 @@
         "fonti": [
           "li2015-25812973",
           "li2016-28008810"
-        ],
-        "onco": true
+        ]
       },
       {
         "testo": "In provetta, il polisaccaride purificato PNPS-1 inibisce la ribonucleasi A bovina con inibizione mista (Ki 299,92 µM; alfaKi 545,71 µM). L'enzima è bovino e isolato: il dato non dimostra un effetto sull'enzima umano. Bersagli molecolari: ribonucleasi A bovina.",
@@ -160,7 +159,7 @@
         ]
       },
       {
-        "testo": "In provetta, il polisaccaride APNP, isolato dal residuo di Pholiota nameko (T. Itô) S. Ito & S. Imai, inibisce l'α-glucosidasi (IC50 0,165 mg/mL) e migliora la resistenza insulinica in cellule HepG2. Il riassunto non nomina le proteine della via dell'insulina. Bersagli molecolari: α-glucosidasi.",
+        "testo": "In provetta, il polisaccaride APNP, isolato dal residuo di Pholiota nameko (T. Itô) S. Ito & S. Imai, inibisce l'α-glucosidasi (IC50 0,165 mg/mL) e riduce la resistenza all'insulina in cellule HepG2. Il riassunto non nomina le proteine della via dell'insulina. Bersagli molecolari: α-glucosidasi.",
         "fonti": [
           "zhangx2025"
         ]
@@ -264,7 +263,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Apoptosi in cellule MCF7 e HeLa in vitro e riduzione di un xenotrapianto MCF-7 nel topo con la proteina PNAP; nessun dato sull'uomo.",
+        "sintesi": "Apoptosi in cellule MCF7 e HeLa in vitro e riduzione di uno xenotrapianto MCF-7 nel topo con la proteina PNAP; nessun dato sull'uomo.",
         "fonti": [
           "zhang2014-24189312",
           "qian2016",
@@ -331,8 +330,7 @@
       {
         "tipo": "teorica",
         "testo": "Nessuna interazione con farmaci documentata e nessuna ricerca dedicata; l'assenza di dati non equivale a sicurezza.",
-        "fonti": [],
-        "onco": true
+        "fonti": []
       }
     ],
     "effettiAvversi": [

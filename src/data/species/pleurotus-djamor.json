@@ -122,7 +122,7 @@
         ]
       },
       {
-        "testo": "Il polisaccaride fosforilato del micelio (PMPS, purificato per cromatografia a scambio anionico) riduce nei topi con insufficienza renale cronica da adenina l'effetto antiossidante, infiammatorio e fibrotico sul rene. Il riassunto dice che sono state usate qRT-PCR e western blot, ma non nomina i geni o le proteine misurate: bersagli non identificati.",
+        "testo": "Il polisaccaride fosforilato del micelio (PMPS, purificato per cromatografia a scambio anionico) riduce, nei topi con insufficienza renale cronica da adenina, stress ossidativo, infiammazione e fibrosi del rene. Il riassunto dice che sono state usate qRT-PCR e western blot, ma non nomina i geni o le proteine misurate: bersagli non identificati.",
         "fonti": [
           "li2021-33359803"
         ]
@@ -152,7 +152,7 @@
         ]
       },
       {
-        "testo": "Estratti del fungo (acquoso caldo, acetato di etile e metanolico, non purificati) inibiscono in provetta l'alfa-glucosidasi, con IC50 da 357,63 µg/mL (metanolico) a 582,91 µg/mL (acquoso caldo). La fonte chiama il materiale «Pleurotus djamor var. fuscopruinosus», nome nominato ma non attribuito alla scheda; il riassunto dice che l'estratto acquoso caldo è il più attivo ma ha la IC50 più alta, quindi l'ordine è incoerente. Bersagli molecolari: alfa-glucosidasi.",
+        "testo": "Estratti del fungo (acquoso caldo, acetato di etile e metanolico, non purificati) inibiscono in provetta l'alfa-glucosidasi, con IC50 da 357,63 µg/mL (metanolico) a 582,91 µg/mL (acquoso caldo). La fonte chiama il materiale «Pleurotus djamor var. fuscopruinosus», rango tassonomico da verificare, attribuito alla scheda con cautela; il riassunto dice che l'estratto acquoso caldo è il più attivo ma ha la IC50 più alta, un dato da verificare. Bersagli molecolari: alfa-glucosidasi.",
         "fonti": [
           "phonemany2025"
         ]
@@ -173,7 +173,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi con invecchiamento da D-galattosio: il polisaccaride acetilato migliora indicatori antiossidanti e riduce il danno a fegato, rene e cervello. Topi con insufficienza renale da adenina: il polisaccaride fosforilato migliora danno renale e fibrosi, «senza effetti tossici collaterali» secondo l'abstract. Dosi e numero non nei riassunti.",
+        "sintesi": "Topi con invecchiamento da D-galattosio: il polisaccaride acetilato migliora indicatori antiossidanti e riduce il danno a fegato, rene e cervello. Topi con insufficienza renale da adenina: il polisaccaride fosforilato migliora danno renale e fibrosi, «senza effetti tossici collaterali» secondo il riassunto. Dosi e numero non nei riassunti.",
         "fonti": [
           "li2019-31344969",
           "li2021-33359803"

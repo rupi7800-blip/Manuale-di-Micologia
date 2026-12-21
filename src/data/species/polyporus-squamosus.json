@@ -82,7 +82,7 @@
         "onco": true
       },
       {
-        "testo": "La lectina purificata dal corpo fruttifero (PSL, nome usato dalla fonte per Polyporus squamosus) lega con alta specificità i glicani terminali Neu5Acα2-6Galβ1-4Glc/GlcNAc, con costanti di dissociazione vicine a 10 µM, in provetta e su proteina isolata. La struttura cristallina con un trisaccaride spiega questa specificità, e la forma ricombinante ha la stessa preferenza per il legame α2,6 (Zhang 2001; Kadirvelraj 2011; Tateno 2004). Il dato riguarda la lectina isolata, non il fungo intero. Bersagli molecolari: glicani terminali Neu5Acα2-6Galβ1-4Glc/GlcNAc (sequenza riconosciuta dalla lectina).",
+        "testo": "La lectina purificata dal corpo fruttifero (PSL, nome usato dalla fonte per Polyporus squamosus) lega con alta specificità i glicani terminali Neu5Acα2-6Galβ1-4Glc/GlcNAc, con costanti di dissociazione vicine a 10 µM, in provetta e su proteina isolata. La struttura cristallina con un trisaccaride spiega questa specificità, e la forma ricombinante ha la stessa preferenza per il legame α2,6 (Zhang 2001; Kadirvelraj 2011; Tateno 2004). Il dato riguarda la lectina isolata, non il fungo intero. Ligando riconosciuto dalla lectina isolata (non un bersaglio nell'organismo): glicani terminali Neu5Acα2-6Galβ1-4Glc/GlcNAc.",
         "fonti": [
           "zhang2001",
           "kadirvelraj2011",
@@ -91,25 +91,25 @@
         ]
       },
       {
-        "testo": "Un estratto etanolico del fungo (non una sostanza purificata) aumenta in provetta la fagocitosi di granulociti (neutrofili) umani isolati, stimolati con zimosano opsonizzato: il riassunto riporta un aumento del 141% per questa specie, nello studio di 27 specie di poliporo. Il riassunto non identifica il componente attivo né un bersaglio molecolare, quindi bersagli è vuoto; i β-glucani e i polifenoli sono misurati nell'estratto ma non collegati al risultato.",
+        "testo": "Un estratto etanolico del fungo (non una sostanza purificata) aumenta in provetta la fagocitosi di granulociti (neutrofili) umani isolati, stimolati con zimosano opsonizzato: il riassunto riporta un aumento del 141% per questa specie, nello studio di 27 specie di poliporo. Il riassunto non identifica il componente attivo né un bersaglio molecolare, nessun bersaglio molecolare identificato; i β-glucani e i polifenoli sono misurati nell'estratto ma non collegati al risultato.",
         "fonti": [
           "doskocil2016"
         ]
       },
       {
-        "testo": "L'estratto PS-64, ottenuto dal micelio (non dal corpo fruttifero), dializzato e liofilizzato, riduce nel topo, in modo dose-dipendente, le risposte IgE e IgG all'ovoalbumina, l'ipersensibilità ritardata e il rigetto di innesto cutaneo, con effetto simile alla ciclosporina A (modello animale, Babakhin 1997). Il riassunto non nomina recettori, enzimi o vie di segnalazione, quindi bersagli è vuoto. In provetta lo stesso estratto inibisce la proliferazione di cellule mononucleate umane stimolate con PHA e non modifica il rilascio di istamina dai basofili di pazienti allergici.",
+        "testo": "L'estratto PS-64, ottenuto dal micelio (non dal corpo fruttifero), dializzato e liofilizzato, riduce nel topo, in modo dose-dipendente, le risposte IgE e IgG all'ovoalbumina, l'ipersensibilità ritardata e il rigetto di innesto cutaneo, con effetto simile alla ciclosporina A (modello animale, Babakhin 1997). Il riassunto non nomina recettori, enzimi o vie di segnalazione, nessun bersaglio molecolare identificato. In provetta lo stesso estratto inibisce la proliferazione di cellule mononucleate umane stimolate con PHA e non modifica il rilascio di istamina dai basofili di pazienti allergici.",
         "fonti": [
           "babakhin1997"
         ]
       },
       {
-        "testo": "Un estratto di corpi fruttiferi di Polyporus squamosus (Huds.) Fr. raccolti in Romania, a concentrazioni subinibitorie, ha effetto antiquorum sensing in provetta su Pseudomonas aeruginosa: riduce la formazione dei suoi pili. Il riassunto parla di estratto, non di sostanza purificata, e non dice quale circuito di quorum sensing sia colpito; l'effetto riguarda batteri, non l'uomo. Bersagli molecolari: quorum sensing di Pseudomonas aeruginosa (via di segnalazione intercellulare batterica, circuito non specificato).",
+        "testo": "Un estratto di corpi fruttiferi di Polyporus squamosus (Huds.) Fr. raccolti in Romania, a concentrazioni subinibitorie, ha effetto inibizione del quorum sensing in provetta su Pseudomonas aeruginosa: riduce la formazione dei suoi pili. Il riassunto parla di estratto, non di sostanza purificata, e non dice quale circuito di quorum sensing sia colpito; l'effetto riguarda batteri, non l'uomo. Nessun bersaglio molecolare identificato (il circuito di quorum sensing colpito non è specificato).",
         "fonti": [
           "mocan2018"
         ]
       },
       {
-        "testo": "La lectina PSL1a isolata dal corpo fruttifero è una proteasi cisteinica dipendente dal calcio, come la lectina MOA di Marasmius oreades, con struttura cristallina a 1,5 Å (in provetta, proteina isolata; Cordara 2017). Il riassunto non nomina un substrato, quindi bersagli è vuoto. Questo lavoro non misura la citotossicità: il legame tra questa attività e l'effetto citotossico è in Manna 2017, già in scheda.",
+        "testo": "La lectina PSL1a isolata dal corpo fruttifero è una proteasi cisteinica dipendente dal calcio, come la lectina MOA di Marasmius oreades, con struttura cristallina a 1,5 Å (in provetta, proteina isolata; Cordara 2017). Il riassunto non nomina un substrato, nessun bersaglio molecolare identificato. Questo lavoro non misura la citotossicità: il legame tra questa attività e l'effetto citotossico è in Manna 2017, già in scheda.",
         "fonti": [
           "cordara2017"
         ]

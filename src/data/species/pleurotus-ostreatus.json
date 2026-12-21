@@ -59,7 +59,7 @@
     "Interazione tra il contenuto di lovastatina e le statine: nessuno studio specifico trovato.",
     "Famiglia e autorità tassonomica da confermare in una banca dati di nomenclatura.",
     "Effetti avversi dell'assunzione orale in forma di integratore: non è stata fatta una ricerca sistematica.",
-    "Oncologia: nessuno studio oncologico incluso. Una ricerca PubMed ampia (Pleurotus ostreatus, tumori, studi clinici) non ha restituito studi clinici pertinenti; la ricerca non è stata esaustiva e la letteratura preclinica (cellule e animali) non è stata esaminata.",
+    "Oncologia: i dati oncologici sono solo preclinici (cellule e animali) e riportati nei meccanismi; nessuno studio clinico oncologico pertinente è stato trovato (ricerca PubMed non esaustiva).",
     "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
@@ -106,7 +106,7 @@
         ]
       },
       {
-        "testo": "Nel ratto con colite da destrano solfato l'ergotioneina isolata dal fungo riduce il danno e inibisce la via TLR4/MyD88/NF-kB.",
+        "testo": "Nel ratto con colite da destrano solfato l'ergotioneina isolata dal fungo riduce il danno e inibisce la via TLR4/MyD88/NF-κB.",
         "fonti": [
           "pang2022"
         ]
@@ -143,20 +143,20 @@
         ]
       },
       {
-        "testo": "In provetta, cellule COLO-205 di carcinoma del colon umano: l'estratto acquoso di P. ostreatus (il più attivo tra tre funghi confrontati; non purificato) induce apoptosi per via mitocondriale e arresto in fase G0/G1. Aumentano caspasi-9, caspasi-3 e Bax, diminuisce Bcl-2; aumentano gli inibitori p16 e p21. Bersagli molecolari: caspasi-9, caspasi-3, Bax, Bcl-2, p16, p21.",
+        "testo": "In provetta, cellule COLO-205 di carcinoma del colon umano: l'estratto acquoso di P. ostreatus (il più attivo tra tre funghi confrontati; non purificato) induce apoptosi per via mitocondriale e arresto in fase G0/G1. Aumentano caspasi-9, caspasi-3 e Bax, diminuisce Bcl-2; aumentano gli inibitori p16 e p21. Nessun bersaglio molecolare identificato; marcatori misurati: caspasi-9, caspasi-3, Bax, Bcl-2, p16, p21.",
         "fonti": [
           "arora2015"
         ],
         "onco": true
       },
       {
-        "testo": "In provetta, cellule PC12 (linea di feocromocitoma di ratto) esposte a H2O2: un polisaccaride isolato dal micelio (POP-W, non dal corpo fruttifero) protegge attraverso la via PI3K/Akt e le proteine apoptotiche. Diminuiscono caspasi-3 e Bax, aumenta Bcl-2 e aumenta la fosforilazione di Akt. Bersagli molecolari: PI3K/Akt, caspasi-3, Bax, Bcl-2.",
+        "testo": "In provetta, cellule PC12 (linea di feocromocitoma di ratto) esposte a H2O2: un polisaccaride isolato dal micelio (POP-W, non dal corpo fruttifero) protegge attraverso la via PI3K/Akt e le proteine apoptotiche. Diminuiscono caspasi-3 e Bax, aumenta Bcl-2 e aumenta la fosforilazione di Akt. Bersagli molecolari: PI3K/Akt. Caspasi-3, Bax e Bcl-2 sono marcatori di apoptosi misurati.",
         "fonti": [
           "wang2023-36596100"
         ]
       },
       {
-        "testo": "In provetta, cellule MGC-803 (gastriche) e HCT-116 (del colon) umane: un polisaccaride con selenio (Se-POP-3) ottenuto da P. ostreatus arricchito di selenio induce apoptosi alterando il rapporto Bax/Bcl-2. Non è un composto naturale standard del fungo. Sulle cellule normali NCM460 non ha effetto significativo. Bersagli molecolari: Bax, Bcl-2.",
+        "testo": "In provetta, cellule MGC-803 (gastriche) e HCT-116 (del colon) umane: un polisaccaride con selenio (Se-POP-3) ottenuto da P. ostreatus arricchito di selenio induce apoptosi alterando il rapporto Bax/Bcl-2. Sulle cellule normali NCM460 non ha effetto significativo. Nessun bersaglio molecolare identificato; il rapporto Bax/Bcl-2 è un marcatore misurato.",
         "fonti": [
           "zhang2022-35066027"
         ],
