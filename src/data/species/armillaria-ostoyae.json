@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Armillariella ostoyae",
-      "nota": "Nome conservato secondo il rapporto del comitato di nomenclatura del 2017."
+      "nota": "Basionimo; il rapporto del comitato di nomenclatura del 2017 raccomanda di conservare Armillaria ostoyae contro Agaricus obscurus, A. occultans e Armillaria solidipes."
     },
     {
       "nome": "Armillaria solidipes",
@@ -31,11 +31,11 @@
     "legrand1996",
     "porter2022"
   ],
-  "sintesi": "Patogeno delle radici di conifere e legno morto, dai rizomorfi estesi; «fungo del miele» nei riassunti inglesi. Non è una specie medicinale: gli studi sono di provetta (meroterpenoidi con citotossicità su cellule, polisaccaridi antiossidanti, una tirosinasi) e di rete farmacologica, senza studi su animali né sull'uomo. Consumo definito «condizionalmente commestibile» e cadmio sopra i limiti in campioni turchi.",
+  "sintesi": "Patogeno delle radici di conifere e decompositore del legno morto, dai rizomorfi estesi; chiamato «honey mushroom» nei riassunti in inglese, nome condiviso con altre Armillaria. Non è una specie medicinale: gli studi sono di provetta (meroterpenoidi con citotossicità su cellule, polisaccaridi antiossidanti, una tirosinasi) e di rete farmacologica, senza studi su animali né sull'uomo. Consumo definito «condizionalmente commestibile» e cadmio sopra i limiti in campioni turchi.",
   "ecologia": {
     "habitat": "Patogeno delle radici e saprofita del legno nelle foreste di conifere; studiata in pinete di Pinus pinaster in Francia e in foreste di montagna della Francia centrale.",
     "substrato": "Radici e ceppi di alberi e legno morto.",
-    "distribuzione": "Conflitto non risolto: Eurasia secondo una fonte tassonomica; tipi mitocondriali «nordamericani» secondo uno studio del 1994.",
+    "distribuzione": "Eurasia secondo una fonte tassonomica; gli isolati «nordamericani» di uno studio del 1994 precedono la distinzione da A. solidipes, oggi considerata nordamericana da quella fonte.",
     "coltivazione": "Non applicabile: studi di laboratorio su micelio in coltura liquida."
   },
   "partiUsate": [
@@ -59,7 +59,7 @@
   ],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: nessun uso attribuibile ad A. ostoyae; gli usi della medicina tradizionale cinese (Gastrodia) riguardano altre specie di Armillaria.",
+    "Uso tradizionale: nessun uso attribuibile ad A. ostoyae; gli usi di altre specie di Armillaria non sono attribuiti a questa.",
     "Nomi comuni in italiano, cinese, giapponese e russo non confermati da fonti.",
     "Studi sull'animale e sull'uomo: nessuno.",
     "Oncologia: solo provetta (citotossicità di meroterpenoidi e una predizione di rete farmacologica); nessun dato sul fungo intero.",
@@ -117,7 +117,7 @@
         "onco": true
       },
       {
-        "testo": "Un'analisi di rete farmacologica con docking su cellule di tumore gastrico MGC-803 è presentata senza valori numerici nel riassunto: nessun bersaglio verificato (predetto al calcolatore). Modello: simulazione.",
+        "testo": "Analisi di rete farmacologica e aggancio molecolare (docking) al calcolatore, con prove su cellule di tumore gastrico MGC-803 di cui il riassunto non dà valori. Bersagli solo predetti, non verificati. Modello: simulazione al calcolatore e provetta.",
         "fonti": [
           "wang2024-38611946"
         ],
@@ -133,7 +133,7 @@
     "studi": [
       {
         "tipo": "in-vitro",
-        "sintesi": "5'-metossiarmillano su MDCK II e Calu-3; i meroterpenoidi su una libreria di composti con attività antifungina e citotossica.",
+        "sintesi": "5'-metossiarmillano su MDCK II e Calu-3; una libreria di 32 meroterpenoidi (11 nuovi) con attività antimicrobica e citotossica.",
         "fonti": [
           "orban2024",
           "pfutze2024"
@@ -154,6 +154,14 @@
           "siu2016",
           "xu2015"
         ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Metaboliti del micelio in coltura liquida: analisi di rete farmacologica e aggancio molecolare al calcolatore, con prove su cellule di tumore gastrico MGC-803 senza valori numerici nel riassunto.",
+        "fonti": [
+          "wang2024-38611946"
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [],
@@ -161,7 +169,7 @@
       "Fonti lette solo come riassunto.",
       "Nessuno studio sull'animale né sull'uomo.",
       "Confusione fra specie di Armillaria: l'attribuzione è certa solo per le fonti che nominano A. ostoyae.",
-      "Il contenuto di meroterpenoidi dipende dalle condizioni di coltura (aumento di sei volte con olio di colza)."
+      "Il contenuto di meroterpenoidi dipende dalle condizioni di coltura (aumento di sei volte con olio di colza, secondo lo studio sul 5'-metossiarmillano)."
     ]
   },
   "sicurezza": {
@@ -174,7 +182,7 @@
         ]
       },
       {
-        "testo": "Consumo «condizionalmente commestibile».",
+        "testo": "Commestibilità condizionata secondo gli autori; il riassunto non dice a quali condizioni.",
         "fonti": [
           "petrovic2024-39093400"
         ]
@@ -192,9 +200,15 @@
           "orban2024",
           "pfutze2024"
         ]
+      },
+      {
+        "testo": "Dato di contaminazione, non effetto avverso: in corpi fruttiferi della Boemia meridionale (Repubblica Ceca) argento 5,6 e rame 28 mg/kg di sostanza secca, con Ca 150, Fe 190, Mg 1100, Mn 30 e Zn 40; secondo gli autori nessun effetto negativo rilevante sulla salute se consumati come prelibatezza o in medicina alternativa.",
+        "fonti": [
+          "vondruska2022"
+        ]
       }
     ],
-    "note": "Metalli nei corpi fruttiferi: studio ceco con Ag 5,6, Ca 150, Cu 28, Fe 190, Mg 1100, Mn 30 e Zn 40 mg/kg di sostanza secca, senza effetti negativi rilevanti sulla salute secondo gli autori. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "melleolidi",

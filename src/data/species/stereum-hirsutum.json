@@ -9,18 +9,18 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "In Cina forma con un fungo gelatinoso il corpo fruttifero composito «Jin'er»: le fonti non concordano sul fungo gelatinoso (Tremella aurantia in una, Naematelia aurantialba in un'altra), vedi scheda di Tremella aurantialba. Dati del composito non sono attribuiti a S. hirsutum da solo. Stereum sanguinolentum è una specie diversa.",
+  "notaTassonomica": "In Cina forma con un fungo gelatinoso il corpo fruttifero composito «Jin Er»: le fonti non concordano sul fungo gelatinoso (Tremella aurantia in una, Naematelia aurantialba in un'altra), vedi scheda di Tremella aurantialba, dove si segnala anche N. sinensis. Dati del composito non sono attribuiti a S. hirsutum da solo. Stereum sanguinolentum è una specie diversa.",
   "fontiNota": [
     "yang2024-39194883",
     "li2020-31957403",
     "heilmann2005",
     "aqueveque2017"
   ],
-  "sintesi": "Fungo lignicolo a marciume bianco, comune in molte parti del mondo. Interessa soprattutto come partner del composito Jin'er usato in Cina come cibo e rimedio popolare. Le ricerche sono di laboratorio, quasi tutte su micelio: composti antibatterici, inibitori di enzimi e citotossici in provetta; nessuno studio sull'animale o sull'uomo.",
+  "sintesi": "Fungo lignicolo a marciume bianco, citato in Asia, Europa e Sud America. Interessa soprattutto come partner del composito Jin Er usato in Cina come cibo e rimedio popolare. Le ricerche sono di laboratorio, quasi tutte su micelio: composti antibatterici, inibitori di enzimi e citotossici in provetta; nessuno studio sull'animale o sull'uomo.",
   "ecologia": {
     "habitat": "Fungo lignicolo a marciume bianco in foreste decidue, miste e di conifere (Laojunshan, Cina sud-occidentale); agente di decomposizione precoce in faggete europee.",
     "substrato": "Legno morto.",
-    "distribuzione": "Citato in Cina, Europa, Cile, Serbia e Turchia (elenco non completo).",
+    "distribuzione": "Citato in Cina, Cile, Europa (fra cui la Serbia) e Turchia (elenco non completo).",
     "coltivazione": "Coltivato in fermentazione liquida e su substrato solido; coltivazione del corpo fruttifero non descritta nei riassunti letti."
   },
   "partiUsate": [
@@ -29,7 +29,7 @@
       "nota": "Fonte della maggior parte degli studi (fermentazione liquida o su riso)."
     },
     {
-      "parte": "Corpo fruttifero composito (Jin'er)",
+      "parte": "Corpo fruttifero composito (Jin Er)",
       "nota": "Uso come cibo e rimedio popolare, secondo uno studio."
     }
   ],
@@ -39,13 +39,13 @@
   ],
   "tradizioni": [
     {
-      "tradizione": "mtc",
-      "sintesi": "Uno studio sugli stereumammidi riporta che S. hirsutum, parassitato da un fungo gelatinoso, forma il corpo fruttifero composito «Jin'er», usato come cibo e rimedio popolare nella società cinese. Certezza media: solo il riassunto è stato letto; nessun testo classico verificato.",
+      "tradizione": "locale",
+      "sintesi": "Uno studio sugli stereumammidi riporta che S. hirsutum, parassitato da un fungo gelatinoso, forma il corpo fruttifero composito «Jin Er», usato come cibo e rimedio popolare nella società cinese. Certezza media: solo il riassunto è stato letto; nessun testo classico verificato.",
       "usi": []
     }
   ],
   "lacune": [
-    "Uso tradizionale: solo il Jin'er come composito; nessun testo classico e nessuna preparazione né dose.",
+    "Uso tradizionale: solo il Jin Er come composito; nessun testo classico e nessuna preparazione né dose.",
     "Nomi comuni in italiano, inglese, cinese e giapponese non confermati da fonti.",
     "Studi sull'animale e sull'uomo: nessuno.",
     "Oncologia: solo provetta con composti e un estratto; nessun dato sul corpo fruttifero né sull'animale.",
@@ -56,7 +56,7 @@
       {
         "slug": "terpenoidi",
         "nome": "Benzoati e sesquiterpenoidi di tipo hirsutano",
-        "classe": "Sesquiterpenoidi",
+        "classe": "Benzoati e sesquiterpenoidi",
         "note": "Isolati dal micelio su riso; attività antimicrobica su MRSA (MIC 25 µg/mL) e citotossicità su A549 e HepG2 (IC50 10-50 µM); attivi sul monossido d'azoto nei macrofagi (IC50 15,44 µM).",
         "fonti": [
           "ma2014-24054236"
@@ -66,7 +66,7 @@
       {
         "slug": "terpenoidi",
         "nome": "Stereumammidi A-D",
-        "classe": "Ammine quaternarie ibride sesquiterpene-amminoacido",
+        "classe": "Ibridi sesquiterpene-α-amminoacido ad ammonio quaternario",
         "note": "Attività antibatterica su E. coli, S. aureus e S. typhimurium (MIC 12,5-25,0 µg/mL).",
         "fonti": [
           "duan2018"
@@ -88,13 +88,14 @@
         "note": "Inibizione della lipasi pancreatica porcina (IC50 8,31 µM per il composto 10); citotossicità debole su A549.",
         "fonti": [
           "liang2020"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "lectine",
-        "nome": "Lectina SHL1 (ricin-B simile, ricombinante)",
+        "nome": "Lectina SHL1 (simile alla catena B della ricina, ricombinante)",
         "classe": "Proteina",
-        "note": "Agglutinazione e legame a glicani fucosilati; rileva glicoepitopi su cellule SW1116 di carcinoma colorettale. Proteina ricombinante, non il fungo.",
+        "note": "Agglutinazione e legame a glicani fucosilati; rileva glicoepitopi su cellule SW1116 di carcinoma colorettale. Proteina ricombinante, non il fungo; strumento di riconoscimento, nessuna attività antitumorale.",
         "fonti": [
           "kim2020"
         ],
@@ -103,11 +104,10 @@
     ],
     "meccanismi": [
       {
-        "testo": "Un estratto etanolico inibisce in provetta l'acetilcolinesterasi (98,44%) ed è citotossico su HepG2; è identificato l'amentoflavone. Bersagli molecolari: acetilcolinesterasi. Modello: provetta, estratto.",
+        "testo": "Un estratto etanolico inibisce in provetta l'acetilcolinesterasi (98,44%). Bersagli molecolari: acetilcolinesterasi. Modello: provetta, estratto.",
         "fonti": [
           "miskovic2021"
-        ],
-        "onco": true
+        ]
       },
       {
         "testo": "I vibralattoni inibiscono la lipasi pancreatica porcina (IC50 8,31 µM). Bersagli molecolari: lipasi pancreatica (enzima di maiale). Modello: provetta, composti isolati.",
@@ -116,9 +116,10 @@
         ]
       },
       {
-        "testo": "Composti del micelio riducono il monossido d'azoto nei macrofagi. Nessun bersaglio molecolare identificato; marcatore misurato: NO. Modello: provetta, composti isolati.",
+        "testo": "Composti del micelio riducono il monossido d'azoto nei macrofagi. Nessun bersaglio molecolare identificato; marcatore misurato: NO. Modello: provetta, composti isolati. Il dato proviene anche da composti di co-coltura con Boreostereum vibrans (non attribuibili a S. hirsutum da solo).",
         "fonti": [
-          "ma2014-24054236"
+          "ma2014-24054236",
+          "wei2025"
         ]
       }
     ],
@@ -148,7 +149,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Composti da co-coltura con Boreostereum vibrans: debole citotossicità su A549 e attività sul monossido d'azoto in RAW 264.7.",
+        "sintesi": "Composti da co-coltura con Boreostereum vibrans: debole citotossicità su A549 e attività sul monossido d'azoto in RAW 264.7. La co-coltura con un'altra specie impedisce di attribuire i composti a S. hirsutum da solo.",
         "fonti": [
           "wei2025"
         ],
@@ -160,18 +161,12 @@
       "Fonti lette solo come riassunto.",
       "Nessuno studio sull'animale o sull'uomo.",
       "La maggior parte dei dati riguarda il micelio o colture liquide, non il corpo fruttifero.",
-      "Il Jin'er è un composito: il contributo di S. hirsutum non è chiaro."
+      "Il Jin Er è un composito: il contributo di S. hirsutum non è chiaro."
     ]
   },
   "sicurezza": {
     "sintesi": "Nessun dato di sicurezza o tossicità nell'uomo né in vivo; la sicurezza non è stata valutata.",
     "controindicazioni": [
-      {
-        "testo": "Rischio di scambio o confusione per il Jin'er, composito di S. hirsutum e di un fungo gelatinoso.",
-        "fonti": [
-          "yang2024-39194883"
-        ]
-      },
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
         "fonti": []
@@ -180,15 +175,11 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Nessun effetto avverso documentato; citotossicità in provetta di estratti e composti su cellule tumorali.",
-        "fonti": [
-          "miskovic2021",
-          "ma2014-24054236"
-        ],
-        "onco": true
+        "testo": "Nessun effetto avverso documentato.",
+        "fonti": []
       }
     ],
-    "note": "Le attività biologiche sono tutte di provetta o di chimica. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Il Jin Er è un composito di S. hirsutum e di un fungo gelatinoso: dati e prodotti del Jin Er non vanno attribuiti a S. hirsutum da solo. Le attività biologiche sono tutte di provetta o di chimica. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "terpenoidi",

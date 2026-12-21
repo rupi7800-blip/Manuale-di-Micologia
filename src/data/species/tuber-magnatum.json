@@ -35,7 +35,7 @@
       "nota": "Parte commerciale e analizzata negli studi."
     },
     {
-      "parte": "Micelio fermentato su soia e adlay rosso",
+      "parte": "Micelio fermentato su soia e coix rosso (lacrime di Giobbe)",
       "nota": "Prodotto diverso dal corpo fruttifero."
     }
   ],
@@ -52,8 +52,8 @@
   ],
   "lacune": [
     "Uso tradizionale: nessun uso medicinale né testo classico trovato nelle fonti lette.",
-    "Nomi comuni in italiano, cinese e giapponese non confermati da fonti (compare «tartufo bianco» solo nella richiesta).",
-    "Oncologia: nessun dato attribuibile a T. magnatum; le citotossicità degli estratti non sono separate per specie e l'effetto antiproliferativo letto riguarda altre specie.",
+    "Nomi comuni in italiano, cinese e giapponese non confermati da fonti.",
+    "Oncologia: solo una citotossicità in provetta di estratti metanolici non separata per specie nel riassunto; l'effetto antiproliferativo di un altro studio riguarda altre specie.",
     "Meccanismi: i dati vengono da estratti; per la maggior parte degli effetti non è identificato un bersaglio molecolare.",
     "Studi sull'uomo: nessuno.",
     "Sicurezza: nessun dato su allergia, gravidanza, bambini o insufficienze renale ed epatica."
@@ -64,7 +64,7 @@
         "slug": "fenoli",
         "nome": "Epicatechina e catechina",
         "classe": "Fenoli",
-        "note": "Fenoli dominanti nell'estratto; fenoli totali 290 mg GAE/100 g, il valore più alto fra dieci specie di Tuber e Terfezia testate.",
+        "note": "Fenoli dominanti nell'estratto; fenoli totali 290 mg di equivalenti di acido gallico per 100 g, il valore più alto fra dieci specie di Tuber e Terfezia testate.",
         "fonti": [
           "beara2014",
           "tejedor2021"
@@ -91,7 +91,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Nell'estratto di T. magnatum, e non in quello di T. aestivum, è inibita la sintesi di prodotti della ciclossigenasi-1 e della via della 12-lipossigenasi, con attività antiossidante moderata. Bersagli molecolari: COX-1 e 12-lipossigenasi (inibizione in provetta). Modello: provetta, estratto.",
+        "testo": "Nell'estratto di T. magnatum, e non in quello di T. aestivum, è inibita la sintesi di prodotti della ciclossigenasi-1 e della via della 12-lipossigenasi, con attività antiossidante moderata. Bersagli molecolari: COX-1 e 12-lipossigenasi (inibizione dedotta dalla riduzione dei loro prodotti, non da un saggio sull'enzima isolato). Modello: provetta, estratto.",
         "fonti": [
           "beara2014"
         ]
@@ -109,7 +109,8 @@
         "sintesi": "Estratti di T. magnatum e T. aestivum: attività antiossidante moderata in entrambi; solo T. magnatum inibisce COX-1 e la via 12-LOX. La citotossicità su HeLa, MCF7 e HT-29 degli estratti metanolici non è separata per specie nel riassunto.",
         "fonti": [
           "beara2014"
-        ]
+        ],
+        "onco": true
       },
       {
         "tipo": "in-vitro",
@@ -157,13 +158,13 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Elementi tossici, potenzialmente tossici o allergenici sotto i limiti di legge in campioni italiani e croati.",
+        "testo": "Dato di contaminazione, non effetto avverso: elementi tossici, potenzialmente tossici o allergenici sotto i limiti di legge in campioni di tartufo bianco analizzati.",
         "fonti": [
           "bontempo2020"
         ]
       },
       {
-        "testo": "Radiocesio non rilevabile in dieci corpi fruttiferi dell'Ungheria meridionale.",
+        "testo": "Dato di contaminazione, non effetto avverso: radiocesio non rilevabile in dieci corpi fruttiferi dell'Ungheria meridionale.",
         "fonti": [
           "buntgen2019"
         ]

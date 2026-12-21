@@ -5,11 +5,7 @@
   "sinonimi": [
     {
       "nome": "Macrocybe indica",
-      "nota": "Combinazione nuova proposta nel 2026: la specie sarebbe riclassificata nel genere Macrocybe. I lavori precedenti usano solo Calocybe."
-    },
-    {
-      "nome": "Calocybe indica var. APK2",
-      "nota": "Varietà o ceppo citato in più lavori sui polisaccaridi; non è chiaro se sia distinto."
+      "nota": "Riattribuzione al genere Macrocybe proposta in uno studio del 2026 (portata nomenclaturale da verificare). I lavori precedenti usano solo Calocybe."
     }
   ],
   "nomiComuni": {
@@ -21,17 +17,17 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Ibridi somatici di Pleurotus e Calocybe non sono attribuiti a C. indica pura. Gli studi sui polisaccaridi appartengono in gran parte a un solo gruppo (varietà APK2) e non sono indipendenti. Nanoparticelle prodotte con il fungo non sono effetti del fungo.",
+  "notaTassonomica": "Ibridi somatici di Pleurotus e Calocybe non sono attribuiti a C. indica pura. Gli studi sui polisaccaridi appartengono in gran parte a un solo gruppo (ceppo coltivato indicato come «var. APK2», che non è un sinonimo tassonomico) e non sono indipendenti. Nanoparticelle prodotte con il fungo non sono effetti del fungo.",
   "fontiNota": [
     "razzaq2026",
     "subbiah2015",
     "bandura2021"
   ],
-  "sintesi": "Fungo bianco coltivato nei climi caldi dell'Asia meridionale, noto come «milky mushroom» e consumato come alimento. Gli studi sono tutti preclinici: estratti riducono prostata e PSA nel ratto con iperplasia indotta e i picchi glicemici nel topo; polisaccaridi attivano i macrofagi e mostrano attività su linee tumorali in provetta; una proteina purificata (indicitina) taglia l'RNA ribosomiale. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo bianco coltivato nei climi caldi dell'Asia meridionale, noto come «milky mushroom» e consumato come alimento. Gli studi sono tutti preclinici: estratti riducono peso della prostata e PSA nel ratto con iperplasia indotta e i picchi glicemici nel topo; polisaccaridi attivano i macrofagi e mostrano attività su linee tumorali in provetta; una proteina purificata (indicitina) taglia l'RNA ribosomiale. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti letti (nessun dato sull'habitat selvatico).",
     "substrato": "In coltivazione: paglia di grano e di riso, fibra di cocco, scarti di canna da zucchero e segatura, con rese diverse.",
-    "distribuzione": "Identificata per la prima volta nel Bengala Occidentale (India) e ritrovata nel Tamil Nadu; tipica di regioni tropicali e subtropicali; non coltivata commercialmente in Europa.",
+    "distribuzione": "Identificata per la prima volta nel Bengala Occidentale (India) e ritrovata nel Tamil Nadu; tipica di regioni tropicali e subtropicali.",
     "coltivazione": "Richiede temperature alte (30-38 °C secondo una rassegna, 28-32 °C secondo un altro studio); durata di conservazione di 5-7 giorni."
   },
   "partiUsate": [
@@ -100,7 +96,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Indicitina",
         "classe": "Proteina (ribonucleasi)",
-        "note": "Enzima di circa 28 kDa che inibisce la sintesi proteica in provetta (IC50 1,05 × 10^-6 M) tagliando il loop α-sarcina-ricina dell'RNA ribosomiale 28S; citotossica sulla linea Raji. Proteina purificata, non il fungo intero.",
+        "note": "Enzima di circa 28 kDa che inibisce la sintesi proteica in provetta (IC50 1,05 × 10^-6 M) tagliando il ansa α-sarcina-ricina dell'RNA ribosomiale 28S; citotossica sulla linea Raji. Proteina purificata, non il fungo intero.",
         "fonti": [
           "landi2025"
         ],
@@ -118,7 +114,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'indicitina inibisce la sintesi proteica tagliando il loop α-sarcina-ricina dell'RNA ribosomiale 28S. Bersagli molecolari: RNA ribosomiale 28S (loop α-sarcina-ricina). Modello: provetta, proteina purificata, non il fungo intero.",
+        "testo": "L'indicitina inibisce la sintesi proteica tagliando il ansa α-sarcina-ricina dell'RNA ribosomiale 28S. Bersagli molecolari: RNA ribosomiale 28S (ansa α-sarcina-ricina). Modello: provetta, proteina purificata, non il fungo intero.",
         "fonti": [
           "landi2025"
         ],
@@ -167,14 +163,14 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Polisaccaridi su cellule RAW 264.7: maggior fagocitosi e citochine infiammatorie tramite TLR4/MyD88/NF-κB.",
+        "sintesi": "Polisaccaride grezzo su cellule RAW 264.7: maggior fagocitosi e citochine infiammatorie tramite TLR4/MyD88/NF-κB.",
         "fonti": [
           "ghosh2021"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Polisaccaridi e glucani con attività citotossica su linee tumorali (HeLa e altre) e immunostimolante su splenociti e timociti.",
+        "sintesi": "Polisaccaridi e glucani con attività citotossica su linee tumorali e immunostimolante su splenociti e timociti; una frazione proteica antiproliferativa in uno studio su più funghi commestibili.",
         "fonti": [
           "nataraj2022a",
           "nataraj2022b",
@@ -247,7 +243,7 @@
         "onco": true
       }
     ],
-    "note": "Rischio di confusione tassonomica: riclassificazione in Macrocybe e presenza di altre specie di Calocybe. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Rischio di confusione tassonomica: riclassificazione in Macrocybe e presenza di altre specie di Calocybe. Interazioni con farmaci: nessuna documentata nell'uomo, solo le due teoriche elencate (assenza di dati, non di rischio)."
   },
   "termini": [
     "polisaccaridi",
