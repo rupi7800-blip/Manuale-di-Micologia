@@ -118,7 +118,7 @@
         ]
       },
       {
-        "testo": "Nei topi con tumore trapiantato, il polisaccaride purificato LDP agisce tramite il microbiota intestinale (aumento di Lactobacillus e della biosintesi di zeatina mediata dall'adenina) e antagonizza in modo competitivo il recettore A2A, con più attività di linfociti T CD4+ e CD8+; è un modello animale, non umano. Bersagli molecolari: recettore A2A.",
+        "testo": "Nei topi con tumore trapiantato, il polisaccaride purificato LDP agisce tramite il microbiota intestinale (aumento di Lactobacillus e della biosintesi di zeatina mediata dall'adenina) e, secondo gli autori (senza prova diretta dichiarata nel riassunto), la catena porta a un antagonismo competitivo del recettore A2A, con più attività di linfociti T CD4+ e CD8+; è un modello animale, non umano. Bersaglio molecolare (proposto dagli autori): recettore A2A.",
         "fonti": [
           "dong2024-39187112"
         ],
@@ -260,8 +260,7 @@
       {
         "tipo": "teorica",
         "testo": "Nessuna interazione con farmaci documentata nelle fonti lette; non sono state cercate in modo specifico. L'assenza di dati non equivale a sicurezza.",
-        "fonti": [],
-        "onco": true
+        "fonti": []
       }
     ],
     "effettiAvversi": [

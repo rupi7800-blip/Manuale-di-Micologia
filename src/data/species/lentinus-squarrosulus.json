@@ -63,7 +63,7 @@
     "Oncologia: solo esperimenti in provetta su cellule di tumore del polmone; nessun modello tumorale animale né dato sull'uomo, né sul rischio per chi è in chemioterapia.",
     "Studi sull'uomo: nessuno studio randomizzato controllato, osservazionale o caso clinico trovato.",
     "Numero di animali non riportato nei riassunti degli studi sul ratto.",
-    "Altri studi trovati (polisaccaridi, prebiotici in vitro, inibizione di enzimi, enzimi ligninolitici) non sono stati verificati su PubMed e non sono usati.",
+    "Altri studi trovati, in parte usati nelle voci sui meccanismi (glucano, prebiotico in provetta, inibizione di enzimi), non sono stati tutti verificati su PubMed; gli enzimi ligninolitici non sono usati.",
     "Fonti lette solo come riassunto.",
     "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
@@ -112,7 +112,7 @@
         ]
       },
       {
-        "testo": "Nei ratti Sprague-Dawley trattati per 28 giorni con estratto acquoso di micelio a 250 e 500 mg/kg, l'attività della glutatione perossidasi aumenta nel siero e nel fegato, mentre la xantina ossidasi cala con 500 mg/kg. Sono attività enzimatiche misurate, non la prova di un bersaglio diretto. Bersagli molecolari: xantina ossidasi, glutatione perossidasi.",
+        "testo": "Nei ratti Sprague-Dawley trattati per 28 giorni con estratto acquoso di micelio a 250 e 500 mg/kg, l'attività della glutatione perossidasi aumenta nel siero e nel fegato, mentre la xantina ossidasi cala con 500 mg/kg. Sono attività enzimatiche misurate, non la prova di un bersaglio diretto. Bersaglio diretto non dimostrato; attività enzimatiche misurate: xantina ossidasi, glutatione perossidasi.",
         "fonti": [
           "omar2015"
         ]
@@ -130,7 +130,7 @@
         ]
       },
       {
-        "testo": "In provetta, un idrolizzato proteico del fungo (miscela di peptidi sotto 6,5 kDa, non un composto puro) inibisce la tirosinasi come i controlli positivi acido kojico e un peptide di semi di cotogna. Il peptide LILGGSSS, identificato nell'idrolizzato, interagisce con la tirosinasi con legami a idrogeno su residui specifici; il metodo non è descritto nel riassunto. Bersagli molecolari: tirosinasi.",
+        "testo": "In provetta, gli idrolizzati proteici di due specie di Lentinus (L. squarrosulus e L. edodes; miscela di peptidi sotto 6,5 kDa, non un composto puro) inibiscono la tirosinasi come i controlli positivi acido kojico e un peptide di semi di cotogna. Il peptide LILGGSSS, identificato nell'idrolizzato di L. squarrosulus, interagisce con la tirosinasi con legami a idrogeno su residui specifici (il riassunto non descrive il metodo, probabilmente simulazione al calcolatore). Bersagli molecolari: tirosinasi.",
         "fonti": [
           "kriangkrai2024"
         ]

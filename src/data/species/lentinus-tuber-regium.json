@@ -164,7 +164,7 @@
         ]
       },
       {
-        "testo": "In provetta, sulle cellule di mammella MDA-MB-231, la frazione proteica PS60 dello sclerozio (non purificata; separata in tre picchi Q1, Q2 e Q3 per cromatografia) è citotossica con IC50 sotto 1 µg/mL. Le proteine identificate come citotossiche sono una chinesina simile e la cheratina di tipo 1 citoscheletrica: il riassunto non indica il bersaglio di queste proteine, quindi bersagli vuoti. Dato in provetta, non in vivo. La fonte scrive la specie come Pleurotus tuber-regium.",
+        "testo": "In provetta, sulle cellule di mammella MDA-MB-231, la frazione proteica PS60 dello sclerozio (non purificata; separata in tre picchi Q1, Q2 e Q3 per cromatografia) è citotossica con IC50 sotto 1 µg/mL. Le proteine identificate come citotossiche sono una proteina simile alla chinesina e la cheratina di tipo 1 citoscheletrica: il riassunto non indica il bersaglio di queste proteine, quindi bersagli vuoti. Dato in provetta, non in vivo. La fonte scrive la specie come Pleurotus tuber-regium.",
         "fonti": [
           "abdullah2022b"
         ],

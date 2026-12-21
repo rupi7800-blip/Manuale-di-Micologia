@@ -132,7 +132,7 @@
         "slug": "triterpenoidi",
         "nome": "Triterpenoidi irpeksine A-E e altri",
         "classe": "Triterpenoidi",
-        "note": "Isolati dal corpo fruttifero; attività anti-NO indicata solo dal titolo, valori non letti.",
+        "note": "Isolati dal corpo fruttifero; irpeksine A-E: attività anti-NO in macrofagi RAW 264.7 con IC50 da 2,2 a 19,6 µM (riassunto di Tang 2018).",
         "fonti": [
           "tang2018",
           "tang2019"
@@ -195,7 +195,7 @@
         ]
       },
       {
-        "testo": "I tre peptidi isolati (SP1, SP2, SP3) riducono in provetta la proliferazione delle cellule HK-2 indotta da TGF-β1 e nel topo con nefrite cronica riducono proteinuria, azoto ureico e danno renale. Il riassunto non indica il bersaglio a monte della via TGF-β1, quindi bersagli è vuoto. Dato animale, con parte in provetta.",
+        "testo": "Nel topo con nefrite cronica la frazione a basso peso molecolare del corpo fruttifero riduce proteinuria, azoto ureico e danno renale; i tre peptidi isolati dalla frazione (SP1, SP2, SP3) riducono in provetta la proliferazione delle cellule HK-2 indotta da TGF-β1 (il dato sull'animale non riguarda i peptidi singoli). Il riassunto non indica il bersaglio a monte della via TGF-β1, quindi bersagli è vuoto. Dato animale, con parte in provetta.",
         "fonti": [
           "han2020"
         ]
