@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Usnea longissima",
   "autoreTassonomico": "Ach.",
-  "famiglia": "Usneaceae (un altro studio riporta Parmeliaceae: conflitto da verificare)",
+  "famiglia": "Parmeliaceae",
   "sinonimi": [
     {
       "nome": "Dolichousnea longissima",
@@ -16,7 +16,6 @@
   },
   "notaTassonomica": "Lichene, non fungo in senso stretto (simbiosi di fungo e alga). Usnea diffracta è una specie distinta, citata con U. longissima come fonte di acido usnico. Gli studi su Usnea in generale (estratti non separati per specie) non sono attribuiti. L'acido usnico, l'usenamina A e gli altri composti isolati non sono il lichene intero.",
   "fontiNota": [
-    "zhu2017",
     "reddy2019",
     "wang2014-24808732"
   ],
@@ -30,15 +29,7 @@
   "partiUsate": [
     {
       "parte": "Tallo intero",
-      "nota": "Estratti e polisaccaridi (lichenano)."
-    },
-    {
-      "parte": "Estratto in acetato di etile",
-      "nota": "Usato negli studi sui ratti."
-    },
-    {
-      "parte": "Acido usnico e altri metaboliti",
-      "nota": "Composti isolati."
+      "nota": "Estratti (acetato di etile, acqua, etanolo), polisaccaridi e composti isolati."
     }
   ],
   "forme": [
@@ -48,7 +39,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Citata come uso della medicina tradizionale cinese per tosse, dolore, indigestione, ferite e infezioni, da una rassegna moderna; nessun testo classico identificato. Certezza media.",
+      "sintesi": "Citata come uso della medicina tradizionale cinese per tosse, dolore, indigestione, ferite e infezioni, nell'introduzione di uno studio sperimentale moderno; nessun testo classico identificato. Certezza media.",
       "usi": [
         {
           "uso": "Tosse, dolore, indigestione, ferite e infezioni (citazione moderna, senza preparazione né dose)",
@@ -65,15 +56,25 @@
     },
     {
       "tradizione": "locale",
-      "sintesi": "Medicina veterinaria popolare in Columbia Britannica (Canada): trattamento di ascessi e ferite negli animali da reddito, da interviste con 60 partecipanti. Certezza media. Un uso nella medicina tradizionale mongola è indicato nei titoli di due studi, ma i riassunti riportano solo la chimica.",
-      "usi": []
+      "sintesi": "Medicina veterinaria popolare in Columbia Britannica (Canada): il lichene è usato per ascessi e ferite dei ruminanti, secondo interviste con 60 partecipanti. Certezza media. Un uso nella medicina tradizionale mongola è indicato nel titolo di uno studio, ma il riassunto riporta solo la chimica.",
+      "usi": [
+        {
+          "uso": "Ascessi e ferite dei ruminanti (medicina veterinaria popolare)",
+          "aree": [
+            "cutaneo"
+          ],
+          "fonti": [
+            "lans2007"
+          ]
+        }
+      ]
     }
   ],
   "lacune": [
-    "Uso tradizionale: nessun testo classico identificato; le fonti sono rassegne moderne e uno studio etnoveterinario.",
+    "Uso tradizionale: nessun testo classico identificato; le fonti sono citazioni in studi moderni e uno studio etnoveterinario.",
     "Nomi comuni in italiano, inglese, cinese e giapponese non confermati da fonti.",
     "Studi sull'uomo: nessuno.",
-    "Meccanismi: i dati vengono da composti isolati, polisaccaridi ed estratti; il bersaglio dell'usenamina A è dimostrato per il composto, non per il lichene.",
+    "Meccanismi: i bersagli noti (MYH9, PORIMIN, vie AKT/mTOR/STAT3 e NF-κB/PI3K-Akt) sono dimostrati per composti isolati o polisaccaridi, non per il lichene intero.",
     "Sicurezza: la tossicità dell'acido usnico non è quantificata nel lichene; mancano dati su gravidanza, allattamento, bambini e funzione renale."
   ],
   "ricerca": {
@@ -82,14 +83,14 @@
         "slug": "acidi-lichenici",
         "nome": "Acido usnico",
         "classe": "Dibenzofurano",
-        "note": "Composto principale: 0,045-0,317 g per 100 g di lichene, con resa di estrazione 2,77-5,4%. Associato a epatotossicità.",
+        "note": "Composto principale del lichene, estratto soprattutto da U. longissima e U. diffracta; associato a epatotossicità.",
         "fonti": [
           "kwong2021"
         ]
       },
       {
         "slug": "acidi-lichenici",
-        "nome": "Usnamine A-F, usone, isousone",
+        "nome": "Usenamine A-F, usone, isousone",
         "classe": "Dibenzofurani",
         "note": "Isolati dal lichene; tre composti inibiscono cellule HepG2 con IC50 6,0-53,3 µM (composti isolati).",
         "fonti": [
@@ -113,7 +114,7 @@
         "slug": "acidi-lichenici",
         "nome": "Acido barbatico, acido evernico, acido diffrattaico",
         "classe": "Depsidi",
-        "note": "Ritrovati nel lichene; l'acido diffrattaico ha effetto pro-apoptotico nei tessuti di conigli con impianti di titanio.",
+        "note": "Ritrovati nel lichene; l'acido diffrattaico, come composto purificato di origine non specificata, ha effetto pro-apoptotico in conigli con impianti di titanio.",
         "fonti": [
           "reddy2019",
           "odabasoglu2012"
@@ -133,7 +134,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'usenamina A inibisce in provetta proliferazione e invasione di cellule di epatocarcinoma (HepG2, SK-HEP-1) e induce apoptosi e autofagia. Bersagli molecolari: miosina-9 (Myosin-9). Modello: provetta, composto isolato, non il lichene.",
+        "testo": "L'usenamina A inibisce in provetta proliferazione e invasione di cellule di epatocarcinoma (HepG2, SK-HEP-1), riduce la via AKT/mTOR/STAT3 e favorisce la degradazione di ID1 tramite proteasoma. Bersagli molecolari: asse di segnale AKT/mTOR/STAT3/ID1; miosina-9 (MYH9) in altre cellule tumorali. Modello: provetta, composto isolato, non il lichene.",
         "fonti": [
           "yang2023",
           "yang2024-38183094"
@@ -141,20 +142,20 @@
         "onco": true
       },
       {
-        "testo": "L'usenamina A su cellule di tumore polmonare inibisce la proliferazione e induce apoptosi, stress del reticolo endoplasmatico e autofagia. Nessun bersaglio molecolare identificato. Modello: provetta, composto isolato.",
+        "testo": "L'usenamina A inibisce la proliferazione di cellule di tumore polmonare e induce apoptosi, stress del reticolo endoplasmatico e autofagia tramite la cascata PERK/eIF2α/ATF4/CHOP. Bersagli molecolari: miosina-9 (MYH9) e cascata PERK/eIF2α/ATF4/CHOP. Modello: provetta e topo con tumore di Lewis, composto isolato, non il lichene.",
         "fonti": [
           "liu2026-42580489"
         ],
         "onco": true
       },
       {
-        "testo": "L'acido usnico causa in provetta stress ossidativo e morte di cellule L02 di fegato umano normale: spiega l'epatotossicità segnalata per i prodotti con acido usnico. Nessun bersaglio molecolare identificato. Modello: provetta, composto isolato.",
+        "testo": "Il (+)-acido usnico causa in provetta morte oncotica di cellule L02 di fegato umano normale e danno epatico nel topo; bersaglio indicato dagli autori: la proteina di membrana PORIMIN. Il dato è coerente con l'epatotossicità segnalata. Modello: provetta e topo, composto isolato.",
         "fonti": [
           "kwong2021"
         ]
       },
       {
-        "testo": "Il polisaccaride USLP riduce la colite da DSS nel topo con ripristino di barriera e microbiota; CSL-0.1 aumenta gli indici di milza e timo e modula le citochine Th1/Th2 in topi immunosoppressi. Nessun bersaglio molecolare identificato. Modello: topo, polisaccaridi.",
+        "testo": "Il polisaccaride USLP riduce la colite da DSS nel topo con ripristino di barriera e microbiota; CSL-0.1 aumenta gli indici di milza e timo e modula le citochine Th1/Th2 in topi immunosoppressi. Vie di segnale (solo USLP): inibizione di NF-κB e PI3K-Akt; per CSL-0.1 nessun bersaglio identificato. Modello: topo, polisaccaridi.",
         "fonti": [
           "zhang2026-42561663",
           "wang2021-33798588"
@@ -211,10 +212,10 @@
         "onco": true
       },
       {
-        "tipo": "in-vitro",
-        "sintesi": "Studio solo al calcolatore su tumore ovarico (docking e simulazioni): nessun dato sperimentale.",
+        "tipo": "animale",
+        "sintesi": "Topi C57BL/6J con tumore polmonare di Lewis sottocutaneo e usenamina A: inibizione della crescita del tumore del 57,20%. Composto isolato, non il lichene.",
         "fonti": [
-          "das2025"
+          "liu2026-42580489"
         ],
         "onco": true
       }
@@ -254,11 +255,12 @@
       "Fonti lette solo come riassunto.",
       "Nessuno studio sull'uomo.",
       "Alcuni studi usano estratti di Usnea non separati per specie e non sono attribuiti.",
-      "L'usenamina A e l'acido usnico sono composti isolati, non il lichene."
+      "L'usenamina A e l'acido usnico sono composti isolati, non il lichene.",
+      "Uno studio solo al calcolatore (docking) sul tumore ovarico non è considerato come prova sperimentale (das2025)."
     ]
   },
   "sicurezza": {
-    "sintesi": "L'acido usnico è associato a epatotossicità: la FDA ha ricevuto oltre 20 segnalazioni di epatite e insufficienza epatica dopo l'uso di prodotti con acido usnico (non del lichene in sé). Nel ratto l'estratto in acetato di etile non ha causato effetti letali fino a 2000 mg/kg.",
+    "sintesi": "L'acido usnico è associato a epatotossicità: secondo lo studio sulla sua tossicità, la FDA ha ricevuto oltre 20 segnalazioni di epatite e insufficienza epatica dal 2000 (riferite a prodotti con acido usnico, non al lichene in sé). Nel ratto l'estratto in acetato di etile non ha causato effetti letali fino a 2000 mg/kg.",
     "controindicazioni": [
       {
         "testo": "Epatotossicità dell'acido usnico, composto principale del lichene (cellule L02 e topi); prudenza con malattie del fegato.",
@@ -290,20 +292,13 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Epatotossicità documentata per l'acido usnico (cellule L02 e topi); i derivati fotodegradati hanno un profilo di tossicità migliore.",
+        "testo": "Epatotossicità documentata per l'acido usnico (cellule L02 e topi).",
         "fonti": [
-          "kwong2021",
-          "kwong2020-32092663"
-        ]
-      },
-      {
-        "testo": "Nessuna tossicità acuta letale fino a 2000 mg/kg dell'estratto in acetato di etile nel ratto.",
-        "fonti": [
-          "mammadov2019"
+          "kwong2021"
         ]
       }
     ],
-    "note": "Il lichene accumula inquinanti e si usa come bioindicatore: la qualità della raccolta influisce sul rischio. La quantità di acido usnico nel prodotto finale dipende dall'estrazione. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "La quantità di acido usnico nel prodotto finale dipende dall'estrazione. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "lichene",

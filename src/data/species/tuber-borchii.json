@@ -44,7 +44,7 @@
   "partiUsate": [
     {
       "parte": "Ascomi (corpi fruttiferi)",
-      "nota": "Proteine e estratti testati in provetta."
+      "nota": "Estratti testati in provetta; proteoma analizzato per il riconoscimento della specie."
     },
     {
       "parte": "Micelio in fermentazione sommersa",
@@ -62,7 +62,7 @@
     "Nomi in cinese e giapponese non confermati da fonti.",
     "Studi sull'animale e sull'uomo: nessuno.",
     "Oncologia: un solo studio in provetta su un tipo di cellule; nessun dato sull'animale.",
-    "Meccanismi: nessun bersaglio molecolare identificato, solo marcatori misurati.",
+    "Meccanismi: l'unica via indicata è quella di p53, in provetta e su un solo tipo di cellule; nessun bersaglio diretto identificato.",
     "Sicurezza: nessun dato di tossicità umana, dose o esposizione."
   ],
   "ricerca": {
@@ -97,7 +97,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Gli estratti riducono la proliferazione di cellule HCT 116 per apoptosi. Nessun bersaglio molecolare identificato; marcatori misurati: caspasi 3 e 9, p53 nucleare, geni PUMA e NOXA, p-ERK1/2. Concentrazioni e tempi non riportati nel riassunto. Modello: provetta, estratto.",
+        "testo": "Gli estratti riducono la proliferazione di cellule HCT 116 per apoptosi. Via di segnale indicata dagli autori: attivazione della via di p53 (geni PUMA e NOXA); marcatori misurati: caspasi 3 e 9, p-ERK1/2. Concentrazioni e tempi non riportati nel riassunto. Modello: provetta, estratto.",
         "fonti": [
           "carinci2025"
         ],
@@ -171,10 +171,8 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Nessun effetto avverso umano documentato; assenza di tossicità nel lievito in provetta.",
-        "fonti": [
-          "shah2021"
-        ]
+        "testo": "Nessun effetto avverso umano documentato.",
+        "fonti": []
       }
     ],
     "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."

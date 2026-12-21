@@ -14,10 +14,7 @@
   ],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "Root rot fungus",
-      "Butt rot fungus"
-    ],
+    "en": [],
     "zh": [],
     "ja": []
   },
@@ -25,8 +22,7 @@
   "fontiNota": [
     "linzer2008",
     "baral2016",
-    "prietorecio2012",
-    "poldmaa2019"
+    "prietorecio2012"
   ],
   "sintesi": "Patogeno forestale delle conifere, causa di marciume radicale e del tronco in Eurasia e Nord America. Non è un fungo commestibile né ha usi tradizionali. Gli unici dati medici sono due studi preclinici dello stesso gruppo: un estratto metanolico riduce cellule di tumore del colon DLD-1 e la crescita di xenotrapianti nel topo, anche con 5-fluorouracile. Nessuno studio sull'uomo.",
   "ecologia": {
@@ -37,7 +33,7 @@
   },
   "partiUsate": [
     {
-      "parte": "Micelio o colture",
+      "parte": "Parte non specificata",
       "nota": "Estratto metanolico usato negli studi su topi e cellule; la parte del fungo non è specificata nei riassunti."
     }
   ],
@@ -47,7 +43,7 @@
   "tradizioni": [],
   "lacune": [
     "Uso tradizionale: nessun uso in nessuna tradizione; non è descritto come commestibile.",
-    "Nomi comuni in italiano, cinese e giapponese non confermati da fonti; famiglia da confermare.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese non confermati da fonti; famiglia da confermare.",
     "Studi sull'uomo: nessuno.",
     "Oncologia: solo due studi preclinici dello stesso gruppo, senza numero di animali né dosi nei riassunti.",
     "Meccanismi: nessun bersaglio molecolare identificato; sono misurati marcatori dell'apoptosi.",
@@ -57,8 +53,8 @@
     "composti": [
       {
         "slug": "metaboliti-fungini",
-        "nome": "Fomannoxin",
-        "classe": "Benzoidrofurano (fitotossina)",
+        "nome": "Fomannoxina",
+        "classe": "Diidrobenzofurano (fitotossina)",
         "note": "Metabolita tossico prodotto dal fungo; tossico per le piante e inibitore di basidiomiceti; trasformato da streptomiceti del suolo.",
         "fonti": [
           "horlacher2013"
@@ -66,7 +62,7 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Fomajorin S",
+        "nome": "Fomajorina S",
         "classe": "Metabolita tossico",
         "note": "Citato come metabolita tossico del fungo; la struttura essenziale per la tossicità è un acido indan-2-carbossilico.",
         "fonti": [
@@ -135,7 +131,7 @@
       "Fonti lette solo come riassunto.",
       "Nessuno studio sull'uomo.",
       "I due studi antitumorali sono dello stesso gruppo e non specificano la specie del complesso.",
-      "Le tossine note (fomannoxin e altri) agiscono su piante, funghi e muschi, non su mammiferi."
+      "Le tossine note (fomannoxina e altre) sono studiate su piante e funghi; effetti sui mammiferi non studiati."
     ]
   },
   "sicurezza": {
@@ -165,14 +161,8 @@
         "testo": "Tossicità acuta da lieve a moderata nel topo con estratto metanolico; dosi e parametri non riportati.",
         "fonti": [
           "sadowska2020"
-        ]
-      },
-      {
-        "testo": "Fitotossicità di fomannoxin e altri metaboliti su piante, funghi e muschi; non documentata su mammiferi.",
-        "fonti": [
-          "horlacher2013",
-          "hansson2012"
-        ]
+        ],
+        "onco": true
       }
     ],
     "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."

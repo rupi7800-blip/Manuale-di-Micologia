@@ -6,10 +6,6 @@
     {
       "nome": "Tuber uncinatum",
       "nota": "Sinonimo secondo due studi molecolari (ITS e analisi filogenetica); nel commercio il morfotipo uncinatum è spesso indicato a parte."
-    },
-    {
-      "nome": "Tuber mesentericum",
-      "nota": "Non è un sinonimo: specie sorella, distinta per test molecolari."
     }
   ],
   "nomiComuni": {
@@ -21,25 +17,27 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Dati su T. melanosporum, T. magnatum, Terfezia claveryi e sui tartufi cinesi non sono attribuiti a questa scheda. Gli studi su polisaccaridi da fermentazione con più specie di Tuber non indicano con chiarezza la sola T. aestivum.",
+  "notaTassonomica": "Tuber mesentericum non è un sinonimo ma una specie sorella, distinta per test molecolari. Dati su T. melanosporum, T. magnatum, Terfezia claveryi e sui tartufi cinesi non sono attribuiti a questa scheda. Gli studi su polisaccaridi da fermentazione con più specie di Tuber non indicano con chiarezza la sola T. aestivum.",
   "fontiNota": [
-    "weden2005",
-    "paolocci2004",
-    "gryndler2011",
-    "perlinskalenart2020",
-    "buntgen2021",
-    "stobbe2013",
-    "gryndler2014",
     "alvarezlafuente2018",
+    "buntgen2021",
+    "gryndler2011",
+    "gryndler2014",
+    "murat2018",
     "ori2020",
-    "murat2018"
+    "ori2021",
+    "paolocci2004",
+    "perlinskalenart2020",
+    "rosagruszecka2017",
+    "stobbe2013",
+    "weden2005"
   ],
   "sintesi": "Tartufo estivo europeo, ipogeo ed ectomicorrizico, apprezzato in cucina e coltivato su querce e nocciolo. L'uso storico documentato è alimentare (Polonia dal Seicento); nessun uso medicinale dettagliato. Gli studi biologici sono pochissimi e di provetta: un polisaccaride antiossidante su cellule intestinali di maiale e estratti su cellule Caco-2. Nessuno studio sull'uomo; il rischio descritto riguarda la frode alimentare.",
   "ecologia": {
     "habitat": "Fungo ipogeo ectomicorrizico; in Germania meridionale i corpi fruttiferi crescono da inizio estate fino al tardo inverno successivo (73 esemplari di 0,1-103,2 g).",
     "substrato": "Simbiosi con piante ospiti: querce e nocciolo come ospiti principali in coltivazione, Carpinus betulus (con colonizzazione anche di radici non ospiti vicine), Castanea sativa in vivaio, Arbutus unedo in serra.",
     "distribuzione": "Europa: Italia, Polonia, Slovenia, Germania, Spagna.",
-    "coltivazione": "Possibile con piantine micorrizate messe a dimora in terreni adatti (querce, nocciolo); impianti sperimentali anche con castagno; in Polonia primo corpo fruttifero da impianto."
+    "coltivazione": "Possibile con piantine micorrizate messe a dimora in terreni adatti (querce, nocciolo); impianti sperimentali anche con castagno; in Polonia primo corpo fruttifero da impianto. Il passaggio delle spore nell'intestino delle limacce ne libera le spore e migliora la micorrizazione delle querce."
   },
   "partiUsate": [
     {
@@ -80,7 +78,7 @@
         "slug": "steroli",
         "nome": "Steroli fungini, acidi grassi e composti aromatici",
         "classe": "Lipidi e aromi",
-        "note": "Frazione in etanolo con steroli fino al 12,5%; l'acqua ad alta temperatura dà frazioni ricche di polisaccaridi (fino al 68%); brassicasterolo fra gli steroli di cinque specie di Tuber.",
+        "note": "Frazione in etanolo con steroli fino al 12,5%; l'acqua ad alta temperatura dà frazioni ricche di polisaccaridi (fino al 68%).",
         "fonti": [
           "tejedorcalvo2022",
           "tejedorcalvo2023"
@@ -112,16 +110,9 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Fra dieci specie di Tuber e Terfezia T. aestivum mostra solo una lieve inibizione della crescita batterica; l'attività antiproliferativa del riassunto riguarda altre specie.",
+        "sintesi": "Fra dieci specie di Tuber e Terfezia T. aestivum mostra solo una lieve inibizione della crescita batterica.",
         "fonti": [
           "tejedor2021"
-        ]
-      },
-      {
-        "tipo": "animale",
-        "sintesi": "Spore fatte passare nell'intestino di lumache e topi: la digestione libera le spore e migliora la micorrizazione delle querce. Non è uno studio farmacologico.",
-        "fonti": [
-          "ori2021"
         ]
       }
     ],
@@ -137,9 +128,8 @@
     "sintesi": "Nessuna tossicità, allergia o interazione descritta nell'uomo. Il rischio documentato è la frode alimentare, per confusione con altre specie di pregio.",
     "controindicazioni": [
       {
-        "testo": "Rischio di frode: T. aestivum viene confusa con T. uncinatum e con specie di maggior valore (T. melanosporum, T. magnatum); per riconoscerla servono PCR specifica, spettroscopia FT-NIR (accuratezza 99% fra T. melanosporum e T. aestivum), proteomica, aromi e isotopi.",
+        "testo": "Rischio di frode: T. aestivum (compreso il morfotipo uncinatum) viene scambiata con specie di maggior valore; per riconoscerla servono spettroscopia FT-NIR (accuratezza 99% fra T. melanosporum e T. aestivum), proteomica, aromi e isotopi.",
         "fonti": [
-          "gryndler2011",
           "segelke2020-32668805",
           "krosser2021",
           "strojnik2020",
@@ -154,13 +144,11 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Nessun effetto avverso umano segnalato nelle fonti lette. Dato di conservazione: l'irraggiamento con elettroni a 1,5-2,5 kGy riduce i batteri e porta la conservazione da 21 a 42 giorni a 4 °C; sui campioni a 1,5 kGy compaiono lieviti dopo 28 giorni.",
-        "fonti": [
-          "rivera2011"
-        ]
+        "testo": "Nessun effetto avverso umano segnalato nelle fonti lette.",
+        "fonti": []
       }
     ],
-    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Conservazione: l'irraggiamento con elettroni a 1,5-2,5 kGy riduce i batteri e porta la conservazione da 21 a 42 giorni a 4 °C; sui campioni a 1,5 kGy compaiono lieviti dopo 28 giorni (rivera2011). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "polisaccaridi",

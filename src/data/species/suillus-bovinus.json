@@ -1,13 +1,8 @@
 {
   "nomeScientifico": "Suillus bovinus",
-  "autoreTassonomico": "(L.) Roussel (autore da confermare)",
+  "autoreTassonomico": "(L.) Roussel (in uno studio compare la forma «(Pers.) Kuntze»; da confermare)",
   "famiglia": "da confermare (ordine Boletales)",
-  "sinonimi": [
-    {
-      "nome": "Suillus bovinus (Pers.) Kuntze",
-      "nota": "Forma di autore presente in uno studio; sinonimia da confermare."
-    }
-  ],
+  "sinonimi": [],
   "nomiComuni": {
     "it": [],
     "en": [],
@@ -64,7 +59,7 @@
       },
       {
         "slug": "pigmenti-fungini",
-        "nome": "Acidi atromentico, variegatico e xerocomico (derivati dell'acido pulvinico)",
+        "nome": "Acidi atromentico, variegatico e xerocomico (isolati da Boletus calopus e S. bovinus; origine di ciascun acido da verificare)",
         "classe": "Pigmenti",
         "note": "IC50 su CYP3A4: 65,1 µM (atromentico), 2,2 µM (variegatico), 2,4 µM (xerocomico); inibizione non specifica su più CYP.",
         "fonti": [
@@ -92,7 +87,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Gli acidi variegatico e xerocomico inibiscono in provetta il citocromo CYP3A4. Bersagli molecolari: CYP3A4 (enzima metabolizzante). Modello: provetta, composti isolati.",
+        "testo": "Gli acidi variegatico e xerocomico inibiscono in provetta il citocromo CYP3A4. Bersagli molecolari: CYP3A4 (enzima metabolizzante). Modello: provetta, composti isolati da Boletus calopus e S. bovinus (origine di ciascun acido da verificare).",
         "fonti": [
           "huang2009"
         ]
@@ -160,7 +155,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "L'inibizione in provetta del CYP3A4 da parte di acidi variegatico e xerocomico suggerisce una possibile interazione cibo-farmaco, non dimostrata nell'uomo.",
+        "testo": "L'inibizione in provetta del CYP3A4 da parte di acidi variegatico e xerocomico suggerisce una possibile interazione cibo-farmaco, non dimostrata nell'uomo. Gli acidi sono stati isolati da Boletus calopus e S. bovinus.",
         "fonti": [
           "huang2009"
         ]
@@ -168,19 +163,11 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Dato di contaminazione, non effetto avverso: mercurio 0,10-0,79 mg/kg di sostanza secca nel cappello e 0,083-0,51 nel gambo; per gli autori un pasto di 300 g da zone di fondo dà una dose ben sotto la dose settimanale tollerabile.",
-        "fonti": [
-          "saba2016-27068912"
-        ]
-      },
-      {
-        "testo": "Dato di contaminazione, non effetto avverso: contenuto di metalli del gruppo del platino fra i più alti dei funghi epigei raccolti (0,37 mg/kg di sostanza secca).",
-        "fonti": [
-          "mleczek2016"
-        ]
+        "testo": "Nessun effetto avverso documentato.",
+        "fonti": []
       }
     ],
-    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Contaminazione (non effetti avversi): mercurio 0,10-0,79 mg/kg di sostanza secca nel cappello e 0,083-0,51 nel gambo (per gli autori un pasto di 300 g da zone di fondo dà una dose ben sotto la dose settimanale tollerabile); metalli del gruppo del platino fra i più alti dei funghi epigei raccolti (0,37 mg/kg). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "polisaccaridi",
