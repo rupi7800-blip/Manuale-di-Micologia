@@ -134,7 +134,7 @@
         "onco": true
       },
       {
-        "testo": "Il polisaccaride proteoglicano TPG-1, isolato dall'estratto acquoso e dichiarato purificato, attiva i macrofagi RAW264.7 attraverso TLR4, con attivazione di NF-κB e MAPK; in provetta. Nei topi nudi con tumore epatico (HepG2) l'effetto antitumorale è attribuito in parte a questa via. Il riassunto designa la specie come Trametes robiniophila Murr. (Huaier). Bersagli molecolari: TLR4, NF-κB, MAPK.",
+        "testo": "Il polisaccaride proteoglicano TPG-1, isolato dall'estratto acquoso e dichiarato purificato, attiva i macrofagi RAW264.7 attraverso TLR4, con attivazione di NF-κB e MAPK; in provetta. Nei topi nudi con xenotrapianto di epatoma umano HepG2 e nei topi con tumore H22 il composto riduce la crescita tumorale; secondo gli autori l'effetto è dovuto in parte a questa via immunitaria. Il riassunto designa la specie come Trametes robiniophila Murr. (Huaier). Bersagli molecolari: TLR4, NF-κB, MAPK.",
         "fonti": [
           "yang2019"
         ],
@@ -155,7 +155,7 @@
         "onco": true
       },
       {
-        "testo": "Un estratto acquoso di Huaier (non dichiarato purificato) sensibilizza le cellule con mTOR attivato a rapamicina e cisplatino attraverso l'attivazione della via mTOR; in provetta e in topi con tumore. La fonte designa la specie come Trametes robiniophila Murr. (Huaier). La direzione dell'effetto su mTOR va confermata nel testo completo: vedi daVerificare. Bersagli molecolari: mTOR.",
+        "testo": "Un estratto acquoso di Huaier (non dichiarato purificato) sensibilizza le cellule con mTOR attivato a rapamicina e cisplatino attraverso l'attivazione della via mTOR; in provetta e in topi con tumore. La fonte designa la specie come Trametes robiniophila Murr. (Huaier). Bersagli molecolari: mTOR.",
         "fonti": [
           "hu2016"
         ],
@@ -183,7 +183,7 @@
         "onco": true
       },
       {
-        "testo": "L'estratto di Huaier granulato (non dichiarato purificato) riduce l'espressione di MTDH e l'attivazione di JAK2/STAT3 e MAPK nelle cellule di carcinoma polmonare A549 e NCI-H1650, aumenta il rapporto Bax/Bcl-2 e attiva la caspasi-3; solo in provetta. Il riassunto usa «Huaier Granule extract» senza nome botanico. Bersagli molecolari: MTDH, JAK2, STAT3, MAPK, Bcl-2, caspasi-3.",
+        "testo": "L'estratto di Huaier granulato (non dichiarato purificato) riduce l'espressione di MTDH e l'attivazione di JAK2/STAT3 e MAPK nelle cellule di carcinoma polmonare A549 e NCI-H1650, aumenta il rapporto Bax/Bcl-2 e attiva la caspasi-3; solo in provetta. Il riassunto usa «Huaier Granule extract» senza nome botanico. Bersagli molecolari: MTDH, JAK2, STAT3, MAPK. Bcl-2 e caspasi-3 sono marcatori di apoptosi misurati.",
         "fonti": [
           "chen2018b"
         ],

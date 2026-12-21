@@ -82,7 +82,7 @@
         "onco": true
       },
       {
-        "testo": "L'acido trametenolico B, composto isolato dal fungo (non il fungo intero), agisce sulla via PI3K/Akt/mTOR e sull'apoptosi mitocondriale: in provetta, su cellule SH-SY5Y sottoposte a privazione di ossigeno e glucosio, riduce Bax e le caspasi-3 e -9 attivate e aumenta Bcl-2. Nei ratti con ischemia e riperfusione cerebrale, il composto riduce anche l'espressione di miR-10a (un microRNA, non una proteina). Gli stessi effetti sono descritti sia in provetta sia nel ratto. Dati preclinici, non umani. Bersagli molecolari: PI3K (PIK3CA), Akt, mTOR, Bcl-2, Bax, caspasi-9, caspasi-3.",
+        "testo": "L'acido trametenolico B, composto isolato dal fungo (non il fungo intero), agisce sulla via PI3K/Akt/mTOR e sull'apoptosi mitocondriale: in provetta, su cellule SH-SY5Y sottoposte a privazione di ossigeno e glucosio, riduce Bax e le caspasi-3 e -9 attivate e aumenta Bcl-2. Nei ratti con ischemia e riperfusione cerebrale, il composto riduce anche l'espressione di miR-10a (un microRNA, non una proteina). Gli stessi effetti sono descritti sia in provetta sia nel ratto. Dati preclinici, non umani. Bersagli molecolari: PI3K, Akt, mTOR (via). Bax, Bcl-2 e caspasi sono marcatori di apoptosi misurati.",
         "fonti": [
           "wang2019"
         ]

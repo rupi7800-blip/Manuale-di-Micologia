@@ -70,7 +70,7 @@
         "onco": true
       },
       {
-        "testo": "Nei topi Swiss albini con carcinoma ascitico di Ehrlich, un estratto acquoso (dosi non riportate nel riassunto) riduce il volume tumorale e aumenta la sopravvivenza. Il riassunto collega l'effetto a un miglior stato antiossidante (meno perossidazione lipidica; più glutatione, catalasi e superossido dismutasi), ma non indica un bersaglio molecolare a monte: catalasi e superossido dismutasi sono marcatori misurati, quindi l'elenco dei bersagli è vuoto. Dato in vivo sull'estratto grezzo, non su un composto purificato; non è un'indicazione d'uso.",
+        "testo": "Nei topi Swiss albini con carcinoma ascitico di Ehrlich, un estratto acquoso (dosi non riportate nel riassunto) riduce il volume tumorale e aumenta la sopravvivenza. Il riassunto collega l'effetto a un miglior stato antiossidante (meno perossidazione lipidica; più glutatione, catalasi e superossido dismutasi), ma non indica un bersaglio molecolare a monte: catalasi e superossido dismutasi sono marcatori misurati, quindi nessun bersaglio molecolare identificato. Dato in vivo sull'estratto grezzo, non su un composto purificato; non è un'indicazione d'uso.",
         "fonti": [
           "mondal2016"
         ],
@@ -83,13 +83,13 @@
         ]
       },
       {
-        "testo": "Estratto grezzo di esemplari raccolti in Nigeria (solvente non indicato nel riassunto): in provetta, a 2 mg/mL, mostra un effetto di cattura del radicale superossido descritto come migliore. Il riassunto non dà un bersaglio molecolare, quindi l'elenco dei bersagli è vuoto. Dato chimico in provetta, non sull'uomo.",
+        "testo": "Estratto grezzo di esemplari raccolti in Nigeria (solvente non indicato nel riassunto): in provetta, a 2 mg/mL, mostra un effetto di cattura del radicale superossido descritto come migliore. Il riassunto non dà un bersaglio molecolare, quindi nessun bersaglio molecolare identificato. Dato chimico in provetta, non sull'uomo.",
         "fonti": [
           "oyetayo2009"
         ]
       },
       {
-        "testo": "Un'emolisina proteica (lipoproteina) purificata dal micelio coltivato di T. clypeatus (come scritto nel riassunto) lisa i globuli rossi in provetta; eliminando i lipidi si perde l'attività emolitica. Il riassunto ipotizza, senza dimostrarlo, un'interazione con i fosfolipidi delle cellule del sangue; la specie dei globuli rossi non è indicata. Il bersaglio non è identificato come proteina, quindi l'elenco dei bersagli è vuoto. Dato di tossicità in provetta, utile per la sicurezza; non è un'indicazione d'uso.",
+        "testo": "Un'emolisina proteica (lipoproteina) purificata dal micelio coltivato di T. clypeatus (come scritto nel riassunto) lisa i globuli rossi in provetta; eliminando i lipidi si perde l'attività emolitica. Il riassunto ipotizza, senza dimostrarlo, un'interazione con i fosfolipidi delle cellule del sangue; la specie dei globuli rossi non è indicata. Il bersaglio non è identificato come proteina, quindi nessun bersaglio molecolare identificato. Dato di tossicità in provetta, utile per la sicurezza; non è un'indicazione d'uso.",
         "fonti": [
           "khowala1993"
         ]
