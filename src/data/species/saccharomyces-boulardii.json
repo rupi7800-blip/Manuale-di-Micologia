@@ -36,7 +36,8 @@
     "Molte metanalisi su diarrea e infezioni riuniscono più probiotici (batteri e lieviti): il contributo specifico di S. boulardii non è sempre separabile.",
     "Fungemia: nello studio di Wombwell 2021 i metodi di laboratorio non distinguono S. cerevisiae da S. boulardii; l'attribuzione dei casi al probiotico è spesso indiretta.",
     "Malattie infiammatorie croniche intestinali e interazioni con antimicotici: nessuno studio specifico letto.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [],
@@ -51,6 +52,56 @@
         "testo": "In vitro, la co-coltura con S. boulardii CNCM I-745 riduce il biofilm di Clostridioides difficile; secondo il riassunto l'effetto richiede il contatto diretto e non si osserva con S. cerevisiae.",
         "fonti": [
           "lacotte2022"
+        ]
+      },
+      {
+        "testo": "Nei topi sensibili al glutine e con HLA-DQ8, S. boulardii CNCM I-745 attiva la via del recettore AhR (recettore degli idrocarburi arilici) e migliora l'immunopatologia da glutine. Il riassunto descrive anche un aumento della capacità del microbiota di pazienti con celiachia di attivare AhR, senza specificare il metodo. Studio preclinico, nessuna indicazione d'uso. Bersagli molecolari: AhR (recettore degli idrocarburi arilici).",
+        "fonti": [
+          "kan2026"
+        ]
+      },
+      {
+        "testo": "Il lievito è stato identificato come attivatore costante del recettore AhR in uno screening di probiotici commerciali (il metodo di screening non è descritto nel riassunto). Nei topi con tumore del colon-retto sottocutaneo, la somministrazione orale di S. boulardii rallenta la crescita dei tumori già stabiliti; gli indoli plasmatici agonisti di AhR aumentano, ma il riassunto non li attribuisce al solo lievito, perché intervengono anche il microbiota. Studio preclinico, nessuna indicazione d'uso. Bersagli molecolari: AhR (recettore degli idrocarburi arilici).",
+        "fonti": [
+          "vaaben2026"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi con asma indotta da ovalbumina, S. boulardii riduce l'espressione di Cyba e inibisce la via di segnalazione IL-17 nei tessuti intestinale e polmonare, con meno piroptosi; il riassunto non indica il ceppo. Nelle cellule bronchiali BEAS-2B in provetta, il ruolo di Cyba e IL-17 nella piroptosi è dimostrato senza il lievito; in vivo il knockdown di Cyba blocca l'attivazione degli inflammasomi NLRP3 e NLRC4 indotta da IL-17. Bersagli molecolari: Cyba, via di segnalazione IL-17, inflammasoma NLRP3, inflammasoma NLRC4.",
+        "fonti": [
+          "chen2025-40746031"
+        ]
+      },
+      {
+        "testo": "Nei topi con colite indotta da DSS, il supernatante di coltura di S. boulardii (SbS, non il lievito intero) attiva FXR (recettore farnesoide X) e riduce l'inflammasoma NLRP3 e la caspasi-1 clivata nei macrofagi intestinali, con meno piroptosi. In provetta, nei macrofagi, lo stesso effetto è annullato dall'inibitore di FXR guggulsterone, che conferma il ruolo di FXR. La fonte designa la specie come Saccharomyces boulardii (Sb). Bersagli molecolari: FXR (recettore farnesoide X), inflammasoma NLRP3, caspasi-1.",
+        "fonti": [
+          "yang2025-40065908"
+        ]
+      },
+      {
+        "testo": "In cellule Caco-2 (adenocarcinoma del colon umano) in provetta, i metaboliti di S. boulardii (SBM, frazione non purificata) inducono apoptosi e riducono l'espressione dei geni di survivina e NF-κB. La fonte designa il lievito come Saccharomyces cerevisiae var. boulardii. Il riassunto non dice se la riduzione di NF-κB sia la causa dell'apoptosi; nessuna indicazione d'uso. Bersagli molecolari: survivina, NF-κB.",
+        "fonti": [
+          "pakbin2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei ratti con amiloidogenesi indotta da LPS, S. boulardii riduce i livelli di APP e modula la via di BACE1 (beta-secretasi) e dell'Aβ, migliorando la memoria. Studio preclinico su ratti: il riassunto non riporta il numero di animali. Bersagli molecolari: APP (proteina precursore dell'amiloide), BACE1 (beta-secretasi).",
+        "fonti": [
+          "mohammadi2025"
+        ]
+      },
+      {
+        "testo": "Nei ratti Wistar con crisi indotte da PTZ, S. boulardii riduce la neuroinfiammazione e lo stress ossidativo e abbassa i livelli ippocampali di MMP-9 (metalloproteinasi 9). Il BDNF è misurato, ma nel riassunto non è dimostrato come bersaglio; l'attribuzione del meccanismo è un'affermazione degli autori. Bersagli molecolari: MMP-9 (metalloproteinasi 9).",
+        "fonti": [
+          "mirzababaei2025"
+        ]
+      },
+      {
+        "testo": "In modelli di microbiota in provetta (MiPro e SHIME) e in cellule immunitarie umane e mucosa intestinale ex vivo, S. boulardii CNCM I-745 stabilizza la biomassa batterica sotto amoxicillina-acido clavulanico e ripristina la produzione di metaboliti immunoregolatori. Il bersaglio molecolare non è identificato nel riassunto: l'effetto è indiretto, mediato dal microbiota.",
+        "fonti": [
+          "huang2025-41200858"
         ]
       }
     ],

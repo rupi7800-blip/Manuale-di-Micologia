@@ -129,7 +129,8 @@
     "Molti effetti sono attribuiti a formule di più erbe (Wuling San, Oryeongsan, Injinoryeong-San, Chorei-to): non separabili dal solo Polyporus.",
     "Sicurezza in gravidanza, nei bambini e nell'insufficienza renale: nessun dato.",
     "Un riassunto sul cancro riporta nel titolo la mammella e nel testo il carcinoma laringeo: da verificare.",
-    "Fonti lette solo come riassunto; alcuni riassunti sono troncati."
+    "Fonti lette solo come riassunto; alcuni riassunti sono troncati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -192,6 +193,50 @@
         "fonti": [
           "luo2024",
           "tan2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel topo con steatoepatite indotta da dieta MCD, il β-glucano (1,3/1,6) PUP, isolato dalla specie (grado di purificazione non descritto nel riassunto), agisce sull'asse microbiota intestinale, sali biliari (BSH) e FXR: ripristina la segnalazione FXR-FGF15 intestinale e FXR-SHP epatica e riduce CYP7A1. L'effetto scompare dopo deplezione del microbiota con antibiotici. Modello animale. Bersagli molecolari: FXR (recettore nucleare), CYP7A1 (enzima), FGF15 (proteina), SHP (proteina).",
+        "fonti": [
+          "gao2027"
+        ]
+      },
+      {
+        "testo": "Nel topo con artrite da collagene, il polisaccaride PUP (estratto dalla specie; grado di purificazione non descritto) riduce l'infiammazione articolare e i mediatori infiammatori inibendo le vie Wnt/β-catenina e NF-κB. Il riassunto non indica bersagli molecolari specifici a monte di queste vie. Modello animale. Bersagli molecolari: via NF-κB (via di segnalazione), via Wnt/β-catenina (via di segnalazione).",
+        "fonti": [
+          "zheng2025"
+        ]
+      },
+      {
+        "testo": "Nei ratti con ostruzione ureterale unilaterale, la polyporusterone A (PPA), composto purificato dalla specie con isolamento guidato dall'attività, riduce nel rene la segnalazione del recettore AhR e la via Wnt1/β-catenina. Lo stesso effetto è stato osservato in provetta su cellule HK-2 trattate con PPA, dove il silenziamento di AhR attenua in parte l'inibizione. Nell'uomo lo studio ha misurato solo metaboliti nel siero di pazienti, non il meccanismo. Modello animale, con verifica in provetta. Bersagli molecolari: AhR (recettore), via Wnt1/β-catenina (via di segnalazione).",
+        "fonti": [
+          "liu2026-41862737"
+        ]
+      },
+      {
+        "testo": "Quattro composti purificati dalla specie (polyporusterone A e B, ergosta-4,6,8(14),22-tetraen-3-one, ergosta-7,22-dien-3-one) mostrano in provetta alta affinità per la xantina ossidasi, con cinetica enzimatica e docking molecolare. Non si tratta della specie intera e il riassunto non riporta valori di IC50. Dati in provetta. Bersagli molecolari: xantina ossidasi (enzima).",
+        "fonti": [
+          "liu2024-37798938"
+        ]
+      },
+      {
+        "testo": "Nei topi con iperuricemia indotta, la frazione attiva di P. umbellatus (eluato con etanolo 95%, non un composto purificato) riduce acido urico sierico e urinario, creatinina e azoto ureico. Il riassunto indica come possibili meccanismi l'inibizione dell'attività della xantina ossidasi e la regolazione dei trasportatori renali URAT1 e OAT1. Gli ergosteroli dell'eluato (ergosterolo e un derivato) sono proposti come componenti attivi, ma il riassunto non attribuisce loro un bersaglio. Modello animale. Bersagli molecolari: xantina ossidasi (enzima), URAT1 (trasportatore renale), OAT1 (trasportatore renale).",
+        "fonti": [
+          "luo2026-42695241"
+        ]
+      },
+      {
+        "testo": "In macrofagi in provetta, il polisaccaride HPP (purificato dalla specie, massa media 6,88 kDa, galattano) è riconosciuto dal recettore TLR2 e attiva le vie NF-κB e dell'inflammasoma NLRP3, in un modello di microambiente del carcinoma vescicale. Non è l'estratto intero e i dati sono solo in provetta. Bersagli molecolari: TLR2 (recettore), via NF-κB (via di segnalazione), inflammasoma NLRP3 (via di segnalazione).",
+        "fonti": [
+          "liu2020-32850623"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In cellule di carcinoma epatocellulare HepG2 e HuH-7, in provetta, l'estratto di P. umbellatus e la polyporusterone E purificata riducono la vitalità cellulare e l'espressione di CHEK1. Il legame polyporusterone E-CHEK1 è stimato in silico con simulazione di dinamica molecolare e non è misurato sperimentalmente. Dati in provetta e in silico, non nell'uomo. Bersagli molecolari: CHEK1 (chinasi del checkpoint).",
+        "fonti": [
+          "huang2026"
         ],
         "onco": true
       }

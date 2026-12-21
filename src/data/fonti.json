@@ -22109,5 +22109,314 @@
     "doi": "10.1021/acs.biochem.7b00317",
     "pmid": "28665586",
     "verifica": "pubmed"
+  },
+  {
+    "id": "liu2026-41862737",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu L, Yu QQ, Zhang YL, Zhou JT, Jin Y, Jiang CH, et al. Renal fibrosis is induced by hyperactive Wnt/β-catenin pathway via microbial-mediated tryptophan metabolism-driven AhR signaling in rodents and humans. Cell Mol Life Sci. 2026;83(1) (pagine non disponibili nei metadati PubMed).",
+    "anno": "2026",
+    "doi": "10.1007/s00018-026-06176-3",
+    "pmid": "41862737",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu2020-32850623",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu CP, Li X, Lai GN, Li JH, Jia WY, Cao YY, et al. Mechanisms of Macrophage Immunomodulatory Activity Induced by a New Polysaccharide Isolated From Polyporus umbellatus (Pers.) Fries. Front Chem. 2020;8:581.",
+    "anno": "2020",
+    "doi": "10.3389/fchem.2020.00581",
+    "pmid": "32850623",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2020-32281697",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li M, Luo T, Huang Y, Su J, Li D, Chen X, et al. Polysaccharide from Pycnoporus sanguineus ameliorates dextran sulfate sodium-induced colitis via helper T cells repertoire modulation and autophagy suppression. Phytother Res. 2020;34(10):2649-2664.",
+    "anno": "2020",
+    "doi": "10.1002/ptr.6695",
+    "pmid": "32281697",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen2020-32422567",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen X, Li M, Li D, Luo T, Xie Y, Gao L, et al. Ethanol extract of Pycnoporus sanguineus relieves the dextran sulfate sodium-induced experimental colitis by suppressing helper T cell-mediated inflammation via apoptosis induction. Biomed Pharmacother. 2020;127:110212.",
+    "anno": "2020",
+    "pmid": "32422567",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kan2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kan KR, Constante M, Rahmani S, Rueda GH, Wulczynski M, Pinto-Sanchez MI, et al. Saccharomyces boulardii CNCM I-745 synergizes with the small intestinal microbiota to boost AhR signaling in celiac disease. Gut Microbes. 2026;18(1):2664640.",
+    "anno": "2026",
+    "doi": "10.1080/19490976.2026.2664640",
+    "pmid": "42068034",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "vaaben2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Vaaben TH, Lützhøft DO, Hedin KA, Ahonen L, Vazquez-Uribe R, Sommer MOA. Multi-omics analysis of saccharomyces boulardii supplementation reveals coordinated microbiome, metabolic, and immune signaling changes accompanying tumor suppression. Gut Microbes. 2026;18(1):2690687.",
+    "anno": "2026",
+    "doi": "10.1080/19490976.2026.2690687",
+    "pmid": "42381379",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen2025-40746031",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen Z, Hu L, Yang Y, Wang Y, Li Y, Su J, et al. Saccharomyces boulardii Alleviates Ovalbumin-Induced Pyroptosis Through Cyba and IL-17 Signaling Pathway. Mol Nutr Food Res. 2025;69(21):e70194.",
+    "anno": "2025",
+    "doi": "10.1002/mnfr.70194",
+    "pmid": "40746031",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yang2025-40065908",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang L, Li W, Zhao Q, Mo Q, Liu T, Cao H. Saccharomyces boulardii Alleviates Colitis by Regulating FXR-NLRP3 Mediated Macrophage Pyroptosis. J Inflamm Res. 2025;18:3161-3176.",
+    "anno": "2025",
+    "doi": "10.2147/JIR.S504957",
+    "pmid": "40065908",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "pakbin2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pakbin B, Allahyari S, Dibazar SP, Peymani A, Haghverdi MK, Taherkhani K, et al. Anticancer Properties of Saccharomyces boulardii Metabolite Against Colon Cancer Cells. Probiotics Antimicrob Proteins. 2024;16(1):224-232.",
+    "anno": "2024",
+    "doi": "10.1007/s12602-022-10030-w",
+    "pmid": "36547769",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "mirzababaei2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mirzababaei M, Babaei F, Ghafghazi S, Rahimi Z, Asadi S, Dargahi L, et al. Saccharomyces Boulardii alleviates neuroinflammation and oxidative stress in PTZ-kindled seizure rat model. Naunyn Schmiedebergs Arch Pharmacol. 2025;398(2):1625-1635.",
+    "anno": "2025",
+    "doi": "10.1007/s00210-024-03361-8",
+    "pmid": "39141021",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "huang2025-41200858",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang Z, Brot L, Fatouh R, Bredon M, Creusot L, Lefèvre A, et al. Saccharomyces boulardii CNCM I-745 mitigates antibiotic-induced gut microbiome functional alterations independently of the host. Gut Microbes. 2025;17(1):2575924.",
+    "anno": "2025",
+    "doi": "10.1080/19490976.2025.2575924",
+    "pmid": "41200858",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "shi202641704220",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shi H, Cui Y, Wang X, Li B, Jia L, Zhang J. Extraction optimization of Phellinus baumii residue polysaccharides and investigation of their anti-aging effects via regulation of Keap1/Nrf2/HO-1 signaling pathway. Prep Biochem Biotechnol. 2026;56(9):1692-1704.",
+    "anno": "2026",
+    "doi": "10.1080/10826068.2026.2630167",
+    "pmid": "41704220",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sung201729345558",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sung SK, Batbayar S, Lee DH, Kim HW. Activation of NADPH oxidase by β-glucan from Phellinus baumii (Agaricomycetes) in RAW 264.7 cells. Int J Med Mushrooms. 2017;19(11):957-965.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.2017024620",
+    "pmid": "29345558",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lin2017-28178212",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lin WC, Deng JS, Huang SS, Wu SH, Chen CC, Lin WR, et al. Anti-Inflammatory Activity of Sanghuangporus sanghuang Mycelium. Int J Mol Sci. 2017;18(2) (articolo n. non disponibile nei metadati PubMed).",
+    "anno": "2017",
+    "doi": "10.3390/ijms18020347",
+    "pmid": "28178212",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jiang2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang WP, Deng JS, Huang SS, Wu SH, Chen CC, Liao JC, et al. Sanghuangporus sanghuang Mycelium Prevents Paracetamol-Induced Hepatotoxicity through Regulating the MAPK/NF-κB, Keap1/Nrf2/HO-1, TLR4/PI3K/Akt, and CaMKKβ/LKB1/AMPK Pathways and Suppressing Oxidative Stress and Inflammation. Antioxidants (Basel). 2021;10(6) (pagine non disponibili nei metadati PubMed).",
+    "anno": "2021",
+    "doi": "10.3390/antiox10060897",
+    "pmid": "34199606",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chien2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chien LH, Deng JS, Jiang WP, Chou YN, Lin JG, Huang GJ. Evaluation of lung protection of Sanghuangporus sanghuang through TLR4/NF-κB/MAPK, keap1/Nrf2/HO-1, CaMKK/AMPK/Sirt1, and TGF-β/SMAD3 signaling pathways mediating apoptosis and autophagy. Biomed Pharmacother. 2023;165:115080.",
+    "anno": "2023",
+    "doi": "10.1016/j.biopha.2023.115080",
+    "pmid": "37392658",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "su2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Su X, Liu K, Xie Y, Zhang M, Wu X, Zhang Y, et al. Mushroom Inonotus sanghuang alleviates experimental pulmonary fibrosis: Implications for therapy of pulmonary fibrosis. Biomed Pharmacother. 2021;133:110919.",
+    "anno": "2021",
+    "doi": "10.1016/j.biopha.2020.110919",
+    "pmid": "33202282",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "su2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Su X, Liu K, Xie Y, Zhang M, Wang Y, Zhao M, et al. Protective effect of a polyphenols-rich extract from Inonotus Sanghuang on bleomycin-induced acute lung injury in mice. Life Sci. 2019;230:208-217.",
+    "anno": "2019",
+    "doi": "10.1016/j.lfs.2019.05.074",
+    "pmid": "31152815",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2019-30863401",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang M, Xie Y, Su X, Liu K, Zhang Y, Pang W, et al. Inonotus sanghuang Polyphenols Attenuate Inflammatory Response Via Modulating the Crosstalk Between Macrophages and Adipocytes. Front Immunol. 2019;10:286.",
+    "anno": "2019",
+    "doi": "10.3389/fimmu.2019.00286",
+    "pmid": "30863401",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "dong2023-37153808",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong Z, Wang Y, Hao C, Cheng Y, Guo X, He Y, et al. Sanghuangporus sanghuang extract extended the lifespan and healthspan of Caenorhabditis elegans via DAF-16/SIR-2.1. Front Pharmacol. 2023;14:1136897.",
+    "anno": "2023",
+    "doi": "10.3389/fphar.2023.1136897",
+    "pmid": "37153808",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "fang2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fang Z, Dong Z, Liu S, Dong H, Yang Y, Luo J, et al. Effects of Sanghuang Extract on Candida albicans Colonization and Intestinal Inflammation in a DSS-Induced Colitis Mouse Model. Pathogens. 2026;15(10):1071.",
+    "anno": "2026",
+    "doi": "10.3390/pathogens15101071",
+    "pmid": "42931223",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "cheng2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cheng J, Song J, Wang Y, Wei H, He L, Liu Y, et al. Conformation and anticancer activity of a novel mannogalactan from the fruiting bodies of Sanghuangporus sanghuang on HepG2 cells. Food Res Int. 2022;156:111336.",
+    "anno": "2022",
+    "doi": "10.1016/j.foodres.2022.111336",
+    "pmid": "35651086",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu2026-42824029",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu K, Fu X, Liu Y, Zhong C, Kong Z, Zhao Q, et al. Immunomodulatory effects of Sanghuangporus sanghuang polysaccharide SSP1 in cyclophosphamide-induced immunosuppressed mice: associations with gut microbiota, short-chain fatty acids, and metabolic remodeling. Front Immunol. 2026;17:1931873.",
+    "anno": "2026",
+    "doi": "10.3389/fimmu.2026.1931873",
+    "pmid": "42824029",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kim2012",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim HH, Lee S, Singh TSK, Choi JK, Shin TY, Kim SH. Sparassis crispa suppresses mast cell-mediated allergic inflammation: Role of calcium, mitogen-activated protein kinase and nuclear factor-κB. Int J Mol Med. 2012;30(2):344-50.",
+    "anno": "2012",
+    "doi": "10.3892/ijmm.2012.1000",
+    "pmid": "22614038",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lee2010",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee SY, Lee YG, Byeon SE, Han S, Choi SS, Kim AR, et al. Mitogen activated protein kinases are prime signalling enzymes in nitric oxide production induced by soluble β-glucan from Sparassis crispa. Arch Pharm Res. 2010;33(11):1753-60.",
+    "anno": "2010",
+    "doi": "10.1007/s12272-010-1107-3",
+    "pmid": "21116778",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yoshitomi2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yoshitomi H, Iwaoka E, Kubo M, Shibata M, Gao M. Beneficial effect of Sparassis crispa on stroke through activation of Akt/eNOS pathway in brain of SHRSP. J Nat Med. 2011;65(1):135-41.",
+    "anno": "2011",
+    "doi": "10.1007/s11418-010-0475-9",
+    "pmid": "21076883",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "pak2023",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pak ME, Li W. Neuroprotective Effects of Sparassis crispa Ethanol Extract through the AKT/NRF2 and ERK/CREB Pathway in Mouse Hippocampal Cells. J Fungi (Basel). 2023;9(9):910.",
+    "anno": "2023",
+    "doi": "10.3390/jof9090910",
+    "pmid": "37755018",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kim2010-20699131",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim HS, Kim JY, Ryu HS, Park HG, Kim YO, Kang JS, et al. Induction of dendritic cell maturation by β-glucan isolated from Sparassis crispa. Int Immunopharmacol. 2010;10(10):1284-94.",
+    "anno": "2010",
+    "doi": "10.1016/j.intimp.2010.07.012",
+    "pmid": "20699131",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "harada2008",
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Harada T, Ohno N. Contribution of dectin-1 and granulocyte macrophage-colony stimulating factor (GM-CSF) to immunomodulating actions of beta-glucan. Int Immunopharmacol. 2008;8(4):556-66.",
+    "anno": "2008",
+    "doi": "10.1016/j.intimp.2007.12.011",
+    "pmid": "18328447",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2023-36402384",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang W, Guo Y, Cheng Y, Yao W, Qian H. Neuroprotective effects of polysaccharide from Sparassis crispa on Alzheimer's disease-like mice: Involvement of microbiota-gut-brain axis. Int J Biol Macromol. 2023;225:974-986.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2022.11.160",
+    "pmid": "36402384",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "uchida2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Uchida M, Horii N, Hasegawa N, Oyanagi E, Yano H, Iemitsu M. Sparassis crispa Intake Improves the Reduced Lipopolysaccharide-Induced TNF-α Production That Occurs upon Exhaustive Exercise in Mice. Nutrients. 2019;11(9):2049.",
+    "anno": "2019",
+    "doi": "10.3390/nu11092049",
+    "pmid": "31480668",
+    "verifica": "pubmed"
   }
 ]

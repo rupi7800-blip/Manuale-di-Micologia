@@ -100,7 +100,8 @@
   "lacune": [
     "Testi classici (Shennong Bencao Jing, Bencao Gangmu): citati solo da fonti secondarie; passo originale non verificato.",
     "Nome giapponese «Meshimakobu» e hanzi: forme standard da confermare.",
-    "Quasi tutta la letteratura usa il nome Phellinus linteus: va controllata la specie realmente studiata."
+    "Quasi tutta la letteratura usa il nome Phellinus linteus: va controllata la specie realmente studiata.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -130,6 +131,67 @@
           "liang2025"
         ],
         "onco": true
+      },
+      {
+        "testo": "Nei topi con danno polmonare acuto da LPS, l'estratto di micelio SS-1 riduce l'infiammazione agendo sulla via TLR4/PI3K/Akt/mTOR e sulla trasduzione di NF-κB e MAPK nel polmone; agisce anche sulla via Keap1/Nrf2, con HO-1 e Trx-1 come marcatori antiossidanti. Modello animale, nessun dato sull'uomo. Bersagli molecolari: TLR4, PI3K, Akt, mTOR, NF-κB, MAPK, Keap1, Nrf2.",
+        "fonti": [
+          "lin2017-28178212"
+        ]
+      },
+      {
+        "testo": "Nei topi con danno epatico da paracetamolo, il micelio di S. sanghuang riduce le vie MAPK, NF-κB e TLR4/PI3K/Akt e attiva Keap1/Nrf2/HO-1. L'effetto protettivo scompare con il composto C, inibitore di AMPK, quindi la via CaMKKβ/LKB1/AMPK è coinvolta. Modello animale. Bersagli molecolari: MAPK, NF-κB, TLR4, PI3K, Akt, Keap1, Nrf2, CaMKKβ, LKB1, AMPK.",
+        "fonti": [
+          "jiang2021"
+        ]
+      },
+      {
+        "testo": "Nei topi con fibrosi polmonare da bleomicina, l'estratto di S. sanghuang (forma non indicata nel riassunto) agisce sulle vie TLR4/NF-κB/MAPK, Keap1/Nrf2/HO-1, CaMKK/AMPK/Sirt1 e TGF-β/SMAD3. Modello animale; il riassunto non riporta prove in provetta. Bersagli molecolari: TLR4, NF-κB, MAPK, Keap1, Nrf2, CaMKK, AMPK, Sirt1, TGF-β, SMAD3.",
+        "fonti": [
+          "chien2023"
+        ]
+      },
+      {
+        "testo": "Nei topi trattati con bleomicina e in provetta su cellule A549, l'estratto ISE (frazione di acetato di etile, non purificata) riduce TGF-β, la fosforilazione di Smad2/3 e il fattore Snail, con freno alla transizione epitelio-mesenchimale. La fonte chiama la specie Inonotus sanghuang, sinonimo da confermare (vedi daVerificare). Bersagli molecolari: TGF-β, Smad2, Smad3, Snail.",
+        "fonti": [
+          "su2021"
+        ]
+      },
+      {
+        "testo": "Nei topi con lesione polmonare acuta da bleomicina, la frazione polifenolica (acetato di etile, non purificata) di Inonotus sanghuang riduce l'infiammazione inibendo la via NF-κB. La fonte chiama la specie Inonotus sanghuang, sinonimo da confermare (vedi daVerificare). Bersagli molecolari: NF-κB.",
+        "fonti": [
+          "su2019"
+        ]
+      },
+      {
+        "testo": "In provetta su macrofagi RAW264.7, i polifenoli dell'estratto di Inonotus sanghuang riducono la risposta infiammatoria indotta da LPS o dal mezzo degli adipociti. Gli autori ipotizzano il ruolo di ERK, p38 e STAT3, ma non lo dimostrano in modo diretto. La fonte chiama la specie Inonotus sanghuang, sinonimo da confermare. Bersagli molecolari: ERK, p38, STAT3.",
+        "fonti": [
+          "zhang2019-30863401"
+        ]
+      },
+      {
+        "testo": "Nel nematode Caenorhabditis elegans, i sopranatanti dell'estratto (SSE) aumentano la trascrizione di daf-16, sir-2.1 e daf-2 nella via insulina/IGF-1 e allungano la durata di vita. Il legame diretto tra estratto e questi geni non è dimostrato. Modello animale (invertebrato). Bersagli molecolari: DAF-16, SIR-2.1, DAF-2.",
+        "fonti": [
+          "dong2023-37153808"
+        ]
+      },
+      {
+        "testo": "Nei topi con colite da DSS, l'estratto di Sanghuang riduce l'espressione di mRNA di Pik3ca, Akt1 e Mtor nel colon. La via PI3K/AKT è suggerita dalla farmacologia di rete e dal docking, che sono predizioni, non dati sperimentali. Modello animale. Bersagli molecolari: PI3K, AKT1, mTOR.",
+        "fonti": [
+          "fang2026"
+        ]
+      },
+      {
+        "testo": "In provetta, il polisaccaride SSPS1 (mannogalattano idrosolubile ottenuto dai corpi fruttiferi) induce apoptosi delle cellule HepG2 per via mitocondriale, con aumento del rapporto Bax/Bcl-2 e attivazione di caspasi-3 e caspasi-9. Effetto riferito a una sola linea cellulare, senza dati su animali o uomo. Bersagli molecolari: Bax, Bcl-2, caspasi-3, caspasi-9.",
+        "fonti": [
+          "cheng2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi immunosoppressi da ciclofosfamide, il polisaccaride SSP1 agisce sull'asse microbiota intestinale, acidi grassi a catena corta e immunità. Il riassunto non identifica un bersaglio molecolare. La purezza del polisaccaride non è indicata.",
+        "fonti": [
+          "liu2026-42824029"
+        ]
       }
     ],
     "studi": [

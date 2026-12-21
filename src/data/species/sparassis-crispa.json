@@ -82,7 +82,8 @@
     "Sparassan: il termine non compare nei dati consultati; la percentuale di beta-glucano deriva da riassunto e rassegne.",
     "Allergia e dermatite: nessun caso clinico o studio dedicato trovato.",
     "Dosi umane: non riportate nei riassunti letti.",
-    "Tassonomia (S. crispa, S. latifolia, S. radicata): non risolta nelle fonti consultate."
+    "Tassonomia (S. crispa, S. latifolia, S. radicata): non risolta nelle fonti consultate.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -129,6 +130,67 @@
           "sharma2022",
           "kimura2013",
           "chen2026"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, su cellule RAW264.7 stimolate con LPS, la frazione non acquosa SCF4 (ottenuta per HPLC dall'estratto metanolico; non un composto singolo) riduce NO, PGE2, TNF-α, IL-6 e IL-1β senza citotossicità. Blocca l'attivazione di NF-κB e delle MAPK, impedisce la traslocazione nucleare di NF-κB riducendo la degradazione di IκBα e inibisce la fosforilazione di TAK1, a monte della via attivata dai TLR. La fonte usa «Sparassis crispa». Bersagli molecolari: TAK1, IκBα, NF-κB, MAPK, iNOS, COX-2.",
+        "fonti": [
+          "han2019"
+        ]
+      },
+      {
+        "testo": "In provetta, su mastociti umani attivati con PMA e ionoforo A23187, l'estratto acquoso WESC (non purificato) riduce il rilascio di istamina e il calcio intracellulare e la produzione di TNF-α, IL-6 e IL-1β; l'effetto dipende da NF-κB e dalle MAPK ERK e p38. Nei topi, lo stesso estratto attenua l'anafilassi sistemica e cutanea passiva (dato animale, non cellulare). La fonte usa «Sparassis crispa Fr.». Bersagli molecolari: NF-κB, ERK, p38 MAPK.",
+        "fonti": [
+          "kim2012"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule RAW264.7, il β-glucano solubile di S. crispa (Sc-SG; purificazione non descritta nel riassunto) aumenta NO e iNOS. La produzione di NO è ridotta dagli inibitori di ERK, p38 e JNK; il β-glucano induce la fosforilazione di ERK, p38 e JNK e poi di c-Jun e c-Fos (AP-1). La fonte usa «Sparassis crispa». Bersagli molecolari: ERK, p38 MAPK, JNK, c-Jun, c-Fos, iNOS.",
+        "fonti": [
+          "lee2010"
+        ]
+      },
+      {
+        "testo": "Nei ratti SHRSP, modello di ictus e ipertensione, il mangime con S. crispa all'1,5% per 4 settimane aumenta la fosforilazione di Akt (Ser473) e di eNOS (Ser1177) nella corteccia cerebrale, con più nitrati e nitriti nel tessuto; la pressione si riduce e il flusso sanguigno aumenta. Il riassunto non dice che la fosforilazione sia diretta dal fungo. La fonte usa «Sparassis crispa». Bersagli molecolari: Akt, eNOS.",
+        "fonti": [
+          "yoshitomi2011"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule HT22 di ippocampo di topo esposte a glutammato, l'estratto etanolico SCE e la sua frazione in acetato di etile SCE-E (estratti non purificati) riducono la morte cellulare e i ROS. SCE-E attiva Nrf2, regola ERK e AKT negli stadi tardivi e aumenta CREB e BDNF; il wortmannin impedisce l'attivazione di Nrf2. Il riassunto riporta anche una riduzione dell'espressione proteica di Nrf2, da verificare nel testo completo. La fonte usa «Sparassis crispa». Bersagli molecolari: Nrf2, Keap1, ERK, AKT, CREB, BDNF.",
+        "fonti": [
+          "pak2023"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule dendritiche di midollo osseo di topo, lo sparan, β-glucano 6-ramificato purificato da S. crispa, induce la maturazione (CD40, CD80, CD86, MHC) e la produzione di citochine. Il ruolo del TLR4 è dimostrato con cellule di topi knockout per TLR4 e con un anticorpo anti-MD-2/TLR4; lo sparan aumenta la fosforilazione di ERK, p38 e JNK e la traslocazione nucleare di NF-κB p50/p65. La fonte chiama il composto «sparan» e la specie «Sparassis crispa». Bersagli molecolari: TLR4, MD-2, ERK, p38 MAPK, JNK, NF-κB.",
+        "fonti": [
+          "kim2010-20699131"
+        ]
+      },
+      {
+        "testo": "Revisione degli stessi autori sul β-glucano 6-ramificato SCG, componente maggiore di S. crispa (purificazione non descritta nel riassunto). Nei topi DBA/2 la produzione di citochine indotta da SCG dipende dal GM-CSF endogeno e dal recettore dectin-1; nelle cellule dendritiche di topi knockout per dectin-1 la risposta scompare del tutto. Il GM-CSF è citochina e non è inserito tra i bersagli. La fonte usa «Sparassis crispa Fr.». Bersagli molecolari: dectin-1.",
+        "fonti": [
+          "harada2008"
+        ]
+      },
+      {
+        "testo": "Nei topi C57BL/6J con deficit indotto da D-galattosio e AlCl3, il polisaccaride SCP-1, derivato da S. crispa-1 (purezza non dichiarata nel riassunto), riduce le citochine infiammatorie e l'espressione di TLR4 e NF-κB nel cervello, attenua la gliosi e l'amiloidogenesi e rimodella il microbiota intestinale. Il riassunto riporta una riduzione dell'espressione proteica, non un legame diretto del polisaccaride con TLR4 o NF-κB. La fonte usa «Sparassis crispa-1 (SCP-1)». Bersagli molecolari: TLR4, NF-κB.",
+        "fonti": [
+          "zhang2023-36402384"
+        ]
+      },
+      {
+        "testo": "Nei topi C3H/HeN, l'esercizio esaustivo riduce il TNF-α prodotto dopo LPS; la polvere di S. crispa nella dieta (5% per 8 settimane) attenua questa riduzione nel plasma e nell'intestino tenue. L'esercizio abbassa TLR4 e MyD88 nei tessuti e la dieta ne mantiene in parte i livelli nell'intestino tenue. Il riassunto non dimostra un legame diretto tra il fungo e questi bersagli. La fonte usa «Sparassis crispa». Bersagli molecolari: TLR4, MyD88.",
+        "fonti": [
+          "uchida2019"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule mononucleate del sangue periferico umano, il β-glucano di S. crispa (SCG; purificazione non descritta nel riassunto) con GM-CSF potenzia la citotossicità anticorpo-dipendente (ADCC) del rituximab contro cellule di linfoma Raji. Il GM-CSF aumenta l'espressione del recettore del β-glucano sulle cellule aderenti; l'effetto scompare senza cellule NK. Il recettore non è nominato nel riassunto, quindi il campo bersagli è vuoto. La fonte usa «Sparassis crispa (cauliflower mushroom)».",
+        "fonti": [
+          "adachi2023"
         ],
         "onco": true
       }

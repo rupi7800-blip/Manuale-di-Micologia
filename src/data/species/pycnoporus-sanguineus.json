@@ -52,7 +52,8 @@
     "Oncologia: solo studi su cellule; nessuno studio sull'animale oncologico né clinico.",
     "Studi sull'uomo: nessuno trovato.",
     "Sicurezza: nessun dato sull'uomo; interazioni non cercate con query mirata.",
-    "Attività dell'acido clavarico: previsto dal genoma, non misurato."
+    "Attività dell'acido clavarico: previsto dal genoma, non misurato.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -91,6 +92,31 @@
         "testo": "La lambertellina agisce sulle vie MAPK e NF-κB riducendo mediatori infiammatori nei macrofagi; le frazioni di polisaccaridi inducono apoptosi in linee del colon (laboratorio).",
         "fonti": [
           "jouda2018",
+          "piet2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La lambertellina, composto purificato isolato dalla fermentazione su riso di P. sanguineus MUCL 51321 (non un estratto), riduce NO, iNOS e COX-2 in macrofagi RAW 264.7 stimolati con LPS, modulando le vie MAPK e NF-κB. Dato in provetta. Nel riassunto la fonte scrive «Pycnoporus sanguineus». Bersagli molecolari: MAPK, NF-κB, iNOS, COX-2.",
+        "fonti": [
+          "jouda2018"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi (PPS) di P. sanguineus, grado di purezza non dichiarato nel riassunto, nei topi con colite da DSS riducono le cellule T helper e sopprimono l'autofagia (diminuisce il rapporto LC3-II/I, aumentano Beclin-1 e p62). Dato animale; i bersagli sono la via dell'autofagia e Beclin-1 come proteina modificata. Bersagli molecolari: via dell'autofagia, Beclin-1.",
+        "fonti": [
+          "li2020-32281697"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico di P. sanguineus (PSE, non purificato) induce apoptosi nei linfociti T stimolati con concanavalina A, riducendo le cellule Th. Dato in provetta; nei topi con colite da DSS riduce i Th nel colon e ripristina le giunzioni epiteliali (ZO-1, occludina, claudina-1, E-caderina). Nel riassunto la fonte scrive «Pycnoporus sanguineus (L.) Murrill». Bersagli molecolari: apoptosi dei linfociti T.",
+        "fonti": [
+          "chen2020-32422567"
+        ]
+      },
+      {
+        "testo": "Estratti/frazioni di coltura di P. sanguineus (PS4-II, da colture con latte, non purificati) sono pro-apoptotici sulle linee di cancro del colon HT-29, LS180 e SW948 in provetta. Il riassunto non descrive bersagli molecolari: bersagli vuoto. Nel riassunto la fonte scrive «Pycnoporus sanguineus».",
+        "fonti": [
           "piet2021"
         ],
         "onco": true

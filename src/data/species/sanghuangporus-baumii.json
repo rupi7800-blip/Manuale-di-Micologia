@@ -106,7 +106,8 @@
     "Studi sull'uomo: nessuno. Uno studio usa la flora intestinale di pazienti con diabete di tipo 2 in fermentazione in vitro: non è uno studio su persone che assumono il fungo.",
     "Oncologia: nessuno studio su pazienti; solo cellule e topo.",
     "Dosi e preparati non standardizzati; molti studi confrontano estratti di colture, non composti puri.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -175,6 +176,62 @@
           "wu2023-36779533"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il polifenolo PBP, estratto di Phellinus baumii, in provetta sulle cellule A549 di tumore polmonare induce apoptosi e arresto del ciclo cellulare, con accumulo di ROS e calo del potenziale di membrana mitocondriale. I componenti principali (osmundacetone e hispidina) e i bersagli CASP3, PARP1 e TP53 sono predetti per docking e non misurati, quindi non sono inseriti tra i bersagli. Dato in provetta. Bersagli molecolari: via apoptotica mitocondriale intrinseca.",
+        "fonti": [
+          "liuX2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polifenolo PBP, estratto di Phellinus baumii, in provetta sulle cellule HCT116 di tumore del colon induce apoptosi mitocondriale intrinseca dipendente da caspasi e arresta il ciclo in fase S. Il meccanismo è proposto dagli autori dopo western blot; TP53, STAT3, CASP3, CTNNB1, PARP1 e MYC sono bersagli predetti dalla farmacologia di rete e non misurati. Dato in provetta. Bersagli molecolari: caspasi (via apoptotica mitocondriale intrinseca).",
+        "fonti": [
+          "liuX2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride PBRP, ottenuto dai residui di estrazione di Phellinus baumii (estratto, non purificato), attiva la via Keap1/Nrf2/HO-1 e riduce lo stress ossidativo nei topi con invecchiamento indotto da D-galattosio; l'attivazione è verificata anche in provetta. Dato animale. Bersagli molecolari: Keap1, Nrf2, HO-1 (eme ossigenasi-1).",
+        "fonti": [
+          "shi202641704220"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride SHPS-1, isolato dai corpi fruttiferi di Phellinus baumii (composto purificato), in provetta su macrofagi RAW 264.7 stimolati con LPS riduce la fosforilazione di STAT1 e l'espressione di iNOS. Nei topi con colite ulcerosa riduce geni proinfiammatori; IL-10 e CD206 sono marcatori, non bersagli. Dato in provetta. Bersagli molecolari: STAT1 (fosforilazione), iNOS.",
+        "fonti": [
+          "sun2021-34127216"
+        ]
+      },
+      {
+        "testo": "Il bauminene, sesquiterpene nuovo isolato dagli sclerozi di Sanghuangporus baumii, e altri composti isolati (1-8) inibiscono in provetta l'alfa-glucosidasi, con IC50 da 6,8 a 221,4 µM per l'insieme dei composti. Il valore del solo bauminene non è riportato nel riassunto. Composti purificati. Bersagli molecolari: alfa-glucosidasi.",
+        "fonti": [
+          "hu2025-38179617"
+        ]
+      },
+      {
+        "testo": "Un estratto di Phellinus baumii (etanolico e acquoso, con attività inibitrice dell'alfa-glucosidasi) nei topi diabetici indotti da streptozotocina attiva la via IRS-1/PI3K/AKT, con dati di espressione genica; in provetta, sulle cellule HepG2, aumenta il consumo di glucosio. La flora intestinale di pazienti diabetici è stata usata solo in fermentazione in provetta: non è uno studio su persone che assumono l'estratto. Bersagli molecolari: IRS-1, PI3K, AKT.",
+        "fonti": [
+          "zheng2023"
+        ]
+      },
+      {
+        "testo": "Fenoli coltivati di Phellinus baumii (PPE) nei topi con diabete di tipo 2 indotto da streptozotocina: la qPCR suggerisce un'attivazione della via IRS1/PI3K/AKT, che gli autori indicano come possibile origine dell'effetto ipoglicemizzante, non dimostrata. Lo studio è preclinico sull'animale. Bersagli molecolari: IRS1, PI3K, AKT.",
+        "fonti": [
+          "yang2021-33920885"
+        ]
+      },
+      {
+        "testo": "L'estratto con acetato di etile di Phellinus baumii (PBEAE) in provetta su RAW 264.7 stimolati con LPS riduce l'espressione proteica di iNOS e COX-2, con calo di NO e PGE2 (prodotti, non bersagli). Dato in provetta, sull'estratto non purificato. Bersagli molecolari: iNOS, COX-2.",
+        "fonti": [
+          "yayeh2012"
+        ]
+      },
+      {
+        "testo": "Una frazione di beta-glucani di Phellinus baumii (BGF, non purificata) in provetta su macrofagi RAW 264.7 attiva l'enzima NADPH ossidasi (NOX) e aumenta la produzione di ROS; con S. aureus riduce la vitalità batterica. Il legame con il recettore dectin-1 è citato come contesto generale e non è stato misurato. Dato in provetta. Bersagli molecolari: NADPH ossidasi (NOX).",
+        "fonti": [
+          "sung201729345558"
+        ]
       }
     ],
     "studi": [

@@ -65,7 +65,8 @@
     "Studi sull'uomo: nessuno trovato.",
     "Oncologia: solo studi in provetta e su animali; nessuna indicazione d'uso.",
     "Ipocrelline e fotodinamica: la maggior parte degli studi non permette di dire che il composto provenga da questa specie e non da Hypocrella bambusae; per questo non sono usati qui, salvo la rassegna del 1990 che cita le due specie insieme.",
-    "Sicurezza: nessuno studio tossicologico sull'estratto del fungo."
+    "Sicurezza: nessuno studio tossicologico sull'estratto del fungo.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -126,6 +127,32 @@
           "chen2005"
         ],
         "onco": true
+      },
+      {
+        "testo": "Estratto SB-EtOAc (estratto ricco di perilenechinoni, non purificato; la fonte scrive «Shiraia bambusicola»). In provetta, nelle cellule muscolari L6, stimola la traslocazione del trasportatore GLUT4 di 3,2 volte e la fosforilazione di AMPK; l'inibitore compound C annulla l'effetto, quindi la via dipende da AMPK. Nei topi KK-Ay (animale) il riassunto riporta aumento della fosforilazione di AMPK e ACC e dell'espressione di GLUT4 nel muscolo scheletrico. Bersagli molecolari: GLUT4, AMPK, ACC (acetil-CoA carbossilasi).",
+        "fonti": [
+          "huang2016"
+        ]
+      },
+      {
+        "testo": "11,11'-didesossiverticillina, composto purificato isolato dal fungo (non l'estratto). In provetta, nelle cellule endoteliali HUVEC, riduce la proliferazione e la migrazione indotte da VEGF e blocca la fosforilazione dei recettori VEGF Flt-1 e KDR/Flk-1; nel riassunto diminuiscono anche pERK e aumenta pp38 MAPK, mentre Akt non cambia. Nel topo e nel ratto (animale) blocca la crescita di vasi in gel di Matrigel e negli anelli aortici. Bersagli molecolari: Flt-1 (VEGFR1), KDR/Flk-1 (VEGFR2).",
+        "fonti": [
+          "chen2005"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Componenti attivi estratti dal fungo (estratto non purificato; la fonte scrive «Shiraia bambusiscola»). In provetta, nelle cellule di cancro gastrico BGC-823, inducono apoptosi e arresto del ciclo in fase S/G2 e regolano FLIP. La scissione di PARP-1 è riportata nel riassunto come marcatore di apoptosi, non come bersaglio diretto. Bersagli molecolari: FLIP (FLICE-inhibitory protein).",
+        "fonti": [
+          "zhang2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Polisaccaride SB1-1, omogeneo e purificato, ricco di galattofuranosio (la fonte scrive «Shiraia bambusicola»). In provetta attiva i macrofagi RAW264.7 e ne aumenta la capacità fagocitaria e la produzione di iNOS e citochine. Il riassunto non indica nessun recettore né via di segnale: bersagli vuoti.",
+        "fonti": [
+          "zhou2019"
+        ]
       }
     ],
     "studi": [
