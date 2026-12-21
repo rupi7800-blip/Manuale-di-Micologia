@@ -96,7 +96,8 @@
     "Attività antivirale moderna: solo induzione di interferone in studi del 1974-1982; nessuno studio su un virus specifico.",
     "Attività antiparassitaria: citata da una revisione, studio primario non letto.",
     "Tre studi (uno sulla piptamina, due datati) senza riassunto in PubMed, non registrati tra le fonti: dati non estratti.",
-    "Sicurezza e interazioni: ricerca specifica non eseguita; l'assenza di casi non è dimostrata."
+    "Sicurezza e interazioni: ricerca specifica non eseguita; l'assenza di casi non è dimostrata.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -174,6 +175,31 @@
           "sulkowska2018"
         ],
         "onco": true
+      },
+      {
+        "testo": "In provetta, l'estratto alcalino caldo (estrazione a caldo in alcali, non un composto purificato) inibisce l'enzima di conversione dell'angiotensina I (ACE), con EC50 di 0,06 mg/mL. Il riassunto non riporta prove nell'animale né nell'uomo e non identifica i composti attivi. Bersagli molecolari: enzima di conversione dell'angiotensina I (ACE).",
+        "fonti": [
+          "vunduk2015"
+        ]
+      },
+      {
+        "testo": "In provetta, due composti purificati dai corpi fruttiferi, un'idrochinone nuova, (E)-2-(4-idrossi-3-metil-2-butenil)-idrochinone, e l'acido poliporenico C, inibiscono le metalloproteinasi della matrice (MMP). Il riassunto non dice quale MMP sia colpita, né il tipo di saggio, né riporta valori di potenza. Bersagli molecolari: metalloproteinasi della matrice (MMP).",
+        "fonti": [
+          "kawagishi2002"
+        ]
+      },
+      {
+        "testo": "In provetta, l'RNA grezzo (non purificato) della specie induce interferone nei fibroblasti umani, con attività specifica di 400 unità per mg di proteine (dati del 1978). Il riassunto non nomina recettori, enzimi né vie di segnalazione, quindi nessun bersaglio è indicato.",
+        "fonti": [
+          "kawecki1978"
+        ]
+      },
+      {
+        "testo": "In provetta, l'estratto etanolico modifica i modelli di membrana plasmatica del melanoma (monostrati di Langmuir e bilayer lipidici con DMPC, disialoganglioside GD1a e colesterolo): gli autori lo indicano come possibile meccanismo, non come bersaglio dimostrato. Il riassunto non nomina proteine colpite e non precisa se i test di membrana siano stati fatti anche con la betulina isolata, composto attivo.",
+        "fonti": [
+          "bozek2022"
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -241,10 +267,9 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi: l'RNA del fungo induce interferone in milza e fegato (dati del 1978-1982, datati).",
+        "sintesi": "Topi: l'RNA del fungo induce interferone in milza e fegato (dati del 1982, datati; Kandefer-Szerszeń 1982).",
         "fonti": [
-          "kandefer1982",
-          "kawecki1978"
+          "kandefer1982"
         ]
       },
       {
@@ -257,6 +282,13 @@
           "grienke2014"
         ],
         "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fibroblasti umani in coltura: l'RNA grezzo del fungo induce interferone (400 unità per mg di proteine; dati del 1978, datati; Kawecki 1978).",
+        "fonti": [
+          "kawecki1978"
+        ]
       }
     ],
     "evidenzePerArea": [

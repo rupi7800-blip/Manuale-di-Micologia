@@ -59,7 +59,8 @@
     "Interazione tra il contenuto di lovastatina e le statine: nessuno studio specifico trovato.",
     "Famiglia e autorità tassonomica da confermare in una banca dati di nomenclatura.",
     "Effetti avversi dell'assunzione orale in forma di integratore: non è stata fatta una ricerca sistematica.",
-    "Oncologia: nessuno studio oncologico incluso. Una ricerca PubMed ampia (Pleurotus ostreatus, tumori, studi clinici) non ha restituito studi clinici pertinenti; la ricerca non è stata esaustiva e la letteratura preclinica (cellule e animali) non è stata esaminata."
+    "Oncologia: nessuno studio oncologico incluso. Una ricerca PubMed ampia (Pleurotus ostreatus, tumori, studi clinici) non ha restituito studi clinici pertinenti; la ricerca non è stata esaustiva e la letteratura preclinica (cellule e animali) non è stata esaminata.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -109,6 +110,57 @@
         "fonti": [
           "pang2022"
         ]
+      },
+      {
+        "testo": "In provetta, macrofagi RAW264.7 stimolati con LPS: un concentrato non purificato di P. ostreatus riduce PGE2 e NO abbassando COX-2 e iNOS e inibisce il legame al DNA di AP-1 e NF-κB. Nei topi riduce TNF-α e IL-6 dopo LPS, ma citochine e prodotti (NO, PGE2) non sono bersagli. Bersagli molecolari: NF-κB, AP-1, COX-2, iNOS.",
+        "fonti": [
+          "jedinak2011"
+        ]
+      },
+      {
+        "testo": "Nei topi con colite indotta da DSS e il cancerogeno PhIP, un preparato di P. ostreatus (forma non precisata nel riassunto; 100 e 500 mg/kg) riduce le lesioni precancerose e i tumori del colon. Nel tessuto diminuiscono COX-2 e ciclina D1; Ki-67 e F4/80 sono marcatori e non sono bersagli. Bersagli molecolari: COX-2, ciclina D1.",
+        "fonti": [
+          "jedinak2010"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi alimentati con il 10% di fungo intero di P. ostreatus per 10 giorni, prima del paracetamolo, il fungo protegge fegato e rene: aumentano GSH, glutatione perossidasi (GSH-Px) e superossido dismutasi (SOD), che il paracetamolo riduce. Il meccanismo indicato è antiossidante; il riassunto non nomina bersagli molecolari a monte. Nessun bersaglio molecolare identificato; marcatori misurati: glutatione perossidasi (GSH-Px), superossido dismutasi (SOD).",
+        "fonti": [
+          "naguib2014"
+        ]
+      },
+      {
+        "testo": "Tossicità, senza indicazioni d'uso. In provetta, su anelli di arterie coronarie suine, l'ostreolisina (proteina tossica del fungo; purificazione non descritta nel riassunto) causa contrazione e danno endoteliale. La contrazione dipende soprattutto dall'ingresso di Ca2+ attraverso i canali del calcio di tipo L e i canali cationici non selettivi; il recettore dell'endotelina A è stato escluso. Nei ratti causa lesioni a cuore e polmoni. Bersagli molecolari: canali del calcio di tipo L (voltaggio-dipendenti), canali cationici non selettivi.",
+        "fonti": [
+          "juntes2009"
+        ]
+      },
+      {
+        "testo": "Nei girini di Pelophylax nigromaculatus (anfibi, non mammiferi) esposti a microcistina-LR, i polisaccaridi di P. ostreatus nella dieta (5 g/kg) riducono la trascrizione dei geni TLR4, NF-κB e TNF-α. Secondo gli autori l'effetto passa anche per il microbiota cutaneo. Il preparato non è descritto come purificato. Bersagli molecolari: TLR4, NF-κB.",
+        "fonti": [
+          "shu2024-38290654"
+        ]
+      },
+      {
+        "testo": "In provetta, cellule COLO-205 di carcinoma del colon umano: l'estratto acquoso di P. ostreatus (il più attivo tra tre funghi confrontati; non purificato) induce apoptosi per via mitocondriale e arresto in fase G0/G1. Aumentano caspasi-9, caspasi-3 e Bax, diminuisce Bcl-2; aumentano gli inibitori p16 e p21. Bersagli molecolari: caspasi-9, caspasi-3, Bax, Bcl-2, p16, p21.",
+        "fonti": [
+          "arora2015"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, cellule PC12 (linea di feocromocitoma di ratto) esposte a H2O2: un polisaccaride isolato dal micelio (POP-W, non dal corpo fruttifero) protegge attraverso la via PI3K/Akt e le proteine apoptotiche. Diminuiscono caspasi-3 e Bax, aumenta Bcl-2 e aumenta la fosforilazione di Akt. Bersagli molecolari: PI3K/Akt, caspasi-3, Bax, Bcl-2.",
+        "fonti": [
+          "wang2023-36596100"
+        ]
+      },
+      {
+        "testo": "In provetta, cellule MGC-803 (gastriche) e HCT-116 (del colon) umane: un polisaccaride con selenio (Se-POP-3) ottenuto da P. ostreatus arricchito di selenio induce apoptosi alterando il rapporto Bax/Bcl-2. Non è un composto naturale standard del fungo. Sulle cellule normali NCM460 non ha effetto significativo. Bersagli molecolari: Bax, Bcl-2.",
+        "fonti": [
+          "zhang2022-35066027"
+        ],
+        "onco": true
       }
     ],
     "studi": [

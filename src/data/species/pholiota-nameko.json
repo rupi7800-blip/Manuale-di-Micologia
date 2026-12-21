@@ -144,6 +144,56 @@
           "lin2022"
         ],
         "onco": true
+      },
+      {
+        "testo": "In provetta, su cellule dendritiche murine di midollo (BMDC), il polisaccaride purificato PNPS-1 riduce l'espressione dei geni e delle proteine della via NF-κB (IKKβ, p65) e dei marcatori di maturazione CD40 e CD80. L'anticorpo anti-TLR2 (2015) e il silenziamento di TLR2 con siRNA (2016) attenuano l'effetto: l'interazione è con TLR2. Dati su cellule di topo, non umane. Bersagli molecolari: TLR2, IKKβ, NF-κB p65 (RelA).",
+        "fonti": [
+          "li2015-25812973",
+          "li2016-28008810"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, il polisaccaride purificato PNPS-1 inibisce la ribonucleasi A bovina con inibizione mista (Ki 299,92 µM; alfaKi 545,71 µM). L'enzima è bovino e isolato: il dato non dimostra un effetto sull'enzima umano. Bersagli molecolari: ribonucleasi A bovina.",
+        "fonti": [
+          "li2007"
+        ]
+      },
+      {
+        "testo": "In provetta, il polisaccaride APNP, isolato dal residuo di Pholiota nameko (T. Itô) S. Ito & S. Imai, inibisce l'α-glucosidasi (IC50 0,165 mg/mL) e migliora la resistenza insulinica in cellule HepG2. Il riassunto non nomina le proteine della via dell'insulina. Bersagli molecolari: α-glucosidasi.",
+        "fonti": [
+          "zhangx2025"
+        ]
+      },
+      {
+        "testo": "In provetta, frazioni di polisaccaridi di P. nameko (PNPs, ottenute per precipitazione frazionata con alcol, non un composto purificato) intrappolano il metilgliossale e riducono la glicazione dell'albumina bovina e il danno alle cellule Hs68 causato dal metilgliossale, con meno ROS intracellulari. Nessun bersaglio molecolare nominato: il metilgliossale è un reagente della prova.",
+        "fonti": [
+          "lin2021"
+        ]
+      },
+      {
+        "testo": "In provetta, la frazione PNP-80 di P. nameko (frazione precipitata con alcol, non un composto purificato) inibisce la collagenasi e favorisce proliferazione e migrazione dei fibroblasti L929 dopo danno da H2O2, con meno ROS. Il riassunto non dice quale collagenasi sia inibita. Bersagli molecolari: collagenasi.",
+        "fonti": [
+          "sung2020"
+        ]
+      },
+      {
+        "testo": "Nei ratti Wistar iperlipidemici, il polisaccaride purificato PNPS-1 a 40 e 60 mg/kg per via orale riduce il colesterolo VLDL/LDL e i trigliceridi e aumenta l'HDL. Il riassunto non nomina bersagli molecolari, quindi il meccanismo non è chiarito.",
+        "fonti": [
+          "li2010"
+        ]
+      },
+      {
+        "testo": "Nei topi con iperlipidemia da dieta ricca di grassi, il polisaccaride arricchito di zinco (MZPS, micelio del ceppo SW-02) migliora i lipidi nel sangue e nel fegato e lo stato antiossidante, e riduce il danno epatico; dosi non riportate nel riassunto. Nessun bersaglio molecolare nominato.",
+        "fonti": [
+          "zheng2014"
+        ]
+      },
+      {
+        "testo": "Nel siero di volontari sani, ex vivo, PNPS-1 si associa a un'attività antinfiammatoria sulle 39 citochine misurate. Il riassunto non dice se i volontari hanno assunto il polisaccaride: il dato è ex vivo e non dimostra un effetto in vivo nell'uomo. Le citochine misurate non sono bersagli.",
+        "fonti": [
+          "li2012"
+        ]
       }
     ],
     "studi": [

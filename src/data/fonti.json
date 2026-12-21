@@ -21799,5 +21799,315 @@
     "doi": "10.3389/fphar.2026.1915586",
     "pmid": "42780406",
     "verifica": "pubmed"
+  },
+  {
+    "id": "li2015-25812973",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Tao Y, Zhao P, Huai L, Zhi D, Liu J, et al. Effects of Pholiota nameko polysaccharide on NF-κB pathway of murine bone marrow-derived dendritic cells. Int J Biol Macromol. 2015;77:120-30.",
+    "anno": "2015",
+    "doi": "10.1016/j.ijbiomac.2015.03.011",
+    "pmid": "25812973",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2016-28008810",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Zhao P, Wang F, Huai L, Zhu R, Li G, et al. A Polysaccharide from the Culinary-Medicinal Mushroom Pholiota nameko (Agaricomycetes) Inhibits the NF-κB Pathway in Dendritic Cells Through the TLR2 Receptor. Int J Med Mushrooms. 2016;18(11):977-989.",
+    "anno": "2016",
+    "doi": "10.1615/IntJMedMushrooms.v18.i11.30",
+    "pmid": "28008810",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2007",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Wang S. Kinetics of inhibition of ribonuclease A by Pholiota Nameko polysaccharide. Int J Biol Macromol. 2007;40(2):134-8.",
+    "anno": "2007",
+    "doi": "10.1016/j.ijbiomac.2006.06.019",
+    "pmid": "16890987",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhangx2025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang X, Geng X, Wang M, Li T, Wang L, Cui C, et al. A novel polysaccharide from Pholiota nameko (T. Itô) S. Ito & S. Imai residue: chemical structure and hypoglycaemic activity in vitro. Nat Prod Res. 2025 Dec 9:1-12 (volume non indicato nei metadati).",
+    "anno": "2025",
+    "doi": "10.1080/14786419.2025.2598059",
+    "pmid": "41363254",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kawagishi2002",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kawagishi H, Hamajima K, Inoue Y. Novel hydroquinone as a matrix metallo-proteinase inhibitor from the mushroom, Piptoporus betulinus. Biosci Biotechnol Biochem. 2002;66(12):2748-50.",
+    "anno": "2002",
+    "doi": "10.1271/bbb.66.2748",
+    "pmid": "12596882",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2025c40156221",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li YX, Ma H, Shi L, Zhang ZF, Wu YM, Yan C, et al. Purification, characterization and protective effects on UVB-induced photoaging in zebrafish of Pleurotus citrinopileatus polysaccharide PCP-2. J Sci Food Agric. 2025;105(10):5246-5257.",
+    "anno": "2025",
+    "doi": "10.1002/jsfa.14247",
+    "pmid": "40156221",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen JN, de Mejia EG, Wu JS. Inhibitory effect of a glycoprotein isolated from golden oyster mushroom (Pleurotus citrinopileatus) on the lipopolysaccharide-induced inflammatory reaction in RAW 264.7 macrophage. J Agric Food Chem. 2011;59(13):7092-7.",
+    "anno": "2011",
+    "doi": "10.1021/jf201335g",
+    "pmid": "21627087",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2015-26683206",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Meng G, Zhang C, Lin L, Xu N, Liu M, et al. The antioxidative effects of acidic-, alkalic-, and enzymatic-extractable mycelium zinc polysaccharides by Pleurotus djamor on liver and kidney of streptozocin-induced diabetic mice. BMC Complement Altern Med. 2015;15:440.",
+    "anno": "2015",
+    "doi": "10.1186/s12906-015-0964-1",
+    "pmid": "26683206",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ortizperez2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ortiz-Perez E, Quintero-Solano JM, Pineda-Alegría JA, Robles-Inclan F, Aguilar-Marcelino L, Rivera G. In silico and in vitro Analysis of Secondary Metabolites of Pleurotus djamor Against Targets of Haemonchus contortus. Med Chem. 2026 Jun 10; volume e pagine null.",
+    "anno": "2026",
+    "doi": "10.2174/0115734064467947260602065231",
+    "pmid": "42300322",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "andrade2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Andrade GM, Souza EL de, Zárate-Salazar JR, Oliveira JN de, Tavares JF, Dos Santos Lima M, et al. Unveiling the Potential Prebiotic Effects of Edible Mushroom Pleurotus djamor During In Vitro Colonic Fermentation. J Agric Food Chem. 2024;72(48):26722-26732.",
+    "anno": "2024",
+    "doi": "10.1021/acs.jafc.4c06620",
+    "pmid": "39570775",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yan2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yan J, Meng Y, Zhang M, Zhou X, Cheng H, Sun L, et al. A 3-O-methylated heterogalactan from Pleurotus eryngii activates macrophages. Carbohydr Polym. 2019;206:706-715.",
+    "anno": "2019",
+    "doi": "10.1016/j.carbpol.2018.11.063",
+    "pmid": "30553376",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "xu2016-27392770",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu D, Wang H, Zheng W, Gao Y, Wang M, Zhang Y, et al. Charaterization and immunomodulatory activities of polysaccharide isolated from Pleurotus eryngii. Int J Biol Macromol. 2016;92:30-36.",
+    "anno": "2016",
+    "doi": "10.1016/j.ijbiomac.2016.07.016",
+    "pmid": "27392770",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hu201829897364",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu Q, Du H, Ma G, Pei F, Ma N, Yuan B, et al. Purification, identification and functional characterization of an immunomodulatory protein from Pleurotus eryngii. Food Funct. 2018;9(7):3764-3775.",
+    "anno": "2018",
+    "doi": "10.1039/c8fo00604k",
+    "pmid": "29897364",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhao202439594083",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao F, Gao J, Li H, Huang S, Wang S, Liu X. Identification of Peptides from Edible Pleurotus eryngii Mushroom Feet and the Effect of Delaying D-Galactose-Induced Senescence of PC12 Cells Through TLR4/NF-κB/MAPK Signaling Pathways. Foods. 2024;13(22).",
+    "anno": "2024",
+    "doi": "10.3390/foods13223668",
+    "pmid": "39594083",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ma2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma G, Kimatu BM, Yang W, Pei F, Zhao L, et al. Preparation of newly identified polysaccharide from Pleurotus eryngii and its anti-inflammation activities potential. J Food Sci. 2020;85(9):2822-2831.",
+    "anno": "2020",
+    "doi": "10.1111/1750-3841.15375",
+    "pmid": "32794226",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "gong2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gong P, Long H, Guo Y, Wang S, Chen F, Chen X. Isolation, Structural Characterization, and Hypoglycemic Activities In Vitro of Polysaccharides from Pleurotus eryngii. Molecules. 2022;27(20).",
+    "anno": "2022",
+    "doi": "10.3390/molecules27207140",
+    "pmid": "36296732",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yu2023-36851873",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu A, Ji Y, Ma G, Xu J, Hu Q. Identification and preparation of selenium-containing peptides from selenium-enriched Pleurotus eryngii and their protective effect on lead-induced oxidative damage in NCTC1469 hepatocytes. J Sci Food Agric. 2023;103(9):4522-4534.",
+    "anno": "2023",
+    "doi": "10.1002/jsfa.12529",
+    "pmid": "36851873",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hu201829465116",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu Q, Yuan B, Xiao H, Zhao L, Wu X, et al. Polyphenols-rich extract from Pleurotus eryngii with growth inhibitory of HCT116 colon cancer cells and anti-inflammatory function in RAW264.7 cells. Food Funct. 2018;9(3):1601-1611.",
+    "anno": "2018",
+    "doi": "10.1039/c7fo01794d",
+    "pmid": "29465116",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jedinak2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jedinak A, Dudhgaonkar S, Wu QL, Simon J, Sliva D. Anti-inflammatory activity of edible oyster mushroom is mediated through the inhibition of NF-κB and AP-1 signaling. Nutr J. 2011;10:52.",
+    "anno": "2011",
+    "doi": "10.1186/1475-2891-10-52",
+    "pmid": "21575254",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jedinak2010",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jedinak A, Dudhgaonkar S, Jiang J, Sandusky G, Sliva D. Pleurotus ostreatus inhibits colitis-related colon carcinogenesis in mice. Int J Mol Med. 2010;26(5):643-50.",
+    "anno": "2010",
+    "doi": "10.3892/ijmm_00000509",
+    "pmid": "20878085",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "naguib2014",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Naguib YM, Azmy RM, Samaka RM, Salem MF. Pleurotus ostreatus opposes mitochondrial dysfunction and oxidative stress in acetaminophen-induced hepato-renal injury. BMC Complement Altern Med. 2014;14:494.",
+    "anno": "2014",
+    "doi": "10.1186/1472-6882-14-494",
+    "pmid": "25510860",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "juntes2009",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Juntes P, Rebolj K, Sepcić K, Macek P, Zuzek MC, Cestnik V, et al. Ostreolysin induces sustained contraction of porcine coronary arteries and endothelial dysfunction in middle- and large-sized vessels. Toxicon. 2009;54(6):784-92.",
+    "anno": "2009",
+    "doi": "10.1016/j.toxicon.2009.06.005",
+    "pmid": "19524606",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "shu2024-38290654",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shu Y, Wang H, Jiang H, Zhou S, Zhang L, Ding Z, et al. Pleurotus ostreatus polysaccharide-mediated modulation of skin damage caused by microcystin-LR in tadpoles. Environ Pollut. 2024;345:123440.",
+    "anno": "2024",
+    "doi": "10.1016/j.envpol.2024.123440",
+    "pmid": "38290654",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2023-36596100",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang L, Li K, Cui Y, Peng H, Hu Y, Zhu Z. Preparation, structural characterization and neuroprotective effects to against H2O2-induced oxidative damage in PC12 cells of polysaccharides from Pleurotus ostreatus. Food Res Int. 2023;163:112146.",
+    "anno": "2023",
+    "doi": "10.1016/j.foodres.2022.112146",
+    "pmid": "36596100",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2022-35066027",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Y, Zhang Z, Liu H, Wang D, Wang J, Liu M, et al. A natural selenium polysaccharide from Pleurotus ostreatus: Structural elucidation, anti-gastric cancer and anti-colon cancer activity in vitro. Int J Biol Macromol. 2022;201:630-640.",
+    "anno": "2022",
+    "doi": "10.1016/j.ijbiomac.2022.01.101",
+    "pmid": "35066027",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yatsuzuka2007",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yatsuzuka R, Nakano Y, Jiang S, Ueda Y, Kishi Y, Suzuki Y, et al. Effect of Usuhiratake (Pleurotus pulmonarius) on sneezing and nasal rubbing in BALB/c mice. Biol Pharm Bull. 2007;30(8):1557-60.",
+    "anno": "2007",
+    "doi": "10.1248/bpb.30.1557",
+    "pmid": "17666820",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ye2002",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ye XY, Ng TB. A novel and potent ribonuclease from fruiting bodies of the mushroom Pleurotus pulmonarius. Biochem Biophys Res Commun. 2002;293(2):857-61.",
+    "anno": "2002",
+    "doi": "10.1016/S0006-291X(02)00301-7",
+    "pmid": "12054550",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2001",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang B, Palcic MM, Mo H, Goldstein IJ, Hindsgaul O. Rapid determination of the binding affinity and specificity of the mushroom Polyporus squamosus lectin using frontal affinity chromatography coupled to electrospray mass spectrometry. Glycobiology. 2001;11(2):141-7.",
+    "anno": "2001",
+    "doi": "10.1093/glycob/11.2.141",
+    "pmid": "11287401",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "kadirvelraj2011",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kadirvelraj R, Grant OC, Goldstein IJ, Winter HC, Tateno H, Fadda E, et al. Structure and binding analysis of Polyporus squamosus lectin in complex with the Neu5Ac{alpha}2-6Gal{beta}1-4GlcNAc human-type influenza receptor. Glycobiology. 2011;21(7):973-84.",
+    "anno": "2011",
+    "doi": "10.1093/glycob/cwr030",
+    "pmid": "21436237",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tateno2004",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tateno H, Winter HC, Goldstein IJ. Cloning, expression in Escherichia coli and characterization of the recombinant Neu5Acalpha2,6Galbeta1,4GlcNAc-specific high-affinity lectin and its mutants from the mushroom Polyporus squamosus. Biochem J. 2004;382(Pt 2):667-75.",
+    "anno": "2004",
+    "doi": "10.1042/BJ20040391",
+    "pmid": "15176950",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "cordara2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cordara G, Manna D, Krengel U. Family of Papain-Like Fungal Chimerolectins with Distinct Ca2+-Dependent Activation Mechanism. Biochemistry. 2017;56(35):4689-4700.",
+    "anno": "2017",
+    "doi": "10.1021/acs.biochem.7b00317",
+    "pmid": "28665586",
+    "verifica": "pubmed"
   }
 ]

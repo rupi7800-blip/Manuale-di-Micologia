@@ -70,7 +70,8 @@
     "Interazioni con statine, anticoagulanti: nessuna fonte; la lovastatina è solo misurata nel fungo.",
     "Allergia alimentare: non trovati studi; solo casi occupazionali.",
     "Tassonomia varietale incoerente: i dati di ceppi diversi possono non essere confrontabili.",
-    "Uno studio acuto (volontari «obesi» nel titolo, «sani» nel riassunto) ha una discrepanza non risolta."
+    "Uno studio acuto (volontari «obesi» nel titolo, «sani» nel riassunto) ha una discrepanza non risolta.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -126,6 +127,67 @@
           "ren2016"
         ],
         "onco": true
+      },
+      {
+        "testo": "In provetta (macrofagi RAW 264.7), l'eterogalattana 3-O-metilata WPEP-N-b, purificata dai corpi fruttiferi, degrada IκB-α e aumenta la fosforilazione delle MAPK e della subunità p65 di NF-κB; il riassunto indica TLR2 come recettore possibile, non dimostrato. Bersagli molecolari: TLR2, IκB-α, MAPK, NF-κB p65.",
+        "fonti": [
+          "yan2019"
+        ]
+      },
+      {
+        "testo": "In provetta (macrofagi, linea non indicata nel riassunto), il polisaccaride EPA-1, purificato con colonne DEAE-52 e Sephadex G-50, attiva p38, ERK e JNK (MAPK) e la traslocazione nucleare di NF-κB, con rilascio di NO, TNF-α, IL-1 e IL-6; le citochine sono effetti misurati, non bersagli. Bersagli molecolari: p38 MAPK, ERK, JNK, NF-κB.",
+        "fonti": [
+          "xu2016-27392770"
+        ]
+      },
+      {
+        "testo": "In provetta (macrofagi RAW 264.7), la proteina PEP 1b, purificata da P. eryngii (21,9 kDa), induce la polarizzazione M1 e la produzione di NO: richiede TLR4 e attiva la traslocazione di NF-κB e le fosforilazioni di JNK ed ERK1/2. Bersagli molecolari: TLR4, NF-κB, JNK, ERK1/2.",
+        "fonti": [
+          "hu201829897364"
+        ]
+      },
+      {
+        "testo": "In provetta (cellule PC12 con senescenza indotta da D-galattosio), la miscela di peptidi dei piedi (gambi) del fungo, non purificata e dopo digestione simulata in provetta, regola l'espressione di TLR4, IKKα, IκBα, p65, ERK e JNK1/2/3; è un'espressione proteica misurata, non un legame diretto dimostrato. Bersagli molecolari: TLR4, IKKα, IκBα, NF-κB p65, ERK, JNK1/2/3.",
+        "fonti": [
+          "zhao202439594083"
+        ]
+      },
+      {
+        "testo": "In provetta (macrofagi RAW 264.7 stimolati con LPS), le frazioni polisaccaridiche idrosolubili WPEP e NPEP, non isolate come singolo composto, bloccano la via MAPK (fosforilazione di p38, ERK1/2 e JNK) e riducono la fosforilazione e la traslocazione nucleare di p65 di NF-κB. Bersagli molecolari: p38, ERK1/2, JNK, NF-κB p65.",
+        "fonti": [
+          "ma2020"
+        ]
+      },
+      {
+        "testo": "In provetta (test enzimatici e cellule, linea non indicata), le frazioni polisaccaridiche WPS e P-1, non purificate a un singolo composto, inibiscono l'α-glucosidasi e favoriscono l'espressione della via PI3K-AKT; è dato preclinico, non clinico. Bersagli molecolari: α-glucosidasi, PI3K-AKT.",
+        "fonti": [
+          "gong2022"
+        ]
+      },
+      {
+        "testo": "In provetta (epatociti NCTC1469 con danno da piombo), peptidi contenenti selenio, purificati da idrolisato proteico di P. eryngii arricchito in selenio, riducono le ROS e modulano la via Keap1/Nrf2 (geni a valle misurati); il riassunto non separa il contributo del selenio da quello del peptide. Bersagli molecolari: Keap1, Nrf2.",
+        "fonti": [
+          "yu2023-36851873"
+        ]
+      },
+      {
+        "testo": "In provetta (macrofagi RAW 264.7 stimolati con LPS), l'estratto polifenolico PPEP, non purificato (con acido gallico, catechina ed altri polifenoli identificati), riduce NO e ROS attraverso la via IκB/NF-κB; il riassunto riporta inibizione di iNOS, di p-IκB e dei mRNA di NF-κB e IκB. Bersagli molecolari: IκB, NF-κB.",
+        "fonti": [
+          "hu201829465116"
+        ]
+      },
+      {
+        "testo": "In provetta (cellule HCT116 di carcinoma del colon), l'estratto polifenolico PPEP, non purificato, induce arresto del ciclo e apoptosi, con aumento di caspasi-3 e caspasi-3 attiva; le cicline B ed E risultano ridotte (dati di espressione, non bersagli diretti). Nessun dato animale o clinico nel riassunto. Bersagli molecolari: caspasi-3.",
+        "fonti": [
+          "hu201829465116"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta (cellule THP-1 differenziate con LPS), gli estratti di β-glucani alcalino-solubili di P. eryngii, non purificati, si legano al recettore dectina-1a ma non inducono citochine pro-infiammatorie significative; il controllo positivo di glucani da lievito le induce. Bersagli molecolari: dectina-1a.",
+        "fonti": [
+          "ellefsen2023"
+        ]
       }
     ],
     "studi": [

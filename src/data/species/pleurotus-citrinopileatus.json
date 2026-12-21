@@ -66,7 +66,8 @@
     "Sicurezza: nessun dato di tossicità acuta o cronica, né su gravidanza, bambini, malattie di fegato e rene, né sulle interazioni.",
     "Allergia da spore: gli studi riguardano altre specie di Pleurotus e non sono attribuiti; una sola fonte la cita in generale per i lavoratori della coltivazione.",
     "Lovastatina e metalli pesanti: nessun valore specifico per questa specie nelle fonti lette.",
-    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati."
+    "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -124,6 +125,67 @@
           "minato2016",
           "minato2019"
         ]
+      },
+      {
+        "testo": "In provetta su cellule HepG2, i polisaccaridi-peptidi PSI e PSII attivano la via di segnalazione dell'adiponectina e riducono l'accumulo di lipidi nelle cellule epatiche. Il riassunto non dice se PSI e PSII siano purificati: sono frazioni ottenute dal fungo. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: via di segnalazione dell'adiponectina.",
+        "fonti": [
+          "huang2022"
+        ]
+      },
+      {
+        "testo": "Nei topi con steatosi epatica alcolica, l'estratto acquoso (non purificato) regola SIRT1-AMPK e l'inflammasoma P2X7R-NLRP3, con meno ALT, AST e trigliceridi; la conferma in cellule HepG2 è in provetta. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: SIRT1, AMPK, P2X7R, NLRP3, SREBP1.",
+        "fonti": [
+          "li2018"
+        ]
+      },
+      {
+        "testo": "In provetta su macrofagi RAW 264.7 stimolati con LPS, le frazioni ottenute con esano, diclorometano e acetato di etile (non purificate) di un estratto inibiscono la fosforilazione delle MAPK ERK1/2, p38 e JNK; il riassunto riporta anche la subunità p65 di NF-κB, la riduzione di iNOS e l'attivazione di Nrf2/HO-1. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: MAPK (ERK1/2, p38, JNK).",
+        "fonti": [
+          "choi2025"
+        ]
+      },
+      {
+        "testo": "Nei topi con stitichezza da sucralfato, il galattoglucano PCP-g purificato sopprime la fosforilazione di AQP3 dipendente da PKA; il riassunto riporta anche la riduzione di ZO-1 e occludina, con più permeabilità della barriera intestinale. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: PKA, AQP3.",
+        "fonti": [
+          "gao2025-40727692"
+        ]
+      },
+      {
+        "testo": "Nei topi con colite da DSS, il polisaccaride CP-2-2, purificato dai corpi fruttiferi, agisce in parte inibendo la via NF-κB e migliora la barriera intestinale; in provetta riduce anche apoptosi e ferroptosi, senza un bersaglio nominato. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: NF-κB.",
+        "fonti": [
+          "li2025a-40914366"
+        ]
+      },
+      {
+        "testo": "Nello zebrafish esposto a UVB, il polisaccaride PCP-2 purificato (galattoglucano) attiva la via Nrf2/HO-1 e riduce ROS e danno cellulare; il riassunto riporta anche Bcl-2 e caspasi-3, tirosinasi, MMP-1 e MMP-3, senza frase dedicata. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: Nrf2, HO-1.",
+        "fonti": [
+          "li2025c40156221"
+        ]
+      },
+      {
+        "testo": "Nei topi immunosoppressi da ciclofosfamide, il polisaccaride CMP dal micelio (purezza non dichiarata nel riassunto) attiva Nrf2, Keap1, p62, HO-1 e NQO1 nella via p62/Keap1/Nrf2. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: Nrf2, Keap1, p62, HO-1, NQO1.",
+        "fonti": [
+          "meng2023"
+        ]
+      },
+      {
+        "testo": "In provetta, la lectina omodimerica di 32,4 kDa, purificata dai corpi fruttiferi freschi, inibisce la trascrittasi inversa dell'HIV-1 con IC50 0,93 µM. Dato enzimatico in provetta: non indica un uso e non dice nulla sull'effetto nell'uomo. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: trascrittasi inversa dell'HIV-1.",
+        "fonti": [
+          "li2008"
+        ]
+      },
+      {
+        "testo": "In provetta su macrofagi RAW 264.7 stimolati con LPS, la glicoproteina PCP-3A purificata (non è una lectina) riduce NO e PGE2 abbassando l'espressione di iNOS e NF-κB. La fonte usa il nome «Pleurotus citrinopileatus». Bersagli molecolari: iNOS, NF-κB.",
+        "fonti": [
+          "chen2011"
+        ]
+      },
+      {
+        "testo": "In provetta su cellule H22 di epatoma, il polisaccaride PCP, purificato su colonna Sephadex G-150, induce apoptosi con arresto del ciclo cellulare in fase S. Il riassunto non nomina bersagli molecolari, quindi l'elenco è vuoto. Nei topi con tumore H22 il polisaccaride riduce la crescita tumorale: è un dato separato. La fonte usa il nome «Pleurotus citrinopileatus».",
+        "fonti": [
+          "wang2021-33309662"
+        ],
+        "onco": true
       }
     ],
     "studi": [

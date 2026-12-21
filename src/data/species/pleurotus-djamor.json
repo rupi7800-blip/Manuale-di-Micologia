@@ -58,7 +58,8 @@
     "Studi sull'uomo: nessuno (nessuno studio randomizzato, osservazionale o revisione sistematica su P. djamor). I soli dati sull'uomo riguardano l'esposizione ambientale (metalli, fluoro, selenio).",
     "Oncologia: solo studi in vitro su linee cellulari; nessun dato clinico né sull'interazione con terapie oncologiche.",
     "Dosi e numero di animali non riportati in diversi riassunti; titoli e autori troncati in alcune fonti: da verificare su PubMed.",
-    "Fonti lette solo come riassunto; 102 record PubMed per il nome: letti i metadati di circa 60 e il riassunto di quelli inclusi."
+    "Fonti lette solo come riassunto; 102 record PubMed per il nome: letti i metadati di circa 60 e il riassunto di quelli inclusi.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -113,6 +114,60 @@
           "illuri2022"
         ],
         "onco": true
+      },
+      {
+        "testo": "Polisaccaridi del micelio arricchito di zinco, estratti con acido, alcali ed enzima (il riassunto non dice che siano purificati), aumentano in topi con diabete da streptozotocina le attività di superossido dismutasi, glutatione perossidasi e catalasi, e riducono la malondialdeide, che è un marcatore e non un bersaglio. Il bersaglio molecolare non è dimostrato: sono misurate le attività enzimatiche. Nessun bersaglio molecolare identificato; marcatori misurati: superossido dismutasi (SOD), glutatione perossidasi (GSH-Px), catalasi (CAT).",
+        "fonti": [
+          "zhang2015-26683206"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride fosforilato del micelio (PMPS, purificato per cromatografia a scambio anionico) riduce nei topi con insufficienza renale cronica da adenina l'effetto antiossidante, infiammatorio e fibrotico sul rene. Il riassunto dice che sono state usate qRT-PCR e western blot, ma non nomina i geni o le proteine misurate: bersagli non identificati.",
+        "fonti": [
+          "li2021-33359803"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride acetilato del micelio (AMPS, grado di acetilazione 0,54) elimina radicali liberi in provetta e nei topi con invecchiamento indotto da D-galattosio aumenta le attività enzimatiche (enzimi non nominati nel riassunto) e riduce i lipidi. Bersagli molecolari non nominati.",
+        "fonti": [
+          "li2019-31344969"
+        ]
+      },
+      {
+        "testo": "Due steroli isolati e purificati dal fungo (ergosta-5,7,22-trien-3β-olo e 5,8-epidiossi-ergosta-6,22-dien-3β-olo) hanno attività antiossidante in provetta, misurata come inibizione della perossidazione lipidica (metodi FTC e TBA), non significativamente diversa dall'α-tocoferolo. La fonte scrive «Pleurotus djamor var. roseus» nel titolo, con rango da verificare. Il bersaglio non è identificato.",
+        "fonti": [
+          "jagadeesh2020"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride idrosolubile estratto con acqua calda (PDP, resa 6,09%, non purificato) aumenta in provetta la fagocitosi da parte dei macrofagi, cioè un effetto immunomodulante. Il riassunto non precisa il modello sperimentale e non nomina bersagli molecolari.",
+        "fonti": [
+          "govindan2026"
+        ]
+      },
+      {
+        "testo": "Metaboliti secondari maggiori del fungo (5,6-dimetossi-1(3H)-isobenzofuranone, DIB, e alcol veratrilico, VA) uccidono le larve di Haemonchus contortus in provetta: VA raggiunge il 55% di mortalità a 5 mg/mL. Il bersaglio PMT1 (fosfoetanolammina N-metiltransferasi) è solo previsto per docking in silico e non dimostrato. Il riassunto non dice se i composti sono purificati. Il meccanismo nematocida non è chiarito.",
+        "fonti": [
+          "ortizperez2026"
+        ]
+      },
+      {
+        "testo": "Estratti del fungo (acquoso caldo, acetato di etile e metanolico, non purificati) inibiscono in provetta l'alfa-glucosidasi, con IC50 da 357,63 µg/mL (metanolico) a 582,91 µg/mL (acquoso caldo). La fonte chiama il materiale «Pleurotus djamor var. fuscopruinosus», nome nominato ma non attribuito alla scheda; il riassunto dice che l'estratto acquoso caldo è il più attivo ma ha la IC50 più alta, quindi l'ordine è incoerente. Bersagli molecolari: alfa-glucosidasi.",
+        "fonti": [
+          "phonemany2025"
+        ]
+      },
+      {
+        "testo": "Una polvere essiccata del corpo fruttifero (estratto non specificato) aumenta in provetta il consumo di glucosio da parte di epatociti di pollo, con il massimo a 2 mL di estratto e glucosio a 100 mg%. Il bersaglio non è identificato.",
+        "fonti": [
+          "nayak2021"
+        ]
+      },
+      {
+        "testo": "La polvere digerita del fungo (MUS, non purificata) aumenta in provetta, durante la fermentazione colica, Lactobacillus/Enterococcus, Bifidobacterium e Ruminococcus, riduce Clostridium histolyticum e aumenta acido lattico e acidi grassi a catena corta. È un effetto sul microbiota, non su bersagli molecolari dell'ospite.",
+        "fonti": [
+          "andrade2024"
+        ]
       }
     ],
     "studi": [

@@ -62,7 +62,8 @@
     "Identità di P. sajor-caju e della var. stechangii: da chiarire con fonti tassonomiche.",
     "Gravidanza, allattamento, bambini, malattie di fegato e rene, allergie: nessun dato nelle fonti lette.",
     "Fonti lette solo come riassunto; in molti studi animali dosi e numero di animali non sono riportati.",
-    "Interazioni con farmaci diverse dagli ipoglicemizzanti: nessuna ricerca dedicata nell'uomo."
+    "Interazioni con farmaci diverse dagli ipoglicemizzanti: nessuna ricerca dedicata nell'uomo.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -135,6 +136,61 @@
           "lavi2010b"
         ],
         "onco": true
+      },
+      {
+        "testo": "In provetta, i glucani (frazioni polisaccaridiche ottenute dal micelio in coltura liquida e dai corpi fruttiferi) riducono la vitalità e l'adesione di cellule di cancro del colon, con effetto più forte nelle linee che esprimono molta galectina-3. La galectina-3 è una correlazione osservata, non un bersaglio dimostrato, quindi il campo bersagli è vuoto.",
+        "fonti": [
+          "lavi2010"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, l'estratto grezzo acquoso (precipitato con etanolo, con circa l'11,75% di β-glucani) aumenta la produzione di ROS nei macrofagi derivati da THP-1 e riduce la proliferazione intracellulare di Cryptococcus neoformans a 100 µg/mL. Il bersaglio molecolare a monte non è indicato nel riassunto, quindi il campo bersagli è vuoto.",
+        "fonti": [
+          "arromsava2025"
+        ]
+      },
+      {
+        "testo": "In provetta, il pleuroton A, composto purificato dai filtrati di coltura di P. pulmonarius, inibisce tirosinasi e α-glucosidasi. Il riassunto dà l'intervallo di IC50 per i composti 1-4 insieme (1-3 provengono da P. ostreatus, non attribuiti alla specie): il valore del solo pleuroton A non è separato. Bersagli molecolari: tirosinasi, α-glucosidasi.",
+        "fonti": [
+          "depadua2023"
+        ]
+      },
+      {
+        "testo": "In provetta, gli estratti (con CO2 supercritica con co-solvente, oppure con acqua assistita da ultrasuoni) inibiscono in modo significativo solo la tirosinasi e le amilasi. Il riassunto non specifica l'isoforma dell'amilasi, quindi il bersaglio è indicato come amilasi generica. Bersagli molecolari: tirosinasi, amilasi.",
+        "fonti": [
+          "milovanovic2021"
+        ]
+      },
+      {
+        "testo": "In provetta, l'estratto in acqua calda del micelio (HWE) inibisce l'alfa-amilasi in modo dipendente dalla concentrazione, fino al 99,23% a 1000 µg/mL. Nei ratti diabetici indotti con streptozotocina e nicotinammide, l'estratto a 200 e 400 mg/kg per 4 settimane riduce la glicemia; il meccanismo nei ratti non è indagato nel riassunto. Bersagli molecolari: alfa-amilasi.",
+        "fonti": [
+          "balaji2020"
+        ]
+      },
+      {
+        "testo": "In provetta, l'estratto (a 30 e 100 µg/mL) inibisce il rilascio di istamina da mastociti di ratto stimolati con composto 48/80. Nei topi BALB/c riduce starnuti e sfregamento nasale dopo 2 settimane di trattamento a 500 mg/kg. Il bersaglio molecolare non è identificato, quindi il campo bersagli è vuoto. Il riassunto designa la specie come «Usuhiratake (Pleurotus pulmonarius)».",
+        "fonti": [
+          "yatsuzuka2007"
+        ]
+      },
+      {
+        "testo": "In provetta, una ribonucleasi purificata dai corpi fruttiferi (14,4 kDa, purificata e non l'estratto grezzo) ha attività ribonucleasica su tRNA di lievito e poli-C, poli-A, poli-G, e inibisce la traduzione in un sistema privo di cellule con lisato di reticolociti di coniglio (IC50 0,33 nM). Il bersaglio molecolare non è identificato, quindi il campo bersagli è vuoto. La somiglianza di sequenza N-terminale con proteine inattivanti i ribosomi (abrina) è un'analogia, non un dato di attività.",
+        "fonti": [
+          "ye2002"
+        ]
+      },
+      {
+        "testo": "In provetta, l'estratto metanolico dei corpi fruttiferi inibisce in modo moderato l'acetilcolinesterasi e la butirrilcolinesterasi, con attività un po' inferiore a quella della galantamina. Il riassunto non riporta valori di IC50. Bersagli molecolari: acetilcolinesterasi, butirrilcolinesterasi.",
+        "fonti": [
+          "nguyen2016"
+        ]
+      },
+      {
+        "testo": "In provetta, l'estratto metanolico dei corpi fruttiferi riduce la produzione di ossido nitrico e l'espressione proteica della sintasi inducibile dell'ossido nitrico (iNOS) nei macrofagi RAW 264.7 stimolati con lipopolisaccaride. Nel ratto, lo stesso estratto riduce l'edema da carragenina: è un dato animale, il meccanismo non è indagato. Bersagli molecolari: sintasi inducibile dell'ossido nitrico (iNOS).",
+        "fonti": [
+          "nguyen2016"
+        ]
       }
     ],
     "studi": [
