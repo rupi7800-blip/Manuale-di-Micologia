@@ -22418,5 +22418,95 @@
     "doi": "10.3390/nu11092049",
     "pmid": "31480668",
     "verifica": "pubmed"
+  },
+  {
+    "id": "kim2024",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim SH, Park KH, Lee J, Lee SH, Baek JH. The effect of Schizophyllan on the differentiation of osteoclasts and osteoblasts. Biochem Biophys Res Commun. 2024;710:149860.",
+    "anno": "2024",
+    "doi": "10.1016/j.bbrc.2024.149860",
+    "pmid": "38604070",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yelithao2019",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yelithao K, Surayot U, Lee C, Palanisamy S, Prabhu NM, Lee J, et al. Studies on structural properties and immune-enhancing activities of glycomannans from Schizophyllum commune. Carbohydr Polym. 2019;218:37-45.",
+    "anno": "2019",
+    "doi": "10.1016/j.carbpol.2019.04.057",
+    "pmid": "31221341",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "yin2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yin C, Li C, Fan X, Shi D, Li J, Qiu J, et al. Schizophyllum commune polysaccharide ameliorates diet-induced obesity by regulating the Faecalibaculum rodentium/indole-3-lactic acid/microRNA axis. Carbohydr Polym. 2026;371:124436.",
+    "anno": "2026",
+    "doi": "10.1016/j.carbpol.2025.124436",
+    "pmid": "41198290",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sun2026-42353025",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun YW, Sun TK, Jiang WP, Huang GJ. Cisplatin-Induced Nephrotoxicity Attenuation by Schizophyllum commune Through Regulating Mitochondria-Associated Signaling, Apoptosis, Autophagy, and PINK1/Parkin-Mediated Mitophagy. Int J Mol Sci. 2026;27.",
+    "anno": "2026",
+    "doi": "10.3390/ijms27125302",
+    "pmid": "42353025",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sun2022-36499094",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun TK, Huang WC, Sun YW, Deng JS, Chien LH, Chou YN, et al. Schizophyllum commune Reduces Expression of the SARS-CoV-2 Receptors ACE2 and TMPRSS2. Int J Mol Sci. 2022;23.",
+    "anno": "2022",
+    "doi": "10.3390/ijms232314766",
+    "pmid": "36499094",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zheng2024-39236963",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng SX, Chen JP, Liang RS, Zhuang BB, Wang CH, Zhang GL, et al. Schizophyllum commune fruiting body polysaccharides inhibit glioma by mediating ARHI regulation of PI3K/AKT signalling pathway. Int J Biol Macromol. 2024;279:135326.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.135326",
+    "pmid": "39236963",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen202438565382",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen H, Wu Q, Xuan K, Guo W, Zhang K, Wang Y, et al. Bioguided isolation, identification and bioactivity evaluation of anti-fatigue constituents from Schizophyllum commune. Fitoterapia. 2024;175:105940.",
+    "anno": "2024",
+    "doi": "10.1016/j.fitote.2024.105940",
+    "pmid": "38565382",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tsuchiya1991",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tsuchiya Y, Matsutani M, Inoue M, Sato S, Asano T, Yajima M. Effect of a glucan, sizofiran, on natural-killer activity of 5-fluorouracil-treated murine bone marrow cells. Cancer Immunol Immunother. 1991;34:17-23.",
+    "anno": "1991",
+    "doi": "10.1007/BF01741319",
+    "pmid": "1760807",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "tsuchiya1993",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tsuchiya Y, Yang ZB, Nakahashi S, Arika T. Acceleration of natural killer (NK) cell recovery by a glucan, sizofiran, in anti-asialoGM1 antibody-treated mice. Int J Immunopharmacol. 1993;15:783-92.",
+    "anno": "1993",
+    "doi": "10.1016/0192-0561(93)90015-q",
+    "pmid": "8262692",
+    "verifica": "pubmed"
   }
 ]

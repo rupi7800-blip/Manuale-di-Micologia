@@ -59,7 +59,8 @@
     "Oncologia: nessuno studio clinico recente (dopo il 2000) né con sizofiran da solo; gli studi giapponesi sono combinazioni con radioterapia o chemioterapia, letti solo come abstract, con qualità metodologica non verificabile.",
     "Famiglia, habitat e distribuzione non confermati; commestibilità in Europa non verificata.",
     "Nome commerciale del prodotto (Sonifilan) non verificato in fonti incluse.",
-    "Altri studi clinici trovati ma non inclusi (per esempio altri RCT oltre ai due gastrici inclusi, fujimoto1984 e fujimoto1991): da integrare."
+    "Altri studi clinici trovati ma non inclusi (per esempio altri RCT oltre ai due gastrici inclusi, fujimoto1984 e fujimoto1991): da integrare.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -89,6 +90,63 @@
         "testo": "In macrofagi murini il sizofiran aumenta in vitro la produzione di interleuchina-10 tramite dectin-1 e Syk; gli autori propongono un uso nella parodontite (nessun dato in vivo).",
         "fonti": [
           "thongsiri2021"
+        ]
+      },
+      {
+        "testo": "Il sizofiran, qui chiamato SPG (schizophyllan) dalla fonte, è un composto purificato dal fungo. In provetta, su osteoclasti, riduce c-Fos e NFATc1 tramite le vie delle MAPK (JNK e p38), IκBα e PGC1β/PPARγ, e così riduce la differenziazione degli osteoclasti. Nel modello animale di perdita ossea indotta da LPS (specie non indicata nel riassunto) ha effetto antiriassorbitivo; in coltura con osteoblasti riduce M-CSF e RANKL. Bersagli molecolari: MAPK (JNK, p38), IκBα, PGC1β, PPARγ, c-Fos, NFATc1.",
+        "fonti": [
+          "kim2024"
+        ]
+      },
+      {
+        "testo": "Polisaccaridi estratti dal fungo e frazioni F1 e F2 (miscele, non purificate, la F2 è soprattutto mannosio) attivano in provetta le cellule RAW264.7 soprattutto tramite i recettori CR-3 e TLR-4, con attivazione di NF-κB e MAPK. Non è sizofiran. Bersagli molecolari: CR-3 (recettore del complemento 3), TLR-4, NF-κB, MAPK.",
+        "fonti": [
+          "yelithao2019"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride SCP, estratto dal fungo (grado di purificazione non indicato), in provetta blocca la differenziazione dei preadipociti 3T3-L1; nei topi alimentati con dieta ricca di grassi aumenta l'espressione di AMPKα, PGC-1α e PPARγ. L'effetto passa per Faecalibaculum rodentium, acido indol-3-lattico e alcuni microRNA, e si trasmette con il trapianto di microbiota (FMT). Bersagli molecolari: AMPKα, PGC-1α, PPARγ, Nr2F6.",
+        "fonti": [
+          "yin2026"
+        ]
+      },
+      {
+        "testo": "La fonte scrive solo «SC» e non dice se si tratta del fungo intero, di un estratto o di una frazione. Nel topo con danno renale da cisplatino (animale) modula le vie MAPK, TLR4/NF-κB, PI3K/AKT, Nrf2/HO-1 e CaMKK-AMPK-Sirt1, e agisce su apoptosi, autofagia e mitofagia mediata da PINK1/Parkin. Effetto renoprotettivo, non antitumorale. Bersagli molecolari: MAPK, TLR4, NF-κB, PI3K/AKT, Nrf2, HO-1, CaMKK, AMPK, Sirt1, PINK1, Parkin.",
+        "fonti": [
+          "sun2026-42353025"
+        ]
+      },
+      {
+        "testo": "La fonte scrive «SC» e non dice se si tratta del fungo intero o di un estratto. In provetta e in vivo (modello non indicato nel riassunto) riduce l'espressione di ACE2 e TMPRSS2, proteine che il SARS-CoV-2 usa per entrare nelle cellule. Anche l'adenosina purificata dal fungo riduce la stessa espressione (composto purificato, dichiarato). Bersagli molecolari: ACE2, TMPRSS2.",
+        "fonti": [
+          "sun2022-36499094"
+        ]
+      },
+      {
+        "testo": "Polisaccaridi estratti dal corpo fruttifero (SCFP, miscela eterogenea di mannosio, galattosio e glucosio, non sizofiran). In provetta, su linee di glioma U251 e U-87MG, aumentano ARHI e inibiscono la via PI3K/AKT, inducendo apoptosi. Nei topi con xenotrapianto l'inibizione tumorale è 47,39%; il riassunto non dice in quale modello sia misurata la via PI3K/AKT. Bersagli molecolari: ARHI, PI3K/AKT.",
+        "fonti": [
+          "zheng2024-39236963"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Morusin, composto isolato dal fungo (purificato, non il fungo intero), nei topi sottoposti a esercizio esaustivo riduce lo stress ossidativo attivando la via Nrf2/HO-1 e migliora la fatica (modello animale). Bersagli molecolari: Nrf2, HO-1.",
+        "fonti": [
+          "chen202438565382"
+        ]
+      },
+      {
+        "testo": "Il sizofiran, polisaccaride purificato iniettato, nei topi accelera il recupero delle cellule NK e della loro attività: dopo 5-fluorouracile (1991, 200 microgrammi per animale i.m.) e dopo anticorpo anti-asialoGM1 (1993, 50-1000 microgrammi per topo i.m.). Il riassunto non nomina alcun bersaglio molecolare: il meccanismo resta descritto solo a livello cellulare.",
+        "fonti": [
+          "tsuchiya1991",
+          "tsuchiya1993"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il fungo intero, non il sizofiran, somministrato per via intratracheale a topi con asma da ovalbumina, aumenta l'infiammazione neutrofila delle vie aeree; l'effetto dipende da IL-17A e IL-17F. Sono mediatori misurati, non bersagli molecolari, quindi «bersagli» è vuoto. Dato di tossicità respiratoria nel modello animale.",
+        "fonti": [
+          "hanashiro2019"
         ]
       }
     ],
