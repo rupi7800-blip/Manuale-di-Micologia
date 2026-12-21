@@ -1,0 +1,222 @@
+{
+  "nomeScientifico": "Claviceps purpurea",
+  "autoreTassonomico": "(Fr.) Tul.",
+  "famiglia": "Clavicipitaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Secale cornutum",
+      "nota": "Nome storico dello sclerozio (corpo di ergot), usato nei testi di storia della medicina."
+    },
+    {
+      "nome": "Complesso Claviceps purpurea",
+      "nota": "Comprende C. purpurea in senso stretto, C. humidiphila e C. spartinae; C. arundinis è trattata a parte in uno studio degli alcaloidi. Le specie hanno ospiti e profili di alcaloidi diversi."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Ergot",
+      "Saint Anthony's fire (nome storico della malattia, ergotismo, non del fungo)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Specie tossica: la scheda ha solo funzione di sicurezza. Alcaloidi dell'ergot, ergotamina, ergometrina, bromocriptina, LSD e altri derivati sono composti purificati o farmaci e non vanno attribuiti al fungo come alimento o rimedio. Altre specie del genere (C. africana, C. paspali) non sono trattate.",
+  "fontiNota": [
+    "pazoutova2015",
+    "uhlig2021"
+  ],
+  "sintesi": "Fungo parassita dei fiori delle graminacee (segale, frumento, orzo, foraggere) che sostituisce il seme con lo sclerozio, ricco di alcaloidi tossici. Il consumo di cereali contaminati ha causato nel passato epidemie di ergotismo (convulsiva, gangrenosa, enterica). Fu usato in ostetricia dal XVI secolo e poi abbandonato per i rischi. Nessuno studio sull'uomo con il fungo; i dati di provetta riguardano composti purificati. Specie da non usare.",
+  "ecologia": {
+    "habitat": "Fungo biotrofo dei fiori delle graminacee (Poaceae), inclusi segale, frumento, orzo e foraggere; nelle colture da seme dell'Oregon colonizza Poa pratensis e Lolium perenne.",
+    "substrato": "Ovario del fiore delle graminacee, dove lo sclerozio sostituisce il seme.",
+    "distribuzione": "Non descritta in modo unitario nelle fonti consultate; le specie del complesso hanno gamme di ospiti diverse.",
+    "coltivazione": "Non applicabile: non è una specie da coltivare per uso alimentare o medicinale."
+  },
+  "partiUsate": [
+    {
+      "parte": "Sclerozio (corpo di ergot)",
+      "nota": "Unica parte descritta, fonte degli alcaloidi. Nessuna indicazione d'uso."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Dato solo storico. I preparati di segale cornuta furono usati in ostetricia dal 1582 per accelerare il parto e nell'Ottocento per emorragie uterine; dal 1828 furono limitati all'emorragia dopo il parto. La fonte segnala dosi imprecise e rotture dell'utero. Nel medioevo l'ordine di Sant'Antonio curava l'ergotismo. Certezza media; testi originali non letti. Non è un'indicazione d'uso.",
+      "usi": [
+        {
+          "uso": "Uso ostetrico storico (abbandonato per tossicità)",
+          "aree": [
+            "ginecologico"
+          ],
+          "fonti": [
+            "vandongen1995",
+            "smakosz2021"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso asiatico, ayurvedico o di altre tradizioni trovato nelle fonti lette; i testi classici non sono stati letti.",
+    "Nomi comuni in italiano, cinese e giapponese non confermati da fonti.",
+    "Famiglia e distribuzione non confermate da fonti lette.",
+    "Oncologia: nessun dato sul fungo intero; le sole prove sono di provetta su alcaloidi e pigmenti purificati (vedi studi), non attribuibili al fungo.",
+    "Meccanismi: i bersagli molecolari riguardano farmaci e composti purificati, non il fungo.",
+    "Studi sull'uomo con il fungo: nessuno; solo epidemie storiche e casi con farmaci derivati.",
+    "Limiti numerici dell'Unione europea per gli alcaloidi negli alimenti: non letti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Alcaloidi dell'ergot (ergometrina, ergocristina, ergotamina, ergovalina)",
+        "classe": "Alcaloidi",
+        "note": "Localizzati negli sclerozi; ergotamina ed ergovalina sono descritti come principali alcaloidi tossici. Esistono isomeri C-8-R e C-8-S.",
+        "fonti": [
+          "dopstadt2017",
+          "smakosz2021",
+          "cherewyk2024"
+        ]
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Ergocromi (dimeri di xantone) e acido secalonico A",
+        "classe": "Pigmenti",
+        "note": "Isolati dopo sovraespressione genica; dati su composti purificati.",
+        "fonti": [
+          "lunne2021"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nessun meccanismo del fungo come alimento è stabilito. Per l'ergotamina farmaceutica il riassunto indica un effetto simile a noradrenalina, serotonina e dopamina, con vasocostrizione e ischemia periferica. Bersagli molecolari: recettori non specificati nel riassunto. Dato su farmaco, non sul fungo. Modello: uomo, casi e revisioni.",
+        "fonti": [
+          "meggs2009",
+          "srisuma2014"
+        ]
+      },
+      {
+        "testo": "L'ergotamina è metabolizzata dal CYP3A4; gli inibitori dell'enzima ne aumentano la disponibilità e causano ergotismo. Bersagli molecolari: CYP3A4 (enzima metabolizzante). Dato sul farmaco. Modello: uomo, serie di casi.",
+        "fonti": [
+          "srisuma2014",
+          "avihingsanon2014"
+        ]
+      },
+      {
+        "testo": "I derivati farmaceutici dell'ergot agiscono sui recettori dopaminergici D2. Bersagli molecolari: recettori D2 (dei farmaci, non del fungo). Modello: uomo.",
+        "fonti": [
+          "wexler2023"
+        ]
+      },
+      {
+        "testo": "L'acido secalonico A purificato inibisce in provetta le topoisomerasi I e II. Bersagli molecolari: topoisomerasi I e II. Dato su composto purificato, non sul fungo. Modello: provetta.",
+        "fonti": [
+          "lunne2021"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Epidemie storiche di ergotismo da pane di segale contaminato nel medioevo e nel secolo scorso (Etiopia 1977 e 2001, India 1975), con forme convulsiva, gangrenosa ed enterica.",
+        "fonti": [
+          "grzybowski2021",
+          "vandongen1995",
+          "belser2013"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie di 12 casi di ergotismo da ergotamina farmaceutica con inibitori del CYP3A4, con 2 amputazioni parziali e 2 decessi; altri casi con inibitori della proteasi dell'HIV. Sono farmaci derivati, non il fungo.",
+        "fonti": [
+          "srisuma2014",
+          "avihingsanon2014",
+          "finn2013"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Due giovenche con gangrena sospetta da ergotismo; epidemie bovine dopo il 1900 nella revisione di Belser-Ehrlich.",
+        "fonti": [
+          "fraser1983",
+          "belser2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Alcaloidi purificati con citotossicità su linee tumorali; ergocromi e acido secalonico su HepG2 e CCF-STTG1. Non attribuibili al fungo.",
+        "fonti": [
+          "mrusek2015",
+          "mulac2013",
+          "lunne2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Estratti di C. purpurea associati a farmaci antitumorali in una rassegna di prodotti naturali come aggiunta alla terapia; non è una prova clinica.",
+        "fonti": [
+          "lin2020-31368509"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto; 7 riassunti sono assenti e 7 sono letti in parte.",
+      "Nessuno studio controllato né osservazionale sull'uomo con il fungo o i suoi preparati.",
+      "Tutti i dati di attività vengono da composti purificati, derivati o farmaci: non estendibili al fungo."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Specie tossica. Il consumo di cereali contaminati da sclerozi causa ergotismo con vasocostrizione, ischemia, gangrena e allucinazioni, fino all'amputazione. Non esiste dose sicura documentata. Non è un fungo da usare.",
+    "controindicazioni": [
+      {
+        "testo": "Gravidanza: rotture uterine e aborti nella storia dell'uso ostetrico; dato storico.",
+        "fonti": [
+          "vandongen1995",
+          "smakosz2021"
+        ]
+      },
+      {
+        "testo": "Qualsiasi uso del fungo o degli sclerozi come alimento o rimedio: non indicato.",
+        "fonti": [
+          "belser2013"
+        ]
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "documentata",
+        "testo": "L'ergotamina farmaceutica con inibitori del CYP3A4 (anche gli inibitori della proteasi dell'HIV) causa ergotismo. Rischio dei farmaci, non del consumo del fungo.",
+        "fonti": [
+          "srisuma2014",
+          "avihingsanon2014",
+          "finn2013"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Ergotismo convulsivo, gangrenoso ed enterico; vasocostrizione, ischemia, allucinazioni, gangrena e nei casi gravi amputazione.",
+        "fonti": [
+          "belser2013",
+          "balatsou2025"
+        ]
+      }
+    ],
+    "note": "Controllo degli alimenti: cernita e pulizia dei cereali, cottura e altri trattamenti sono discussi in una rassegna; metodi di rilevazione LC-MS/MS e immunologici. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "pigmenti-fungini",
+    "metaboliti-fungini"
+  ],
+  "slug": "claviceps-purpurea"
+}

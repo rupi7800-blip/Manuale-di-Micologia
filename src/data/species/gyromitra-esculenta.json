@@ -1,0 +1,272 @@
+{
+  "nomeScientifico": "Gyromitra esculenta",
+  "autoreTassonomico": "(Pers.: Fr.) Fr.",
+  "famiglia": "Discinaceae",
+  "sinonimi": [
+    {
+      "nome": "Gruppo Gyromitra esculenta",
+      "nota": "Nelle analisi della gyromitrina il gruppo comprende anche G. leucoxantha; la delimitazione delle specie va verificata."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "False morel",
+      "Western false morel",
+      "Lorchel (termine tedesco usato in studi in inglese)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Specie tossica: la scheda ha solo funzione di sicurezza. Può essere confusa con le spugnole vere (Morchella) e con altre false spugnole. G. gigas e G. fastigiata sono citate come specie tossiche insieme a G. esculenta, ma la sinonimia non è confermata. I dati su gyromitrina, idrazine e idrazoni purificati non sono attribuiti al fungo intero.",
+  "fontiNota": [
+    "dirks2025",
+    "dirks2023",
+    "michelot1991"
+  ],
+  "sintesi": "Falsa spugnola primaverile, tossica anche dopo essere stata consumata per tradizione in alcune regioni del nord Europa. Contiene gyromitrina, idrolizzata nello stomaco a N-metil-N-formilidrazina e a monometilidrazina. Casi e serie di avvelenamento mostrano disturbi gastrointestinali, danno al fegato, convulsioni e in una serie mortalità del 28,9%. Nel topo l'alimentazione con il fungo crudo ha causato tumori. Specie da non consumare.",
+  "ecologia": {
+    "habitat": "Boschi di conifere; cresce all'inizio della primavera.",
+    "substrato": "Non documentato nelle fonti lette.",
+    "distribuzione": "Descritta come diffusa in tutto il mondo; raccolta in primavera vicino a Mosca.",
+    "coltivazione": "Non applicabile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (ascoma)",
+      "nota": "Materiale analizzato negli studi sulla gyromitrina. Nessuna indicazione d'uso."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Dato storico-etnomicologico: in Finlandia e in Carelia il fungo è stato considerato una prelibatezza alimentare; il riassunto non riporta preparazioni né dosi. La commestibilità è oggi discussa per la sensibilità individuale variabile alla tossina e per l'aumento della tossicità con assunzioni ripetute. Certezza media. Non è un'indicazione d'uso.",
+      "usi": []
+    },
+    {
+      "tradizione": "russa",
+      "sintesi": "Fungo primaverile raccolto vicino a Mosca citato di passaggio in un articolo di microbiologia; non è uno studio sull'uso. Certezza bassa.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale trovato; nessun testo classico europeo, cinese, giapponese, coreano o ayurvedico citato dalle fonti moderne lette.",
+    "Nomi comuni in italiano, cinese, giapponese e russo non confermati da fonti.",
+    "Substrato e habitat poco documentati nelle fonti lette.",
+    "Oncologia: nessun dato terapeutico; i soli dati oncologici sono di cancerogenicità nel topo con il fungo crudo e con composti isolati (vedi studi e sicurezza).",
+    "Meccanismi: i dati vengono dai soli riassunti; le tappe di attivazione della gyromitrina sono note solo in parte.",
+    "Studi sull'uomo controllati: nessuno; solo casi, serie di casi e revisioni."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "gyromitrina",
+        "nome": "Gyromitrina (acetaldeide N-metil-N-formilidrazone)",
+        "classe": "Idrazone (micotossina)",
+        "note": "Presente in tutti i campioni del gruppo G. esculenta analizzati; idrolizzata nello stomaco a N-metil-N-formilidrazina (MFH) e poi a monometilidrazina (MMH). Rilevazione GC-MS con limite di circa 0,3 µg/g di sostanza secca.",
+        "fonti": [
+          "dirks2023",
+          "michelot1991",
+          "michelot1989",
+          "arshadi2006"
+        ]
+      },
+      {
+        "slug": "gyromitrina",
+        "nome": "Monometilidrazina (MMH)",
+        "classe": "Idrazina (metabolita)",
+        "note": "Metila il DNA di fegato e rene nei roditori; embriotossica e teratogena nel ratto come composto purificato, non come fungo intero.",
+        "fonti": [
+          "bergman1992",
+          "slanina1993"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "gyromitrina",
+        "nome": "N-metil-N-formilidrazina (MFH) e idrazoni omologhi",
+        "classe": "Idrazina e idrazoni",
+        "note": "Ossidazione a intermedi diazonio e radicalici in provetta (microsomi di ratto); esanale e 3-metilbutanale metilformilidrazone danno tumori nel topo. Composti isolati, non il fungo intero.",
+        "fonti": [
+          "gannett1991",
+          "toth1991",
+          "toth1990"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La gyromitrina è idrolizzata nello stomaco a MFH e MMH; la MMH è ritenuta responsabile della tossicità (danno al fegato e al sistema nervoso). L'antidoto proposto è la piridossina. Bersagli molecolari: non confermati dai riassunti; l'ipotesi classica riguarda la carenza di vitamina B6 (ipotesi). Modello: uomo, casi e revisioni.",
+        "fonti": [
+          "michelot1991",
+          "michelot1989",
+          "coulet1982",
+          "lheureux2005"
+        ]
+      },
+      {
+        "testo": "La MMH e la gyromitrina metilano il DNA di fegato e rene nei roditori (N7-metilguanina nel ratto e nel topo, O6-metilguanina nel topo). Bersagli molecolari: DNA (addotti misurati). Modello: animale. Dato su composti, secondo gli autori il rischio da consumo del fungo sarebbe relativamente basso.",
+        "fonti": [
+          "bergman1992"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'ossidazione della MFH in provetta forma ioni diazonio e radicali liberi, con formaldeide e acetaldeide: è l'ipotesi di meccanismo di cancerogenesi. Nessun bersaglio molecolare identificato. Modello: provetta, microsomi di ratto.",
+        "fonti": [
+          "gannett1991"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione narrativa di 84 articoli con 201 ingestioni di Gyromitra: mortalità 28,9%; sintomi gastrointestinali 88,1% (esordio mediano 9 ore), epatici 53,7%, neurologici 51,7%, convulsioni 13,9% (quasi solo nei casi fatali, tardive), emolisi 2,5%. Dati da casi pubblicati.",
+        "fonti": [
+          "simon2025"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Serie di 118 casi al centro antiveleni del Michigan (2002-2020), 108 da G. esculenta; sintomi gastrointestinali nel 74,7% dei 83 sintomatici; reperti di danno epatico. Riassunto troncato prima del dato sull'esito.",
+        "fonti": [
+          "vohra2024"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Tre casi di danno epatico acuto: due guariti con cura di supporto, uno con malattia epatica preesistente morto per insufficienza multiorgano.",
+        "fonti": [
+          "arlukowicz2019"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Coppia che aveva consumato il fungo crudo: vomito e dolore addominale, lieve danno epatico, guarigione con idratazione e piridossina.",
+        "fonti": [
+          "leathem2007"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Analisi medico-legale di 15 decessi in ospedale per funghi (G. esculenta, G. gigas, Amanita phalloides): il 40% aveva assunto alcol con i funghi; mortalità 28,6% negli avvelenamenti di gruppo.",
+        "fonti": [
+          "zarafiants2016"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi alimentati a lungo con G. esculenta cruda: tumori di polmone (80% delle femmine trattate contro 28% dei controlli), naso, vasi, stomaco, cieco e fegato. Dosi e durata in forma sintetica.",
+        "fonti": [
+          "toth1992"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti trattati con MMH purificata: riduzione dose-dipendente della gravidanza e più riassorbimenti embrionali. Dato su composto purificato.",
+        "fonti": [
+          "slanina1993"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con esanale e 3-metilbutanale metilformilidrazone: tumori polmonari, epatici e di altri organi. Composti isolati, non il fungo.",
+        "fonti": [
+          "toth1991",
+          "toth1990"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Ipotesi che il consumo di G. esculenta contribuisca alla sclerosi laterale amiotrofica sporadica: ipotesi non provata.",
+        "fonti": [
+          "spencer2023"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Nessuno studio controllato, né di coorte prospettico, né meta-analisi: solo casi, serie di casi e revisioni.",
+      "Nessun dato di cancerogenesi umana.",
+      "La quantità di gyromitrina per porzione non è riportata.",
+      "Dati su composti isolati non attribuibili al fungo intero."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Specie tossica. Nei casi pubblicati: disturbi gastrointestinali, danno epatico, convulsioni e decessi (mortalità 28,9% in una revisione di 201 ingestioni). Nessuna dose sicura documentata; la tossicità varia tra individui e aumenta con assunzioni ripetute. Non è un fungo da consumare.",
+    "controindicazioni": [
+      {
+        "testo": "Qualsiasi consumo: nessuna soglia sicura è documentata e la sensibilità individuale è variabile.",
+        "fonti": [
+          "coulet1982",
+          "lagrange2020"
+        ]
+      },
+      {
+        "testo": "Gravidanza: la MMH è embriotossica e teratogena nel ratto; dati umani non trovati.",
+        "fonti": [
+          "slanina1993"
+        ]
+      },
+      {
+        "testo": "Malattia epatica preesistente: nel caso descritto il decesso è avvenuto in un paziente con fegato già malato.",
+        "fonti": [
+          "arlukowicz2019"
+        ]
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "documentata",
+        "testo": "Alcol: il 40% dei deceduti nell'analisi medico-legale russa aveva assunto alcol con i funghi; associazione descrittiva, non causale.",
+        "fonti": [
+          "zarafiants2016"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Sintomi gastrointestinali precoci e tardivi, danno epatico e insufficienza epatica acuta, anche fatali.",
+        "fonti": [
+          "simon2025",
+          "vohra2024",
+          "arlukowicz2019",
+          "leathem2007"
+        ]
+      },
+      {
+        "testo": "Convulsioni, di norma tardive e quasi sempre nei casi fatali (13,9%).",
+        "fonti": [
+          "simon2025"
+        ]
+      },
+      {
+        "testo": "Emolisi (2,5%); il meccanismo emolitico è solo ipotizzato.",
+        "fonti": [
+          "simon2025",
+          "flammer1983"
+        ]
+      },
+      {
+        "testo": "Tumori nel topo alimentato con il fungo crudo; rischio umano non stimato.",
+        "fonti": [
+          "toth1992"
+        ],
+        "onco": true
+      }
+    ],
+    "note": "Rischio di scambio con le spugnole vere (Morchella): le false spugnole danno più spesso sintomi gastrointestinali nei dati di letteratura. La piridossina è usata come antidoto per l'avvelenamento da MMH, ma l'efficacia non è valutata nei riassunti letti. Nessun dato in pazienti oncologici. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "gyromitrina"
+  ],
+  "slug": "gyromitra-esculenta"
+}

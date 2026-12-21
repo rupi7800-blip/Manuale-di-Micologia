@@ -1,0 +1,318 @@
+{
+  "nomeScientifico": "Tremella aurantialba",
+  "autoreTassonomico": "Bandoni & Zang (come riportato nel titolo di uno studio)",
+  "famiglia": "da confermare (Tremellaceae o Naemateliaceae)",
+  "sinonimi": [
+    {
+      "nome": "Naematelia aurantialba",
+      "nota": "Nome usato negli studi recenti; la relazione con Tremella aurantialba non è dichiarata nei riassunti letti: sinonimia da confermare con fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Golden ear",
+      "Jin Er (Jiner)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Problema di identità. Uno studio descrive un complesso Naematelia in cui la specie più coltivata è N. sinensis, diversa da N. aurantialba (alta quota oltre 3000 m, spore più grandi, sud-ovest della Cina): molti dati di coltivazione e composizione potrebbero riguardare N. sinensis. Il corpo fruttifero coltivato è un complesso con Stereum hirsutum. Tremella fuciformis (Yin Er) è distinta e nessun suo dato è attribuito a questa scheda.",
+  "fontiNota": [
+    "tang2024b",
+    "yang2024-39194883",
+    "zhang2026-41590453"
+  ],
+  "sintesi": "Fungo gelatinoso dorato noto in Cina come «Jin Er», citato dalle rassegne moderne come alimento e rimedio, senza testi classici. Gli studi sono precliniche: polisaccaridi purificati attivano i macrofagi (via TLR4), riducono la colite da DSS nel topo e nel pesce zebra e migliorano la glicemia con la metformina; estratti proteggono la pelle dai raggi UV nel topo. Nessuno studio sull'uomo né dati di sicurezza.",
+  "ecologia": {
+    "habitat": "Per N. aurantialba: alta quota (oltre 3000 m) su piante morte subalpine; le colture commerciali non sono descritte.",
+    "substrato": "Piante morte subalpine; la specie coltivata N. sinensis cresce su legno morto di piante subtropicali. Tutte le specie del complesso sono parassite di Stereum.",
+    "distribuzione": "Sud-ovest della Cina.",
+    "coltivazione": "Coltivazione commerciale in Cina; il corpo fruttifero è un complesso con Stereum hirsutum, in natura e in coltura. Riproduzione prevalentemente asessuata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei polisaccaridi TAP-2a, TAPA1 e dell'estratto TAE."
+    },
+    {
+      "parte": "Micelio e brodo di fermentazione",
+      "nota": "Polisaccaridi del micelio e prodotto di fermentazione NAF."
+    },
+    {
+      "parte": "Spore basidiali",
+      "nota": "Polisaccaridi NAPS-A in fermentazione liquida."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico",
+    "spore"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Due rassegne moderne indicano il fungo come «medicinale ed edule» in Cina da lungo tempo; non citano testi classici né natura, preparazione o dosi. Certezza media. Nessun testo classico verificato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese o di altre tradizioni) trovato; le rassegne moderne non indicano natura, preparazione e uso.",
+    "Nomi comuni in italiano, ideogrammi cinesi e nome giapponese non confermati da fonti; autore del genere Naematelia e famiglia non confermati.",
+    "Oncologia: nessuno studio diretto; le sole fonti sono due rassegne moderne e un'analisi al calcolatore (rete di bersagli e docking), senza dati sperimentali.",
+    "Meccanismi: i dati vengono da polisaccaridi purificati, estratti e prodotti di fermentazione, non dal fungo intero.",
+    "Sicurezza: nessuno studio di tossicità, nessun dato su gravidanza, bambini o funzione renale ed epatica.",
+    "Studi sull'uomo: nessuno."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi purificati (TA 2-1, TAP-3, TAP-2a, TAPA1, NAP-3, polisaccaridi del micelio e delle spore)",
+        "classe": "Polisaccaridi",
+        "note": "TAP-3 è un glucuronoxilomannano di 624 kDa; TA 2-1 di 127 kDa; NAP-3 di 428 kDa; TAP-2a di 16,95 kDa. Sono composti purificati, non il fungo intero.",
+        "fonti": [
+          "yuan2020",
+          "peng2024-39306158",
+          "sun2023",
+          "zhao2025",
+          "deng2016-27748923",
+          "du2010",
+          "sun2020"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratto TAE",
+        "classe": "Estratto",
+        "note": "24 composti identificati con UHPLC-Q-Orbitrap-MS, fra cui trigonellina (22,83%), acido isonicotinico (18,16%), acetilcolina (16,66%) e colina (15,02%); non è un polisaccaride.",
+        "fonti": [
+          "peng2025-41162173"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratto di brodo di coltura (TBE) con saponine",
+        "classe": "Estratto",
+        "note": "Contenuto in saponine dichiarato, composizione non quantificata nel riassunto.",
+        "fonti": [
+          "zhang2009-19200097"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Componenti predetti al calcolatore (acido linolenico, acido linoleico, adenosina, vitamina D2)",
+        "classe": "Composti predetti",
+        "note": "135 componenti identificati con UPLC-Q-TOF/MS; le attività sono predette dalla simulazione e non misurate.",
+        "fonti": [
+          "yan2022b"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il glucuronoxilomannano TAP-3 attiva in provetta i macrofagi con aumento di NO, IL-1β e TNF-α; la lunghezza della catena è essenziale. Bersagli molecolari: recettore TLR4. Modello: provetta, polisaccaride purificato.",
+        "fonti": [
+          "yuan2020"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride TA 2-1 migliora la colite da DSS nel topo con inibizione della ferroptosi e modulazione del microbiota. Nessun bersaglio molecolare identificato; marcatori misurati: claudina-1 e zonula occludens-1 aumentate. Modello: animale, polisaccaride purificato.",
+        "fonti": [
+          "peng2024-39306158"
+        ]
+      },
+      {
+        "testo": "Nel pesce zebra con colite da DSS i polisaccaridi riducono il danno della barriera intestinale; le vie NF-κB e NLRP3 sono riportate come associate. Bersagli molecolari: NF-κB e NLRP3 (associazione riportata, non dimostrata). Modello: pesce zebra, non un mammifero.",
+        "fonti": [
+          "fu2026"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride NAP-3 con la metformina migliora la glicemia nel topo con dieta grassa e streptozotocina; in provetta inibisce α-glucosidasi e α-amilasi. Bersagli molecolari: α-glucosidasi e α-amilasi (inibizione in provetta). Modello: topo e provetta, polisaccaride purificato.",
+        "fonti": [
+          "sun2023"
+        ]
+      },
+      {
+        "testo": "Il prodotto di fermentazione NAF su cellule HFF-1 e HaCaT riduce la perdita di vitalità da UV e capsaicina. Bersagli molecolari: SIRT1, SIRT3, TRPV1 (via riportata nel riassunto). Marcatori misurati: MMP-1, AQP3, claudina-1. Modello: provetta, prodotto di fermentazione.",
+        "fonti": [
+          "yuan2026-42551589"
+        ]
+      },
+      {
+        "testo": "L'estratto TAE protegge la pelle del topo dai raggi UVA/UVB con riduzione dei ROS e modulazione dei lipidi. Nessun bersaglio molecolare identificato; la metabolomica indica le vie dei lipidi sfingolipidici e glicerofosfolipidici. Modello: animale, estratto.",
+        "fonti": [
+          "peng2025-41162173"
+        ]
+      },
+      {
+        "testo": "L'analisi di rete e il docking sui componenti dell'estratto prevedono interazioni con RXRA, MAPK1 e JUN (predetto al calcolatore): nessun dato sperimentale. Modello: simulazione.",
+        "fonti": [
+          "yan2022b"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS e polisaccaride TA 2-1 (127 kDa): migliorano sintomi e barriera intestinale; dosi e numero di animali non riportati nel riassunto.",
+        "fonti": [
+          "peng2024-39306158"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta grassa e streptozotocina: NAP-3 con metformina riduce peso e insulina e migliora la tolleranza al glucosio rispetto alla sola metformina.",
+        "fonti": [
+          "sun2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti diabetici da alloxano: estratto di brodo di coltura (con saponine) e polisaccaridi del micelio abbassano la glicemia; l'estratto riduce di più colesterolo e trigliceridi.",
+        "fonti": [
+          "zhang2009-19200097"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi esposti a UVA/UVB con estratto TAE: minore ispessimento dell'epidermide e dei mastociti e riparazione del collagene.",
+        "fonti": [
+          "peng2025-41162173"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Modelli animali di fotoinvecchiamento con estratto etanolico: minori lesioni cutanee in modo dipendente dalla concentrazione.",
+        "fonti": [
+          "peng2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Pesce zebra con colite da DSS e polisaccaridi: minore danno della barriera intestinale e meno cellule infiammatorie.",
+        "fonti": [
+          "fu2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi (TAP-3, TAP-2a, del micelio, TAPA1) con attività immunostimolante su macrofagi e linfociti di topo; la solfatazione e l'acetilazione di TAPA1 aumentano l'attività.",
+        "fonti": [
+          "yuan2020",
+          "zhao2025",
+          "deng2016-27748923",
+          "du2010",
+          "du2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaride delle spore NAPS-A su cellule L929 esposte a UVB: minore citotossicità, effetti antiossidanti e antinfiammatori.",
+        "fonti": [
+          "sun2026-41683184"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Prodotto di fermentazione NAF: maggiore vitalità cellulare, attività antiradicalica ed emolisi inferiore al 5%.",
+        "fonti": [
+          "yuan2026-42551589"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Due rassegne moderne descrivono il fungo come alimento e rimedio con polisaccaridi bioattivi, anche con attività antitumorale riportata; non portano dati nuovi sul fungo intero.",
+        "fonti": [
+          "yan2022",
+          "wu2025-41157089"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi purificati attivano macrofagi e linfociti di topo in provetta; nessuno studio sull'uomo.",
+        "fonti": [
+          "yuan2020",
+          "du2010",
+          "zhao2025"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride riduce la colite da DSS nel topo e nel pesce zebra.",
+        "fonti": [
+          "peng2024-39306158",
+          "fu2026"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Con la metformina un polisaccaride migliora la glicemia nel topo; nel ratto diabetico estratti abbassano la glicemia.",
+        "fonti": [
+          "sun2023",
+          "zhang2009-19200097"
+        ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "preclinica",
+        "sintesi": "Estratti proteggono la pelle dai raggi UV nel topo; un prodotto di fermentazione agisce su cellule cutanee in provetta.",
+        "fonti": [
+          "peng2025-41162173",
+          "peng2026",
+          "yuan2026-42551589"
+        ]
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Identità incerta: molti studi di coltivazione potrebbero riguardare N. sinensis; il corpo fruttifero coltivato è un complesso con Stereum hirsutum.",
+      "Dati su polisaccaridi purificati, estratti e prodotti di fermentazione, non sul fungo intero.",
+      "Un polisaccaride dal batterio endofita Bacillus (TABP) non è del fungo e non è attribuito.",
+      "Nessuno studio sull'uomo."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun effetto avverso né dato di tossicità nei riassunti letti; l'assenza di dati non esclude rischi. Un solo dato di sicurezza in provetta: emolisi inferiore al 5% per il prodotto di fermentazione NAF.",
+    "controindicazioni": [
+      {
+        "testo": "Nessuno studio di tossicità acuta o cronica e nessun dato su gravidanza, allattamento, bambini, insufficienza renale o epatica.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Con la metformina un polisaccaride purificato ha avuto effetto ipoglicemizzante additivo nel topo diabetico: non è un dato clinico, ma richiede cautela teorica con i farmaci per il diabete.",
+        "fonti": [
+          "sun2023"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso riportato nei riassunti letti (umani, animali o provetta).",
+        "fonti": [
+          "yuan2026-42551589"
+        ]
+      }
+    ],
+    "note": "Il rischio documentato riguarda l'identità della specie e la composizione del complesso con Stereum, non la tossicità. Tremella fuciformis è un'altra specie. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "tremella-aurantialba"
+}

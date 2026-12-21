@@ -1,0 +1,275 @@
+{
+  "nomeScientifico": "Lepista nuda",
+  "autoreTassonomico": "(Bull.) Cooke",
+  "famiglia": "Tricholomataceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Clitocybe nuda",
+      "nota": "Confermato: un riassunto indica «Clitocybe nuda, commonly known as blewit» e il nome compare in altri studi della specie."
+    },
+    {
+      "nome": "Collybia nuda",
+      "nota": "Non confermato come sinonimo: due studi usano il nome per un fungo commestibile senza riferimento a L. nuda."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Blewit"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "In alcuni studi la specie compare come Clitocybe nuda. Dati di studi con altre specie di Lepista (L. caffrorum, L. sordida) o di Clitocybe (C. amoenolens, tossica) non sono attribuiti a questa scheda; tre voci con attribuzione incerta (minerali, tocoferolo, unità di misura) non sono usate.",
+  "fontiNota": [
+    "chen2013",
+    "deshmukh2023"
+  ],
+  "sintesi": "Fungo autunnale commestibile detto «blewit», con tonalità violacee. Gli studi sono precliniche: estratti acquosi attivano le cellule dendritiche nel topo e fanno da adiuvante a un vaccino a DNA nel tumore alla vescica del topo, riducono l'angiogenesi in provetta e nel pesce zebra e abbassano la glicemia nel topo diabetico; due polisaccaridi purificati agiscono su cellule di melanoma. Nessuno studio sull'uomo e nessun uso tradizionale trovato.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Saprobio su sostanza organica del suolo e decompositore di lettiera; in uno studio Clitocybe nuda è indicata come ectomicorrizica su semenzali di conifere (discrepanza sul tipo trofico da verificare).",
+    "distribuzione": "Letta negli studi della Cina nord-orientale, Argentina patagonica, Kashmir, Turchia, Polonia, Spagna, Repubblica Ceca, Marocco, Messico, Serbia e Giappone.",
+    "coltivazione": "Coltivazione su letto fungino in foresta, con studio della contaminazione da radiocesio in Giappone; micorrizazione in vivaio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti acquosi e metanolici; il corpo fruttifero essiccato è la fonte di una metalloproteasi."
+    },
+    {
+      "parte": "Micelio e filtrato di coltura",
+      "nota": "Fonte di metaboliti antimicrobici e di una laccasi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale o tradizionale trovato nelle fonti lette; i testi classici non sono stati letti.",
+    "Nomi comuni in italiano, cinese e giapponese non confermati da fonti; famiglia da confermare.",
+    "Studi sull'uomo: nessuno; nessuna revisione sistematica.",
+    "Meccanismi: i dati vengono da estratti e da composti purificati; molti effetti non hanno un bersaglio molecolare identificato.",
+    "Ricerca: 59 risultati su PubMed, letti i primi 40."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina, eritadenina e adenosina",
+        "classe": "Metaboliti idrosolubili",
+        "note": "Quantificati per HPLC nell'estratto acquoso; dati di estratto, non di composto purificato.",
+        "fonti": [
+          "deshmukh2023"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi LNP-1 e LNP-2 (lotto 2019)",
+        "classe": "Polisaccaridi",
+        "note": "11.703 e 13.369 Da; mannosio, glucosio, galattosio, xilosio, arabinosio, fucosio; attività antiossidante in provetta.",
+        "fonti": [
+          "shu2019"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi LNP-1 e LNP-2 (lotto 2023)",
+        "classe": "Polisaccaridi",
+        "note": "Da non unire al lotto 2019: 16.263 e 17.730 Da; attività antiproliferativa su cellule A375 (melanoma) e non su HepG2; induzione di NO, IL-6 e TNF-α nei macrofagi.",
+        "fonti": [
+          "li2023-37271268"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido p-idrossibenzoico e altri fenoli",
+        "classe": "Fenoli",
+        "note": "587,90 µg/g di sostanza secca nell'estratto metanolico; componenti maggiori dello stesso estratto acido linoleelaidico e leucina.",
+        "fonti": [
+          "erbiai2023"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto acquoso attiva le cellule dendritiche di topo. Bersagli molecolari: TLR4, TLR2, vie MAPK e NF-κB (attivazione misurata). Come adiuvante di un vaccino a DNA HER-2/neu riduce la crescita del tumore alla vescica MBT-2 nel topo. Modello: topo e provetta, estratto.",
+        "fonti": [
+          "chen2013"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto acquoso riduce l'angiogenesi in embrioni di pesce zebra e in cellule HUVEC (formazione di tubi, migrazione, invasione) e inibisce la via MAPK/p38; nello xenotrapianto di pesce zebra con cellule HuCCT1 riduce la crescita vascolare. Bersagli molecolari: via MAPK/p38. Modello: provetta e pesce zebra, estratto.",
+        "fonti": [
+          "deshmukh2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel topo con dieta grassa o con diabete da streptozotocina l'estratto riduce glicemia e trigliceridi. Bersagli molecolari: via AMPK (fosforilazione aumentata). Marcatore misurato: GLUT4. Modello: animale, estratto.",
+        "fonti": [
+          "chen2014-24550994",
+          "shih2014"
+        ]
+      },
+      {
+        "testo": "Due polisaccaridi purificati inibiscono la proliferazione di cellule A375 e stimolano i macrofagi (NO, IL-6, TNF-α). Nessun bersaglio molecolare identificato. Modello: provetta.",
+        "fonti": [
+          "li2023-37271268"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Casi di intossicazione da funghi al pronto soccorso di Berna (2001-2017): L. nuda in 5 casi, 4 in un unico gruppo; nessun decesso. Nel complesso dei 51 casi i disturbi gastrointestinali erano nell'86%, non separati per specie.",
+        "fonti": [
+          "keller2018"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi: l'estratto acquoso come adiuvante di un vaccino a DNA riduce il tumore alla vescica MBT-2.",
+        "fonti": [
+          "chen2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta grassa o diabete da streptozotocina: riduzione di glicemia, trigliceridi, HbA1c e insulino-resistenza.",
+        "fonti": [
+          "chen2014-24550994",
+          "shih2014"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratti in dieta riducono la durata della vita e la fertilità della Drosophila: tossicità nell'insetto, non dato umano.",
+        "fonti": [
+          "huang2025-39578891"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto acquoso: minore angiogenesi in cellule HUVEC e pesce zebra, con inibizione di MAPK/p38.",
+        "fonti": [
+          "deshmukh2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi purificati: attività antiproliferativa su A375 e non su HepG2.",
+        "fonti": [
+          "li2023-37271268"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di alcuni lotti con citotossicità su linee tumorali, selettiva per una o due linee; i numeri non sono nel riassunto.",
+        "fonti": [
+          "beattie2011"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto con forte inibizione dell'acetilcolinesterasi (99,94 ± 3,10%) e attività antiossidante.",
+        "fonti": [
+          "raseta2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquoso e metanolico su linfociti umani: nessun aumento significativo di aberrazioni cromosomiche o micronuclei.",
+        "fonti": [
+          "emsen2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico acquoso: effetto battericida su Pasteurella multocida a 5 mg/mL.",
+        "fonti": [
+          "alves2012"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti e polisaccaridi riducono tumore alla vescica nel topo come adiuvante di un vaccino, angiogenesi in provetta e pesce zebra e cellule di melanoma; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "chen2013",
+          "deshmukh2023",
+          "li2023-37271268",
+          "beattie2011"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della glicemia nel topo con dieta grassa o diabete da streptozotocina.",
+        "fonti": [
+          "chen2014-24550994",
+          "shih2014"
+        ]
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto; 40 su 59 risultati letti.",
+      "Molti studi usano estratti grezzi di composizione variabile.",
+      "La metalloproteasi, la laccasi e le proteine ricombinanti sono composti purificati e non sono attribuiti al fungo intero.",
+      "Il filtrato di coltura contro patogeni delle piante non riguarda l'uso umano."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nei casi del pronto soccorso di Berna 5 casi di intossicazione da L. nuda (4 in un gruppo), senza decessi; il fungo accumula metalli e nitrati. Nessuna tossicità specifica nell'uomo nei riassunti letti.",
+    "controindicazioni": [
+      {
+        "testo": "Raccolta da luoghi contaminati: il fungo accumula mercurio, rame, piombo e nitrati; presso una fonderia di piombo sono stati misurati valori elevati.",
+        "fonti": [
+          "melgar2009",
+          "kalac1991",
+          "bobics2016"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Cinque casi di intossicazione da L. nuda in uno studio di pronto soccorso; i sintomi non sono separati per specie.",
+        "fonti": [
+          "keller2018"
+        ]
+      },
+      {
+        "testo": "Estratti in provetta su linfociti umani senza genotossicità significativa.",
+        "fonti": [
+          "emsen2020"
+        ]
+      }
+    ],
+    "note": "Il radiocesio misurato in Giappone era sotto la soglia di 100 Bq/kg; i metalli sono nei limiti di riferimento nelle specie analizzate, dato non separato per L. nuda. Nessun riscontro di scambio con una specie tossica per L. nuda nei riassunti letti. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "ergotioneina",
+    "fenoli"
+  ],
+  "slug": "lepista-nuda"
+}

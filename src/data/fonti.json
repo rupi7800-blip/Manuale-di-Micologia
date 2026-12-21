@@ -24602,5 +24602,810 @@
     "pmid": "7763876",
     "verifica": "pubmed",
     "id": "zhuang1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Pažoutová S, Pešicová K, Chudíčková M, Šrůtka P, Kolařík M. Delimitation of cryptic species inside Claviceps purpurea. Fungal Biol. 2015;119(1):7-26.",
+    "anno": "2015",
+    "doi": "10.1016/j.funbio.2014.10.003",
+    "pmid": "25601146",
+    "verifica": "pubmed",
+    "id": "pazoutova2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Uhlig S, Rangel-Huerta OD, Divon HH, Rolén E, Pauchon K, Sumarah MW, et al. Unraveling the Ergot Alkaloid and Indole Diterpenoid Metabolome in the Claviceps purpurea Species Complex Using LC-HRMS/MS Diagnostic Fragmentation Filtering. J Agric Food Chem. 2021;69(25):7137-7148.",
+    "anno": "2021",
+    "doi": "10.1021/acs.jafc.1c01973",
+    "pmid": "34148344",
+    "verifica": "pubmed",
+    "id": "uhlig2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "van Dongen PW, de Groot AN. History of ergot alkaloids from ergotism to ergometrine. Eur J Obstet Gynecol Reprod Biol. 1995;60(2):109-116.",
+    "anno": "1995",
+    "doi": "10.1016/0028-2243(95)02104-z",
+    "pmid": "7641960",
+    "verifica": "pubmed",
+    "id": "vandongen1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Smakosz A, Kurzyna W, Rudko M, Dąsal M. The Usage of Ergot (Claviceps purpurea (fr.) Tul.) in Obstetrics and Gynecology: A Historical Perspective. Toxins (Basel). 2021;13(7):492.",
+    "anno": "2021",
+    "doi": "10.3390/toxins13070492",
+    "pmid": "34357964",
+    "verifica": "pubmed",
+    "id": "smakosz2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dopstadt J, Vens-Cappell S, Neubauer L, Tudzynski P, Cramer B, Dreisewerd K, et al. Localization of ergot alkaloids in sclerotia of Claviceps purpurea by matrix-assisted laser desorption/ionization mass spectrometry imaging. Anal Bioanal Chem. 2017;409(5):1221-1230.",
+    "anno": "2017",
+    "doi": "10.1007/s00216-016-0047-2",
+    "pmid": "27873003",
+    "verifica": "pubmed",
+    "id": "dopstadt2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Cherewyk JE, Blakley BR, Al-Dissi AN. The C-8-S-isomers of ergot alkaloids - a review of biological and analytical aspects. Mycotoxin Res. 2024;40(1):1-17.",
+    "anno": "2024",
+    "doi": "10.1007/s12550-023-00507-0",
+    "pmid": "37953416",
+    "verifica": "pubmed",
+    "id": "cherewyk2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lünne F, Köhler J, Stroh C, Müller L, Daniliuc CG, Mück-Lichtenfeld C, et al. Insights into Ergochromes of the Plant Pathogen Claviceps purpurea. J Nat Prod. 2021;84(10):2630-2643.",
+    "anno": "2021",
+    "doi": "10.1021/acs.jnatprod.1c00264",
+    "pmid": "34553942",
+    "verifica": "pubmed",
+    "id": "lunne2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Meggs WJ. Epidemics of mold poisoning past and present. Toxicol Ind Health. 2009;25(9-10):571-576.",
+    "anno": "2009",
+    "doi": "10.1177/0748233709348277",
+    "pmid": "19808743",
+    "verifica": "pubmed",
+    "id": "meggs2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Srisuma S, Lavonas EJ, Wananukul W. Ergotism and factitious hypotension associated with interaction of ergotamine with CYP3A4 inhibitors. Clin Toxicol (Phila). 2014;52(7):674-677.",
+    "anno": "2014",
+    "doi": "10.3109/15563650.2014.933230",
+    "pmid": "24978905",
+    "verifica": "pubmed",
+    "id": "srisuma2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Avihingsanon A, Ramautarsing RA, Suwanpimolkul G, Chetchotisakd P, Bowonwatanuwong C, Jirajariyavej S, et al. Ergotism in Thailand caused by increased access to antiretroviral drugs: a global warning. Top Antivir Med. 2014;21(5):165-168.",
+    "anno": "2014",
+    "pmid": "24531557",
+    "verifica": "pubmed",
+    "id": "avihingsanon2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wexler TL, Page-Wilson G. Dopamine agonists for the treatment of pituitary tumours: From ergot extracts to next generation therapies. Br J Clin Pharmacol. 2023;89(4):1304-1317.",
+    "anno": "2023",
+    "doi": "10.1111/bcp.15660",
+    "pmid": "36630197",
+    "verifica": "pubmed",
+    "id": "wexler2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Grzybowski A, Pawlikowska-Łagód K, Polak A. Ergotism and Saint Anthony's fire. Clin Dermatol. 2021;39(6):1088-1094.",
+    "anno": "2021",
+    "doi": "10.1016/j.clindermatol.2021.07.009",
+    "pmid": "34920829",
+    "verifica": "pubmed",
+    "id": "grzybowski2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Belser-Ehrlich S, Harper A, Hussey J, Hallock R. Human and cattle ergotism since 1900: symptoms, outbreaks, and regulations. Toxicol Ind Health. 2013;29(4):307-316.",
+    "anno": "2013",
+    "doi": "10.1177/0748233711432570",
+    "pmid": "22903169",
+    "verifica": "pubmed",
+    "id": "belser2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Finn BC, Vadalá S, Meraldi A, Bruetman JE, Martínez JV, Young P. [Ergotism and HIV]. Medicina (B Aires). 2013;73(4):346-348.",
+    "anno": "2013",
+    "pmid": "23924536",
+    "verifica": "pubmed",
+    "id": "finn2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Fraser DM, Dorling PR. Suspected ergotism in two heifers. Aust Vet J. 1983;60(10):303-305.",
+    "anno": "1983",
+    "doi": "10.1111/j.1751-0813.1983.tb02814.x",
+    "pmid": "6651668",
+    "verifica": "pubmed",
+    "id": "fraser1983"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mrusek M, Seo EJ, Greten HJ, Simon M, Efferth T. Identification of cellular and molecular factors determining the response of cancer cells to six ergot alkaloids. Invest New Drugs. 2015;33(1):32-44.",
+    "anno": "2015",
+    "doi": "10.1007/s10637-014-0168-4",
+    "pmid": "25342140",
+    "verifica": "pubmed",
+    "id": "mrusek2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mulac D, Lepski S, Ebert F, Schwerdtle T, Humpf HU. Cytotoxicity and fluorescence visualization of ergot alkaloids in human cell lines. J Agric Food Chem. 2013;61(2):462-471.",
+    "anno": "2013",
+    "doi": "10.1021/jf304569q",
+    "pmid": "23256872",
+    "verifica": "pubmed",
+    "id": "mulac2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lin SR, Chang CH, Hsu CF, Tsai MJ, Cheng H, Leong MK, et al. Natural compounds as potential adjuvants to cancer therapy: Preclinical evidence. Br J Pharmacol. 2020;177(6):1409-1423.",
+    "anno": "2020",
+    "doi": "10.1111/bph.14816",
+    "pmid": "31368509",
+    "verifica": "pubmed",
+    "id": "lin2020-31368509"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Balatsou M, Koutsaviti A, Sarigiannis Y, Petrou CC. Innovative Detection and Mitigation of Ergot Alkaloids in Cereals: Advancing Food Safety. Metabolites. 2025;15(12).",
+    "anno": "2025",
+    "doi": "10.3390/metabo15120778",
+    "pmid": "41441020",
+    "verifica": "pubmed",
+    "id": "balatsou2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Dirks AC, Methven AS, Miller AN, Orozco-Quime M, Maurice S, Bonito G. Phylogenomic insights into the taxonomy, ecology, and mating systems of the lorchel family Discinaceae (Pezizales, Ascomycota). Mol Phylogenet Evol. 2025;205:108286.",
+    "anno": "2025",
+    "doi": "10.1016/j.ympev.2025.108286",
+    "pmid": "39788220",
+    "verifica": "pubmed",
+    "id": "dirks2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dirks AC, Mohamed OG, Schultz PJ, Miller AN, Tripathi A, James TY. Not all bad: Gyromitrin has a limited distribution in the false morels as determined by a new ultra high-performance liquid chromatography method. Mycologia. 2023;115(1):1-15.",
+    "anno": "2023",
+    "doi": "10.1080/00275514.2022.2146473",
+    "pmid": "36541902",
+    "verifica": "pubmed",
+    "id": "dirks2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Michelot D, Toth B. Poisoning by Gyromitra esculenta--a review. J Appl Toxicol. 1991;11(4):235-43.",
+    "anno": "1991",
+    "doi": "10.1002/jat.2550110403",
+    "pmid": "1939997",
+    "verifica": "pubmed",
+    "id": "michelot1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Michelot D. [Poisoning by Geromitra esculenta]. J Toxicol Clin Exp. 1989;9(2):83-99. (nel titolo della fonte il genere è scritto «Geromitra»; testo francese, riassunto in inglese letto)",
+    "anno": "1989",
+    "pmid": "2681713",
+    "verifica": "pubmed",
+    "id": "michelot1989"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Arshadi M, Nilsson C, Magnusson B. Gas chromatography-mass spectrometry determination of the pentafluorobenzoyl derivative of methylhydrazine in false morel (Gyromitra esculenta) as a monitor for the content of the toxin gyromitrin. J Chromatogr A. 2006;1125(2):229-33.",
+    "anno": "2006",
+    "doi": "10.1016/j.chroma.2006.05.040",
+    "pmid": "16782115",
+    "verifica": "pubmed",
+    "id": "arshadi2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bergman K, Hellenäs KE. Methylation of rat and mouse DNA by the mushroom poison gyromitrin and its metabolite monomethylhydrazine. Cancer Lett. 1992;61(2):165-70.",
+    "anno": "1992",
+    "doi": "10.1016/0304-3835(92)90175-u",
+    "pmid": "1730140",
+    "verifica": "pubmed",
+    "id": "bergman1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Slanina P, Cekan E, Halen B, Bergman K, Samuelsson R. Toxicological studies of the false morel (Gyromitra esculenta): embryotoxicity of monomethylhydrazine in the rat. Food Addit Contam. 1993;10(4):391-8.",
+    "anno": "1993",
+    "doi": "10.1080/02652039309374162",
+    "pmid": "8405578",
+    "verifica": "pubmed",
+    "id": "slanina1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gannett PM, Garrett C, Lawson T, Toth B. Chemical oxidation and metabolism of N-methyl-N-formylhydrazine. Evidence for diazenium and radical intermediates. Food Chem Toxicol. 1991;29(1):49-56.",
+    "anno": "1991",
+    "doi": "10.1016/0278-6915(91)90062-c",
+    "pmid": "1999305",
+    "verifica": "pubmed",
+    "id": "gannett1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Toth B, Taylor J, Gannett P. Tumor induction with hexanal methylformylhydrazone of Gyromitra esculenta. Mycopathologia. 1991;115(2):65-71.",
+    "anno": "1991",
+    "doi": "10.1007/BF00436794",
+    "pmid": "1664492",
+    "verifica": "pubmed",
+    "id": "toth1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Toth B, Gannett P. Carcinogenesis study in mice by 3-methylbutanal methylformylhydrazone of Gyromitra esculenta. In Vivo. 1990;4(5):283-8.",
+    "anno": "1990",
+    "pmid": "2133101",
+    "verifica": "pubmed",
+    "id": "toth1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Coulet M, Guillot J. Poisoning by Gyromitra: a possible mechanism. Med Hypotheses. 1982;8(4):325-34.",
+    "anno": "1982",
+    "doi": "10.1016/0306-9877(82)90024-x",
+    "pmid": "7099057",
+    "verifica": "pubmed",
+    "id": "coulet1982"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lheureux P, Penaloza A, Gris M. Pyridoxine in clinical toxicology: a review. Eur J Emerg Med. 2005;12(2):78-85.",
+    "anno": "2005",
+    "doi": "10.1097/00063110-200504000-00007",
+    "pmid": "15756083",
+    "verifica": "pubmed",
+    "id": "lheureux2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Arłukowicz-Grabowska M, Wójcicki M, Raszeja-Wyszomirska J, Szydłowska-Jakimiuk M, Piotuch B, Milkiewicz P. Acute liver injury, acute liver failure and acute on chronic liver failure: A clinical spectrum of poisoning due to Gyromitra esculenta. Ann Hepatol. 2019;18(3):514-516.",
+    "anno": "2019",
+    "doi": "10.1016/j.aohep.2018.11.009",
+    "pmid": "31014949",
+    "verifica": "pubmed",
+    "id": "arlukowicz2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Leathem AM, Dorran TJ. Poisoning due to raw Gyromitra esculenta (false morels) west of the Rockies. CJEM. 2007;9(2):127-30.",
+    "anno": "2007",
+    "doi": "10.1017/s1481803500014937",
+    "pmid": "17391587",
+    "verifica": "pubmed",
+    "id": "leathem2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Zaraf'iants GN. [Forensic medical diagnostics of intoxication with certain poisonous mushrooms in the case of the lethal outcome in a hospital]. Sud Med Ekspert. 2016;59(1):22-28. (testo originale in russo; riassunto in inglese letto)",
+    "anno": "2016",
+    "doi": "10.17116/sudmed201659122-28",
+    "pmid": "27030094",
+    "verifica": "pubmed",
+    "id": "zarafiants2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Toth B, Patil K, Pyysalo H, Stessman C, Gannett P. Cancer induction in mice by feeding the raw false morel mushroom Gyromitra esculenta. Cancer Res. 1992;52(8):2279-84.",
+    "anno": "1992",
+    "pmid": "1559231",
+    "verifica": "pubmed",
+    "id": "toth1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Spencer PS, Palmer VS, Kisby GE, Lagrange E, Horowitz BZ, Valdes Angues R, Reis J, Vernoux JP, Raoul C, Camu W. Early-onset, conjugal, twin-discordant, and clusters of sporadic ALS: Pathway to discovery of etiology via lifetime exposome research. Front Neurosci. 2023;17:1005096.",
+    "anno": "2023",
+    "doi": "10.3389/fnins.2023.1005096",
+    "pmid": "36860617",
+    "verifica": "pubmed",
+    "id": "spencer2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Tang JY, Yang ZL. Phylogeny and Taxonomy of the Naematelia aurantialba Complex in Southwestern China. J Fungi. 2024;10(12):845.",
+    "anno": "2024",
+    "doi": "10.3390/jof10120845",
+    "pmid": "39728341",
+    "verifica": "pubmed",
+    "id": "tang2024b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Yang Y, Dong C. Fruiting Body Heterogeneity, Dimorphism and Haustorium-like Structure of Naematelia aurantialba (Jin Er Mushroom). J Fungi. 2024;10(8):557.",
+    "anno": "2024",
+    "doi": "10.3390/jof10080557",
+    "pmid": "39194883",
+    "verifica": "pubmed",
+    "id": "yang2024-39194883"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang K, Cai Y, Shi X, et al. Symbiosis Among Naematelia aurantialba, Stereum hirsutum, and Their Associated Microbiome in the Composition of a Cultivated Mushroom Complex JinEr. J Fungi. 2026;12(1):41.",
+    "anno": "2026",
+    "doi": "10.3390/jof12010041",
+    "pmid": "41590453",
+    "verifica": "pubmed",
+    "id": "zhang2026-41590453"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yuan Q, Zhang X, Ma M, et al. Immunoenhancing glucuronoxylomannan from Tremella aurantialba Bandoni et Zang and its low-molecular-weight fractions by radical depolymerization: Properties, structures and effects on macrophages. Carbohydr Polym. 2020;238:116184.",
+    "anno": "2020",
+    "doi": "10.1016/j.carbpol.2020.116184",
+    "pmid": "32299559",
+    "verifica": "pubmed",
+    "id": "yuan2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng G, Wang S, Zhang H, et al. Tremella aurantialba polysaccharides alleviate ulcerative colitis in mice by improving intestinal barrier via modulating gut microbiota and inhibiting ferroptosis. Int J Biol Macromol. 2024;281(Pt 4):135835.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.135835",
+    "pmid": "39306158",
+    "verifica": "pubmed",
+    "id": "peng2024-39306158"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun L, Jiang J, Jing T, et al. A polysaccharide NAP-3 from Naematelia aurantialba: Structural characterization and adjunctive hypoglycemic activity. Carbohydr Polym. 2023;318:121124.",
+    "anno": "2023",
+    "doi": "10.1016/j.carbpol.2023.121124",
+    "pmid": "37479455",
+    "verifica": "pubmed",
+    "id": "sun2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao Y, Liang W, Chen H, et al. Structural Characterization and Immunomodulatory Activity of a Novel Mannoglucogalactan from Tremella aurantialba: Implications for Natural Immunotherapy. Foods. 2025;14(23):pagine da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/foods14234126",
+    "pmid": "41376063",
+    "verifica": "pubmed",
+    "id": "zhao2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Deng C, Sun Y, Fu H, et al. Antioxidant and immunostimulatory activities of polysaccharides extracted from Tremella aurantialba mycelia. Mol Med Rep. 2016;14(5):4857-4864.",
+    "anno": "2016",
+    "doi": "10.3892/mmr.2016.5794",
+    "pmid": "27748923",
+    "verifica": "pubmed",
+    "id": "deng2016-27748923"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Du XJ, Zhang JS, Yang Y, et al. Purification, chemical modification and immunostimulating activity of polysaccharides from Tremella aurantialba fruit bodies. J Zhejiang Univ Sci B. 2010;11(6):437-42.",
+    "anno": "2010",
+    "doi": "10.1631/jzus.B0900402",
+    "pmid": "20506575",
+    "verifica": "pubmed",
+    "id": "du2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sun T, Wang R, Sun D, et al. High-efficiency production of Tremella aurantialba polysaccharide through basidiospore fermentation. Bioresour Technol. 2020;318:124268.",
+    "anno": "2020",
+    "doi": "10.1016/j.biortech.2020.124268",
+    "pmid": "33099097",
+    "verifica": "pubmed",
+    "id": "sun2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng G, Sun B, Gao S, et al. Protective and Reparative Effects of Tremella aurantialba Extract against Skin Photoaging and Its Underlying Mechanisms. J Microbiol Biotechnol. 2025;35:e2507053.",
+    "anno": "2025",
+    "doi": "10.4014/jmb.2507.07053",
+    "pmid": "41162173",
+    "verifica": "pubmed",
+    "id": "peng2025-41162173"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang ZC, Lian B, Huang DM, et al. Compare activities on regulating lipid-metabolism and reducing oxidative stress of diabetic rats of Tremella aurantialba broth's extract (TBE) with its mycelia polysaccharides (TMP). J Food Sci. 2009;74(1):H15-21.",
+    "anno": "2009",
+    "doi": "10.1111/j.1750-3841.2008.00989.x",
+    "pmid": "19200097",
+    "verifica": "pubmed",
+    "id": "zhang2009-19200097"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yan Y, Wang M, Gan X, et al. Evaluation of pharmacological activities and active components in Tremella aurantialba by instrumental and virtual analyses. Front Nutr. 2022;9:1083581.",
+    "anno": "2022",
+    "doi": "10.3389/fnut.2022.1083581",
+    "pmid": "36570135",
+    "verifica": "pubmed",
+    "id": "yan2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fu J, Liu H, Yu Z. The Inhibitory Effect of Naematelia aurantialba Mushroom (Basidiomycota) Polysaccharides on Zebrafish Ulcerative Colitis. Int J Med Mushrooms. 2026;28(10):79-95.",
+    "anno": "2026",
+    "doi": "10.1615/IntJMedMushrooms.2026065085",
+    "pmid": "42962184",
+    "verifica": "pubmed",
+    "id": "fu2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yuan Q, Chen Y, Shi D, et al. Study on the mechanism of UV-induced skin photodamage repair regulated by Naematelia aurantialba fermentation broth through SIRT signaling pathway. J Microbiol Methods. 2026;249:107657.",
+    "anno": "2026",
+    "doi": "10.1016/j.mimet.2026.107657",
+    "pmid": "42551589",
+    "verifica": "pubmed",
+    "id": "yuan2026-42551589"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng G, Sun B, Chen S, et al. Protective and Reparative Effects of Naematelia aurantialba Ethanol Extract Against UV-Induced Skin Photoaging and Its Underlying Mechanisms. J Oleo Sci. 2026;75(8):1023-1051.",
+    "anno": "2026",
+    "doi": "10.5650/jos.ess26048",
+    "pmid": "42543613",
+    "verifica": "pubmed",
+    "id": "peng2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Du X, Zhang J, Lv Z, et al. Chemical modification of an acidic polysaccharide (TAPA1) from Tremella aurantialba and potential biological activities. Food Chem. 2014;143:336-40.",
+    "anno": "2014",
+    "doi": "10.1016/j.foodchem.2013.07.137",
+    "pmid": "24054248",
+    "verifica": "pubmed",
+    "id": "du2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun L, Liu S, Sun T, et al. Functional Characterization of Naematelia aurantialba Basidiospore Polysaccharides in L929 Cells: Photoprotective, Antioxidant, and Anti-Inflammatory Effects Against UVB-Induced Damage. Foods. 2026;15(3):598.",
+    "anno": "2026",
+    "doi": "10.3390/foods15030598",
+    "pmid": "41683184",
+    "verifica": "pubmed",
+    "id": "sun2026-41683184"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Yan Y, Wang M, Chen N, et al. Isolation, structures, bioactivities, application and future prospective for polysaccharides from Tremella aurantialba: A review. Front Immunol. 2022;13:1091210.",
+    "anno": "2022",
+    "doi": "10.3389/fimmu.2022.1091210",
+    "pmid": "36569950",
+    "verifica": "pubmed",
+    "id": "yan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wu RN, Zhu YY, Ma RH, et al. Purification, Structural Characteristics, Bioactive Properties, and Applications of Naematelia aurantialba Polysaccharides: A Comprehensive Review. Molecules. 2025;30(20):pagine da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30204073",
+    "pmid": "41157089",
+    "verifica": "pubmed",
+    "id": "wu2025-41157089"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Pagliaccia D, Douhan GW, Douhan L, Peever TL, Carris LM, Kerrigan JL. Development of molecular markers and preliminary investigation of the population structure and mating system in one lineage of black morel (Morchella elata) in the Pacific Northwestern USA. Mycologia. 2011;103(5):969-82.",
+    "anno": "2011",
+    "doi": "10.3852/10-384",
+    "pmid": "21642339",
+    "verifica": "pubmed",
+    "id": "pagliaccia2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Gargas A, Taylor JW. Phylogeny of Discomycetes and early radiations of the apothecial Ascomycotina inferred from SSU rDNA sequence data. Exp Mycol. 1995;19(1):7-15. [Nel campione compare Morchella elata agg., cioè un aggregato di specie.]",
+    "anno": "1995",
+    "doi": "10.1006/emyc.1995.1002",
+    "pmid": "7614369",
+    "verifica": "pubmed",
+    "id": "gargas1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Shoukat S, Mehmood N, Ghuffar S, Bibi S, Rauf M, Irshad G, Khan GE, Maqsood S, Anwar T, Qureshi H, Rebouh NY, Yunusov S, Ziyadov S, Muminov MM. Diversity of wild Morchella (Ascomycota) revealed by integrated morphological and molecular analyses. Folia Microbiol (Praha). 2026. [Esiste un avviso di correzione, PMID 42319722, non letto.]",
+    "anno": "2026",
+    "doi": "10.1007/s12223-026-01465-7",
+    "pmid": "41910863",
+    "verifica": "pubmed",
+    "id": "shoukat2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "De G, Das D, Koschella A, Ghosh S, Pal C. A new polysaccharide from fruit bodies of Morchella elata: Chemical structure and immunomodulation abilities. Carbohydr Res. 2025;554:109529.",
+    "anno": "2025",
+    "doi": "10.1016/j.carres.2025.109529",
+    "pmid": "40409018",
+    "verifica": "pubmed",
+    "id": "de2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu J, Li J, Li Y, Gao Z, Wang L, Song Q, Ye Y, Liang J. Mechanism of Morchella polysaccharide in anti-fatigue: the role of the gut microbiota-metabolite axis in mice. NPJ Sci Food. 2026;10(1). [Pagine non indicate nei metadati: da-verificare.]",
+    "anno": "2026",
+    "doi": "10.1038/s41538-026-00763-1",
+    "pmid": "41776177",
+    "verifica": "pubmed",
+    "id": "liu2026-41776177"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ramya H, Ravikumar KS, Ajith TA, Fathimathu Z, Janardhanan KK. Anticancer Activity of the Bioactive Extract of the Morel Mushroom (Morchella elata, Ascomycetes) from Kashmir Himalaya (India) and Identification of Major Bioactive Compounds. Int J Med Mushrooms. 2023;25(11):41-52.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023050169",
+    "pmid": "37831511",
+    "verifica": "pubmed",
+    "id": "ramya2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kesemen AM, Aybar M, Tunca E, Celebi ZB, Uzun Y, Kolaylı S. A comparative study of the phenolic compounds and antioxidant potential of Morchella elata Fr. and Morchella esculenta (L.) Pers. Sci Rep. 2026;16(1). [Pagine non indicate nei metadati: da-verificare.]",
+    "anno": "2026",
+    "doi": "10.1038/s41598-026-42929-7",
+    "pmid": "41932968",
+    "verifica": "pubmed",
+    "id": "kesemen2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ullah TS, Firdous SS, Shaheen H, Manzoor M, Gillani SW, Shier WT, Ali B, Malik T, Ercisli S, Aljowaie RM, Elshikh MS. Metabolic and proteomic analysis of a medicinal morel (Morchella elata) from Western Himalayas, Kashmir. Metabolomics. 2025;21(2):34.",
+    "anno": "2025",
+    "doi": "10.1007/s11306-025-02222-6",
+    "pmid": "39987365",
+    "verifica": "pubmed",
+    "id": "ullah2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ramya H, Ravikumar KS, Fathimathu Z, Janardhanan KK, Ajith TA, Shah MA, Farooq R, Reshi ZA. Morel mushroom, Morchella from Kashmir Himalaya: a potential source of therapeutically useful bioactives that possess free radical scavenging, anti-inflammatory, and arthritic edema-inhibiting activities. Drug Chem Toxicol. 2022;45(5):2014-2023.",
+    "anno": "2022",
+    "doi": "10.1080/01480545.2021.1894750",
+    "pmid": "33682557",
+    "verifica": "pubmed",
+    "id": "ramya2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kalyoncu F, Oskay M, Sağlam H, Erdoğan TF, Tamer AU. Antimicrobial and antioxidant activities of mycelia of 10 wild mushroom species. J Med Food. 2010;13(2):415-9.",
+    "anno": "2010",
+    "doi": "10.1089/jmf.2009.0090",
+    "pmid": "20192845",
+    "verifica": "pubmed",
+    "id": "kalyoncu2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zeng X, Suwandi J, Fuller J, Doronila A, Ng K. Antioxidant capacity and mineral contents of edible wild Australian mushrooms. Food Sci Technol Int. 2012;18(4):367-79.",
+    "anno": "2012",
+    "doi": "10.1177/1082013211427993",
+    "pmid": "22522306",
+    "verifica": "pubmed",
+    "id": "zeng2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen MH, Li WS, Lue YS, Chu CL, Pan IH, Ko CH, et al. Clitocybe nuda Activates Dendritic Cells and Acts as a DNA Vaccine Adjuvant. Evid Based Complement Alternat Med. 2013;2013:761454.",
+    "anno": "2013",
+    "doi": "10.1155/2013/761454",
+    "pmid": "24058377",
+    "verifica": "pubmed",
+    "id": "chen2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Deshmukh D, Hsu YF, Chiu CC, Jadhao M, Hsu SCN, Hu SY, et al. Antiangiogenic potential of Lepista nuda extract suppressing MAPK/p38 signaling-mediated developmental angiogenesis in zebrafish and HUVECs. Biomed Pharmacother. 2023;159:114219.",
+    "anno": "2023",
+    "doi": "10.1016/j.biopha.2023.114219",
+    "pmid": "36621144",
+    "verifica": "pubmed",
+    "id": "deshmukh2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shu X, Zhang Y, Jia J, Ren X, Wang Y. Extraction, purification and properties of water-soluble polysaccharides from mushroom Lepista nuda. Int J Biol Macromol. 2019;128:858-69.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2019.01.214",
+    "pmid": "30716376",
+    "verifica": "pubmed",
+    "id": "shu2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Y, Guo X, Zhong R, Ye C, Chen J. Structure characterization and biological activities evaluation of two hetero-polysaccharides from Lepista nuda: Cell antioxidant, anticancer and immune-modulatory activities. Int J Biol Macromol. 2023;244:125204.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.125204",
+    "pmid": "37271268",
+    "verifica": "pubmed",
+    "id": "li2023-37271268"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Erbiai EH, Maouni A, Pinto da Silva L, Saidi R, Legssyer M, Lamrani Z, Esteves da Silva JCG. Antioxidant Properties, Bioactive Compounds Contents, and Chemical Characterization of Two Wild Edible Mushroom Species from Morocco: Paralepista flaccida (Sowerby) Vizzini and Lepista nuda (Bull.) Cooke. Molecules. 2023;28(3):1123.",
+    "anno": "2023",
+    "doi": "10.3390/molecules28031123",
+    "pmid": "36770790",
+    "verifica": "pubmed",
+    "id": "erbiai2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen MH, Lin CH, Shih CC. Antidiabetic and Antihyperlipidemic Effects of Clitocybe nuda on Glucose Transporter 4 and AMP-Activated Protein Kinase Phosphorylation in High-Fat-Fed Mice. Evid Based Complement Alternat Med. 2014;2014:981046.",
+    "anno": "2014",
+    "doi": "10.1155/2014/981046",
+    "pmid": "24550994",
+    "verifica": "pubmed",
+    "id": "chen2014-24550994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shih CC, Chen MH, Lin CH. Validation of the Antidiabetic and Hypolipidemic Effects of Clitocybe nuda by Assessment of Glucose Transporter 4 and Gluconeogenesis and AMPK Phosphorylation in Streptozotocin-Induced Mice. Evid Based Complement Alternat Med. 2014;2014:705636.",
+    "anno": "2014",
+    "doi": "10.1155/2014/705636",
+    "pmid": "24639883",
+    "verifica": "pubmed",
+    "id": "shih2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang Y, Li J, Wang D, Ye Z, Wang L, Liu M. Diets supplemented with different solvents extracts of Lepista nuda alters longevity and fecundity, and the expression of related genes in Drosophila melanogaster (Diptera: Drosophilidae). J Econ Entomol. 2025;118(1):403-415.",
+    "anno": "2025",
+    "doi": "10.1093/jee/toae241",
+    "pmid": "39578891",
+    "verifica": "pubmed",
+    "id": "huang2025-39578891"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Beattie KD, Ulrich R, Grice ID, Uddin SJ, Blake TB, Wood KA, et al. Ethanolic and aqueous extracts derived from Australian fungi inhibit cancer cell growth in vitro. Mycologia. 2011;103(3):458-65.",
+    "anno": "2011",
+    "doi": "10.3852/10-121",
+    "pmid": "21262985",
+    "verifica": "pubmed",
+    "id": "beattie2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rašeta M, Kebert M, Mišković J, Rakić M, Kostić S, Čapelja E, et al. Polyamines in Edible and Medicinal Fungi from Serbia: A Novel Perspective on Neuroprotective Properties. J Fungi (Basel). 2023;10(1):21.",
+    "anno": "2023",
+    "doi": "10.3390/jof10010021",
+    "pmid": "38248931",
+    "verifica": "pubmed",
+    "id": "raseta2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Emsen B, Guven B, Uzun Y, Kaya A. Antioxidant and Genotoxic Effects of Aqueous and Methanol Extracts from Two Edible Mushrooms from Turkey in Human Peripheral Lymphocytes. Int J Med Mushrooms. 2020;22(2):161-170.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020033845",
+    "pmid": "32479004",
+    "verifica": "pubmed",
+    "id": "emsen2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alves MJ, Ferreira ICFR, Martins A, Pintado M. Antimicrobial activity of wild mushroom extracts against clinical isolates resistant to different antibiotics. J Appl Microbiol. 2012;113(2):466-75.",
+    "anno": "2012",
+    "doi": "10.1111/j.1365-2672.2012.05347.x",
+    "pmid": "22621239",
+    "verifica": "pubmed",
+    "id": "alves2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kalac P, Burda J, Staskova I. Concentrations of lead, cadmium, mercury and copper in mushrooms in the vicinity of a lead smelter. Sci Total Environ. 1991;105:109-19.",
+    "anno": "1991",
+    "doi": "10.1016/0048-9697(91)90333-a",
+    "pmid": "1925517",
+    "verifica": "pubmed",
+    "id": "kalac1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bóbics R, Krüzselyi D, Vetter J. Nitrate content in a collection of higher mushrooms. J Sci Food Agric. 2016;96(2):430-6.",
+    "anno": "2016",
+    "doi": "10.1002/jsfa.7108",
+    "pmid": "25645279",
+    "verifica": "pubmed",
+    "id": "bobics2016"
   }
 ]

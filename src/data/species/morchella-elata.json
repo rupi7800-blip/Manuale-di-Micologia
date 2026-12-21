@@ -1,0 +1,224 @@
+{
+  "nomeScientifico": "Morchella elata",
+  "autoreTassonomico": "Fr. (forma completa non verificata)",
+  "famiglia": "Morchellaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Morchella elata agg.",
+      "nota": "Aggregato di specie, non sinonimo in senso stretto."
+    },
+    {
+      "nome": "Gruppo (clade) Elata",
+      "nota": "Gruppo filogenetico citato in alcuni studi; i membri non sono separati nei riassunti letti."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Black morel (riferito al gruppo M. elata nel nord-ovest del Pacifico USA)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "M. elata è un complesso di specie: parte degli studi può riguardare altri membri del gruppo. Gli studi su Morchella in generale e su M. esculenta non sono attribuiti a questa specie. I dati di avvelenamento sono di genere e non separati per specie. Le vere spugnole vanno distinte dalle false spugnole (Gyromitra), tossiche.",
+  "fontiNota": [
+    "pagliaccia2011",
+    "gargas1995",
+    "shoukat2026"
+  ],
+  "sintesi": "Spugnola nera del gruppo Elata, raccolta in primavera in foreste montane (Himalaya del Kashmir, altopiano del Qinghai-Tibet, nord-ovest USA, Turchia). Gli studi sono preclinici: estratti con attività antinfiammatoria nel topo, un estratto con composti identificati in modo provvisorio con effetti su cellule e tumore murino, polisaccaridi su macrofagi e sulla resistenza alla fatica nel topo. Nessuno studio sull'uomo; da consumare solo ben cotta.",
+  "ecologia": {
+    "habitat": "Foreste montane: Himalaya del Kashmir, altopiano del Qinghai-Tibet (specie nativa), nord Idaho e nord-ovest del Pacifico USA (siti non bruciati), regione di Artvin in Turchia.",
+    "substrato": "Non descritto nelle fonti lette.",
+    "distribuzione": "Kashmir Himalaya, Qinghai-Tibet, nord-ovest USA, Turchia orientale del Mar Nero; per il genere la Cina (Yunnan, Sichuan, Gansu, Shaanxi, Xinjiang), senza separazione per specie.",
+    "coltivazione": "Coltivazione in Cina con il problema dell'invecchiamento del micelio (12-17 passaggi, durata di vita di 1536-2256 ore). In provetta crescita ottimale con saccarosio e mannosio, pH 7,0 in mezzo liquido e 16-24 °C."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (ascocarpo)",
+      "nota": "Fonte di polisaccaridi, composti ed estratti."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Estratto etanolico testato per attività antiossidante e antimicrobica."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso specifico di M. elata trovato; a livello di genere una fonte parla di impiego nella medicina tradizionale per secoli, senza area né preparazione.",
+    "Nomi comuni in italiano, cinese e giapponese non confermati da fonti.",
+    "Oncologia: un solo studio con estratto (composti identificati in modo provvisorio, senza standard); nessuno studio sull'uomo.",
+    "Meccanismi: i dati vengono da estratti e polisaccaridi, non da composti purificati identificati con certezza.",
+    "Sicurezza: i dati di avvelenamento sono di genere, non separati per specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride MEPS e polisaccaride grezzo",
+        "classe": "Polisaccaridi",
+        "note": "MEPS purificato induce macrofagi di topo verso il fenotipo M2 con aumento di IL-10; la specie di origine di un polisaccaride grezzo in uno studio sulla resistenza alla fatica va verificata.",
+        "fonti": [
+          "de2025",
+          "liu2026-41776177"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratto di acetato di etile con composti identificati in modo provvisorio (celastrolo, convallatossina, cucurbitacina A, acido madecassico)",
+        "classe": "Estratto",
+        "note": "Identificazione senza standard, da confermare; dato oncologico.",
+        "fonti": [
+          "ramya2023"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido protocatechico e acido t-cinnamico",
+        "classe": "Fenoli",
+        "note": "Composti fenolici più abbondanti nel fungo di Artvin (HPLC-PDA); fenoli totali 15,76 mg GAE/g di sostanza secca.",
+        "fonti": [
+          "kesemen2026"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Profilo metabolico del corpo fruttifero",
+        "classe": "Metaboliti e peptidi",
+        "note": "159 composti organici e 435 sequenze peptidiche nel fungo del Kashmir; il riassunto non elenca i singoli composti né mostra attività.",
+        "fonti": [
+          "ullah2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto etanolico riduce l'edema da formalina (−53,2% a 500 mg/kg) e da olio di croton (−75,0% per via topica) nel topo; in provetta inibisce le ciclossigenasi (51,8% a 100 µg/mL) e NF-κB. Bersagli molecolari: ciclossigenasi (COX) e via NF-κB. Modello: topo e provetta, estratto.",
+        "fonti": [
+          "ramya2022"
+        ]
+      },
+      {
+        "testo": "L'estratto di acetato di etile è citotossico su cellule HCT-116 e DLA (morte del 60% e dell'80% a 100 µg/mL) e ha effetti antiangiogenici e pro-apoptotici descritti nel riassunto. Nessun bersaglio molecolare identificato. Modello: provetta e topo con tumore DLA, estratto.",
+        "fonti": [
+          "ramya2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride MEPS induce macrofagi peritoneali di topo verso il fenotipo M2. Nessun bersaglio molecolare identificato; marcatore misurato: IL-10. Modello: provetta, polisaccaride purificato.",
+        "fonti": [
+          "de2025"
+        ]
+      },
+      {
+        "testo": "Un polisaccaride grezzo di Morchella a 50-200 mg/kg per 4 settimane aumenta nel topo il tempo di nuoto fino all'esaurimento e il glicogeno, con modifiche del microbiota. Nessun bersaglio molecolare identificato; la specie di origine va verificata. Modello: animale.",
+        "fonti": [
+          "liu2026-41776177"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con estratto etanolico: edema da formalina ridotto del 53,2% a 500 mg/kg e da olio di croton del 75,0% per via topica con 50 mg.",
+        "fonti": [
+          "ramya2022"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore da cellule DLA e estratto di acetato di etile: effetti anticancerogeni descritti nel riassunto; esito quantitativo sul topo non riportato. In provetta, a 100 µg/mL morte del 60% di HCT-116 e dell'80% di DLA; nessun effetto avverso apprezzabile sulle cellule normali.",
+        "fonti": [
+          "ramya2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con polisaccaride grezzo a 50, 100 e 200 mg/kg per 4 settimane: maggior tempo di nuoto fino all'esaurimento e più glicogeno (specie di origine da verificare).",
+        "fonti": [
+          "liu2026-41776177"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti etanolici del micelio di 10 specie selvatiche: M. elata ha la maggiore attività di cattura del radicale DPPH; attività antimicrobica testata su 11 microrganismi. Dato sul micelio, non sul corpo fruttifero.",
+        "fonti": [
+          "kalyoncu2010"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici del cappello di M. elata australiana: capacità antiossidante (TEAC, FRAP, chelazione del ferro) e minerali (rame, magnesio, zinco) elevati. Dato chimico, non biologico.",
+        "fonti": [
+          "zeng2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fenoli totali e attività antiossidante (FRAP, DPPH) di estratti metanolici di Artvin; il confronto con M. esculenta non è attribuito a M. elata.",
+        "fonti": [
+          "kesemen2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un solo estratto con composti identificati in modo provvisorio riduce cellule HCT-116 e DLA e un tumore murino; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "ramya2023"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "M. elata è un complesso: la specie di alcuni studi va verificata.",
+      "Dati di avvelenamento solo di genere.",
+      "I composti dell'estratto di acetato di etile sono identificati senza standard."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di avvelenamento specifico per M. elata. A livello di genere le spugnole crude o poco cotte hanno causato disturbi gastrointestinali e neurologici, e rari casi gravi o mortali. Mangiare solo ben cotte; rischio di confusione con le false spugnole (Gyromitra).",
+    "controindicazioni": [
+      {
+        "testo": "Consumo di spugnole crude o poco cotte: sintomi neurologici e gastrointestinali documentati a livello di genere; tempi e temperatura di cottura non indicati nelle fonti lette.",
+        "fonti": [
+          "lagrange2020",
+          "simon2025"
+        ]
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Serie di un centro antiveleni francese (1976-2006): 146 casi gastrointestinali (esordio mediano 5 ore) e 129 neurologici (esordio mediano 12 ore); specie non indicate.",
+        "fonti": [
+          "saviuc2010"
+        ]
+      },
+      {
+        "testo": "Revisione di 52 ingestioni di Morchella: sintomi neurologici 65,4%, gastrointestinali 50,0%, di solito entro 6 ore; mortalità 7,7%; tre segnalazioni del 2024 di casi critici o decessi. Dati di genere.",
+        "fonti": [
+          "simon2025"
+        ]
+      }
+    ],
+    "note": "Le false spugnole (Gyromitra) sono tossiche e si distinguono dalle vere spugnole. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli"
+  ],
+  "slug": "morchella-elata"
+}
