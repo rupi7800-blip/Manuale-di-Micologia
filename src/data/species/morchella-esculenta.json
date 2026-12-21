@@ -86,7 +86,8 @@
     "Oncologia: nessuno studio clinico su pazienti oncologici; solo cellule, animali e rassegne che dichiarano un potenziale senza dati clinici.",
     "Cottura sicura (temperatura e tempi) non quantificata negli abstract letti.",
     "Alcol e spugnole: nessuna fonte sull'uomo; i soli dati sono su topi con danno epatico da alcol, dove l'estratto protegge, e non provano sicurezza.",
-    "Metalli pesanti: dato specifico per M. esculenta non separato negli studi letti."
+    "Metalli pesanti: dato specifico per M. esculenta non separato negli studi letti.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -115,6 +116,54 @@
         "fonti": [
           "teng2023",
           "meng2019"
+        ]
+      },
+      {
+        "testo": "Nei topi con obesità indotta da dieta ricca di grassi, il polisaccaride MEP riduce l'infiammazione del colon regolando TLR4, iNOS, COX-2 e l'inattivazione di NF-κB. Il riassunto non dice se il polisaccaride è purificato. Bersagli molecolari: TLR4, iNOS, COX-2, NF-κB.",
+        "fonti": [
+          "rehman2022"
+        ]
+      },
+      {
+        "testo": "Nei topi con dieta ricca di grassi, il polisaccaride MEP-1 regola i disturbi del metabolismo lipidico e l'infiammazione inibendo la via TLR4/MyD88/NF-κB nell'asse intestino-fegato. Il riassunto non dice se il polisaccaride è purificato. Bersagli molecolari: TLR4, MyD88, NF-κB.",
+        "fonti": [
+          "zhang2024-39389515"
+        ]
+      },
+      {
+        "testo": "In cellule epiteliali alveolari umane A549 sottoposte a H2O2, il polisaccaride FMP-1 riduce il rilascio di citocromo c e caspasi-3 e attiva la via PI3K/AKT con traslocazione nucleare di Nrf2 e aumento di HO-1. Dato in provetta; il grado di purezza di FMP-1 non è dichiarato nel riassunto. Bersagli molecolari: PI3K, AKT, Nrf2, HO-1, caspasi-3, citocromo c.",
+        "fonti": [
+          "li2018-30171960"
+        ]
+      },
+      {
+        "testo": "Nei topi LDLR-/- con dieta ricca di grassi, il polisaccaride MCP (peso molecolare medio 1,69 × 10^5 Da) riduce la sintesi del colesterolo; gli autori ipotizzano l'attivazione di AMPKα e l'inibizione di SREBP2, e per i trigliceridi un ruolo di LXRα. Sono ipotesi degli autori, non dimostrate nel riassunto. Bersagli molecolari: AMPKα, SREBP2, LXRα.",
+        "fonti": [
+          "wang2021-33950051"
+        ]
+      },
+      {
+        "testo": "Nei topi con steatosi epatica indotta da dieta ricca di grassi e nei topi con steatoepatite da dieta MCD, il polisaccaride MCP attiva la via AMPK/Sirt1 e aumenta PPARα, favorendo l'ossidazione degli acidi grassi. Il riassunto non dice se il polisaccaride è purificato. Bersagli molecolari: AMPK, Sirt1, PPARα.",
+        "fonti": [
+          "wang2025-39884630"
+        ]
+      },
+      {
+        "testo": "Nei topi con dieta ricca di grassi, il polisaccaride MEP-1 aumenta l'espressione di Ass1 e Cps1, favorendo la sintesi di L-arginina, che attiva la via AMPK/Sirt1/PGC-1α e l'ossidazione degli acidi grassi. Il riassunto non dice se il polisaccaride è purificato. Bersagli molecolari: AMPK, Sirt1, PGC-1α, Ass1, Cps1.",
+        "fonti": [
+          "zhang2025-40738446"
+        ]
+      },
+      {
+        "testo": "In cellule PC12 sottoposte a H2O2, il polisaccaride MMP-L, isolato dal micelio (non dal corpo fruttifero) di M. esculenta, riduce ROS e apoptosi; gli autori ipotizzano il ruolo della via PI3K/Akt e della cascata mitocondriale Bcl-2/BAX/caspasi-3. Dato in provetta. Bersagli molecolari: PI3K, Akt, Bcl-2, BAX, caspasi-3.",
+        "fonti": [
+          "chen2025-39818380"
+        ]
+      },
+      {
+        "testo": "Il galattomannano FMP-2, purificato dal corpo fruttifero, stimola in cellule RAW264.7 la fagocitosi e la secrezione di NO, ROS e citochine (IL-6, IL-1β, TNF-α); nel pesce zebra ripristina il danno immunitario da cloramfenicolo. Il bersaglio molecolare non è indicato nel riassunto, quindi il campo bersagli è vuoto. Dato in provetta e su zebrafish.",
+        "fonti": [
+          "zhang2022-34973775"
         ]
       }
     ],

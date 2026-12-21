@@ -75,7 +75,8 @@
     "Dosi e preparazioni tradizionali: nessuna fonte; dosi e numero di animali non riportati nel riassunto dello studio sul topo.",
     "Interazioni con farmaci, chemioterapici e alcol: nessuna fonte trovata per M. procera (la sindrome simile a quella da coprino è descritta per Lepiota aspera).",
     "Riassunti letti solo in parte: studio di vaglio su G6PD; due altri titoli sull'attività antitumorale non inclusi.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -134,6 +135,56 @@
           "secme2018"
         ],
         "onco": true
+      },
+      {
+        "testo": "Le macrocipine, inibitori di proteasi purificati e ricombinanti dalla specie, inibiscono in provetta la papaina e le catepsine B e H (cisteina-endopeptidasi); la legumaina è inibita dalla maggior parte dei membri della famiglia. Dati solo biochimici: nessun test su cellule, animali o uomo. Bersagli molecolari: papaina, catepsina B, catepsina H.",
+        "fonti": [
+          "sabotic2009"
+        ]
+      },
+      {
+        "testo": "La macrospina, inibitore di proteasi purificato dalla specie, è un inibitore molto forte della tripsina e debole della chimotripsina, e resiste a temperature elevate e a pH estremi. Dati solo in provetta, senza cellule, animali o uomo. Bersagli molecolari: tripsina, chimotripsina (inibizione debole).",
+        "fonti": [
+          "lukanc2017"
+        ]
+      },
+      {
+        "testo": "La lectina MpL, purificata e ottenuta in forma ricombinante dalla specie, è una lectina β-trefoil che forma dimeri e lega in modo specifico N-acetillattosamina e altri β-galattosidi (zuccheri, non proteine). È tossica per il nematode Caenorhabditis elegans (modello animale non mammifero); il meccanismo di tossicità non è spiegato nel riassunto. Nessun dato sull'uomo.",
+        "fonti": [
+          "zurga2014"
+        ]
+      },
+      {
+        "testo": "La lectina MpL ricombinante dalla specie non è citotossica per le cellule tumorali, ma si lega alla aminopeptidasi N (CD13) e all'integrina α3β1, glicoproteine sovraespresse sulla membrana tumorale; viene internalizzata per endocitosi dipendente da clatrina fino a Golgi e lisosomi. Fusioni di MpL con inibitori di peptidasi (cistatina C e clitocipina) riducono la degradazione della matrice extracellulare e l'invasività delle cellule tumorali. Dati in provetta, su linee cellulari; nessun dato su animali o uomo. Bersagli molecolari: aminopeptidasi N (CD13), integrina α3β1.",
+        "fonti": [
+          "zurga2017"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto etanolico della specie (miscela non purificata) inibisce in modo selettivo l'enzima G6PD (glucosio-6-fosfato deidrogenasi, via del pentosio fosfato) in un saggio enzimatico con proteina ricombinante purificata; non inibisce la 6PGD. Nelle cellule A549 (in provetta) l'estratto ha IC50 di 6,18 µg/mL. Il composto parabene, quercetina e acido siringico sono indicati solo da docking virtuale, non verificati. Bersagli molecolari: G6PD (glucosio-6-fosfato deidrogenasi).",
+        "fonti": [
+          "zara2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La frazione polisaccaridica Mp-CPS della specie (estratta con ultrasuoni, non purificata: eteropolisaccaridi di glucosio e galattosio con β-glucani prevalenti) inibisce in provetta gli enzimi COX-1, COX-2 e lipossigenasi (LOX), con attività antiossidante. Nelle cellule del colon (in provetta) l'effetto chemopreventivo è più forte sulle cellule più maligne; il bersaglio non è indicato nel riassunto. Nessun dato su animali o uomo. Bersagli molecolari: COX-1 (ciclossigenasi 1), COX-2 (ciclossigenasi 2), LOX (lipossigenasi).",
+        "fonti": [
+          "nowackajechalke2025"
+        ]
+      },
+      {
+        "testo": "La frazione polisaccaridica acquosa MP-PSC della specie (non purificata: glicogeno 36,7%, β-glucani e altri) attiva in provetta il burst ossidativo dei fagociti del sangue umano e aumenta la produzione di ossido nitrico e IL-6 in cellule RAW264.7 a 50-200 µg/mL. IL-6 e ossido nitrico sono effetti misurati, non bersagli; il recettore o la via a monte non è indicato nel riassunto. Non sopprime invece il burst indotto da agenti infiammatori.",
+        "fonti": [
+          "georgiev2022"
+        ]
+      },
+      {
+        "testo": "Le lepiotaprocerine A-F, triterpenoidi lanostanici purificati dalla specie, riducono in provetta la produzione di ossido nitrico più del controllo L-NMMA (IC50 del controllo 47,1 µM); il tipo cellulare non è indicato nel riassunto. Le lepiotaprocerine G-L sono citotossiche su linee tumorali umane, ma il meccanismo non è indagato nel riassunto. Il bersaglio molecolare non è nel riassunto.",
+        "fonti": [
+          "chen2018-29510036"
+        ]
       }
     ],
     "studi": [

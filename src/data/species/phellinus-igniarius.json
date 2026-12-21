@@ -96,7 +96,8 @@
     "Oncologia: un solo studio randomizzato, con esiti immunitari e non di sopravvivenza né recidiva; nessun dato su tossicità o interazioni con la chemioterapia.",
     "Sicurezza: nessuno studio di tossicità acuta, subcronica o di genotossicità; interazioni non documentate.",
     "Hispolon e hispidina: molti dati vengono da revisioni e da altre specie; non sono attribuiti alla sola specie.",
-    "Fonti lette solo come riassunto; alcuni riassunti sono troncati."
+    "Fonti lette solo come riassunto; alcuni riassunti sono troncati.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -156,6 +157,71 @@
           "li2021-35087407",
           "gan2025"
         ]
+      },
+      {
+        "testo": "In provetta, su cellule HUVEC stimolate con cristalli di urato monosodico, un estratto di polifenoli totali (selvatico e coltivato, non purificato) riduce l'espressione di TLR4 e NLRP3 e la traslocazione nucleare di NF-κB p65. Il dato su TLR4 è nuovo rispetto al meccanismo sulla xantina ossidasi già in scheda. Bersagli molecolari: TLR4, NLRP3, NF-κB p65.",
+        "fonti": [
+          "zhou2022"
+        ]
+      },
+      {
+        "testo": "In provetta, su macrofagi RAW264.7 e peritoneali, il polisaccaride PPI (estratto e caratterizzato, non un composto singolo) attiva TLR4 con le vie MyD88 e TRIF, e l'effetto scompare con l'antagonista TAK-242. Nei topi immunizzati con ovalbumina aumenta gli anticorpi specifici: effetto adiuvante. Bersagli molecolari: TLR4, MyD88, TRIF, IRAK-1, IRF-3, NF-κB, MAPK.",
+        "fonti": [
+          "wang201930439422"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule HK-2 stimolate con urato monosodico, i flavonoidi totali di P. igniarius (estratto, non purificato) riducono l'apoptosi e l'attivazione della via TLR4-NLRP3 e aumentano ABCG2; nei topi con iperuricemia indotta riducono acido urico e creatinina e l'attività della xantina ossidasi. Bersagli molecolari: TLR4, NLRP3, ABCG2, xantina ossidasi (XOD).",
+        "fonti": [
+          "chen202336820194"
+        ]
+      },
+      {
+        "testo": "In provetta, in cellule HeLa stimolate con TNF-α, due composti purificati isolati dal corpo fruttifero (composti 5 e 7 su 19; il riassunto non li nomina) inibiscono in modo moderato NF-κB a 100 µmol/L. Il riassunto chiama la specie anche «Sang huang», nome ambiguo che indica pure Sanghuangporus e P. linteus: il dato non è attribuito ad altre specie. Bersagli molecolari: NF-κB.",
+        "fonti": [
+          "jiang201829773004"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule HepG2, il polisaccaride purificato PIP (origine nel riassunto non precisata) aumenta le ROS, aumenta p53, provoca il rilascio di citocromo c e attiva la caspasi-3: apoptosi mitocondriale. Il titolo cita anche la via AKT, ma nel riassunto AKT non compare e non è incluso tra i bersagli. Bersagli molecolari: p53, caspasi-3.",
+        "fonti": [
+          "jin2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, su cellule SGC-7901 (cancro gastrico), l'estratto etanolico totale (TPI, non purificato) blocca il ciclo in G0/G1, riduce la ciclina D1, fa collassare il potenziale di membrana mitocondriale e induce apoptosi mitocondriale con aumento del rapporto Bax/Bcl-2; nei topi nudi con xenoinnesto riduce la crescita tumorale. Bersagli molecolari: ciclina D1, caspasi-9, caspasi-3, PARP, Bax, Bcl-2.",
+        "fonti": [
+          "wang201829549725"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, su cellule HL-60 (leucemia mieloide acuta), e in topi nudi, un estratto della specie (composizione non precisata nel riassunto) riduce il legame di HIF-1α al promotore di HK2 e abbassa PGK1, PKM2 e GLUT1: la glicolisi è frenata. Il principio attivo ergotamina, indicato con farmacologia di rete, non è verificato (vedi daVerificare). Bersagli molecolari: HIF-1α, esochinasi 2 (HK2), PGK1, PKM2, GLUT1.",
+        "fonti": [
+          "li2026-42142634"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi con iperuricemia indotta da adenina e ossonato di potassio, il polisaccaride PPI (estratto e caratterizzato, non un composto singolo) riduce la xantina ossidasi nel fegato e la sua espressione mediata da PPARα, con minore sintesi di acido urico. Lo stesso lavoro mostra che PPI aumenta l'acido tauroursodesossicolico (TUDCA) nel fegato: è un effetto sul metabolismo dei acidi biliari dell'ospite, e l'effetto del TUDCA su HepG2 in provetta non è attribuito al fungo. Bersagli molecolari: PPARα, xantina ossidasi (XOD).",
+        "fonti": [
+          "gan2025"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule HepG2, il polisaccaride purificato IPSW-1 (formato da glucosio; isolato dal micelio) riduce l'espressione di MMP-7 e RhoA, quindi migrazione e invasione. Nel riassunto anche autofagia, Bax e cascata delle caspasi sono descritti senza frasi di bersaglio specifiche: non inclusi tra i bersagli. Bersagli molecolari: MMP-7, RhoA.",
+        "fonti": [
+          "boateng2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, su cellule di epatocarcinoma, punti di carbonio (PI-CDs) ottenuti per trattamento termico del fungo, quindi non il fungo tal quale, aumentano la fosforilazione di p38 e JNK e le ROS, con apoptosi; nei topi con xenoinnesto riducono la crescita tumorale. Bersagli molecolari: p38 MAPK, JNK.",
+        "fonti": [
+          "li202642780406"
+        ],
+        "onco": true
       }
     ],
     "studi": [

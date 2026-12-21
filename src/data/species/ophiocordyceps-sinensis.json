@@ -108,7 +108,8 @@
     "Non risulta in fonti verificate che il Shennong Bencao Jing registri questo fungo: non va attribuito a quel testo.",
     "Nomi e uso in Kampo e nella tradizione coreana: da raccogliere.",
     "Sicurezza: contaminazione da metalli pesanti (arsenico, piombo) nel prodotto commerciale non documentata con fonti verificate in questa scheda; è una lacuna, non un'assenza di rischio. Il prodotto «Cordyceps sinensis» in commercio è spesso micelio fermentato (es. Cs-4), non O. sinensis naturale.",
-    "Oncologia: i dati clinici vengono da una meta-analisi di cui non è nota la qualità né la natura dei preparati; non vanno estesi al fungo selvatico né ad altri tumori."
+    "Oncologia: i dati clinici vengono da una meta-analisi di cui non è nota la qualità né la natura dei preparati; non vanno estesi al fungo selvatico né ad altri tumori.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -138,6 +139,55 @@
         "fonti": [
           "yao2024"
         ]
+      },
+      {
+        "testo": "Il polisaccaride intracellulare (OSP) purificato dal micelio di O. sinensis coltivato in fermentazione liquida attiva i macrofagi RAW264.7 in provetta (la fonte scrive «Ophiocordyceps sinensis»): regola citochine e NO attraverso le vie MAPK e PI3K/Akt. Bersagli molecolari: MAPK, PI3K/Akt.",
+        "fonti": [
+          "liu2021-33892066"
+        ]
+      },
+      {
+        "testo": "Il galattoglucomannano CSWP-80, purificato da Cordyceps sinensis coltivato (la fonte usa questo nome per la specie; il prodotto non è il fungo selvatico), attiva i macrofagi in provetta tramite TLR4 con attivazione delle vie NF-κB (p65) e p38 MAPK; l'abstract presenta il meccanismo come probabile. Bersagli molecolari: TLR4, NF-κB (p65), p38 MAPK.",
+        "fonti": [
+          "qian2026"
+        ]
+      },
+      {
+        "testo": "Nei topi trattati con ciclofosfamide, il polisaccaride di Cordyceps sinensis coltivato (CSP, la fonte usa questo nome; non è il fungo selvatico) ne aumenta l'espressione di TLR-4 e delle proteine NF-κB (p65, IκB-α), con effetti sull'immunità intestinale; l'abstract non indica il dosaggio. Bersagli molecolari: TLR4, NF-κB (p65), IκB-α.",
+        "fonti": [
+          "ying2020"
+        ]
+      },
+      {
+        "testo": "Nei ratti con lesione renale da ischemia-riperfusione, Cordyceps sinensis (la fonte non dice se il preparato è naturale o coltivato) attiva l'autofagia tramite la via AMPK/mTOR, con aumento di LC3-II/LC3-I e ULK1, e riduce il danno polmonare. Bersagli molecolari: AMPK, mTOR.",
+        "fonti": [
+          "wang2023-36843056"
+        ]
+      },
+      {
+        "testo": "L'α-glucano purificato dal micelio di Hirsutella sinensis (anamorfo di O. sinensis, nome usato dalla fonte) aumenta la fagocitosi dei macrofagi e la produzione di NO e citochine attivando le vie p38, JNK e NF-κB; l'abstract non precisa se i saggi sui macrofagi sono in provetta. Bersagli molecolari: p38 MAPK, JNK, NF-κB.",
+        "fonti": [
+          "rong2021"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride CME-1, purificato dal micelio di Cordyceps sinensis (nome della fonte), riduce in provetta la via NF-κB e la fosforilazione di Akt e MAPK nei macrofagi RAW264.7 e peritoneali stimolati con LPS, attraverso l'attivazione della proteina fosfatasi 2A (PP2A) mediata dalla ceramide. Bersagli molecolari: PP2A, IκBα, NF-κB (p65), Akt, MAPK (ERK, JNK, p38).",
+        "fonti": [
+          "sheu2018"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride CME-1, purificato dal micelio di Cordyceps sinensis (nome della fonte), inibisce in provetta l'aggregazione piastrinica umana (dato ex vivo) aumentando il cAMP tramite l'adenilato ciclasi, con riduzione di Akt e p38 MAPK; il dato in vivo dell'abstract riguarda il tempo di occlusione, non il meccanismo. Bersagli molecolari: adenilato ciclasi, Akt, p38 MAPK.",
+        "fonti": [
+          "lu2014"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride CME-1, purificato dal micelio di Cordyceps sinensis (nome della fonte), riduce in provetta la migrazione delle cellule di melanoma B16-F10 attraverso la via NF-κB e la fosforilazione di ERK1/2 e p38 MAPK; nessun dato in animali o umani. Il ripristino di IκB descritto nei risultati è ambiguo e non è usato come bersaglio. Bersagli molecolari: NF-κB, ERK1/2, p38 MAPK.",
+        "fonti": [
+          "jayakumar2014"
+        ],
+        "onco": true
       }
     ],
     "studi": [

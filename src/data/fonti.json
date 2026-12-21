@@ -21499,5 +21499,305 @@
     "doi": "10.1111/j.1469-8137.2009.03064.x",
     "pmid": "19863730",
     "verifica": "pubmed"
+  },
+  {
+    "id": "zurga2017",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Žurga S, et al. Fungal lectin MpL enables entry of protein drugs into cancer cells and their subcellular targeting. Oncotarget. 2017;8(16):26896-26910.",
+    "anno": "2017",
+    "doi": "10.18632/oncotarget.15849",
+    "pmid": "28460472",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen2018-29510036",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen HP, et al. Anti-Proliferative and Anti-Inflammatory Lanostane Triterpenoids from the Polish Edible Mushroom Macrolepiota procera. J Agric Food Chem. 2018;66(12):3146-3154.",
+    "anno": "2018",
+    "doi": "10.1021/acs.jafc.8b00287",
+    "pmid": "29510036",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hong200819053857",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hong MY, Seeram NP, Zhang Y, Heber D. Chinese red yeast rice versus lovastatin effects on prostate cancer cells with and without androgen receptor overexpression. J Med Food. 2008;11(4):657-66.",
+    "anno": "2008",
+    "doi": "10.1089/jmf.2007.0702",
+    "pmid": "19053857",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "hsu201323458314",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hsu LC, Liang YH, Hsu YW, Kuo YH, Pan TM. Anti-inflammatory properties of yellow and orange pigments from Monascus purpureus NTU 568. J Agric Food Chem. 2013;61(11):2796-802.",
+    "anno": "2013",
+    "doi": "10.1021/jf305521v",
+    "pmid": "23458314",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lee201322814414",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee CI, Lee CL, Hwang JF, Lee YH, Wang JJ. Monascus-fermented red mold rice exhibits cytotoxic effect and induces apoptosis on human breast cancer cells. Appl Microbiol Biotechnol. 2013;97(3):1269-78.",
+    "anno": "2013",
+    "doi": "10.1007/s00253-012-4279-6",
+    "pmid": "22814414",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang202439208586",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Li Y, Wu Y, Wu A, Xiao B, Liu X, et al. Endoplasmic reticulum stress promotes oxidative stress, inflammation, and apoptosis: A novel mechanism of citrinin-induced renal injury and dysfunction. Ecotoxicol Environ Saf. 2024;284:116946.",
+    "anno": "2024",
+    "doi": "10.1016/j.ecoenv.2024.116946",
+    "pmid": "39208586",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li202336696728",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Tian L, Oiao X, Ye L, Wang H, Wang M, et al. Citrinin inhibits the function of Leydig cells in male rats in prepuberty. Ecotoxicol Environ Saf. 2023;252:114568.",
+    "anno": "2023",
+    "doi": "10.1016/j.ecoenv.2023.114568",
+    "pmid": "36696728",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "knecht200616523442",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Knecht A, Cramer B, Humpf HU. New Monascus metabolites: structure elucidation and toxicological properties studied with immortalized human kidney epithelial cells. Mol Nutr Food Res. 2006;50(3):314-21.",
+    "anno": "2006",
+    "doi": "10.1002/mnfr.200500229",
+    "pmid": "16523442",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "nguyen202033317087",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nguyen TPT, Garrahan MA, Nance SA, Seeger CE, Wong C. Assimilation of Cholesterol by Monascus purpureus. J Fungi (Basel). 2020;6(4).",
+    "anno": "2020",
+    "doi": "10.3390/jof6040352",
+    "pmid": "33317087",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "rehman2022",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rehman AU, Khan AI, Xin Y, Liang W. Morchella esculenta polysaccharide attenuate obesity, inflammation and modulate gut microbiota. AMB Express. 2022;12(1):114.",
+    "anno": "2022",
+    "doi": "10.1186/s13568-022-01451-5",
+    "pmid": "36056976",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2024-39389515",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Z, Cui Y, Zhang X, Hu X, Li S, Li T. Gut microbiota combined with serum metabolites to reveal the effect of Morchella esculenta polysaccharides on lipid metabolism disordered in high-fat diet mice. Int J Biol Macromol. 2024;281(Pt 2):136380.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.136380",
+    "pmid": "39389515",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li2018-30171960",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li W, Cai ZN, Mehmood S, Wang Y, Pan WJ, Zhang WN, et al. Polysaccharide FMP-1 from Morchella esculenta attenuates cellular oxidative damage in human alveolar epithelial A549 cells through PI3K/AKT/Nrf2/HO-1 pathway. Int J Biol Macromol. 2018;120(Pt A):865-875.",
+    "anno": "2018",
+    "doi": "10.1016/j.ijbiomac.2018.08.148",
+    "pmid": "30171960",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2021-33950051",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang D, Yin Z, Ma L, Han L, Chen Y, Pan W, et al. Polysaccharide MCP extracted from Morchella esculenta reduces atherosclerosis in LDLR-deficient mice. Food Funct. 2021;12(11):4842-4854.",
+    "anno": "2021",
+    "doi": "10.1039/d0fo03475d",
+    "pmid": "33950051",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2025-39884630",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang D, Zhang M, Zhang Y, Yin Z, Zhang S, Zhao Z, et al. Hepatoprotective effects of polysaccharide from Morchella esculenta are associated with activation of the AMPK/Sirt1 signaling pathway in mice with NAFLD. Int J Biol Macromol. 2025;301:140444.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.140444",
+    "pmid": "39884630",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2025-40738446",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Z, Cui Y, Zhang X, Li S, Li T. Exploring the mechanism of Morchella esculenta polysaccharides ameliorating liver lipid metabolism in high-fat diet mice by transcriptomics. Int J Biol Macromol. 2025;321(Pt 3):146361.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.146361",
+    "pmid": "40738446",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen2025-39818380",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen X, Wu L, Lei Y, Tang H, Yan Z, Zhu S, et al. A polysaccharide from Morchella esculenta mycelia: Structural characterization and protective effect on antioxidant stress on PC12 cells against H2O2-induced oxidative damage. Int J Biol Macromol. 2025;298:139886.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.139886",
+    "pmid": "39818380",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "zhang2022-34973775",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang NN, Ma H, Zhang ZF, Zhang WN, Chen L, Pan WJ, et al. Characterization and immunomodulatory effect of an alkali-extracted galactomannan from Morchella esculenta. Carbohydr Polym. 2022;278:118960.",
+    "anno": "2022",
+    "doi": "10.1016/j.carbpol.2021.118960",
+    "pmid": "34973775",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "liu2021-33892066",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Y, Li QZ, Li LD, Zhou XW. Immunostimulatory effects of the intracellular polysaccharides isolated from liquid culture of Ophiocordyceps sinensis (Ascomycetes) on RAW264.7 cells via the MAPK and PI3K/Akt signaling pathways. J Ethnopharmacol. 2021;275:114130.",
+    "anno": "2021",
+    "doi": "10.1016/j.jep.2021.114130",
+    "pmid": "33892066",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "qian2026",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qian Z, Li S, Liu X, Liu J, Zhou J, Huang Y, et al. Structure characterization and in vitro immunomodulatory effects of a novel galactoglucomannan in cultivated Chinese cordyceps (Cordyceps sinensis). Carbohydr Polym. 2026;371:124520.",
+    "anno": "2026",
+    "doi": "10.1016/j.carbpol.2025.124520",
+    "pmid": "41198327",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "ying2020",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ying M, Yu Q, Zheng B, Wang H, Wang J, Chen S, et al. Cultured Cordyceps sinensis polysaccharides modulate intestinal mucosal immunity and gut microbiota in cyclophosphamide-treated mice. Carbohydr Polym. 2020;235:115957.",
+    "anno": "2020",
+    "doi": "10.1016/j.carbpol.2020.115957",
+    "pmid": "32122493",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang2023-36843056",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang RL, Liu SH, Shen SH, Jian LY, Yuan Q, Guo HH, et al. Protective Mechanism of Cordyceps sinensis Treatment on Acute Kidney Injury-Induced Acute Lung Injury through AMPK/mTOR Signaling Pathway. Chin J Integr Med. 2023;29(10):875-884.",
+    "anno": "2023",
+    "doi": "10.1007/s11655-023-3593-4",
+    "pmid": "36843056",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "rong2021",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rong L, Li G, Zhang Y, Xiao Y, Qiao Y, Yang M, et al. Structure and immunomodulatory activity of a water-soluble α-glucan from Hirsutella sinensis mycelia. Int J Biol Macromol. 2021;189:857-868.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2021.08.185",
+    "pmid": "34464642",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "sheu2018",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sheu JR, Chen ZC, Hsu MJ, Wang SH, Jung KW, Wu WF, et al. CME-1, a novel polysaccharide, suppresses iNOS expression in lipopolysaccharide-stimulated macrophages through ceramide-initiated protein phosphatase 2A activation. J Cell Mol Med. 2018;22(2):999-1013.",
+    "anno": "2018",
+    "doi": "10.1111/jcmm.13424",
+    "pmid": "29214724",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "lu2014",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lu WJ, Chang NC, Jayakumar T, Liao JC, Lin MJ, Wang SH, et al. Ex vivo and in vivo studies of CME-1, a novel polysaccharide purified from the mycelia of Cordyceps sinensis that inhibits human platelet activation by activating adenylate cyclase/cyclic AMP. Thromb Res. 2014;134(6):1301-10.",
+    "anno": "2014",
+    "doi": "10.1016/j.thromres.2014.09.023",
+    "pmid": "25294588",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jayakumar2014",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jayakumar T, Chiu CC, Wang SH, Chou DS, Huang YK, Sheu JR. Anti-cancer effects of CME-1, a novel polysaccharide, purified from the mycelia of Cordyceps sinensis against B16-F10 melanoma cells. J Cancer Res Ther. 2014;10(1):43-9.",
+    "anno": "2014",
+    "doi": "10.4103/0973-1482.131365",
+    "pmid": "24762485",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang201930439422",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang YQ, Mao JB, Zhou MQ, Jin YW, Lou CH, Dong Y, et al. Polysaccharide from Phellinus Igniarius activates TLR4-mediated signaling pathways in macrophages and shows immune adjuvant activity in mice. Int J Biol Macromol. 2019;123:157-166.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2018.11.066",
+    "pmid": "30439422",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "chen202336820194",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen D, Jiang C, Lu H. Study on the mechanism of Phellinus igniarius total flavonoids in reducing uric acid and protecting uric acid renal injury in vitro. Heliyon. 2023;9(1):e12979.",
+    "anno": "2023",
+    "doi": "10.1016/j.heliyon.2023.e12979",
+    "pmid": "36820194",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "jiang201829773004",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang Z, Jin M, Zhou W, Li R, Zhao Y, Jin X, et al. Anti-Inflammatory Activity of Chemical Constituents Isolated from the Willow Bracket Medicinal Mushroom Phellinus igniarius (Agaricomycetes). Int J Med Mushrooms. 2018;20(2):119-128.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018025536",
+    "pmid": "29773004",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "wang201829549725",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang FF, Shi C, Yang Y, Fang Y, Sheng L, Li N. Medicinal mushroom Phellinus igniarius induced cell apoptosis in gastric cancer SGC-7901 through a mitochondria-dependent pathway. Biomed Pharmacother. 2018;102:18-25.",
+    "anno": "2018",
+    "doi": "10.1016/j.biopha.2018.03.038",
+    "pmid": "29549725",
+    "verifica": "pubmed"
+  },
+  {
+    "id": "li202642780406",
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Y, Wu M, Zhao X, Zhang J. Phellinus igniarius-derived carbon dots suppress liver cancer through the ROS/MAPK signaling axis. Front Pharmacol. 2026;17:1915586.",
+    "anno": "2026",
+    "doi": "10.3389/fphar.2026.1915586",
+    "pmid": "42780406",
+    "verifica": "pubmed"
   }
 ]

@@ -43,7 +43,8 @@
     "Oncologia: nessuno studio antitumorale trovato su questa specie; nessuna indicazione d'uso.",
     "Studi clinici o di efficacia sull'uomo e studi su animali: nessuno trovato.",
     "Composti bioattivi: non caratterizzati; i polisaccaridi attivi noti riguardano un altro fungo (Dictyophora).",
-    "Fonti storiche sulla chimica del fungo (anni 1960): non registrate, nessuna informazione ricavata."
+    "Fonti storiche sulla chimica del fungo (anni 1960): non registrate, nessuna informazione ricavata.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -62,6 +63,12 @@
         "testo": "Estratto alcolico: in cellule spermatogeniche in provetta riduce l'attività metabolica, altera l'equilibrio ossidativo, causa accorciamento dei telomeri e danno al DNA, attiva p53/p21 e p16 con arresto del ciclo cellulare, aumenta la caspasi-3 e riduce Bcl-2.",
         "fonti": [
           "solek2021"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule MDCK, l'estratto acquoso del micelio coltivato e i polisaccaridi totali ottenuti da quell'estratto (una frazione, non un composto purificato) hanno mostrato attività antivirale contro il virus influenza A H5N1; il meccanismo e il bersaglio virale non sono descritti nel riassunto. Anche gli estratti acquosi ed etanolici del corpo fruttifero hanno mostrato attività contro H3N2 e H5N1, e per H5N1 gli estratti di Phallus impudicus hanno agito più del farmaco di riferimento Tamiflu; il riassunto non riporta dosi.",
+        "fonti": [
+          "makarevich2024"
         ]
       }
     ],

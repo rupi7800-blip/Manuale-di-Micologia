@@ -61,7 +61,8 @@
     "Oncologia: solo studi in provetta e su animali; nessuno studio su pazienti oncologici; nessuna indicazione d'uso.",
     "Sicurezza in gravidanza, allattamento, bambini e malattie del rene o del fegato: nessun dato specifico nei riassunti letti.",
     "Interazioni oltre quelle con le statine: non verificate.",
-    "Specie dei prodotti negli studi clinici: spesso non dichiarata."
+    "Specie dei prodotti negli studi clinici: spesso non dichiarata.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -108,6 +109,65 @@
           "hong2011"
         ],
         "onco": true
+      },
+      {
+        "testo": "In provetta, su cellule di cancro della prostata LNCaP e LNCaP-AR, il riso rosso cinese (RYR, prodotto fermentato, non composto purificato) riduce la proliferazione più della lovastatina; la lovastatina aumenta l'espressione del gene HMGCR e il riso rosso no. La fonte scrive «Monascus purpureus Went». Bersagli molecolari: HMGCR (3-idrossi-3-metilglutaril-CoA reduttasi).",
+        "fonti": [
+          "hong200819053857"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi SCID con xenotrapianti di tumore prostatico, il riso rosso cinese (RYR, prodotto fermentato, non purificato) abbassa l'espressione genica di tre enzimi che sintetizzano androgeni nei tumori. Il lavoro è già citato nella scheda per la riduzione del volume tumorale; qui si aggiungono i bersagli enzimatici. La fonte scrive «Monascus purpureus Went». Bersagli molecolari: HSD3B2, AKR1C3, SRD5A1.",
+        "fonti": [
+          "hong2011"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, su cellule di cancro del colon (HCT-116 e HT-29), il riso rosso cinese intero e la sua frazione ricca di pigmenti (PF-RYR, ottenuta dal prodotto) agiscono allo stesso modo sulla proliferazione e sull'espressione genica di HMGCR e SREBP-2; la frazione ricca di monacoline agisce come la lovastatina. Sono frazioni del riso rosso, non composti singoli della specie. Bersagli molecolari: HMGCR (3-idrossi-3-metilglutaril-CoA reduttasi), SREBP-2 (proteina di legame all'elemento di risposta agli steroli 2).",
+        "fonti": [
+          "hong2008"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In RAW 264.7 (in provetta) e nei topi BALB/c, i pigmenti gialli e arancioni isolati dal riso fermentato da Monascus purpureus NTU 568 riducono l'espressione proteica di iNOS; nei topi riducono anche l'edema dell'orecchio e i livelli plasmatici di NO. Le citochine TNF-α, IL-1β e IL-6 sono misurate come effetto, non come bersagli. Il riassunto non dichiara il grado di purezza dei pigmenti; sono composti isolati, non la specie intera. Bersagli molecolari: iNOS (ossido nitrico sintasi inducibile).",
+        "fonti": [
+          "hsu201323458314"
+        ]
+      },
+      {
+        "testo": "In cellule di cancro al seno MCF-7 (in provetta), estratti etanolico ed etil acetato di riso rosso fermentato da Monascus purpureus NTU 803 inducono apoptosi; secondo gli autori potrebbe avvenire attraverso la via mitocondriale, con rapporto Bax/Bcl-2 alterato e attivazione di caspasi-9 e caspasi-3. Sono estratti, non composti purificati. Bersagli molecolari: Bax, Bcl-2, caspasi-9, caspasi-3.",
+        "fonti": [
+          "lee201322814414"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi trattati per via orale con citrinina (composto purificato, 0-20 mg/kg), lo stress del reticolo endoplasmatico si accompagna a stress ossidativo, infiammazione mediata da NF-κB e apoptosi nel rene; il pretrattamento con 4-PBA, inibitore dello stress del reticolo, riduce questi effetti. Lo studio non indica la fonte fungina della citrinina, quindi l'effetto non è attribuito alla specie. Bersagli molecolari: via dello stress del reticolo endoplasmatico, via di segnalazione NF-κB.",
+        "fonti": [
+          "wang202439208586"
+        ]
+      },
+      {
+        "testo": "Nei ratti maschi prepuberi trattati per via orale con citrinina (composto purificato, 1-5 mg/kg), a 5 mg/kg il rapporto Bcl-2/Bax cala e aumenta l'apoptosi delle cellule di Leydig; in un saggio enzimatico in provetta la citrinina inibisce HSD3B1 (a 100 µM) e HSD17B3 (a 10-100 µM). La fonte fungina della citrinina non è indicata. Bersagli molecolari: HSD3B1, HSD17B3, Bcl-2, Bax.",
+        "fonti": [
+          "li202336696728"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule epiteliali renali umane immortalizzate, le monascopiridine C e D (composti identificati nel riso rosso fermentato con M. purpureus) bloccano le cellule in metafase per perdita dell'apparato del fuso, con potenziale di aneuploidia e quindi di contribuire alla formazione di tumori. La tubulina alfa è colorata come marcatore, non come bersaglio; nessun bersaglio molecolare è identificato.",
+        "fonti": [
+          "knecht200616523442"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, colture attive di Monascus purpureus CBS 109.07 assimilano il colesterolo dal mezzo (36,38% in 48 ore a 37 °C), processo indipendente dai metaboliti secondari; le cellule a riposo o morte lo rimuovono poco (2,75-9,27%). Il riassunto non indica bersagli molecolari né un meccanismo enzimatico. La fonte scrive «M. purpureus CBS 109.07».",
+        "fonti": [
+          "nguyen202033317087"
+        ]
       }
     ],
     "studi": [

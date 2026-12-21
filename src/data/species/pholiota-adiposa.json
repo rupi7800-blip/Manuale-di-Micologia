@@ -69,7 +69,8 @@
     "Sicurezza: nessun dato di tossicità acuta o cronica, né su gravidanza, bambini, allergie, intossicazioni o contaminazioni.",
     "Distinzione da P. squarrosa, P. limonella e dal complesso P. adiposa: solo parziale.",
     "Nomi italiano, giapponese e cinese in caratteri: non confermati.",
-    "Fonti lette solo come riassunto; in molti studi animali dosi, numero di animali e modello tumorale non sono nel riassunto."
+    "Fonti lette solo come riassunto; in molti studi animali dosi, numero di animali e modello tumorale non sono nel riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -152,6 +153,59 @@
           "yang2022pap"
         ],
         "onco": true
+      },
+      {
+        "testo": "Il polisaccaride PAP-1a, purificato e legato a nanoparticelle di selenio (PAP-SeNPs; il riassunto non attribuisce l'effetto al solo polisaccaride), attiva la via TLR4/MyD88/NF-κB che trasforma i macrofagi M2 associati al tumore in macrofagi M1 con effetto antitumorale sull'epatoma. Il riassunto non separa il modello per la via di segnale: i dati sui macrofagi sono in provetta, l'effetto antitumorale è nel topo. Bersagli molecolari: TLR4, MyD88, NF-κB.",
+        "fonti": [
+          "xu2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto etanolico (EPA, estratto e non composto purificato) induce apoptosi delle cellule HepG-2 in provetta: nelle cellule trattate aumenta BAX e diminuisce BCL-2. Gli autori ipotizzano una via mediata da caspasi, che non è misurata direttamente nel riassunto. Bersagli molecolari: BCL-2, BAX.",
+        "fonti": [
+          "wang2023ua"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi ICR con tumore H22 l'estratto etanolico (EPA, estratto e non composto purificato; 100 e 300 mg/kg al giorno) promuove l'apoptosi delle cellule tumorali. Il western blot misura caspasi-3 (anche attiva), BCL-2, BAX e VEGF, ma il riassunto non riporta la direzione del cambiamento per ciascun marcatore, tranne che per l'effetto complessivo sull'apoptosi. Bersagli molecolari: caspasi-3, BCL-2, BAX.",
+        "fonti": [
+          "wang2025met"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "ETO, steroide purificato dal fungo (non l'estratto), nei topi con tumore H22 riduce la crescita tumorale (inibizione del 59,74% a dose bassa e del 76,10% a dose alta). La metabolomica del siero indica aumento di acido arachidonico e linoleico e cambiamenti dei batteri intestinali (Firmicutes, Lactobacillus). Il riassunto chiama linoleato e L-triptofano «potenziali bersagli», ma sono metaboliti e non bersagli molecolari: il campo bersagli resta vuoto.",
+        "fonti": [
+          "liu2025eto"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "ETO, steroide purificato dal fungo, in un modello animale di diabete (specie animale non precisata nel riassunto) modifica in parte la via di segnale IRS1/PI3K/AKT, misurata con western blot; il riassunto non dà la direzione né la quantità del cambiamento. Bersagli molecolari: IRS1, PI3K, AKT.",
+        "fonti": [
+          "wang2023dm"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride PAP-1a purificato (16,453 kDa) attiva in provetta i macrofagi RAW264.7 (secrezione di NO e citochine: sono effetti misurati, non bersagli). Nella co-coltura con cellule di epatoma inibisce la crescita di Hep-G2, Hep-3B e Huh7 per via immunitaria e blocca il ciclo cellulare in fase G0/G1. Il riassunto non nomina recettori né enzimi: il meccanismo a monte resta non identificato.",
+        "fonti": [
+          "yang2022pap"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La lectina purificata da 16 kDa inibisce in provetta la trascrittasi inversa di HIV-1 (IC50 1,9 µM). Il bersaglio è un enzima virale, non umano; è un dato di laboratorio senza studi sull'animale o sull'uomo nel riassunto. Bersagli molecolari: trascrittasi inversa di HIV-1.",
+        "fonti": [
+          "zhang2009"
+        ]
+      },
+      {
+        "testo": "La frazione PB3, purificata e identificata come adenosina (il lavoro scrive «Pholiota adiposa (Fr.) quel»; la frazione è un composto dichiarato, non l'estratto), nel topo aumenta l'mRNA della superossido dismutasi (SOD) nella milza di 1,6 volte. Il riassunto non studia i recettori dell'adenosina. Le citochine misurate (IL-10, IL-2, IL-6, IFN-γ) sono effetti, non bersagli. Bersagli molecolari: superossido dismutasi (SOD).",
+        "fonti": [
+          "wang2013"
+        ]
       }
     ],
     "studi": [

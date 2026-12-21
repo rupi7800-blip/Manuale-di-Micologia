@@ -135,6 +135,44 @@
           "zmitrovich2019",
           "stover2019"
         ]
+      },
+      {
+        "testo": "Sindrome di Paxillus: due casi clinici tedeschi (1982 e 1986) propongono un meccanismo immunomediato. Anticorpi IgG contro un estratto del fungo formano complessi immuni che si legano agli eritrociti come spettatori innocenti; l'attivazione del complemento provoca emolisi e shock. Il meccanismo è un'ipotesi dedotta dai casi, non dimostrata sperimentalmente, e l'antigene resta non identificato. Bersagli molecolari: cascata del complemento.",
+        "fonti": [
+          "winkelmann1986",
+          "winkelmann1982"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride purificato GIPinv (eteroglicano da 229 kDa) inibisce la crescita di diverse linee tumorali e induce apoptosi, in provetta. Il bersaglio molecolare non è indicato nel riassunto. La fonte designa il fungo come membro del complesso P. involutus (fungo della Columbia Britannica), non come P. involutus: dato di laboratorio, nessuna indicazione d'uso.",
+        "fonti": [
+          "barad2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I composti purificati 5-8 del fungo (furanopaxine E e F, deossibisinvolutone e coumarinvol) inibiscono l'α-glucosidasi, in provetta, con IC50 da 14,65 a 47,55 μM, e aumentano il consumo di glucosio in cellule HepG2 resistenti all'insulina. Il docking molecolare in silico suggerisce l'interazione con residui dell'enzima; nessuno studio sull'uomo o sull'animale. Bersagli molecolari: α-glucosidasi.",
+        "fonti": [
+          "lv2021"
+        ]
+      },
+      {
+        "testo": "L'involutina, diarilciclopentenone purificato dal fungo, riduce il Fe3+ e, in presenza di H2O2, guida una reazione di Fenton in provetta. È il meccanismo con cui il fungo decompone la materia organica, non un'azione sull'uomo. Nessun bersaglio molecolare identificato.",
+        "fonti": [
+          "shah2015"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride purificato PIP2-1 (frazione da 32 kDa) aumenta in provetta il rilascio di TNF-α e IL-6 dalle cellule RAW264.7. Il recettore o la via a monte non sono identificati nel riassunto; TNF-α e IL-6 sono letture misurate, non bersagli.",
+        "fonti": [
+          "liu2018-29371151"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico del fungo (estratto grezzo, non composto purificato) spazza i radicali DPPH, ABTS e idrossilico in provetta, con effetto vicino alla vitamina C. Nei topi invecchiati ha effetto sulla malondialdeide (MDA) e risulta associato a più alte attività di SOD, GSH-Px e CAT; sono letture enzimatiche, non bersagli dimostrati. Il modello è animale per la parte in vivo.",
+        "fonti": [
+          "zhang2023-36749058"
+        ]
       }
     ],
     "studi": [
