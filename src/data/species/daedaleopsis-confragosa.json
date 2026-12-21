@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Daedalea confragosa",
-      "nota": "Nome precedente della specie; sinonimia non confermata da una fonte tassonomica letta."
+      "nota": "Indicato come sinonimo; non confermato da una fonte tassonomica letta."
     },
     {
       "nome": "Daedaleopsis tricolor",
@@ -26,7 +26,7 @@
     "ko1999",
     "rosecke2000-11014261"
   ],
-  "sintesi": "Fungo del legno a carie bianca senza uso tradizionale documentato. I dati medici sono solo di laboratorio e su animali: steroli purificati dal corpo fruttifero uccidono cellule tumorali in provetta, gli estratti inibiscono enzimi e hanno effetti antiossidanti, antivirali e antibatterici deboli. Nessuno studio sull'uomo. Da non usare come rimedio: l'estratto idrodistillato è risultato emolitico e citotossico in provetta.",
+  "sintesi": "Fungo del legno a carie bianca senza uso tradizionale documentato. I dati medici sono solo di laboratorio e su animali: steroli purificati dal corpo fruttifero uccidono cellule tumorali in provetta, gli estratti inibiscono enzimi e hanno effetti antiossidanti, antifungini deboli, antivirali in colture cellulari (valori non riportati) e contro Helicobacter pylori (frazioni e steroli). Nessuno studio sull'uomo. L'estratto idrodistillato è risultato emolitico e citotossico in provetta.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti consultati.",
     "substrato": "Legno (carie bianca; fungo lignicolo).",
@@ -53,9 +53,10 @@
     "Uso tradizionale: nessun testo classico, fonte etnomicologica o nome vernacolare confermato nelle fonti consultate per questa specie.",
     "Nomi comuni in italiano, cinese e giapponese non trovati; autorità e famiglia da confermare con una fonte tassonomica.",
     "Studi sull'uomo: nessuno trovato.",
-    "Dosi, specie e numero di animali dello studio sul dolore non riportati nel riassunto.",
+    "Dosi, specie animale e numero di animali dello studio sul dolore non riportati nel riassunto.",
     "Meccanismi: i dati vengono dai soli riassunti; i bersagli enzimatici sono stati misurati in provetta, quelli di legame sono stati predetti al calcolatore; nessuno studio sull'uomo.",
-    "Il valore del 339,39% di emolisi e la frase sulla genotossicità 'contro il virus δ' nel riassunto di Ilić 2024 sono ambigui e non vanno interpretati oltre il testo."
+    "Il valore del 339,39% di emolisi e la frase sulla genotossicità 'contro il virus δ' nel riassunto di Ilić 2024 sono ambigui e non vanno interpretati oltre il testo.",
+    "Meccanismi: nello studio sull'analgesia il docking al calcolatore (COX-1, COX-2, CYP2C9) riguarda metaboliti di altre specie (daldinano A, fomlattone A): non attribuito a D. confragosa."
   ],
   "ricerca": {
     "composti": [
@@ -83,7 +84,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Gli estratti del corpo fruttifero (etanolo e idrodistillato) inibiscono in provetta l'acetilcolinesterasi e la proteina fosfatasi 1 (estratto idrodistillato, acetilcolinesterasi: IC50 3,11 mg/mL). Bersagli molecolari: acetilcolinesterasi, proteina fosfatasi 1 (PP1). Modello: solo provetta, con estratti grezzi.",
+        "testo": "Gli estratti del corpo fruttifero (etanolo e idrodistillato) agiscono in provetta sull'acetilcolinesterasi (inibizione maggiore con l'idrodistillato, IC50 3,11 mg/mL) e sulla proteina fosfatasi 1 (modulazione, direzione non chiara nel riassunto). Bersagli molecolari: acetilcolinesterasi, proteina fosfatasi 1 (PP1). Modello: solo provetta, con estratti grezzi.",
         "fonti": [
           "ilic2024"
         ]
@@ -101,25 +102,19 @@
           "heo2026"
         ],
         "onco": true
-      },
-      {
-        "testo": "Nell'estratto metanolico, con effetto analgesico nel topo nel modello dell'acido acetico, l'analisi al calcolatore ha predetto interazioni con COX-1, COX-2 e CYP2C9 (predetto al calcolatore, non misurato). Bersagli molecolari: COX-1, COX-2, CYP2C9 (tutti predetti al calcolatore).",
-        "fonti": [
-          "hossen2021"
-        ]
       }
     ],
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "L'estratto metanolico riduce in modo significativo le contorsioni nel modello dell'acido acetico nel topo; dose e numero di animali non riportati nel riassunto.",
+        "sintesi": "L'estratto metanolico riduce in modo significativo le contorsioni nel modello dell'acido acetico (animale non specificato nel riassunto); dose e numero di animali non riportati nel riassunto.",
         "fonti": [
           "hossen2021"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto etanolico e idrodistillato del corpo fruttifero serbo: attività antiossidante, citotossica e inibizione di acetilcolinesterasi e PP1; l'idrodistillato è citotossico (IC50 27,76 µg/mL a 72 ore) ed emolitico.",
+        "sintesi": "Estratto etanolico e idrodistillato del corpo fruttifero serbo: attività antiossidante, citotossica e inibizione dell'acetilcolinesterasi e modulazione di PP1; l'idrodistillato è citotossico (IC50 27,76 µg/mL a 72 ore) ed emolitico.",
         "fonti": [
           "ilic2024"
         ]
@@ -192,13 +187,13 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "L'estratto idrodistillato è emolitico e citotossico in provetta (IC50 27,76 µg/mL a 72 ore); l'estratto etanolico mostra frammentazione del DNA a diluizione 1:100 (dato in provetta).",
+        "testo": "L'estratto idrodistillato è emolitico e citotossico in provetta (IC50 27,76 µg/mL a 72 ore); l'estratto etanolico mostra frammentazione del DNA a diluizione 1:100 (dato in provetta). Il riassunto parla di attività genotossica 'contro il virus δ', formulazione ambigua.",
         "fonti": [
           "ilic2024"
         ]
       },
       {
-        "testo": "L'estratto metanolico è tossico per il crostaceo Artemia salina (LC50 2,33 µg/mL), il valore più alto tra le specie testate; non è un dato su mammiferi.",
+        "testo": "L'estratto metanolico è citotossico per il crostaceo Artemia salina (LC50 2,33 µg/mL, riportato nel riassunto come il valore 'più alto' tra le specie testate; interpretazione da verificare); non è un dato su mammiferi.",
         "fonti": [
           "hossen2021"
         ]

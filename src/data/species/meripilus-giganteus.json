@@ -12,7 +12,7 @@
     "it": [],
     "en": [
       "Giant polypore",
-      "Black-staining polypore"
+      "Black-staining mushroom"
     ],
     "zh": [],
     "ja": []
@@ -23,7 +23,7 @@
     "wang2025-41141974",
     "sulkowska2025a"
   ],
-  "sintesi": "Grande fungo del legno a carie bianca, definito commestibile in alcuni studi ma senza uso tradizionale documentato. I dati medici sono solo di provetta: estratti del corpo fruttifero inducono la morte di cellule leucemiche e di tumore del colon con selettività verso le cellule sane, antiossidanti e inibitori enzimatici deboli. Nessuno studio sull'uomo. Un derivato semisintetico di un suo metabolita ha agito contro Leishmania nel topo.",
+  "sintesi": "Grande fungo del legno a carie bianca, definito commestibile in alcuni studi ma senza uso tradizionale documentato. I dati medici sono solo di provetta: estratti del corpo fruttifero inducono la morte di cellule leucemiche e di tumore del colon con selettività per le cellule tumorali (minore effetto sulle cellule sane), antiossidanti e inibitori enzimatici deboli. Nessuno studio sull'uomo. Un derivato semisintetico di un suo metabolita ha agito contro Leishmania nel topo.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti consultati.",
     "substrato": "Fungo lignicolo che causa carie bianca del legno di latifoglie e conifere.",
@@ -60,7 +60,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Cerebrosidi (mericeramidi A e B) e acidi grassi",
         "classe": "Cerebrosidi e lipidi",
-        "note": "Dall'estratto metanolico del corpo fruttifero; i mericeramidi sono cerebrosidi nuovi, con attività antiossidante nel saggio ORAC.",
+        "note": "Dall'estratto metanolico del corpo fruttifero; le mericeramidi A e B sono cerebrosidi nuovi; nel saggio ORAC è risultata attiva la mericeramide B.",
         "fonti": [
           "sarkozy2020",
           "catenia2015"
@@ -109,7 +109,7 @@
         ]
       },
       {
-        "testo": "EL3, derivato semisintetico (non naturale) di un metabolita del fungo, agisce contro Leishmania donovani in provetta e nel topo alterando l'espressione dei geni del parassita per il metabolismo del tiolo. Bersagli molecolari (del parassita, non umani): tripanotione reduttasi, glutatione sintetasi, gamma-glutamilcisteina sintetasi (docking sulla prima, predetto al calcolatore). Il dato non vale per il fungo intero.",
+        "testo": "EL3, derivato semisintetico (non naturale) di un metabolita del fungo, agisce contro Leishmania donovani in provetta e nel topo alterando l'espressione dei geni del parassita per il metabolismo del tiolo. Bersagli molecolari (del parassita): tripanotione reduttasi (legame predetto al calcolatore con il docking). Espressione alterata dei geni di glutatione sintetasi e gamma-glutamilcisteina sintetasi (marcatori misurati). Il dato non vale per il fungo intero.",
         "fonti": [
           "nath2026"
         ]
@@ -140,7 +140,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti di micelio e corpo fruttifero su linee di tumore gastrointestinale e colon epiteliale normale: citotossicità moderata, con qualche selettività verso il colon-retto; valori non riportati nel riassunto.",
+        "sintesi": "Estratti di micelio e corpo fruttifero su linee di tumore gastrointestinale e colon epiteliale normale: citotossicità moderata, con una certa selettività verso le linee di tumore colorettale; valori non riportati nel riassunto.",
         "fonti": [
           "sulkowska2025b"
         ],
@@ -187,7 +187,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Solo dati di provetta su estratti (cellule leucemiche, colon, linee murine), con qualche selettività verso le cellule sane; nessuno studio sull'animale con tumori né sull'uomo. Nessuna indicazione d'uso.",
+        "sintesi": "Solo dati di provetta su estratti (cellule leucemiche, colon, linee murine), con una certa selettività per le cellule tumorali; nessuno studio sull'animale con tumori né sull'uomo. Nessuna indicazione d'uso.",
         "fonti": [
           "lenzi2018",
           "kosanic2024",
@@ -215,20 +215,19 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "In campioni turchi raccolti in natura, il consumo è risultato sicuro per tutti i metalli studiati secondo dose giornaliera e indice di rischio; i superamenti di cadmio nei riassunti riguardano altre specie.",
+        "testo": "In campioni turchi raccolti in natura, il consumo è risultato sicuro per tutti i metalli studiati secondo l'assunzione giornaliera stimata e l'indice di rischio.",
         "fonti": [
-          "sarikurkcu2021",
-          "keskin2021"
+          "sarikurkcu2021"
         ]
       },
       {
-        "testo": "Il derivato EL3 non ha alterato marcatamente i marcatori sierici di tossicità nel topo (dato sul derivato, non sul fungo).",
+        "testo": "In un secondo studio su campioni turchi, i superamenti di cadmio riportati nel riassunto riguardano altre specie e non M. giganteus.",
         "fonti": [
-          "nath2026"
+          "keskin2021"
         ]
       }
     ],
-    "note": "Interazioni con farmaci, anche chemioterapici: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Interazioni con farmaci, anche chemioterapici: nessuna documentata (assenza di dati, non di rischio). Il derivato EL3 non ha alterato marcatamente i marcatori sierici di tossicità nel topo (dato sul derivato, non sul fungo)."
   },
   "termini": [
     "steroli",

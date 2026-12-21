@@ -14,7 +14,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il nome G. lucidum è stato applicato a torto al fungo coltivato in Cina, che gli studi tassonomici attribuiscono a G. sichuanense (o G. lingzhi): non è un sinonimo di G. lucidum europeo. Alcuni ceppi venduti come G. sichuanense sono risultati G. sessile, e prodotti venduti come G. lucidum contenevano sequenze di G. sichuanense e G. resinaceum: i dati degli studi su 'Ganoderma' generico non vanno attribuiti a questa specie.",
+  "notaTassonomica": "Il nome G. lucidum è stato applicato a torto al fungo coltivato in Cina, che gli studi tassonomici attribuiscono a G. sichuanense (o G. lingzhi): G. lucidum non è un sinonimo di G. sichuanense. Alcuni ceppi coltivati come G. sichuanense sono risultati G. sessile, e prodotti venduti come G. lucidum contenevano sequenze di G. sichuanense e G. resinaceum: i dati degli studi su 'Ganoderma' generico non vanno attribuiti a questa specie.",
   "fontiNota": [
     "yao2020-32463997",
     "wang2012",
@@ -26,7 +26,7 @@
   "sintesi": "Specie di Ganoderma coltivata in Cina e talvolta indicata come il 'ling-zhi' usato nella medicina tradizionale cinese; l'identità rispetto a G. lingzhi e G. lucidum è controversa. I dati medici specifici sono pochissimi e di provetta (triterpenoidi contro il bacillo della tubercolosi, proteine antiossidanti, inibizione dell'alfa-glucosidasi). Nessuno studio sull'uomo, sull'animale o sui tumori.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti consultati.",
-    "substrato": "Fungo del legno; coltivato in Cina su substrati legnosi.",
+    "substrato": "Fungo a carie bianca del legno; ceppi selvatici thailandesi studiati in coltura su sacchetti.",
     "distribuzione": "Cina (coltivazione) e Thailandia (ceppi selvatici studiati); areale completo non descritto.",
     "coltivazione": "Coltivata in Cina da lungo tempo; la valutazione di 18 ceppi cinesi in coltura ha identificato 11 come G. sichuanense e 7 come G. sessile."
   },
@@ -149,21 +149,8 @@
       }
     ],
     "interazioni": [],
-    "effettiAvversi": [
-      {
-        "testo": "In integratori italiani venduti come G. lucidum, alcuni campioni avevano sequenze identiche o quasi a G. resinaceum e G. sichuanense: l'identità del prodotto può non corrispondere all'etichetta.",
-        "fonti": [
-          "risoli2023"
-        ]
-      },
-      {
-        "testo": "Alcuni ceppi coltivati venduti come G. sichuanense sono risultati G. sessile.",
-        "fonti": [
-          "liang2026-42912808"
-        ]
-      }
-    ],
-    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "effettiAvversi": [],
+    "note": "Rischio di identità: in integratori italiani venduti come G. lucidum alcuni campioni avevano sequenze identiche o quasi a G. resinaceum e G. sichuanense; alcuni ceppi coltivati come G. sichuanense sono risultati G. sessile. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "triterpenoidi"
