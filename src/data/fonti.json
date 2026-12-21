@@ -23124,5 +23124,342 @@
     "doi": "10.1016/0091-6749(93)90220-a",
     "pmid": "8491938",
     "verifica": "pubmed"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Mukhin VA, Zhuykova EV, Vladykina VD, Badalyan SM. Notes on Medicinal Polypore Species from the Genus Daedaleopsis (Agaricomycetes), Distributed in the Asian Part of Russia. Int J Med Mushrooms. 2020;22(8):775-780.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020035417",
+    "pmid": "33389871",
+    "verifica": "pubmed",
+    "id": "mukhin2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Ko KS, Jung HS. Molecular phylogeny of Trametes and related genera. Antonie Van Leeuwenhoek. 1999;75(3):191-9.",
+    "anno": "1999",
+    "doi": "10.1023/a:1001732532122",
+    "pmid": "10427407",
+    "verifica": "pubmed",
+    "id": "ko1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rösecke J, König WA. Constituents of the fungi Daedalea quercina and Daedaleopsis confragosa var. tricolor. Phytochemistry. 2000;54(8):757-62.",
+    "anno": "2000",
+    "doi": "10.1016/s0031-9422(00)00130-8",
+    "pmid": "11014261",
+    "verifica": "pubmed",
+    "id": "rosecke2000-11014261"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim Y, Chang JW, Heo EJ, Kim S, Jeong D, Youn UJ, Lee S, Oh SJ. Steroidal compounds from Daedaleopsis confragosa suppress breast cancer via Src inhibition. Food Chem. 2026;518:149579.",
+    "anno": "2026",
+    "doi": "10.1016/j.foodchem.2026.149579",
+    "pmid": "42143511",
+    "verifica": "pubmed",
+    "id": "kim2026-42143511"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Heo EJ, Kim Y, Chang JW, Youn UJ, Oh SJ, Lee S. Ferroptosis-mediated anticancer activity of endoperoxide-containing steroids derived from Daedaleopsis confragosa via targeting NOS2. Anim Cells Syst (Seoul). 2026;30(1):20-34.",
+    "anno": "2026",
+    "doi": "10.1080/19768354.2025.2589556",
+    "pmid": "41357137",
+    "verifica": "pubmed",
+    "id": "heo2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Na MW, Lee E, Kang DM, Jeong SY, Ryoo R, Kim CY, Ahn MJ, Kang KB, Kim KH. Identification of Antibacterial Sterols from Korean Wild Mushroom Daedaleopsis confragosa via Bioactivity- and LC-MS/MS Profile-Guided Fractionation. Molecules. 2022;27(6):1865 (numero articolo ricavato dal DOI, da verificare).",
+    "anno": "2022",
+    "doi": "10.3390/molecules27061865",
+    "pmid": "35335230",
+    "verifica": "pubmed",
+    "id": "na2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ilić D, Karaman M, Bogavac M, Mišković J, Rašeta M. Bioactivity Profiling of Daedaleopsis confragosa (Bolton) J. Schröt. 1888: Implications for Its Possible Application in Enhancing Women's Reproductive Health. Pharmaceuticals (Basel). 2024;17(5):600.",
+    "anno": "2024",
+    "doi": "10.3390/ph17050600",
+    "pmid": "38794170",
+    "verifica": "pubmed",
+    "id": "ilic2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Knežević A, Stajić M, Živković L, Milovanović I, Spremo-Potparević B, Vukojević J. Antifungal, Antioxidative, and Genoprotective Properties of Extracts from the Blushing Bracket Mushroom, Daedaleopsis confragosa (Agaricomycetes). Int J Med Mushrooms. 2017;19(6):509-520.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.v19.i6.30",
+    "pmid": "29199561",
+    "verifica": "pubmed",
+    "id": "knezevic2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Grodzinskaya AA, Nebesnyi VB, Landin VP, Gabriel J. Radioactive Contamination of Wild Mushrooms from Ukraine under Conditions of Contrasting Radiation Loads: 36 Years after the Chernobyl Nuclear Power Plant Catastrophe. Int J Med Mushrooms. 2022;24(9):25-40.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022044725",
+    "pmid": "36004707",
+    "verifica": "pubmed",
+    "id": "grodzinskaya2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Yao YJ, Li Y, Du Z, Wang K, Wang XC, Kirk PM, Spooner BM. On the Typification of Ganoderma sichuanense (Agaricomycetes)-the Widely Cultivated Lingzhi Medicinal Mushroom. Int J Med Mushrooms. 2020;22(1):45-54.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2019033189",
+    "pmid": "32463997",
+    "verifica": "pubmed",
+    "id": "yao2020-32463997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang XC, Xi RJ, Li Y, Wang DM, Yao YJ. The species identity of the widely cultivated Ganoderma, 'G. lucidum' (Ling-zhi), in China. PLoS One. 2012;7(7):e40857.",
+    "anno": "2012",
+    "doi": "10.1371/journal.pone.0040857",
+    "pmid": "22911713",
+    "verifica": "pubmed",
+    "id": "wang2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Du Z, Li Y, Wang XC, Wang K, Yao YJ. Re-Examination of the Holotype of Ganoderma sichuanense (Ganodermataceae, Polyporales) and a Clarification of the Identity of Chinese Cultivated Lingzhi. J Fungi (Basel). 2023;9(3):323.",
+    "anno": "2023",
+    "doi": "10.3390/jof9030323",
+    "pmid": "36983491",
+    "verifica": "pubmed",
+    "id": "du2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zhou LW, Cao Y, Wu SH, Vlasák J, Li DW, Li MJ, Dai YC. Global diversity of the Ganoderma lucidum complex (Ganodermataceae, Polyporales) inferred from morphology and multilocus phylogeny. Phytochemistry. 2015;114:7-15.",
+    "anno": "2015",
+    "doi": "10.1016/j.phytochem.2014.09.023",
+    "pmid": "25453909",
+    "verifica": "pubmed",
+    "id": "zhou2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Liang R, He C, Liu K, Zhang Y, Han S, Li X, Fu Y, Ren Y, Naicker O, Zhang C. Phylogenetic analysis and screening of elite cultivated Ganoderma strains in China. PLoS One. 2026;21(10):e0360043.",
+    "anno": "2026",
+    "doi": "10.1371/journal.pone.0360043",
+    "pmid": "42912808",
+    "verifica": "pubmed",
+    "id": "liang2026-42912808"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Risoli S, Nali C, Sarrocco S, Cicero AFG, Colletti A, Bosco F, Venturella G, Gadaleta A, Gargano ML, Marcotuli I. Mushroom-Based Supplements in Italy: Let's Open Pandora's Box. Nutrients. 2023;15(3):776.",
+    "anno": "2023",
+    "doi": "10.3390/nu15030776",
+    "pmid": "36771482",
+    "verifica": "pubmed",
+    "id": "risoli2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chinthanom P, Srichomthong K, Rachtawee P, Boonpratuang T, Choeyklin R, Feng T, Liu JK, Isaka M. Lanostane triterpenoids from cultivated fruiting bodies of Ganoderma sichuanense: Determination of the C-25 absolute configuration of ganoderic acid A and its derivatives using the phenylglycine methyl ester (PGME) method. Phytochemistry. 2021;192:112963.",
+    "anno": "2021",
+    "doi": "10.1016/j.phytochem.2021.112963",
+    "pmid": "34562671",
+    "verifica": "pubmed",
+    "id": "chinthanom2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pessoa VA, Chevreuil LR, Nunes RR, Pereira DB, Lima-Silva G, Soares LBDN, Vasconcelos ADS, Oliveira-Junior SD, Martínez-Burgos WJ, Sales-Campos C. Impact of Submerged Fermentation Parameters on Proteins Extracted from Ganoderma sichuanense and Their Antioxidant Potential. Microorganisms. 2026;14(1):133.",
+    "anno": "2026",
+    "doi": "10.3390/microorganisms14010133",
+    "pmid": "41597654",
+    "verifica": "pubmed",
+    "id": "pessoa2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wannasawang N, Luangharn T, Thawthong A, Charoensup R, Jaidee W, Tongdeesoontorn W, Hyde KD, Thongklang N. Study of Optimal Conditions to Grow Thai Ganoderma, Fruiting Test, Proximate and Their Alpha Glucosidase Inhibitory Activity. Life (Basel). 2023;13(9):1887.",
+    "anno": "2023",
+    "doi": "10.3390/life13091887",
+    "pmid": "37763291",
+    "verifica": "pubmed",
+    "id": "wannasawang2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tan S, Tan M, Zhang T, Gao L, Li Y, Xu X, Yang ZQ. Establishment of a visual assessment platform for total antioxidant capacity of Ganoderma sichuanense based on Arg-CeO2 hydrogel nanozyme utilizing a self-programmed smartphone app and a self-designed 3D-printed device. Mikrochim Acta. 2024;191(12):770.",
+    "anno": "2024",
+    "doi": "10.1007/s00604-024-06840-0",
+    "pmid": "39609278",
+    "verifica": "pubmed",
+    "id": "tan2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Westphalen MC, Motato-Vásquez V, de Mello Gugliotta A, Borges da Silveira RM, Rajchenberg M. Phylogenetic and morphological studies of Meripilaceae (Polyporales) from South America: a reevaluation of the genera Henningsia, Meripilus, and Physisporinus. Mycologia. 2025;117(4):701-724.",
+    "anno": "2025",
+    "doi": "10.1080/00275514.2025.2489908",
+    "pmid": "40367068",
+    "verifica": "pubmed",
+    "id": "westphalen2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang CG, Wu YD, Zhang X, Dai YC, Li ZH, Yuan Y. Studies in phylogeny and divergence times of Irpicaceae and Meripilaceae (Polyporales, Basidiomycota), with an emphasis on Ceriporia and Meripilus including ten new species. IMA Fungus. 2025;16:e161336.",
+    "anno": "2025",
+    "doi": "10.3897/imafungus.16.161336",
+    "pmid": "41141974",
+    "verifica": "pubmed",
+    "id": "wang2025-41141974"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sulkowska-Ziaja K, Korczyński M, Trepa M, Kala K, Muszynska B. The Giant Polypore Mushroom Meripilus giganteus (Agaricomycetes): Promising Medicinal Applications (A Review). Int J Med Mushrooms. 2025;27(1):1-11.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2024056428",
+    "pmid": "39717914",
+    "verifica": "pubmed",
+    "id": "sulkowska2025a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sárközy A, Béni Z, Dékány M, Zomborszki ZP, Rudolf K, Papp V, Hohmann J, Ványolós A. Cerebrosides and Steroids from the Edible Mushroom Meripilus giganteus with Antioxidant Potential. Molecules. 2020;25(6):1395 (numero da DOI).",
+    "anno": "2020",
+    "doi": "10.3390/molecules25061395",
+    "pmid": "32204362",
+    "verifica": "pubmed",
+    "id": "sarkozy2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Catenia F, Altieri T, Zacchigna M, Procida G, Zilic J, Zigon D, Cichelli A. Lipid Metabolites from the Mushroom Meripilus giganteus. Nat Prod Commun. 2015;10(11):1833-8.",
+    "anno": "2015",
+    "pmid": "26749809",
+    "verifica": "pubmed",
+    "id": "catenia2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Narbe G, Lindequist U, Teuscher E, Franke P, Vainiotalo P, Basner R. [The chemistry of immunosuppressive acting fractions of Meripilus giganteus (PERS ex. FR.) KARST., the giant spore]. Pharmazie. 1991;46(10):738-40. (articolo in tedesco, riassunto in inglese)",
+    "anno": "1991",
+    "pmid": "1803391",
+    "verifica": "pubmed",
+    "id": "narbe1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Maity P, Nandi AK, Manna DK, Pattanayak M, Sen IK, Bhanja SK, Samanta S, Panda BC, Paloi S, Acharya K, Islam SS. Structural characterization and antioxidant activity of a glucan from Meripilus giganteus. Carbohydr Polym. 2017;157:1237-1245.",
+    "anno": "2017",
+    "doi": "10.1016/j.carbpol.2016.11.006",
+    "pmid": "27987828",
+    "verifica": "pubmed",
+    "id": "maity2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lenzi M, Cocchi V, Novaković A, Karaman M, Sakač M, Mandić A, Pojić M, Barbalace MC, Angeloni C, Hrelia P, Malaguti M, Hrelia S. Meripilus giganteus ethanolic extract exhibits pro-apoptotic and anti-proliferative effects in leukemic cell lines. BMC Complement Altern Med. 2018;18(1):300.",
+    "anno": "2018",
+    "doi": "10.1186/s12906-018-2366-7",
+    "pmid": "30419892",
+    "verifica": "pubmed",
+    "id": "lenzi2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kosanić M, Petrovic N, Šeklić D, Živanović M, Kokanović M. Bioactivities and Medicinal Value of the Fruiting Body Extracts of Laetiporus sulphureus and Meripilus giganteus Polypore Mushrooms (Agaricomycetes). Int J Med Mushrooms. 2024;26(1):17-26.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2023051297",
+    "pmid": "38305259",
+    "verifica": "pubmed",
+    "id": "kosanic2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Petrovic N, Tosti T, Srbljak I, Đurić A, Kosanic M. Chemical Composition and Bioctivity of the Giant Polypore or Black-Staining Mushroom, Meripilus giganteus (Agaricomycetes), from Serbia. Int J Med Mushrooms. 2022;24(7):21-40.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022044119",
+    "pmid": "35993959",
+    "verifica": "pubmed",
+    "id": "petrovic2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nath S, Chhetri K, Phukan KP, Hussain A, Chaudhuri A, Ghosh J, Chakraborty S, Mukherjee D, Karan M, Raychaudhury B, Acharya K, Chakrabarti S, Roy BG, Pal C. A semi-synthetic epoxide derivative based on linoleate from Meripilus giganteus disrupts parasite thiol metabolism and overcomes drug resistance in Leishmania donovani. Acta Trop. 2026;285:108449.",
+    "anno": "2026",
+    "doi": "10.1016/j.actatropica.2026.108449",
+    "pmid": "43192620",
+    "verifica": "pubmed",
+    "id": "nath2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sułkowska-Ziaja K, Korczyński M, Trepa M, Galanty A, Lazur J, Kubica P, Kała K, Paśko P, Muszyńska B. A Comparative Study on the Mycelium and Fruiting Body of Meripilus giganteus: Chemical Composition and Biological Activity. Curr Issues Mol Biol. 2025;47(5):302 (numero da DOI).",
+    "anno": "2025",
+    "doi": "10.3390/cimb47050302",
+    "pmid": "40699701",
+    "verifica": "pubmed",
+    "id": "sulkowska2025b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tomasi S, Lohézic-Le Dévéhat F, Sauleau P, Bézivin C, Boustie J. Cytotoxic activity of methanol extracts from Basidiomycete mushrooms on murine cancer cell lines. Pharmazie. 2004;59(4):290-3.",
+    "anno": "2004",
+    "pmid": "15125575",
+    "verifica": "pubmed",
+    "id": "tomasi2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sarikurkcu C, Yildiz D, Akata I, Tepe B. Evaluation of the metal concentrations of wild mushroom species with their health risk assessments. Environ Sci Pollut Res Int. 2021;28(17):21437-21454.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-020-11685-0",
+    "pmid": "33415633",
+    "verifica": "pubmed",
+    "id": "sarikurkcu2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Keskin F, Sarikurkcu C, Akata I, Tepe B. Element concentration, daily intake of elements, and health risk indices of wild mushrooms collected from Belgrad Forest and Ilgaz Mountain National Park (Turkey). Environ Sci Pollut Res Int. 2021;28(37):51544-51555.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-021-14376-6",
+    "pmid": "33982259",
+    "verifica": "pubmed",
+    "id": "keskin2021"
   }
 ]

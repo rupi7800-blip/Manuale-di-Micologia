@@ -1,0 +1,238 @@
+{
+  "nomeScientifico": "Meripilus giganteus",
+  "autoreTassonomico": "(Pers.) P. Karst.",
+  "famiglia": "Meripilaceae",
+  "sinonimi": [
+    {
+      "nome": "Grifola gigantea",
+      "nota": "Nome talvolta associato; nessun riassunto letto lo conferma come sinonimo. Non confonderlo con Grifola frondosa (maitake)."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Giant polypore",
+      "Black-staining polypore"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Uno studio filogenetico propone di trasferire in Meripilus le specie oggi in Physisporinus: i nomi della letteratura più vecchia possono riferirsi a un'altra circoscrizione del genere. Uno studio antileishmania sul maitake (Grifola frondosa) non va attribuito a questa specie.",
+  "fontiNota": [
+    "westphalen2025",
+    "wang2025-41141974",
+    "sulkowska2025a"
+  ],
+  "sintesi": "Grande fungo del legno a carie bianca, definito commestibile in alcuni studi ma senza uso tradizionale documentato. I dati medici sono solo di provetta: estratti del corpo fruttifero inducono la morte di cellule leucemiche e di tumore del colon con selettività verso le cellule sane, antiossidanti e inibitori enzimatici deboli. Nessuno studio sull'uomo. Un derivato semisintetico di un suo metabolita ha agito contro Leishmania nel topo.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti consultati.",
+    "substrato": "Fungo lignicolo che causa carie bianca del legno di latifoglie e conifere.",
+    "distribuzione": "Raccolte citate negli studi: Serbia e Turchia; esemplari sudamericani in uno studio tassonomico. Areale non descritto.",
+    "coltivazione": "Micelio ottenuto in coltura, presentato come fonte sostenibile e scalabile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Parte più studiata."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Confrontato con il corpo fruttifero in saggi su cellule."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso in testi classici o fonti etnomicologiche trovato nelle fonti consultate; la definizione di commestibile è moderna e non storica.",
+    "Nomi comuni in italiano, cinese e giapponese non trovati; sinonimia con Grifola gigantea non confermata.",
+    "Oncologia: solo dati di provetta su estratti; nessuno studio su pazienti oncologici.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Meccanismi: i dati vengono dai soli riassunti; per la maggior parte degli effetti i bersagli molecolari non sono noti.",
+    "Dosi e numero di animali dello studio antileishmania non riportati nel riassunto; valori numerici di diversi studi antimicrobici e antiossidanti a più specie non riportati per questa specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Cerebrosidi (mericeramidi A e B) e acidi grassi",
+        "classe": "Cerebrosidi e lipidi",
+        "note": "Dall'estratto metanolico del corpo fruttifero; i mericeramidi sono cerebrosidi nuovi, con attività antiossidante nel saggio ORAC.",
+        "fonti": [
+          "sarkozy2020",
+          "catenia2015"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Ergosterolo, ergosterolo perossido e altri steroli",
+        "classe": "Steroli",
+        "note": "Isolati dall'estratto metanolico; l'ergosterolo perossido è citato tra i componenti immunosoppressivi.",
+        "fonti": [
+          "sarkozy2020",
+          "catenia2015",
+          "narbe1991"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Glucano MGPS",
+        "classe": "Polisaccaridi",
+        "note": "Glucano composto solo da glucosio, estratto in acqua calda e purificato; antiossidante in provetta.",
+        "fonti": [
+          "maity2017"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto etanolico del corpo fruttifero induce in provetta apoptosi dose- e tempo-dipendente nelle linee leucemiche Jurkat e HL-60 (arresto del ciclo in HL-60), con IC50 a 24 ore circa doppia nei linfociti umani sani. Nessun bersaglio molecolare identificato; marcatori misurati: rapporto BAX/BCL2, espressione di FAS, specie reattive dell'ossigeno.",
+        "fonti": [
+          "lenzi2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto acetonico aumenta in provetta lo stress ossidativo (superossido, nitriti, glutatione ridotto) più nelle cellule di tumore del colon che nei fibroblasti. Nessun bersaglio molecolare identificato; marcatori redox misurati.",
+        "fonti": [
+          "kosanic2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli estratti metanolico e acetonico inibiscono in modo modesto (4-38%) in provetta tre enzimi. Bersagli molecolari: alfa-amilasi, alfa-glucosidasi, acetilcolinesterasi. Inibizione non dimostrata in vivo.",
+        "fonti": [
+          "petrovic2022"
+        ]
+      },
+      {
+        "testo": "EL3, derivato semisintetico (non naturale) di un metabolita del fungo, agisce contro Leishmania donovani in provetta e nel topo alterando l'espressione dei geni del parassita per il metabolismo del tiolo. Bersagli molecolari (del parassita, non umani): tripanotione reduttasi, glutatione sintetasi, gamma-glutamilcisteina sintetasi (docking sulla prima, predetto al calcolatore). Il dato non vale per il fungo intero.",
+        "fonti": [
+          "nath2026"
+        ]
+      },
+      {
+        "testo": "Frazioni immunosoppressive (acidi grassi, ergosterolo perossido) dell'estratto metanolico: meccanismo e bersagli non indicati nel riassunto. Nessun bersaglio molecolare identificato.",
+        "fonti": [
+          "narbe1991"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico su cellule leucemiche Jurkat e HL-60 (0-750 µg/mL, 24-72 ore): apoptosi dose- e tempo-dipendente; IC50 a 24 ore circa doppia nei linfociti umani sani.",
+        "fonti": [
+          "lenzi2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto acetonico su cellule di tumore del colon e fibroblasti sani: IC50 a 72 ore 13,36 µg/mL e indice di selettività 37,42.",
+        "fonti": [
+          "kosanic2024"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di micelio e corpo fruttifero su linee di tumore gastrointestinale e colon epiteliale normale: citotossicità moderata, con qualche selettività verso il colon-retto; valori non riportati nel riassunto.",
+        "fonti": [
+          "sulkowska2025b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico su cellule murine L1210 e 3LL: IC50 ≤20 µg/mL su almeno una delle due linee (il riassunto non dice quale).",
+        "fonti": [
+          "tomasi2004"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolico e acetonico: inibizione di alfa-amilasi (30,66-38,67%), alfa-glucosidasi (11,06-17,08%) e acetilcolinesterasi (4,54-9,31%); gli autori definiscono le attività relativamente limitate.",
+        "fonti": [
+          "petrovic2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cerebrosidi e steroli dell'estratto metanolico: attività antiossidante (ORAC) con composti 2, 5 e 9 a 2,50, 4,94 e 4,27 mmol TE/g.",
+        "fonti": [
+          "sarkozy2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Glucano MGPS da acqua calda: attività antiossidante (radicale idrossile IC50 390 µg/mL, superossido 70 µg/mL, chelazione del ferro 290 µg/mL).",
+        "fonti": [
+          "maity2017"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi BALB/c infettati con Leishmania donovani: il derivato semisintetico EL3 riduce la carica parassitaria in milza e fegato senza alterazioni marcate dei marcatori sierici di tossicità; dose e numero di animali non riportati.",
+        "fonti": [
+          "nath2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo dati di provetta su estratti (cellule leucemiche, colon, linee murine), con qualche selettività verso le cellule sane; nessuno studio sull'animale con tumori né sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "lenzi2018",
+          "kosanic2024",
+          "sulkowska2025b",
+          "tomasi2004"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Diversi studi usano estratti e confrontano più specie: il dato è attribuito a M. giganteus solo quando il riassunto lo riporta.",
+      "EL3 è un derivato semisintetico: il suo effetto non vale per il fungo.",
+      "La lettera sul potenziale chemopreventivo (PMID 37086190) e uno studio del 1990 sull'immunosoppressione non hanno riassunto e non sono stati letti."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun effetto avverso nell'uomo documentato; dati di sicurezza limitati ad analisi di metalli in campioni raccolti in natura e a studi di provetta.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "In campioni turchi raccolti in natura, il consumo è risultato sicuro per tutti i metalli studiati secondo dose giornaliera e indice di rischio; i superamenti di cadmio nei riassunti riguardano altre specie.",
+        "fonti": [
+          "sarikurkcu2021",
+          "keskin2021"
+        ]
+      },
+      {
+        "testo": "Il derivato EL3 non ha alterato marcatamente i marcatori sierici di tossicità nel topo (dato sul derivato, non sul fungo).",
+        "fonti": [
+          "nath2026"
+        ]
+      }
+    ],
+    "note": "Interazioni con farmaci, anche chemioterapici: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "steroli",
+    "polisaccaridi"
+  ],
+  "slug": "meripilus-giganteus"
+}

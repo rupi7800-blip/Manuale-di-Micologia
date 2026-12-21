@@ -1,0 +1,172 @@
+{
+  "nomeScientifico": "Ganoderma sichuanense",
+  "autoreTassonomico": "da confermare con una fonte tassonomica",
+  "famiglia": "Ganodermataceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Ganoderma lingzhi",
+      "nota": "Il rapporto con G. sichuanense è controverso: alcuni lavori considerano G. lingzhi un nome della stessa specie, altri no. Non è stabilito qui."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome G. lucidum è stato applicato a torto al fungo coltivato in Cina, che gli studi tassonomici attribuiscono a G. sichuanense (o G. lingzhi): non è un sinonimo di G. lucidum europeo. Alcuni ceppi venduti come G. sichuanense sono risultati G. sessile, e prodotti venduti come G. lucidum contenevano sequenze di G. sichuanense e G. resinaceum: i dati degli studi su 'Ganoderma' generico non vanno attribuiti a questa specie.",
+  "fontiNota": [
+    "yao2020-32463997",
+    "wang2012",
+    "du2023",
+    "zhou2015",
+    "liang2026-42912808",
+    "risoli2023"
+  ],
+  "sintesi": "Specie di Ganoderma coltivata in Cina e talvolta indicata come il 'ling-zhi' usato nella medicina tradizionale cinese; l'identità rispetto a G. lingzhi e G. lucidum è controversa. I dati medici specifici sono pochissimi e di provetta (triterpenoidi contro il bacillo della tubercolosi, proteine antiossidanti, inibizione dell'alfa-glucosidasi). Nessuno studio sull'uomo, sull'animale o sui tumori.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti consultati.",
+    "substrato": "Fungo del legno; coltivato in Cina su substrati legnosi.",
+    "distribuzione": "Cina (coltivazione) e Thailandia (ceppi selvatici studiati); areale completo non descritto.",
+    "coltivazione": "Coltivata in Cina da lungo tempo; la valutazione di 18 ceppi cinesi in coltura ha identificato 11 come G. sichuanense e 7 come G. sessile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero coltivato",
+      "nota": "Fonte dei triterpenoidi studiati."
+    },
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Fonte delle proteine antiossidanti studiate."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: il ling-zhi coltivato in Cina è riportato come d'uso nella medicina tradizionale cinese, ma l'attribuzione a G. sichuanense è controversa e i passi dei testi classici non sono stati verificati: nessun uso è registrato per questa specie.",
+    "Nomi comuni in italiano, cinese e giapponese non confermati; autorità e famiglia da confermare.",
+    "Oncologia: nessuno studio su tumori (provetta, animale o uomo) trovato per questa specie.",
+    "Studi sull'uomo e sull'animale: nessuno trovato.",
+    "Meccanismi: solo l'inibizione dell'alfa-glucosidasi ha un enzima bersaglio nominato; per gli altri effetti il riassunto non indica bersagli molecolari.",
+    "I dati sui polisaccaridi (contenuto per ceppo) e su estratti di più specie non sono attribuiti alla specie; il riassunto di Risoli 2023 non riporta i risultati su aflatossine e metalli."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici (tra cui ganoderiolo F)",
+        "classe": "Triterpenoidi",
+        "note": "Isolati dal corpo fruttifero coltivato.",
+        "fonti": [
+          "chinthanom2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteine del micelio",
+        "classe": "Proteine",
+        "note": "Dal micelio in coltura sommersa; attività antiossidante in provetta.",
+        "fonti": [
+          "pessoa2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Estratti di ceppi selvatici thailandesi di G. sichuanense (insieme a G. orbiforme) inibiscono in provetta l'enzima alfa-glucosidasi; studio preliminare. Bersagli molecolari: alfa-glucosidasi.",
+        "fonti": [
+          "wannasawang2023"
+        ]
+      },
+      {
+        "testo": "I triterpenoidi del corpo fruttifero coltivato hanno attività contro Mycobacterium tuberculosis H37Ra in provetta (ganoderiolo F, MIC 0,781 µg/mL). Nessun bersaglio molecolare identificato nel riassunto; il bersaglio batterico non è nominato.",
+        "fonti": [
+          "chinthanom2021"
+        ]
+      },
+      {
+        "testo": "Le proteine del micelio mostrano attività antiossidante in provetta e proteggono Saccharomyces cerevisiae dallo stress da perossido di idrogeno. Nessun bersaglio molecolare identificato; il riassunto non nomina bersagli.",
+        "fonti": [
+          "pessoa2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Triterpenoidi dal corpo fruttifero coltivato: attività antitubercolare (ganoderiolo F, MIC 0,781 µg/mL su M. tuberculosis H37Ra).",
+        "fonti": [
+          "chinthanom2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Proteine del micelio: attività antiossidante (IC50 ABTS 4,8 µg/mL, DPPH 24,0 µg/mL) e protezione di S. cerevisiae dallo stress ossidativo.",
+        "fonti": [
+          "pessoa2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di ceppi selvatici thailandesi: inibizione dell'alfa-glucosidasi; studio preliminare, insieme a G. orbiforme.",
+        "fonti": [
+          "wannasawang2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Misura dell'attività antiossidante totale di estratti con un saggio a nanozimi; un'errata corrige successiva non cambia i risultati riportati nel riassunto.",
+        "fonti": [
+          "tan2024"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Solo inibizione dell'enzima alfa-glucosidasi in provetta con estratti, in uno studio preliminare. Nessuna indicazione d'uso.",
+        "fonti": [
+          "wannasawang2023"
+        ]
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Molti studi su 'Ganoderma' usano nomi controversi o prodotti commerciali di identità non verificata.",
+      "Lo studio sui polisaccaridi con il ceppo HZ-PJ e quello con più specie non sono attribuiti alla specie."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessuna tossicità propria documentata nelle fonti consultate; il rischio documentato riguarda l'identità della specie nei prodotti venduti.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "In integratori italiani venduti come G. lucidum, alcuni campioni avevano sequenze identiche o quasi a G. resinaceum e G. sichuanense: l'identità del prodotto può non corrispondere all'etichetta.",
+        "fonti": [
+          "risoli2023"
+        ]
+      },
+      {
+        "testo": "Alcuni ceppi coltivati venduti come G. sichuanense sono risultati G. sessile.",
+        "fonti": [
+          "liang2026-42912808"
+        ]
+      }
+    ],
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "triterpenoidi"
+  ],
+  "slug": "ganoderma-sichuanense"
+}
