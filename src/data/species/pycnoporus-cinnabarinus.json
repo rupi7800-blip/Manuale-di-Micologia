@@ -84,7 +84,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Estratti grezzi",
         "classe": "Estratti",
-        "note": "Estratto etanolico citotossico su Caco-2 e HT-29; estratti con attività antiparassitaria e citotossicità su fibroblasti polmonari non tumorali MRC-5 (13,05 µg/mL).",
+        "note": "Estratto etanolico citotossico su Caco-2 e HT-29 (IC50 81 e 31 µg/mL, ordine da verificare); estratti con attività antiparassitaria e citotossicità su fibroblasti polmonari non tumorali MRC-5 (13,05 µg/mL).",
         "fonti": [
           "doskocil2016",
           "judzentiene2025"
@@ -112,13 +112,6 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti confrontati con altri funghi: effetti antiparassitari su Trypanosoma, Plasmodium e Leishmania e citotossicità su cellule MRC-5 non tumorali.",
-        "fonti": [
-          "judzentiene2025"
-        ]
-      },
-      {
-        "tipo": "in-vitro",
         "sintesi": "Estratto grezzo del filtrato di coltura: attività antimicrobica su E. coli legata al phlebiarubrone.",
         "fonti": [
           "jarvinen2016"
@@ -129,6 +122,13 @@
         "sintesi": "Dieta con cinque macrofunghi, tra cui la specie, nel moscerino Drosophila melanogaster: effetti letali e riduzione di durata di vita e fertilità; dose e forma non riportate, e il riassunto non separa le specie. Non è un modello d'uso medicinale.",
         "fonti": [
           "li2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Studio su estratti di Suillus con P. cinnabarinus come specie di confronto: gli estratti di P. cinnabarinus hanno gli effetti antiparassitari più forti e più ampi (T. brucei 1,32 µg/mL, P. falciparum 1,46 µg/mL, T. cruzi 3,93 µg/mL, L. infantum 21,53 µg/mL) e forte citotossicità sui fibroblasti polmonari non tumorali MRC-5 (13,05 µg/mL).",
+        "fonti": [
+          "judzentiene2025"
         ]
       }
     ],
@@ -162,10 +162,15 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Citotossicità in provetta su cellule Caco-2, HT-29 e MRC-5; il riassunto non valuta la selettività tra cellule tumorali e sane.",
+        "testo": "Gli estratti hanno forte citotossicità su fibroblasti polmonari non tumorali MRC-5 (13,05 µg/mL) in provetta.",
         "fonti": [
-          "doskocil2016",
           "judzentiene2025"
+        ]
+      },
+      {
+        "testo": "In un confronto di cinque macrofunghi, tra cui la specie, nel moscerino Drosophila melanogaster la dieta ha causato effetti letali e ridotto durata di vita e fertilità; dose e forma non riportate e il riassunto non separa le specie. Non è un modello d'uso medicinale.",
+        "fonti": [
+          "li2023"
         ]
       }
     ],

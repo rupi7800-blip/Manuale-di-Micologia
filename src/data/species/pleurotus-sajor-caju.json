@@ -23,9 +23,10 @@
   "notaTassonomica": "Molti studi usano il nome Lentinus sajor-caju; gli studi su P. ostreatus, P. florida, P. djamor, P. columbinus e Agaricus bisporus non sono attribuiti a questa specie. Gli alcaloidi lentinusine A e B vengono da un fungo marino con lo stesso nome e non dal fungo commestibile.",
   "fontiNota": [
     "karun2017",
-    "liang2023"
+    "liang2023",
+    "zhuang1993"
   ],
-  "sintesi": "Fungo commestibile coltivato su residui agricoli, noto in India come alimento di conoscenza locale. I dati medici sono solo preclinici: polisaccaridi e estratti riducono tumori transplantati nel topo (ascite di Ehrlich e sarcoma 180) e una frazione di steroli induce l'apoptosi in cellule di tumore del colon. Nessuno studio sull'uomo e nessuna tradizione classica.",
+  "sintesi": "Fungo commestibile coltivato su residui agricoli, noto in India come alimento di conoscenza locale. I dati medici sono solo preclinici: polisaccaridi ed estratti riducono tumori trapiantati nel topo (ascite di Ehrlich e sarcoma 180) e una frazione n-esanica (ergosterolo 30,6%) induce l'apoptosi in cellule di tumore del colon. Nessuno studio sull'uomo e nessuna tradizione classica.",
   "ecologia": {
     "habitat": "Non documentato nelle fonti consultate.",
     "substrato": "Coltivazione su residui agro-industriali: cascami di birra, foglie di banana e di palma, vinaccia, bagassa di canna da zucchero, corteccia di mais e segatura.",
@@ -117,7 +118,7 @@
         ]
       },
       {
-        "testo": "Le frazioni polisaccaridiche e l'EPS riducono la crescita di tumori transplantati nel topo; il riassunto non nomina bersagli. Nessun bersaglio molecolare identificato.",
+        "testo": "Le frazioni polisaccaridiche e l'EPS riducono la crescita di tumori trapiantati nel topo; il riassunto non nomina bersagli. Nessun bersaglio molecolare identificato.",
         "fonti": [
           "dalonso2010",
           "assis2013"
@@ -159,7 +160,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Colture con latte su linee di carcinoma colorettale: vitalità ridotta al 60,0% (HT-29) e al 40,0% (SW948) del controllo, con aumento di catalasi (7,5 volte) e superossido dismutasi (5 volte).",
+        "sintesi": "Frazioni di colture integrate con latte (non corpo fruttifero) su linee di carcinoma colorettale: vitalità ridotta al 60,0% (HT-29) e al 40,0% (SW948) del controllo, con aumento di catalasi (7,5 volte) e superossido dismutasi (5 volte).",
         "fonti": [
           "zajac2021"
         ],
@@ -177,7 +178,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Polisaccaridi, EPS e una frazione di steroli riducono tumori transplantati nel topo e cellule di tumore del colon in provetta; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "sintesi": "Polisaccaridi, EPS e una frazione n-esanica (ergosterolo 30,6%) riducono tumori trapiantati nel topo e cellule di tumore del colon in provetta; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
         "fonti": [
           "dalonso2010",
           "assis2013",
@@ -201,7 +202,8 @@
         "testo": "Gli autori di uno studio suggeriscono l'uso come alimento di supporto alla terapia oncologica, senza dati clinici né di sicurezza in pazienti in cura.",
         "fonti": [
           "finimundy2018"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",

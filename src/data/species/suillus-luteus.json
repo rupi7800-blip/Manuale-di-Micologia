@@ -19,7 +19,7 @@
     "adriaensen2005",
     "krznaric2009"
   ],
-  "sintesi": "Bolete ectomicorrizico dei pini, commestibile, usato nelle Ande dell'Ecuador per disturbi gastrointestinali e mal di testa. I dati medici sono solo preclinici: polisaccaridi riducono un tumore transplantato nel topo e composti isolati sono citotossici su cellule tumorali umane in provetta. Un caso di intossicazione nel 1984 e l'accumulo di metalli sono i dati di sicurezza. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo ectomicorrizico (Boletales) dei pini, commestibile, usato nelle Ande dell'Ecuador per disturbi gastrointestinali e mal di testa. I dati medici sono solo preclinici: polisaccaridi riducono un tumore solido nel topo e composti isolati sono citotossici su cellule tumorali umane in provetta. Un caso di intossicazione nel 1984 e l'accumulo di metalli sono i dati di sicurezza. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico associato a pini (Pinus sylvestris, P. massoniana, P. tabulaeformis) in piantagioni e suoli forestali.",
     "substrato": "Simbionte delle radici, non saprofita.",
@@ -189,6 +189,13 @@
           "coyagocruz2026"
         ],
         "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di corpi fruttiferi di quattro Suillus (tra cui S. luteus): negli estratti con acetato di etile S. luteus ha il contenuto fenolico più basso (105 mg GAE/100 g) e l'attività antiossidante più alta (EC50 0,15% con DPPH e 0,23% con ABTS); contro i parassiti i metanolici non erano abbastanza attivi.",
+        "fonti": [
+          "judzentiene2025"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -234,7 +241,7 @@
         ]
       },
       {
-        "testo": "Mercurio nei corpi fruttifero raccolti in Polonia, Bielorussia e Svezia: 0,13-0,33 mg/kg di sostanza secca nei cappelli e 0,038-0,095 nei gambi; secondo gli autori il limite settimanale provvisorio non è superato con il consumo da aree di fondo.",
+        "testo": "Mercurio nei corpi fruttiferi raccolti in Polonia, Bielorussia e Svezia: 0,13-0,33 mg/kg di sostanza secca nei cappelli e 0,038-0,095 nei gambi; secondo gli autori il limite settimanale provvisorio non è superato con il consumo da aree di fondo.",
         "fonti": [
           "saba2016"
         ]

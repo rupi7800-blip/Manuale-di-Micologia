@@ -24542,5 +24542,65 @@
     "pmid": "40238251",
     "verifica": "pubmed",
     "id": "judzentiene2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ullah Q, Haider W, Awlqadr FH, Bilal A, Arshad MT, Faridi U, et al. From detection to decision: molecular, genomic, and AI innovations for managing Ganoderma boninense in oil palm. GM Crops Food. 2026;17(1):2756004.",
+    "anno": "2026",
+    "doi": "10.1080/21645698.2026.2756004",
+    "pmid": "42992689",
+    "verifica": "pubmed",
+    "id": "ullah2026b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Nugroho S, Rahmadi HY, Simamora AN, Purba AR. 1H NMR metabolomic profiling of resistant and susceptible oil palm root tissues in response to Ganoderma boninense at the nursery stage. Sci Rep. 2025;15(1):16784.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-01691-y",
+    "pmid": "40369018",
+    "verifica": "pubmed",
+    "id": "nugroho2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ullah Q, Zeshan M, Haider W, Waqar M, Asam ZUZ, Zubair M, et al. Synergistic effects of biochar and PGPR in enhancing the efficacy of biological control agents against Ganoderma boninense in oil palm (Elaeis guineensis L.): a critical review. Arch Microbiol. 2026;208(3):138.",
+    "anno": "2026",
+    "doi": "10.1007/s00203-025-04691-8",
+    "pmid": "41563487",
+    "verifica": "pubmed",
+    "id": "ullah2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wong WC, Tung HJ, Fadhilah MN, Midot F, Lau SYL, Melling L, et al. Genetic diversity and gene flow amongst admixed populations of Ganoderma boninense, causal agent of basal stem rot in African oil palm (Elaeis guineensis Jacq.) in Sarawak (Malaysia), Peninsular Malaysia, and Sumatra (Indonesia). Mycologia. 2021;113(5):902-917.",
+    "anno": "2021",
+    "doi": "10.1080/00275514.2021.1884815",
+    "pmid": "34161196",
+    "verifica": "pubmed",
+    "id": "wong2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mercière M, Boulord R, Carasco-Lacombe C, Klopp C, Lee YP, Tan JS, et al. About Ganoderma boninense in oil palm plantations of Sumatra and peninsular Malaysia: Ancient population expansion, extensive gene flow and large scale dispersion ability. Fungal Biol. 2017;121(6-7):529-540.",
+    "anno": "2017",
+    "doi": "10.1016/j.funbio.2017.01.001",
+    "pmid": "28606348",
+    "verifica": "pubmed",
+    "id": "merciere2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhuang C, Mizuno T, Shimada A, Ito H, Suzuki C, Mayuzumi Y, et al. Antitumor protein-containing polysaccharides from a Chinese mushroom Fengweigu or Houbitake, Pleurotus sajor-caju (Fr.) Sings. Biosci Biotechnol Biochem. 1993;57(6):901-6.",
+    "anno": "1993",
+    "doi": "10.1271/bbb.57.901",
+    "pmid": "7763876",
+    "verifica": "pubmed",
+    "id": "zhuang1993"
   }
 ]

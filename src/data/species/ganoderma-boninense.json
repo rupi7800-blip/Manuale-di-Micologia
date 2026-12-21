@@ -10,25 +10,28 @@
   ],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "Basal stem rot (nome della malattia, non del fungo)"
-    ],
+    "en": [],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "G. zonatum è un'altra specie, nordamericana, associata alle palme. Non vanno trasferiti a G. boninense i dati di G. lucidum, G. lingzhi o di altre specie del genere. I composti nominati in uno studio per sola massa (m/z), tra cui l'acido aristolochico, sono identificazioni putative e non sono attribuiti alla specie.",
+  "notaTassonomica": "La malattia che provoca si chiama marciume basale del fusto (basal stem rot), ma non è un nome del fungo. G. zonatum è un'altra specie, nordamericana, associata alle palme. Non vanno trasferiti a G. boninense i dati di G. lucidum, G. lingzhi o di altre specie del genere. I composti nominati in uno studio per sola massa (m/z), tra cui l'acido aristolochico, sono identificazioni putative e non sono attribuiti alla specie.",
   "fontiNota": [
     "khoo2023",
     "paterson2019",
     "bharudin2022",
-    "baby2015"
+    "baby2015",
+    "ullah2026b",
+    "nugroho2025",
+    "ullah2026",
+    "wong2021",
+    "merciere2017"
   ],
   "sintesi": "Patogeno principale della palma da olio nel Sudest asiatico (marciume basale del fusto), non un fungo usato come medicinale né come alimento. I pochi dati medici sono di provetta su estratti: attività antibatterica, anche contro lo Staphylococcus aureus resistente alla meticillina, e debole citotossicità dei nortriterpeni ganoboninketal. Nessuno studio sull'uomo o sull'animale e nessuna tradizione.",
   "ecologia": {
-    "habitat": "Fungo del suolo e del legno; ospite principale la palma da olio (Elaeis guineensis).",
+    "habitat": "Fungo del suolo e del legno; ospite principale la palma da olio (Elaeis guineensis). Impatto: perdite di resa del 50-80% su circa 400.000 ettari nel Sudest asiatico (le stime economiche delle diverse fonti non concordano).",
     "substrato": "Radici e base del fusto della palma; infezione per contatto fra radici e per spore aeree; il micelio nel suolo può persistere oltre 10 anni.",
     "distribuzione": "Malesia (penisola e Sarawak) e Sumatra (Indonesia); Sudest asiatico.",
-    "coltivazione": "Coltura di laboratorio del micelio per estratti antibatterici e polisaccaridi. Impatto: perdite di resa del 50-80% su circa 400.000 ettari nel Sudest asiatico; le stime economiche delle diverse fonti non concordano."
+    "coltivazione": "Coltura di laboratorio del micelio per estratti antibatterici e polisaccaridi."
   },
   "partiUsate": [
     {
@@ -157,12 +160,6 @@
     ],
     "interazioni": [],
     "effettiAvversi": [
-      {
-        "testo": "Ganoboninketal: citotossicità debole su A549 e HeLa (IC50 nell'ordine di decine di µM) in provetta.",
-        "fonti": [
-          "ma2014-25076059"
-        ]
-      },
       {
         "testo": "Estratto metanolico: LC50 3,59 mg/mL nell'Artemia salina (saggio di screening, non un dato sull'uomo).",
         "fonti": [
