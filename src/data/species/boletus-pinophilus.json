@@ -11,14 +11,14 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Studi di genetica lo collocano come specie distinta dal complesso di B. edulis, ma sul mercato è spesso venduto come porcino generico. Strobilomyces pinophilus è un'altra specie di un altro genere e non va confuso con questa. I dati di B. edulis e di altri Boletus non sono attribuiti a B. pinophilus.",
+  "notaTassonomica": "Alcuni studi di genetica lo collocano come specie distinta da B. edulis in senso lato, altri lo includono nel complesso di B. edulis, ma sul mercato è spesso venduto come porcino generico. Strobilomyces pinophilus è un'altra specie di un altro genere e non va confuso con questa. I dati di B. edulis e di altri Boletus non sono attribuiti a B. pinophilus.",
   "fontiNota": [
     "beugelsdijk2008",
     "mello2006",
     "leonardi2005",
     "marzano2001"
   ],
-  "sintesi": "Porcino commestibile del complesso di Boletus edulis, raccolto e mangiato in Europa e in Messico. Non ha studi sull'uomo né sull'animale. In provetta una frazione di piccoli RNA ha avuto una debole attività contro cellule di tumore del colon. Il dato più documentato riguarda la sicurezza alimentare: contenuto di mercurio elevato e radiocesio nei campioni europei.",
+  "sintesi": "Porcino commestibile della sezione Boletus, raccolto e mangiato in Europa e in Messico. Non ha studi sull'uomo né sull'animale. In provetta una frazione di piccoli RNA ha avuto una debole attività contro cellule di tumore del colon. Il dato più documentato riguarda la sicurezza alimentare: contenuto di mercurio elevato e radiocesio nei campioni europei.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti consultati.",
     "substrato": "Fungo micorrizico (il genere Boletus è ectomicorrizico); l'associazione specifica con i pini non è confermata nei riassunti.",
@@ -38,18 +38,7 @@
     {
       "tradizione": "locale",
       "sintesi": "Due indagini etnomicologiche messicane indicano la specie tra i funghi raccolti e mangiati dalle comunità locali (Sierra Tarahumara e vulcano La Malinche), senza preparazioni né dosi nei riassunti. Certezza media. Nessun testo classico trovato.",
-      "usi": [
-        {
-          "uso": "Fungo commestibile raccolto e consumato dalle comunità locali; nessun uso medicinale descritto nei riassunti.",
-          "aree": [
-            "vitalita"
-          ],
-          "fonti": [
-            "quinonez2014",
-            "montoya2012"
-          ]
-        }
-      ]
+      "usi": []
     }
   ],
   "lacune": [

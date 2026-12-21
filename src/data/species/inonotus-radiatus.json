@@ -17,7 +17,8 @@
   "notaTassonomica": "Specie del genere Inonotus in senso lato, distinta da I. obliquus (chaga) e I. hispidus: i dati di queste specie non sono attribuiti qui. I nomi del gruppo sono in revisione tassonomica.",
   "fontiNota": [
     "wu2016",
-    "wagner2002"
+    "wagner2002",
+    "lobarzewski1977"
   ],
   "sintesi": "Fungo del legno poco studiato dal punto di vista medico. L'unico dato attribuibile è di provetta: un estratto metanolico ha mostrato attività antiossidante e un'inibizione dell'alfa-amilasi vicina a quella del farmaco di confronto. Un ceppo del fungo è stato usato per trasformare un composto in laboratorio. Nessuno studio sull'uomo, sull'animale o sui tumori nei riassunti letti.",
   "ecologia": {
@@ -49,7 +50,7 @@
     "composti": [
       {
         "slug": "fenoli",
-        "nome": "Acido gallico e altri fenoli",
+        "nome": "Acido gallico",
         "classe": "Fenoli",
         "note": "Rilevato in tutti e cinque i funghi dello studio, I. radiatus compreso; l'intervallo riportato vale per l'insieme dei funghi, non per la specie. Dato su estratto.",
         "fonti": [

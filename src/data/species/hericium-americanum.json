@@ -2,12 +2,7 @@
   "nomeScientifico": "Hericium americanum",
   "autoreTassonomico": "da confermare",
   "famiglia": "Hericiaceae (Russulales)",
-  "sinonimi": [
-    {
-      "nome": "Hericium americanum var. roseum",
-      "nota": "Varietà rosa pallido descritta nel 2026; non è un sinonimo."
-    }
-  ],
+  "sinonimi": [],
   "nomiComuni": {
     "it": [],
     "en": [
@@ -16,10 +11,12 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Uno studio filogenetico separa H. americanum da H. coralloides, H. abietis e H. erinaceus. Gli studi sull'uomo e gli effetti neurologici noti per H. erinaceus non valgono per questa specie. In uno studio sui composti del micelio la specie è indicata come Hericium sp.: identità da verificare.",
+  "notaTassonomica": "Esiste la varietà H. americanum var. roseum, a colore rosa pallido, descritta nel 2026 come nuovo taxon (non è un sinonimo). Uno studio filogenetico separa H. americanum da H. coralloides, H. abietis e H. erinaceus. Gli studi sull'uomo e gli effetti neurologici noti per H. erinaceus non valgono per questa specie. In uno studio sui composti del micelio la specie è indicata come Hericium sp.: identità da verificare.",
   "fontiNota": [
     "koga2025",
-    "baroni2026"
+    "baroni2026",
+    "atila2017",
+    "ko2005"
   ],
   "sintesi": "Fungo dentato dell'America settentrionale, parente del più noto H. erinaceus. La letteratura sulla specie è scarsa e riguarda soprattutto la coltivazione e la tassonomia. Il micelio produce erinacine, e da un micelio di Hericium (identità da verificare) sono stati isolati composti con attività antifungina in provetta. Nessuno studio sull'uomo, sull'animale o sui tumori.",
   "ecologia": {

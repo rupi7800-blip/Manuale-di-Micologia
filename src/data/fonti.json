@@ -23896,5 +23896,34 @@
     "pmid": "42546016",
     "verifica": "pubmed",
     "id": "sakai2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Atila F, Tüzel Y, Faz Cano A, Fernandez JA. Effect of different lignocellulosic wastes on Hericium americanum yield and nutritional characteristics. J Sci Food Agric. 2017;97(2):606-612.",
+    "anno": "2017",
+    "doi": "10.1002/jsfa.7772",
+    "pmid": "27100377",
+    "verifica": "pubmed",
+    "id": "atila2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ko HG, Park HG, Park SH, Choi CW, Kim SH, Park WM. Comparative study of mycelial growth and basidiomata formation in seven different species of the edible mushroom genus Hericium. Bioresour Technol. 2005;96(13):1439-1444.",
+    "anno": "2005",
+    "doi": "10.1016/j.biortech.2004.12.009",
+    "pmid": "15939270",
+    "verifica": "pubmed",
+    "id": "ko2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lobarzewski J. Hemoproteid peroxidase from Inonotus radiatus. Acta Microbiol Pol. 1977;26(2):179-84.",
+    "anno": "1977",
+    "pmid": "67766",
+    "verifica": "pubmed",
+    "id": "lobarzewski1977"
   }
 ]

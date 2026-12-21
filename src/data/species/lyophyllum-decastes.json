@@ -20,7 +20,7 @@
     "zhang2026-41764824",
     "wei2026-42646098"
   ],
-  "sintesi": "Fungo commestibile coltivato in Cina e in Giappone (hatakeshimeji), senza uso tradizionale documentato. Gli studi sono quasi tutti su topi e ratti e riguardano polisaccaridi e estratti: effetti su colesterolo, glicemia, danno epatico, dermatite e obesità, e un'attività antitumorale di glucani purificati nel topo. Nessuno studio sull'uomo su efficacia. Esiste una segnalazione di caso clinico di epatotossicità, il cui riassunto non è disponibile.",
+  "sintesi": "Fungo commestibile coltivato in Cina e in Giappone (hatakeshimeji), senza uso tradizionale documentato. Gli studi sono quasi tutti su topi e ratti e riguardano polisaccaridi ed estratti: effetti su colesterolo, glicemia, danno epatico, dermatite e obesità, e un'attività antitumorale di glucani purificati nel topo. Nessuno studio di efficacia sull'uomo. Esiste una segnalazione di caso clinico di epatotossicità, il cui riassunto non è disponibile.",
   "ecologia": {
     "habitat": "Non documentato nelle fonti consultate.",
     "substrato": "Non descritto nelle fonti consultate.",
@@ -92,7 +92,7 @@
         "slug": "lectine",
         "nome": "Lectina LDL",
         "classe": "Proteine",
-        "note": "Omodimero di 10 kDa con legame preferenziale per il galabiosio; somiglianza di legame con la tossina Shiga-like, non prova di tossicità.",
+        "note": "Omodimero di subunità da circa 10,3 kDa con legame preferenziale per il galabiosio; somiglianza di legame con la tossina Shiga-like, non prova di tossicità.",
         "fonti": [
           "goldstein2007",
           "vaneerde2015"
@@ -119,13 +119,13 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il polisaccaride LDFP (purificato, non il fungo intero) protegge in topi con danno epatico da CCl4: aumenta l'attività della via antiossidante Nrf2 e riduce quella di TLR-4 e NF-kB. Bersagli molecolari: via Keap1-Nrf2 (Keap1 ridotto, HO-1 e CuZn-SOD aumentati), via TLR-4/NF-kB. Modello: topo.",
+        "testo": "Il polisaccaride LDFP (purificato, non il fungo intero) protegge in topi con danno epatico da CCl4: aumenta l'attività della via antiossidante Nrf2 e riduce quella di TLR-4 e NF-kB. Bersagli molecolari: via Keap1-Nrf2, via TLR-4/NF-kB. Marcatori misurati: Keap1 ridotto, HO-1 e CuZn-SOD aumentati. Modello: topo.",
         "fonti": [
           "zhang2022-35107114"
         ]
       },
       {
-        "testo": "L'estratto acquoso, nel topo diabetico KK-Ay (500 mg/kg), riduce la glicemia e l'insulina sierica e aumenta il trasportatore GLUT4 nella membrana del muscolo; nessun effetto nei topi normali. Bersagli molecolari: GLUT4 (aumento misurato nella membrana muscolare). Modello: topo.",
+        "testo": "L'estratto acquoso, nel topo diabetico KK-Ay (500 mg/kg), riduce la glicemia e l'insulina sierica e aumenta il trasportatore GLUT4 nella membrana del muscolo; nessun effetto nei topi normali. Nessun bersaglio molecolare identificato; marcatore misurato: GLUT4 nella membrana muscolare. Modello: topo.",
         "fonti": [
           "miura2002"
         ]
@@ -299,7 +299,7 @@
     "sintesi": "Il rischio segnalato per l'uomo è un caso clinico di epatotossicità con nesso non verificato; i metalli e il radiocesio sono dati di laboratorio o di controllo.",
     "controindicazioni": [
       {
-        "testo": "Una segnalazione di caso clinico giapponese è titolata «Hepatotoxicity associated with Lyophyllum decastes (Hatakeshimeji)»; il riassunto non è disponibile e dosi, latenza, esito e altri fattori non sono verificati.",
+        "testo": "Una segnalazione di caso clinico giapponese è titolata «Hepatotoxicity associated with Lyophyllum decastes Sing. (Hatakeshimeji)»; il riassunto non è disponibile e dosi, latenza, esito e altri fattori non sono verificati.",
         "fonti": [
           "iwasa2006"
         ]
