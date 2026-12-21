@@ -23925,5 +23925,622 @@
     "pmid": "67766",
     "verifica": "pubmed",
     "id": "lobarzewski1977"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Karun NC, et al. Edible wild mushrooms of the Western Ghats: Data on the ethnic knowledge. Data Brief. 2017;14:320-328.",
+    "anno": "2017",
+    "doi": "10.1016/j.dib.2017.07.067",
+    "pmid": "28795109",
+    "verifica": "pubmed",
+    "id": "karun2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liang HX, Hao MJ, Zhang GY, Li HJ, Ma WZ, Xu J, Lan WJ. Lentinuses A-B, two alkaloids from the marine-derived fungus Lentinus sajor-caju with potent anti-pulmonary fibrosis activity. Fitoterapia. 2023;166:105433.",
+    "anno": "2023",
+    "doi": "10.1016/j.fitote.2023.105433",
+    "pmid": "36646355",
+    "verifica": "pubmed",
+    "id": "liang2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Finimundy TC, Abreu RMV, Bonetto N, Scariot FJ, Dillon AJP, Echeverrigaray S, et al. Apoptosis induction by Pleurotus sajor-caju (Fr.) Singer extracts on colorectal cancer cell lines. Food Chem Toxicol. 2018;112:383-392.",
+    "anno": "2018",
+    "doi": "10.1016/j.fct.2018.01.015",
+    "pmid": "29337231",
+    "verifica": "pubmed",
+    "id": "finimundy2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Silveira ML, et al. Structural characterization and anti-inflammatory activity of a linear β-D-glucan isolated from Pleurotus sajor-caju. Carbohydr Polym. 2014;113:588-596.",
+    "anno": "2014",
+    "doi": "10.1016/j.carbpol.2014.07.057",
+    "pmid": "25256522",
+    "verifica": "pubmed",
+    "id": "silveira2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dalonso N, Souza R, Silveira ML, Ruzza AA, Wagner TM, Wisbeck E, et al. Characterization and antineoplasic effect of extracts obtained from Pleurotus sajor-caju fruiting bodies. Appl Biochem Biotechnol. 2010;160(8):2265-74.",
+    "anno": "2010",
+    "doi": "10.1007/s12010-009-8678-9",
+    "pmid": "19507058",
+    "verifica": "pubmed",
+    "id": "dalonso2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Assis IS, Chaves MB, Silveira ML, Gern RM, Wisbeck E, Júnior AF, et al. Production of bioactive compounds with antitumor activity against sarcoma 180 by Pleurotus sajor-caju. J Med Food. 2013;16(11):1004-12.",
+    "anno": "2013",
+    "doi": "10.1089/jmf.2012.0267",
+    "pmid": "24192109",
+    "verifica": "pubmed",
+    "id": "assis2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Poniedziałek B, et al. Antiplatelet potencies of polysaccharides extracted from eight cultivated edible Pleurotus mushroom species. Pharmacol Rep. 2025;77(4):1109-1118.",
+    "anno": "2025",
+    "doi": "10.1007/s43440-025-00726-5",
+    "pmid": "40254695",
+    "verifica": "pubmed",
+    "id": "poniedzialek2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rattanachan S, et al. Effect of pre-supplementation with Pleurotus sajor-caju crude extracts on body weight and consequence responses of leukocytes and immune organs in fancy carp following inoculation with Aeromonas veronii. Vet World. 2020;13(5):1010-1016.",
+    "anno": "2020",
+    "doi": "10.14202/vetworld.2020.1010-1016",
+    "pmid": "32636602",
+    "verifica": "pubmed",
+    "id": "rattanachan2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zając A, Pięt M, et al. Pro-Health and Anti-Cancer Activity of Fungal Fractions Isolated from Milk-Supplemented Cultures of Lentinus (Pleurotus) Sajor-caju. Biomolecules. 2021;11(8):1089.",
+    "anno": "2021",
+    "doi": "10.3390/biom11081089",
+    "pmid": "34439756",
+    "verifica": "pubmed",
+    "id": "zajac2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Purkayastha RP, et al. Uptake and toxicological effects of some heavy metals on Pleurotus sajor-caju (Fr.) singer. Ecotoxicol Environ Saf. 1994;27(1):7-13.",
+    "anno": "1994",
+    "doi": "10.1006/eesa.1994.1002",
+    "pmid": "7525206",
+    "verifica": "pubmed",
+    "id": "purkayastha1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sartori SB, et al. Pleurotus biomass production on vinasse and its potential use for aquaculture feed. Mycology. 2015;6(1):28-34.",
+    "anno": "2015",
+    "doi": "10.1080/21501203.2014.988769",
+    "pmid": "26000196",
+    "verifica": "pubmed",
+    "id": "sartori2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Khoo YW, Chong KP. Ganoderma boninense: general characteristics of pathogenicity and methods of control. Front Plant Sci. 2023;14:1156869.",
+    "anno": "2023",
+    "doi": "10.3389/fpls.2023.1156869",
+    "pmid": "37492765",
+    "verifica": "pubmed",
+    "id": "khoo2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Paterson RRM. Ganoderma boninense Disease of Oil Palm to Significantly Reduce Production After 2050 in Sumatra if Projected Climate Change Occurs. Microorganisms. 2019;7(1):pagine-da-verificare.",
+    "anno": "2019",
+    "doi": "10.3390/microorganisms7010024",
+    "pmid": "30669456",
+    "verifica": "pubmed",
+    "id": "paterson2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Bharudin I, Ab Wahab AFF, Abd Samad MA, Xin Yie N, Zairun MA, Abu Bakar FD, et al. Review Update on the Life Cycle, Plant-Microbe Interaction, Genomics, Detection and Control Strategies of the Oil Palm Pathogen Ganoderma boninense. Biology (Basel). 2022;11(2):pagine-da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/biology11020251",
+    "pmid": "35205119",
+    "verifica": "pubmed",
+    "id": "bharudin2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Baby S, Johnson AJ, Govindan B. Secondary metabolites from Ganoderma. Phytochemistry. 2015;114:66-101.",
+    "anno": "2015",
+    "doi": "10.1016/j.phytochem.2015.03.010",
+    "pmid": "25975187",
+    "verifica": "pubmed",
+    "id": "baby2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma K, Ren J, Han J, Bao L, Li L, Yao Y, et al. Ganoboninketals A-C, antiplasmodial 3,4-seco-27-norlanostane triterpenes from Ganoderma boninense Pat. J Nat Prod. 2014;77(8):1847-1852.",
+    "anno": "2014",
+    "doi": "10.1021/np5002863",
+    "pmid": "25076059",
+    "verifica": "pubmed",
+    "id": "ma2014-25076059"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Abdullah S, Oh YS, Kwak MK, Chong KP. Biophysical characterization of antibacterial compounds derived from pathogenic fungi Ganoderma boninense. J Microbiol. 2021;59(2):164-174.",
+    "anno": "2021",
+    "doi": "10.1007/s12275-021-0551-8",
+    "pmid": "33355891",
+    "verifica": "pubmed",
+    "id": "abdullah2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li QZ, Xiong C, Wong WC, Zhou LW. Medium composition optimization and characterization of polysaccharides extracted from Ganoderma boninense along with antioxidant activity. Int J Biol Macromol. 2024;260(Pt 2):129528.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.129528",
+    "pmid": "38246471",
+    "verifica": "pubmed",
+    "id": "li2024-38246471"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chan YS, Chong KP. Bioactive Compounds of Ganoderma boninense Inhibited Methicillin-Resistant Staphylococcus aureus Growth by Affecting Their Cell Membrane Permeability and Integrity. Molecules. 2022;27(3):pagine-da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/molecules27030838",
+    "pmid": "35164103",
+    "verifica": "pubmed",
+    "id": "chan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Abdullah S, Jang SE, Kwak MK, Chong K. Ganoderma boninense mycelia for phytochemicals and secondary metabolites with antibacterial activity. J Microbiol. 2020;58(12):1054-1064.",
+    "anno": "2020",
+    "doi": "10.1007/s12275-020-0208-z",
+    "pmid": "33263896",
+    "verifica": "pubmed",
+    "id": "abdullah2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Daruliza KM, Fernandez L, Jegathambigai R, Sasidharan S. Anti-Candida activity and brine shrimp toxicity assay of Ganoderma boninense. Eur Rev Med Pharmacol Sci. 2012;16(1):43-8.",
+    "anno": "2012",
+    "pmid": "22338547",
+    "verifica": "pubmed",
+    "id": "daruliza2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Molares S, Toledo CV, Stecher G, Barroetaveña C. Traditional mycological knowledge and processes of change in Mapuche communities from Patagonia, Argentina: A study on wild edible fungi in Nothofagaceae forests. Mycologia. 2020;112(1):9-23.",
+    "anno": "2020",
+    "doi": "10.1080/00275514.2019.1680219",
+    "pmid": "31852403",
+    "verifica": "pubmed",
+    "id": "molares2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Adriaensen K, Vrålstad T, Noben JP, Vangronsveld J, Colpaert JV. Copper-adapted Suillus luteus, a symbiotic solution for pines colonizing Cu mine spoils. Appl Environ Microbiol. 2005;71(11):7279-84.",
+    "anno": "2005",
+    "doi": "10.1128/AEM.71.11.7279-7284.2005",
+    "pmid": "16269769",
+    "verifica": "pubmed",
+    "id": "adriaensen2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Krznaric E, Verbruggen N, Wevers JHL, Carleer R, Vangronsveld J, Colpaert JV. Cd-tolerant Suillus luteus: a fungal insurance for pines exposed to Cd. Environ Pollut. 2009;157(5):1581-8.",
+    "anno": "2009",
+    "doi": "10.1016/j.envpol.2008.12.030",
+    "pmid": "19211178",
+    "verifica": "pubmed",
+    "id": "krznaric2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Andrade JM, Pachar P, Trujillo L, Cartuche L. Suillin: A mixed-type acetylcholinesterase inhibitor from Suillus luteus which is used by Saraguros indigenous, southern Ecuador. PLoS One. 2022;17(5):e0268292.",
+    "anno": "2022",
+    "doi": "10.1371/journal.pone.0268292",
+    "pmid": "35576219",
+    "verifica": "pubmed",
+    "id": "andrade2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao X, Fan Y, Dai K, Zheng G, Jia X, Han B, et al. Structural characterization of an acid-extracted polysaccharide from Suillus luteus and the regulatory effects on intestinal flora metabolism in tumor-bearing mice. Int J Biol Macromol. 2024;280(Pt 4):136137.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.136137",
+    "pmid": "39349083",
+    "verifica": "pubmed",
+    "id": "gao2024-39349083"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ji H, Li M, Wang R, Mao D, Ji Z, Peng L, et al. Study on the Enrichment Effect of Suillus luteus Polysaccharide on Intestinal Probiotics and the Immunomodulatory Activity. Microorganisms. 2025;14(1).",
+    "anno": "2025",
+    "doi": "10.3390/microorganisms14010004",
+    "pmid": "41597524",
+    "verifica": "pubmed",
+    "id": "ji2025-41597524"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han X, Sun Z, Mao D, Wang T, Ding W, Ji H, et al. Extraction Process Optimization, Structural Characteristics and Gut Microbiota Metabolism Regulatory Effect of Suillus luteus Alkali-Extracted Polysaccharide. Foods. 2026;15(17).",
+    "anno": "2026",
+    "doi": "10.3390/foods15173157",
+    "pmid": "42737400",
+    "verifica": "pubmed",
+    "id": "han2026-42737400"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jia ZQ, Chen Y, Yan YX, Zhao JX. Iso-suillin isolated from Suillus luteus, induces G1 phase arrest and apoptosis in human hepatoma SMMC-7721 cells. Asian Pac J Cancer Prev. 2014;15(3):1423-8.",
+    "anno": "2014",
+    "doi": "10.7314/apjcp.2014.15.3.1423",
+    "pmid": "24606477",
+    "verifica": "pubmed",
+    "id": "jia2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang Z, Hu X, Wu S. Preparative isolation of a cytotoxic principle of a forest mushroom Suillus luteus by sodium dodecyl sulfate based \"salting-in\" countercurrent chromatography. J Sep Sci. 2016;39(4):732-40.",
+    "anno": "2016",
+    "doi": "10.1002/jssc.201501028",
+    "pmid": "26633851",
+    "verifica": "pubmed",
+    "id": "yang2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "León F, Brouard I, Torres F, Quintana J, Rivera A, Estévez F, et al. A new ceramide from Suillus luteus and its cytotoxic activity against human melanoma cells. Chem Biodivers. 2008;5(1):120-5.",
+    "anno": "2008",
+    "doi": "10.1002/cbdv.200890002",
+    "pmid": "18205114",
+    "verifica": "pubmed",
+    "id": "leon2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ganeshpurkar A, Ganeshpurkar A, Khangar PK, Akotkar L, Jain S, Prajapati H, et al. In Silico Investigation of Suillin Derived from Suillus luteus Mushroom (Agaricomycetes) Targeting Acetylcholinesterase: Docking and Virtual Screening Study. Int J Med Mushrooms. 2024;26(11):75-80.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024055215",
+    "pmid": "39241165",
+    "verifica": "pubmed",
+    "id": "ganeshpurkar2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yao L, Lv JH, Li JP, An XY, Cheng GH, Li CT, et al. Chemical Constituents from Mushroom Suillus luteus (Agaricomycetes) and Their Bioactivities. Int J Med Mushrooms. 2022;24(11):63-71.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022045041",
+    "pmid": "36374949",
+    "verifica": "pubmed",
+    "id": "yao2022-36374949"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Muszynska B, Sutkowska-Ziaja K, Ekiert H. Indole compounds in some culinary-medicinal higher basidiomycetes from Poland. Int J Med Mushrooms. 2011;13(5):449-54.",
+    "anno": "2011",
+    "doi": "10.1615/intjmedmushr.v13.i5.40",
+    "pmid": "22324410",
+    "verifica": "pubmed",
+    "id": "muszynska2011-22324410"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Prager MH, Goos RD. A case of mushroom poisoning from Suillus luteus. Mycopathologia. 1984;85(3):175-6.",
+    "anno": "1984",
+    "doi": "10.1007/BF00440949",
+    "pmid": "6539853",
+    "verifica": "pubmed",
+    "id": "prager1984"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Lu Y, Zhao L, Wang LA. Hypoglycemic Activity of Total Flavonoids from Slippery Jack Mushroom, Suillus luteus (Agaricomycetes), In Vitro and In Vivo. Int J Med Mushrooms. 2021;23(11):17-26.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021040384",
+    "pmid": "34936305",
+    "verifica": "pubmed",
+    "id": "zhang2021-34936305"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Morel S, Arnould S, Vitou M, Boudard F, Guzman C, Poucheret P, et al. Antiproliferative and Antioxidant Activities of Wild Boletales Mushrooms from France. Int J Med Mushrooms. 2018;20(1):13-29.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018025329",
+    "pmid": "29604910",
+    "verifica": "pubmed",
+    "id": "morel2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Coyago-Cruz E, Puente-Pineda JA, Gonzalez-Pastor R, Soledispa J, Cobos AGZ, Carrillo-Naranjo O, et al. Exploring Chemical Diversity Alongside Antioxidant, Antimicrobial, Antiproliferative, Anti-Inflammatory, and Caenorhabditis elegans Locomotor Responses in Whole, Caps and Stipes of Suillus luteus and Agaricus bisporus. Pharmaceuticals (Basel). 2026;19(10).",
+    "anno": "2026",
+    "doi": "10.3390/ph19101571",
+    "pmid": "42943268",
+    "verifica": "pubmed",
+    "id": "coyagocruz2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Saba M, Falandysz J, Nnorom IC. Accumulation and distribution of mercury in fruiting bodies by fungus Suillus luteus foraged in Poland, Belarus and Sweden. Environ Sci Pollut Res Int. 2016;23(3):2749-57.",
+    "anno": "2016",
+    "doi": "10.1007/s11356-015-5513-4",
+    "pmid": "26446731",
+    "verifica": "pubmed",
+    "id": "saba2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Mleczek M, Siwulski M, Stuper-Szablewska K, Rissmann I, Sobieralski K, Golinski P. Accumulation of elements by edible mushroom species: part I. Problem of trace element toxicity in mushrooms. J Environ Sci Health B. 2013;48(1):69-81.",
+    "anno": "2013",
+    "doi": "10.1080/03601234.2012.716733",
+    "pmid": "23030443",
+    "verifica": "pubmed",
+    "id": "mleczek2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Hiltunen Thorén M, Stanojković A, Ryberg M, Johannesson H. Evolution of a bipolar sexual compatibility system in Marasmius. Mycologia. 2025;117(1):19-33.",
+    "anno": "2025",
+    "doi": "10.1080/00275514.2024.2425583",
+    "pmid": "39661443",
+    "verifica": "pubmed",
+    "id": "hiltunenthoren2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hiltunen M, Ament-Velásquez SL, Johannesson H. The Assembled and Annotated Genome of the Fairy-Ring Fungus Marasmius oreades. Genome Biol Evol. 2021;13(7).",
+    "anno": "2021",
+    "doi": "10.1093/gbe/evab126",
+    "pmid": "34051082",
+    "verifica": "pubmed",
+    "id": "hiltunen2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zotti M, Idbella M, Iacomino G, Zoina A, Di Lecce R, Minelli A, et al. The fellowship of the ring: species-associated effects of fairy ring fungi on soil, microbiota, and vegetation in a managed ornamental grassland. ISME Commun. 2026;6(1):ycag177.",
+    "anno": "2026",
+    "doi": "10.1093/ismeco/ycag177",
+    "pmid": "42438736",
+    "verifica": "pubmed",
+    "id": "zotti2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cordara G, Egge-Jacobsen W, Johansen HT, Winter HC, Goldstein IJ, Sandvig K, Krengel U. Marasmius oreades agglutinin (MOA) is a chimerolectin with proteolytic activity. Biochem Biophys Res Commun. 2011;408(3):405-10.",
+    "anno": "2011",
+    "doi": "10.1016/j.bbrc.2011.04.031",
+    "pmid": "21513701",
+    "verifica": "pubmed",
+    "id": "cordara2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Grahn EM, Winter HC, Tateno H, Goldstein IJ, Krengel U. Structural characterization of a lectin from the mushroom Marasmius oreades in complex with the blood group B trisaccharide and calcium. J Mol Biol. 2009;390(3):457-66.",
+    "anno": "2009",
+    "doi": "10.1016/j.jmb.2009.04.074",
+    "pmid": "19426740",
+    "verifica": "pubmed",
+    "id": "grahn2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Caspar J, Spiteller P. A free cyanohydrin as arms and armour of Marasmius oreades. Chembiochem. 2015;16(4):570-3.",
+    "anno": "2015",
+    "doi": "10.1002/cbic.201402453",
+    "pmid": "25630401",
+    "verifica": "pubmed",
+    "id": "caspar2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ekin S, Bayramoglu Akkoyun M, Bakir A, Akcay ME, Ekin EC. Comparison of Xanthine Oxidase Inhibitory Activities and Phenolic, Fatty Acid, Element, and Vitamin Levels of Four Mushroom Species. Food Sci Nutr. 2025;13(4):e70203.",
+    "anno": "2025",
+    "doi": "10.1002/fsn3.70203",
+    "pmid": "40264684",
+    "verifica": "pubmed",
+    "id": "ekin2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shomali N, Onar O, Karaca B, Demirtas N, Cihan AC, Akata I, Yildirim O. Antioxidant, Anticancer, Antimicrobial, and Antibiofilm Properties of the Culinary-Medicinal Fairy Ring Mushroom, Marasmius oreades (Agaricomycetes). Int J Med Mushrooms. 2019;21(6):571-82.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2019030874",
+    "pmid": "31679229",
+    "verifica": "pubmed",
+    "id": "shomali2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Petrova RD, Mahajna J, Wasser SP, Ruimi N, Denchev CM, Sussan S, Nevo E, Reznick AZ. Marasmius oreades substances block NF-kappaB activity through interference with IKK activation pathway. Mol Biol Rep. 2009;36(4):737-44.",
+    "anno": "2009",
+    "doi": "10.1007/s11033-008-9237-0",
+    "pmid": "18386159",
+    "verifica": "pubmed",
+    "id": "petrova2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ruimi N, Petrova RD, Agbaria R, Sussan S, Wasser SP, Reznick AZ, Mahajna J. Inhibition of TNFα-induced iNOS expression in HSV-tk transduced 9L glioblastoma cell lines by Marasmius oreades substances through NF-κB- and MAPK-dependent mechanisms. Mol Biol Rep. 2010;37(8):3801-12.",
+    "anno": "2010",
+    "doi": "10.1007/s11033-010-0035-0",
+    "pmid": "20224909",
+    "verifica": "pubmed",
+    "id": "ruimi2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cordara G, Winter HC, Goldstein IJ, Krengel U, Sandvig K. The fungal chimerolectin MOA inhibits protein and DNA synthesis in NIH/3T3 cells and may induce BAX-mediated apoptosis. Biochem Biophys Res Commun. 2014;447(4):586-9.",
+    "anno": "2014",
+    "doi": "10.1016/j.bbrc.2014.04.043",
+    "pmid": "24747075",
+    "verifica": "pubmed",
+    "id": "cordara2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Juillot S, Cott C, Madl J, Claudinon J, van der Velden NSJ, Künzler M, et al. Uptake of Marasmius oreades agglutinin disrupts integrin-dependent cell adhesion. Biochim Biophys Acta. 2016;1860(2):392-401.",
+    "anno": "2016",
+    "doi": "10.1016/j.bbagen.2015.11.002",
+    "pmid": "26546712",
+    "verifica": "pubmed",
+    "id": "juillot2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wohlschlager T, Butschi A, Zurfluh K, Vonesch SC, Auf dem Keller U, Gehrig P, et al. Nematotoxicity of Marasmius oreades agglutinin (MOA) depends on glycolipid binding and cysteine protease activity. J Biol Chem. 2011;286(35):30337-43.",
+    "anno": "2011",
+    "doi": "10.1074/jbc.M111.258202",
+    "pmid": "21757752",
+    "verifica": "pubmed",
+    "id": "wohlschlager2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Álvarez-Puig C, Garnatje T, Niell M, Gras A, Vallès J. Andorran ethnomycology: culinary uses and beyond. J Ethnobiol Ethnomed. 2025;21(1):81.",
+    "anno": "2025",
+    "doi": "10.1186/s13002-025-00829-6",
+    "pmid": "41219773",
+    "verifica": "pubmed",
+    "id": "alvarezpuig2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Warner RL, Winter HC, Speyer CL, Varani J, Oldstein IJ, Murphy HS, Johnson KJ. Marasmius oreades lectin induces renal thrombotic microangiopathic lesions. Exp Mol Pathol. 2004;77(2):77-84.",
+    "anno": "2004",
+    "doi": "10.1016/j.yexmp.2004.04.003",
+    "pmid": "15351229",
+    "verifica": "pubmed",
+    "id": "warner2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Hałaczkiewicz J. [Mercury content in edible mushrooms in the Wyzyna Wieluńska region]. Rocz Panstw Zakl Hig. 1999;50(3):253-9.",
+    "anno": "1999",
+    "pmid": "10628222",
+    "verifica": "pubmed",
+    "id": "falandysz1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Peña-Fernández A, Lobo MC, Peña Fernández MÁ, Torrado Durán G, Evans MD, Sgamma T, et al. Censored-Data-Aware Screening of Hazardous Metal(loid)s in Wild Mushrooms from Urban and Peri-Urban Green Spaces. J Xenobiot. 2026;16(4):141.",
+    "anno": "2026",
+    "doi": "10.3390/jox16040141",
+    "pmid": "42646055",
+    "verifica": "pubmed",
+    "id": "penafernandez2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li K, Xu F, Eriksson KE. Comparison of fungal laccases and redox mediators in oxidation of a nonphenolic lignin model compound. Appl Environ Microbiol. 1999;65(6):2654-60.",
+    "anno": "1999",
+    "doi": "10.1128/AEM.65.6.2654-2660.1999",
+    "pmid": "10347057",
+    "verifica": "pubmed",
+    "id": "li1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Daou M, Faulds CB. Glyoxal oxidases: their nature and properties. World J Microbiol Biotechnol. 2017;33(5):87.",
+    "anno": "2017",
+    "doi": "10.1007/s11274-017-2254-1",
+    "pmid": "28390013",
+    "verifica": "pubmed",
+    "id": "daou2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dias DA, Urban S. HPLC and NMR studies of phenoxazone alkaloids from Pycnoporus cinnabarinus. Nat Prod Commun. 2009;4(4):489-98.",
+    "anno": "2009",
+    "pmid": "19475991",
+    "verifica": "pubmed",
+    "id": "dias2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Järvinen P, Nybond S, Marcourt L, Ferreira Queiroz E, Wolfender JL, Mettälä A, et al. Cell-based bioreporter assay coupled to HPLC micro-fractionation in the evaluation of antimicrobial properties of the basidiomycete fungus Pycnoporus cinnabarinus. Pharm Biol. 2016;54(6):1108-15.",
+    "anno": "2016",
+    "doi": "10.3109/13880209.2015.1103754",
+    "pmid": "26808592",
+    "verifica": "pubmed",
+    "id": "jarvinen2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Judžentienė A, Šarlauskas J. Comparative Research of Antioxidant, Antimicrobial, Antiprotozoal and Cytotoxic Activities of Edible Suillus sp. Fruiting Body Extracts. Foods. 2025;14(7):1130.",
+    "anno": "2025",
+    "doi": "10.3390/foods14071130",
+    "pmid": "40238251",
+    "verifica": "pubmed",
+    "id": "judzentiene2025"
   }
 ]

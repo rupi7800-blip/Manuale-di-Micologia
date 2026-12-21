@@ -1,0 +1,256 @@
+{
+  "nomeScientifico": "Suillus luteus",
+  "autoreTassonomico": "(L.: Fr.) Roussel (forma da confermare)",
+  "famiglia": "Suillaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Pinarolo (nome comune, non confermato dalle fonti lette)"
+    ],
+    "en": [
+      "Slippery jack"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "I dati di S. bovinus, S. granulatus e di altre specie del genere non sono attribuiti a S. luteus. Nello studio andino la specie è chiamata «kallampa» dalle popolazioni indigene.",
+  "fontiNota": [
+    "molares2020",
+    "adriaensen2005",
+    "krznaric2009"
+  ],
+  "sintesi": "Bolete ectomicorrizico dei pini, commestibile, usato nelle Ande dell'Ecuador per disturbi gastrointestinali e mal di testa. I dati medici sono solo preclinici: polisaccaridi riducono un tumore transplantato nel topo e composti isolati sono citotossici su cellule tumorali umane in provetta. Un caso di intossicazione nel 1984 e l'accumulo di metalli sono i dati di sicurezza. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico associato a pini (Pinus sylvestris, P. massoniana, P. tabulaeformis) in piantagioni e suoli forestali.",
+    "substrato": "Simbionte delle radici, non saprofita.",
+    "distribuzione": "Cosmopolita come simbionte dei pini; popolazioni adattate a suoli contaminati da rame (Norvegia), cadmio e zinco.",
+    "coltivazione": "Nessun dato di coltivazione; inoculazioni su plantule di pino e quercia in laboratorio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Cappelli e gambi per le analisi di metalli e composti."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "In coltura pura per studi genetici e di tolleranza ai metalli."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Secondo il riassunto di uno studio etnofarmacologico, la popolazione Saraguro (Loja, Ecuador) usa il fungo («kallampa») per disturbi gastrointestinali e mal di testa; preparazione, natura e dose non riportate. Certezza media. Presso i Mapuche della Patagonia argentina è un fungo commestibile di valore culturale e commerciale, senza uso medicinale.",
+      "usi": [
+        {
+          "uso": "Disturbi gastrointestinali e cefalee, secondo il riassunto di uno studio moderno; preparazione e dose non note.",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "andrade2022"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nei testi classici cinesi, giapponesi, coreani, ayurvedici, europei o russi; testi originali non letti.",
+    "Nomi comuni cinesi e giapponesi non trovati.",
+    "Studi sull'uomo: nessuno; il solo dato umano è un caso di intossicazione del 1984.",
+    "Meccanismi: i bersagli molecolari sono nominati solo per la suillina (acetilcolinesterasi, purificata); per gli altri effetti sono assenti nei riassunti letti.",
+    "Radioattività: i valori della specie non sono nel riassunto di uno studio polacco del 2022.",
+    "Letti circa 30 record su oltre 120: possibili lacune nell'etnomicologia e nella clinica."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride acido SLAP (glucomannano) e polisaccaridi SLP e SLP9",
+        "classe": "Polisaccaridi",
+        "note": "SLAP: massa media 1,76×10^7 Da, rapporto molare Xyl:Man:Glc:Gal 0,19:1,00:0,72:0,53; estrazione acida. SLP e SLP9: studiati su microbiota e metabolismo intestinale. Dati di un solo gruppo di ricerca.",
+        "fonti": [
+          "gao2024-39349083",
+          "ji2025-41597524",
+          "han2026-42737400"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Isosuillina e suillumide",
+        "classe": "Composti isolati",
+        "note": "L'isosuillina inibisce la proliferazione di cellule di epatoma SMMC-7721 con arresto in G1 e apoptosi, senza tossicità apparente per linfociti umani normali; la suillumide (ceramide) è citotossica su melanoma umano. Composti purificati.",
+        "fonti": [
+          "jia2014",
+          "yang2016",
+          "leon2008"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Suillina",
+        "classe": "Composto isolato",
+        "note": "Inibitore misto dell'acetilcolinesterasi in provetta; il docking al calcolatore è una predizione.",
+        "fonti": [
+          "andrade2022",
+          "ganeshpurkar2024"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli prenilati (2-geranilgeranil-1,4-benzenediolo 1-O-acetato e altri)",
+        "classe": "Fenoli",
+        "note": "Attività scavenger del radicale DPPH per sette composti; valori non leggibili nel riassunto.",
+        "fonti": [
+          "yao2022-36374949"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Indoli (triptofano, melatonina, acido indolacetico, acido chinurenico)",
+        "classe": "Indoli",
+        "note": "Nel corpo fruttifero (mg/100 g di sostanza secca): L-triptofano 2,61; melatonina 0,71; acido indolacetico 0,04; acido chinurenico 2,63; chinurenina solfato 19,57.",
+        "fonti": [
+          "muszynska2011-22324410"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La suillina, composto isolato, inibisce in modo misto l'acetilcolinesterasi in provetta. Bersagli molecolari: acetilcolinesterasi (misurato); il docking al calcolatore è solo una predizione. Il dato non vale per il fungo intero.",
+        "fonti": [
+          "andrade2022",
+          "ganeshpurkar2024"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride SLAP nel topo con tumore solido (100 mg/kg al giorno) riduce la crescita del 61,14%, attiva i linfociti CD4+ e CD8+, aumenta i Lactobacillaceae intestinali e gli acidi biliari primari. Nessun bersaglio molecolare identificato; marcatori misurati: linfociti CD4+ e CD8+, acidi biliari. Dato su polisaccaride purificato.",
+        "fonti": [
+          "gao2024-39349083"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'isosuillina, composto purificato, induce arresto del ciclo in G1 e apoptosi in cellule di epatoma SMMC-7721 in provetta. Nessun bersaglio molecolare identificato; il riassunto non nomina bersagli.",
+        "fonti": [
+          "jia2014"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Unico dato umano: un caso di intossicazione in un uomo adulto dopo il consumo del fungo (1984); sintomi e decorso non riportati nel riassunto. Nessuno studio clinico o revisione sulla specie.",
+        "fonti": [
+          "prager1984"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore solido trattati con il polisaccaride SLAP (100 mg/kg al giorno): crescita ridotta del 61,14%.",
+        "fonti": [
+          "gao2024-39349083"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi diabetici da streptozotocina: effetto ipoglicemizzante dei flavonoidi totali, descritto qualitativamente.",
+        "fonti": [
+          "zhang2021-34936305"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Isosuillina su cellule SMMC-7721 di epatoma umano: arresto in G1 e apoptosi, senza tossicità apparente per linfociti umani normali.",
+        "fonti": [
+          "jia2014"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti sequenziali (fra sette specie di Boletales) con attività antiproliferativa su cellule HCT116 di carcinoma del colon; valori della specie non letti.",
+        "fonti": [
+          "morel2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di cappelli e gambi del fungo selvatico (confronto con Agaricus bisporus): attività antiossidante, antimicrobica, antiproliferativa e antinfiammatoria; valori non letti.",
+        "fonti": [
+          "coyagocruz2026"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride riduce un tumore solido nel topo e composti isolati sono citotossici su cellule tumorali umane in provetta; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "gao2024-39349083",
+          "jia2014",
+          "leon2008"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Quasi tutti i dati bioattivi vengono da estratti grezzi o da polisaccaridi con struttura parziale: non valgono per il fungo intero.",
+      "Alcuni dati sui metalli e sull'attività antimicobatterica riguardano gruppi di specie.",
+      "Studi su suolo e simbiosi (tolleranza ai metalli) non sono dati medici."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Un caso di intossicazione descritto nel 1984; il rischio ambientale riguarda l'accumulo di metalli. Nessuna indicazione d'uso.",
+    "controindicazioni": [
+      {
+        "testo": "Il riassunto del caso del 1984 riporta che gli autori suggeriscono di rimuovere la cuticola prima del consumo.",
+        "fonti": [
+          "prager1984"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Caso di intossicazione in un uomo adulto dopo il consumo (1984); sintomi e decorso non riportati nel riassunto.",
+        "fonti": [
+          "prager1984"
+        ]
+      },
+      {
+        "testo": "Mercurio nei corpi fruttifero raccolti in Polonia, Bielorussia e Svezia: 0,13-0,33 mg/kg di sostanza secca nei cappelli e 0,038-0,095 nei gambi; secondo gli autori il limite settimanale provvisorio non è superato con il consumo da aree di fondo.",
+        "fonti": [
+          "saba2016"
+        ]
+      },
+      {
+        "testo": "La specie è tra gli accumulatori più efficienti di rame e stronzio; gli autori giudicano sicuro il consumo occasionale delle specie esaminate (conclusione non riferita alla sola specie).",
+        "fonti": [
+          "mleczek2013"
+        ]
+      }
+    ],
+    "note": "Il dato su S. bovinus (debole accumulo di mercurio) non è attribuito a S. luteus. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli"
+  ],
+  "slug": "suillus-luteus"
+}

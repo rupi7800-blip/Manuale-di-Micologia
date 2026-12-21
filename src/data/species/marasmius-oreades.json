@@ -1,0 +1,235 @@
+{
+  "nomeScientifico": "Marasmius oreades",
+  "autoreTassonomico": "(Bolton) Fr.",
+  "famiglia": "Marasmiaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Prataiolo",
+      "Fungo dei cerchi delle fate (nomi italiani non confermati dalle fonti lette)"
+    ],
+    "en": [
+      "Fairy ring mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Clitocybe collina, citata nello stesso studio sugli anelli fatati, è un'altra specie e i suoi dati non sono attribuiti a M. oreades. Il rischio di scambio con Clitocybe rivulosa (muscarina) non risulta documentato nelle fonti lette.",
+  "fontiNota": [
+    "hiltunenthoren2025",
+    "hiltunen2021",
+    "zotti2026"
+  ],
+  "sintesi": "Fungo dei prati che forma gli «anelli fatati», commestibile e citato come tale nell'etnomicologia di Andorra. Gli studi medici sono di provetta su estratti, su frazioni di coltura liquida e soprattutto sulla lectina MOA, che in forma purificata ha attività antitumorale in provetta ma è tossica per il rene nel topo. Il fungo libera acido cianidrico da una cianoidrina. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Prati e tappeti erbosi delle zone temperate, dove forma anelli di micelio.",
+    "substrato": "Suolo di prato e di dune sabbiose; saprotrofo che decompone materia organica.",
+    "distribuzione": "Zone temperate; anelli studiati in Svezia, Norvegia e Italia (Caserta).",
+    "coltivazione": "Nessuna fonte descrive una coltivazione commerciale."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti, composizione chimica e lectina MOA."
+    },
+    {
+      "parte": "Micelio e coltura liquida",
+      "nota": "Frazioni studiate sulle cellule tumorali; non è il corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Un'indagine etnomicologica in Andorra elenca la specie tra i funghi selvatici commestibili più citati, con uso prevalentemente culinario; nove usi medicinali sono riportati per l'insieme dei taxa, senza attribuirli a questa specie. Certezza media. Nessun testo storico trovato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale documentato né testo storico o popolare (erbari, folklore dei cerchi fatati) trovato nelle fonti.",
+    "Nomi comuni cinesi e giapponesi non trovati; sinonimia e basionimo non confermati.",
+    "Studi sull'uomo: nessuno; nessun caso clinico di avvelenamento né di allergia.",
+    "Oncologia: solo provetta e solo estratti, frazioni di coltura liquida o lectina purificata; nessuno studio sull'animale con tumori né sull'uomo.",
+    "Meccanismi: la lectina MOA e le frazioni di coltura liquida non sono il fungo intero.",
+    "Molti valori antiossidanti e antimicrobici non sono separati per specie nei riassunti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "lectine",
+        "nome": "Lectina MOA (Marasmius oreades agglutinin)",
+        "classe": "Lectina",
+        "note": "Lega il disaccaride Galα1,3Gal e l'antigene del gruppo sanguigno B; ha attività proteasica cisteinica dipendente dal calcio (Cys215 nucleofilo). Dati su proteina purificata o ricombinante.",
+        "fonti": [
+          "cordara2011",
+          "grahn2009"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Cianoidrina dell'acido glicossilico",
+        "classe": "Composto cianogenico",
+        "note": "Precursore dell'acido cianidrico nel fungo; quantità non riportate nel riassunto.",
+        "fonti": [
+          "caspar2015"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido gallico e altri fenoli",
+        "classe": "Fenoli",
+        "note": "Acido gallico 129,302 µg/g di sostanza secca; estratto etanolico con catechina, acido ferulico, acido gallico e acido vanillico.",
+        "fonti": [
+          "ekin2025",
+          "shomali2019"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Frazioni di coltura liquida del micelio (non il corpo fruttifero) bloccano in cellule di tumore della mammella MCF-7 la fosforilazione di IκBα e la traslocazione nucleare di p65, agendo sulla via IKK, e inducono apoptosi. Bersagli molecolari: via IKK/NF-κB. Modello: provetta.",
+        "fonti": [
+          "petrova2009"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Frazioni di coltura liquida inibiscono l'iNOS indotta da TNFα in cellule di glioblastoma 9L; coinvolte le vie NF-κB e MAPK con selettività diversa per frazione. Bersagli molecolari: iNOS, vie NF-κB e MAPK. Modello: provetta.",
+        "fonti": [
+          "ruimi2010"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La lectina MOA purificata ha attività antiproliferativa su nove linee tumorali, dipendente dal legame ai glicani; a valle i meccanismi sono diversi e la specificità non è uniforme. In cellule di topo NIH/3T3 inibisce la sintesi di proteine e DNA, in parte per la sua attività proteasica; in cellule MDCKII riduce la fosforilazione di FAK e provoca l'internalizzazione della β1-integrina. Nessun bersaglio molecolare unico identificato; il legame ai glicani (Galα1,3Gal) è il ligando della lectina. Modello: provetta, proteina purificata.",
+        "fonti": [
+          "sabotic2025",
+          "cordara2014",
+          "juillot2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La lectina MOA purificata è tossica per il nematode Caenorhabditis elegans con dipendenza dal legame ai glicosfingolipidi e dall'attività proteasica. Nessun bersaglio molecolare identificato; ligando: glicosfingolipidi.",
+        "fonti": [
+          "wohlschlager2011"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Nessuno studio clinico sulla specie; il solo dato umano è l'indagine etnomicologica di Andorra, non uno studio clinico.",
+        "fonti": [
+          "alvarezpuig2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi: l'infusione della lectina MOA purificata lega l'endotelio glomerulare e causa lesioni renali microangiopatiche con trombi piastrinico-fibrinici; dose e numero di animali non riportati. È un dato sulla proteina, non sul fungo intero.",
+        "fonti": [
+          "warner2004"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico: circa l'80% dei radicali DPPH eliminato (concentrazione non riportata), forte attività antibiofilm, debole attività antimicrobica in coltura; effetto antitumorale moderato su cellule HT-29, MCF-7 e MDA-MB-231.",
+        "fonti": [
+          "shomali2019"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Inibizione della xantina ossidasi con IC50 23,85 µg/mL; acido linoleico 20,86% degli acidi grassi; tipo di estratto non dichiarato.",
+        "fonti": [
+          "ekin2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Lectina MOA purificata su nove linee tumorali: attività antiproliferativa dipendente dal legame ai glicani.",
+        "fonti": [
+          "sabotic2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Frazioni di coltura liquida su cellule MCF-7 e 9L: apoptosi e inibizione di vie infiammatorie; il riassunto non riporta le concentrazioni efficaci.",
+        "fonti": [
+          "petrova2009",
+          "ruimi2010"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo provetta: estratto etanolico con effetto moderato, frazioni di coltura liquida e lectina purificata; nessuno studio sull'animale con tumori né sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "shomali2019",
+          "petrova2009",
+          "ruimi2010",
+          "sabotic2025"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "I dati su lectina MOA e coltura liquida non vanno trasferiti al fungo commestibile.",
+      "Una revisione sulle lectine fungine cita MOA senza dati specifici e senza validazione in vivo.",
+      "I valori antiossidanti e antimicrobici di altri studi non sono separati per specie nei riassunti."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "La lectina MOA purificata è tossica per il rene del topo e il fungo libera acido cianidrico da una cianoidrina; il mercurio può essere elevato. Nessun caso clinico di avvelenamento trovato.",
+    "controindicazioni": [
+      {
+        "testo": "Il fungo libera acido cianidrico da una cianoidrina; il riassunto non riporta quantità né soglie di rischio.",
+        "fonti": [
+          "caspar2015"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "La lectina MOA purificata infusa nel topo causa lesioni renali microangiopatiche; è un dato sulla proteina, non sul fungo intero.",
+        "fonti": [
+          "warner2004"
+        ]
+      },
+      {
+        "testo": "Mercurio: in un campionamento polacco del 1999 la media nei cappelli della specie supera i 500 ng/g di sostanza secca.",
+        "fonti": [
+          "falandysz1999"
+        ]
+      },
+      {
+        "testo": "Il rame è il principale fattore di rischio per la specie in uno screening dell'esposizione ai metalli dei funghi selvatici; valori non riportati nel riassunto.",
+        "fonti": [
+          "penafernandez2026"
+        ]
+      }
+    ],
+    "note": "Nessun caso clinico di avvelenamento o di allergia trovato; il rischio di scambio con specie tossiche non è documentato nelle fonti lette. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "lectine",
+    "fenoli"
+  ],
+  "slug": "marasmius-oreades"
+}

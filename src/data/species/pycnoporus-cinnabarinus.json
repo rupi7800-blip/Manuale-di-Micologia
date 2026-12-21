@@ -1,0 +1,179 @@
+{
+  "nomeScientifico": "Pycnoporus cinnabarinus",
+  "autoreTassonomico": "(Jacq.) P. Karst. (da confermare)",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Trametes cinnabarina",
+      "nota": "Nome usato per lo stesso fungo in uno studio; sinonimia tratta dalla traduzione della ricerca PubMed e non confermata da una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Molti studi usano il nome Pycnoporus cinnabarinus e solo sei record PubMed usano Trametes cinnabarina. P. sanguineus è un'altra specie, già schedata, e i suoi dati non sono attribuiti qui. La letteratura riguarda soprattutto gli enzimi (lacasi, glicossal ossidasi) e la biotecnologia.",
+  "fontiNota": [
+    "li1999",
+    "daou2017"
+  ],
+  "sintesi": "Fungo del legno dal carpoforo arancio-rosso, pigmentato dalla cinnabarina. La letteratura è soprattutto sugli enzimi. I dati medici sono pochi e di provetta: la cinnabarina e altri composti purificati hanno mostrato attività antitumorale e l'estratto etanolico è citotossico su cellule di carcinoma del colon. Nessuno studio sull'uomo e nessuna tradizione.",
+  "ecologia": {
+    "habitat": "Non documentato nei riassunti letti.",
+    "substrato": "Legno (carie bianca); coltivato su legno di pioppo tremulo.",
+    "distribuzione": "Esemplari raccolti in cinque località australiane; distribuzione complessiva non documentata.",
+    "coltivazione": "Coltivabile in coltura pura; la produzione del pigmento cinnabarina dipende dalla luce."
+  },
+  "partiUsate": [
+    {
+      "parte": "Fungo intero in coltura",
+      "nota": "Su legno o in coltura pura."
+    },
+    {
+      "parte": "Filtrato di coltura ed estratti grezzi",
+      "nota": "La parte del fungo non è specificata in alcuni riassunti."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; testi classici non consultati.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese non trovati; autorità da confermare.",
+    "Studi sull'uomo: nessuno.",
+    "Oncologia: solo provetta su estratti e composti purificati, con linee e dosi spesso non specificate nei riassunti.",
+    "Meccanismi: nessun bersaglio molecolare dei composti antitumorali o antimicrobici è nominato nei riassunti letti.",
+    "Ordine dei valori IC50 su Caco-2 e HT-29 (81 e 31 µg/mL) incongruente con la frase del riassunto: da verificare."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Cinnabarina (fenossazone)",
+        "classe": "Pigmenti fenossazonici",
+        "note": "Isolata da campioni australiani; il riassunto la dice la prima segnalazione di attività antitumorale significativa; linee e dosi non specificate. Composto purificato.",
+        "fonti": [
+          "dias2009"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Tramesanguina, pycnoporina, ergosterolo perossido",
+        "classe": "Composti purificati",
+        "note": "Isolati insieme alla cinnabarina; attività antitumorale di grado variabile (tramesanguina e pycnoporina); ergosterolo perossido con attività antimicrobica e antivirale lievi.",
+        "fonti": [
+          "dias2009"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Phlebiarubrone",
+        "classe": "Pigmento",
+        "note": "Pigmento con attività antibatterica su E. coli; IC50 dell'estratto grezzo 0,10 mg/mL.",
+        "fonti": [
+          "jarvinen2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratti grezzi",
+        "classe": "Estratti",
+        "note": "Estratto etanolico citotossico su Caco-2 e HT-29; estratti con attività antiparassitaria e citotossicità su fibroblasti polmonari non tumorali MRC-5 (13,05 µg/mL).",
+        "fonti": [
+          "doskocil2016",
+          "judzentiene2025"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cinnabarina e altri composti purificati: attività antitumorale di grado variabile; linee cellulari, dosi e meccanismo non indicati nel riassunto; estratti di un esemplare antiossidanti e antinfiammatori.",
+        "fonti": [
+          "dias2009"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico su Caco-2 e HT-29 (carcinoma del colon): citotossico, con IC50 di 81 e 31 µg/mL (ordine da verificare); il riassunto indica come più promettenti gli estratti di altre due specie.",
+        "fonti": [
+          "doskocil2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti confrontati con altri funghi: effetti antiparassitari su Trypanosoma, Plasmodium e Leishmania e citotossicità su cellule MRC-5 non tumorali.",
+        "fonti": [
+          "judzentiene2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto grezzo del filtrato di coltura: attività antimicrobica su E. coli legata al phlebiarubrone.",
+        "fonti": [
+          "jarvinen2016"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Dieta con cinque macrofunghi, tra cui la specie, nel moscerino Drosophila melanogaster: effetti letali e riduzione di durata di vita e fertilità; dose e forma non riportate, e il riassunto non separa le specie. Non è un modello d'uso medicinale.",
+        "fonti": [
+          "li2023"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo provetta, con composti purificati ed estratti di cui il riassunto non indica linee né dosi; nessuno studio sull'animale con tumori né sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "dias2009",
+          "doskocil2016"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "La maggior parte della letteratura riguarda enzimi e biotecnologie (vanillina, pigmenti, bonifica), non il fungo come medicinale.",
+      "Gli enzimi (lacasi, glicossal ossidasi) sono proteine purificate o ricombinanti e non il fungo intero.",
+      "La ricerca sulla cinnabarina con una domanda dedicata non è stata completata."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza sull'uomo; i dati riguardano estratti in provetta e un modello su insetti.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Citotossicità in provetta su cellule Caco-2, HT-29 e MRC-5; il riassunto non valuta la selettività tra cellule tumorali e sane.",
+        "fonti": [
+          "doskocil2016",
+          "judzentiene2025"
+        ]
+      }
+    ],
+    "note": "I dati sulla fermentazione di Mylabris (insetto della farmacopea cinese) con il fungo non riguardano il fungo come medicinale e non sono attribuiti. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "pigmenti-fungini",
+    "metaboliti-fungini"
+  ],
+  "slug": "pycnoporus-cinnabarinus"
+}

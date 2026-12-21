@@ -1,0 +1,181 @@
+{
+  "nomeScientifico": "Ganoderma boninense",
+  "autoreTassonomico": "Pat. (da confermare)",
+  "famiglia": "Ganodermataceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Ganoderma orbiforme",
+      "nota": "Indicato come sinonimo in un riassunto e trattato come specie distinta in un altro: conflitto non risolto."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Basal stem rot (nome della malattia, non del fungo)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "G. zonatum è un'altra specie, nordamericana, associata alle palme. Non vanno trasferiti a G. boninense i dati di G. lucidum, G. lingzhi o di altre specie del genere. I composti nominati in uno studio per sola massa (m/z), tra cui l'acido aristolochico, sono identificazioni putative e non sono attribuiti alla specie.",
+  "fontiNota": [
+    "khoo2023",
+    "paterson2019",
+    "bharudin2022",
+    "baby2015"
+  ],
+  "sintesi": "Patogeno principale della palma da olio nel Sudest asiatico (marciume basale del fusto), non un fungo usato come medicinale né come alimento. I pochi dati medici sono di provetta su estratti: attività antibatterica, anche contro lo Staphylococcus aureus resistente alla meticillina, e debole citotossicità dei nortriterpeni ganoboninketal. Nessuno studio sull'uomo o sull'animale e nessuna tradizione.",
+  "ecologia": {
+    "habitat": "Fungo del suolo e del legno; ospite principale la palma da olio (Elaeis guineensis).",
+    "substrato": "Radici e base del fusto della palma; infezione per contatto fra radici e per spore aeree; il micelio nel suolo può persistere oltre 10 anni.",
+    "distribuzione": "Malesia (penisola e Sarawak) e Sumatra (Indonesia); Sudest asiatico.",
+    "coltivazione": "Coltura di laboratorio del micelio per estratti antibatterici e polisaccaridi. Impatto: perdite di resa del 50-80% su circa 400.000 ettari nel Sudest asiatico; le stime economiche delle diverse fonti non concordano."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei nortriterpeni ganoboninketal."
+    },
+    {
+      "parte": "Micelio e brodo di coltura",
+      "nota": "Fonte di estratti antibatterici e polisaccaridi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro; l'etichetta «fungo medicinale» di un riassunto è degli autori e non descrive un uso.",
+    "Nomi comuni in italiano, cinese e giapponese non trovati; autorità e famiglia da confermare.",
+    "Oncologia: la ricerca dedicata non ha dato risultati; l'unico dato è la debole citotossicità in provetta dei ganoboninketal.",
+    "Studi sull'uomo e sull'animale: nessuno.",
+    "Meccanismi: nessun bersaglio molecolare nominato per l'attività antibatterica; il danno alla membrana batterica è un dato di provetta su una frazione.",
+    "Micotossine: la segnalazione originale non è stata trovata in PubMed; esistono solo una lettera critica e una risposta senza riassunto: stato non verificato."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Ganoboninketal A-C (nortriterpeni 3,4-seco-27-norlanostano)",
+        "classe": "Triterpenoidi",
+        "note": "Dal corpo fruttifero; antiplasmodici su Plasmodium falciparum (IC50 4,0; 7,9; 1,7 µM), inibiscono la produzione di NO in macrofagi stimolati (IC50 98,3; 24,3; 60,9 µM) e hanno citotossicità debole su A549 e HeLa (IC50 da 35,8 a 65,5 µM). Dati di provetta.",
+        "fonti": [
+          "ma2014-25076059"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo e lanostano",
+        "classe": "Steroli",
+        "note": "Dal micelio; ergosterolo e un ganoboninketal sono antibatterici (anche su S. aureus resistente), il lanostano no.",
+        "fonti": [
+          "abdullah2021"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (corpo fruttifero, micelio e brodo)",
+        "classe": "Polisaccaridi",
+        "note": "Antiossidanti in provetta (frazioni purificate DPPH 94,47%, ABTS 99,88%, concentrazione non riportata); proteggono cellule HepG2 dal danno da perossido di idrogeno.",
+        "fonti": [
+          "li2024-38246471"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Una frazione del corpo fruttifero è antibatterica contro lo Staphylococcus aureus resistente alla meticillina in provetta (zona di inibizione 41,08 mm, MIC 0,078 mg/mL), con danno e aumento di permeabilità della membrana batterica. Nessun bersaglio molecolare identificato; la frazione non è purificata.",
+        "fonti": [
+          "chan2022"
+        ]
+      },
+      {
+        "testo": "I ganoboninketal inibiscono in provetta la produzione di NO in macrofagi stimolati con lipopolisaccaride. Nessun bersaglio molecolare identificato; marcatore misurato: NO.",
+        "fonti": [
+          "ma2014-25076059"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti del corpo fruttifero, del micelio e del brodo: attività antibatterica; la migliore è l'estratto cloroformico del micelio su PDA contro tutti i batteri testati.",
+        "fonti": [
+          "abdullah2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Frazione del corpo fruttifero contro lo Staphylococcus aureus resistente alla meticillina: zona di inibizione 41,08 mm, MIC 0,078 mg/mL.",
+        "fonti": [
+          "chan2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico al 70% contro Candida albicans: zona di inibizione 12,5 mm, MIC 3,125 mg/mL; nel saggio con il crostaceo Artemia salina LC50 3,59 mg/mL, giudicato dagli autori non tossico (saggio di screening).",
+        "fonti": [
+          "daruliza2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Nortriterpeni ganoboninketal A-C: antiplasmodici, citotossicità debole su A549 e HeLa, inibizione di NO.",
+        "fonti": [
+          "ma2014-25076059"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo una debole citotossicità in provetta di nortriterpeni purificati (IC50 di decine di µM); nessun dato sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "ma2014-25076059"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto; per alcune il riassunto è assente.",
+      "La maggior parte delle fonti riguarda fitopatologia, genetica e controllo agronomico (fungicidi in nanoparticelle) e non la medicina.",
+      "Gli studi medicinali riguardano estratti o frazioni grezze in provetta.",
+      "Una rassegna sul genere elenca la specie senza attribuirle composti specifici."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità umana; non è un fungo alimentare né medicinale. I dati riguardano estratti in provetta.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Ganoboninketal: citotossicità debole su A549 e HeLa (IC50 nell'ordine di decine di µM) in provetta.",
+        "fonti": [
+          "ma2014-25076059"
+        ]
+      },
+      {
+        "testo": "Estratto metanolico: LC50 3,59 mg/mL nell'Artemia salina (saggio di screening, non un dato sull'uomo).",
+        "fonti": [
+          "daruliza2012"
+        ]
+      }
+    ],
+    "note": "Micotossine: la segnalazione di produzione da parte del fungo è definita «prematura» da una lettera e non è verificata. Composti putativi identificati per sola massa (tra cui l'acido aristolochico) non sono attribuiti alla specie. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "triterpenoidi",
+    "ergosterolo",
+    "polisaccaridi"
+  ],
+  "slug": "ganoderma-boninense"
+}

@@ -1,0 +1,242 @@
+{
+  "nomeScientifico": "Pleurotus sajor-caju",
+  "autoreTassonomico": "(Fr.) Singer",
+  "famiglia": "Pleurotaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Lentinus sajor-caju",
+      "nota": "Nome usato per lo stesso fungo in alcuni riassunti, ma la sinonimia non è confermata da una fonte tassonomica; un altro studio elenca le due voci separate."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Grey oyster mushroom"
+    ],
+    "zh": [
+      "Fengweigu (romanizzazione dal titolo di uno studio; ideogrammi non letti)"
+    ],
+    "ja": [
+      "Houbitake (romanizzazione dal titolo di uno studio; ideogrammi non letti)"
+    ]
+  },
+  "notaTassonomica": "Molti studi usano il nome Lentinus sajor-caju; gli studi su P. ostreatus, P. florida, P. djamor, P. columbinus e Agaricus bisporus non sono attribuiti a questa specie. Gli alcaloidi lentinusine A e B vengono da un fungo marino con lo stesso nome e non dal fungo commestibile.",
+  "fontiNota": [
+    "karun2017",
+    "liang2023"
+  ],
+  "sintesi": "Fungo commestibile coltivato su residui agricoli, noto in India come alimento di conoscenza locale. I dati medici sono solo preclinici: polisaccaridi e estratti riducono tumori transplantati nel topo (ascite di Ehrlich e sarcoma 180) e una frazione di steroli induce l'apoptosi in cellule di tumore del colon. Nessuno studio sull'uomo e nessuna tradizione classica.",
+  "ecologia": {
+    "habitat": "Non documentato nelle fonti consultate.",
+    "substrato": "Coltivazione su residui agro-industriali: cascami di birra, foglie di banana e di palma, vinaccia, bagassa di canna da zucchero, corteccia di mais e segatura.",
+    "distribuzione": "Non descritta nelle fonti consultate; fungo selvatico commestibile dei Ghati occidentali (India).",
+    "coltivazione": "Coltivabile su residui agro-industriali; la produttività dipende dalla miscela di substrato."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti, frazioni e polisaccaridi."
+    },
+    {
+      "parte": "Micelio e colture liquide",
+      "nota": "Estratti grezzi, polisaccaridi extracellulari e micelio per mangimi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Un elenco di conoscenza etnica dei Ghati occidentali (India) include il fungo tra le specie selvatiche commestibili; preparazioni, usi medicinali e dosi non descritti nel riassunto. Certezza media. Nessun testo classico trovato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale documentato; la ricerca con termini di medicina tradizionale non ha dato risultati.",
+    "Nomi comuni in italiano non trovati; ideogrammi cinesi e giapponesi non letti.",
+    "Studi sull'uomo: nessuno; nessuna revisione sistematica.",
+    "Oncologia: solo dati di provetta e dell'animale su estratti, frazioni e polisaccaridi; nessuno studio su pazienti.",
+    "Meccanismi: i dati vengono dai soli riassunti; per la maggior parte degli effetti non sono nominati bersagli molecolari.",
+    "Numero di animali e dosi di molti studi sul topo non riportati nei riassunti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo (ergosta-5,7,22-trien-3β-olo)",
+        "classe": "Steroli",
+        "note": "Componente maggiore (30,6%) della frazione n-esanica attiva sulle cellule di tumore del colon; dato di una frazione, non del fungo intero.",
+        "fonti": [
+          "finimundy2018"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-(1→3)-D-glucano lineare",
+        "classe": "Polisaccaridi",
+        "note": "Purificato dal corpo fruttifero; attività antinfiammatoria su macrofagi THP-1 e analgesica nel dolore da formalina del topo.",
+        "fonti": [
+          "silveira2014"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Frazioni polisaccaridiche e polisaccaride extracellulare (EPS)",
+        "classe": "Polisaccaridi",
+        "note": "Frazioni del corpo fruttifero ed EPS di coltura; attività antitumorale nel topo. Composti purificati, non il fungo intero.",
+        "fonti": [
+          "dalonso2010",
+          "assis2013"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La frazione n-esanica del corpo fruttifero induce in cellule di tumore del colon HCT116 apoptosi e arresto in G2/M (IC50 0,05 mg/mL), senza citotossicità in cellule prive di p53, Bax e p21: l'effetto dipende da questa via. Bersagli molecolari: via p53 (dipendenza dimostrata con cellule knockout). Marcatori misurati: Bax, Bcl-2, caspasi-3. Il docking al calcolatore su Bcl-2 è solo una predizione. Modello: provetta.",
+        "fonti": [
+          "finimundy2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I polisaccaridi di P. sajor-caju e di P. djamor inibiscono in provetta l'aggregazione piastrinica indotta da ADP (69-75%) e da acido arachidonico; aspirina e un inibitore P2Y12 sono usati come confronto. Nessun bersaglio molecolare identificato; il riassunto non separa le due specie.",
+        "fonti": [
+          "poniedzialek2025"
+        ]
+      },
+      {
+        "testo": "Il β-glucano purificato riduce l'infiammazione in macrofagi THP-1 e il dolore da formalina nel topo. Nessun bersaglio molecolare identificato.",
+        "fonti": [
+          "silveira2014"
+        ]
+      },
+      {
+        "testo": "Le frazioni polisaccaridiche e l'EPS riducono la crescita di tumori transplantati nel topo; il riassunto non nomina bersagli. Nessun bersaglio molecolare identificato.",
+        "fonti": [
+          "dalonso2010",
+          "assis2013"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con ascite di Ehrlich: frazioni polisaccaridiche per via intraperitoneale per sei giorni riducono dell'86,2% e dell'85% le cellule tumorali nel liquido ascitico; numero di animali e dose non riportati.",
+        "fonti": [
+          "dalonso2010"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con sarcoma 180: l'EPS PE1 riduce la crescita dell'86% e PM2 dell'80%, con effetto non dipendente dalla dose.",
+        "fonti": [
+          "assis2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Carpe infettate con Aeromonas veronii e pre-trattate con il 2% di estratto grezzo: aumento di monociti e di masse melanomacrofagiche in rene e milza.",
+        "fonti": [
+          "rattanachan2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HCT116: la frazione n-esanica induce apoptosi e arresto in G2/M (IC50 0,05 mg/mL), con effetto dipendente dalla via p53.",
+        "fonti": [
+          "finimundy2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Colture con latte su linee di carcinoma colorettale: vitalità ridotta al 60,0% (HT-29) e al 40,0% (SW948) del controllo, con aumento di catalasi (7,5 volte) e superossido dismutasi (5 volte).",
+        "fonti": [
+          "zajac2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi di P. sajor-caju e P. djamor su piastrine: inibizione dell'aggregazione da ADP e da acido arachidonico; dati non separati per specie.",
+        "fonti": [
+          "poniedzialek2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi, EPS e una frazione di steroli riducono tumori transplantati nel topo e cellule di tumore del colon in provetta; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "dalonso2010",
+          "assis2013",
+          "finimundy2018",
+          "zajac2021"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto; circa 40 delle 196 voci della ricerca sono state lette.",
+      "Gli studi con estratti misti (con Agaricus bisporus, P. columbinus, Auricularia e altri) non sono attribuiti alla specie.",
+      "Le nanoparticelle d'argento, oro e ossido di zinco sintetizzate con l'estratto sono preparati, non effetti del fungo.",
+      "I riassunti non indicano dosi e numero di animali di diversi studi sul topo."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun effetto avverso nell'uomo documentato; il micelio coltivato su vinaccia non ha ridotto la sopravvivenza di pesci zebra.",
+    "controindicazioni": [
+      {
+        "testo": "Gli autori di uno studio suggeriscono l'uso come alimento di supporto alla terapia oncologica, senza dati clinici né di sicurezza in pazienti in cura.",
+        "fonti": [
+          "finimundy2018"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Un effetto antiaggregante in provetta dei polisaccaridi non è stato studiato in combinazione con antiaggreganti o anticoagulanti.",
+        "fonti": [
+          "poniedzialek2025"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "In esperimenti di esposizione il micelio accumula rame e cadmio (fino a 182 e 178 µg/mL del mezzo) e il cadmio nei corpi fruttiferi arriva a 33 µg/g; sono dati di coltura, non di consumo.",
+        "fonti": [
+          "purkayastha1994"
+        ]
+      },
+      {
+        "testo": "Pesci zebra con dieta del 2% di micelio coltivato su vinaccia per 28 giorni: sopravvivenza del 100% per i funghi testati, P. sajor-caju incluso; non è un dato sul corpo fruttifero.",
+        "fonti": [
+          "sartori2015"
+        ]
+      }
+    ],
+    "note": "Il rischio di scambio tra i nomi della specie e di specie affini è reale: i dati di P. ostreatus, P. florida e P. djamor non vanno attribuiti a P. sajor-caju. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "beta-glucani",
+    "polisaccaridi",
+    "ergosterolo"
+  ],
+  "slug": "pleurotus-sajor-caju"
+}
