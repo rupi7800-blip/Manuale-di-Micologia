@@ -1,0 +1,192 @@
+{
+  "nomeScientifico": "Suillus bovinus",
+  "autoreTassonomico": "(L.) Roussel (autore da confermare)",
+  "famiglia": "da confermare (ordine Boletales)",
+  "sinonimi": [
+    {
+      "nome": "Suillus bovinus (Pers.) Kuntze",
+      "nota": "Forma di autore presente in uno studio; sinonimia da confermare."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Dati su altre specie di Suillus (S. granulatus per la citotossicità, S. luteus) e sui composti di Boletinus cavipes non sono attribuiti a questa scheda.",
+  "fontiNota": [
+    "adriaensen2006",
+    "sun2023-37676026",
+    "li2025b-40133810",
+    "tan2024-38664655"
+  ],
+  "sintesi": "Boleto ectomicorrizico dei pini, diffuso in Cina, Svezia, Polonia e Spagna. Non ha usi tradizionali documentati. Gli studi sono di provetta: polisaccaridi antiossidanti, acidi pulvinici che inibiscono il CYP3A4, meroterpenoidi che inibiscono BACE1, alcaloidi antifungini. Accumula mercurio e metalli del gruppo del platino. Nessuno studio sull'animale o sull'uomo e nessun caso di intossicazione trovato.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico di pino; i corpi fruttiferi si trovano in pinete (Pinus massoniana, P. sylvestris).",
+    "substrato": "Terreno forestale in simbiosi radicale; nessun substrato saprotrofico descritto.",
+    "distribuzione": "Cina, Svezia, Polonia e Spagna centrale (isolati di sporocarpi); distribuzione completa non documentata.",
+    "coltivazione": "Non coltivato commercialmente; inoculato in vivaio su pini per rimboschimento e studio della micorriza."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (sporocarpo)",
+      "nota": "Estratti e analisi chimiche."
+    },
+    {
+      "parte": "Micelio in coltura pura",
+      "nota": "Analisi enzimatiche, polisaccaridi e metaboliti antifungini."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette.",
+    "Nomi comuni («boleto bovino», «pinarolo») e nomi in cinese e giapponese non confermati da fonti.",
+    "Studi sull'animale e sull'uomo: nessuno; nessuna revisione dedicata.",
+    "Oncologia: nessun dato su S. bovinus; i dati antitumorali letti riguardano altre specie di Suillus.",
+    "Meccanismi: i dati vengono da composti isolati e da polisaccaridi in provetta."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi SubPs (frazione Y-1)",
+        "classe": "Polisaccaridi",
+        "note": "Da corpi fruttiferi, 47,34-97,07 kDa; Y-1 riduce del 34,73% i ROS a 50 µg/mL in cellule HepG2 stressate con t-BHP.",
+        "fonti": [
+          "li2025-40979573"
+        ]
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Acidi atromentico, variegatico e xerocomico (derivati dell'acido pulvinico)",
+        "classe": "Pigmenti",
+        "note": "IC50 su CYP3A4: 65,1 µM (atromentico), 2,2 µM (variegatico), 2,4 µM (xerocomico); inibizione non specifica su più CYP.",
+        "fonti": [
+          "huang2009"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Bovinalcaloidi A-C",
+        "classe": "Alcaloidi",
+        "note": "Tre alcaloidi nuovi; il composto 1 ha MIC 2,08 mM su Fusarium solani (patogeno del ginseng).",
+        "fonti": [
+          "xiong2024"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Meroterpenoidi (composti 1-3)",
+        "classe": "Meroterpenoidi",
+        "note": "Inibizione di BACE1 in provetta con IC50 21,2, 17,8 e 1,0 µM; i composti 4-6 vengono da Boletinus cavipes e non sono attribuiti.",
+        "fonti": [
+          "yamaguchi2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli acidi variegatico e xerocomico inibiscono in provetta il citocromo CYP3A4. Bersagli molecolari: CYP3A4 (enzima metabolizzante). Modello: provetta, composti isolati.",
+        "fonti": [
+          "huang2009"
+        ]
+      },
+      {
+        "testo": "Tre meroterpenoidi inibiscono in provetta BACE1. Bersagli molecolari: BACE1. Modello: provetta, composti isolati.",
+        "fonti": [
+          "yamaguchi2025"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride Y-1 riduce i ROS in cellule HepG2 stressate. Nessun bersaglio molecolare identificato; marcatore misurato: ROS. Modello: provetta, polisaccaride.",
+        "fonti": [
+          "li2025-40979573"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi su cellule HepG2 con t-BHP: minori ROS (34,73% a 50 µg/mL per la frazione Y-1).",
+        "fonti": [
+          "li2025-40979573"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Inibizione di CYP1A2, 2C9, 2D6 e 3A4 da derivati dell'acido pulvinico: rilevante per un'eventuale interazione cibo-farmaco, ma l'effetto clinico non è misurato.",
+        "fonti": [
+          "huang2009"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti con attività antiossidante (DPPH e ABTS); S. bovinus è fra le cinque specie più attive su 49 funghi in uno studio.",
+        "fonti": [
+          "guo2012",
+          "judzentiene2025",
+          "lei2025-40743717"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'animale o sull'uomo.",
+      "I dati antitumorali e citotossici letti riguardano altre specie e non sono attribuiti."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun caso di intossicazione trovato. Il rischio documentato è l'accumulo di metalli: mercurio e metalli del gruppo del platino.",
+    "controindicazioni": [
+      {
+        "testo": "Raccolta in siti inquinati: accumulatore efficiente di mercurio (fattore di bioconcentrazione 6,4-45 nel cappello) e di metalli del gruppo del platino.",
+        "fonti": [
+          "saba2016-27068912",
+          "mleczek2016"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "L'inibizione in provetta del CYP3A4 da parte di acidi variegatico e xerocomico suggerisce una possibile interazione cibo-farmaco, non dimostrata nell'uomo.",
+        "fonti": [
+          "huang2009"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Dato di contaminazione, non effetto avverso: mercurio 0,10-0,79 mg/kg di sostanza secca nel cappello e 0,083-0,51 nel gambo; per gli autori un pasto di 300 g da zone di fondo dà una dose ben sotto la dose settimanale tollerabile.",
+        "fonti": [
+          "saba2016-27068912"
+        ]
+      },
+      {
+        "testo": "Dato di contaminazione, non effetto avverso: contenuto di metalli del gruppo del platino fra i più alti dei funghi epigei raccolti (0,37 mg/kg di sostanza secca).",
+        "fonti": [
+          "mleczek2016"
+        ]
+      }
+    ],
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "pigmenti-fungini",
+    "terpenoidi",
+    "metaboliti-fungini"
+  ],
+  "slug": "suillus-bovinus"
+}

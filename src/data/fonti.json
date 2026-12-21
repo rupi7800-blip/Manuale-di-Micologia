@@ -26006,5 +26006,684 @@
     "pmid": "40163158",
     "verifica": "pubmed",
     "id": "wei2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wedén C, Danell E, Tibell L. Species recognition in the truffle genus Tuber -- the synonyms Tuber aestivum and Tuber uncinatum. Environ Microbiol. 2005;7(10):1535-46.",
+    "anno": "2005",
+    "doi": "10.1111/j.1462-2920.2005.00837.x",
+    "pmid": "16156727",
+    "verifica": "pubmed",
+    "id": "weden2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Paolocci F, Rubini A, Riccioni C, Topini F, Arcioni S. Tuber aestivum and Tuber uncinatum: two morphotypes or two species? FEMS Microbiol Lett. 2004;235(1):109-15.",
+    "anno": "2004",
+    "doi": "10.1016/j.femsle.2004.04.029",
+    "pmid": "15158269",
+    "verifica": "pubmed",
+    "id": "paolocci2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Gryndler M, Hršelová H, Soukupová L, Streiblová E, Valda S, Borovička J, et al. Detection of summer truffle (Tuber aestivum Vittad.) in ectomycorrhizae and in soil using specific primers. FEMS Microbiol Lett. 2011;318(1):84-91.",
+    "anno": "2011",
+    "doi": "10.1111/j.1574-6968.2011.02243.x",
+    "pmid": "21385201",
+    "verifica": "pubmed",
+    "id": "gryndler2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Perlińska-Lenart U, Piłsyk S, Gryz E, Turło J, Hilszczańska D, Kruszewska JS. Identification of bacteria and fungi inhabiting fruiting bodies of Burgundy truffle (Tuber aestivum Vittad.). Arch Microbiol. 2020;202(10):2727-2738.",
+    "anno": "2020",
+    "doi": "10.1007/s00203-020-02002-x",
+    "pmid": "32734321",
+    "verifica": "pubmed",
+    "id": "perlinskalenart2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Büntgen U, Peter M, Tegel W, Stobbe U, Elburg R, Sproll L, et al. Eco-archaeological excavation techniques reveal snapshots of subterranean truffle growth. Fungal Biol. 2021;125(12):951-961.",
+    "anno": "2021",
+    "doi": "10.1016/j.funbio.2021.09.001",
+    "pmid": "34776232",
+    "verifica": "pubmed",
+    "id": "buntgen2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Stobbe U, Egli S, Tegel W, Peter M, Sproll L, Büntgen U. Potential and limitations of Burgundy truffle cultivation. Appl Microbiol Biotechnol. 2013;97(12):5215-24.",
+    "anno": "2013",
+    "doi": "10.1007/s00253-013-4956-0",
+    "pmid": "23666478",
+    "verifica": "pubmed",
+    "id": "stobbe2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gryndler M, Cerná L, Bukovská P, Hršelová H, Jansa J. Tuber aestivum association with non-host roots. Mycorrhiza. 2014;24(8):603-10.",
+    "anno": "2014",
+    "doi": "10.1007/s00572-014-0580-9",
+    "pmid": "24756631",
+    "verifica": "pubmed",
+    "id": "gryndler2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Álvarez-Lafuente A, Benito-Matías LF, Peñuelas-Rubira JL, Suz LM. Multi-cropping edible truffles and sweet chestnuts: production of high-quality Castanea sativa seedlings inoculated with Tuber aestivum, its ecotype T. uncinatum, T. brumale, and T. macrosporum. Mycorrhiza. 2018;28(1):29-38.",
+    "anno": "2018",
+    "doi": "10.1007/s00572-017-0805-9",
+    "pmid": "29101543",
+    "verifica": "pubmed",
+    "id": "alvarezlafuente2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ori F, Menotta M, Leonardi M, Amicucci A, Zambonelli A, Covès H, et al. Synthesis and ultrastructural observation of arbutoid mycorrhizae of black truffles (Tuber melanosporum and T. aestivum). Mycorrhiza. 2020;30(6):715-723.",
+    "anno": "2020",
+    "doi": "10.1007/s00572-020-00985-5",
+    "pmid": "33079241",
+    "verifica": "pubmed",
+    "id": "ori2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tejedor-Calvo E, García-Barreda S, Sánchez S, Morte A, Siles-Sánchez MLN, Soler-Rivas C, et al. Application of Pressurized Liquid Extractions to Obtain Bioactive Compounds from Tuber aestivum and Terfezia claveryi. Foods. 2022;11(3):298.",
+    "anno": "2022",
+    "doi": "10.3390/foods11030298",
+    "pmid": "35159450",
+    "verifica": "pubmed",
+    "id": "tejedorcalvo2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tejedor-Calvo E, Marco P, Spègel P, Soler-Rivas C. Extraction and trapping of truffle flavoring compounds into food matrices using supercritical CO2. Food Res Int. 2023;164:112422.",
+    "anno": "2023",
+    "doi": "10.1016/j.foodres.2022.112422",
+    "pmid": "36737997",
+    "verifica": "pubmed",
+    "id": "tejedorcalvo2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ori F, Menotta M, Leonardi M, Amicucci A, Zambonelli A, Covès H, et al. Effect of slug mycophagy on Tuber aestivum spores. Fungal Biol. 2021;125(10):796-805.",
+    "anno": "2021",
+    "doi": "10.1016/j.funbio.2021.05.002",
+    "pmid": "34537175",
+    "verifica": "pubmed",
+    "id": "ori2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Segelke T, Schelm S, Ahlers C, Fischer M. Food Authentication: Truffle (Tuber spp.) Species Differentiation by FT-NIR and Chemometrics. Foods. 2020;9(7):922.",
+    "anno": "2020",
+    "doi": "10.3390/foods9070922",
+    "pmid": "32668805",
+    "verifica": "pubmed",
+    "id": "segelke2020-32668805"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Krösser D, Dreyer B, Siebels B, Voß H, Krisp C, Schlüter H. Investigation of the Proteomes of the Truffles Tuber albidum pico, T. aestivum, T. indicum, T. magnatum, and T. melanosporum. Int J Mol Sci. 2021;22(23):12999.",
+    "anno": "2021",
+    "doi": "10.3390/ijms222312999",
+    "pmid": "34884803",
+    "verifica": "pubmed",
+    "id": "krosser2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Strojnik L, Grebenc T, Ogrinc N. Species and geographic variability in truffle aromas. Food Chem Toxicol. 2020;142:111434.",
+    "anno": "2020",
+    "doi": "10.1016/j.fct.2020.111434",
+    "pmid": "32442473",
+    "verifica": "pubmed",
+    "id": "strojnik2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rivera CS, Blanco D, Marco P, Oria R, Venturini ME. Effects of electron-beam irradiation on the shelf life, microbial populations and sensory characteristics of summer truffles (Tuber aestivum) packaged under modified atmospheres. Food Microbiol. 2011;28(1):141-8.",
+    "anno": "2011",
+    "doi": "10.1016/j.fm.2010.09.008",
+    "pmid": "21056786",
+    "verifica": "pubmed",
+    "id": "rivera2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Schelm S, Siemt M, Pfeiffer J, Lang C, Tichy HV, Fischer M. Food Authentication: Identification and Quantitation of Different Tuber Species via Capillary Gel Electrophoresis and Real-Time PCR. Foods. 2020;9(4):501.",
+    "anno": "2020",
+    "doi": "10.3390/foods9040501",
+    "pmid": "32316117",
+    "verifica": "pubmed",
+    "id": "schelm2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Murat C, Kuo A, Barry KW, Clum A, Dockter RB, Fauchery L, et al. Draft Genome Sequence of Tuber borchii Vittad., a Whitish Edible Truffle. Genome Announc. 2018;6(25):e00537-18.",
+    "anno": "2018",
+    "doi": "10.1128/genomeA.00537-18",
+    "pmid": "29930051",
+    "verifica": "pubmed",
+    "id": "murat2018-29930051"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tomazeli EC, Alfaro M, Zambonelli A, Garde E, Pérez G, Jiménez I, et al. Transcriptome Metabolic Characterization of Tuber borchii SP1-A New Spanish Strain for In Vitro Studies of the Bianchetto Truffle. Int J Mol Sci. 2023;24(13):da-verificare (pagine non estratte dai metadati).",
+    "anno": "2023",
+    "doi": "10.3390/ijms241310981",
+    "pmid": "37446159",
+    "verifica": "pubmed",
+    "id": "tomazeli2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sisti D, Donati Zeppa S, Amicucci A, Vittori Antisari L, Vianello G, Puliga F, et al. The bianchetto truffle (Tuber borchii) a lead-resistant ectomycorrhizal fungus increases Quercus cerris phytoremediation potential. Environ Microbiol. 2022;24(12):6439-6452.",
+    "anno": "2022",
+    "doi": "10.1111/1462-2920.16273",
+    "pmid": "36325818",
+    "verifica": "pubmed",
+    "id": "sisti2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Picceri GG, Leonardi P, Iotti M, Gallo M, Baldi F, Zambonelli A, et al. Bacteria-produced ferric exopolysaccharide nanoparticles as iron delivery system for truffles (Tuber borchii). Appl Microbiol Biotechnol. 2018;102(3):1429-1441.",
+    "anno": "2018",
+    "doi": "10.1007/s00253-017-8615-8",
+    "pmid": "29189902",
+    "verifica": "pubmed",
+    "id": "picceri2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Leonardi P, Lugli F, Iotti M, Puliga F, Piana F, Gallo M, et al. Effects of biogenerated ferric hydroxides nanoparticles on truffle mycorrhized plants. Mycorrhiza. 2020;30(2-3):211-219.",
+    "anno": "2020",
+    "doi": "10.1007/s00572-020-00947-x",
+    "pmid": "32219547",
+    "verifica": "pubmed",
+    "id": "leonardi2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Leonardi P, Murat C, Puliga F, Iotti M, Zambonelli A. Ascoma genotyping and mating type analyses of mycorrhizas and soil mycelia of Tuber borchii in a truffle orchard established by mycelial inoculated plants. Environ Microbiol. 2020;22(3):964-975.",
+    "anno": "2020",
+    "doi": "10.1111/1462-2920.14777",
+    "pmid": "31393668",
+    "verifica": "pubmed",
+    "id": "leonardi2020b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li X, Zhang X, Yang M, Yan L, Kang Z, Xiao Y, et al. Tuber borchii Shapes the Ectomycorrhizosphere Microbial Communities of Corylus avellana. Mycobiology. 2019;47(2):180-190.",
+    "anno": "2019",
+    "doi": "10.1080/12298093.2019.1615297",
+    "pmid": "31448138",
+    "verifica": "pubmed",
+    "id": "li2019-31448138"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ori F, Leonardi M, Puliga F, Lancellotti E, Pacioni G, Iotti M, et al. Ectomycorrhizal Fungal Community and Ascoma Production in a Declining Tuber borchii Plantation. J Fungi (Basel). 2023;9(6):da-verificare (pagine non estratte dai metadati).",
+    "anno": "2023",
+    "doi": "10.3390/jof9060678",
+    "pmid": "37367614",
+    "verifica": "pubmed",
+    "id": "ori2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mrak T, Grebenc T, Friedrich S, Münzenberger B. Description, identification, and growth of Tuber borchii Vittad. mycorrhized Pinus sylvestris L. seedlings on different lime contents. Mycorrhiza. 2024;34(1-2):85-94.",
+    "anno": "2024",
+    "doi": "10.1007/s00572-023-01135-3",
+    "pmid": "38236414",
+    "verifica": "pubmed",
+    "id": "mrak2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lancellotti E, Iotti M, Zambonelli A, Franceschini A. Characterization of Tuber borchii and Arbutus unedo mycorrhizas. Mycorrhiza. 2014;24(6):481-486.",
+    "anno": "2014",
+    "doi": "10.1007/s00572-014-0564-9",
+    "pmid": "24535602",
+    "verifica": "pubmed",
+    "id": "lancellotti2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen CC, Nargotra P, Kuo CH, Liu YC. High-Molecular-Weight Exopolysaccharides Production from Tuber borchii Cultivated by Submerged Fermentation. Int J Mol Sci. 2023;24(5):4875.",
+    "anno": "2023",
+    "doi": "10.3390/ijms24054875",
+    "pmid": "36902305",
+    "verifica": "pubmed",
+    "id": "chen2023-36902305"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shah N, Marathe SJ, Della Croce D, Ciardi M, Longo V, Arvay J, et al. An investigation of the antioxidant potential and bioaccumulated minerals in Tuber borchii and Tuber maculatum mycelia obtained by submerged fermentation. Arch Microbiol. 2021;204(1):64.",
+    "anno": "2021",
+    "doi": "10.1007/s00203-021-02717-5",
+    "pmid": "34940905",
+    "verifica": "pubmed",
+    "id": "shah2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Sommer K, Krauß S, Vetter W. Differentiation of European and Chinese Truffle (Tuber sp.) Species by Means of Sterol Fingerprints. J Agric Food Chem. 2020;68(49):14393-14401.",
+    "anno": "2020",
+    "doi": "10.1021/acs.jafc.0c06011",
+    "pmid": "33138362",
+    "verifica": "pubmed",
+    "id": "sommer2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Carinci E, Castelli S, Vitiello L, Pennesi A, Amicucci A, Zambonelli A, et al. Antiproliferative and Pro-Apoptotic Effects of Tuber borchii Extracts on Human Colorectal Cancer Cells via p53-Dependent Pathway Activation. Metabolites. 2025;15(12):da-verificare (pagine non estratte dai metadati).",
+    "anno": "2025",
+    "doi": "10.3390/metabo15120796",
+    "pmid": "41441038",
+    "verifica": "pubmed",
+    "id": "carinci2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Aiello V, Lupacchini L, Belli M, Cristina M, Sansone L, Di Marco G, et al. Tuber borchii Extracts Buffer Galactose-Induced Skeletal Muscle Sarcopenia in C2C12 Myotubes. Nutrients. 2026;18(15):da-verificare (pagine non estratte dai metadati).",
+    "anno": "2026",
+    "doi": "10.3390/nu18152427",
+    "pmid": "42588050",
+    "verifica": "pubmed",
+    "id": "aiello2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Reddy SD, Siva B, Kumar K, Babu VSP, et al. Comprehensive Analysis of Secondary Metabolites in Usnea longissima (Lichenized Ascomycetes, Parmeliaceae) Using UPLC-ESI-QTOF-MS/MS and Pro-Apoptotic Activity of Barbatic Acid. Molecules. 2019;24(12):2270.",
+    "anno": "2019",
+    "doi": "10.3390/molecules24122270",
+    "pmid": "31216770",
+    "verifica": "pubmed",
+    "id": "reddy2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang Y, Wang J, Cheong YH, Hur JS. Three New Non-reducing Polyketide Synthase Genes from the Lichen-Forming Fungus Usnea longissima. Mycobiology. 2014;42(1):34-40.",
+    "anno": "2014",
+    "doi": "10.5941/MYCO.2014.42.1.34",
+    "pmid": "24808732",
+    "verifica": "pubmed",
+    "id": "wang2014-24808732"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kwong SP, Huang Z, Ji L, Wang C. PORIMIN: The key to (+)-Usnic acid-induced liver toxicity and oncotic cell death in normal human L02 liver cells. J Ethnopharmacol. 2021;270:113873.",
+    "anno": "2021",
+    "doi": "10.1016/j.jep.2021.113873",
+    "pmid": "33485970",
+    "verifica": "pubmed",
+    "id": "kwong2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu X, Guo Q, Su G, Yang A, et al. Usnic Acid Derivatives with Cytotoxic and Antifungal Activities from the Lichen Usnea longissima. J Nat Prod. 2016;79(5):1373-1380.",
+    "anno": "2016",
+    "doi": "10.1021/acs.jnatprod.6b00109",
+    "pmid": "27186821",
+    "verifica": "pubmed",
+    "id": "yuX2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang A, Huang H, Xie J, Tian Y, Wang L, Liu D, et al. Interfering with the AKT/mTOR/STAT3/ID1 signaling axis with usenamine A restrains the proliferative and invasive potential of human hepatocellular carcinoma cells. Chin Med. 2024;19(1):4.",
+    "anno": "2024",
+    "doi": "10.1186/s13020-023-00875-w",
+    "pmid": "38183094",
+    "verifica": "pubmed",
+    "id": "yang2024-38183094"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Odabasoglu F, Yildirim OS, Aygun H, Halici Z, Halici M, Erdogan F, et al. Diffractaic acid, a novel proapoptotic agent, induces with olive oil both apoptosis and antioxidative systems in Ti-implanted rabbits. Eur J Pharmacol. 2012;674(2-3):171-178.",
+    "anno": "2012",
+    "doi": "10.1016/j.ejphar.2011.11.019",
+    "pmid": "22119377",
+    "verifica": "pubmed",
+    "id": "odabasoglu2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang T, Shen C, Guo F, Zhao Y, Wang J, Sun K, et al. Characterization of a polysaccharide from the medicinal lichen, Usnea longissima, and its immunostimulating effect in vivo. Int J Biol Macromol. 2021;181:672-682.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2021.03.183",
+    "pmid": "33798588",
+    "verifica": "pubmed",
+    "id": "wang2021-33798588"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang Z, Hu Y, Yue P, Luo H, Li Q, Li H, et al. Physicochemical Properties and Skin Protection Activities of Polysaccharides from Usnea longissima by Graded Ethanol Precipitation. ACS Omega. 2021;6(38):25010-25018.",
+    "anno": "2021",
+    "doi": "10.1021/acsomega.1c04163",
+    "pmid": "34604681",
+    "verifica": "pubmed",
+    "id": "yang2021-34604681"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mammadov R, Suleyman B, Altuner D, Demirci E, et al. Effect of ethyl acetate extract of usnea longissima on esophagogastric adenocarcinoma in rats. Acta Cir Bras. 2019;34(3):e201900305.",
+    "anno": "2019",
+    "doi": "10.1590/s0102-865020190030000005",
+    "pmid": "30892391",
+    "verifica": "pubmed",
+    "id": "mammadov2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Azizuddin, Imran S, Choudhary MI. In vivo anti-inflammatory and anti-platelet aggregation activities of longissiminone A, isolated from Usnea longissima. Pak J Pharm Sci. 2017;30(4):1213-1217.",
+    "anno": "2017",
+    "pmid": "29039316",
+    "verifica": "pubmed",
+    "id": "azizuddin2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Emsen B, Ozdemir O, Engin T, Togar B, et al. Inhibition of growth of U87MG human glioblastoma cells by Usnea longissima Ach. An Acad Bras Cienc. 2019;91(3):e20180994.",
+    "anno": "2019",
+    "doi": "10.1590/0001-3765201920180994",
+    "pmid": "31596391",
+    "verifica": "pubmed",
+    "id": "emsen2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mapari SV, Gaikwad SB, Sutar RR, Khare R, Patil RM, Behera BC. Anticancer activity of lichen-derived compounds against triple-negative breast cancer: integrated in vitro evaluation, network pharmacology, molecular docking, and KEGG pathway analysis. Naunyn Schmiedebergs Arch Pharmacol. 2026;399(14):22917-22943.",
+    "anno": "2026",
+    "doi": "10.1007/s00210-026-05794-9",
+    "pmid": "42603184",
+    "verifica": "pubmed",
+    "id": "mapari2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Das S, Biradar S, Jabin R, Datta S, Yasmin F, et al. In-silico inquest reveal the efficacy of Usnea longissima ach. (A tropical Lichen) against ovarian cancer. In Silico Pharmacol. 2025;13(2):116.",
+    "anno": "2025",
+    "doi": "10.1007/s40203-025-00408-3",
+    "pmid": "40814697",
+    "verifica": "pubmed",
+    "id": "das2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kwong SP, Wang H, Shi L, Huang Z, et al. Identification of photodegraded derivatives of usnic acid with improved toxicity profile and UVA/UVB protection in normal human L02 hepatocytes and epidermal melanocytes. J Photochem Photobiol B. 2020;205:111814.",
+    "anno": "2020",
+    "doi": "10.1016/j.jphotobiol.2020.111814",
+    "pmid": "32092663",
+    "verifica": "pubmed",
+    "id": "kwong2020-32092663"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Linzer RE, Otrosina WJ, Gonthier P, Bruhn J, Laflamme G, Bussières G, et al. Inferences on the phylogeography of the fungal pathogen Heterobasidion annosum, including evidence of interspecific horizontal genetic transfer and of human-mediated, long-range dispersal. Mol Phylogenet Evol. 2008;46(3):844-62.",
+    "anno": "2008",
+    "doi": "10.1016/j.ympev.2007.12.010",
+    "pmid": "18243021",
+    "verifica": "pubmed",
+    "id": "linzer2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Baral B, Kovalchuk A, Asiegbu FO. Genome organisation and expression profiling of ABC protein-encoding genes in Heterobasidion annosum s.l. complex. Fungal Biol. 2016;120(3):376-84.",
+    "anno": "2016",
+    "doi": "10.1016/j.funbio.2015.11.005",
+    "pmid": "26895866",
+    "verifica": "pubmed",
+    "id": "baral2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Prieto-Recio C, Romeralo C, Bezos D, Martín-García J, Martínez-Álvarez P, Botella L, et al. First Report of Heterobasidion annosum on Pinus pinaster in Spain. Plant Dis. 2012;96(5):770.",
+    "anno": "2012",
+    "doi": "10.1094/PDIS-10-11-0890-PDN",
+    "pmid": "30727562",
+    "verifica": "pubmed",
+    "id": "prietorecio2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Põldmaa K, Bills G, Lewis DP, Tamm H. Taxonomy of the Sphaerostilbella broomeana-group (Hypocreales, Ascomycota). Mycol Prog. 2019;18(1-2):77-89.",
+    "anno": "2019",
+    "doi": "10.1007/s11557-018-01468-w",
+    "pmid": "31662730",
+    "verifica": "pubmed",
+    "id": "poldmaa2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Horlacher N, Nachtigall J, Schulz D, Süssmuth RD, Hampp R, Fiedler HP, et al. Biotransformation of the fungal phytotoxin fomannoxin by soil streptomycetes. J Chem Ecol. 2013;39(7):931-41.",
+    "anno": "2013",
+    "doi": "10.1007/s10886-013-0290-3",
+    "pmid": "23674123",
+    "verifica": "pubmed",
+    "id": "horlacher2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sonnenbichler J, Dietrich J, Schäfer W, Zetl I. Secondary fungal metabolites and their biological activities, IV. Synthesis of compounds with structural similarities to the toxic metabolites of the pathogenic fungus Heterobasidion annosum and investigation of their antibiotic activities. Biol Chem Hoppe Seyler. 1993;374(11):1047-55.",
+    "anno": "1993",
+    "doi": "10.1515/bchm3.1993.374.7-12.1047",
+    "pmid": "8292264",
+    "verifica": "pubmed",
+    "id": "sonnenbichler1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sonnenbichler J, Bliestle IM, Peipp H, Holdenrieder O. Secondary fungal metabolites and their biological activities, I. Isolation of antibiotic compounds from cultures of Heterobasidion annosum synthesized in the presence of antagonistic fungi or host plant cells. Biol Chem Hoppe Seyler. 1989;370(12):1295-303.",
+    "anno": "1989",
+    "doi": "10.1515/bchm3.1989.370.2.1295",
+    "pmid": "2695116",
+    "verifica": "pubmed",
+    "id": "sonnenbichler1989"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sadowska A, Zapora E, Sawicka D, Niemirowicz-Laskowska K, Surażyński A, Sułkowska-Ziaja K, et al. Heterobasidion annosum Induces Apoptosis in DLD-1 Cells and Decreases Colon Cancer Growth in In Vivo Model. Int J Mol Sci. 2020;21(10):3447 (numero articolo ricavato dal DOI; pagine non presenti nei metadati).",
+    "anno": "2020",
+    "doi": "10.3390/ijms21103447",
+    "pmid": "32414138",
+    "verifica": "pubmed",
+    "id": "sadowska2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sadowska A, Sawicka D, Godlewska K, Guzińska-Ustymowicz K, Zapora E, Sokołowska E, et al. Beneficial Proapoptotic Effect of Heterobasidion Annosum Extract in Colorectal Cancer Xenograft Mouse Model. Molecules. 2023;28(3):1352 (numero articolo ricavato dal DOI; pagine non presenti nei metadati).",
+    "anno": "2023",
+    "doi": "10.3390/molecules28031352",
+    "pmid": "36771018",
+    "verifica": "pubmed",
+    "id": "sadowska2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hansson D, Menkis A, Himmelstrand K, Thelander M, Olson K, Stenlid J, et al. Sesquiterpenes from the conifer root rot pathogen Heterobasidion occidentale. Phytochemistry. 2012;82:158-65.",
+    "anno": "2012",
+    "doi": "10.1016/j.phytochem.2012.06.024",
+    "pmid": "22831894",
+    "verifica": "pubmed",
+    "id": "hansson2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Adriaensen K, Vangronsveld J, Colpaert JV. Zinc-tolerant Suillus bovinus improves growth of Zn-exposed Pinus sylvestris seedlings. Mycorrhiza. 2006;16(8):553-558.",
+    "anno": "2006",
+    "doi": "10.1007/s00572-006-0072-7",
+    "pmid": "17033817",
+    "verifica": "pubmed",
+    "id": "adriaensen2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sun X, Zhao Y, Ding G. Morphogenesis and metabolomics reveal the compatible relationship among Suillus bovinus, Phialocephala fortinii, and their co-host, Pinus massoniana. Microbiol Spectr. 2023;11(5):e0145323.",
+    "anno": "2023",
+    "doi": "10.1128/spectrum.01453-23",
+    "pmid": "37676026",
+    "verifica": "pubmed",
+    "id": "sun2023-37676026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li D, Yuan G, Sun X. Unravelling the complex relationship between Suillus bovinus and Gomphidius roseus through investigation of their sporocarps in Pinus massoniana forests. BMC Microbiol. 2025;25(1):170.",
+    "anno": "2025",
+    "doi": "10.1186/s12866-025-03881-0",
+    "pmid": "40133810",
+    "verifica": "pubmed",
+    "id": "li2025b-40133810"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tan Q, You L, Hao C, Wang J, Liu Y. Effects of four bolete species on ectomycorrhizae formation and development in Pinus thunbergii and Quercus acutissima. BMC Ecol Evol. 2024;24(1):54.",
+    "anno": "2024",
+    "doi": "10.1186/s12862-024-02239-w",
+    "pmid": "38664655",
+    "verifica": "pubmed",
+    "id": "tan2024-38664655"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Z, Fan S, Wang X, Wang LA, Lv J, Zhang J. Extraction Optimization and Characterization of Antioxidant Polysaccharides From Suillus bovinus. Food Sci Nutr. 2025;13(9):e70995.",
+    "anno": "2025",
+    "doi": "10.1002/fsn3.70995",
+    "pmid": "40979573",
+    "verifica": "pubmed",
+    "id": "li2025-40979573"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang YT, Onose J, Abe N, Yoshikawa K. In vitro inhibitory effects of pulvinic acid derivatives isolated from Chinese edible mushrooms, Boletus calopus and Suillus bovinus, on cytochrome P450 activity. Biosci Biotechnol Biochem. 2009;73(4):855-60.",
+    "anno": "2009",
+    "doi": "10.1271/bbb.80759",
+    "pmid": "19352038",
+    "verifica": "pubmed",
+    "id": "huang2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xiong M, Yang X, Yao L, Li Z, Zhang J, Lv J. Bioassay-guided isolation of three new alkaloids from Suillus bovinus and preliminary mechanism against ginseng root rot. Front Microbiol. 2024;15:1408013.",
+    "anno": "2024",
+    "doi": "10.3389/fmicb.2024.1408013",
+    "pmid": "38756729",
+    "verifica": "pubmed",
+    "id": "xiong2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yamaguchi T, Sasaki H, Yatsu G, Koyama K, Kinoshita K. Meroterpenoids with BACE1-inhibitory activity from the fruiting bodies of Suillus bovinus and Boletinus cavipes. J Nat Med. 2025;79(1):233-241.",
+    "anno": "2025",
+    "doi": "10.1007/s11418-024-01862-7",
+    "pmid": "39614969",
+    "verifica": "pubmed",
+    "id": "yamaguchi2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo YJ, Deng GF, Xu XR, Wu S, Li S, Xia EQ, Li F, Chen F, Ling WH, Li HB. Antioxidant capacities, phenolic compounds and polysaccharide contents of 49 edible macro-fungi. Food Funct. 2012;3(11):1195-205.",
+    "anno": "2012",
+    "doi": "10.1039/c2fo30110e",
+    "pmid": "22868715",
+    "verifica": "pubmed",
+    "id": "guo2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lei H, Nie GZ, Fu XJ, Mou HY, Zhu QR, Chen SW, Zhang D, Luo Y. Fatty Acid Determination and Activity Evaluation of Wild Higher Fungi from Southern Sichuan, China. Int J Med Mushrooms. 2025;27(9):47-60.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2025059030",
+    "pmid": "40743717",
+    "verifica": "pubmed",
+    "id": "lei2025-40743717"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Saba M, Falandysz J, Nnorom IC. Mercury bioaccumulation by Suillus bovinus mushroom and probable dietary intake with the mushroom meal. Environ Sci Pollut Res Int. 2016;23(14):14549-59.",
+    "anno": "2016",
+    "doi": "10.1007/s11356-016-6558-8",
+    "pmid": "27068912",
+    "verifica": "pubmed",
+    "id": "saba2016-27068912"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mleczek M, Niedzielski P, Kalač P, Siwulski M, Rzymski P, Gąsecka M. Levels of platinum group elements and rare-earth elements in wild mushroom species growing in Poland. Food Addit Contam Part A Chem Anal Control Expo Risk Assess. 2016;33(1):86-94.",
+    "anno": "2016",
+    "doi": "10.1080/19440049.2015.1114684",
+    "pmid": "26515437",
+    "verifica": "pubmed",
+    "id": "mleczek2016"
   }
 ]

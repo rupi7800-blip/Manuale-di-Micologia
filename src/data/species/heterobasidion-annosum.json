@@ -1,0 +1,184 @@
+{
+  "nomeScientifico": "Heterobasidion annosum",
+  "autoreTassonomico": "(Fr.) Bref.",
+  "famiglia": "da confermare",
+  "sinonimi": [
+    {
+      "nome": "Fomes annosus",
+      "nota": "Sinonimo storico (Fr.) Cooke; le ricerche con questo nome danno soprattutto articoli del 1946-1984 senza riassunto."
+    },
+    {
+      "nome": "Spiniger meineckellum",
+      "nota": "Forma asessuata (anamorfo)."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Root rot fungus",
+      "Butt rot fungus"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Complesso di specie (sensu lato). H. parviporum, H. irregulare, H. abietinum e H. occidentale non sono H. annosum in senso stretto e i loro dati (compresi i sesquiterpeni di H. occidentale) non sono attribuiti a questa scheda. I due studi antitumorali non indicano quale specie del complesso sia stata usata.",
+  "fontiNota": [
+    "linzer2008",
+    "baral2016",
+    "prietorecio2012",
+    "poldmaa2019"
+  ],
+  "sintesi": "Patogeno forestale delle conifere, causa di marciume radicale e del tronco in Eurasia e Nord America. Non è un fungo commestibile né ha usi tradizionali. Gli unici dati medici sono due studi preclinici dello stesso gruppo: un estratto metanolico riduce cellule di tumore del colon DLD-1 e la crescita di xenotrapianti nel topo, anche con 5-fluorouracile. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Patogeno di conifere in foreste boreali e temperate dell'emisfero nord.",
+    "substrato": "Legno di conifere; provoca marciume radicale e del tronco; cresce anche su legno di pino.",
+    "distribuzione": "Eurasia e Nord America; origine eurasiatica ipotizzata, con diffusione in Europa occidentale e nel Nord America orientale; segnalato su Pinus pinaster in Spagna.",
+    "coltivazione": "Nessun dato di coltivazione per uso alimentare o medicinale."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio o colture",
+      "nota": "Estratto metanolico usato negli studi su topi e cellule; la parte del fungo non è specificata nei riassunti."
+    }
+  ],
+  "forme": [
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso in nessuna tradizione; non è descritto come commestibile.",
+    "Nomi comuni in italiano, cinese e giapponese non confermati da fonti; famiglia da confermare.",
+    "Studi sull'uomo: nessuno.",
+    "Oncologia: solo due studi preclinici dello stesso gruppo, senza numero di animali né dosi nei riassunti.",
+    "Meccanismi: nessun bersaglio molecolare identificato; sono misurati marcatori dell'apoptosi.",
+    "Sicurezza: tossicità umana e allergia non documentate."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Fomannoxin",
+        "classe": "Benzoidrofurano (fitotossina)",
+        "note": "Metabolita tossico prodotto dal fungo; tossico per le piante e inibitore di basidiomiceti; trasformato da streptomiceti del suolo.",
+        "fonti": [
+          "horlacher2013"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Fomajorin S",
+        "classe": "Metabolita tossico",
+        "note": "Citato come metabolita tossico del fungo; la struttura essenziale per la tossicità è un acido indan-2-carbossilico.",
+        "fonti": [
+          "sonnenbichler1993"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Metaboliti antibiotici di antagonismo",
+        "classe": "Metaboliti secondari",
+        "note": "Prodotti in presenza di funghi antagonisti o di cellule vegetali, con attività su altri funghi, E. coli e cellule di Picea abies e Nicotiana tabacum.",
+        "fonti": [
+          "sonnenbichler1989"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto metanolico riduce vitalità e proliferazione delle cellule DLD-1 in modo dose-dipendente ed è emocompatibile in provetta; nei topi con xenotrapianto la combinazione con 5-fluorouracile aumenta caspasi-8 e p53 e riduce survivina e Bcl-2. Nessun bersaglio molecolare identificato; marcatori misurati: caspasi-8, p53, survivina, Bcl-2. Modello: provetta e topo, estratto.",
+        "fonti": [
+          "sadowska2020",
+          "sadowska2023"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con xenotrapianto di cellule DLD-1 di cancro del colon e estratto metanolico: minore tendenza alla crescita tumorale e tossicità acuta da lieve a moderata. Numero di animali e dosi non riportati.",
+        "fonti": [
+          "sadowska2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con xenotrapianto DLD-1 con estratto, 5-fluorouracile o combinazione: volume tumorale più basso con 5-fluorouracile e/o estratto. Numero di animali e dosi non riportati.",
+        "fonti": [
+          "sadowska2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto su cellule DLD-1 (carcinoma del colon umano): riduce in modo dose-dipendente vitalità e proliferazione ed è emocompatibile; la composizione non è quantificata nel riassunto.",
+        "fonti": [
+          "sadowska2020"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un estratto metanolico riduce cellule di tumore del colon in provetta e la crescita di xenotrapianti nel topo, anche con 5-fluorouracile; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "sadowska2020",
+          "sadowska2023"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'uomo.",
+      "I due studi antitumorali sono dello stesso gruppo e non specificano la specie del complesso.",
+      "Le tossine note (fomannoxin e altri) agiscono su piante, funghi e muschi, non su mammiferi."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Non è un fungo commestibile e nessuna fonte descrive uso alimentare o medicinale nell'uomo. Tossicità acuta da lieve a moderata dell'estratto nel topo.",
+    "controindicazioni": [
+      {
+        "testo": "Nessun uso alimentare o medicinale documentato; non è descritto come commestibile.",
+        "fonti": []
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "L'estratto è stato combinato con il 5-fluorouracile nel topo senza dati di sicurezza della combinazione nel riassunto.",
+        "fonti": [
+          "sadowska2023"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Tossicità acuta da lieve a moderata nel topo con estratto metanolico; dosi e parametri non riportati.",
+        "fonti": [
+          "sadowska2020"
+        ]
+      },
+      {
+        "testo": "Fitotossicità di fomannoxin e altri metaboliti su piante, funghi e muschi; non documentata su mammiferi.",
+        "fonti": [
+          "horlacher2013",
+          "hansson2012"
+        ]
+      }
+    ],
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini"
+  ],
+  "slug": "heterobasidion-annosum"
+}

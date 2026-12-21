@@ -1,0 +1,188 @@
+{
+  "nomeScientifico": "Tuber borchii",
+  "autoreTassonomico": "Vittad.",
+  "famiglia": "Tuberaceae",
+  "sinonimi": [
+    {
+      "nome": "Tuber albidum",
+      "nota": "Due studi chiamano il bianchetto «T. albidum Pico»; le fonti che usano T. borchii non dichiarano la sinonimia: da confermare con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "Bianchetto"
+    ],
+    "en": [
+      "Bianchetto truffle",
+      "Whitish edible truffle"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il bianchetto è più economico di T. magnatum e si distingue con marcatori volatili, profili di steroli, proteomica e PCR. In coltivazione può essere sostituito da T. maculatum e T. rufum. Dati su altre specie di Tuber o su Tirmania non sono attribuiti a questa scheda.",
+  "fontiNota": [
+    "schelm2020",
+    "krosser2021",
+    "murat2018-29930051",
+    "tomazeli2023",
+    "sisti2022",
+    "picceri2018",
+    "leonardi2020",
+    "leonardi2020b",
+    "li2019-31448138",
+    "ori2023",
+    "mrak2024",
+    "lancellotti2014"
+  ],
+  "sintesi": "Tartufo ipogeo ectomicorrizico europeo, il «bianchetto», coltivato con piante micorrizate di querce, nocciolo e pini. Non ha usi tradizionali documentati. Il solo dato biologico di rilievo è di provetta: estratti riducono la proliferazione di cellule di tumore del colon HCT 116 per apoptosi, e due estratti agiscono su miotubi in un modello di sarcopenia. Nessuno studio sull'animale o sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico ipogeo; le fonti descrivono ascomi e micorrize, non un habitat selvatico dettagliato.",
+    "substrato": "Simbionte di radici di alberi e arbusti: querce (Quercus cerris, Q. robur), nocciolo, pini (Pinus sylvestris, P. pinea) e corbezzolo.",
+    "distribuzione": "Ubiquitario in Europa e coltivato anche fuori Europa; tollera suoli calcarei.",
+    "coltivazione": "Impianti con piante micorrizate in vivaio e in campo; in un impianto fuori dall'areale naturale la produzione è calata e altre specie (T. maculatum, T. rufum) possono sostituirlo."
+  },
+  "partiUsate": [
+    {
+      "parte": "Ascomi (corpi fruttiferi)",
+      "nota": "Proteine e estratti testati in provetta."
+    },
+    {
+      "parte": "Micelio in fermentazione sommersa",
+      "nota": "Esopolisaccaridi, polisaccaridi intracellulari ed estratti metanolici."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso né testo classico trovato nelle fonti lette.",
+    "Nomi in cinese e giapponese non confermati da fonti.",
+    "Studi sull'animale e sull'uomo: nessuno.",
+    "Oncologia: un solo studio in provetta su un tipo di cellule; nessun dato sull'animale.",
+    "Meccanismi: nessun bersaglio molecolare identificato, solo marcatori misurati.",
+    "Sicurezza: nessun dato di tossicità umana, dose o esposizione."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Esopolisaccaridi con β-(1→3)-glucano",
+        "classe": "Polisaccaridi",
+        "note": "Identificato con FTIR nell'esopolisaccaride del micelio in fermentazione sommersa; attività biologiche non testate nello studio.",
+        "fonti": [
+          "chen2023-36902305"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici e flavonoidi del micelio",
+        "classe": "Fenoli",
+        "note": "Contenuto variabile con tempo di fermentazione; attività antiossidante in provetta corrispondente al contenuto fenolico; confronto con T. maculatum.",
+        "fonti": [
+          "shah2021"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Profilo di steroli (ergosterolo, brassicasterolo e steroli minori)",
+        "classe": "Steroli",
+        "note": "Distingue le specie di Tuber; non è un composto con attività documentata.",
+        "fonti": [
+          "sommer2020"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti riducono la proliferazione di cellule HCT 116 per apoptosi. Nessun bersaglio molecolare identificato; marcatori misurati: caspasi 3 e 9, p53 nucleare, geni PUMA e NOXA, p-ERK1/2. Concentrazioni e tempi non riportati nel riassunto. Modello: provetta, estratto.",
+        "fonti": [
+          "carinci2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Due estratti su miotubi C2C12 esposti a D-galattosio (modello di sarcopenia) aumentano la sintesi proteica e riducono MuRF1. Nessun bersaglio molecolare identificato; marcatore misurato: MuRF1. Modello: provetta, estratti.",
+        "fonti": [
+          "aiello2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti su cellule HCT 116 (tumore del colon): minore proliferazione per apoptosi; concentrazioni e tempi non riportati.",
+        "fonti": [
+          "carinci2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Due estratti su miotubi C2C12 con D-galattosio: miotubi più spessi e con area trasversale maggiore; riassunto troncato nelle conclusioni.",
+        "fonti": [
+          "aiello2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Micelio di T. borchii e T. maculatum in fermentazione sommersa: attività antiossidante e assenza di tossicità e antimutagenicità nel lievito; possibile uso nutraceutico, da confermare.",
+        "fonti": [
+          "shah2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti riducono la proliferazione di cellule di tumore del colon in provetta, con apoptosi; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "carinci2025"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Fonti lette solo come riassunto; un riassunto è troncato.",
+      "Nessuno studio sull'animale o sull'uomo.",
+      "La sinonimia con T. albidum non è confermata da una fonte tassonomica."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun effetto avverso umano documentato; il solo dato di tossicità è di provetta (assenza di tossicità nel lievito).",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con tartufi di maggior valore o con altre specie: riconoscimento con marcatori volatili, steroli, proteomica e PCR.",
+        "fonti": [
+          "schlumpberger2024",
+          "sommer2020",
+          "krosser2021",
+          "schelm2020"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso umano documentato; assenza di tossicità nel lievito in provetta.",
+        "fonti": [
+          "shah2021"
+        ]
+      }
+    ],
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "beta-glucani",
+    "fenoli",
+    "steroli"
+  ],
+  "slug": "tuber-borchii"
+}
