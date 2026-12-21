@@ -43,7 +43,7 @@
     "Quadro normativo: non descritto dalle fonti PubMed; da verificare con le autorità. Il manuale non presenta questi funghi come leciti.",
     "Dati su P. cubensis: pochi studi sull'uomo sul fungo intero; dimensioni dell'effetto di un RCT di microdosaggio non lette.",
     "Nomi italiano, cinese e giapponese; autore e famiglia: non confermati.",
-    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
+    "Meccanismi: un solo studio sull'uomo (Vollenweider 1998); gli altri dati vengono da provetta o animale e sono letti solo come riassunto."
   ],
   "ricerca": {
     "composti": [
@@ -93,19 +93,19 @@
         ]
       },
       {
-        "testo": "Nei ratti con trauma cranico cronico (modello animale), una singola iniezione di psilocibina purificata (1 mg/kg) ripristina il legame del recettore 5-HT2A misurato con PET e riduce il numero di cellule microgliali; il trauma riduceva il legame 5-HT2A. Il riassunto non include antagonisti, quindi il ruolo causale del recettore non è dimostrato. Bersagli molecolari: recettore 5-HT2A.",
+        "testo": "Nei ratti con trauma cranico cronico (modello animale), una singola iniezione di psilocibina purificata ripristina il legame del recettore 5-HT2A misurato con PET e riduce il numero di cellule microgliali; il trauma riduceva il legame 5-HT2A. Il riassunto non include antagonisti, quindi il ruolo causale del recettore non è dimostrato. Bersagli molecolari: recettore 5-HT2A.",
         "fonti": [
           "allen2026"
         ]
       },
       {
-        "testo": "Nei topi sottoposti a separazione materna precoce (modello animale), l'estratto di P. cubensis (20 mg/kg per via intraperitoneale) riporta l'espressione e la metilazione di Slc6a4 e Nr3c1 nell'ippocampo verso i valori di controllo. Il riassunto non dimostra un legame diretto del composto con il trasportatore della serotonina. Bersagli molecolari: trasportatore della serotonina SLC6A4 (espressione e metilazione del gene), recettore dei glucocorticoidi NR3C1 (espressione e metilazione del gene).",
+        "testo": "Nei topi sottoposti a separazione materna precoce (modello animale), l'estratto di alcaloidi di P. cubensis (per iniezione) riporta l'espressione e la metilazione di Slc6a4 e Nr3c1 nell'ippocampo verso i valori di controllo. Il riassunto non dimostra un legame diretto del composto con il trasportatore della serotonina. Geni studiati (espressione e metilazione): Slc6a4 (trasportatore della serotonina) e Nr3c1 (recettore dei glucocorticoidi); nessun bersaglio molecolare dimostrato.",
         "fonti": [
           "jasemi2025"
         ]
       },
       {
-        "testo": "In provetta, su cardiomiociti H9C2, estratti acquosi di P. cubensis (la fonte li confronta con quelli di Panaeolus cyanescens, con estratti separati) non aggravano l'ipertrofia indotta dall'endotelina-1 e proteggono dal danno e dalla morte cellulare indotti dal TNF-α. Il bersaglio a monte non è nel riassunto, quindi il bersaglio resta vuoto.",
+        "testo": "In provetta, su cardiomiociti H9C2, estratti acquosi di P. cubensis (la fonte li confronta con quelli di Panaeolus cyanescens, con estratti separati) non aggravano l'ipertrofia indotta dall'endotelina-1 e proteggono dal danno e dalla morte cellulare indotti dal TNF-α. Nessun bersaglio molecolare è indicato nel riassunto; il dato in provetta non va confuso con il rischio cardiaco descritto nell'uomo.",
         "fonti": [
           "nkadimeng2020"
         ]
@@ -242,8 +242,7 @@
         "testo": "Rischio di tossicità serotoninergica con farmaci serotoninergici (SSRI, MAO-inibitori e altri): le fonti lo trattano solo in termini generali. Interazioni con litio e tramadolo non trovate nelle fonti: non si può escludere il rischio. Parlarne con il medico.",
         "fonti": [
           "malcolm2022"
-        ],
-        "onco": true
+        ]
       }
     ],
     "effettiAvversi": [
@@ -268,7 +267,7 @@
         ]
       }
     ],
-    "note": "Scambio con specie pericolose: Galerina marginata (amatossine, potenzialmente mortale), Cortinarius orellanus e specie vicine (orellanina, insufficienza renale), Panaeolus subbalteatus (avvelenamenti con triptamine) e Inocybe: elenco dai riassunti letti (Akata 2020, Diaz 2021, Horn 1997, Short 1980, Yao 2024, Tuğcan 2025): descrivono i singoli avvelenamenti, non il confronto morfologico con Psilocybe. Un prodotto a base di cioccolato con funghi ha causato esposizioni soprattutto in giovani. Il contenuto di psilocibina nei prodotti non è stato verificato. Normativa: non descritta dalle fonti; da verificare."
+    "note": "Scambio con specie pericolose: Galerina marginata (amatossine, potenzialmente mortale), Cortinarius orellanus e specie vicine (orellanina, insufficienza renale), Panaeolus subbalteatus (avvelenamenti con triptamine) e Inocybe: elenco dai riassunti letti (le singole fonti non sono riportate in questa scheda): descrivono i singoli avvelenamenti, non il confronto morfologico con Psilocybe. Un prodotto a base di cioccolato con funghi ha causato esposizioni soprattutto in giovani. Il contenuto di psilocibina nei prodotti non è stato verificato. Normativa: non descritta dalle fonti; da verificare."
   },
   "termini": [
     "psilocibina"

@@ -142,14 +142,16 @@
       {
         "testo": "Il composto fisione, sinonimo della parietina secondo Gauslaa e Ustvedt (2003), in provetta su cellule HeLa attiva le caspasi 3/7 e riduce Bcl-2, con specie reattive dell'ossigeno e autofagia. Il riassunto non dice da quale fonte derivi il fisione e non nomina X. parietina: il dato non è attribuibile al lichene. Bersagli molecolari: Bcl-2, caspasi 3/7.",
         "fonti": [
-          "trybus2021"
+          "trybus2021",
+          "gauslaa2003"
         ],
         "onco": true
       },
       {
         "testo": "Il fisione, sinonimo della parietina (fonte non riportata nel riassunto), riduce nei ratti con ischemia-riperfusione cerebrale e nelle cellule SH-SY5Y in provetta l'espressione di TLR4, NF-κB p65 fosforilato e IκB fosforilato. Il dato non è attribuibile al lichene, perché la fonte non nomina X. parietina. Bersagli molecolari: TLR4, NF-κB p65 (fosforilato), IκB (fosforilato).",
         "fonti": [
-          "dong2021"
+          "dong2021",
+          "gauslaa2003"
         ]
       },
       {

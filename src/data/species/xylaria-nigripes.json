@@ -203,7 +203,7 @@
         ]
       },
       {
-        "testo": "La nigriterpene C (composto 3), sesquiterpene purificato dal brodo di fermentazione del fungo, riduce in provetta, nella microglia BV-2 stimolata con LPS, l'espressione di iNOS e COX-2 e la produzione di NO; le IC50 riportate sono 8,1 µM su iNOS e 16,6 µM su COX-2. Dato di un composto purificato. Bersagli molecolari: iNOS, COX-2.",
+        "testo": "Il nigriterpene C (composto 3), sesquiterpene purificato dal brodo di fermentazione del fungo, riduce in provetta, nella microglia BV-2 stimolata con LPS, l'espressione di iNOS e COX-2 e la produzione di NO; le IC50 riportate sono 8,1 µM su iNOS e 16,6 µM su COX-2. Dato di un composto purificato. Bersagli molecolari: iNOS, COX-2.",
         "fonti": [
           "chang2017"
         ]
@@ -221,13 +221,13 @@
         ]
       },
       {
-        "testo": "Nei ratti con insulino-resistenza indotta da steroidi, l'estratto acquoso di X. nigripes, non purificato, abbassa la glicemia e aumenta le proteine di segnale IRS-1 e GLUT4 (aumenti di 0,51 e 1,12 volte, Western blot). L'antagonista della serotonina α-p-clorofenilalanina ne blocca l'effetto; la fonte ipotizza un ruolo della serotonina. Bersagli molecolari: IRS-1, GLUT4.",
+        "testo": "Nei ratti con insulino-resistenza indotta da steroidi, l'estratto acquoso di X. nigripes, non purificato, abbassa la glicemia e aumenta le proteine di segnale IRS-1 e GLUT4 (aumenti di 0,51 e 1,12 volte, Western blot). L'α-p-clorofenilalanina, inibitore della sintesi della serotonina, ne blocca l'effetto; la fonte ipotizza un ruolo della serotonina. Proteine della via insulinica (bersaglio diretto non identificato): IRS-1, GLUT4.",
         "fonti": [
           "chen201525712886"
         ]
       },
       {
-        "testo": "I xylaribrasilaidi A-D, sesquiterpenoidi purificati, proteggono in provetta le cellule PC12 dal glutammato, riducono l'apoptosi e il ROS intracellulare e aumentano l'attività di SOD e glutatione. Sono marcatori dello stress ossidativo, non bersagli molecolari: il bersaglio a monte non è nel riassunto.",
+        "testo": "I xylaribrasilaidi A-D, sesquiterpenoidi purificati, proteggono in provetta le cellule PC12 dal glutammato, riducono l'apoptosi e le specie reattive dell'ossigeno intracellulari e aumentano l'attività della SOD e il glutatione. Nessun bersaglio molecolare identificato; mediatori misurati dello stress ossidativo.",
         "fonti": [
           "long2025"
         ]
