@@ -70,7 +70,8 @@
     "Studi sull'uomo di efficacia: nessuno trovato (né studi randomizzati, né revisioni sistematiche).",
     "Radiocesio, cadmio, piombo e arsenico specifici per T. matsutake: non trovati; solo ferro, manganese, zinco e rame in uno studio dello Yunnan.",
     "Sicurezza: nessun dato su gravidanza, allattamento, bambini piccoli, malattie di fegato e rene; nessuno studio di tossicità formale.",
-    "Circa 65 record su 214 letti; molte fonti lette solo come riassunto, senza dosi."
+    "Circa 65 record su 214 letti; molte fonti lette solo come riassunto, senza dosi.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -128,6 +129,67 @@
           "hou2017"
         ],
         "onco": true
+      },
+      {
+        "testo": "In provetta, sui macrofagi, monociti e linfociti, la frazione polisaccaridica TmC-2 (non un composto purificato) aumenta NO e TNF-α e attiva le vie PI3K/Akt e MAPK. Gli autori indicano come possibili recettori la dectin-1 e il TLR-2, ma il riassunto presenta questo come meccanismo suggerito, non dimostrato separatamente. Bersagli molecolari: dectin-1, TLR-2, PI3K/Akt, MAPK (ERK, p38).",
+        "fonti": [
+          "byeon2009"
+        ]
+      },
+      {
+        "testo": "In provetta, sui macrofagi, la frazione polisaccaridica TMF-II (ottenuta da coltura liquida, non dal corpo fruttifero; la fonte scrive «pine-mushroom Tricholoma matsutake»; non un composto purificato) provoca la fosforilazione di IκBα, passo necessario all'attivazione e alla traslocazione di NF-κB. Src e Akt sono indicati come elementi a monte della produzione di ossido nitrico, ma il riassunto li presenta come ipotesi. Bersagli molecolari: IκBα, NF-κB, Src, Akt, MAPK.",
+        "fonti": [
+          "kim2008"
+        ]
+      },
+      {
+        "testo": "In provetta, sui macrofagi trattati con la frazione polisaccaridica TMP-A (non un composto purificato), le citochine secrete cambiano. L'analisi KEGG indica come vie coinvolte JAK-STAT, PI3K-Akt e NF-κB: sono previsioni bioinformatiche, non verificate sui singoli bersagli. Bersagli molecolari: via JAK-STAT, via PI3K-Akt, via NF-κB.",
+        "fonti": [
+          "ding2019-31081779"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule RAW264.7 trattate con la frazione polisaccaridica TMP-A (non un composto purificato), l'analisi del trascrittoma mostra arricchimento delle vie MAPK e NF-κB tra i geni differenzialmente espressi. Gli autori collegano queste vie all'attività antitumorale in vivo come ipotesi; questo lavoro non misura direttamente l'effetto antitumorale. Bersagli molecolari: via MAPK, via NF-κB.",
+        "fonti": [
+          "ding2016-27221808"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, su cellule RAW264.7 stimolate con LPS, il peptide TMWP (frazione peptidica sotto 3 kDa, non un composto singolo) inibisce le vie MAPK e NF-κB e riduce la secrezione di IL-1β, IL-6 e TNF-α. I peptidi SDIKHFPF, SDLKHFPF e WFNNAGP sono stati identificati come candidati, con punteggio predittivo. Bersagli molecolari: via MAPK, via NF-κB.",
+        "fonti": [
+          "li202133714115"
+        ]
+      },
+      {
+        "testo": "Nei topi con colite indotta da DSS, il peptide WFNNAGP (derivato dal fungo; il riassunto non dichiara se sia stato isolato o sintetizzato) riduce l'espressione di NF-κB e inibisce la formazione e l'attivazione di NLRP3 e della caspasi-1. Bersagli molecolari: NF-κB, NLRP3, caspasi-1.",
+        "fonti": [
+          "li2021-34738612"
+        ]
+      },
+      {
+        "testo": "Nei topi con colite da DSS, i peptidi SDLKHFPF e SDIKHFPF (derivati dal fungo; il riassunto non dichiara se isolati o sintetizzati) riducono i livelli di NF-κB e della chinasi della catena leggera della miosina (MLCK) e inibiscono la fosforilazione della catena leggera della miosina (MLC). SDLKHFPF è risultato più attivo. Bersagli molecolari: NF-κB, MLCK, catena leggera della miosina (MLC).",
+        "fonti": [
+          "li202133955220"
+        ]
+      },
+      {
+        "testo": "In provetta, il matsutakone, uno sterolo con scheletro insolito isolato dal fungo (composto purificato, non un estratto), inibisce l'acetilcolinesterasi con IC50 di 20,9 µM. Anche l'acido matsutoico mostra attività inibitoria, ma il riassunto non riporta il suo valore. Bersagli molecolari: acetilcolinesterasi.",
+        "fonti": [
+          "zhao2017-28691489"
+        ]
+      },
+      {
+        "testo": "Nei topi, la frazione proteica TPT (non un composto singolo) migliora la memoria e aumenta la funzione colinergica. L'inibizione dell'acetilcolinesterasi da parte dei peptidi PFL, LFL e AFL è solo prevista con docking molecolare (in silico), non misurata in provetta nel riassunto. Bersagli molecolari: acetilcolinesterasi.",
+        "fonti": [
+          "lv2026"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule B16-F10 trattate con 8-metossipsoralene, l'estratto polisaccaridico PETM (estratto, non un composto singolo) inibisce la melanogenesi inattivando la chinasi JNK; l'effetto si annulla con un agonista di JNK. Lo studio clinico placebo-controllato su donne cinesi con iperpigmentazione misura la riduzione delle macchie, non il meccanismo. La linea B16-F10 è usata come modello di melanogenesi, non come modello oncologico. Bersagli molecolari: JNK (c-Jun N-terminal kinase).",
+        "fonti": [
+          "yang2024-38644864"
+        ]
       }
     ],
     "studi": [

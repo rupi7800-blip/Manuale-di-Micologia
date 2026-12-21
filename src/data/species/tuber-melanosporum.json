@@ -40,7 +40,8 @@
     "Allergia alimentare: nessuna fonte trovata.",
     "Numero di animali spesso non riportato nei riassunti.",
     "Fonti lette solo come riassunto.",
-    "Famiglia, areale, specie ospiti e coltivazione: non riportati nei riassunti registrati in questa scheda."
+    "Famiglia, areale, specie ospiti e coltivazione: non riportati nei riassunti registrati in questa scheda.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -78,6 +79,24 @@
         "fonti": [
           "zhang2018",
           "jiang2018"
+        ]
+      },
+      {
+        "testo": "Nei topi db/db, trattati per 8 settimane con estratto di Tuber melanosporum (0,2 e 0,4 g/kg; solvente non indicato nel riassunto), si riduce nei reni l'espressione di PKCα e delle forme fosforilate di JAK2, STAT3 e NF-κB; la via JAK2/STAT3 è quindi coinvolta nell'effetto sui reni, insieme all'aumento di Nrf2 già descritto. Modello animale (topo); composto non purificato. Il riassunto fonte scrive «Tuber melanosporum». Bersagli molecolari: PKCα, JAK2, STAT3, NF-κB.",
+        "fonti": [
+          "jiang2018"
+        ]
+      },
+      {
+        "testo": "Nei ratti Wistar maschi con diabete da streptozotocina, l'estratto di Tuber melanosporum (200, 400, 600 mg/kg per 45 giorni; composto non purificato) ristabilisce la regolazione della via di segnalazione dell'insulina, con effetto simile al glibenclamide. Il riassunto non indica i geni né i recettori coinvolti: il bersaglio a monte non è nominato, quindi resta solo la via. Gli enzimi del glucosio misurati (esochinasi, glucosio-6-fosfatasi, fruttosio-1,6-bisfosfatasi) sono livelli di lettura e non sono messi tra i bersagli. Modello animale (ratto). Il riassunto fonte scrive «Tuber melanosporum». Bersagli molecolari: via di segnalazione dell'insulina.",
+        "fonti": [
+          "zhang2020-33426837"
+        ]
+      },
+      {
+        "testo": "In provetta, in cellule epiteliali intestinali di suino (IPEC-J2) esposte a perossido di idrogeno, il polisaccaride purificato di Tuber melanosporum (TMP, separato su colonna Sephadex G-200 dal polisaccaride crudo) protegge dal danno ossidativo, con effetto più debole del polisaccaride di Tuber aestivum (TAP, dato non attribuito a questa specie). Il riassunto fonte scrive «Tuber Melanosporum». L'aumento di SOD e catalasi nel riassunto è riferito al solo TAP, non al TMP; il bersaglio molecolare a monte non è nominato, quindi bersagli vuoto. Modello in provetta.",
+        "fonti": [
+          "guan2022"
         ]
       }
     ],

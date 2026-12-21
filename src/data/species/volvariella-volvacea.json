@@ -50,7 +50,8 @@
     "Rischio di scambio con Amanita (specie con volva): non documentato da alcuna fonte letta; da verificare con fonti micologiche. Il riconoscimento da parte di un esperto resta necessario.",
     "Due casi clinici di infezione hanno il riassunto non disponibile e non sono stati usati per i dettagli.",
     "Fonti lette solo come riassunto; dosi e numero di animali spesso non riportati.",
-    "Rischio di scambio: in letteratura possono esistere intossicazioni da specie con volva (Amanita) scambiate per fungo di paglia; nessuna fonte letta le documenta: ricerca mirata da fare prima di dare indicazioni."
+    "Rischio di scambio: in letteratura possono esistere intossicazioni da specie con volva (Amanita) scambiate per fungo di paglia; nessuna fonte letta le documenta: ricerca mirata da fare prima di dare indicazioni.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -118,6 +119,62 @@
           "li2025a"
         ],
         "onco": true
+      },
+      {
+        "testo": "Nelle cellule danneggiate da perossido di idrogeno, i polisaccaridi purificati HVP-2 e HVP-1 attivano la via Nrf2/HO-1; HVP-2 aumenta anche HO-1 e NQO1. Dato in provetta; il riassunto di HVP-1 non nomina i singoli bersagli. Bersagli molecolari: Via di segnalazione Nrf2/HO-1, HO-1 (eme ossigenasi 1), NQO1 (NAD(P)H chinone ossidoreduttasi 1), solo per HVP-2.",
+        "fonti": [
+          "du2025",
+          "wang2024-38278397"
+        ]
+      },
+      {
+        "testo": "Nel verme C. elegans il polisaccaride VPS riduce il grasso soprattutto tramite la via aak-2/nhr-49 di sintesi degli acidi grassi, e in parte tramite acs-2 nell'ossidazione. Dato animale su un nematode, non su vertebrati; il riassunto non descrive la purificazione del polisaccaride. Bersagli molecolari: AAK-2 (indicato nel riassunto come recettore energetico), NHR-49 (fattore di trascrizione nucleare), ACS-2 (via di ossidazione degli acidi grassi, ruolo parziale).",
+        "fonti": [
+          "bai2021"
+        ]
+      },
+      {
+        "testo": "La frazione VVP-2, arricchita di polisaccaridi ma non purificata, riduce i trigliceridi nelle cellule AML12 esposte ad acido palmitico e nel topo con dieta ricca di grassi. Il riassunto parla di associazione con l'espressione genica, non di prova diretta del bersaglio. Bersagli molecolari: PPARα (Ppara), recettore nucleare, SREBP-1 (Srebf1), fattore di trascrizione, ACC (Acaca), enzima, CPT1A (Cpt1a), enzima.",
+        "fonti": [
+          "xia2026"
+        ]
+      },
+      {
+        "testo": "Nel topo con danno epatico da alcol, il polipeptide VVFP (1-3 kDa) modula la trascrizione di 36 geni dello stress del reticolo endoplasmatico attraverso la via di elaborazione delle proteine. Dato animale; il riassunto non descrive la purificazione del polipeptide. Bersagli molecolari: Via di elaborazione delle proteine nel reticolo endoplasmatico (KEGG 04141).",
+        "fonti": [
+          "chen2025-40361639"
+        ]
+      },
+      {
+        "testo": "La tossina VVA2 (volvatossina A2), isolata da V. volvacea, forma pori nella membrana: prima si assemblano oligomeri, poi la proteina si inserisce nella membrana, con emolisi e citotossicità. Dato in provetta su eritrociti, liposomi e cellule HeLa; il bersaglio di membrana (glicosaminoglicani) è solo un'ipotesi non dimostrata e non è indicato tra i bersagli.",
+        "fonti": [
+          "weng2004",
+          "lin2004"
+        ]
+      },
+      {
+        "testo": "La proteina non tossica VVA1 forma complessi con la tossina VVA2 e ne inibisce emolisi e citotossicità su eritrociti e cellule HeLa. Dato in provetta; il riassunto afferma che VVA1 non si lega alla membrana cellulare. Bersagli molecolari: VVA2 (volvatossina A2), proteina tossica.",
+        "fonti": [
+          "wu2006"
+        ]
+      },
+      {
+        "testo": "La variante ricombinante I82E/L86K di VVA2 (non la proteina nativa) agisce come nucleasi su DNA a doppio filamento ricco di dG-dC, in provetta. Questa attività non è dimostrata per la proteina nativa e non è un meccanismo confermato nella specie.",
+        "fonti": [
+          "lu2022"
+        ]
+      },
+      {
+        "testo": "La proteina Fip-vvo, purificata dal fungo (15 kDa, 112 residui), stimola in provetta la proliferazione dei linfociti umani; nel topo riduce la reazione di Arthus. Il riassunto attribuisce l'effetto a una regolazione delle citochine, che sono risultati misurati e non bersagli; il recettore non è nel riassunto.",
+        "fonti": [
+          "hsu1997"
+        ]
+      },
+      {
+        "testo": "La proteina Fip-vvo promuove la maturazione delle cellule dendritiche di topo in provetta e migliora la risposta dei linfociti T nei linfonodi del topo. Il riassunto non nomina bersagli molecolari.",
+        "fonti": [
+          "li2021-34073762"
+        ]
       }
     ],
     "studi": [

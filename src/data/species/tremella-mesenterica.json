@@ -82,7 +82,8 @@
     "Tossicità acuta e cronica, interazioni, gravidanza e rischio per chi è in terapia oncologica: nessun dato trovato.",
     "Numero di animali non riportato nei riassunti degli studi sul ratto.",
     "Altri studi trovati (struttura del glucuronoxilomannano, parete cellulare, feromoni, metallotioneina) riguardano la biologia di base o più specie e non sono usati.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -117,6 +118,43 @@
         "testo": "In cellule di tumore di Leydig di topo MA-10 un preparato del fungo (tipo non precisato nel riassunto) riduce la produzione di progesterone indotta da hCG, con inibizione della via PKA e degli enzimi P450scc e 3β-HSD, senza tossicità; aumenta la proteina StAR (dato in vitro).",
         "fonti": [
           "chen2006"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride TMP, purificato dal fungo con estrazione enzimatica (peso molecolare circa 143 kDa), in cellule in coltura (tipo non precisato nel riassunto) aumenta l'espressione di fattori idratanti: acquaporina-3 (55% e 57% a 25 e 50 µg/mL), HAS2 (22% a 25 µg/mL), filaggrina (22% a 25 µg/mL) e HAS3 (proteina, 475% a 50 µg/mL, per immunocitochimica). Dato in provetta su un polisaccaride purificato, non sull'intera specie né sull'estratto; l'aumento di espressione non dimostra un legame diretto con queste proteine. Nessuno studio in vivo. Bersagli molecolari: acquaporina-3 (AQP3), ialuronan sintasi 2 (HAS2), ialuronan sintasi 3 (HAS3), filaggrina (FLG).",
+        "fonti": [
+          "song2026"
+        ]
+      },
+      {
+        "testo": "Un preparato di Tremella mesenterica (TM), di tipo non precisato nel riassunto (il testo non dichiara se è estratto, frazione o micelio), in cellule MA-10 di tumore di Leydig di topo riduce in provetta la produzione di progesterone stimolata da hCG, forskolin o dbcAMP. L'effetto si verifica dopo l'attivazione della PKA, quindi sulla via di segnalazione PKA. Dato in provetta, senza tossicità riportata; la linea è tumorale, ma l'effetto riguarda la steroidogenesi e non un'indicazione oncologica. Bersagli molecolari: via di segnalazione PKA.",
+        "fonti": [
+          "chen2006"
+        ]
+      },
+      {
+        "testo": "Nelle stesse cellule MA-10, in provetta, il preparato di T. mesenterica riduce l'attività degli enzimi P450scc e 3β-HSD senza cambiarne l'espressione, e aumenta l'espressione della proteina StAR. Il preparato non è purificato (vedi il meccanismo precedente), e l'aumento di StAR può essere controbilanciato dalla riduzione dell'attività enzimatica, secondo gli autori. Bersagli molecolari: P450 side chain cleavage (P450scc), 3beta-hydroxysteroid dehydrogenase (3β-HSD), proteina StAR.",
+        "fonti": [
+          "chen2006"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico di Tremella mesenterica (non purificato; i polisaccaridi extracellulari e intracellulari non avevano lo stesso effetto) in cellule A549 di carcinoma polmonare umano, in provetta, provoca perdita del potenziale transmembrana mitocondriale, produzione di specie reattive dell'ossigeno e attivazione della caspasi-3, con apoptosi: il riassunto descrive una via mitocondriale. Non si attribuisce l'effetto a un composto specifico. Nessuna indicazione d'uso. Bersagli molecolari: caspasi-3 (attivazione), via mitocondriale (potenziale transmembrana mitocondriale).",
+        "fonti": [
+          "chen2008-18460809"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei ratti Wistar normali, per 2 settimane con corpo fruttifero (FB) o biomassa in coltura sommersa (CC) a 1 g/kg al giorno, FB e CC riducono i linfociti T soppressori e l'IFN-γ nei leucociti; CC riduce anche TNF-α e IL-6 stimolati nei leucociti. Nei ratti con diabete di tipo 1 (streptozotocina 50 mg/kg) FB attenua la riduzione di TNF-α plasmatico, dei linfociti T-helper nella milza e di IL-6; CC attenua la riduzione di TNF-α, IFN-γ e IL-6 plasmatici. Gli autori concludono che CC può ridurre le citochine proinfiammatorie e di tipo Th1. Dato animale; nessun bersaglio molecolare documentato, perché le citochine sono misurate e non bersagli.",
+        "fonti": [
+          "lo2012"
+        ]
+      },
+      {
+        "testo": "Nei ratti Wistar con alterata tolleranza al glucosio (streptozotocina 65 mg/kg più nicotinamide 200 mg/kg), per 2 settimane con corpo fruttifero (FB), biomassa in coltura sommersa (CM) o il polisaccaride acido GX estratto dal micelio in coltura (1 g/kg al giorno): FB, CM e GX ripristinano la riduzione di TNF-α indotta dalla condizione; GX aumenta la produzione di IL-6 nei linfociti T; CM e GX ripristinano la riduzione di IFN-γ nei linfociti T della milza. Gli autori parlano di aumento dell'immunità dei linfociti T tramite una maggiore produzione di citochine proinfiammatorie e di tipo T-helper. Dato animale; il riassunto non descrive un meccanismo per la riduzione della glicemia e non nomina bersagli molecolari.",
+        "fonti": [
+          "hsu2014"
         ]
       }
     ],

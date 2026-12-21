@@ -64,7 +64,8 @@
   "lacune": [
     "Indicazioni specifiche della MTC (nutrire lo Yin, umettare il Polmone, nutrire lo Stomaco): non verificate su fonti.",
     "Habitat e ospite fungino non verificati nelle fonti consultate.",
-    "Sicurezza, allergie e interazioni: nessuno studio dedicato trovato."
+    "Sicurezza, allergie e interazioni: nessuno studio dedicato trovato.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -82,6 +83,69 @@
           "rui2025",
           "mineroff2023"
         ]
+      },
+      {
+        "testo": "Il polisaccaride purificato TFP-F1, isolato e caratterizzato nello studio, stimola in provetta su macrofagi J774A.1 la secrezione di TNF-α e IL-6 attraverso il recettore TLR4. Senza i gruppi O-acetile l'attività immunomodulante si perde. Nessun dato sull'uomo. Bersagli molecolari: TLR4.",
+        "fonti": [
+          "huang2022-36142298"
+        ]
+      },
+      {
+        "testo": "La proteina purificata TFP (24 kDa, senza glicani: non è un polisaccaride) attiva in provetta macrofagi peritoneali murini verso un profilo M1. Il riassunto indica TLR4 come recettore necessario: i macrofagi con TLR4 neutralizzato o knockout non rispondono, e il segnale passa per NF-κB. Bersagli molecolari: TLR4, NF-κB.",
+        "fonti": [
+          "hung2014"
+        ]
+      },
+      {
+        "testo": "In provetta, in co-coltura, i polisaccaridi TFPS (purezza non dichiarata) portano i macrofagi RAW 264.7 verso il fenotipo M1 (iNOS e CD80 aumentati) e così causano apoptosi di cellule di melanoma B16: effetto indiretto, mediato dai macrofagi. Le vie MAPK e NF-κB sono indicate dall'analisi di rete e verificate con western blot. Bersagli molecolari: MAPK, NF-κB.",
+        "fonti": [
+          "xie2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In provetta, su macrofagi RAW264.7 stimolati con LPS, i polisaccaridi TFPS (purezza non dichiarata) inibiscono l'attivazione di Akt, p38 MAPK e NF-κB e riducono miR-155, con meno ROS e meno infiammazione. Non ci sono dati sull'uomo. Bersagli molecolari: Akt, p38 MAPK, NF-κB.",
+        "fonti": [
+          "ruan2018"
+        ]
+      },
+      {
+        "testo": "L'estratto di Tremella fuciformis Berk (non purificato; la fonte scrive Tremella fuciformis Berk) riduce in provetta, su cellule RAW 264.7, la fosforilazione di IKK, IκB e p65 e la traslocazione di p65, con inibizione delle MAPK. Nei topi ICR, con somministrazione orale, riduce IL-1β, IL-6 e TNF-α. Nessun dato sull'uomo. Bersagli molecolari: IKK, IκB, p65 (NF-κB), MAPK.",
+        "fonti": [
+          "lee2016"
+        ]
+      },
+      {
+        "testo": "In provetta, su fibroblasti dermici umani esposti a UVA, i polisaccaridi TFPS (purezza non dichiarata) aumentano Nrf2 e riducono Keap1, con più attività antiossidante e meno ROS. Lo studio è su cellule, non sull'uomo. Bersagli molecolari: Nrf2, Keap1.",
+        "fonti": [
+          "fu2021-33686752"
+        ]
+      },
+      {
+        "testo": "In provetta, su cellule di tumore gastrico EBV-positivo, i polisaccaridi TFP (purezza non dichiarata) riducono l'espressione di NRF2 e HO-1, con calo di GPX4 e xCT e induzione di ferroptosi. La sovraespressione di NRF2 ripristina la riduzione di GPX4 e xCT. Nessun dato sull'uomo. Bersagli molecolari: NRF2, HO-1, GPX4, xCT.",
+        "fonti": [
+          "kong2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nei topi ApoE-/- con dieta ricca di grassi, Tremella fuciformis Berk (la fonte usa questo nome; preparato non specificato) riduce lo spessore della parete aortica e sopprime la risposta infiammatoria mediata da NF-κB, con cambiamenti di microbiota e metaboliti sierici. Il riassunto non quantifica NF-κB. Bersagli molecolari: NF-κB.",
+        "fonti": [
+          "dong2024"
+        ]
+      },
+      {
+        "testo": "Nei topi alimentati con dieta ricca di grassi, il polisaccaride purificato TPSP2 (la fonte scrive T. fuciformis) favorisce la mitofagia dipendente da AMPK/PINK1-PRKN, con più p-AMPK/AMPK e più PINK1, PRKN, PHB2 e LAMP2, e riduce aumento di peso, iperlipidemia e resistenza insulinica. Nessun dato sull'uomo. Bersagli molecolari: AMPK, PINK1, PRKN.",
+        "fonti": [
+          "lu2025-39924795"
+        ]
+      },
+      {
+        "testo": "Nei topi con cancro del colon indotto con azossimetano e DSS, i polisaccaridi TFP (purezza non dichiarata) riducono NF-κB e aumentano p-AMPKα, con più BAX e caspasi-3 scissa. Lo studio è in cinese con riassunto in inglese, letto solo nel riassunto. L'acido piridossico, metabolita che cresce con il trattamento, è stato testato su cellule HT-29: quell'effetto non si attribuisce al polisaccaride. Bersagli molecolari: NF-κB, AMPKα, BAX, caspasi-3.",
+        "fonti": [
+          "wang2026-42595551"
+        ],
+        "onco": true
       }
     ],
     "studi": [

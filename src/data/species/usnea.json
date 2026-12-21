@@ -74,7 +74,8 @@
     "Studi sull'uomo: nessuno studio clinico di efficacia con estratti di Usnea; le fonti umane riguardano l'acido usnico o integratori che lo contengono.",
     "Dosi di sicurezza: nessun dato per gli estratti; il contenuto di acido usnico degli estratti degli studi sugli animali non è riportato nei riassunti.",
     "U. dasypoga e U. subfloridana: nessuna fonte con usi o composti; U. diffracta: nessuna fonte su di essa da sola; ricerche su antiossidanti e antivirali non completate.",
-    "Fonti lette solo come riassunto; due fonti cinesi solo in abstract."
+    "Fonti lette solo come riassunto; due fonti cinesi solo in abstract.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -121,6 +122,57 @@
           "gao2024-38724177",
           "chen2017",
           "galanty2025"
+        ]
+      },
+      {
+        "testo": "Usenamina A (composto purificato dal lichene, non l'estratto) lega direttamente la miosina-9 (MYH9) e ne disturba l'interazione con l'actina, bloccando il rimodellamento del citoscheletro. In provetta, su cellule di epatoma HepG2 e SK-HEP-1, induce apoptosi con attivazione della caspasi-3 e autofagia; l'effetto è visto anche in topi nudi con xenotrapianto. Dato preclinico, non un'indicazione d'uso. Bersagli molecolari: Miosina-9 (MYH9), actina.",
+        "fonti": [
+          "yang2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Usenamina A (composto purificato, sigla «UA» nel riassunto) induce stress del reticolo endoplasmatico e autofagia nelle cellule di carcinoma polmonare, attivando la cascata PERK/eIF2α/ATF4/CHOP; MYH9 è indicata come bersaglio. In provetta e in topi C57BL/6J con carcinoma di Lewis (LLC) la crescita tumorale è ridotta del 57,20%. Dato preclinico, non un'indicazione d'uso. Bersagli molecolari: MYH9, PERK, eIF2α, ATF4, CHOP.",
+        "fonti": [
+          "liu2026-42580489"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Acido usnico purificato (composto dichiarato, non l'estratto): inibisce ZNF70 e la traslocazione nucleare di β-catenina, bloccando la via Wnt/β-catenina e la transizione epiteliale-mesenchimale dei fibroblasti. In provetta su fibroblasti polmonari di topo, e in topi con fibrosi polmonare indotta da bleomicina. La fonte designa il lichene solo come «Usnea», raccolto sul Changbai. Bersagli molecolari: ZNF70, β-catenina (traslocazione nucleare), via Wnt/β-catenina.",
+        "fonti": [
+          "han2025"
+        ]
+      },
+      {
+        "testo": "Acido usnico purificato (composto dichiarato): lega la CRYAB (αB-cristallina) con alta affinità e ne riduce la fosforilazione in Ser59 in modo dose-dipendente. In provetta, su organoidi di carcinoma colorettale con metastasi epatiche, secondo gli autori induce ferroptosi e riduce la migrazione cellulare. La fonte designa il lichene solo come «Usnea». Bersagli molecolari: CRYAB (αB-cristallina), fosforilazione della CRYAB in Ser59.",
+        "fonti": [
+          "wan2026"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Acido usnico (composto dichiarato; la fonte non nomina la specie): in cellule HepG2 induce apoptosi e autofagia, che agisce da difesa contro la citotossicità. La via MAPK/JNK è coinvolta: inibendo JNK l'apoptosi aumenta e l'autofagia cala. Dato in provetta sulla tossicità epatica, utile per la sicurezza, non per l'uso. Bersagli molecolari: JNK (via MAPK).",
+        "fonti": [
+          "chen2014-25078063"
+        ]
+      },
+      {
+        "testo": "Polisaccaride USLP (non un estratto grezzo; il riassunto non dice se è purificato): in topi con colite da DSS riduce la fosforilazione di PI3K e Akt indotta dal DSS, con effetti anche sulla barriera intestinale (occludina, claudina-1, ZO-1). Il titolo cita anche NF-κB, ma il riassunto non riporta dati su NF-κB. Dato animale, non un'indicazione d'uso. Bersagli molecolari: PI3K, Akt.",
+        "fonti": [
+          "zhang2026-42561663"
+        ]
+      },
+      {
+        "testo": "Estratto di U. longissima (200 e 400 mg/kg) nel ratto con danno epatico da etanolo: riduce lo stress ossidativo e l'infiammazione del fegato. Il riassunto non nomina bersagli molecolari. Lo stesso lavoro confronta anche Xanthoparmelia somloensis, qui non attribuita a Usnea. Dato animale, non un'indicazione d'uso.",
+        "fonti": [
+          "berkoz2025"
+        ]
+      },
+      {
+        "testo": "Estratto in acetato di etile di U. longissima (50 mg/kg per bocca per 7 giorni) nel polmone di ratto con S. aureus: riduce lo stress ossidativo e l'infiammazione del tessuto (MDA, NF-κB, TNF-α, IL-1β misurati; tGSH ripristinato). Il riassunto non identifica un bersaglio molecolare. Dato animale, non un'indicazione d'uso.",
+        "fonti": [
+          "dabanlioglu2023"
         ]
       }
     ],

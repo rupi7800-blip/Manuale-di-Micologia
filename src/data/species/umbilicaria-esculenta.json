@@ -60,7 +60,8 @@
     "Studi sull'uomo: nessuno studio clinico, osservazionale o caso clinico trovato.",
     "Dosi e numero di animali di molti studi: non riportati nei riassunti.",
     "L'acido girofòrico è riportato in altre specie del genere, non confermato in U. esculenta.",
-    "Fonti lette solo come riassunto."
+    "Fonti lette solo come riassunto.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -112,6 +113,69 @@
       },
       {
         "testo": "Il polisaccaride UEP prolunga in provetta l'APTT e nel ratto inibisce in modo dose-dipendente la trombosi arterovenosa.",
+        "fonti": [
+          "wang2014-24708975"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride UEP, isolato dal lichene, stimola in provetta i macrofagi RAW264.7 (proliferazione, fagocitosi, ossido nitrico). In Wang 2019 l'inibitore TAK242 riduce gli effetti fino al 50%: l'azione passa in gran parte dal recettore TLR4. Zhang 2016 descrive la stimolazione senza indicare bersagli molecolari. Bersagli molecolari: TLR4.",
+        "fonti": [
+          "wang2019-30339998",
+          "zhang2016-27997616"
+        ]
+      },
+      {
+        "testo": "Il glucano PUE, estratto e isolato dal lichene, aumenta in provetta nelle cellule dendritiche la fosforilazione di ERK, JNK e p38 e la traslocazione nucleare di NF-κB p50/p65, con maturazione delle cellule dendritiche. Il riassunto non dice da quale specie animale derivino le cellule dendritiche. Bersagli molecolari: MAPK (ERK, JNK, p38), NF-κB.",
+        "fonti": [
+          "kim2010"
+        ]
+      },
+      {
+        "testo": "Nei topi con colite da DSS, il polisaccaride UEP di Huangshan riduce TNF-α, IL-1β e IL-6 inibendo la via NF-κB e attiva Nrf2, con aumento di SOD e GSH-Px (Wang 2024). In provetta, su RAW264.7 stimolate con LPS, inibisce la fosforilazione di NF-κB p65 e favorisce la traslocazione nucleare di Nrf2. Bersagli molecolari: NF-κB, Nrf2.",
+        "fonti": [
+          "wang2024-38691832"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride PUE, isolato dal lichene, in provetta su cellule di melanoma A875 e A375 induce ROS e aumenta l'espressione di caspasi-3 e -9, con apoptosi; le cellule endoteliali normali non mostrano tossicità evidente (Sun 2018). Dato solo in provetta, senza modelli animali né dati sull'uomo; nessuna indicazione d'uso. Bersagli molecolari: caspasi-3, caspasi-9.",
+        "fonti": [
+          "sun2018-29311483"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto acquoso di U. esculenta inibisce in provetta l'attività della telomerasi nelle cellule HL-60 e riduce la proliferazione delle cellule gastriche SNU-1 (Xu 2014). Lo studio saggia molti funghi e licheni; il dato riguarda l'estratto di U. esculenta. Nessuna indicazione d'uso. Bersagli molecolari: telomerasi.",
+        "fonti": [
+          "xu2014-24940901"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di U. esculenta (UEE, solvente non indicato) in provetta, su cellule HaCaT e su tessuto cutaneo umano ex vivo, inibisce la fosforilazione di ErbB2 senza agire sull'EGFR; riduce l'espressione di MMP-1 e i ROS indotti dai raggi UV e interrompe la via MAPK attivata dagli UV (Sim 2022). Non è uno studio sull'uomo. Bersagli molecolari: ErbB2.",
+        "fonti": [
+          "sim2022"
+        ]
+      },
+      {
+        "testo": "L'estratto di U. esculenta inibisce in provetta la β-glucosidasi. L'inibitore purificato dall'estratto è stato identificato per NMR come 1-desossinojirimicina, composto purificato da dichiarare come tale e non riferibile al lichene intero (Lee 2000). Bersagli molecolari: beta-glucosidasi.",
+        "fonti": [
+          "lee2000"
+        ]
+      },
+      {
+        "testo": "Nella fonte la specie è chiamata Gyrophora esculenta (sinonimo). L'estratto (solvente non indicato) inibisce in provetta la maltasi e la saccarasi dell'intestino di ratto; nei topi riduce l'aumento della glicemia dopo carico di maltosio e saccarosio (Choi 2000). Lo studio tratta più droghe vegetali, ciascuna testata a parte. Bersagli molecolari: maltasi, saccarasi.",
+        "fonti": [
+          "choi2000"
+        ]
+      },
+      {
+        "testo": "L'estratto metanolico inibisce in provetta l'aggregazione piastrinica indotta da ADP (IC50 2,4 mg/mL); il riassunto non indica il bersaglio molecolare. Nei topi prolunga il tempo di sanguinamento; gli autori escludono un effetto anticoagulante. Si tratta di un estratto, non di un composto purificato (Kim 2006).",
+        "fonti": [
+          "kim2006"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride UEP, isolato dal lichene, allunga in provetta il tempo di tromboplastina parziale attivata (APTT), cioè inibisce la via intrinseca della coagulazione più di quella estrinseca. Nei ratti inibisce in modo dose-dipendente la trombosi nel modello arterovenoso (Wang 2014). Bersagli molecolari: via della coagulazione intrinseca.",
         "fonti": [
           "wang2014-24708975"
         ]

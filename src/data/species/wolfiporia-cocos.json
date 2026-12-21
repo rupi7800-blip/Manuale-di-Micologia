@@ -133,7 +133,8 @@
     "Il testo del Shennong Bencao Jing, dello Shang Han Lun e del Jin Gui Yao Lue non è stato verificato su edizioni critiche.",
     "Il Goreisan nella farmacopea Kampo non è stato consultato.",
     "Il pachimano (pachymaran) è citato in alcune descrizioni ma non è stato verificato in nessun abstract: non va usato come dato.",
-    "Dose umana abituale: non riportata negli abstract letti."
+    "Dose umana abituale: non riportata negli abstract letti.",
+    "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
     "composti": [
@@ -174,6 +175,69 @@
         "fonti": [
           "zhang2025-40864644",
           "wu2026"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride PCP-W1, frazione purificata per cromatografia su colonna da Poria cocos (nome usato dalla fonte; la scheda riporta Wolfiporia cocos), in provetta su macrofagi RAW 264.7 li polarizza verso il tipo M1 attraverso la via TLR4/MD2/NF-κB. Il docking, in silico, indica il legame del polisaccaride al complesso TLR4/MD2. Bersagli molecolari: TLR4, MD2, NF-κB.",
+        "fonti": [
+          "sun2024"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride di Poria cocos (PCP; la fonte non riporta la composizione nell'abstract) agisce sulla via TLR4/TRAF6/NF-κB sia in provetta sia nei topi. Nei topi TLR4-deficienti l'effetto scompare; per via orale riduce il volume del tumore di Lewis (LLC) in 25 giorni. Bersagli molecolari: TLR4, TRAF6, NF-κB.",
+        "fonti": [
+          "tian2019-30970514"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride PCSC, isolato dallo sclerozio di Poria cocos (purezza non descritta), in provetta su macrofagi RAW 264.7 attiva NF-κB/Rel attraverso i recettori CD14, TLR4 e CR3 e la chinasi p38; gli anticorpi anti-CD14, anti-TLR4 e anti-CR3 bloccano l'effetto. Bersagli molecolari: CD14, TLR4, CR3, p38 MAPK, NF-κB.",
+        "fonti": [
+          "lee2004"
+        ]
+      },
+      {
+        "testo": "Nei topi 3×Tg-AD il polisaccaride di Poria cocos (PCP) riduce la neuroinfiammazione, probabilmente inibendo la via TLR4/NF-κB. Il nesso è un'ipotesi formulata dagli autori sulla base dei dati sull'LPS e sull'IL-6, non una misura diretta del bersaglio. Bersagli molecolari: TLR4, NF-κB.",
+        "fonti": [
+          "song2025-40254847"
+        ]
+      },
+      {
+        "testo": "Nei topi con steatoepatite non alcolica (NASH, dieta MCD) il polisaccaride PCP riduce l'asse NF-κB/CCR1, insieme alla riduzione dell'espressione epatica di Tlr4, in associazione con la modifica della flora intestinale. Bersagli molecolari: NF-κB, CCR1.",
+        "fonti": [
+          "tan2022-35691078"
+        ]
+      },
+      {
+        "testo": "Gli acidi poricoico A e poricoico B, triterpenoidi lanostanici purificati (per cromatografia a contro-corrente ad alta velocità) da Poriae cutis, lo strato superficiale di Poria cocos secondo la fonte, in cellule HepG2 (in provetta) inducono apoptosi e arresto G2/M interferendo con le vie PI3K/AKT, MAPK e p53. Bersagli molecolari: PI3K, AKT, MAPK, p53.",
+        "fonti": [
+          "yue2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'acido pachimico, indicato dalla fonte come acido poria (PAC) e purificato come composto, in cellule di carcinoma renale 786-O (in provetta) riduce la via PI3K/Akt/NF-κB e induce apoptosi; la fonte riporta un effetto analogo nei topi con xenotrapianto cellulare. Bersagli molecolari: PI3K, Akt, NF-κB.",
+        "fonti": [
+          "yang2024-38779018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'acido pachimico purificato si lega in modo specifico ai residui D221 e T166 della proteina PDIA6, e così attiva l'asse G6PD/STAT3 nelle cellule staminali mesenchimali (in provetta); la stessa via è riportata nei topi con osteoporosi senile. Bersagli molecolari: PDIA6, G6PD, STAT3.",
+        "fonti": [
+          "yang2026-41707960"
+        ]
+      },
+      {
+        "testo": "Nei ratti con dieta ricca di grassi l'estratto etanolico di Poria cocos attiva l'espressione epatica di FXR e PPARα e riduce CYP7A1 e SREBP-1c. Gli acidi poricoico B e poliporenico C, componenti principali dell'estratto, si legano a PPARα solo per docking (in silico); nelle cellule L-02 (in provetta) riducono l'accumulo di lipidi. Bersagli molecolari: FXR, PPARα, CYP7A1.",
+        "fonti": [
+          "he2022-36278226"
+        ]
+      },
+      {
+        "testo": "Le vescicole simili agli esosomi estratte da Poria cocos (PCELN; non un composto purificato ma una frazione) nei topi con dieta ricca di grassi riducono l'infiammasoma NLRP3 e favoriscono la mitofagia tramite PINK1 e Parkin; l'effetto è studiato anche in cellule L02 (in provetta). Bersagli molecolari: NLRP3, PINK1, Parkin.",
+        "fonti": [
+          "wang2025-40076875"
         ]
       }
     ],
