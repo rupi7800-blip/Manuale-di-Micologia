@@ -10,6 +10,10 @@
     {
       "nome": "Sanghuangporus vaninii",
       "nota": "Specie distinta dello stesso genere, spesso confusa con S. sanghuang."
+    },
+    {
+      "nome": "Inonotus sanghuang",
+      "nota": "Basionimo (autore tra parentesi nel nome attuale), da verificare su Index Fungorum."
     }
   ],
   "nomiComuni": {
@@ -145,19 +149,19 @@
         ]
       },
       {
-        "testo": "Nei topi con fibrosi polmonare da bleomicina, l'estratto di S. sanghuang (forma non indicata nel riassunto) agisce sulle vie TLR4/NF-κB/MAPK, Keap1/Nrf2/HO-1, CaMKK/AMPK/Sirt1 e TGF-β/SMAD3. Modello animale; il riassunto non riporta prove in provetta. Bersagli molecolari: TLR4, NF-κB, MAPK, Keap1, Nrf2, CaMKK, AMPK, Sirt1, TGF-β, SMAD3.",
+        "testo": "Nei topi con fibrosi polmonare da bleomicina, l'estratto di S. sanghuang (forma non indicata nel riassunto) agisce sulle vie TLR4/NF-κB/MAPK, Keap1/Nrf2/HO-1, CaMKK/AMPK/Sirt1 e TGF-β/SMAD3. Modello animale; il riassunto non riporta prove in provetta. Bersagli molecolari: TLR4, NF-κB, MAPK, Keap1, Nrf2, CaMKK, AMPK, Sirt1, via TGF-β/SMAD3.",
         "fonti": [
           "chien2023"
         ]
       },
       {
-        "testo": "Nei topi trattati con bleomicina e in provetta su cellule A549, l'estratto ISE (frazione di acetato di etile, non purificata) riduce TGF-β, la fosforilazione di Smad2/3 e il fattore Snail, con freno alla transizione epitelio-mesenchimale. La fonte chiama la specie Inonotus sanghuang, sinonimo da confermare (vedi daVerificare). Bersagli molecolari: TGF-β, Smad2, Smad3, Snail.",
+        "testo": "Nei topi trattati con bleomicina e in provetta su cellule A549, l'estratto ISE (frazione di acetato di etile, non purificata) riduce TGF-β, la fosforilazione di Smad2/3 e il fattore Snail, con freno alla transizione epitelio-mesenchimale. La fonte chiama la specie Inonotus sanghuang, basionimo della specie, da verificare su Index Fungorum. Bersagli molecolari: via TGF-β/Smad2/3. Snail è un marcatore della transizione epitelio-mesenchimale.",
         "fonti": [
           "su2021"
         ]
       },
       {
-        "testo": "Nei topi con lesione polmonare acuta da bleomicina, la frazione polifenolica (acetato di etile, non purificata) di Inonotus sanghuang riduce l'infiammazione inibendo la via NF-κB. La fonte chiama la specie Inonotus sanghuang, sinonimo da confermare (vedi daVerificare). Bersagli molecolari: NF-κB.",
+        "testo": "Nei topi con lesione polmonare acuta da bleomicina, la frazione polifenolica (acetato di etile, non purificata) di Inonotus sanghuang riduce l'infiammazione inibendo la via NF-κB. La fonte chiama la specie Inonotus sanghuang, basionimo della specie, da verificare su Index Fungorum. Bersagli molecolari: NF-κB.",
         "fonti": [
           "su2019"
         ]
@@ -181,7 +185,7 @@
         ]
       },
       {
-        "testo": "In provetta, il polisaccaride SSPS1 (mannogalattano idrosolubile ottenuto dai corpi fruttiferi) induce apoptosi delle cellule HepG2 per via mitocondriale, con aumento del rapporto Bax/Bcl-2 e attivazione di caspasi-3 e caspasi-9. Effetto riferito a una sola linea cellulare, senza dati su animali o uomo. Bersagli molecolari: Bax, Bcl-2, caspasi-3, caspasi-9.",
+        "testo": "In provetta, il polisaccaride SSPS1 (mannogalattano idrosolubile ottenuto dai corpi fruttiferi) induce apoptosi delle cellule HepG2 per via mitocondriale, con aumento del rapporto Bax/Bcl-2 e attivazione di caspasi-3 e caspasi-9. Effetto riferito a una sola linea cellulare, senza dati su animali o uomo. Nessun bersaglio molecolare identificato; marcatori misurati: Bax, Bcl-2, caspasi-3, caspasi-9.",
         "fonti": [
           "cheng2022"
         ],

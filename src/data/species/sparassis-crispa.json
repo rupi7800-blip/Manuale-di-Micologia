@@ -188,7 +188,7 @@
         ]
       },
       {
-        "testo": "In provetta, su cellule mononucleate del sangue periferico umano, il β-glucano di S. crispa (SCG; purificazione non descritta nel riassunto) con GM-CSF potenzia la citotossicità anticorpo-dipendente (ADCC) del rituximab contro cellule di linfoma Raji. Il GM-CSF aumenta l'espressione del recettore del β-glucano sulle cellule aderenti; l'effetto scompare senza cellule NK. Il recettore non è nominato nel riassunto, quindi il campo bersagli è vuoto. La fonte usa «Sparassis crispa (cauliflower mushroom)».",
+        "testo": "In provetta, su cellule mononucleate del sangue periferico umano, il β-glucano di S. crispa (SCG; purificazione non descritta nel riassunto) con GM-CSF potenzia la citotossicità anticorpo-dipendente (ADCC) del rituximab contro cellule di linfoma Raji. Il GM-CSF aumenta l'espressione del recettore del β-glucano sulle cellule aderenti; l'effetto scompare senza cellule NK. Il recettore non è nominato nel riassunto, nessun bersaglio molecolare identificato. La fonte usa «Sparassis crispa (cauliflower mushroom)».",
         "fonti": [
           "adachi2023"
         ],
@@ -277,7 +277,8 @@
           "yoshikawa2010",
           "nowacka2021",
           "adachi2023"
-        ]
+        ],
+        "onco": true
       },
       {
         "area": "immunita",

@@ -32,7 +32,7 @@
     "Uso tradizionale: nessun riscontro nelle fonti lette; è un lievito probiotico selezionato, senza tradizione medica documentata. Testi classici non applicabili e non letti.",
     "Oncologia: nessuno studio specifico su S. boulardii in pazienti oncologici letto. Una metanalisi in rete sul tumore del colon-retto non isola questo lievito (Wu 2026); chemioterapia, mucosite e rischio infettivo nei pazienti oncologici non sono documentati nelle fonti lette.",
     "Famiglia, autore della specie, nome italiano, habitat e composizione chimica del lievito: non confermati o non letti.",
-    "Sinonimia: la forma «Saccharomyces cerevisiae var. boulardii» non è stata trovata nelle fonti lette (Villot 2019 usa «Saccharomyces cerevisiae boulardii» nel titolo); il rapporto con S. cerevisiae è discusso (Pais 2020).",
+    "Sinonimia: la forma «Saccharomyces cerevisiae var. boulardii» è usata da una fonte letta (Pakbin 2024) ed è da verificare come sinonimo; Villot 2019 usa «Saccharomyces cerevisiae boulardii» nel titolo; il rapporto con S. cerevisiae è discusso (Pais 2020).",
     "Molte metanalisi su diarrea e infezioni riuniscono più probiotici (batteri e lieviti): il contributo specifico di S. boulardii non è sempre separabile.",
     "Fungemia: nello studio di Wombwell 2021 i metodi di laboratorio non distinguono S. cerevisiae da S. boulardii; l'attribuzione dei casi al probiotico è spesso indiretta.",
     "Malattie infiammatorie croniche intestinali e interazioni con antimicotici: nessuno studio specifico letto.",
@@ -61,7 +61,7 @@
         ]
       },
       {
-        "testo": "Il lievito è stato identificato come attivatore costante del recettore AhR in uno screening di probiotici commerciali (il metodo di screening non è descritto nel riassunto). Nei topi con tumore del colon-retto sottocutaneo, la somministrazione orale di S. boulardii rallenta la crescita dei tumori già stabiliti; gli indoli plasmatici agonisti di AhR aumentano, ma il riassunto non li attribuisce al solo lievito, perché intervengono anche il microbiota. Studio preclinico, nessuna indicazione d'uso. Bersagli molecolari: AhR (recettore degli idrocarburi arilici).",
+        "testo": "Il lievito è stato identificato come attivatore costante del recettore AhR in uno screening di probiotici commerciali (il metodo di screening non è descritto nel riassunto). Nei topi con tumore del colon-retto sottocutaneo, la somministrazione orale di S. boulardii rallenta la crescita dei tumori già stabiliti; gli indoli plasmatici agonisti di AhR aumentano, ma il riassunto non li attribuisce al solo lievito, perché interviene anche il microbiota. Studio preclinico, nessuna indicazione d'uso. Bersagli molecolari: AhR (recettore degli idrocarburi arilici).",
         "fonti": [
           "vaaben2026"
         ],
@@ -74,13 +74,13 @@
         ]
       },
       {
-        "testo": "Nei topi con colite indotta da DSS, il supernatante di coltura di S. boulardii (SbS, non il lievito intero) attiva FXR (recettore farnesoide X) e riduce l'inflammasoma NLRP3 e la caspasi-1 clivata nei macrofagi intestinali, con meno piroptosi. In provetta, nei macrofagi, lo stesso effetto è annullato dall'inibitore di FXR guggulsterone, che conferma il ruolo di FXR. La fonte designa la specie come Saccharomyces boulardii (Sb). Bersagli molecolari: FXR (recettore farnesoide X), inflammasoma NLRP3, caspasi-1.",
+        "testo": "Nei topi con colite indotta da DSS, il supernatante di coltura di S. boulardii (SbS, non il lievito intero) attiva FXR (recettore farnesoide X) e riduce l'inflammasoma NLRP3 e la caspasi-1 clivata nei macrofagi intestinali, con meno piroptosi. In provetta, nei macrofagi, lo stesso effetto è annullato dall'inibitore di FXR guggulsterone, che conferma il ruolo di FXR. La fonte designa la specie come Saccharomyces boulardii (Sb). Bersagli molecolari: FXR (recettore farnesoide X), inflammasoma NLRP3. La caspasi-1 clivata è un marcatore misurato.",
         "fonti": [
           "yang2025-40065908"
         ]
       },
       {
-        "testo": "In cellule Caco-2 (adenocarcinoma del colon umano) in provetta, i metaboliti di S. boulardii (SBM, frazione non purificata) inducono apoptosi e riducono l'espressione dei geni di survivina e NF-κB. La fonte designa il lievito come Saccharomyces cerevisiae var. boulardii. Il riassunto non dice se la riduzione di NF-κB sia la causa dell'apoptosi; nessuna indicazione d'uso. Bersagli molecolari: survivina, NF-κB.",
+        "testo": "In cellule Caco-2 (adenocarcinoma del colon umano) in provetta, i metaboliti di S. boulardii (SBM, frazione non purificata) inducono apoptosi e riducono l'espressione dei geni di survivina e NF-κB. La fonte designa il lievito come Saccharomyces cerevisiae var. boulardii. Il riassunto non dice se la riduzione di NF-κB sia la causa dell'apoptosi; nessuna indicazione d'uso. Nessun bersaglio molecolare identificato; espressioni geniche misurate: survivina e NF-κB.",
         "fonti": [
           "pakbin2024"
         ],
@@ -115,7 +115,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisione del 2026 su 19 studi randomizzati (H. pylori): l'aggiunta di S. boulardii alla terapia di eradicazione ha RR 1,07 negli adulti e 1,12 nei bambini; eventi avversi 19,7% contro 36,0% (RR 0,51). Certezza moderata per l'eradicazione, bassa per gli eventi avversi. Dose più usata 5×10^9-1×10^10 UFC al giorno per 10-14 giorni.",
+        "sintesi": "Revisione del 2026 su 19 studi randomizzati (H. pylori): l'aggiunta di S. boulardii alla terapia di eradicazione ha RR 1,07 negli adulti e 1,12 nei bambini; eventi avversi 19,7% contro 36,0% (RR 0,51). Certezza moderata per l'eradicazione, bassa per gli eventi avversi. Dosi e durate variabili tra gli studi.",
         "fonti": [
           "chang2026"
         ]
@@ -157,7 +157,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "La revisione Cochrane 2019 sui probiotici per prevenire la diarrea da antibiotici nei bambini (33 studi) riunisce probiotici diversi e il dato non è separato per S. boulardii; nelle conclusioni indica L. rhamnosus o S. boulardii a dosi alte (almeno 5 miliardi di UFC al giorno) come da confermare con uno studio multicentrico ampio. Nessun evento avverso grave attribuibile ai probiotici nei bambini inclusi.",
+        "sintesi": "La revisione Cochrane 2019 sui probiotici per prevenire la diarrea da antibiotici nei bambini (33 studi) riunisce probiotici diversi e il dato non è separato per S. boulardii; nelle conclusioni indica L. rhamnosus o S. boulardii a dosi alte come da confermare con uno studio multicentrico ampio. Nessun evento avverso grave attribuibile ai probiotici nei bambini inclusi.",
         "fonti": [
           "guo2019-31039287"
         ]

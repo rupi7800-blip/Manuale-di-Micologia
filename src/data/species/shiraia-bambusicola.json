@@ -142,14 +142,14 @@
         "onco": true
       },
       {
-        "testo": "Componenti attivi estratti dal fungo (estratto non purificato; la fonte scrive «Shiraia bambusiscola»). In provetta, nelle cellule di cancro gastrico BGC-823, inducono apoptosi e arresto del ciclo in fase S/G2 e regolano FLIP. La scissione di PARP-1 è riportata nel riassunto come marcatore di apoptosi, non come bersaglio diretto. Bersagli molecolari: FLIP (FLICE-inhibitory protein).",
+        "testo": "Componenti attivi estratti dal fungo (estratto non purificato; la fonte scrive «Shiraia bambusiscola»). In provetta, nelle cellule di cancro gastrico BGC-823, inducono apoptosi e arresto del ciclo in fase S/G2 e regolano FLIP. La scissione di PARP-1 è riportata nel riassunto come marcatore di apoptosi, non come bersaglio diretto. Nessun bersaglio molecolare identificato; espressione misurata: FLIP (proteina inibitrice di FLICE).",
         "fonti": [
           "zhang2016"
         ],
         "onco": true
       },
       {
-        "testo": "Polisaccaride SB1-1, omogeneo e purificato, ricco di galattofuranosio (la fonte scrive «Shiraia bambusicola»). In provetta attiva i macrofagi RAW264.7 e ne aumenta la capacità fagocitaria e la produzione di iNOS e citochine. Il riassunto non indica nessun recettore né via di segnale: bersagli vuoti.",
+        "testo": "Polisaccaride SB1-1, omogeneo e purificato, ricco di galattofuranosio (la fonte scrive «Shiraia bambusicola»). In provetta attiva i macrofagi RAW264.7 e ne aumenta la capacità fagocitaria e la produzione di iNOS e citochine. Il riassunto non indica nessun recettore né via di segnale: nessun bersaglio molecolare identificato.",
         "fonti": [
           "zhou2019"
         ]

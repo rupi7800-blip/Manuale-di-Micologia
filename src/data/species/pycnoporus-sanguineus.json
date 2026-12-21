@@ -103,19 +103,19 @@
         ]
       },
       {
-        "testo": "I polisaccaridi (PPS) di P. sanguineus, grado di purezza non dichiarato nel riassunto, nei topi con colite da DSS riducono le cellule T helper e sopprimono l'autofagia (diminuisce il rapporto LC3-II/I, aumentano Beclin-1 e p62). Dato animale; i bersagli sono la via dell'autofagia e Beclin-1 come proteina modificata. Bersagli molecolari: via dell'autofagia, Beclin-1.",
+        "testo": "I polisaccaridi (PPS) di P. sanguineus, grado di purezza non dichiarato nel riassunto, nei topi con colite da DSS riducono le cellule T helper e modificano i marcatori dell'autofagia (diminuisce il rapporto LC3-II/I, aumentano Beclin-1 e p62; la direzione complessiva dell'effetto sull'autofagia va verificata nel testo completo). Dato animale. Nessun bersaglio molecolare identificato; marcatori misurati: LC3, Beclin-1, p62.",
         "fonti": [
           "li2020-32281697"
         ]
       },
       {
-        "testo": "L'estratto etanolico di P. sanguineus (PSE, non purificato) induce apoptosi nei linfociti T stimolati con concanavalina A, riducendo le cellule Th. Dato in provetta; nei topi con colite da DSS riduce i Th nel colon e ripristina le giunzioni epiteliali (ZO-1, occludina, claudina-1, E-caderina). Nel riassunto la fonte scrive «Pycnoporus sanguineus (L.) Murrill». Bersagli molecolari: apoptosi dei linfociti T.",
+        "testo": "L'estratto etanolico di P. sanguineus (PSE, non purificato) induce apoptosi nei linfociti T stimolati con concanavalina A, riducendo le cellule Th. Dato in provetta; nei topi con colite da DSS riduce i Th nel colon e ripristina le giunzioni epiteliali (ZO-1, occludina, claudina-1, E-caderina). Nel riassunto la fonte scrive «Pycnoporus sanguineus (L.) Murrill». Nessun bersaglio molecolare identificato nel riassunto.",
         "fonti": [
           "chen2020-32422567"
         ]
       },
       {
-        "testo": "Estratti/frazioni di coltura di P. sanguineus (PS4-II, da colture con latte, non purificati) sono pro-apoptotici sulle linee di cancro del colon HT-29, LS180 e SW948 in provetta. Il riassunto non descrive bersagli molecolari: bersagli vuoto. Nel riassunto la fonte scrive «Pycnoporus sanguineus».",
+        "testo": "Estratti/frazioni di coltura di P. sanguineus (PS4-II, da colture con latte, non purificati) sono pro-apoptotici sulle linee di cancro del colon HT-29, LS180 e SW948 in provetta. Il riassunto non descrive bersagli molecolari: nessun bersaglio molecolare identificato. Nel riassunto la fonte scrive «Pycnoporus sanguineus».",
         "fonti": [
           "piet2021"
         ],
@@ -200,8 +200,7 @@
       {
         "tipo": "teorica",
         "testo": "Nessuna interazione documentata: ricerca specifica non eseguita. L'assenza di dati non equivale a sicurezza.",
-        "fonti": [],
-        "onco": true
+        "fonti": []
       }
     ],
     "effettiAvversi": [

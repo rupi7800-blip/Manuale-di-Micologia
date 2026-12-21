@@ -178,14 +178,14 @@
         "onco": true
       },
       {
-        "testo": "Il polifenolo PBP, estratto di Phellinus baumii, in provetta sulle cellule A549 di tumore polmonare induce apoptosi e arresto del ciclo cellulare, con accumulo di ROS e calo del potenziale di membrana mitocondriale. I componenti principali (osmundacetone e hispidina) e i bersagli CASP3, PARP1 e TP53 sono predetti per docking e non misurati, quindi non sono inseriti tra i bersagli. Dato in provetta. Bersagli molecolari: via apoptotica mitocondriale intrinseca.",
+        "testo": "Il polifenolo PBP, estratto di Phellinus baumii, in provetta sulle cellule A549 di tumore polmonare induce apoptosi e arresto del ciclo cellulare, con accumulo di ROS e calo del potenziale di membrana mitocondriale. Il legame dei componenti principali (osmundacetone e hispidina) con CASP3, PARP1 e TP53 è predetto per docking e non misurato. Dato in provetta. Nessun bersaglio molecolare misurato.",
         "fonti": [
           "liuX2022"
         ],
         "onco": true
       },
       {
-        "testo": "Il polifenolo PBP, estratto di Phellinus baumii, in provetta sulle cellule HCT116 di tumore del colon induce apoptosi mitocondriale intrinseca dipendente da caspasi e arresta il ciclo in fase S. Il meccanismo è proposto dagli autori dopo western blot; TP53, STAT3, CASP3, CTNNB1, PARP1 e MYC sono bersagli predetti dalla farmacologia di rete e non misurati. Dato in provetta. Bersagli molecolari: caspasi (via apoptotica mitocondriale intrinseca).",
+        "testo": "Il polifenolo PBP, estratto di Phellinus baumii, in provetta sulle cellule HCT116 di tumore del colon induce apoptosi mitocondriale intrinseca dipendente da caspasi e arresta il ciclo in fase S. Il meccanismo è proposto dagli autori dopo western blot; TP53, STAT3, CASP3, CTNNB1, PARP1 e MYC sono bersagli predetti dalla farmacologia di rete e non misurati. Dato in provetta. Nessun bersaglio molecolare misurato.",
         "fonti": [
           "liuX2023"
         ],
