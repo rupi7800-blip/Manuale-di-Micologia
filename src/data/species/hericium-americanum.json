@@ -1,0 +1,117 @@
+{
+  "nomeScientifico": "Hericium americanum",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Hericiaceae (Russulales)",
+  "sinonimi": [
+    {
+      "nome": "Hericium americanum var. roseum",
+      "nota": "Varietà rosa pallido descritta nel 2026; non è un sinonimo."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Bear's head tooth fungus (parola chiave riferita alla varietà roseum; nome generale non confermato)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Uno studio filogenetico separa H. americanum da H. coralloides, H. abietis e H. erinaceus. Gli studi sull'uomo e gli effetti neurologici noti per H. erinaceus non valgono per questa specie. In uno studio sui composti del micelio la specie è indicata come Hericium sp.: identità da verificare.",
+  "fontiNota": [
+    "koga2025",
+    "baroni2026"
+  ],
+  "sintesi": "Fungo dentato dell'America settentrionale, parente del più noto H. erinaceus. La letteratura sulla specie è scarsa e riguarda soprattutto la coltivazione e la tassonomia. Il micelio produce erinacine, e da un micelio di Hericium (identità da verificare) sono stati isolati composti con attività antifungina in provetta. Nessuno studio sull'uomo, sull'animale o sui tumori.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti consultati.",
+    "substrato": "In natura non descritto; in coltivazione cresce su segatura di quercia con crusca di frumento, panello di olive o cascami di cotone.",
+    "distribuzione": "America settentrionale orientale (Stati Uniti orientali, Canada orientale per la varietà roseum).",
+    "coltivazione": "Coltivabile su segatura; cascami di cotone e panello di olive aumentano resa ed efficienza biologica rispetto al controllo; la soia in polvere è il miglior supplemento per la crescita del micelio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Analizzato per composizione e coltivazione."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "In coltura sommersa, fonte di erinacine."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti consultate.",
+    "Nomi comuni in italiano, cinese e giapponese non trovati; autore del binomio non riportato.",
+    "Oncologia: nessun dato trovato per questa specie.",
+    "Studi sull'uomo e sull'animale: nessuno trovato.",
+    "Meccanismi: nessun meccanismo né bersaglio molecolare nominato nei riassunti per questa specie.",
+    "Le attività antifungine riguardano composti di un micelio indicato come Hericium sp.; non sono attribuite con certezza a H. americanum."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "erinacine",
+        "nome": "Erinacine A, C e P",
+        "classe": "Diterpenoidi ciatanici",
+        "note": "Prodotte dal micelio di due ceppi in coltura sommersa; glucosio e polisorbato 80 riducono le erinacine nella maggior parte dei ceppi, ma non l'erinacina A in H. americanum. Il riassunto non riporta concentrazioni assolute.",
+        "fonti": [
+          "smith2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Derivati clorurati dell'orcinolo e altri composti del micelio",
+        "classe": "Composti vari",
+        "note": "Nove composti isolati dal micelio di Hericium sp.; uno di essi inibisce in provetta Candida albicans e Cryptococcus neoformans (MIC 31,3-62,5 µg/mL) e la formazione di biofilm a 7,8 µg/mL. Identità della specie da verificare.",
+        "fonti": [
+          "song2020"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti isolati dal micelio di una coltura indicata come Hericium sp.: attività antifungina e antibiofilm del composto 4.",
+        "fonti": [
+          "song2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Coltura sommersa con glucosio e polisorbato 80: misura delle erinacine nel micelio e nel terreno; nessun saggio di attività biologica.",
+        "fonti": [
+          "smith2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Solo sette record PubMed citano la specie; sei sono stati letti.",
+      "I riassunti non riportano composti bioattivi del corpo fruttifero.",
+      "Le erinacine sono dette neuroprotettive solo per H. erinaceus: non attribuito a H. americanum.",
+      "Gli studi di coltivazione (Atila 2017, Ko 2005) non sono studi di attività biologica; l'efficienza biologica del secondo vale per più specie."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità, controindicazioni o interazioni trovato per la specie.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "L'assenza di dati non dimostra sicurezza. Interazioni con farmaci: nessuna documentata. Un consorzio di microalghe e lieviti contenente H. americanum per il 3% è un dato di identificazione genetica e non è attribuito."
+  },
+  "termini": [
+    "erinacine"
+  ],
+  "slug": "hericium-americanum"
+}

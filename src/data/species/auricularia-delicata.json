@@ -1,0 +1,131 @@
+{
+  "nomeScientifico": "Auricularia delicata",
+  "autoreTassonomico": "(Mont.) Henn. (da confermare)",
+  "famiglia": "Auriculariaceae (dal titolo e dalle parole chiave di uno studio sul genoma)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Jelly fungus (termine generico del gruppo, non nome specifico)"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il genere Auricularia comprende specie raggruppate in complessi (tra cui A. auricula-judae, A. cornea e A. delicata) con differenze morfologiche e filogenetiche: un dato di una specie non va attribuito alle altre. A. delicata è filogeneticamente vicina ad A. auricula-judae e ad A. heimuer. I rapporti con A. tremellosa non sono risolti dai riassunti letti.",
+  "fontiNota": [
+    "wang2023-37859798",
+    "wu2021-34829220",
+    "milenge2018"
+  ],
+  "sintesi": "Fungo gelatinoso del legno, commestibile, usato nella raccolta locale in Africa centrale e, secondo uno studio, per disturbi dello stomaco e del fegato nel Manipur (India). I dati medici sono pochi: un estratto del corpo fruttifero ha normalizzato i valori del fegato in ratti con danno da paracetamolo e ha mostrato attività antiossidante e antibatterica in provetta. Nessuno studio sull'uomo né sui tumori.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti consultati.",
+    "substrato": "Fungo del legno in decomposizione (saprotrofo).",
+    "distribuzione": "Cina; Manipur (India); provincia di Tshopo (Repubblica Democratica del Congo), secondo gli studi consultati.",
+    "coltivazione": "Non descritta nei riassunti consultati."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti con esano, cloroformio, acetato di etile e metanolo; le frazioni non valgono per il fungo intero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Il riassunto di uno studio moderno riporta, per il Manipur (India), l'uso locale del fungo per disturbi dello stomaco, dell'intestino e del fegato; testo etnomedico originale, preparazione e dose non letti. Certezza media. In Africa centrale (provincia di Tshopo) la specie è solo alimentare.",
+      "usi": [
+        {
+          "uso": "Disturbi gastrointestinali ed epatici, secondo il riassunto di uno studio moderno; preparazione e dose non note.",
+          "aree": [
+            "digestivo",
+            "epatico"
+          ],
+          "fonti": [
+            "wangkheirakpam2018"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico trovato; l'uso locale del Manipur è noto solo dal riassunto di uno studio moderno, senza preparazione né dose.",
+    "Nomi comuni in italiano, cinese e giapponese non confermati.",
+    "Oncologia: nessuno studio su tumori trovato per questa specie.",
+    "Studi sull'uomo: nessuno; l'indagine in Congo è etnomicologica.",
+    "Meccanismi: nessun bersaglio molecolare nominato nei riassunti; il solo meccanismo citato, un effetto antiossidante mitocondriale dell'acido clorogenico, è un'ipotesi degli autori.",
+    "Dose, numero di animali e durata dello studio sul ratto non riportati nel riassunto, che contiene probabili refusi nei nomi dei batteri."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Acido clorogenico",
+        "classe": "Acido fenolico",
+        "note": "Rilevato negli estratti del corpo fruttifero; dato sugli estratti, non sul fungo intero.",
+        "fonti": [
+          "wangkheirakpam2018"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli autori ipotizzano che l'effetto protettivo dell'estratto sul fegato del ratto dipenda da un'azione antiossidante mitocondriale dell'acido clorogenico (ipotesi non dimostrata nel riassunto). Nessun bersaglio molecolare identificato. Modello: ratto.",
+        "fonti": [
+          "wangkheirakpam2018"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con danno epatico da paracetamolo: un estratto del corpo fruttifero ha normalizzato i valori elevati del sangue, con riscontro istologico; dose, numero di animali e durata non riportati.",
+        "fonti": [
+          "wangkheirakpam2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di esano, cloroformio, acetato di etile e metanolo: attività antiossidante (le CE50 più basse 21 µg/mL con il metanolico e 48 µg/mL con l'acetato di etile); l'estratto ad acetato di etile ha inibito la crescita di Bacillus subtilis, Enterococcus faecium, Staphylococcus aureus, Bacillus cereus ed Escherichia coli (concentrazioni minime inibenti da 0,015 a 0,5 mg/mL).",
+        "fonti": [
+          "wangkheirakpam2018"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Un solo studio sul ratto con danno epatico da paracetamolo, con estratto; nessun dato sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "wangkheirakpam2018"
+        ]
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Letteratura molto limitata: solo quattro studi letti.",
+      "I dati vengono da estratti, non dal fungo intero.",
+      "Un'indagine etnomicologica in Congo (Milenge 2018) cita la specie tra quelle alimentari, senza uso medicinale."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità, controindicazioni o interazioni trovato per la specie.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Nessun effetto avverso riportato; lo studio sul ratto descrive solo effetti protettivi e non dà dosi né durata, quindi nulla si può dire sulla sicurezza. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli"
+  ],
+  "slug": "auricularia-delicata"
+}

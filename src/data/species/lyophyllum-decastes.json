@@ -1,0 +1,341 @@
+{
+  "nomeScientifico": "Lyophyllum decastes",
+  "autoreTassonomico": "(Fr.) Singer",
+  "famiglia": "Tricholomataceae (secondo uno studio del 2002; classificazione attuale da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [
+      "Luronggu (romanizzazione dal riassunto di uno studio; ideogrammi non confermati)"
+    ],
+    "ja": [
+      "Hatakeshimeji (romanizzazione; ideogrammi non confermati)"
+    ]
+  },
+  "notaTassonomica": "Fa parte di un complesso di specie: L. shimeji e L. fumosum sono specie distinte e i loro dati non sono attribuiti a L. decastes. L'hon-shimeji è Hypsizygus marmoreus, un altro genere, e non è la stessa specie.",
+  "fontiNota": [
+    "li2019-30315880",
+    "xu2023-37032898",
+    "zhang2026-41764824",
+    "wei2026-42646098"
+  ],
+  "sintesi": "Fungo commestibile coltivato in Cina e in Giappone (hatakeshimeji), senza uso tradizionale documentato. Gli studi sono quasi tutti su topi e ratti e riguardano polisaccaridi e estratti: effetti su colesterolo, glicemia, danno epatico, dermatite e obesità, e un'attività antitumorale di glucani purificati nel topo. Nessuno studio sull'uomo su efficacia. Esiste una segnalazione di caso clinico di epatotossicità, il cui riassunto non è disponibile.",
+  "ecologia": {
+    "habitat": "Non documentato nelle fonti consultate.",
+    "substrato": "Non descritto nelle fonti consultate.",
+    "distribuzione": "Coltivato in Cina (Guizhou, Fujian, Sichuan) e in Giappone; un modello climatico riguarda il complesso nel Sichuan, nello Yunnan e nel Tibet.",
+    "coltivazione": "Coltivazione industriale in Cina, coltivazione su letti in foresta nella prefettura di Fukushima e coltura sommersa del micelio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi, lectina e composti isolati."
+    },
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Studiato per biomassa e qualità, senza dati di uso."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "polvere"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico né fonte di tradizione trovata; gli studi lo definiscono genericamente commestibile e medicinale in Cina, senza preparazioni.",
+    "Nomi comuni in italiano e in inglese non confermati.",
+    "Studi sull'uomo di efficacia: nessuno; il solo dato umano è un caso clinico di epatotossicità senza riassunto.",
+    "Meccanismi: per molti effetti il riassunto nomina vie o enzimi solo per polisaccaridi purificati o estratti; per un altro gruppo di studi non nomina bersagli.",
+    "Dosi e numero di animali di molti studi sull'animale non riportati nei riassunti; alcuni riassunti sono troncati.",
+    "Allergia e interazioni con farmaci: ricerca non esaurita."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (LDFP, LP1-1, LDP-1, LDSPs e altri)",
+        "classe": "Polisaccaridi",
+        "note": "Frazioni purificate dal corpo fruttifero, studiate su topi, suinetti e cellule; non attribuibili al fungo intero.",
+        "fonti": [
+          "zhang2022-35107114",
+          "chen2025-41057065",
+          "zhao2026-43012683",
+          "wang2022-35989006",
+          "jiang2026-41750796",
+          "yang2025-40907903"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Glucani IV-1, IV-2 e IV-3 (beta-1,3 e beta-1,6)",
+        "classe": "Polisaccaridi",
+        "note": "Isolati per cromatografia; attività antitumorale nel topo con sarcoma 180 e effetto mediato dall'ospite (macrofagi peritoneali, cellule C3 positive). Composti purificati.",
+        "fonti": [
+          "ukawa2000"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi LDP-A1 e LDP-B1",
+        "classe": "Polisaccaridi",
+        "note": "Il riassunto riporta attività antiossidante, ipoglicemizzante, antinfiammatoria e antitumorale (più forte con LDP-B1); modello non specificato.",
+        "fonti": [
+          "wu2025-40005271"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina LDL",
+        "classe": "Proteine",
+        "note": "Omodimero di 10 kDa con legame preferenziale per il galabiosio; somiglianza di legame con la tossina Shiga-like, non prova di tossicità.",
+        "fonti": [
+          "goldstein2007",
+          "vaneerde2015"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "6-idrossi-L-triptofano",
+        "classe": "Amminoacido non proteico",
+        "note": "Isolato dal corpo fruttifero; inibitore competitivo in provetta della tirosinasi di Agaricus bisporus (IC50 0,23 mM). Composto purificato.",
+        "fonti": [
+          "ishihara2019"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Composti isolati dal corpo fruttifero",
+        "classe": "Composti vari",
+        "note": "Tredici composti tra cui adenosina, acido nicotinico, mannitolo, glucoside dell'ergosterolo, ceramidi e steroli; il riassunto non riporta attività.",
+        "fonti": [
+          "zheng2013"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride LDFP (purificato, non il fungo intero) protegge in topi con danno epatico da CCl4: aumenta l'attività della via antiossidante Nrf2 e riduce quella di TLR-4 e NF-kB. Bersagli molecolari: via Keap1-Nrf2 (Keap1 ridotto, HO-1 e CuZn-SOD aumentati), via TLR-4/NF-kB. Modello: topo.",
+        "fonti": [
+          "zhang2022-35107114"
+        ]
+      },
+      {
+        "testo": "L'estratto acquoso, nel topo diabetico KK-Ay (500 mg/kg), riduce la glicemia e l'insulina sierica e aumenta il trasportatore GLUT4 nella membrana del muscolo; nessun effetto nei topi normali. Bersagli molecolari: GLUT4 (aumento misurato nella membrana muscolare). Modello: topo.",
+        "fonti": [
+          "miura2002"
+        ]
+      },
+      {
+        "testo": "Il corpo fruttifero in polvere o l'estratto acquoso nella dieta del ratto riducono colesterolo, trigliceridi e fosfolipidi e aumentano l'escrezione fecale di acidi biliari. Bersagli molecolari: colesterolo 7-alfa-idrossilasi (attività aumentata). Modello: ratto.",
+        "fonti": [
+          "ukawa2002"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride LP1-1 (purificato) attiva i macrofagi attraverso i recettori TLR2 e TLR4. Bersagli molecolari: TLR2, TLR4. Modello: macrofagi in provetta; il riassunto non dettaglia il modello.",
+        "fonti": [
+          "chen2025-41057065"
+        ]
+      },
+      {
+        "testo": "L'estratto orale riduce nel topo con lesioni simili alla dermatite atopica il punteggio di gravità e le IgE sieriche, con riduzione di IL-4 ma non di IFN-gamma. Nessun bersaglio molecolare identificato; marcatori misurati: IgE, IL-4, IFN-gamma.",
+        "fonti": [
+          "ukawa2007"
+        ]
+      },
+      {
+        "testo": "I glucani purificati IV-1, IV-2 e IV-3 hanno attività antitumorale nel topo con sarcoma 180, mediata dall'ospite (aumento dei macrofagi peritoneali e delle cellule C3 positive). Nessun bersaglio molecolare identificato; marcatori misurati: macrofagi, cellule C3 positive.",
+        "fonti": [
+          "ukawa2000"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il 6-idrossi-L-triptofano, composto purificato, inibisce in provetta la tirosinasi di Agaricus bisporus in modo competitivo. Bersagli molecolari: tirosinasi (di A. bisporus, non umana). Il dato non vale per il fungo intero.",
+        "fonti": [
+          "ishihara2019"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno epatico acuto da CCl4: il polisaccaride LDFP riduce ALT, AST, TNF-alfa, IL-6 e MDA e aumenta SOD e GSH; dose e numero di animali non riportati.",
+        "fonti": [
+          "zhang2022-35107114"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi NC/Nga con lesioni simili alla dermatite atopica: l'estratto orale riduce la gravità e le IgE sieriche; dose non riportata.",
+        "fonti": [
+          "ukawa2007"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi KK-Ay con diabete di tipo 2: l'estratto acquoso a 500 mg/kg riduce la glicemia dopo una dose e dopo tre settimane, riduce l'insulina e aumenta GLUT4; nessun effetto sui topi normali.",
+        "fonti": [
+          "miura2002"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti: corpo fruttifero in polvere al 10% o estratto acquoso nella dieta con colesterolo riducono il colesterolo totale; la polvere al 5% lo riduce senza colesterolo in dieta; riduzione di trigliceridi e fosfolipidi; numero di animali non riportato.",
+        "fonti": [
+          "ukawa2002"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi irradiati: l'estratto acquoso a 250 mg/kg ogni due giorni per due settimane limita la caduta di leucociti e linfociti; coinvolte cellule NK e LAK. Non è uno studio oncologico.",
+        "fonti": [
+          "nakamura2007"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta ricca di grassi: due eteroglicani riducono l'obesità e modificano il microbiota; riassunto troncato.",
+        "fonti": [
+          "wang2022-35989006"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi obesi per sei settimane con fibra alimentare solubile: riduzione di peso, colesterolo, trigliceridi, LDL, ALT e AST; dose non letta.",
+        "fonti": [
+          "jiang2026-41750796"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Suinetti e cellule IPEC-J2 infettati dal virus PEDV: il glucano LDP-1 riduce diarrea e danno intestinale. Studio veterinario.",
+        "fonti": [
+          "zhao2026-43012683"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con sarcoma 180: i glucani purificati hanno attività antitumorale; dosi non lette.",
+        "fonti": [
+          "ukawa2000"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fermentazione fecale umana simulata: i polisaccaridi aumentano gli acidi grassi a catena corta e favoriscono Blautia, Roseburia e Bacteroides.",
+        "fonti": [
+          "zhang2023-36860492"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fermentazione fecale di due frazioni polisaccaridiche con profili microbici diversi; una riduce Escherichia-Shigella.",
+        "fonti": [
+          "yang2025-40907903"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi LDP-A1 e LDP-B1: attività antitumorale riportata nel riassunto; modello non specificato.",
+        "fonti": [
+          "wu2025-40005271"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Solo glucani purificati nel topo con sarcoma 180 e polisaccaridi con modello non specificato; nessun dato sul fungo intero né sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "ukawa2000",
+          "wu2025-40005271"
+        ],
+        "onco": true
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Studi su topi diabetici o obesi e su ratti con colesterolo in dieta; nessuno studio sull'uomo.",
+        "fonti": [
+          "miura2002",
+          "ukawa2002",
+          "jiang2026-41750796"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Danno epatico da CCl4 nel topo con un polisaccaride purificato; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2022-35107114"
+        ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "preclinica",
+        "sintesi": "Lesioni simili alla dermatite atopica nel topo con l'estratto; nessun dato sull'uomo.",
+        "fonti": [
+          "ukawa2007"
+        ]
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto; alcuni sono troncati.",
+      "Gran parte dei dati riguarda polisaccaridi o estratti e non il fungo intero.",
+      "Nessuna revisione sistematica sulla specie.",
+      "I dati di L. shimeji non sono stati usati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio segnalato per l'uomo è un caso clinico di epatotossicità con nesso non verificato; i metalli e il radiocesio sono dati di laboratorio o di controllo.",
+    "controindicazioni": [
+      {
+        "testo": "Una segnalazione di caso clinico giapponese è titolata «Hepatotoxicity associated with Lyophyllum decastes (Hatakeshimeji)»; il riassunto non è disponibile e dosi, latenza, esito e altri fattori non sono verificati.",
+        "fonti": [
+          "iwasa2006"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nei test di coltura il piombo ha un fattore di bioaccumulo inferiore a 1 nel cappello e nel gambo e il cadmio un fattore di trasferimento superiore a 1; sono dati di laboratorio, non di consumo.",
+        "fonti": [
+          "huang2025-40221625"
+        ]
+      },
+      {
+        "testo": "Nella digestione simulata il cadmio non è stato rilevato dopo la digestione in L. decastes e in altri quattro funghi; il valore totale non è nel riassunto.",
+        "fonti": [
+          "liu2026-41600615"
+        ]
+      },
+      {
+        "testo": "Nelle coltivazioni su letti in foresta a Fukushima il 137Cs in L. decastes è 0,4-12 Bq/kg (media 2,2), sotto la soglia giapponese di 100 Bq/kg.",
+        "fonti": [
+          "sakai2026"
+        ]
+      }
+    ],
+    "note": "Negli studi animali letti non sono riportati effetti avversi, ma la dose tossica non è mai indicata. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio). L'acido bongkrekico, documentato per Auricularia, non è attribuito a questa specie."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "lectine"
+  ],
+  "slug": "lyophyllum-decastes"
+}

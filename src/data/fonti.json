@@ -23461,5 +23461,440 @@
     "pmid": "33982259",
     "verifica": "pubmed",
     "id": "keskin2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang XG, Wei SY, Qi LL, Yang ZF, Tang J, Liu ZL, Wu SJ. Complete mitochondrial genomic sequence of Auricularia delicata (Auriculariaceae), an edible Chinese mushroom. Mitochondrial DNA B Resour. 2023;8(10):1109-1113.",
+    "anno": "2023",
+    "doi": "10.1080/23802359.2023.2268759",
+    "pmid": "37859798",
+    "verifica": "pubmed",
+    "id": "wang2023-37859798"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wu F, Tohtirjap A, Fan LF, Zhou LW, Alvarenga RLM, Gibertoni TB, Dai YC. Global Diversity and Updated Phylogeny of Auricularia (Auriculariales, Basidiomycota). J Fungi (Basel). 2021;7(11):pagine da-verificare.",
+    "anno": "2021",
+    "doi": "10.3390/jof7110933",
+    "pmid": "34829220",
+    "verifica": "pubmed",
+    "id": "wu2021-34829220"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wangkheirakpam SD, Joshi DD, Leishangthem GD, Biswas D, Deb L. Hepatoprotective Effect of Auricularia delicata (Agaricomycetes) from India in Rats: Biochemical and Histopathological Studies and Antimicrobial Activity. Int J Med Mushrooms. 2018;20(3):213-225.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018025886",
+    "pmid": "29717667",
+    "verifica": "pubmed",
+    "id": "wangkheirakpam2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Koga J, Thorn RG, Langer E. A multilocus phylogeny of Hericium (Hericiaceae, Russulales). Persoonia. 2025;55:141-157.",
+    "anno": "2025",
+    "doi": "10.3114/persoonia.2025.55.04",
+    "pmid": "41536592",
+    "verifica": "pubmed",
+    "id": "koga2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Baroni TJ, Osmundson TW. Hericium americanum var. roseum: a new North American taxon. Mycologia. 2026;118(1):233-241.",
+    "anno": "2026",
+    "doi": "10.1080/00275514.2025.2588831",
+    "pmid": "41564339",
+    "verifica": "pubmed",
+    "id": "baroni2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song X, Gaascht F, Schmidt-Dannert C, Salomon CE. Discovery of antifungal and biofilm preventative compounds from mycelial cultures of a unique North American Hericium sp. fungus. Molecules. 2020;25(4):963.",
+    "anno": "2020",
+    "doi": "10.3390/molecules25040963",
+    "pmid": "32093422",
+    "verifica": "pubmed",
+    "id": "song2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wu F, Zhou LW, Dai YC. Neomensularia duplicata gen. et sp. nov. (Hymenochaetales, Basidiomycota) and two new combinations. Mycologia. 2016;108(5):891-898.",
+    "anno": "2016",
+    "doi": "10.3852/16-020",
+    "pmid": "27474515",
+    "verifica": "pubmed",
+    "id": "wu2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wagner T, Fischer M. Proceedings towards a natural classification of the worldwide taxa Phellinus s.l. and Inonotus s.l., and phylogenetic relationships of allied genera. Mycologia. 2002;94(6):998-1016.",
+    "anno": "2002",
+    "pmid": "21156572",
+    "verifica": "pubmed",
+    "id": "wagner2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Łyczko P, Panek A, Ceremuga I, Świzdor A. The catalytic activity of mycelial fungi towards 7-oxo-DHEA - an endogenous derivative of steroidal hormone dehydroepiandrosterone. Microb Biotechnol. 2021;14(5):2187-2198.",
+    "anno": "2021",
+    "doi": "10.1111/1751-7915.13903",
+    "pmid": "34327850",
+    "verifica": "pubmed",
+    "id": "lyczko2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Beugelsdijk DCM, van der Linde S, Zuccarello GC, den Bakker HC, Draisma SGA, Noordeloos ME. A phylogenetic study of Boletus section Boletus in Europe. Persoonia. 2008;20:1-7.",
+    "anno": "2008",
+    "doi": "10.3767/003158508X283692",
+    "pmid": "20467482",
+    "verifica": "pubmed",
+    "id": "beugelsdijk2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Mello A, Ghignone S, Vizzini A, Sechi C, Ruiu P, Bonfante P. ITS primers for the identification of marketable Boletus. J Biotechnol. 2006;121(3):318-29.",
+    "anno": "2006",
+    "doi": "10.1016/j.jbiotec.2005.08.022",
+    "pmid": "16213623",
+    "verifica": "pubmed",
+    "id": "mello2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Leonardi M, Paolocci F, Rubini A, Simonini G, Pacioni G. Assessment of inter- and intra-specific variability in the main species of Boletus edulis complex by ITS analysis. FEMS Microbiol Lett. 2005;243(2):411-6.",
+    "anno": "2005",
+    "doi": "10.1016/j.femsle.2005.01.003",
+    "pmid": "15686843",
+    "verifica": "pubmed",
+    "id": "leonardi2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Marzano FN, Bracchi PG, Pizzetti P. Radioactive and conventional pollutants accumulated by edible mushrooms (Boletus sp.) are useful indicators of species origin. Environ Res. 2001;85(3):260-4.",
+    "anno": "2001",
+    "doi": "10.1006/enrs.2001.4233",
+    "pmid": "11237515",
+    "verifica": "pubmed",
+    "id": "marzano2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Montoya A, Torres-García EA, Kong A, Estrada-Torres A, Caballero J. Gender differences and regionalization of the cultural significance of wild mushrooms around La Malinche volcano, Tlaxcala, Mexico. Mycologia. 2012;104(4):826-34.",
+    "anno": "2012",
+    "doi": "10.3852/11-347",
+    "pmid": "22466796",
+    "verifica": "pubmed",
+    "id": "montoya2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mirończuk-Chodakowska I, Witkowska AM, Zujko ME, Terlikowska KM. Quantitative evaluation of 1,3,1,6 β-D-glucan contents in wild-growing species of edible Polish mushrooms. Rocz Panstw Zakl Hig. 2017;68(3):281-290.",
+    "anno": "2017",
+    "pmid": "28895671",
+    "verifica": "pubmed",
+    "id": "miroczuk2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sun L, Bai X, Zhuang Y. Effect of different cooking methods on total phenolic contents and antioxidant activities of four Boletus mushrooms. J Food Sci Technol. 2014;51(11):3362-8.",
+    "anno": "2014",
+    "doi": "10.1007/s13197-012-0827-4",
+    "pmid": "26396332",
+    "verifica": "pubmed",
+    "id": "sun2014-26396332"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Krasińska G, Pankavec S, Nnorom IC. Mercury in certain boletus mushrooms from Poland and Belarus. J Environ Sci Health B. 2014;49(9):690-5.",
+    "anno": "2014",
+    "doi": "10.1080/03601234.2014.922853",
+    "pmid": "25035918",
+    "verifica": "pubmed",
+    "id": "falandysz2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Melgar MJ, Alonso J, García MA. Mercury in edible mushrooms and underlying soil: bioconcentration factors and toxicological risk. Sci Total Environ. 2009;407(20):5328-34.",
+    "anno": "2009",
+    "doi": "10.1016/j.scitotenv.2009.07.001",
+    "pmid": "19631362",
+    "verifica": "pubmed",
+    "id": "melgar2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Zalewska T, Krasińska G, Apanel A, Wang Y, Pankavec S. Evaluation of the radioactive contamination in fungi genus Boletus in the region of Europe and Yunnan Province in China. Appl Microbiol Biotechnol. 2015;99(19):8217-24.",
+    "anno": "2015",
+    "doi": "10.1007/s00253-015-6668-0",
+    "pmid": "26048471",
+    "verifica": "pubmed",
+    "id": "falandysz2015-26048471"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Li Q, Wang Q, Jin X, Chen Z, Xiong C, Li P, et al. Characterization and comparison of the mitochondrial genomes from two Lyophyllum fungal species and insights into phylogeny of Agaricomycetes. Int J Biol Macromol. 2019;121:364-372.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2018.10.037",
+    "pmid": "30315880",
+    "verifica": "pubmed",
+    "id": "li2019-30315880"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Xu L, Yang W, Qiu T, Gao X, Zhang H, Zhang S, et al. Complete genome sequences and comparative secretomic analysis for the industrially cultivated edible mushroom Lyophyllum decastes reveals insights on evolution and lignocellulose degradation potential. Front Microbiol. 2023;14:1137162.",
+    "anno": "2023",
+    "doi": "10.3389/fmicb.2023.1137162",
+    "pmid": "37032898",
+    "verifica": "pubmed",
+    "id": "xu2023-37032898"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang L, Hu B, Wen X, Wang Z, Cheng X, Luo W, et al. Geographical divergence in quality of Lyophyllum decastes (Fr.) Singer from three major production regions in China: A comprehensive perspective on nutrition, bioactivity, and flavor profiles. Food Chem. 2026;509:148605.",
+    "anno": "2026",
+    "doi": "10.1016/j.foodchem.2026.148605",
+    "pmid": "41764824",
+    "verifica": "pubmed",
+    "id": "zhang2026-41764824"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wei S, Mi Y, Zhang X, Qi B, Wang W, Wang Q, et al. Exploration of the Potential Suitable Distribution Range of the Lyophyllum decastes Complex in High-Altitude Cold Regions of Southwest China. J Fungi (Basel). 2026;12(8):571.",
+    "anno": "2026",
+    "doi": "10.3390/jof12080571",
+    "pmid": "42646098",
+    "verifica": "pubmed",
+    "id": "wei2026-42646098"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang F, Xu H, Yuan Y, Huang H, Wu X, Zhang J, et al. Lyophyllum decastes fruiting body polysaccharide alleviates acute liver injury by activating the Nrf2 signaling pathway. Food Funct. 2022;13(4):2057-2067.",
+    "anno": "2022",
+    "doi": "10.1039/d1fo01701b",
+    "pmid": "35107114",
+    "verifica": "pubmed",
+    "id": "zhang2022-35107114"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen X, Huang Y, Xin X, Shen Y, Zhang M, Zhao W, et al. Structural elucidation of Lyophyllum Decastes polysaccharide LP1-1 and its mechanism of macrophage activation mediated through TLR2/4. Int J Biol Macromol. 2025;330(Pt 3):148118.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.148118",
+    "pmid": "41057065",
+    "verifica": "pubmed",
+    "id": "chen2025-41057065"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao W, Wei Y, Lin C, Zhao S, Wu X, Lin B, et al. Structural Characterization of LDP-1, a Polysaccharide from Lyophyllum decastes, and Its Protective Effects against PEDV-Induced Intestinal Inflammation In Vitro and In Vivo. J Agric Food Chem. 2026;74(44):34798-34817.",
+    "anno": "2026",
+    "doi": "10.1021/acs.jafc.6c09538",
+    "pmid": "43012683",
+    "verifica": "pubmed",
+    "id": "zhao2026-43012683"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang T, Han J, Dai H, Sun J, Ren J, Wang W, et al. Polysaccharides from Lyophyllum decastes reduce obesity by altering gut microbiota and increasing energy expenditure. Carbohydr Polym. 2022;295:119862.",
+    "anno": "2022",
+    "doi": "10.1016/j.carbpol.2022.119862",
+    "pmid": "35989006",
+    "verifica": "pubmed",
+    "id": "wang2022-35989006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang J, Wang W, He S, Jia W, Liu L, Wang J, et al. Optimized Extraction of Soluble Dietary Fiber from Lyophyllum decastes and Its Effect on Hypolipidemic and Gut Microbiota in Mice. Foods. 2026;15(4):da-verificare.",
+    "anno": "2026",
+    "doi": "10.3390/foods15040604",
+    "pmid": "41750796",
+    "verifica": "pubmed",
+    "id": "jiang2026-41750796"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang X, Zhuang H, Yao L, Sun M, Wang H, Song S, et al. Flash and ultrasound-assisted extraction of polysaccharides from Lyophyllum decastes and evaluation of their fecal fermentation characteristics. Int J Biol Macromol. 2025;327(Pt 1):147373.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.147373",
+    "pmid": "40907903",
+    "verifica": "pubmed",
+    "id": "yang2025-40907903"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ukawa Y, Ito H, Hisamatsu M. Antitumor effects of (1-->3)-beta-D-glucan and (1-->6)-beta-D-glucan purified from newly cultivated mushroom, Hatakeshimeji (Lyophyllum decastes Sing.). J Biosci Bioeng. 2000;90(1):98-104.",
+    "anno": "2000",
+    "pmid": "16232825",
+    "verifica": "pubmed",
+    "id": "ukawa2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu Q, Liang B, Wang J, Dai Y. Ultrasound-Assisted Extraction of Polysaccharides from Lyophyllum decastes: Structural Analysis and Bioactivity Assessment. Molecules. 2025;30(4):da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30040961",
+    "pmid": "40005271",
+    "verifica": "pubmed",
+    "id": "wu2025-40005271"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Goldstein IJ, Winter HC, Aurandt J, Confer L, Adamson JT, Hakansson K, et al. A new alpha-galactosyl-binding protein from the mushroom Lyophyllum decastes. Arch Biochem Biophys. 2007;467(2):268-74.",
+    "anno": "2007",
+    "doi": "10.1016/j.abb.2007.08.017",
+    "pmid": "17904093",
+    "verifica": "pubmed",
+    "id": "goldstein2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "van Eerde A, Grahn EM, Winter HC, Goldstein IJ, Krengel U. Atomic-resolution structure of the alpha-galactosyl binding Lyophyllum decastes lectin reveals a new protein family found in both fungi and plants. Glycobiology. 2015;25(5):492-501.",
+    "anno": "2015",
+    "doi": "10.1093/glycob/cwu136",
+    "pmid": "25504801",
+    "verifica": "pubmed",
+    "id": "vaneerde2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ishihara A, Sugai N, Bito T, Ube N, Ueno K, Okuda Y, et al. Isolation of 6-hydroxy-L-tryptophan from the fruiting body of Lyophyllum decastes for use as a tyrosinase inhibitor. Biosci Biotechnol Biochem. 2019;83(10):1800-1806.",
+    "anno": "2019",
+    "doi": "10.1080/09168451.2019.1621157",
+    "pmid": "31131717",
+    "verifica": "pubmed",
+    "id": "ishihara2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zheng HL, Bau T, Bao HY, Lian JW. [Chemical constituents from Lyophyllum decastes]. Zhongguo Zhong Yao Za Zhi. 2013;38(24):4335-9. (articolo in cinese con riassunto in inglese)",
+    "anno": "2013",
+    "pmid": "24791541",
+    "verifica": "pubmed",
+    "id": "zheng2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Miura T, Kubo M, Itoh Y, Iwamoto N, Kato M, Park SR, et al. Antidiabetic activity of Lyophyllum decastes in genetically type 2 diabetic mice. Biol Pharm Bull. 2002;25(9):1234-7.",
+    "anno": "2002",
+    "doi": "10.1248/bpb.25.1234",
+    "pmid": "12230127",
+    "verifica": "pubmed",
+    "id": "miura2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ukawa Y, Furuichi Y, Kokean Y, Nishii T, Hisamatsu M. Effect of Hatakeshimeji (Lyophyllum decastes Sing.) mushroom on serum lipid levels in rats. J Nutr Sci Vitaminol (Tokyo). 2002;48(1):73-6.",
+    "anno": "2002",
+    "doi": "10.3177/jnsv.48.73",
+    "pmid": "12026194",
+    "verifica": "pubmed",
+    "id": "ukawa2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ukawa Y, Izumi Y, Ohbuchi T, Takahashi T, Ikemizu S, Kojima Y. Oral administration of the extract from Hatakeshimeji (Lyophyllum decastes sing.) mushroom inhibits the development of atopic dermatitis-like skin lesions in NC/Nga mice. J Nutr Sci Vitaminol (Tokyo). 2007;53(3):293-6.",
+    "anno": "2007",
+    "doi": "10.3177/jnsv.53.293",
+    "pmid": "17874836",
+    "verifica": "pubmed",
+    "id": "ukawa2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nakamura T, Itokawa Y, Tajima M, Ukawa Y, Cho KH, Choi JS, et al. Radioprotective effect of Lyophyllum decastes and the effect on immunological functions in irradiated mice. J Tradit Chin Med. 2007;27(1):70-5.",
+    "anno": "2007",
+    "pmid": "17393633",
+    "verifica": "pubmed",
+    "id": "nakamura2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang F, Xiao Y, Pan L, Yu L, Liu Y, Li D, et al. Effects of polysaccharides from Lyophyllum decastes (Fr.) Singer on gut microbiota via in vitro-simulated digestion and fermentation. Front Microbiol. 2023;14:1083917.",
+    "anno": "2023",
+    "doi": "10.3389/fmicb.2023.1083917",
+    "pmid": "36860492",
+    "verifica": "pubmed",
+    "id": "zhang2023-36860492"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Iwasa M, Kaito M, Horiike S, Yamamoto M, Sugimoto R, Tanaka H, et al. Hepatotoxicity associated with Lyophyllum decastes Sing. (Hatakeshimeji). J Gastroenterol. 2006;41(6):606-7.",
+    "anno": "2006",
+    "doi": "10.1007/s00535-006-1811-4",
+    "pmid": "16868813",
+    "verifica": "pubmed",
+    "id": "iwasa2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Huang G, Xi Y, Zang F, Zhao C. Accumulation and translocation of lead and cadmium in Lyophyllum decastes. Environ Geochem Health. 2025;47(5):171.",
+    "anno": "2025",
+    "doi": "10.1007/s10653-025-02476-y",
+    "pmid": "40221625",
+    "verifica": "pubmed",
+    "id": "huang2025-40221625"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Liu P, Wang X, Chen W, Yang Y. Integrating Speciation Analysis and Bioaccessibility to Reassess Cadmium Exposure Risk from Six Mushrooms. Toxics. 2026;14(1):da-verificare.",
+    "anno": "2026",
+    "doi": "10.3390/toxics14010066",
+    "pmid": "41600615",
+    "verifica": "pubmed",
+    "id": "liu2026-41600615"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sakai M, Watanabe M, Kanao Koshikawa M, Furukawa S, Takechi S, Yoshida K, et al. Radiocesium uptake in two fungal bed-cultivated edible mushroom species in forests in Fukushima, Japan. PLoS One. 2026;21(8):e0342639.",
+    "anno": "2026",
+    "doi": "10.1371/journal.pone.0342639",
+    "pmid": "42546016",
+    "verifica": "pubmed",
+    "id": "sakai2026"
   }
 ]

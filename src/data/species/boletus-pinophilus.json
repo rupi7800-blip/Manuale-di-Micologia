@@ -1,0 +1,177 @@
+{
+  "nomeScientifico": "Boletus pinophilus",
+  "autoreTassonomico": "Pilát & Dermek",
+  "famiglia": "Boletaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [
+      "Porcino dei pini (nome comune italiano, non confermato dalle fonti lette)"
+    ],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Studi di genetica lo collocano come specie distinta dal complesso di B. edulis, ma sul mercato è spesso venduto come porcino generico. Strobilomyces pinophilus è un'altra specie di un altro genere e non va confuso con questa. I dati di B. edulis e di altri Boletus non sono attribuiti a B. pinophilus.",
+  "fontiNota": [
+    "beugelsdijk2008",
+    "mello2006",
+    "leonardi2005",
+    "marzano2001"
+  ],
+  "sintesi": "Porcino commestibile del complesso di Boletus edulis, raccolto e mangiato in Europa e in Messico. Non ha studi sull'uomo né sull'animale. In provetta una frazione di piccoli RNA ha avuto una debole attività contro cellule di tumore del colon. Il dato più documentato riguarda la sicurezza alimentare: contenuto di mercurio elevato e radiocesio nei campioni europei.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti consultati.",
+    "substrato": "Fungo micorrizico (il genere Boletus è ectomicorrizico); l'associazione specifica con i pini non è confermata nei riassunti.",
+    "distribuzione": "Europa (Italia, Polonia, Spagna, Bielorussia); raccolte in Messico nelle indagini etnomicologiche.",
+    "coltivazione": "Nessun dato di coltivazione."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (cappello, gambo e imenoforo)",
+      "nota": "Parte analizzata negli studi sui metalli e sui composti."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Due indagini etnomicologiche messicane indicano la specie tra i funghi raccolti e mangiati dalle comunità locali (Sierra Tarahumara e vulcano La Malinche), senza preparazioni né dosi nei riassunti. Certezza media. Nessun testo classico trovato.",
+      "usi": [
+        {
+          "uso": "Fungo commestibile raccolto e consumato dalle comunità locali; nessun uso medicinale descritto nei riassunti.",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "quinonez2014",
+            "montoya2012"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Nomi comuni in inglese, cinese e giapponese non trovati; famiglia da confermare.",
+    "Oncologia: un solo studio in provetta, su una frazione di piccoli RNA e non sul fungo intero; nessun dato sull'animale o sull'uomo.",
+    "Studi sull'uomo e sull'animale: nessuno trovato.",
+    "Meccanismi: nessun meccanismo né bersaglio molecolare nominato per la specie; il meccanismo p53/p21 descritto nello studio sulle cellule di colon riguarda un'altra specie.",
+    "Molti valori su metalli, radionuclidi e composti sono riportati per gruppi di specie e non sono estraibili per B. pinophilus dai riassunti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucani 1,3-1,6",
+        "classe": "Polisaccaridi",
+        "note": "Misurati nel corpo fruttifero; il valore della specie non è riportato nel riassunto.",
+        "fonti": [
+          "miroczuk2017"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli totali e acidi fenolici",
+        "classe": "Fenoli",
+        "note": "Misurati nel corpo fruttifero cotto di quattro specie di Boletus; valori della specie non riportati nel riassunto.",
+        "fonti": [
+          "sun2014-26396332"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Frazione di piccoli RNA",
+        "classe": "Acidi nucleici",
+        "note": "Estratta con i polisaccaridi; frazione e non composto purificato, non trasferibile al fungo intero.",
+        "fonti": [
+          "lemieszek2019b"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Frazione di piccoli RNA su cellule di adenocarcinoma del colon LS180 e HT-29: attività antiproliferativa molto più bassa di quella di B. spretus e Cantharellus cibarius; non tossica per cellule epiteliali di colon sane CCD841.",
+        "fonti": [
+          "lemieszek2019b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Campioni cotti di quattro specie di Boletus: la bollitura riduce i fenoli totali, la microonda li conserva meglio; attività antiossidanti non separate per specie nel riassunto.",
+        "fonti": [
+          "sun2014-26396332"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un solo studio in provetta con una frazione di piccoli RNA e debole attività antiproliferativa; nessun dato sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "lemieszek2019b"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Circa 19 record citano la specie; non tutti letti nel dettaglio.",
+      "I dati su metalli e radionuclidi sono spesso per gruppi di specie.",
+      "Composizione (proteine, minerali, vitamine, acidi grassi) non trovata come dato della specie."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun effetto avverso umano documentato; il rischio riportato è la contaminazione da mercurio e da radiocesio, che dipende dal luogo di raccolta.",
+    "controindicazioni": [
+      {
+        "testo": "Una premessa di uno studio genetico riporta che alcune specie di Boletus della sezione Boletus inducono reazioni allergiche IgE-mediate; per B. pinophilus la presenza di allergeni è una questione aperta, senza dati.",
+        "fonti": [
+          "mello2006"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Mercurio: mediano nel cappello fino a 3,6 mg/kg di sostanza secca, con bioconcentrazione elevata; gli autori giudicano sicuro il consumo occasionale.",
+        "fonti": [
+          "falandysz2014"
+        ]
+      },
+      {
+        "testo": "Mercurio, Spagna: la concentrazione media più alta tra 28 specie, 6,9 mg/kg di sostanza secca nell'imenoforo e 4,5 mg/kg nel resto del corpo fruttifero.",
+        "fonti": [
+          "melgar2009"
+        ]
+      },
+      {
+        "testo": "Radiocesio (137Cs): nei campioni europei raccolti fra il 1995 e il 2010 l'attività è da due a quattro ordini di grandezza superiore a quella di B. edulis dello Yunnan; i valori per specie non sono nel riassunto.",
+        "fonti": [
+          "falandysz2015-26048471"
+        ]
+      },
+      {
+        "testo": "Radionuclidi naturali (210Po e 210Pb): per i boleti polacchi in generale la dose combinata è di circa 10 µSv/kg di sostanza secca, giudicata comparativamente sicura dagli autori; il dato non è specifico della specie.",
+        "fonti": [
+          "struminska2021"
+        ]
+      }
+    ],
+    "note": "Per i funghi di zone contaminate la contaminazione dipende dal luogo e dall'anno. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "beta-glucani",
+    "fenoli"
+  ],
+  "slug": "boletus-pinophilus"
+}

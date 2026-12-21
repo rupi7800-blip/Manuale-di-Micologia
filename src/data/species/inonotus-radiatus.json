@@ -1,0 +1,108 @@
+{
+  "nomeScientifico": "Inonotus radiatus",
+  "autoreTassonomico": "(Sowerby) P. Karst.",
+  "famiglia": "Hymenochaetaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Mensularia radiata",
+      "nota": "Nome presente in PubMed; l'equivalenza con I. radiatus non è confermata dai riassunti letti."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Specie del genere Inonotus in senso lato, distinta da I. obliquus (chaga) e I. hispidus: i dati di queste specie non sono attribuiti qui. I nomi del gruppo sono in revisione tassonomica.",
+  "fontiNota": [
+    "wu2016",
+    "wagner2002"
+  ],
+  "sintesi": "Fungo del legno poco studiato dal punto di vista medico. L'unico dato attribuibile è di provetta: un estratto metanolico ha mostrato attività antiossidante e un'inibizione dell'alfa-amilasi vicina a quella del farmaco di confronto. Un ceppo del fungo è stato usato per trasformare un composto in laboratorio. Nessuno studio sull'uomo, sull'animale o sui tumori nei riassunti letti.",
+  "ecologia": {
+    "habitat": "Non riportato nei riassunti letti.",
+    "substrato": "Non riportato nei riassunti letti.",
+    "distribuzione": "Non riportata nei riassunti letti; materiale turco in uno studio sugli estratti.",
+    "coltivazione": "Non riportata; un ceppo (AM70) è stato coltivato in laboratorio per biotrasformazioni."
+  },
+  "partiUsate": [
+    {
+      "parte": "Non specificata",
+      "nota": "Lo studio sugli estratti non indica la parte del fungo."
+    }
+  ],
+  "forme": [
+    "estratto-alcolico",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti consultate; nessun nome vernacolare confermato.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese non trovati; famiglia e sinonimia da confermare.",
+    "Oncologia: uno studio su ergosterolo perossido del 1989, indicizzato con i termini antineoplastici, non ha riassunto in PubMed ed è stato escluso; nessun dato oncologico letto.",
+    "Studi sull'uomo e sull'animale: nessuno trovato.",
+    "Meccanismi: solo l'alfa-amilasi è nominata come enzima inibito, in provetta con un estratto.",
+    "Sicurezza: nessun dato di tossicità, controindicazioni, interazioni o rischio di scambio nei riassunti letti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Acido gallico e altri fenoli",
+        "classe": "Fenoli",
+        "note": "Rilevato in tutti e cinque i funghi dello studio, I. radiatus compreso; l'intervallo riportato vale per l'insieme dei funghi, non per la specie. Dato su estratto.",
+        "fonti": [
+          "cayan2021"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto metanolico inibisce in provetta l'alfa-amilasi (95,88%, contro 96,68% dell'acarbose) ed è antiossidante. Bersagli molecolari: alfa-amilasi. Modello: solo provetta, con estratto grezzo.",
+        "fonti": [
+          "cayan2021"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico, confrontato con altri quattro funghi turchi: attività antiossidante (DPPH 81,22%; ABTS IC50 73,47 µg/mL; CUPRAC A0,50 88,21 µg/mL) e inibizione dell'alfa-amilasi (95,88%).",
+        "fonti": [
+          "cayan2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Il ceppo AM70 riduce il 7-ossoDHEA a 7β-idrossi-DHEA (biotrasformazione); i metaboliti sono stati saggiati per l'inibizione della colinesterasi, ma l'esito non è nel riassunto. Non è un dato sul fungo intero.",
+        "fonti": [
+          "lyczko2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Tutte le fonti sono lette solo come riassunto.",
+      "Pochissima letteratura: sette record sulla specie, tutti di laboratorio o di chimica.",
+      "Il 7β-idrossi-DHEA è un metabolita ottenuto in coltura, non un composto naturale del fungo.",
+      "Gli studi sulla perossidasi (Lobarzewski 1977) riguardano un enzima."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza nei riassunti letti.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Il rischio di scambio con altre specie di Inonotus o Mensularia non è stato valutato. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli"
+  ],
+  "slug": "inonotus-radiatus"
+}
