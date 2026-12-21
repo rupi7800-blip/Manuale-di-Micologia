@@ -20,15 +20,16 @@
   },
   "notaTassonomica": "Specie tossica: la scheda ha solo funzione di sicurezza. Può essere confusa con le spugnole vere (Morchella) e con altre false spugnole. G. gigas e G. fastigiata sono citate come specie tossiche insieme a G. esculenta, ma la sinonimia non è confermata. I dati su gyromitrina, idrazine e idrazoni purificati non sono attribuiti al fungo intero.",
   "fontiNota": [
-    "dirks2025",
     "dirks2023",
+    "dirks2025",
+    "harkonen1998",
     "michelot1991"
   ],
-  "sintesi": "Falsa spugnola primaverile, tossica anche dopo essere stata consumata per tradizione in alcune regioni del nord Europa. Contiene gyromitrina, idrolizzata nello stomaco a N-metil-N-formilidrazina e a monometilidrazina. Casi e serie di avvelenamento mostrano disturbi gastrointestinali, danno al fegato, convulsioni e in una serie mortalità del 28,9%. Nel topo l'alimentazione con il fungo crudo ha causato tumori. Specie da non consumare.",
+  "sintesi": "Falsa spugnola primaverile, tossica, benché in passato consumata in alcune regioni del nord Europa. Contiene gyromitrina, idrolizzata nello stomaco a N-metil-N-formilidrazina e a monometilidrazina. Casi e serie di avvelenamento mostrano disturbi gastrointestinali, danno al fegato, convulsioni e, in una revisione di casi pubblicati, mortalità del 28,9%. Nel topo l'alimentazione con il fungo crudo ha causato tumori. Specie da non consumare.",
   "ecologia": {
     "habitat": "Boschi di conifere; cresce all'inizio della primavera.",
     "substrato": "Non documentato nelle fonti lette.",
-    "distribuzione": "Descritta come diffusa in tutto il mondo; raccolta in primavera vicino a Mosca.",
+    "distribuzione": "Descritta come diffusa in tutto il mondo.",
     "coltivazione": "Non applicabile."
   },
   "partiUsate": [
@@ -43,12 +44,7 @@
   "tradizioni": [
     {
       "tradizione": "europea",
-      "sintesi": "Dato storico-etnomicologico: in Finlandia e in Carelia il fungo è stato considerato una prelibatezza alimentare; il riassunto non riporta preparazioni né dosi. La commestibilità è oggi discussa per la sensibilità individuale variabile alla tossina e per l'aumento della tossicità con assunzioni ripetute. Certezza media. Non è un'indicazione d'uso.",
-      "usi": []
-    },
-    {
-      "tradizione": "russa",
-      "sintesi": "Fungo primaverile raccolto vicino a Mosca citato di passaggio in un articolo di microbiologia; non è uno studio sull'uso. Certezza bassa.",
+      "sintesi": "Dato storico-etnomicologico (da uno studio sugli usi dei funghi di finlandesi e careli): in Finlandia e in Carelia il fungo è stato considerato una prelibatezza alimentare; il riassunto non riporta preparazioni né dosi. La commestibilità è oggi discussa per la sensibilità individuale variabile alla tossina e per l'aumento della tossicità con assunzioni ripetute. Certezza media. Non è un'indicazione d'uso.",
       "usi": []
     }
   ],
@@ -89,7 +85,7 @@
         "slug": "gyromitrina",
         "nome": "N-metil-N-formilidrazina (MFH) e idrazoni omologhi",
         "classe": "Idrazina e idrazoni",
-        "note": "Ossidazione a intermedi diazonio e radicalici in provetta (microsomi di ratto); esanale e 3-metilbutanale metilformilidrazone danno tumori nel topo. Composti isolati, non il fungo intero.",
+        "note": "Ossidazione a intermedi diazenio e radicalici in provetta (microsomi di ratto); esanale e 3-metilbutanale metilformilidrazone danno tumori nel topo. Composti isolati, non il fungo intero.",
         "fonti": [
           "gannett1991",
           "toth1991",
@@ -100,7 +96,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "La gyromitrina è idrolizzata nello stomaco a MFH e MMH; la MMH è ritenuta responsabile della tossicità (danno al fegato e al sistema nervoso). L'antidoto proposto è la piridossina. Bersagli molecolari: non confermati dai riassunti; l'ipotesi classica riguarda la carenza di vitamina B6 (ipotesi). Modello: uomo, casi e revisioni.",
+        "testo": "La gyromitrina è idrolizzata nello stomaco a MFH e MMH; la MMH è ritenuta responsabile della tossicità (danno al fegato e al sistema nervoso). L'antidoto proposto è la piridossina. Nessun bersaglio molecolare confermato nei riassunti letti; ipotesi: deplezione di vitamina B6. Modello: uomo, casi e revisioni.",
         "fonti": [
           "michelot1991",
           "michelot1989",
@@ -109,14 +105,14 @@
         ]
       },
       {
-        "testo": "La MMH e la gyromitrina metilano il DNA di fegato e rene nei roditori (N7-metilguanina nel ratto e nel topo, O6-metilguanina nel topo). Bersagli molecolari: DNA (addotti misurati). Modello: animale. Dato su composti, secondo gli autori il rischio da consumo del fungo sarebbe relativamente basso.",
+        "testo": "La MMH e la gyromitrina metilano il DNA di fegato e rene nei roditori (N7-metilguanina nel ratto e nel topo, O6-metilguanina nel topo). Nessun bersaglio molecolare (recettore, enzima o via) identificato; marcatori misurati: addotti N7-metilguanina e O6-metilguanina nel DNA. Modello: animale. Dato su composti, secondo gli autori il rischio da consumo del fungo sarebbe relativamente basso.",
         "fonti": [
           "bergman1992"
         ],
         "onco": true
       },
       {
-        "testo": "L'ossidazione della MFH in provetta forma ioni diazonio e radicali liberi, con formaldeide e acetaldeide: è l'ipotesi di meccanismo di cancerogenesi. Nessun bersaglio molecolare identificato. Modello: provetta, microsomi di ratto.",
+        "testo": "L'ossidazione della MFH in provetta forma intermedi diazenio e radicali liberi, con formaldeide e acetaldeide: è l'ipotesi di meccanismo di cancerogenesi. Nessun bersaglio molecolare identificato. Modello: provetta, microsomi di ratto.",
         "fonti": [
           "gannett1991"
         ],
@@ -133,7 +129,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Serie di 118 casi al centro antiveleni del Michigan (2002-2020), 108 da G. esculenta; sintomi gastrointestinali nel 74,7% dei 83 sintomatici; reperti di danno epatico. Riassunto troncato prima del dato sull'esito.",
+        "sintesi": "Serie di 118 casi al centro antiveleni del Michigan (2002-2020), 108 da G. esculenta; sintomi gastrointestinali nel 74,7% degli 83 sintomatici; reperti di danno epatico. Riassunto troncato prima del dato sull'esito.",
         "fonti": [
           "vohra2024"
         ]
@@ -154,7 +150,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Analisi medico-legale di 15 decessi in ospedale per funghi (G. esculenta, G. gigas, Amanita phalloides): il 40% aveva assunto alcol con i funghi; mortalità 28,6% negli avvelenamenti di gruppo.",
+        "sintesi": "Analisi medico-legale di 15 decessi in ospedale per funghi (G. esculenta, G. gigas, Amanita phalloides): il 40% aveva assunto alcol con i funghi; mortalità 28,6% negli avvelenamenti di gruppo. Specie non separate: dati non attribuibili alla sola G. esculenta.",
         "fonti": [
           "zarafiants2016"
         ]
@@ -225,8 +221,8 @@
     ],
     "interazioni": [
       {
-        "tipo": "documentata",
-        "testo": "Alcol: il 40% dei deceduti nell'analisi medico-legale russa aveva assunto alcol con i funghi; associazione descrittiva, non causale.",
+        "tipo": "teorica",
+        "testo": "Alcol: il 40% dei deceduti nell'analisi medico-legale russa aveva assunto alcol con i funghi; associazione descrittiva, non causale, con specie non separate (compresa Amanita).",
         "fonti": [
           "zarafiants2016"
         ]

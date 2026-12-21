@@ -22,9 +22,13 @@
   },
   "notaTassonomica": "M. elata è un complesso di specie: parte degli studi può riguardare altri membri del gruppo. Gli studi su Morchella in generale e su M. esculenta non sono attribuiti a questa specie. I dati di avvelenamento sono di genere e non separati per specie. Le vere spugnole vanno distinte dalle false spugnole (Gyromitra), tossiche.",
   "fontiNota": [
-    "pagliaccia2011",
+    "cao2022",
     "gargas1995",
-    "shoukat2026"
+    "he2015",
+    "liu2026-41776177",
+    "pagliaccia2011",
+    "shoukat2026",
+    "winder2006"
   ],
   "sintesi": "Spugnola nera del gruppo Elata, raccolta in primavera in foreste montane (Himalaya del Kashmir, altopiano del Qinghai-Tibet, nord-ovest USA, Turchia). Gli studi sono preclinici: estratti con attività antinfiammatoria nel topo, un estratto con composti identificati in modo provvisorio con effetti su cellule e tumore murino, polisaccaridi su macrofagi e sulla resistenza alla fatica nel topo. Nessuno studio sull'uomo; da consumare solo ben cotta.",
   "ecologia": {
@@ -63,7 +67,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaride MEPS e polisaccaride grezzo",
         "classe": "Polisaccaridi",
-        "note": "MEPS purificato induce macrofagi di topo verso il fenotipo M2 con aumento di IL-10; la specie di origine di un polisaccaride grezzo in uno studio sulla resistenza alla fatica va verificata.",
+        "note": "MEPS purificato induce macrofagi di topo verso il fenotipo M2 con aumento di IL-10; il polisaccaride grezzo dell'altopiano del Qinghai-Tibet è indicato come estratto di M. elata nel riassunto.",
         "fonti": [
           "de2025",
           "liu2026-41776177"
@@ -100,7 +104,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'estratto etanolico riduce l'edema da formalina (−53,2% a 500 mg/kg) e da olio di croton (−75,0% per via topica) nel topo; in provetta inibisce le ciclossigenasi (51,8% a 100 µg/mL) e NF-κB. Bersagli molecolari: ciclossigenasi (COX) e via NF-κB. Modello: topo e provetta, estratto.",
+        "testo": "L'estratto etanolico riduce l'edema da formalina (−53,2% a 500 mg/kg) e da olio di croton (−75,0% per via topica) nel topo; in provetta inibisce le ciclossigenasi (51,8% a 100 µg/mL) e NF-κB. Bersagli molecolari: ciclossigenasi (COX) e via NF-κB. Modello: topo e provetta, estratto (specie indicata nel riassunto: M. elata).",
         "fonti": [
           "ramya2022"
         ]
@@ -119,7 +123,7 @@
         ]
       },
       {
-        "testo": "Un polisaccaride grezzo di Morchella a 50-200 mg/kg per 4 settimane aumenta nel topo il tempo di nuoto fino all'esaurimento e il glicogeno, con modifiche del microbiota. Nessun bersaglio molecolare identificato; la specie di origine va verificata. Modello: animale.",
+        "testo": "Un polisaccaride grezzo di Morchella a 50-200 mg/kg per 4 settimane aumenta nel topo il tempo di nuoto fino all'esaurimento e il glicogeno, con modifiche del microbiota. Nessun bersaglio molecolare identificato; specie indicata nel riassunto: M. elata. Modello: animale.",
         "fonti": [
           "liu2026-41776177"
         ]
@@ -143,7 +147,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con polisaccaride grezzo a 50, 100 e 200 mg/kg per 4 settimane: maggior tempo di nuoto fino all'esaurimento e più glicogeno (specie di origine da verificare).",
+        "sintesi": "Topi con polisaccaride grezzo a 50, 100 e 200 mg/kg per 4 settimane: maggior tempo di nuoto fino all'esaurimento e più glicogeno (specie indicata nel riassunto: M. elata).",
         "fonti": [
           "liu2026-41776177"
         ]
@@ -183,7 +187,7 @@
     ],
     "limiti": [
       "Tutte le fonti sono lette solo come riassunto.",
-      "M. elata è un complesso: la specie di alcuni studi va verificata.",
+      "M. elata è un complesso di specie.",
       "Dati di avvelenamento solo di genere.",
       "I composti dell'estratto di acetato di etile sono identificati senza standard."
     ]

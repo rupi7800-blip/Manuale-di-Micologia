@@ -15,8 +15,7 @@
   "nomiComuni": {
     "it": [],
     "en": [
-      "Ergot",
-      "Saint Anthony's fire (nome storico della malattia, ergotismo, non del fungo)"
+      "Ergot"
     ],
     "zh": [],
     "ja": []
@@ -26,7 +25,7 @@
     "pazoutova2015",
     "uhlig2021"
   ],
-  "sintesi": "Fungo parassita dei fiori delle graminacee (segale, frumento, orzo, foraggere) che sostituisce il seme con lo sclerozio, ricco di alcaloidi tossici. Il consumo di cereali contaminati ha causato nel passato epidemie di ergotismo (convulsiva, gangrenosa, enterica). Fu usato in ostetricia dal XVI secolo e poi abbandonato per i rischi. Nessuno studio sull'uomo con il fungo; i dati di provetta riguardano composti purificati. Specie da non usare.",
+  "sintesi": "Fungo parassita dei fiori delle graminacee (segale, frumento, orzo, foraggere) che sostituisce il seme con lo sclerozio, ricco di alcaloidi tossici. Il consumo di cereali contaminati ha causato nel passato epidemie di ergotismo (forme convulsiva, gangrenosa ed enterica; le fonti non separano le specie di Claviceps). Fu usato in ostetricia in passato e poi abbandonato per i rischi. Nessuno studio sperimentale sull'uomo con il fungo, solo epidemie storiche; i dati di provetta riguardano composti purificati. Specie da non usare.",
   "ecologia": {
     "habitat": "Fungo biotrofo dei fiori delle graminacee (Poaceae), inclusi segale, frumento, orzo e foraggere; nelle colture da seme dell'Oregon colonizza Poa pratensis e Lolium perenne.",
     "substrato": "Ovario del fiore delle graminacee, dove lo sclerozio sostituisce il seme.",
@@ -46,25 +45,14 @@
     {
       "tradizione": "europea",
       "sintesi": "Dato solo storico. I preparati di segale cornuta furono usati in ostetricia dal 1582 per accelerare il parto e nell'Ottocento per emorragie uterine; dal 1828 furono limitati all'emorragia dopo il parto. La fonte segnala dosi imprecise e rotture dell'utero. Nel medioevo l'ordine di Sant'Antonio curava l'ergotismo. Certezza media; testi originali non letti. Non è un'indicazione d'uso.",
-      "usi": [
-        {
-          "uso": "Uso ostetrico storico (abbandonato per tossicità)",
-          "aree": [
-            "ginecologico"
-          ],
-          "fonti": [
-            "vandongen1995",
-            "smakosz2021"
-          ]
-        }
-      ]
+      "usi": []
     }
   ],
   "lacune": [
     "Uso tradizionale: nessun uso asiatico, ayurvedico o di altre tradizioni trovato nelle fonti lette; i testi classici non sono stati letti.",
     "Nomi comuni in italiano, cinese e giapponese non confermati da fonti.",
     "Famiglia e distribuzione non confermate da fonti lette.",
-    "Oncologia: nessun dato sul fungo intero; le sole prove sono di provetta su alcaloidi e pigmenti purificati (vedi studi), non attribuibili al fungo.",
+    "Oncologia: nessun dato sul fungo intero; esistono dati di provetta su alcaloidi e pigmenti purificati, una rassegna preclinica e l'uso clinico di farmaci derivati (agonisti D2) per i tumori dell'ipofisi, tutti non attribuibili al fungo.",
     "Meccanismi: i bersagli molecolari riguardano farmaci e composti purificati, non il fungo.",
     "Studi sull'uomo con il fungo: nessuno; solo epidemie storiche e casi con farmaci derivati.",
     "Limiti numerici dell'Unione europea per gli alcaloidi negli alimenti: non letti."
@@ -95,7 +83,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Nessun meccanismo del fungo come alimento è stabilito. Per l'ergotamina farmaceutica il riassunto indica un effetto simile a noradrenalina, serotonina e dopamina, con vasocostrizione e ischemia periferica. Bersagli molecolari: recettori non specificati nel riassunto. Dato su farmaco, non sul fungo. Modello: uomo, casi e revisioni.",
+        "testo": "Nessun meccanismo del fungo come alimento è stabilito. Per l'ergotamina farmaceutica il riassunto indica un effetto simile a noradrenalina, serotonina e dopamina, con vasocostrizione e ischemia periferica. Nessun bersaglio molecolare identificato nei riassunti letti. Dato su farmaco, non sul fungo. Modello: uomo, casi e revisioni.",
         "fonti": [
           "meggs2009",
           "srisuma2014"
@@ -109,10 +97,11 @@
         ]
       },
       {
-        "testo": "I derivati farmaceutici dell'ergot agiscono sui recettori dopaminergici D2. Bersagli molecolari: recettori D2 (dei farmaci, non del fungo). Modello: uomo.",
+        "testo": "Gli agonisti dopaminergici derivati dall'ergot (farmaci purificati o di sintesi) agiscono sui recettori D2 e sono usati per i tumori dell'ipofisi. Bersagli molecolari: recettori dopaminergici D2 (dei farmaci, non del fungo). Modello: uomo, revisione.",
         "fonti": [
           "wexler2023"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "L'acido secalonico A purificato inibisce in provetta le topoisomerasi I e II. Bersagli molecolari: topoisomerasi I e II. Dato su composto purificato, non sul fungo. Modello: provetta.",
@@ -125,7 +114,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Epidemie storiche di ergotismo da pane di segale contaminato nel medioevo e nel secolo scorso (Etiopia 1977 e 2001, India 1975), con forme convulsiva, gangrenosa ed enterica.",
+        "sintesi": "Epidemie storiche di ergotismo da cereali contaminati da specie di Claviceps (segale e altri cereali), nel medioevo e nel secolo scorso (Etiopia 1977 e 2001, India 1975), con forme convulsiva, gangrenosa ed enterica; la revisione non separa le specie di Claviceps, quindi non tutte le epidemie sono attribuibili a C. purpurea.",
         "fonti": [
           "grzybowski2021",
           "vandongen1995",

@@ -23,9 +23,9 @@
     "yang2024-39194883",
     "zhang2026-41590453"
   ],
-  "sintesi": "Fungo gelatinoso dorato noto in Cina come «Jin Er», citato dalle rassegne moderne come alimento e rimedio, senza testi classici. Gli studi sono precliniche: polisaccaridi purificati attivano i macrofagi (via TLR4), riducono la colite da DSS nel topo e nel pesce zebra e migliorano la glicemia con la metformina; estratti proteggono la pelle dai raggi UV nel topo. Nessuno studio sull'uomo né dati di sicurezza.",
+  "sintesi": "Fungo gelatinoso dorato noto in Cina come «Jin Er», citato dalle rassegne moderne come alimento e rimedio, senza testi classici. Gli studi sono preclinici: polisaccaridi purificati attivano i macrofagi (via TLR4), riducono la colite da DSS nel topo e nel pesce zebra e migliorano la glicemia con la metformina; estratti proteggono la pelle dai raggi UV nel topo. Nessuno studio sull'uomo né dati di sicurezza.",
   "ecologia": {
-    "habitat": "Per N. aurantialba: alta quota (oltre 3000 m) su piante morte subalpine; le colture commerciali non sono descritte.",
+    "habitat": "Per N. aurantialba: alta quota (oltre 3000 m) su piante morte subalpine; per le colture commerciali vedi la voce coltivazione.",
     "substrato": "Piante morte subalpine; la specie coltivata N. sinensis cresce su legno morto di piante subtropicali. Tutte le specie del complesso sono parassite di Stereum.",
     "distribuzione": "Sud-ovest della Cina.",
     "coltivazione": "Coltivazione commerciale in Cina; il corpo fruttifero è un complesso con Stereum hirsutum, in natura e in coltura. Riproduzione prevalentemente asessuata."
@@ -61,7 +61,7 @@
   "lacune": [
     "Uso tradizionale: nessun testo classico (cinese o di altre tradizioni) trovato; le rassegne moderne non indicano natura, preparazione e uso.",
     "Nomi comuni in italiano, ideogrammi cinesi e nome giapponese non confermati da fonti; autore del genere Naematelia e famiglia non confermati.",
-    "Oncologia: nessuno studio diretto; le sole fonti sono due rassegne moderne e un'analisi al calcolatore (rete di bersagli e docking), senza dati sperimentali.",
+    "Oncologia: nessuno studio diretto; le sole fonti sono due rassegne moderne e un'analisi al calcolatore (rete di bersagli e simulazione di attacco molecolare), senza dati sperimentali.",
     "Meccanismi: i dati vengono da polisaccaridi purificati, estratti e prodotti di fermentazione, non dal fungo intero.",
     "Sicurezza: nessuno studio di tossicità, nessun dato su gravidanza, bambini o funzione renale ed epatica.",
     "Studi sull'uomo: nessuno."
@@ -150,7 +150,7 @@
         ]
       },
       {
-        "testo": "L'analisi di rete e il docking sui componenti dell'estratto prevedono interazioni con RXRA, MAPK1 e JUN (predetto al calcolatore): nessun dato sperimentale. Modello: simulazione.",
+        "testo": "L'analisi di rete e la simulazione di attacco molecolare sui componenti dell'estratto prevedono interazioni con RXRA, MAPK1 e JUN (predetto al calcolatore): nessun dato sperimentale. Modello: simulazione.",
         "fonti": [
           "yan2022b"
         ],
@@ -249,7 +249,7 @@
       {
         "area": "digestivo",
         "livello": "preclinica",
-        "sintesi": "Un polisaccaride riduce la colite da DSS nel topo e nel pesce zebra.",
+        "sintesi": "Polisaccaridi diversi riducono la colite da DSS nel topo (TA 2-1) e nel pesce zebra.",
         "fonti": [
           "peng2024-39306158",
           "fu2026"
@@ -303,12 +303,10 @@
     "effettiAvversi": [
       {
         "testo": "Nessun effetto avverso riportato nei riassunti letti (umani, animali o provetta).",
-        "fonti": [
-          "yuan2026-42551589"
-        ]
+        "fonti": []
       }
     ],
-    "note": "Il rischio documentato riguarda l'identità della specie e la composizione del complesso con Stereum, non la tossicità. Tremella fuciformis è un'altra specie. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio)."
+    "note": "Il problema principale riguarda l'identità della specie e la composizione del complesso con Stereum, non la tossicità. Tremella fuciformis è un'altra specie. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio)."
   },
   "termini": [
     "polisaccaridi",

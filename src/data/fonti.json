@@ -25407,5 +25407,44 @@
     "pmid": "25645279",
     "verifica": "pubmed",
     "id": "bobics2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "He P, Cai Y, Liu S, Han L, Huang L, Liu W. Morphological and ultrastructural examination of senescence in Morchella elata. Micron. 2015;78:79-84.",
+    "anno": "2015",
+    "doi": "10.1016/j.micron.2015.07.010",
+    "pmid": "26281756",
+    "verifica": "pubmed",
+    "id": "he2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Winder RS. Cultural studies of Morchella elata. Mycol Res. 2006;110(Pt 5):612-23.",
+    "anno": "2006",
+    "doi": "10.1016/j.mycres.2006.02.003",
+    "pmid": "16769512",
+    "verifica": "pubmed",
+    "id": "winder2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cao YT, Lu ZP, Gao XY, Liu ML, Sa W, Liang J, Wang L, Yin W, Shang QH, Li ZH. Maximum Entropy Modeling the Distribution Area of Morchella Dill. ex Pers. Species in China under Changing Climate. Biology (Basel). 2022;11(7):1027. [Modello di distribuzione del genere Morchella in Cina; non separato per specie.]",
+    "anno": "2022",
+    "doi": "10.3390/biology11071027",
+    "pmid": "36101408",
+    "verifica": "pubmed",
+    "id": "cao2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Härkönen M. Uses of mushrooms by Finns and Karelians. Int J Circumpolar Health. 1998;57(1):40-55.",
+    "anno": "1998",
+    "pmid": "9567575",
+    "verifica": "pubmed",
+    "id": "harkonen1998"
   }
 ]

@@ -6,10 +6,6 @@
     {
       "nome": "Clitocybe nuda",
       "nota": "Confermato: un riassunto indica «Clitocybe nuda, commonly known as blewit» e il nome compare in altri studi della specie."
-    },
-    {
-      "nome": "Collybia nuda",
-      "nota": "Non confermato come sinonimo: due studi usano il nome per un fungo commestibile senza riferimento a L. nuda."
     }
   ],
   "nomiComuni": {
@@ -20,12 +16,12 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "In alcuni studi la specie compare come Clitocybe nuda. Dati di studi con altre specie di Lepista (L. caffrorum, L. sordida) o di Clitocybe (C. amoenolens, tossica) non sono attribuiti a questa scheda; tre voci con attribuzione incerta (minerali, tocoferolo, unità di misura) non sono usate.",
+  "notaTassonomica": "In alcuni studi la specie compare come Clitocybe nuda. Dati di studi con altre specie di Lepista (L. caffrorum, L. sordida) o di Clitocybe (C. amoenolens, tossica) non sono attribuiti a questa scheda; tre voci con attribuzione incerta (minerali, tocoferolo, unità di misura) non sono usate. Il nome Collybia nuda è usato in due studi, ma la sinonimia non è confermata.",
   "fontiNota": [
     "chen2013",
     "deshmukh2023"
   ],
-  "sintesi": "Fungo autunnale commestibile detto «blewit», con tonalità violacee. Gli studi sono precliniche: estratti acquosi attivano le cellule dendritiche nel topo e fanno da adiuvante a un vaccino a DNA nel tumore alla vescica del topo, riducono l'angiogenesi in provetta e nel pesce zebra e abbassano la glicemia nel topo diabetico; due polisaccaridi purificati agiscono su cellule di melanoma. Nessuno studio sull'uomo e nessun uso tradizionale trovato.",
+  "sintesi": "Fungo commestibile detto «blewit» nei paesi di lingua inglese. Gli studi sono preclinici: estratti acquosi attivano le cellule dendritiche nel topo e fanno da adiuvante a un vaccino a DNA nel tumore alla vescica del topo, riducono l'angiogenesi in provetta e nel pesce zebra e abbassano la glicemia nel topo diabetico; due polisaccaridi purificati agiscono su cellule di melanoma. Nessuno studio sull'uomo e nessun uso tradizionale trovato.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Saprobio su sostanza organica del suolo e decompositore di lettiera; in uno studio Clitocybe nuda è indicata come ectomicorrizica su semenzali di conifere (discrepanza sul tipo trofico da verificare).",
@@ -90,7 +86,7 @@
         "slug": "fenoli",
         "nome": "Acido p-idrossibenzoico e altri fenoli",
         "classe": "Fenoli",
-        "note": "587,90 µg/g di sostanza secca nell'estratto metanolico; componenti maggiori dello stesso estratto acido linoleelaidico e leucina.",
+        "note": "587,90 µg/g di sostanza secca nell'estratto metanolico; componenti maggiori dello stesso estratto acido linolelaidico e leucina.",
         "fonti": [
           "erbiai2023"
         ]
@@ -124,6 +120,12 @@
           "li2023-37271268"
         ],
         "onco": true
+      },
+      {
+        "testo": "Un estratto inibisce in provetta l'acetilcolinesterasi (99,94 ± 3,10%). Bersagli molecolari: acetilcolinesterasi. Modello: provetta, estratto.",
+        "fonti": [
+          "raseta2023"
+        ]
       }
     ],
     "studi": [
@@ -152,7 +154,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Estratti in dieta riducono la durata della vita e la fertilità della Drosophila: tossicità nell'insetto, non dato umano.",
+        "sintesi": "Estratti in dieta modificano la durata della vita e la fertilità della Drosophila: tossicità nell'insetto, non dato umano.",
         "fonti": [
           "huang2025-39578891"
         ]
@@ -256,15 +258,9 @@
         "fonti": [
           "keller2018"
         ]
-      },
-      {
-        "testo": "Estratti in provetta su linfociti umani senza genotossicità significativa.",
-        "fonti": [
-          "emsen2020"
-        ]
       }
     ],
-    "note": "Il radiocesio misurato in Giappone era sotto la soglia di 100 Bq/kg; i metalli sono nei limiti di riferimento nelle specie analizzate, dato non separato per L. nuda. Nessun riscontro di scambio con una specie tossica per L. nuda nei riassunti letti. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio)."
+    "note": "Il radiocesio misurato in Giappone era sotto la soglia di 100 Bq/kg; i metalli sono nei limiti di riferimento nelle specie analizzate, dato non separato per L. nuda. Nessun riscontro di scambio con una specie tossica per L. nuda nei riassunti letti. Interazioni con farmaci: nessuna documentata per il fungo (assenza di dati, non di rischio). In provetta, estratti su linfociti umani senza genotossicità significativa."
   },
   "termini": [
     "polisaccaridi",
