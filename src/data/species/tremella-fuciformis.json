@@ -141,7 +141,7 @@
         ]
       },
       {
-        "testo": "Nei topi con cancro del colon indotto con azossimetano e DSS, i polisaccaridi TFP (purezza non dichiarata) riducono NF-κB e aumentano p-AMPKα, con più BAX e caspasi-3 scissa. Lo studio è in cinese con riassunto in inglese, letto solo nel riassunto. L'acido piridossico, metabolita che cresce con il trattamento, è stato testato su cellule HT-29: quell'effetto non si attribuisce al polisaccaride. Bersagli molecolari: NF-κB, AMPKα, BAX, caspasi-3.",
+        "testo": "Nei topi con cancro del colon indotto con azossimetano e DSS, i polisaccaridi TFP (purezza non dichiarata) riducono NF-κB e aumentano p-AMPKα, con più BAX e caspasi-3 scissa. Lo studio è in cinese con riassunto in inglese, letto solo nel riassunto. L'acido piridossico, metabolita che cresce con il trattamento, è stato testato su cellule HT-29: quell'effetto non si attribuisce al polisaccaride. Bersagli molecolari: NF-κB, AMPKα. BAX e caspasi-3 scissa sono marcatori di apoptosi misurati.",
         "fonti": [
           "wang2026-42595551"
         ],
@@ -210,7 +210,8 @@
         "sintesi": "Effetti antitumorali in cellule gastriche EBV-positive.",
         "fonti": [
           "kong2024"
-        ]
+        ],
+        "onco": true
       }
     ],
     "limiti": [

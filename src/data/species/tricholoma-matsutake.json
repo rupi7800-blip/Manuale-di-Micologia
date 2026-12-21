@@ -33,7 +33,7 @@
     "herrera2022",
     "lian2003"
   ],
-  "sintesi": "Fungo ectomicorrizico, molto apprezzato come alimento in Giappone, Corea e Cina. Gli studi moderni sono di laboratorio e sul topo: polisaccaridi, peptidi e proteine con effetti antiossidanti, antinfiammatori e sulla glicemia, e due studi con effetto sul tumore nel topo. Non esistono studi clinici di efficacia. Per la sicurezza sono documentati casi di anafilassi alimentare; i metalli (ferro, manganese, zinco, rame) sono stati misurati in un solo studio dello Yunnan, in aree ad alto fondo geochimico, mentre per radiocesio e cadmio specifici della specie non sono stati trovati dati.",
+  "sintesi": "Fungo ectomicorrizico, molto apprezzato come alimento in Giappone, Corea e Cina. Gli studi moderni sono di laboratorio e sul topo: polisaccaridi, peptidi e proteine con effetti antiossidanti, antinfiammatori e sulla glicemia, e due studi con effetto sul tumore nel topo. Un solo studio ha una parte clinica controllata con placebo sulla pigmentazione cutanea (letto solo come riassunto); non sono stati trovati altri studi clinici di efficacia. Per la sicurezza sono documentati casi di anafilassi alimentare; i metalli (ferro, manganese, zinco, rame) sono stati misurati in un solo studio dello Yunnan, in aree ad alto fondo geochimico, mentre per radiocesio e cadmio specifici della specie non sono stati trovati dati.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico: in Giappone soprattutto con Pinus densiflora; in Cina con ospiti autoctoni diversi (da verificare).",
     "substrato": "Suolo forestale, in simbiosi con le radici; non cresce su legno morto (dato non esplicito nelle fonti lette).",
@@ -67,7 +67,7 @@
     "Uso medicinale tradizionale: non documentato in dettaglio nelle fonti lette (kampo, coreana, mtc, ayurveda, tibetana, sciamanica, russa, taiwanese: nessun riscontro).",
     "Nomi cinese e giapponese in caratteri e nome italiano: non verificati; «marutake» non trovato.",
     "Oncologia: solo studi su cellule e topi; nessuno studio su pazienti.",
-    "Studi sull'uomo di efficacia: nessuno trovato (né studi randomizzati, né revisioni sistematiche).",
+    "Studi sull'uomo di efficacia: un solo studio con parte clinica (pigmentazione cutanea, riassunto); nessun altro trovato (né studi randomizzati, né revisioni sistematiche).",
     "Radiocesio, cadmio, piombo e arsenico specifici per T. matsutake: non trovati; solo ferro, manganese, zinco e rame in uno studio dello Yunnan.",
     "Sicurezza: nessun dato su gravidanza, allattamento, bambini piccoli, malattie di fegato e rene; nessuno studio di tossicità formale.",
     "Circa 65 record su 214 letti; molte fonti lette solo come riassunto, senza dosi.",
@@ -137,7 +137,7 @@
         ]
       },
       {
-        "testo": "In provetta, sui macrofagi, la frazione polisaccaridica TMF-II (ottenuta da coltura liquida, non dal corpo fruttifero; la fonte scrive «pine-mushroom Tricholoma matsutake»; non un composto purificato) provoca la fosforilazione di IκBα, passo necessario all'attivazione e alla traslocazione di NF-κB. Src e Akt sono indicati come elementi a monte della produzione di ossido nitrico, ma il riassunto li presenta come ipotesi. Bersagli molecolari: IκBα, NF-κB, Src, Akt, MAPK.",
+        "testo": "In provetta, sui macrofagi, la frazione polisaccaridica TMF-II (ottenuta da coltura liquida, non dal corpo fruttifero; la fonte scrive «pine-mushroom Tricholoma matsutake»; non un composto purificato) provoca la fosforilazione di IκBα, passo necessario all'attivazione e alla traslocazione di NF-κB. Src e Akt sono indicati come elementi a monte della produzione di ossido nitrico, ma il riassunto li presenta come ipotesi. Bersagli molecolari: IκBα, NF-κB; Src e Akt (ipotesi).",
         "fonti": [
           "kim2008"
         ]
@@ -186,7 +186,7 @@
         ]
       },
       {
-        "testo": "In provetta, su cellule B16-F10 trattate con 8-metossipsoralene, l'estratto polisaccaridico PETM (estratto, non un composto singolo) inibisce la melanogenesi inattivando la chinasi JNK; l'effetto si annulla con un agonista di JNK. Lo studio clinico placebo-controllato su donne cinesi con iperpigmentazione misura la riduzione delle macchie, non il meccanismo. La linea B16-F10 è usata come modello di melanogenesi, non come modello oncologico. Bersagli molecolari: JNK (c-Jun N-terminal kinase).",
+        "testo": "In provetta, su cellule B16-F10 trattate con 8-metossipsoralene, l'estratto polisaccaridico PETM (estratto, non un composto singolo) inibisce la melanogenesi inattivando la chinasi JNK; l'effetto si annulla con un agonista di JNK. Lo studio comprende anche una parte clinica controllata con placebo, in donne cinesi con iperpigmentazione, che misura la riduzione delle macchie e non il meccanismo. La linea B16-F10 è usata come modello di melanogenesi, non come modello oncologico. Bersagli molecolari: JNK (chinasi N-terminale di c-Jun).",
         "fonti": [
           "yang2024-38644864"
         ]
@@ -232,6 +232,13 @@
           "byeon2009"
         ],
         "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Parte clinica di uno studio controllato con placebo, in donne cinesi con iperpigmentazione cutanea: l'estratto polisaccaridico PETM riduce le macchie del viso e l'indice di melanina rispetto al placebo, secondo il riassunto (Yang 2024). Numero di partecipanti, durata e dosi non riportati nel riassunto; prodotto cosmetico, non un'indicazione d'uso.",
+        "fonti": [
+          "yang2024-38644864"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -263,10 +270,18 @@
           "liu2025-41293643",
           "yang2021"
         ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio con parte clinica controllata con placebo (PETM, estratto polisaccaridico) su donne cinesi con iperpigmentazione, letto solo come riassunto; dati su numero, durata e dosi non disponibili.",
+        "fonti": [
+          "yang2024-38644864"
+        ]
       }
     ],
     "limiti": [
-      "Nessuno studio clinico di efficacia né revisione sistematica.",
+      "Un solo studio con parte clinica (pigmentazione cutanea, letto come riassunto); nessuna revisione sistematica.",
       "Estratti diversi (acquosi, metanolici, alcolici, peptidi, polisaccaridi), con dosi e numero di animali spesso non riportati.",
       "Identità della specie non sempre definita negli studi cinesi e giapponesi (specie affini).",
       "Fonti lette solo come riassunto."

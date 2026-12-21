@@ -68,13 +68,13 @@
     }
   ],
   "lacune": [
-    "Uso tradizionale: per U. barbata, U. florida e U. longissima nessun uso specifico documentato nelle fonti lette; U. longissima è definita «medicina tradizionale mongola» solo nel titolo di due lavori chimici (gli abstract descrivono solo la chimica). Classici cinesi (Bencao), kampo, Donguibogam, ayurveda, tibetana, unani (medicina iraniana: vedi tradizioni), russa e sciamanica: nessuna fonte letta.",
+    "Uso tradizionale: per U. barbata, U. florida e U. longissima nessun uso specifico documentato nelle fonti lette; U. longissima è definita «medicina tradizionale mongola» solo nel titolo di due lavori chimici (gli riassunto descrivono solo la chimica). Classici cinesi (Bencao), kampo, Donguibogam, ayurveda, tibetana, unani (medicina iraniana: vedi tradizioni), russa e sciamanica: nessuna fonte letta.",
     "Nomi italiano, cinese e giapponese: non confermati.",
     "Oncologia: solo dati in vitro e su animali per l'acido usnico e per un composto isolato (usenamina A); dati sull'estratto di U. barbata solo in vitro (linea di carcinoma squamoso orale) e nessun dato sull'uomo.",
     "Studi sull'uomo: nessuno studio clinico di efficacia con estratti di Usnea; le fonti umane riguardano l'acido usnico o integratori che lo contengono.",
     "Dosi di sicurezza: nessun dato per gli estratti; il contenuto di acido usnico degli estratti degli studi sugli animali non è riportato nei riassunti.",
     "U. dasypoga e U. subfloridana: nessuna fonte con usi o composti; U. diffracta: nessuna fonte su di essa da sola; ricerche su antiossidanti e antivirali non completate.",
-    "Fonti lette solo come riassunto; due fonti cinesi solo in abstract.",
+    "Fonti lette solo come riassunto; due fonti cinesi solo in riassunto.",
     "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
@@ -139,13 +139,13 @@
         "onco": true
       },
       {
-        "testo": "Acido usnico purificato (composto dichiarato, non l'estratto): inibisce ZNF70 e la traslocazione nucleare di β-catenina, bloccando la via Wnt/β-catenina e la transizione epiteliale-mesenchimale dei fibroblasti. In provetta su fibroblasti polmonari di topo, e in topi con fibrosi polmonare indotta da bleomicina. La fonte designa il lichene solo come «Usnea», raccolto sul Changbai. Bersagli molecolari: ZNF70, β-catenina (traslocazione nucleare), via Wnt/β-catenina.",
+        "testo": "Acido usnico purificato (composto dichiarato, non l'estratto): inibisce ZNF70 e la traslocazione nucleare di β-catenina, bloccando la via Wnt/β-catenina e la transizione epiteliale-mesenchimale dei fibroblasti. In provetta su fibroblasti polmonari di topo, e in topi con fibrosi polmonare indotta da bleomicina. La fonte designa il lichene solo come «Usnea», raccolto sul Changbai. Dato preclinico, non un'indicazione d'uso; l'acido usnico è epatotossico nell'uomo (vedi sicurezza). Bersagli molecolari: ZNF70, β-catenina (traslocazione nucleare), via Wnt/β-catenina.",
         "fonti": [
           "han2025"
         ]
       },
       {
-        "testo": "Acido usnico purificato (composto dichiarato): lega la CRYAB (αB-cristallina) con alta affinità e ne riduce la fosforilazione in Ser59 in modo dose-dipendente. In provetta, su organoidi di carcinoma colorettale con metastasi epatiche, secondo gli autori induce ferroptosi e riduce la migrazione cellulare. La fonte designa il lichene solo come «Usnea». Bersagli molecolari: CRYAB (αB-cristallina), fosforilazione della CRYAB in Ser59.",
+        "testo": "Acido usnico purificato (composto dichiarato): lega la CRYAB (αB-cristallina) con alta affinità e ne riduce la fosforilazione in Ser59 in modo dose-dipendente. In provetta, su organoidi di carcinoma colorettale con metastasi epatiche, secondo gli autori induce ferroptosi e riduce la migrazione cellulare. La fonte designa il lichene solo come «Usnea». Dato preclinico, non un'indicazione d'uso; l'acido usnico è epatotossico nell'uomo (vedi sicurezza). Bersagli molecolari: CRYAB (αB-cristallina), fosforilazione della CRYAB in Ser59.",
         "fonti": [
           "wan2026"
         ],
@@ -158,7 +158,7 @@
         ]
       },
       {
-        "testo": "Polisaccaride USLP (non un estratto grezzo; il riassunto non dice se è purificato): in topi con colite da DSS riduce la fosforilazione di PI3K e Akt indotta dal DSS, con effetti anche sulla barriera intestinale (occludina, claudina-1, ZO-1). Il titolo cita anche NF-κB, ma il riassunto non riporta dati su NF-κB. Dato animale, non un'indicazione d'uso. Bersagli molecolari: PI3K, Akt.",
+        "testo": "Polisaccaride USLP di U. longissima (non un estratto grezzo; il riassunto non dice se è purificato): in topi con colite da DSS riduce la fosforilazione di PI3K e Akt indotta dal DSS, con effetti anche sulla barriera intestinale (occludina, claudina-1, ZO-1). Il titolo cita anche NF-κB, ma il riassunto non riporta dati su NF-κB. Dato animale, non un'indicazione d'uso. Bersagli molecolari: PI3K, Akt.",
         "fonti": [
           "zhang2026-42561663"
         ]
@@ -201,7 +201,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Ratti con dieta ricca di grassi: un estratto acquoso o etanolico di «Usnea» (2,766 g/kg al giorno per 20 giorni) riduce colesterolo, trigliceridi, LDL, ALT e AST; l'estratto etanolico è più attivo. L'abstract indica che il lichene è U. diffracta e U. longissima insieme: non attribuibile a una sola specie.",
+        "sintesi": "Ratti con dieta ricca di grassi: un estratto acquoso o etanolico di «Usnea» (2,766 g/kg al giorno per 20 giorni) riduce colesterolo, trigliceridi, LDL, ALT e AST; l'estratto etanolico è più attivo. L'riassunto indica che il lichene è U. diffracta e U. longissima insieme: non attribuibile a una sola specie.",
         "fonti": [
           "zhu2017"
         ]

@@ -132,8 +132,8 @@
   "lacune": [
     "Il testo del Shennong Bencao Jing, dello Shang Han Lun e del Jin Gui Yao Lue non è stato verificato su edizioni critiche.",
     "Il Goreisan nella farmacopea Kampo non è stato consultato.",
-    "Il pachimano (pachymaran) è citato in alcune descrizioni ma non è stato verificato in nessun abstract: non va usato come dato.",
-    "Dose umana abituale: non riportata negli abstract letti.",
+    "Il pachimano (pachymaran) è citato in alcune descrizioni ma non è stato verificato in nessun riassunto: non va usato come dato.",
+    "Dose umana abituale: non riportata negli riassunto letti.",
     "Meccanismi: i dati sul meccanismo e sui bersagli molecolari vengono dai soli riassunti (provetta o animale); nessuno studio sull'uomo ne ha indagato il meccanismo."
   ],
   "ricerca": {
@@ -184,7 +184,7 @@
         ]
       },
       {
-        "testo": "Il polisaccaride di Poria cocos (PCP; la fonte non riporta la composizione nell'abstract) agisce sulla via TLR4/TRAF6/NF-κB sia in provetta sia nei topi. Nei topi TLR4-deficienti l'effetto scompare; per via orale riduce il volume del tumore di Lewis (LLC) in 25 giorni. Bersagli molecolari: TLR4, TRAF6, NF-κB.",
+        "testo": "Il polisaccaride di Poria cocos (PCP; la fonte non riporta la composizione nell'riassunto) agisce sulla via TLR4/TRAF6/NF-κB sia in provetta sia nei topi. Nei topi TLR4-deficienti l'effetto scompare; per via orale riduce il volume del tumore di Lewis (LLC) in 25 giorni. Bersagli molecolari: TLR4, TRAF6, NF-κB.",
         "fonti": [
           "tian2019-30970514"
         ],
@@ -323,13 +323,14 @@
         "fonti": [
           "xiao2024",
           "sun2025"
-        ]
+        ],
+        "onco": true
       }
     ],
     "limiti": [
       "Nessuno studio randomizzato su Poria come singola sostanza: le prove umane riguardano formule multi-erba.",
       "Prove prevalentemente precliniche, spesso di gruppi cinesi.",
-      "Dose umana standard non riportata negli abstract letti.",
+      "Dose umana standard non riportata negli riassunto letti.",
       "Sicurezza in anziani polimedicati quasi assente."
     ]
   },

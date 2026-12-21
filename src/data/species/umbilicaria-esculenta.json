@@ -80,7 +80,7 @@
         "slug": "polisaccaridi",
         "nome": "Glucano GE-3 e suo solfato",
         "classe": "Glucano",
-        "note": "Il solfato inibisce in vitro la replicazione dell'HIV; dato di laboratorio del 1989, senza uso indicato.",
+        "note": "Il solfato inibisce in vitro la replicazione dell'HIV; dato di laboratorio del 1989, senza uso indicato. GE-3-S è un derivato solfatato ottenuto in laboratorio: dato in provetta, non attribuibile al lichene.",
         "fonti": [
           "hirabayashi1989"
         ]
@@ -137,7 +137,7 @@
         ]
       },
       {
-        "testo": "Il polisaccaride PUE, isolato dal lichene, in provetta su cellule di melanoma A875 e A375 induce ROS e aumenta l'espressione di caspasi-3 e -9, con apoptosi; le cellule endoteliali normali non mostrano tossicità evidente (Sun 2018). Dato solo in provetta, senza modelli animali né dati sull'uomo; nessuna indicazione d'uso. Bersagli molecolari: caspasi-3, caspasi-9.",
+        "testo": "Il polisaccaride PUE, isolato dal lichene, in provetta su cellule di melanoma A875 e A375 induce ROS e aumenta l'espressione di caspasi-3 e -9, con apoptosi; le cellule endoteliali normali non mostrano tossicità evidente (Sun 2018). Dato solo in provetta, senza modelli animali né dati sull'uomo; nessuna indicazione d'uso. Nessun bersaglio molecolare identificato; il riassunto descrive l'apoptosi mediata dai ROS, con caspasi-3 e -9 come marcatori misurati.",
         "fonti": [
           "sun2018-29311483"
         ],
@@ -157,7 +157,7 @@
         ]
       },
       {
-        "testo": "L'estratto di U. esculenta inibisce in provetta la β-glucosidasi. L'inibitore purificato dall'estratto è stato identificato per NMR come 1-desossinojirimicina, composto purificato da dichiarare come tale e non riferibile al lichene intero (Lee 2000). Bersagli molecolari: beta-glucosidasi.",
+        "testo": "L'estratto di U. esculenta inibisce in provetta la β-glucosidasi. L'inibitore purificato dall'estratto è stato identificato per NMR come 1-desossinojirimicina, composto purificato: il dato non si attribuisce al lichene intero (Lee 2000). Bersagli molecolari: β-glucosidasi.",
         "fonti": [
           "lee2000"
         ]
