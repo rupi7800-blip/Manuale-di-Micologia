@@ -1,0 +1,205 @@
+{
+  "nomeScientifico": "Armillaria ostoyae",
+  "autoreTassonomico": "(Romagn.) Herink",
+  "famiglia": "Physalacriaceae",
+  "sinonimi": [
+    {
+      "nome": "Armillariella ostoyae",
+      "nota": "Nome conservato secondo il rapporto del comitato di nomenclatura del 2017."
+    },
+    {
+      "nome": "Armillaria solidipes",
+      "nota": "Conflitto non risolto: due studi lo trattano come nome alternativo, uno lo distingue (A. solidipes in Nord America, A. ostoyae in Eurasia)."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Honey mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "A. ostoyae, A. solidipes, A. mellea, A. gallica e A. tabescens sono spesso trattate in modo intercambiabile: i dati di altre specie di Armillaria (compresi gli usi della medicina tradizionale cinese) non sono attribuiti a questa scheda.",
+  "fontiNota": [
+    "may2017",
+    "antonin2025",
+    "smith1994",
+    "prospero2008",
+    "dutech2017",
+    "lungescarmant2004",
+    "legrand1996",
+    "porter2022"
+  ],
+  "sintesi": "Patogeno delle radici di conifere e legno morto, dai rizomorfi estesi; «fungo del miele» nei riassunti inglesi. Non è una specie medicinale: gli studi sono di provetta (meroterpenoidi con citotossicità su cellule, polisaccaridi antiossidanti, una tirosinasi) e di rete farmacologica, senza studi su animali né sull'uomo. Consumo definito «condizionalmente commestibile» e cadmio sopra i limiti in campioni turchi.",
+  "ecologia": {
+    "habitat": "Patogeno delle radici e saprofita del legno nelle foreste di conifere; studiata in pinete di Pinus pinaster in Francia e in foreste di montagna della Francia centrale.",
+    "substrato": "Radici e ceppi di alberi e legno morto.",
+    "distribuzione": "Conflitto non risolto: Eurasia secondo una fonte tassonomica; tipi mitocondriali «nordamericani» secondo uno studio del 1994.",
+    "coltivazione": "Non applicabile: studi di laboratorio su micelio in coltura liquida."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Polisaccaridi, estratti e analisi dei metalli."
+    },
+    {
+      "parte": "Micelio in coltura liquida",
+      "nota": "Meroterpenoidi e miscele per lo studio in rete farmacologica."
+    },
+    {
+      "parte": "Rizomorfi",
+      "nota": "Strato melanizzato protettivo."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso attribuibile ad A. ostoyae; gli usi della medicina tradizionale cinese (Gastrodia) riguardano altre specie di Armillaria.",
+    "Nomi comuni in italiano, cinese, giapponese e russo non confermati da fonti.",
+    "Studi sull'animale e sull'uomo: nessuno.",
+    "Oncologia: solo provetta (citotossicità di meroterpenoidi e una predizione di rete farmacologica); nessun dato sul fungo intero.",
+    "Meccanismi: i dati vengono da composti isolati, estratti e una predizione al calcolatore; nessun bersaglio verificato per il fungo.",
+    "Sicurezza: nessun dato di tossicità acuta o cronica nell'animale."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "melleolidi",
+        "nome": "5'-metossiarmillano",
+        "classe": "Melleolide (sesquiterpenoide aril-estere)",
+        "note": "Isolato dal micelio; citotossico in provetta su cellule MDCK II (IC50 19,2 µg/mL) e Calu-3 (IC50 15,2 µg/mL); attività moderata su Mycobacterium tuberculosis. Composto isolato, non il fungo intero.",
+        "fonti": [
+          "orban2024"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "melleolidi",
+        "nome": "Meroterpenoidi di tipo melleolide (11 nuovi e 21 noti)",
+        "classe": "Meroterpenoidi",
+        "note": "Attività antimicrobica e citotossica su una libreria di composti; la citotossicità dipende dall'aldeide in C1.",
+        "fonti": [
+          "pfutze2024"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Galattoglucano AkPS1V-2 (15,3 kDa)",
+        "classe": "Polisaccaridi",
+        "note": "Antiossidante in provetta, più attivo del glucano AkPS1V-1 (66,6 kDa).",
+        "fonti": [
+          "siu2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Tirosinasi AoTyr",
+        "classe": "Enzima",
+        "note": "Temperatura ottimale 25 °C e pH 6; enzima di studio e di una variante: non è un composto del fungo da usare.",
+        "fonti": [
+          "li2021-33741625"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La citotossicità dei meroterpenoidi in provetta dipende dal gruppo aldeidico in posizione C1. Nessun bersaglio molecolare identificato. Modello: provetta, composti isolati.",
+        "fonti": [
+          "pfutze2024",
+          "orban2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un'analisi di rete farmacologica con docking su cellule di tumore gastrico MGC-803 è presentata senza valori numerici nel riassunto: nessun bersaglio verificato (predetto al calcolatore). Modello: simulazione.",
+        "fonti": [
+          "wang2024-38611946"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli estratti dei corpi fruttiferi inibiscono in provetta l'α-amilasi (39,62-44,33%). Bersagli molecolari: α-amilasi. Modello: provetta, estratto.",
+        "fonti": [
+          "petrovic2024-39093400"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "5'-metossiarmillano su MDCK II e Calu-3; i meroterpenoidi su una libreria di composti con attività antifungina e citotossica.",
+        "fonti": [
+          "orban2024",
+          "pfutze2024"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti dei corpi fruttiferi: attività antiossidante (DPPH IC50 533,65-619,67 µg/mL), α-amilasi inibita del 39,62-44,33%, acetilcolinesterasi inibita del 3,06-6,09%, citotossicità con IC50 da 221,96 a oltre 400 µg/mL e attività antimicrobica (0,62-20 mg/mL).",
+        "fonti": [
+          "petrovic2024-39093400"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi del corpo fruttifero: attività antiossidante; A. ostoyae fra i tre corpi fruttiferi più attivi di 14 specie selvatiche.",
+        "fonti": [
+          "siu2016",
+          "xu2015"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'animale né sull'uomo.",
+      "Confusione fra specie di Armillaria: l'attribuzione è certa solo per le fonti che nominano A. ostoyae.",
+      "Il contenuto di meroterpenoidi dipende dalle condizioni di coltura (aumento di sei volte con olio di colza)."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Consumo definito «condizionalmente commestibile»; cadmio sopra i limiti legali, secondo gli autori, in campioni turchi. Nessun dato di tossicità nell'animale né nell'uomo per questa specie.",
+    "controindicazioni": [
+      {
+        "testo": "Cadmio sopra i limiti legali in campioni raccolti in Turchia (limite non indicato nel riassunto).",
+        "fonti": [
+          "keskin2021"
+        ]
+      },
+      {
+        "testo": "Consumo «condizionalmente commestibile».",
+        "fonti": [
+          "petrovic2024-39093400"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Citotossicità in provetta di meroterpenoidi su cellule epiteliali e tumorali; nessun dato in vivo.",
+        "fonti": [
+          "orban2024",
+          "pfutze2024"
+        ]
+      }
+    ],
+    "note": "Metalli nei corpi fruttiferi: studio ceco con Ag 5,6, Ca 150, Cu 28, Fe 190, Mg 1100, Mn 30 e Zn 40 mg/kg di sostanza secca, senza effetti negativi rilevanti sulla salute secondo gli autori. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "melleolidi",
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "armillaria-ostoyae"
+}

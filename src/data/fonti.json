@@ -25446,5 +25446,565 @@
     "pmid": "9567575",
     "verifica": "pubmed",
     "id": "harkonen1998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Čejka T, Trnka M, Büntgen U. Sustainable cultivation of the white truffle (Tuber magnatum) requires ecological understanding. Mycorrhiza. 2023;33(5-6):291-302.",
+    "anno": "2023",
+    "doi": "10.1007/s00572-023-01120-w",
+    "pmid": "37462722",
+    "verifica": "pubmed",
+    "id": "cejka2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Mello A, Murat C, Vizzini A, Gavazza V, Bonfante P. Tuber magnatum Pico, a species of limited geographical distribution: its genetic diversity inside and outside a truffle ground. Environ Microbiol. 2005;7(1):55-65.",
+    "anno": "2005",
+    "doi": "10.1111/j.1462-2920.2004.00678.x",
+    "pmid": "15643936",
+    "verifica": "pubmed",
+    "id": "mello2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Rubini A, Paolocci F, Riccioni C, Vendramin GG, Arcioni S. Genetic and phylogeographic structures of the symbiotic fungus Tuber magnatum. Appl Environ Microbiol. 2005;71(11):6584-9.",
+    "anno": "2005",
+    "doi": "10.1128/AEM.71.11.6584-6589.2005",
+    "pmid": "16269685",
+    "verifica": "pubmed",
+    "id": "rubini2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Malygina EV, Potapova NA, Imidoeva NA, et al. Microbial communities inhabiting the surface and gleba of white (Tuber magnatum) and black (Tuber macrosporum) truffles from Russia. PeerJ. 2025;13:e20037.",
+    "anno": "2025",
+    "doi": "10.7717/peerj.20037",
+    "pmid": "40989903",
+    "verifica": "pubmed",
+    "id": "malygina2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Büntgen U, Jäggi M, Egli S, Heule M, Peter M, Zagyva I, et al. No radioactive contamination from the Chernobyl disaster in Hungarian white truffles (Tuber magnatum). Environ Pollut. 2019;252(Pt B):1643-7.",
+    "anno": "2019",
+    "doi": "10.1016/j.envpol.2019.06.108",
+    "pmid": "31284206",
+    "verifica": "pubmed",
+    "id": "buntgen2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Murat C, Payen T, Noel B, Kuo A, Morin E, Chen J, et al. Pezizomycetes genomes reveal the molecular basis of ectomycorrhizal truffle lifestyle. Nat Ecol Evol. 2018;2(12):1956-65.",
+    "anno": "2018",
+    "doi": "10.1038/s41559-018-0710-4",
+    "pmid": "30420746",
+    "verifica": "pubmed",
+    "id": "murat2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Beara IN, Lesjak MM, Cetojević-Simin DD, Marjanović ZS, Ristić JD, Mrkonjić ZO, et al. Phenolic profile, antioxidant, anti-inflammatory and cytotoxic activities of black (Tuber aestivum Vittad.) and white (Tuber magnatum Pico) truffles. Food Chem. 2014;165:460-6.",
+    "anno": "2014",
+    "doi": "10.1016/j.foodchem.2014.05.116",
+    "pmid": "25038699",
+    "verifica": "pubmed",
+    "id": "beara2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tejedor-Calvo E, Amara K, Reis FS, Barros L, Martins A, Calhelha RC, et al. Chemical composition and evaluation of antioxidant, antimicrobial and antiproliferative activities of Tuber and Terfezia truffles. Food Res Int. 2021;140:110071.",
+    "anno": "2021",
+    "doi": "10.1016/j.foodres.2020.110071",
+    "pmid": "33648293",
+    "verifica": "pubmed",
+    "id": "tejedor2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Schlumpberger P, Steinhaus M. Identification of Bis(methylsulfanyl)methane and Furan-2(5H)-one as Volatile Marker Compounds for the Differentiation of the White Truffle Species Tuber magnatum and Tuber borchii. J Agric Food Chem. 2024;72(17):10023-30.",
+    "anno": "2024",
+    "doi": "10.1021/acs.jafc.4c00714",
+    "pmid": "38630649",
+    "verifica": "pubmed",
+    "id": "schlumpberger2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Angeloni S, Marconi R, Piatti D, Caprioli G, Tiecco M, Sagratini G, et al. Italian White Truffle (Tuber magnatum Pico): Discovery of new molecules through untargeted UHPLC-QTOF-MS analysis. Food Chem. 2025;477:143562.",
+    "anno": "2025",
+    "doi": "10.1016/j.foodchem.2025.143562",
+    "pmid": "40015022",
+    "verifica": "pubmed",
+    "id": "angeloni2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hsu JY, Chen MH, Lai YS, Chen SD. Antioxidant Profile and Biosafety of White Truffle Mycelial Products Obtained by Solid-State Fermentation. Molecules. 2021;27(1):109 (numero di articolo ricavato dal DOI).",
+    "anno": "2021",
+    "doi": "10.3390/molecules27010109",
+    "pmid": "35011340",
+    "verifica": "pubmed",
+    "id": "hsu2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Segelke T, von Wuthenau K, Neitzke G, Müller MS, Fischer M. Food Authentication: Species and Origin Determination of Truffles (Tuber spp.) by Inductively Coupled Plasma Mass Spectrometry and Chemometrics. J Agric Food Chem. 2020;68(49):14374-85.",
+    "anno": "2020",
+    "doi": "10.1021/acs.jafc.0c02334",
+    "pmid": "32520544",
+    "verifica": "pubmed",
+    "id": "segelke2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gregorčič SH, Strojnik L, Potočnik D, Vogel-Mikuš K, Jagodic M, Camin F, et al. Can We Discover Truffle's True Identity? Molecules. 2020;25(9):2217.",
+    "anno": "2020",
+    "doi": "10.3390/molecules25092217",
+    "pmid": "32397327",
+    "verifica": "pubmed",
+    "id": "gregorcic2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bontempo L, Camin F, Perini M, Ziller L, Larcher R. Isotopic and elemental characterisation of Italian white truffle: A first exploratory study. Food Chem Toxicol. 2020;145:111627.",
+    "anno": "2020",
+    "doi": "10.1016/j.fct.2020.111627",
+    "pmid": "32777342",
+    "verifica": "pubmed",
+    "id": "bontempo2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Razzaq F, Haqnawaz M, Shahid R, Ashraf U, Afshan NU, Khalid AN, et al. Phylogenetic Reidentification of Calocybe indica to Macrocybe indica and New Records of Calocybe erminea in Pakistan. Microsc Res Tech. 2026;89(1):100-108.",
+    "anno": "2026",
+    "doi": "10.1002/jemt.70055",
+    "pmid": "40801098",
+    "verifica": "pubmed",
+    "id": "razzaq2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Subbiah KA, Balan V. A Comprehensive Review of Tropical Milky White Mushroom (Calocybe indica P&C). Mycobiology. 2015;43(3):184-194.",
+    "anno": "2015",
+    "doi": "10.5941/MYCO.2015.43.3.184",
+    "pmid": "26539033",
+    "verifica": "pubmed",
+    "id": "subbiah2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bandura I, Isikhuemhen OS, Kulyk A, Bisko NA, Serdyuk M, Khareba V, et al. Biology and Nutritional Contents in the Culinary-Medicinal Milky White Mushroom, Calocybe indica (Agaricomycetes), during Cultivation Involving Casing and Scratching Treatments. Int J Med Mushrooms. 2021;23(12):53-63.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021040535",
+    "pmid": "35381154",
+    "verifica": "pubmed",
+    "id": "bandura2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nataraj A, Govindan S, Rajendran A, Ramani P, Subbaiah KA, Munekata PES, et al. Effects of Carboxymethyl Modification on the Acidic Polysaccharides from Calocybe indica: Physicochemical Properties, Antioxidant, Antitumor and Anticoagulant Activities. Antioxidants (Basel). 2022;12(1):da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/antiox12010105",
+    "pmid": "36670967",
+    "verifica": "pubmed",
+    "id": "nataraj2022a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nataraj A, Govindan S, Ramani P, Subbaiah KA, Sathianarayanan S, Venkidasamy B, et al. Antioxidant, Anti-Tumour, and Anticoagulant Activities of Polysaccharide from Calocybe indica (APK2). Antioxidants (Basel). 2022;11(9):da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/antiox11091694",
+    "pmid": "36139769",
+    "verifica": "pubmed",
+    "id": "nataraj2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mandal S, Maity KK, Bhunia SK, Dey B, Patra S, Sikdar SR, et al. Chemical analysis of new water-soluble (1→6)-, (1→4)-α, β-glucan and water-insoluble (1→3)-, (1→4)-β-glucan (Calocyban) from alkaline extract of an edible mushroom, Calocybe indica (Dudh Chattu). Carbohydr Res. 2010;345(18):2657-2663.",
+    "anno": "2010",
+    "doi": "10.1016/j.carres.2010.10.005",
+    "pmid": "21035794",
+    "verifica": "pubmed",
+    "id": "mandal2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Landi N, Bortolotti M, Ragucci S, De Luca Y, Biscotti F, Saggese A, et al. Effects of indicitin, a novel ribosome-targeting enzyme from milky mushrooms, on four human cell lines and the gut microbiota. Food Funct. 2025;16(23):9160-9173.",
+    "anno": "2025",
+    "doi": "10.1039/d5fo03851k",
+    "pmid": "41221662",
+    "verifica": "pubmed",
+    "id": "landi2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rathore H, Prasad S, Sehwag S, Sharma S. Vitamin D2 fortification of Calocybe indica mushroom by natural and artificial UVB radiations and their potential effects on nutraceutical properties. 3 Biotech. 2020;10(2):41.",
+    "anno": "2020",
+    "doi": "10.1007/s13205-019-2024-x",
+    "pmid": "31988835",
+    "verifica": "pubmed",
+    "id": "rathore2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ghosh S, Khatua S, Dasgupta A, Acharya K. Crude polysaccharide from the milky mushroom, Calocybe indica, modulates innate immunity of macrophage cells by triggering MyD88-dependent TLR4/NF-κB pathway. J Pharm Pharmacol. 2021;73(1):70-81.",
+    "anno": "2021",
+    "doi": "10.1093/jpp/rgaa020",
+    "pmid": "33791803",
+    "verifica": "pubmed",
+    "id": "ghosh2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Singh V, Bedi GK, Shri R. In Vitro and In Vivo Antidiabetic Evaluation of Selected Culinary-Medicinal Mushrooms (Agaricomycetes). Int J Med Mushrooms. 2017;19(1):17-25.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.v19.i1.20",
+    "pmid": "28322143",
+    "verifica": "pubmed",
+    "id": "singh2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Onoja RI, Ihedioha JI, Shoyinka SV, Ezema AS, Emejuo NT, Mgbeahuruike AC, et al. Inhibitory effects of Calocybe indica macrofungi on experimental benign prostatic hyperplasia in rats. Iran J Basic Med Sci. 2023;26(1):121-127.",
+    "anno": "2023",
+    "doi": "10.22038/IJBMS.2022.64972.14309",
+    "pmid": "36594056",
+    "verifica": "pubmed",
+    "id": "onoja2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Govindan S, Johnson EE, Christopher J, Shanmugam J, Thirumalairaj V, Gopalan J. Antioxidant and anti-aging activities of polysaccharides from Calocybe indica var. APK2. Exp Toxicol Pathol. 2016;68(6):329-334.",
+    "anno": "2016",
+    "doi": "10.1016/j.etp.2016.04.001",
+    "pmid": "27174669",
+    "verifica": "pubmed",
+    "id": "govindan2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mandal EK, Maity K, Maity S, Gantait SK, Maiti S, Maiti TK, et al. Structural characterization of an immunoenhancing cytotoxic heteroglycan isolated from an edible mushroom Calocybe indica var. APK2. Carbohydr Res. 2011;346(14):2237-2243.",
+    "anno": "2011",
+    "doi": "10.1016/j.carres.2011.07.009",
+    "pmid": "21807361",
+    "verifica": "pubmed",
+    "id": "mandal2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Maiti S, Bhutia SK, Mallick SK, Kumar A, Khadgi N, Maiti TK. Antiproliferative and immunostimulatory protein fraction from edible mushrooms. Environ Toxicol Pharmacol. 2008;26(2):187-191.",
+    "anno": "2008",
+    "doi": "10.1016/j.etap.2008.03.009",
+    "pmid": "21783909",
+    "verifica": "pubmed",
+    "id": "maiti2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mandal EK, Maity K, Maity S, Gantait SK, Behera B, Maiti TK, et al. Chemical analysis of an immunostimulating (1→4)-, (1→6)-branched glucan from an edible mushroom, Calocybe indica. Carbohydr Res. 2012;347(1):172-177.",
+    "anno": "2012",
+    "doi": "10.1016/j.carres.2011.10.040",
+    "pmid": "22119439",
+    "verifica": "pubmed",
+    "id": "mandal2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Datta S, Dubey J, Gupta S, Paul A, Gupta P, Mitra AK. Tropical Milky White Mushroom, Calocybe indica (Agaricomycetes): An Effective Antimicrobial Agent Working in Synergism with Standard Antibiotics. Int J Med Mushrooms. 2020;22(4):335-346.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020034230",
+    "pmid": "32558498",
+    "verifica": "pubmed",
+    "id": "datta2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "May TW. Report of the Nomenclature Committee for Fungi - 20. IMA Fungus. 2017;8(1):189-203.",
+    "anno": "2017",
+    "doi": "10.5598/imafungus.2017.08.01.12",
+    "pmid": "28824847",
+    "verifica": "pubmed",
+    "id": "may2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Antonín V, Fitz Axen AJ, Ibarra Caballero JR, Worrall JJ, Marchetti SB, Stewart JE, et al. Epitypification of Armillaria solidipes, a cause of Armillaria root disease in North America. Mycologia. 2025;117(6):1077-1087.",
+    "anno": "2025",
+    "doi": "10.1080/00275514.2025.2544251",
+    "pmid": "40991381",
+    "verifica": "pubmed",
+    "id": "antonin2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Smith ML, Anderson JB. Mitochondrial DNAs of the fungus Armillaria ostoyae: restriction map and length variation. Curr Genet. 1994;25(6):545-553.",
+    "anno": "1994",
+    "doi": "10.1007/BF00351676",
+    "pmid": "8082207",
+    "verifica": "pubmed",
+    "id": "smith1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Prospero S, Lung-Escarmant B, Dutech C. Genetic structure of an expanding Armillaria root rot fungus (Armillaria ostoyae) population in a managed pine forest in southwestern France. Mol Ecol. 2008;17(14):3366-3378.",
+    "anno": "2008",
+    "doi": "10.1111/j.1365-294X.2007.03829.x",
+    "pmid": "18564091",
+    "verifica": "pubmed",
+    "id": "prospero2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dutech C, Labbé F, Capdevielle X, Lung-Escarmant B. Genetic analysis reveals efficient sexual spore dispersal at a fine spatial scale in Armillaria ostoyae, the causal agent of root-rot disease in conifers. Fungal Biol. 2017;121(6-7):550-560.",
+    "anno": "2017",
+    "doi": "10.1016/j.funbio.2017.03.001",
+    "pmid": "28606350",
+    "verifica": "pubmed",
+    "id": "dutech2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lung-Escarmant B, Guyon D. Temporal and Spatial Dynamics of Primary and Secondary Infection by Armillaria ostoyae in a Pinus pinaster Plantation. Phytopathology. 2004;94(2):125-131.",
+    "anno": "2004",
+    "doi": "10.1094/PHYTO.2004.94.2.125",
+    "pmid": "18943534",
+    "verifica": "pubmed",
+    "id": "lungescarmant2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Legrand P, Ghahari S, Guillaumin JJ. Occurrence of genets of Armillaria spp. in four mountain forests in Central France: the colonization strategy of Armillaria ostoyae. New Phytol. 1996;133(2):321-332.",
+    "anno": "1996",
+    "doi": "10.1111/j.1469-8137.1996.tb01899.x",
+    "pmid": "29681066",
+    "verifica": "pubmed",
+    "id": "legrand1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Porter DL, Bradshaw AJ, Nielsen RH, Newell P, Dentinger BTM, Naleway SE. The melanized layer of Armillaria ostoyae rhizomorphs: Its protective role and functions. J Mech Behav Biomed Mater. 2022;125:104934.",
+    "anno": "2022",
+    "doi": "10.1016/j.jmbbm.2021.104934",
+    "pmid": "34773913",
+    "verifica": "pubmed",
+    "id": "porter2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Orban AM, Eichberg J, Marner M, Breuer S, Patras MA, Mettal U, Schäberle TF, Rühl M. 5'-Methoxyarmillane, a Bioactive Sesquiterpenoid Aryl Ester from the Fungus Armillaria ostoyae. ChemBioChem. 2024;25(21):e202400168.",
+    "anno": "2024",
+    "doi": "10.1002/cbic.202400168",
+    "pmid": "38738599",
+    "verifica": "pubmed",
+    "id": "orban2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pfütze S, Charria-Girón E, Schulzke E, Toshe R, Khonsanit A, Franke R, Surup F, Brönstrup M, Stadler M. Depicting the Chemical Diversity of Bioactive Meroterpenoids Produced by the Largest Organism on Earth. Angew Chem Int Ed Engl. 2024;63(16):e202318505.",
+    "anno": "2024",
+    "doi": "10.1002/anie.202318505",
+    "pmid": "38390787",
+    "verifica": "pubmed",
+    "id": "pfutze2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Siu KC, Xu L, Chen X, Wu JY. Molecular properties and antioxidant activities of polysaccharides isolated from alkaline extract of wild Armillaria ostoyae mushrooms. Carbohydr Polym. 2016;137:739-746.",
+    "anno": "2016",
+    "doi": "10.1016/j.carbpol.2015.05.061",
+    "pmid": "26686187",
+    "verifica": "pubmed",
+    "id": "siu2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li T, Zhang N, Yan S, Jiang S, Yin H. A Novel Tyrosinase from Armillaria ostoyae with Comparable Monophenolase and Diphenolase Activities Suffers Substrate Inhibition. Appl Environ Microbiol. 2021;87(12):e0027521.",
+    "anno": "2021",
+    "doi": "10.1128/AEM.00275-21",
+    "pmid": "33741625",
+    "verifica": "pubmed",
+    "id": "li2021-33741625"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Z, Wang R, Na Z, Liang S, Wu F, Xie H, Zhang X, Xu W, Wang X. Network Pharmacology Analysis of Liquid-Cultured Armillaria ostoyae Mycelial Metabolites and Their Molecular Mechanism of Action against Gastric Cancer. Molecules. 2024;29(7):1668.",
+    "anno": "2024",
+    "doi": "10.3390/molecules29071668",
+    "pmid": "38611946",
+    "verifica": "pubmed",
+    "id": "wang2024-38611946"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Petrović N, Tosti T, Srbljak I, Đurić A, Simić Z, Kosanić M. Analysis of the Chemical and Medicinal Properties of Armillaria ostoyae (Agaricomycetes) Extracts and the Presence of Heavy Metals in Dry Basidiocarps. Int J Med Mushrooms. 2024;26(9):33-50.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024054187",
+    "pmid": "39093400",
+    "verifica": "pubmed",
+    "id": "petrovic2024-39093400"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu L, Wang Q, Wang G, Wu JY. Contents and Antioxidant Activities of Polysaccharides in 14 Wild Mushroom Species from the Forest of Northeastern China. Int J Med Mushrooms. 2015;17(12):1161-1170.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i12.60",
+    "pmid": "26854103",
+    "verifica": "pubmed",
+    "id": "xu2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li JN, Li QS, Wei YL. Floral composition and ecological distribution of wood-decaying fungi in Laojunshan National Park, Southwest China. Ying Yong Sheng Tai Xue Bao. 2020;31(1):259-265. [articolo in cinese; letto solo l'abstract in inglese]",
+    "anno": "2020",
+    "doi": "10.13287/j.1001-9332.202001.037",
+    "pmid": "31957403",
+    "verifica": "pubmed",
+    "id": "li2020-31957403"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Heilmann-Clausen J, Boddy L. Inhibition and stimulation effects in communities of wood decay fungi: exudates from colonized wood influence growth by other species. Microb Ecol. 2005;49(3):399-406.",
+    "anno": "2005",
+    "doi": "10.1007/s00248-004-0240-2",
+    "pmid": "16003479",
+    "verifica": "pubmed",
+    "id": "heilmann2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Aqueveque P, Céspedes CL, Becerra J, Aranda M, Sterner O. Antifungal activities of secondary metabolites isolated from liquid fermentations of Stereum hirsutum (Sh134-11) against Botrytis cinerea (grey mould agent). Food Chem Toxicol. 2017;109(Pt 2):1048-1054.",
+    "anno": "2017",
+    "doi": "10.1016/j.fct.2017.05.036",
+    "pmid": "28528973",
+    "verifica": "pubmed",
+    "id": "aqueveque2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma K, Bao L, Han J, et al. New benzoate derivatives and hirsutane type sesquiterpenoids with antimicrobial activity and cytotoxicity from the solid-state fermented rice by the medicinal mushroom Stereum hirsutum. Food Chem. 2014;143:239-245.",
+    "anno": "2014",
+    "doi": "10.1016/j.foodchem.2013.07.124",
+    "pmid": "24054236",
+    "verifica": "pubmed",
+    "id": "ma2014-24054236"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Duan YC, Feng J, Bai N, Li GH, Zhang KQ, Zhao PJ. Four novel antibacterial sesquiterpene-α-amino acid quaternary ammonium hybrids from the mycelium of mushroom Stereum hirsutum. Fitoterapia. 2018;128:213-217.",
+    "anno": "2018",
+    "doi": "10.1016/j.fitote.2018.05.026",
+    "pmid": "29792906",
+    "verifica": "pubmed",
+    "id": "duan2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao ZZ, Zhang F, He HJ, Wang Y, Du JH, Wang ZZ, Chen H, Liu JK. Stereuins A-F: Isopentenyl benzene congeners with antibacterial and neurotrophic activities from Stereum hirsutum HFG27. Phytochemistry. 2024;228:114253.",
+    "anno": "2024",
+    "doi": "10.1016/j.phytochem.2024.114253",
+    "pmid": "39168425",
+    "verifica": "pubmed",
+    "id": "zhao2024-39168425"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liang Y, Li Q, Wei M, Chen C, Sun W, Gu L, Zhu H, Zhang Y. Structurally diverse vibralactones produced by the fungus Stereum hirsutum. Bioorg Chem. 2020;99:103760.",
+    "anno": "2020",
+    "doi": "10.1016/j.bioorg.2020.103760",
+    "pmid": "32251946",
+    "verifica": "pubmed",
+    "id": "liang2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim S. Ricin B-like lectin orthologues from two mushrooms, Hericium erinaceus and Stereum hirsutum, enable recognition of highly fucosylated N-glycans. Int J Biol Macromol. 2020;147:560-568.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2020.01.097",
+    "pmid": "31931062",
+    "verifica": "pubmed",
+    "id": "kim2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mišković J, Rašeta M, Čapelja E, Krsmanović N, Novaković A, Karaman M. Mushroom Species Stereum hirsutum as Natural Source of Phenolics and Fatty Acids as Antioxidants and Acetylcholinesterase Inhibitors. Chem Biodivers. 2021;18(11):e2100409.",
+    "anno": "2021",
+    "doi": "10.1002/cbdv.202100409",
+    "pmid": "34467660",
+    "verifica": "pubmed",
+    "id": "miskovic2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sevindik M, Ozdemir B, Bal C, Selamoglu Z. Bioactivity of EtOH and MeOH Extracts of Basidiomycetes Mushroom (Stereum hirsutum) on Atherosclerosis. Arch Razi Inst. 2021;76(1):87-94.",
+    "anno": "2021",
+    "doi": "10.22092/ari.2019.126283.1340",
+    "pmid": "33818961",
+    "verifica": "pubmed",
+    "id": "sevindik2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wei J, Li ZX, Peng GK, Li X, Chen HP, Liu JK. Vibralactone derivatives isolated from co-cultures of the basidiomycetes Stereum hirsutum and Boreostereum vibrans. Nat Prod Bioprospect. 2025;15(1):20.",
+    "anno": "2025",
+    "doi": "10.1007/s13659-025-00505-y",
+    "pmid": "40163158",
+    "verifica": "pubmed",
+    "id": "wei2025"
   }
 ]

@@ -1,0 +1,179 @@
+{
+  "nomeScientifico": "Tuber magnatum",
+  "autoreTassonomico": "Pico (grafia Picco in uno studio)",
+  "famiglia": "Tuberaceae (dedotto dal contesto, da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "White truffle",
+      "Italian white truffle",
+      "Piedmont white truffle"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il tartufo bianco pregiato è difficile da distinguere a vista da specie più economiche come T. borchii: per l'autenticazione sono stati proposti marcatori volatili, profili di elementi, isotopi e proteine. Dati su T. aestivum, T. borchii, Terfezia e Tirmania non sono attribuiti a questa scheda. Il micelio fermentato non è il corpo fruttifero.",
+  "fontiNota": [
+    "cejka2023",
+    "mello2005",
+    "rubini2005",
+    "malygina2025",
+    "buntgen2019",
+    "murat2018"
+  ],
+  "sintesi": "Tartufo ipogeo ectomicorrizico di grande valore alimentare, con areale limitato in Italia e nei Balcani. L'uso documentato è culinario ed economico, con un ricco sapere locale in Piemonte; nessun uso medicinale. Le fonti mediche sono poche e di provetta: fenoli antiossidanti e un'inibizione di COX-1 e 12-LOX, mentre i dati di sicurezza riguardano un micelio fermentato e non il tartufo. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Simbionte ectomicorrizico con radici di piante ospiti, in tartufaie naturali.",
+    "substrato": "Suolo delle tartufaie con pH 6,4-8,7 e alta macroporosità; almeno 26 specie ospiti di 12 generi (Populus alba e Quercus cerris sono il 23,5% delle specie vegetali citate).",
+    "distribuzione": "Areale limitato, con popolazioni in Italia e in alcune aree balcaniche; in una meta-analisi di 231 siti da circa 37° N (Sicilia) a circa 47° N (Ungheria), dal livello del mare a 1000 m, con il 75% dei siti fuori dal Piemonte. Segnalato anche in Russia.",
+    "coltivazione": "Coltivazione riuscita in alcuni impianti in Francia, con prime produzioni fuori dall'areale naturale; dettagli di resa non letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (ascoma)",
+      "nota": "Parte commerciale e analizzata negli studi."
+    },
+    {
+      "parte": "Micelio fermentato su soia e adlay rosso",
+      "nota": "Prodotto diverso dal corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Nelle Langhe e nel Roero (Piemonte) la raccolta e il consumo come alimento pregiato sono accompagnati da un sistema di conoscenze ecologiche locali (alberi, suoli, clima) e dal ruolo dei cani; l'uso è culinario ed economico, non medicinale. Certezza alta per l'uso alimentare.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale né testo classico trovato nelle fonti lette.",
+    "Nomi comuni in italiano, cinese e giapponese non confermati da fonti (compare «tartufo bianco» solo nella richiesta).",
+    "Oncologia: nessun dato attribuibile a T. magnatum; le citotossicità degli estratti non sono separate per specie e l'effetto antiproliferativo letto riguarda altre specie.",
+    "Meccanismi: i dati vengono da estratti; per la maggior parte degli effetti non è identificato un bersaglio molecolare.",
+    "Studi sull'uomo: nessuno.",
+    "Sicurezza: nessun dato su allergia, gravidanza, bambini o insufficienze renale ed epatica."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Epicatechina e catechina",
+        "classe": "Fenoli",
+        "note": "Fenoli dominanti nell'estratto; fenoli totali 290 mg GAE/100 g, il valore più alto fra dieci specie di Tuber e Terfezia testate.",
+        "fonti": [
+          "beara2014",
+          "tejedor2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Bis(metilsolfanil)metano",
+        "classe": "Volatili solforati",
+        "note": "Marcatore analitico che distingue T. magnatum da T. borchii; il riassunto non indica un ruolo nell'aroma né un'attività biologica.",
+        "fonti": [
+          "schlumpberger2024"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Profilo polare (412 composti annotati)",
+        "classe": "Metaboliti",
+        "note": "Prevalgono amminoacidi, riboflavina, carboidrati e derivati di acidi grassi; acidi azelaico e isopropilmalici rilevati per la prima volta in un tartufo.",
+        "fonti": [
+          "angeloni2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nell'estratto di T. magnatum, e non in quello di T. aestivum, è inibita la sintesi di prodotti della ciclossigenasi-1 e della via della 12-lipossigenasi, con attività antiossidante moderata. Bersagli molecolari: COX-1 e 12-lipossigenasi (inibizione in provetta). Modello: provetta, estratto.",
+        "fonti": [
+          "beara2014"
+        ]
+      },
+      {
+        "testo": "I fenoli dell'estratto hanno attività antiossidante nei saggi chimici (quattro test), dove T. magnatum ottiene i risultati migliori fra dieci specie. Nessun bersaglio molecolare identificato. Modello: saggi chimici.",
+        "fonti": [
+          "tejedor2021"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di T. magnatum e T. aestivum: attività antiossidante moderata in entrambi; solo T. magnatum inibisce COX-1 e la via 12-LOX. La citotossicità su HeLa, MCF7 e HT-29 degli estratti metanolici non è separata per specie nel riassunto.",
+        "fonti": [
+          "beara2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fra dieci specie di Tuber e Terfezia T. magnatum ha il più alto contenuto di fenoli totali e i migliori risultati antiossidanti; l'attività antiproliferativa del riassunto riguarda altre specie.",
+        "fonti": [
+          "tejedor2021"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Prodotto di micelio fermentato (non corpo fruttifero): nei ratti per 90 giorni la dose senza effetto avverso osservato è 3000 mg/kg al giorno; nel pesce zebra un estratto acquoso protegge dallo stress ossidativo da acqua ossigenata.",
+        "fonti": [
+          "hsu2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'uomo.",
+      "Il micelio fermentato non equivale al corpo fruttifero: la dose senza effetto avverso non si trasferisce al tartufo fresco.",
+      "Le analisi chimiche descrivono composizione e origine geografica, non attività biologica."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun effetto avverso umano segnalato nelle fonti lette. Il dato di sicurezza più solido è preclinico e riguarda un micelio fermentato. Rischio principale: frode e scambio con specie più economiche.",
+    "controindicazioni": [
+      {
+        "testo": "Nessuna controindicazione specifica documentata.",
+        "fonti": []
+      },
+      {
+        "testo": "Rischio di scambio o frode con T. borchii e altre specie, difficili da distinguere a vista; per l'autenticazione sono stati proposti marcatori volatili, elementi, isotopi e proteine.",
+        "fonti": [
+          "schlumpberger2024",
+          "segelke2020",
+          "gregorcic2020"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Elementi tossici, potenzialmente tossici o allergenici sotto i limiti di legge in campioni italiani e croati.",
+        "fonti": [
+          "bontempo2020"
+        ]
+      },
+      {
+        "testo": "Radiocesio non rilevabile in dieci corpi fruttiferi dell'Ungheria meridionale.",
+        "fonti": [
+          "buntgen2019"
+        ]
+      }
+    ],
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "tuber-magnatum"
+}

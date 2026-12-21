@@ -1,0 +1,199 @@
+{
+  "nomeScientifico": "Stereum hirsutum",
+  "autoreTassonomico": "(Willd.) Pers.",
+  "famiglia": "Stereaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "In Cina forma con un fungo gelatinoso il corpo fruttifero composito «Jin'er»: le fonti non concordano sul fungo gelatinoso (Tremella aurantia in una, Naematelia aurantialba in un'altra), vedi scheda di Tremella aurantialba. Dati del composito non sono attribuiti a S. hirsutum da solo. Stereum sanguinolentum è una specie diversa.",
+  "fontiNota": [
+    "yang2024-39194883",
+    "li2020-31957403",
+    "heilmann2005",
+    "aqueveque2017"
+  ],
+  "sintesi": "Fungo lignicolo a marciume bianco, comune in molte parti del mondo. Interessa soprattutto come partner del composito Jin'er usato in Cina come cibo e rimedio popolare. Le ricerche sono di laboratorio, quasi tutte su micelio: composti antibatterici, inibitori di enzimi e citotossici in provetta; nessuno studio sull'animale o sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo a marciume bianco in foreste decidue, miste e di conifere (Laojunshan, Cina sud-occidentale); agente di decomposizione precoce in faggete europee.",
+    "substrato": "Legno morto.",
+    "distribuzione": "Citato in Cina, Europa, Cile, Serbia e Turchia (elenco non completo).",
+    "coltivazione": "Coltivato in fermentazione liquida e su substrato solido; coltivazione del corpo fruttifero non descritta nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio",
+      "nota": "Fonte della maggior parte degli studi (fermentazione liquida o su riso)."
+    },
+    {
+      "parte": "Corpo fruttifero composito (Jin'er)",
+      "nota": "Uso come cibo e rimedio popolare, secondo uno studio."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Uno studio sugli stereumammidi riporta che S. hirsutum, parassitato da un fungo gelatinoso, forma il corpo fruttifero composito «Jin'er», usato come cibo e rimedio popolare nella società cinese. Certezza media: solo il riassunto è stato letto; nessun testo classico verificato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: solo il Jin'er come composito; nessun testo classico e nessuna preparazione né dose.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese non confermati da fonti.",
+    "Studi sull'animale e sull'uomo: nessuno.",
+    "Oncologia: solo provetta con composti e un estratto; nessun dato sul corpo fruttifero né sull'animale.",
+    "Meccanismi: i dati vengono da composti isolati, estratti e una proteina ricombinante."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "terpenoidi",
+        "nome": "Benzoati e sesquiterpenoidi di tipo hirsutano",
+        "classe": "Sesquiterpenoidi",
+        "note": "Isolati dal micelio su riso; attività antimicrobica su MRSA (MIC 25 µg/mL) e citotossicità su A549 e HepG2 (IC50 10-50 µM); attivi sul monossido d'azoto nei macrofagi (IC50 15,44 µM).",
+        "fonti": [
+          "ma2014-24054236"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Stereumammidi A-D",
+        "classe": "Ammine quaternarie ibride sesquiterpene-amminoacido",
+        "note": "Attività antibatterica su E. coli, S. aureus e S. typhimurium (MIC 12,5-25,0 µg/mL).",
+        "fonti": [
+          "duan2018"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Stereuine A-F",
+        "classe": "Isopentenilbenzeni",
+        "note": "Attività antibatterica su S. aureus (stereuina F IC50 5,2 µg/mL); la stereuina A promuove la crescita dei neuriti in provetta.",
+        "fonti": [
+          "zhao2024-39168425"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Vibralattoni e dimeri",
+        "classe": "Lattoni",
+        "note": "Inibizione della lipasi pancreatica porcina (IC50 8,31 µM per il composto 10); citotossicità debole su A549.",
+        "fonti": [
+          "liang2020"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina SHL1 (ricin-B simile, ricombinante)",
+        "classe": "Proteina",
+        "note": "Agglutinazione e legame a glicani fucosilati; rileva glicoepitopi su cellule SW1116 di carcinoma colorettale. Proteina ricombinante, non il fungo.",
+        "fonti": [
+          "kim2020"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Un estratto etanolico inibisce in provetta l'acetilcolinesterasi (98,44%) ed è citotossico su HepG2; è identificato l'amentoflavone. Bersagli molecolari: acetilcolinesterasi. Modello: provetta, estratto.",
+        "fonti": [
+          "miskovic2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I vibralattoni inibiscono la lipasi pancreatica porcina (IC50 8,31 µM). Bersagli molecolari: lipasi pancreatica (enzima di maiale). Modello: provetta, composti isolati.",
+        "fonti": [
+          "liang2020"
+        ]
+      },
+      {
+        "testo": "Composti del micelio riducono il monossido d'azoto nei macrofagi. Nessun bersaglio molecolare identificato; marcatore misurato: NO. Modello: provetta, composti isolati.",
+        "fonti": [
+          "ma2014-24054236"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti etanolici e metanolici: attività antiossidante (DPPH 45,84% a 2 mg/mL con etanolo) e antimicrobica su S. aureus e A. baumannii.",
+        "fonti": [
+          "sevindik2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico: inibizione dell'acetilcolinesterasi (98,44%) e citotossicità su HepG2 (91,96% a 900 µg/mL).",
+        "fonti": [
+          "miskovic2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti del micelio su riso: citotossicità su A549 e HepG2 (IC50 10-50 µM) e attività antimicrobica su MRSA.",
+        "fonti": [
+          "ma2014-24054236"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti da co-coltura con Boreostereum vibrans: debole citotossicità su A549 e attività sul monossido d'azoto in RAW 264.7.",
+        "fonti": [
+          "wei2025"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'animale o sull'uomo.",
+      "La maggior parte dei dati riguarda il micelio o colture liquide, non il corpo fruttifero.",
+      "Il Jin'er è un composito: il contributo di S. hirsutum non è chiaro."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza o tossicità nell'uomo né in vivo; la sicurezza non è stata valutata.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio o confusione per il Jin'er, composito di S. hirsutum e di un fungo gelatinoso.",
+        "fonti": [
+          "yang2024-39194883"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso documentato; citotossicità in provetta di estratti e composti su cellule tumorali.",
+        "fonti": [
+          "miskovic2021",
+          "ma2014-24054236"
+        ],
+        "onco": true
+      }
+    ],
+    "note": "Le attività biologiche sono tutte di provetta o di chimica. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "terpenoidi",
+    "lectine",
+    "metaboliti-fungini"
+  ],
+  "slug": "stereum-hirsutum"
+}

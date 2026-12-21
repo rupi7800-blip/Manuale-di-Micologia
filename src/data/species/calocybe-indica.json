@@ -1,0 +1,259 @@
+{
+  "nomeScientifico": "Calocybe indica",
+  "autoreTassonomico": "Purkay. & A. Chandra (come riportato in uno studio)",
+  "famiglia": "da confermare",
+  "sinonimi": [
+    {
+      "nome": "Macrocybe indica",
+      "nota": "Combinazione nuova proposta nel 2026: la specie sarebbe riclassificata nel genere Macrocybe. I lavori precedenti usano solo Calocybe."
+    },
+    {
+      "nome": "Calocybe indica var. APK2",
+      "nota": "Varietà o ceppo citato in più lavori sui polisaccaridi; non è chiaro se sia distinto."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Milky mushroom",
+      "Milky white mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Ibridi somatici di Pleurotus e Calocybe non sono attribuiti a C. indica pura. Gli studi sui polisaccaridi appartengono in gran parte a un solo gruppo (varietà APK2) e non sono indipendenti. Nanoparticelle prodotte con il fungo non sono effetti del fungo.",
+  "fontiNota": [
+    "razzaq2026",
+    "subbiah2015",
+    "bandura2021"
+  ],
+  "sintesi": "Fungo bianco coltivato nei climi caldi dell'Asia meridionale, noto come «milky mushroom» e consumato come alimento. Gli studi sono tutti preclinici: estratti riducono prostata e PSA nel ratto con iperplasia indotta e i picchi glicemici nel topo; polisaccaridi attivano i macrofagi e mostrano attività su linee tumorali in provetta; una proteina purificata (indicitina) taglia l'RNA ribosomiale. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Non documentato nei riassunti letti (nessun dato sull'habitat selvatico).",
+    "substrato": "In coltivazione: paglia di grano e di riso, fibra di cocco, scarti di canna da zucchero e segatura, con rese diverse.",
+    "distribuzione": "Identificata per la prima volta nel Bengala Occidentale (India) e ritrovata nel Tamil Nadu; tipica di regioni tropicali e subtropicali; non coltivata commercialmente in Europa.",
+    "coltivazione": "Richiede temperature alte (30-38 °C secondo una rassegna, 28-32 °C secondo un altro studio); durata di conservazione di 5-7 giorni."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Polisaccaridi estratti in acqua calda o in alcali."
+    },
+    {
+      "parte": "Micelio coltivato",
+      "nota": "Estratto metanolico con attività antibatterica."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo commestibile coltivato e consumato in Asia meridionale (India, Bangladesh) e nei tropici; l'uso è alimentare e non medicinale. Certezza media. Nessun testo classico confermato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale né testo classico confermato.",
+    "Nomi in italiano, cinese e giapponese non confermati da fonti; famiglia non riportata nei metadati letti.",
+    "Studi sull'uomo: nessuno.",
+    "Oncologia: solo provetta su linee tumorali; un modello animale non oncologico; nessuno studio clinico.",
+    "Meccanismi: i dati vengono da polisaccaridi, estratti e una proteina purificata; molti effetti non hanno un bersaglio molecolare identificato.",
+    "Sicurezza: nessun dato su metalli pesanti nel fungo commestibile."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi acidi CIP3a e derivato carbossimetilato CMCIP3a",
+        "classe": "Polisaccaridi",
+        "note": "Glucosio, arabinosio e mannosio; attività in provetta su cinque linee tumorali (10-320 µg/mL) e anticoagulante.",
+        "fonti": [
+          "nataraj2022a"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteroglicano CICP",
+        "classe": "Polisaccaridi",
+        "note": "Sette monosaccaridi; IC50 fra 143,6 e 168,3 µg/mL su cinque linee cellulari; prolunga i tempi di coagulazione in provetta.",
+        "fonti": [
+          "nataraj2022b"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Glucani PS-I e PS-II (Calocyban)",
+        "classe": "Polisaccaridi",
+        "note": "Un glucano idrosolubile e uno insolubile da estratto alcalino; struttura determinata con risonanza magnetica nucleare.",
+        "fonti": [
+          "mandal2010"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Indicitina",
+        "classe": "Proteina (ribonucleasi)",
+        "note": "Enzima di circa 28 kDa che inibisce la sintesi proteica in provetta (IC50 1,05 × 10^-6 M) tagliando il loop α-sarcina-ricina dell'RNA ribosomiale 28S; citotossica sulla linea Raji. Proteina purificata, non il fungo intero.",
+        "fonti": [
+          "landi2025"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo e vitamina D2",
+        "classe": "Steroli",
+        "note": "Con esposizione agli UVB l'ergosterolo si converte in vitamina D2 (fino a 140,58 µg/g dopo 60 minuti); β-glucano 22,42-44,36 g/100 g nei corpi fruttiferi non irradiati.",
+        "fonti": [
+          "rathore2020"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'indicitina inibisce la sintesi proteica tagliando il loop α-sarcina-ricina dell'RNA ribosomiale 28S. Bersagli molecolari: RNA ribosomiale 28S (loop α-sarcina-ricina). Modello: provetta, proteina purificata, non il fungo intero.",
+        "fonti": [
+          "landi2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un polisaccaride grezzo attiva i macrofagi RAW 264.7 con aumento di fagocitosi e citochine. Bersagli molecolari: via TLR4/MyD88/NF-κB. Modello: provetta, polisaccaride grezzo.",
+        "fonti": [
+          "ghosh2021"
+        ]
+      },
+      {
+        "testo": "L'estratto acquoso riduce i picchi glicemici dopo amido nel topo (200 e 400 mg/kg) e inibisce in provetta l'α-amilasi (IC50 18,07 mg/mL). Bersagli molecolari: α-amilasi. Modello: topo e provetta, estratto.",
+        "fonti": [
+          "singh2017"
+        ]
+      },
+      {
+        "testo": "Nel ratto con iperplasia prostatica indotta da testosterone l'estratto riduce peso della prostata, PSA e testosterone sierici, con effetto paragonato alla finasteride. Nessun bersaglio molecolare identificato. Modello: ratto, estratto.",
+        "fonti": [
+          "onoja2023"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Sprague Dawley (60 animali, sei gruppi) con iperplasia prostatica da testosterone: tre dosi di estratto riducono peso della prostata, PSA e testosterone sierici, con effetto paragonato alla finasteride. Le dosi non sono riportate nel riassunto.",
+        "fonti": [
+          "onoja2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con test di tolleranza all'amido: l'estratto acquoso (200 e 400 mg/kg) riduce i picchi glicemici; a 400 mg/kg l'effetto è simile all'acarbosio a 180 minuti.",
+        "fonti": [
+          "singh2017"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con invecchiamento indotto da D-galattosio: sei settimane di trattamento orale con due dosi di polisaccaride aumentano SOD, catalasi, GPx e glutatione e riducono MDA in cervello e siero; il riassunto nomina anche i ratti (incoerenza da verificare).",
+        "fonti": [
+          "govindan2016"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi su cellule RAW 264.7: maggior fagocitosi e citochine infiammatorie tramite TLR4/MyD88/NF-κB.",
+        "fonti": [
+          "ghosh2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi e glucani con attività citotossica su linee tumorali (HeLa e altre) e immunostimolante su splenociti e timociti.",
+        "fonti": [
+          "nataraj2022a",
+          "nataraj2022b",
+          "mandal2011",
+          "maiti2008",
+          "mandal2012"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi e una proteina purificata mostrano attività su linee tumorali in provetta; nessuno studio sull'uomo né un modello oncologico animale. Nessuna indicazione d'uso.",
+        "fonti": [
+          "nataraj2022a",
+          "nataraj2022b",
+          "landi2025",
+          "mandal2011"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Gli studi sui polisaccaridi sono in gran parte di un solo gruppo (varietà APK2).",
+      "Dosi e numero di animali spesso non riportati.",
+      "Nessuno studio sull'uomo."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun caso di intossicazione o effetto avverso da consumo trovato nelle fonti lette; la sicurezza nell'uomo non è stata studiata.",
+    "controindicazioni": [
+      {
+        "testo": "Terapia anticoagulante: due polisaccaridi prolungano i tempi di coagulazione in provetta; l'interazione nell'uomo non è stata studiata.",
+        "fonti": [
+          "nataraj2022a",
+          "nataraj2022b"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica e allergia: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Possibile interazione con anticoagulanti, dedotta dal dato di provetta, non verificata.",
+        "fonti": [
+          "nataraj2022a",
+          "nataraj2022b"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Sinergia antibatterica in provetta dell'estratto metanolico con la ciprofloxacina; nessuno studio sull'uomo.",
+        "fonti": [
+          "datta2020"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "L'indicitina è citotossica in provetta; il riassunto indica bassa tossicità su altri tipi di cellule, ma mancano dati in vivo o clinici.",
+        "fonti": [
+          "landi2025"
+        ],
+        "onco": true
+      }
+    ],
+    "note": "Rischio di confusione tassonomica: riclassificazione in Macrocybe e presenza di altre specie di Calocybe. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "ergosterolo",
+    "metaboliti-fungini"
+  ],
+  "slug": "calocybe-indica"
+}
