@@ -73,7 +73,7 @@
   "tradizioni": [
     {
       "tradizione": "europea",
-      "sintesi": "Secondo le fonti moderne citate in questa scheda (Zmitrovich 2019, Stöver 2019), fino alla metà del Novecento la specie era considerata commestibile e che continua a essere mangiata regolarmente in Europa nonostante i casi mortali di sindrome di Paxillus. È storia dell'uso alimentare e dei cambi di giudizio, non un'indicazione: nessun uso medicinale. Certezza media.",
+      "sintesi": "Secondo le fonti moderne citate in questa scheda (Zmitrovich 2019, Stöver 2019), fino alla metà del Novecento la specie era considerata commestibile e continua a essere mangiata regolarmente in Europa nonostante i casi mortali di sindrome di Paxillus. È storia dell'uso alimentare e dei cambi di giudizio, non un'indicazione: nessun uso medicinale. Certezza media.",
       "usi": []
     }
   ],
@@ -82,7 +82,7 @@
     "Meccanismo e antigene responsabile della sindrome di Paxillus: non identificati; il rischio non si può escludere con la cottura.",
     "Famiglia, autore e nomi italiano, cinese e giapponese: da confermare con fonte tassonomica.",
     "Studi sull'uomo: solo casi clinici e serie di avvelenamento; nessun dato di dose tossica.",
-    "Oncologia: nessun uso; solo studi in vitro su singoli composti.",
+    "Oncologia: nessun uso; per lo più studi in provetta su singoli composti; un estratto anche nel topo.",
     "Fonti lette solo come riassunto; di 207 record PubMed ne è stata esaminata una parte."
   ],
   "ricerca": {
@@ -220,7 +220,7 @@
     "evidenzePerArea": [],
     "limiti": [
       "Nessuno studio clinico: dati umani solo di avvelenamento.",
-      "Ricerca preclinica limitata a composti isolati in vitro.",
+      "Ricerca preclinica per lo più su composti isolati in provetta; un estratto anche nel topo.",
       "Meccanismo della tossicità non chiarito.",
       "Fonti lette solo come riassunto."
     ]

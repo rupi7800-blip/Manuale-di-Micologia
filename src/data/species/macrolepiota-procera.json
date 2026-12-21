@@ -71,7 +71,7 @@
     "L'introduzione di uno studio afferma, senza fonte primaria, un uso contro diabete, ipertensione e infiammazione; tradizione e origine non indicate, quindi non inserito tra gli usi tradizionali (certezza bassa).",
     "Nomi comuni («mazza di tamburo», cinese, giapponese), famiglia e sinonimia: da confermare con fonte tassonomica e micologica.",
     "Studi sull'uomo: nessun RCT, nessuna coorte né studio di efficacia; i dati umani sono casi di intossicazione per scambio con altre specie e studi di esposizione ai metalli.",
-    "Oncologia: solo studi in vitro (e uno di vaglio enzimatico); nessun dato su animali con tumore né su pazienti, né sull'uso con la chemioterapia.",
+    "Oncologia: solo studi in provetta (e uno di vaglio enzimatico); nessun dato su animali con tumore né su pazienti, né sull'uso con la chemioterapia.",
     "Dosi e preparazioni tradizionali: nessuna fonte; dosi e numero di animali non riportati nel riassunto dello studio sul topo.",
     "Interazioni con farmaci, chemioterapici e alcol: nessuna fonte trovata per M. procera (la sindrome simile a quella da coprino è descritta per Lepiota aspera).",
     "Riassunti letti solo in parte: studio di vaglio su G6PD; due altri titoli sull'attività antitumorale non inclusi.",
@@ -129,7 +129,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il polisaccaride del micelio nel topo con danno testicolare da nonilfenolo riduce stress ossidativo, apoptosi e infiammazione (via Akt/mTOR); un estratto sulle cellule A549 riduce Ciclina D1, CDK4, CDK6, Bcl-2 e Akt e aumenta Bax, caspasi-3 e -9, p53 e p21 (in vitro). Dati preclinici.",
+        "testo": "Il polisaccaride del micelio nel topo con danno testicolare da nonilfenolo riduce stress ossidativo, apoptosi e infiammazione (via Akt/mTOR); un estratto sulle cellule A549 riduce Ciclina D1, CDK4, CDK6, Bcl-2 e Akt e aumenta Bax, caspasi-3 e -9, p53 e p21 (in provetta). Dati preclinici.",
         "fonti": [
           "wang2022-35543179",
           "secme2018"
@@ -162,7 +162,7 @@
         "onco": true
       },
       {
-        "testo": "L'estratto etanolico della specie (miscela non purificata) inibisce in modo selettivo l'enzima G6PD (glucosio-6-fosfato deidrogenasi, via del pentosio fosfato) in un saggio enzimatico con proteina ricombinante purificata; non inibisce la 6PGD. Nelle cellule A549 (in provetta) l'estratto ha IC50 di 6,18 µg/mL. Il composto parabene, quercetina e acido siringico sono indicati solo da docking virtuale, non verificati. Bersagli molecolari: G6PD (glucosio-6-fosfato deidrogenasi).",
+        "testo": "L'estratto etanolico della specie (miscela non purificata) inibisce in modo selettivo l'enzima G6PD (glucosio-6-fosfato deidrogenasi, via del pentosio fosfato) in un saggio enzimatico con proteina ricombinante purificata; non inibisce la 6PGD. Nelle cellule A549 (in provetta) l'estratto ha IC50 di 6,18 µg/mL. I composti parabene, quercetina e acido siringico sono indicati solo da docking virtuale, non verificati. Bersagli molecolari: G6PD (glucosio-6-fosfato deidrogenasi).",
         "fonti": [
           "zara2022"
         ],
@@ -172,7 +172,8 @@
         "testo": "La frazione polisaccaridica Mp-CPS della specie (estratta con ultrasuoni, non purificata: eteropolisaccaridi di glucosio e galattosio con β-glucani prevalenti) inibisce in provetta gli enzimi COX-1, COX-2 e lipossigenasi (LOX), con attività antiossidante. Nelle cellule del colon (in provetta) l'effetto chemopreventivo è più forte sulle cellule più maligne; il bersaglio non è indicato nel riassunto. Nessun dato su animali o uomo. Bersagli molecolari: COX-1 (ciclossigenasi 1), COX-2 (ciclossigenasi 2), LOX (lipossigenasi).",
         "fonti": [
           "nowackajechalke2025"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "La frazione polisaccaridica acquosa MP-PSC della specie (non purificata: glicogeno 36,7%, β-glucani e altri) attiva in provetta il burst ossidativo dei fagociti del sangue umano e aumenta la produzione di ossido nitrico e IL-6 in cellule RAW264.7 a 50-200 µg/mL. IL-6 e ossido nitrico sono effetti misurati, non bersagli; il recettore o la via a monte non è indicato nel riassunto. Non sopprime invece il burst indotto da agenti infiammatori.",
@@ -184,7 +185,8 @@
         "testo": "Le lepiotaprocerine A-F, triterpenoidi lanostanici purificati dalla specie, riducono in provetta la produzione di ossido nitrico più del controllo L-NMMA (IC50 del controllo 47,1 µM); il tipo cellulare non è indicato nel riassunto. Le lepiotaprocerine G-L sono citotossiche su linee tumorali umane, ma il meccanismo non è indagato nel riassunto. Il bersaglio molecolare non è nel riassunto.",
         "fonti": [
           "chen2018-29510036"
-        ]
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -223,7 +225,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Due revisioni su composizione chimica e attività biologiche (da studi in vitro e sull'animale), una insieme a Stropharia rugosoannulata.",
+        "sintesi": "Due revisioni su composizione chimica e attività biologiche (da studi in provetta e sull'animale), una insieme a Stropharia rugosoannulata.",
         "fonti": [
           "adamska2022",
           "wangq2025"

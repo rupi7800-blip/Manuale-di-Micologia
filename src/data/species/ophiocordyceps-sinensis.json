@@ -135,7 +135,7 @@
         ]
       },
       {
-        "testo": "Rassegna dei polisaccaridi del cordyceps fermentato: attività antiossidante, renoprotettiva, immunomodulante e ipolipidemizzante, ma senza dati clinici nell'abstract.",
+        "testo": "Rassegna dei polisaccaridi del cordyceps fermentato: attività antiossidante, renoprotettiva, immunomodulante e ipolipidemizzante, ma senza dati clinici nelil riassunto.",
         "fonti": [
           "yao2024"
         ]
@@ -147,25 +147,25 @@
         ]
       },
       {
-        "testo": "Il galattoglucomannano CSWP-80, purificato da Cordyceps sinensis coltivato (la fonte usa questo nome per la specie; il prodotto non è il fungo selvatico), attiva i macrofagi in provetta tramite TLR4 con attivazione delle vie NF-κB (p65) e p38 MAPK; l'abstract presenta il meccanismo come probabile. Bersagli molecolari: TLR4, NF-κB (p65), p38 MAPK.",
+        "testo": "Il galattoglucomannano CSWP-80, purificato da Cordyceps sinensis coltivato (la fonte usa questo nome per la specie; il prodotto non è il fungo selvatico), attiva i macrofagi in provetta tramite TLR4 con attivazione delle vie NF-κB (p65) e p38 MAPK; il riassunto presenta il meccanismo come probabile. Bersagli molecolari: TLR4, NF-κB (p65), p38 MAPK.",
         "fonti": [
           "qian2026"
         ]
       },
       {
-        "testo": "Nei topi trattati con ciclofosfamide, il polisaccaride di Cordyceps sinensis coltivato (CSP, la fonte usa questo nome; non è il fungo selvatico) ne aumenta l'espressione di TLR-4 e delle proteine NF-κB (p65, IκB-α), con effetti sull'immunità intestinale; l'abstract non indica il dosaggio. Bersagli molecolari: TLR4, NF-κB (p65), IκB-α.",
+        "testo": "Nei topi trattati con ciclofosfamide, il polisaccaride di Cordyceps sinensis coltivato (CSP, la fonte usa questo nome; non è il fungo selvatico) aumenta l'espressione di TLR-4 e delle proteine NF-κB (p65, IκB-α), con effetti sull'immunità intestinale; il riassunto non indica il dosaggio. Bersagli molecolari: TLR4, NF-κB (p65), IκB-α.",
         "fonti": [
           "ying2020"
         ]
       },
       {
-        "testo": "Nei ratti con lesione renale da ischemia-riperfusione, Cordyceps sinensis (la fonte non dice se il preparato è naturale o coltivato) attiva l'autofagia tramite la via AMPK/mTOR, con aumento di LC3-II/LC3-I e ULK1, e riduce il danno polmonare. Bersagli molecolari: AMPK, mTOR.",
+        "testo": "Nei ratti con lesione renale da ischemia-riperfusione, Cordyceps sinensis (la fonte non dice se il preparato è naturale o coltivato) attiva l'autofagia tramite la via AMPK/mTOR, con aumento di LC3-II/LC3-I e ULK1, e riduce il danno polmonare secondario alla lesione renale acuta. Bersagli molecolari: AMPK, mTOR.",
         "fonti": [
           "wang2023-36843056"
         ]
       },
       {
-        "testo": "L'α-glucano purificato dal micelio di Hirsutella sinensis (anamorfo di O. sinensis, nome usato dalla fonte) aumenta la fagocitosi dei macrofagi e la produzione di NO e citochine attivando le vie p38, JNK e NF-κB; l'abstract non precisa se i saggi sui macrofagi sono in provetta. Bersagli molecolari: p38 MAPK, JNK, NF-κB.",
+        "testo": "L'α-glucano purificato dal micelio di Hirsutella sinensis (anamorfo di O. sinensis, nome usato dalla fonte) aumenta la fagocitosi dei macrofagi e la produzione di NO e citochine attivando le vie p38, JNK e NF-κB; il riassunto non precisa se i saggi sui macrofagi sono in provetta. Bersagli molecolari: p38 MAPK, JNK, NF-κB.",
         "fonti": [
           "rong2021"
         ]
@@ -177,7 +177,7 @@
         ]
       },
       {
-        "testo": "Il polisaccaride CME-1, purificato dal micelio di Cordyceps sinensis (nome della fonte), inibisce in provetta l'aggregazione piastrinica umana (dato ex vivo) aumentando il cAMP tramite l'adenilato ciclasi, con riduzione di Akt e p38 MAPK; il dato in vivo dell'abstract riguarda il tempo di occlusione, non il meccanismo. Bersagli molecolari: adenilato ciclasi, Akt, p38 MAPK.",
+        "testo": "Il polisaccaride CME-1, purificato dal micelio di Cordyceps sinensis (nome della fonte), inibisce l'aggregazione di piastrine umane (dato ex vivo) aumentando il cAMP tramite l'adenilato ciclasi, con riduzione di Akt e p38 MAPK; il dato in vivo delil riassunto riguarda il tempo di occlusione, non il meccanismo. Bersagli molecolari: adenilato ciclasi, Akt, p38 MAPK.",
         "fonti": [
           "lu2014"
         ]

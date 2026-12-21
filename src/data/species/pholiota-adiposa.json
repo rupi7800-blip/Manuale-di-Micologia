@@ -162,21 +162,21 @@
         "onco": true
       },
       {
-        "testo": "L'estratto etanolico (EPA, estratto e non composto purificato) induce apoptosi delle cellule HepG-2 in provetta: nelle cellule trattate aumenta BAX e diminuisce BCL-2. Gli autori ipotizzano una via mediata da caspasi, che non è misurata direttamente nel riassunto. Bersagli molecolari: BCL-2, BAX.",
+        "testo": "L'estratto etanolico (EPA, estratto e non composto purificato) induce apoptosi delle cellule HepG-2 in provetta: nelle cellule trattate aumenta BAX e diminuisce BCL-2. Gli autori ipotizzano una via mediata da caspasi, che non è misurata direttamente nel riassunto. Nessun bersaglio molecolare identificato; marcatori misurati: BCL-2, BAX.",
         "fonti": [
           "wang2023ua"
         ],
         "onco": true
       },
       {
-        "testo": "Nei topi ICR con tumore H22 l'estratto etanolico (EPA, estratto e non composto purificato; 100 e 300 mg/kg al giorno) promuove l'apoptosi delle cellule tumorali. Il western blot misura caspasi-3 (anche attiva), BCL-2, BAX e VEGF, ma il riassunto non riporta la direzione del cambiamento per ciascun marcatore, tranne che per l'effetto complessivo sull'apoptosi. Bersagli molecolari: caspasi-3, BCL-2, BAX.",
+        "testo": "Nei topi ICR con tumore H22 l'estratto etanolico (EPA, estratto e non composto purificato; 100 e 300 mg/kg al giorno) promuove l'apoptosi delle cellule tumorali. Il western blot misura caspasi-3 (anche attiva), BCL-2, BAX e VEGF, ma il riassunto non riporta la direzione del cambiamento per ciascun marcatore, tranne che per l'effetto complessivo sull'apoptosi. Nessun bersaglio molecolare identificato; marcatori misurati: caspasi-3, BCL-2, BAX, VEGF.",
         "fonti": [
           "wang2025met"
         ],
         "onco": true
       },
       {
-        "testo": "ETO, steroide purificato dal fungo (non l'estratto), nei topi con tumore H22 riduce la crescita tumorale (inibizione del 59,74% a dose bassa e del 76,10% a dose alta). La metabolomica del siero indica aumento di acido arachidonico e linoleico e cambiamenti dei batteri intestinali (Firmicutes, Lactobacillus). Il riassunto chiama linoleato e L-triptofano «potenziali bersagli», ma sono metaboliti e non bersagli molecolari: il campo bersagli resta vuoto.",
+        "testo": "ETO, steroide purificato dal fungo (non l'estratto), nei topi con tumore H22 riduce la crescita tumorale (inibizione del 59,74% a dose bassa e del 76,10% a dose alta). La metabolomica del siero indica aumento di acido arachidonico e linoleico e cambiamenti dei batteri intestinali (Firmicutes, Lactobacillus). Il riassunto chiama linoleato e L-triptofano «potenziali bersagli», ma sono metaboliti e non bersagli molecolari: nessun bersaglio molecolare identificato.",
         "fonti": [
           "liu2025eto"
         ],
@@ -202,7 +202,7 @@
         ]
       },
       {
-        "testo": "La frazione PB3, purificata e identificata come adenosina (il lavoro scrive «Pholiota adiposa (Fr.) quel»; la frazione è un composto dichiarato, non l'estratto), nel topo aumenta l'mRNA della superossido dismutasi (SOD) nella milza di 1,6 volte. Il riassunto non studia i recettori dell'adenosina. Le citochine misurate (IL-10, IL-2, IL-6, IFN-γ) sono effetti, non bersagli. Bersagli molecolari: superossido dismutasi (SOD).",
+        "testo": "La frazione PB3, purificata e identificata come adenosina (il lavoro scrive «Pholiota adiposa (Fr.) quel»; la frazione è un composto dichiarato, non l'estratto), nel topo aumenta l'mRNA della superossido dismutasi (SOD) nella milza di 1,6 volte. Il riassunto non studia i recettori dell'adenosina. Le citochine misurate (IL-10, IL-2, IL-6, IFN-γ) sono effetti, non bersagli. Nessun bersaglio molecolare identificato; marcatore misurato: mRNA della superossido dismutasi (SOD).",
         "fonti": [
           "wang2013"
         ]

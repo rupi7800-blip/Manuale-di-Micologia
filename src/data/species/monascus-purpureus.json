@@ -111,14 +111,14 @@
         "onco": true
       },
       {
-        "testo": "In provetta, su cellule di cancro della prostata LNCaP e LNCaP-AR, il riso rosso cinese (RYR, prodotto fermentato, non composto purificato) riduce la proliferazione più della lovastatina; la lovastatina aumenta l'espressione del gene HMGCR e il riso rosso no. La fonte scrive «Monascus purpureus Went». Bersagli molecolari: HMGCR (3-idrossi-3-metilglutaril-CoA reduttasi).",
+        "testo": "In provetta, su cellule di cancro della prostata LNCaP e LNCaP-AR, il riso rosso cinese (RYR, prodotto fermentato, non composto purificato) riduce la proliferazione più della lovastatina; la lovastatina aumenta l'espressione del gene HMGCR e il riso rosso no. La fonte scrive «Monascus purpureus Went». Nessun bersaglio molecolare identificato; espressione misurata: HMGCR (3-idrossi-3-metilglutaril-CoA reduttasi), non modificata dal riso rosso.",
         "fonti": [
           "hong200819053857"
         ],
         "onco": true
       },
       {
-        "testo": "Nei topi SCID con xenotrapianti di tumore prostatico, il riso rosso cinese (RYR, prodotto fermentato, non purificato) abbassa l'espressione genica di tre enzimi che sintetizzano androgeni nei tumori. Il lavoro è già citato nella scheda per la riduzione del volume tumorale; qui si aggiungono i bersagli enzimatici. La fonte scrive «Monascus purpureus Went». Bersagli molecolari: HSD3B2, AKR1C3, SRD5A1.",
+        "testo": "Nei topi SCID con xenotrapianti di tumore prostatico, il riso rosso cinese (RYR, prodotto fermentato, non purificato) abbassa l'espressione genica di tre enzimi che sintetizzano androgeni nei tumori. La fonte scrive «Monascus purpureus Went». Bersagli molecolari: HSD3B2, AKR1C3, SRD5A1.",
         "fonti": [
           "hong2011"
         ],
@@ -138,7 +138,7 @@
         ]
       },
       {
-        "testo": "In cellule di cancro al seno MCF-7 (in provetta), estratti etanolico ed etil acetato di riso rosso fermentato da Monascus purpureus NTU 803 inducono apoptosi; secondo gli autori potrebbe avvenire attraverso la via mitocondriale, con rapporto Bax/Bcl-2 alterato e attivazione di caspasi-9 e caspasi-3. Sono estratti, non composti purificati. Bersagli molecolari: Bax, Bcl-2, caspasi-9, caspasi-3.",
+        "testo": "In cellule di cancro al seno MCF-7 (in provetta), estratti etanolico ed etil acetato di riso rosso fermentato da Monascus purpureus NTU 803 inducono apoptosi; secondo gli autori potrebbe avvenire attraverso la via mitocondriale, con rapporto Bax/Bcl-2 alterato e attivazione di caspasi-9 e caspasi-3. Sono estratti, non composti purificati. Bersagli molecolari (ipotesi degli autori): Bax, Bcl-2, caspasi-9, caspasi-3.",
         "fonti": [
           "lee201322814414"
         ],
@@ -151,7 +151,7 @@
         ]
       },
       {
-        "testo": "Nei ratti maschi prepuberi trattati per via orale con citrinina (composto purificato, 1-5 mg/kg), a 5 mg/kg il rapporto Bcl-2/Bax cala e aumenta l'apoptosi delle cellule di Leydig; in un saggio enzimatico in provetta la citrinina inibisce HSD3B1 (a 100 µM) e HSD17B3 (a 10-100 µM). La fonte fungina della citrinina non è indicata. Bersagli molecolari: HSD3B1, HSD17B3, Bcl-2, Bax.",
+        "testo": "Nei ratti maschi prepuberi trattati per via orale con citrinina (composto purificato, 1-5 mg/kg), a 5 mg/kg il rapporto Bcl-2/Bax cala e aumenta l'apoptosi delle cellule di Leydig; in un saggio enzimatico in provetta la citrinina inibisce HSD3B1 (a 100 µM) e HSD17B3 (a 10-100 µM). La fonte fungina della citrinina non è indicata. Bersagli molecolari: HSD3B1, HSD17B3. Bcl-2 e Bax sono marcatori di apoptosi misurati.",
         "fonti": [
           "li202336696728"
         ]

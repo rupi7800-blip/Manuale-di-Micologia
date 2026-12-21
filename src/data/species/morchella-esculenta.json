@@ -93,7 +93,6 @@
     "composti": [
       {
         "slug": "polisaccaridi",
-        "onco": true,
         "nome": "Polisaccaridi",
         "classe": "Polisaccaridi",
         "note": "Con massa molecolare tra 4,7 e 1391,5 kDa, fatti di xilosio, glucosio, mannosio, ramnosio e galattosio; un polisaccaride acetilato ha mostrato maggiore attività antiossidante in vitro.",
@@ -131,7 +130,7 @@
         ]
       },
       {
-        "testo": "In cellule epiteliali alveolari umane A549 sottoposte a H2O2, il polisaccaride FMP-1 riduce il rilascio di citocromo c e caspasi-3 e attiva la via PI3K/AKT con traslocazione nucleare di Nrf2 e aumento di HO-1. Dato in provetta; il grado di purezza di FMP-1 non è dichiarato nel riassunto. Bersagli molecolari: PI3K, AKT, Nrf2, HO-1, caspasi-3, citocromo c.",
+        "testo": "In cellule epiteliali alveolari umane A549 sottoposte a H2O2, il polisaccaride FMP-1 riduce il rilascio di citocromo c e caspasi-3 e attiva la via PI3K/AKT con traslocazione nucleare di Nrf2 e aumento di HO-1. Dato in provetta; il grado di purezza di FMP-1 non è dichiarato nel riassunto. Bersagli molecolari: PI3K, AKT, Nrf2, HO-1.",
         "fonti": [
           "li2018-30171960"
         ]
@@ -155,13 +154,13 @@
         ]
       },
       {
-        "testo": "In cellule PC12 sottoposte a H2O2, il polisaccaride MMP-L, isolato dal micelio (non dal corpo fruttifero) di M. esculenta, riduce ROS e apoptosi; gli autori ipotizzano il ruolo della via PI3K/Akt e della cascata mitocondriale Bcl-2/BAX/caspasi-3. Dato in provetta. Bersagli molecolari: PI3K, Akt, Bcl-2, BAX, caspasi-3.",
+        "testo": "In cellule PC12 sottoposte a H2O2, il polisaccaride MMP-L, isolato dal micelio (non dal corpo fruttifero) di M. esculenta, riduce ROS e apoptosi; gli autori ipotizzano il ruolo della via PI3K/Akt e della cascata mitocondriale Bcl-2/BAX/caspasi-3. Dato in provetta. Bersagli molecolari (ipotesi degli autori): PI3K, Akt.",
         "fonti": [
           "chen2025-39818380"
         ]
       },
       {
-        "testo": "Il galattomannano FMP-2, purificato dal corpo fruttifero, stimola in cellule RAW264.7 la fagocitosi e la secrezione di NO, ROS e citochine (IL-6, IL-1β, TNF-α); nel pesce zebra ripristina il danno immunitario da cloramfenicolo. Il bersaglio molecolare non è indicato nel riassunto, quindi il campo bersagli è vuoto. Dato in provetta e su zebrafish.",
+        "testo": "Il galattomannano FMP-2, purificato dal corpo fruttifero, stimola in cellule RAW264.7 la fagocitosi e la secrezione di NO, ROS e citochine (IL-6, IL-1β, TNF-α); nel pesce zebra ripristina il danno immunitario da cloramfenicolo. Nessun bersaglio molecolare identificato nel riassunto. Dato in provetta e nel pesce zebra.",
         "fonti": [
           "zhang2022-34973775"
         ]
