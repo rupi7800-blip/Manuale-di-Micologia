@@ -29,9 +29,9 @@
     "chen2022-35779152",
     "penagos2022"
   ],
-  "sintesi": "Muffa usata nella fermentazione del riso (riso rosso, hongqu) e per produrre pigmenti e monacolina K; la sua identificazione come fonte del riso rosso è discussa. Non risultano studi clinici sull'uomo con un prodotto verificato per specie: solo due casi clinici di infezione (stomaco in una paziente con adenocarcinoma gastrico, dopo consumo di pesce secco e salato; unghie). In provetta ha mostrato attività citotossica su linee tumorali con pigmenti, monacolina X e composti isolati da ceppi marini. Il rischio principale è la citrinina, micotossina nefrotossica ed epatotossica, la cui produzione dipende dal ceppo.",
+  "sintesi": "Muffa usata nella fermentazione del riso (riso rosso, hongqu) e per produrre pigmenti e monacolina K; la sua identificazione come fonte del riso rosso è discussa. Non risultano studi clinici sull'uomo con un prodotto verificato per specie: solo due casi clinici di infezione (stomaco in una paziente con adenocarcinoma gastrico, dopo consumo di pesce secco e salato; unghie). In provetta ha mostrato attività citotossica su linee tumorali con pigmenti, monacolina X e composti isolati da ceppi marini o simbionti. Il rischio principale è la citrinina, micotossina nefrotossica ed epatotossica, la cui produzione dipende dal ceppo.",
   "ecologia": {
-    "habitat": "Non descritto nei riassunti letti; trovato anche in foraggi e silo di mais ammuffiti in Austria.",
+    "habitat": "Non descritto nei riassunti letti; trovato anche in punti ammuffiti di insilati d'erba e di mais in Austria (penagos2022).",
     "substrato": "Riso, miglio e altri cereali in fermentazione in stato solido.",
     "distribuzione": "Ceppi di laboratorio da Cina, Taiwan, Corea e India; areale naturale non descritto.",
     "coltivazione": "Coltivato in fermentazione in stato solido su riso, miglio e altri substrati; nessun uso dei corpi fruttiferi."
@@ -50,12 +50,12 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Riso rosso fermentato usato in Asia orientale per colorare e conservare gli alimenti (hongqu). Una fonte cita M. ruber e M. purpureus come muffe con lunga storia d'uso come alimento e medicina nella medicina tradizionale cinese; nessun testo classico verificato. Certezza media.",
+      "sintesi": "Riso rosso fermentato usato in Asia orientale per colorare e conservare gli alimenti (hongqu). Una fonte (lin2023) cita M. ruber e M. purpureus come muffe con lunga storia d'uso come alimento e medicina nella medicina tradizionale cinese; nessun testo classico verificato. Certezza media.",
       "usi": []
     }
   ],
   "lacune": [
-    "Oncologia: solo studi in provetta (pigmenti, monacolina X, composti di ceppi marini); nessuno studio sull'animale o clinico in pazienti oncologici.",
+    "Oncologia: solo studi in provetta (pigmenti, monacolina X, composti di ceppi marini o simbionti); nessuno studio sull'animale o clinico in pazienti oncologici.",
     "Meccanismi: per i pigmenti e i composti di ceppi marini nessun bersaglio molecolare identificato; la monacolina K è un metabolita noto, ma nelle fonti lette non è studiato un suo bersaglio per questa specie.",
     "Studi sull'uomo: nessuno con prodotto verificato per specie; gli studi clinici sul riso rosso indicano M. purpureus o non la specie.",
     "Citrinina: produzione per ceppo non risolta (una fonte dice che M. ruber non la produce, altre la studiano nei ceppi M7 e KACC 46666).",
@@ -99,7 +99,7 @@
         "slug": "pigmenti-fungini",
         "nome": "Pigmenti gialli, rossi e arancioni",
         "classe": "Azafiloni",
-        "note": "I pigmenti gialli idrosolubili inibiscono del 26,5% la crescita di cellule MCF-7 a 32 µg/mL dopo 48 ore (provetta); nanoliposomi dei pigmenti con attività antimicrobica, antinfiammatoria, antiossidante e citotossica in provetta.",
+        "note": "I pigmenti gialli idrosolubili del ceppo CGMCC 10910 inibiscono del 26,5% la crescita di cellule MCF-7 a 32 µg/mL dopo 48 ore (tan2018); i pigmenti del ceppo endofita SRZ112, in nanoliposomi, hanno attività antimicrobica, antinfiammatoria, antiossidante e citotossica (dudek2025) e l'estratto è attivo su linee di cancro del seno senza citotossicità significativa su cellule normali (el-sayed2022). Tutti i dati in provetta.",
         "fonti": [
           "tan2018",
           "dudek2025",
@@ -217,7 +217,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Il rischio documentato è la possibile citrinina (dipende dal ceppo) e due casi di infezione. Nessuna tossicità intrinseca emersa dai riassunti.",
+    "sintesi": "Il rischio documentato è la possibile citrinina (dipende dal ceppo) e due casi di infezione. Nei ratti, con un prodotto fermentato (non il solo fungo), nessun segno clinico di tossicità ma creatinina lievemente aumentata (desouza2026).",
     "controindicazioni": [
       {
         "testo": "Ceppi non verificati: la produzione di citrinina, micotossina nefrotossica ed epatotossica, dipende dal ceppo.",
@@ -247,7 +247,7 @@
         ]
       }
     ],
-    "note": "La revisione sul riso rosso discute interazioni con statine e farmaci, ma attribuisce il prodotto a M. ruber mentre altre fonti indicano M. purpureus; non è attribuibile con certezza a questa specie (steffen2017). Nei ratti nessun segno clinico di tossicità con un prodotto fermentato (desouza2026). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+    "note": "La revisione sul riso rosso discute interazioni con farmaci e alimenti ed effetti avversi tipici delle statine, ma attribuisce il prodotto a M. ruber mentre altre fonti indicano M. purpureus; non è attribuibile con certezza a questa specie (steffen2017). Nei ratti nessun segno clinico di tossicità con un prodotto fermentato (desouza2026). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
   },
   "termini": [
     "lovastatina",

@@ -21,7 +21,7 @@
     "peng2023",
     "dagne1994"
   ],
-  "sintesi": "Fungo lignicolo della carie bianca del legno, soprattutto noto come fonte di enzimi (laccasi, perossidasi, cellobiosio deidrogenasi) usati in biotecnologia e bonifica. Una sola fonte moderna lo descrive come fungo medicinale con uso popolare asiatico contro cancro e malattie gastrointestinali, senza testi classici né dati antitumorali. Gli studi sulla salute sono di laboratorio: estratti con attività antiossidante, antinfiammatoria nel ratto e inibizione di enzimi digestivi e colinesterasi; un preparato di coltura (Trametin) in animali stressati. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo lignicolo della carie bianca del legno, soprattutto noto come fonte di enzimi (laccasi, perossidasi, cellobiosio deidrogenasi) usati in biotecnologia e bonifica. Una sola fonte moderna (im2016) lo descrive come fungo medicinale con uso popolare asiatico contro cancro e malattie gastrointestinali, senza testi classici né dati antitumorali. Gli studi sulla salute sono di laboratorio: estratti con attività antiossidante, antinfiammatoria nel ratto e inibizione di enzimi digestivi e colinesterasi; un preparato di coltura (Trametin) in animali stressati. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo saprobio lignicolo, agente di carie bianca.",
     "substrato": "Legno; isolato da legno di Cinnamomum camphora in Algeria; cresce su paglia di grano e abete rosso in coltura.",
@@ -45,7 +45,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Una fonte moderna riporta l'uso in medicina popolare in Paesi asiatici contro disturbi come il cancro e le malattie gastrointestinali; nessun testo classico letto, nessuna preparazione né dose. Certezza bassa.",
+      "sintesi": "Una fonte moderna (im2016) riporta l'uso in medicina popolare in Paesi asiatici contro disturbi come il cancro e le malattie gastrointestinali; nessun testo classico letto, nessuna preparazione né dose. Certezza bassa.",
       "usi": []
     }
   ],
@@ -73,7 +73,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Perossidasi del manganese e deidrogenasi del cellobiosio",
         "classe": "Enzimi",
-        "note": "MnP di 55,2 kDa (ceppo i8) e cellobiosio deidrogenasi di circa 90 kDa; uso biotecnologico.",
+        "note": "Perossidasi del manganese di 55,2 kDa (ceppo i8) e cellobiosio deidrogenasi di circa 90 kDa; uso biotecnologico.",
         "fonti": [
           "rekik2019",
           "ludwig2004"
