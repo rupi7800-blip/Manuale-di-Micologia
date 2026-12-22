@@ -34601,11 +34601,91 @@
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Zhang JJ, Qin FY, Meng XH, Yan YM, Cheng YX. Renoprotective ganodermaones A and B with rearranged meroterpenoid carbon skeletons from Ganoderma fungi (G. cochlear e G. lucidum). Bioorg Chem. 2020;100:103930.",
+    "citazione": "Zhang JJ, Qin FY, Meng XH, Yan YM, Cheng YX. Renoprotective ganodermaones A and B with rearranged meroterpenoid carbon skelotons from Ganoderma fungi. Bioorg Chem. 2020;100:103930.",
     "anno": "2020",
     "doi": "10.1016/j.bioorg.2020.103930",
     "pmid": "32450386",
     "verifica": "pubmed",
     "id": "zhang2020-32450386"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Meng G, Li J, Cao Y, Li F, Liu M, Li R, et al. Haplotype-resolved genomes of Phlebopus portentosus reveal nuclear differentiation, TE-mediated variation, and saprotrophic potential. IMA Fungus. 2025;16:e161411.",
+    "anno": "2025",
+    "doi": "10.3897/imafungus.16.161411",
+    "pmid": "40917997",
+    "verifica": "pubmed",
+    "id": "meng2025-40917997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang RH, Bao DP, Guo T, Li Y. Bacterial Profiling and Dynamic Succession Analysis of Phlebopus portentosus Casing Soil Using MiSeq Sequencing. Front Microbiol. 2019;10:1927.",
+    "anno": "2019",
+    "doi": "10.3389/fmicb.2019.01927",
+    "pmid": "31507552",
+    "verifica": "pubmed",
+    "id": "yang2019-31507552"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Reis FS, Heleno SA, Barros L, Sousa MJ, Martins A, Santos-Buelga C, Ferreira IC. Toward the antioxidant and chemical characterization of mycorrhizal mushrooms from northeast Portugal. J Food Sci. 2011;76(6):C824-30.",
+    "anno": "2011",
+    "doi": "10.1111/j.1750-3841.2011.02251.x",
+    "pmid": "22417480",
+    "verifica": "pubmed",
+    "id": "reis2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Keskin F, Sarikurkcu C, Akata I, Tepe B. Metal concentrations of wild mushroom species collected from Belgrad forest (Istanbul, Turkey) with their health risk assessments. Environ Sci Pollut Res Int. 2021;28(27):36193-36204.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-021-13235-8",
+    "pmid": "33687630",
+    "verifica": "pubmed",
+    "id": "keskin2021-33687630"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Blom JM, Vannini A, Vettraino AM, Hale MD, Godbold DL. Ectomycorrhizal community structure in a healthy and a Phytophthora-infected chestnut (Castanea sativa Mill.) stand in central Italy. Mycorrhiza. 2009;20(1):25-38.",
+    "anno": "2009",
+    "doi": "10.1007/s00572-009-0256-z",
+    "pmid": "19517140",
+    "verifica": "pubmed",
+    "id": "blom2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pacheco-Hernández Y, Villa-Ruano N, Lozoya-Gloria E, de Jesús Terán-Sánchez E, Becerra-Martínez E. Revealing the 1H-NMR Profiling of Six Edible Mushrooms Consumed in the Northeastern Highlands of Puebla, Mexico. Chem Biodivers. 2024;21(6):e202301851.",
+    "anno": "2024",
+    "doi": "10.1002/cbdv.202301851",
+    "pmid": "38598722",
+    "verifica": "pubmed",
+    "id": "pacheco2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sarikurkcu C, Akata I, Tepe B. Metal concentration and health risk assessment of eight Russula mushrooms collected from Kizilcahamam-Ankara, Turkey. Environ Sci Pollut Res Int. 2021;28(13):15743-54.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-020-11833-6",
+    "pmid": "33244695",
+    "verifica": "pubmed",
+    "id": "sarikurkcu2021-33244695"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Medina HR, Rangel DEN. Light enhances the production of conidia and influences their hydrophobicity in Tolypocladium inflatum. Fungal Biol. 2025;129(1):101483.",
+    "anno": "2025",
+    "doi": "10.1016/j.funbio.2024.07.005",
+    "pmid": "39826973",
+    "verifica": "pubmed",
+    "id": "medina2025"
   }
 ]

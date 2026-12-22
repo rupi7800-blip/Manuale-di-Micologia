@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Ganoderma cochlear",
   "autoreTassonomico": "(Blume & T. Nees) Bres.",
-  "famiglia": "Ganodermataceae",
+  "famiglia": "Ganodermataceae (da confermare)",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
@@ -9,11 +9,14 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Un riassunto indica che per morfologia G. cochlear è identico a G. sinense, con lo stipite situato sul retro del cappello: la relazione tassonomica non è risolta nei riassunti letti. Per questo i dati sono attribuiti solo agli studi che citano G. cochlear; la scheda di G. sinense resta separata. Tre casi clinici di epatotossicità da Ganoderma riguardano G. lingzhi o G. lucidum e non sono attribuiti a questa specie.",
+  "notaTassonomica": "Un riassunto indica che per morfologia G. cochlear è identico a G. sinense, con lo stipite situato sul retro del cappello: la relazione tassonomica non è risolta nei riassunti letti. Per questo i dati sono attribuiti solo agli studi che citano G. cochlear; la scheda di G. sinense resta separata. Tre pubblicazioni cliniche di epatotossicità da Ganoderma (una descrive due pazienti) riguardano G. lingzhi o G. lucidum e non sono attribuiti a questa specie.",
   "fontiNota": [
-    "yu2022-35609755"
+    "yu2022-35609755",
+    "guedikian2023",
+    "yuen2004",
+    "wanmuang2007"
   ],
-  "sintesi": "Specie del genere Ganoderma di cui la letteratura riguarda quasi solo la chimica: una grande famiglia di meroterpenoidi (cochlearine, cochlearoidi, gancochlearoli, ganomicine) e di triterpenoidi isolati dai corpi fruttiferi. In provetta e nel topo alcuni composti agiscono su bersagli precisi: il meroterpenoide Z16b stabilizza il recettore della rianodina RyR2 e previene l'aritmia in un modello murino; la ganomicina C blocca i canali del calcio Cav3.1 e Cav3.2 e attenua dolore e crisi di assenza nel topo; un altro composto lega il recettore FPR2. Numerosi composti sono citotossici su linee tumorali e riducono la fibronectina in cellule renali. Nessuno studio sull'uomo.",
+  "sintesi": "Specie del genere Ganoderma di cui la letteratura riguarda quasi solo la chimica: una grande famiglia di meroterpenoidi (cochlearine, cochlearoidi, gancochlearoli, ganomicine) e di triterpenoidi isolati dai corpi fruttiferi. In provetta e nel topo alcuni composti agiscono su bersagli precisi: il meroterpenoide Z16b stabilizza il recettore della rianodina RyR2 e previene l'aritmia in un modello murino; la ganomicina C blocca i canali del calcio Cav3.1 e Cav3.2 e attenua dolore e crisi di assenza nel topo; un altro composto lega il recettore FPR2. Numerosi composti sono citotossici su linee tumorali e mostrano attività contro la fibrosi in cellule renali. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti letti.",
     "substrato": "Non documentato nei riassunti letti.",
@@ -45,7 +48,8 @@
     "Oncologia: solo citotossicità in linee cellulari (IC50 micromolari); nessuno studio sull'animale con tumore né sull'uomo.",
     "Studi sull'uomo: nessuno.",
     "Nomi comuni in tutte le lingue: non confermati. Ecologia, distribuzione e coltivazione: non documentate nei riassunti letti.",
-    "Sicurezza: nessun dato di tossicità, controindicazioni o interazioni della specie."
+    "Sicurezza: nessun dato di tossicità, controindicazioni o interazioni della specie.",
+    "Famiglia: non riportata nei riassunti letti, da confermare."
   ],
   "ricerca": {
     "composti": [
@@ -53,7 +57,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Meroterpenoidi (cochlearine, cochlearoidi, gancochlearoli, ganomicine, ganocochlearcine)",
         "classe": "Meroterpenoidi",
-        "note": "Famiglia di composti più studiata della specie, spesso isolata come coppie di enantiomeri o dimeri. Attività in provetta: inibizione di COX-2, citotossicità, riduzione della fibronectina in cellule renali, attività antiossidante, inibizione dell'alfa-glucosidasi.",
+        "note": "Famiglia di composti più studiata della specie, spesso isolata come coppie di enantiomeri o dimeri. Attività in provetta: inibizione di COX-2, citotossicità, attività contro la fibrosi in cellule renali, attività antiossidante, inibizione dell'alfa-glucosidasi.",
         "fonti": [
           "peng2018",
           "qin2018",
@@ -84,7 +88,7 @@
         "slug": "triterpenoidi",
         "nome": "Triterpenoidi (fornicatine, cochlati, ganodercocleari, ganorbifati)",
         "classe": "Triterpenoidi",
-        "note": "Riducono ALT e AST in cellule HepG2 trattate con H2O2; antinfiammatori e antifibrosi renale in provetta; i ganorbifati hanno attività neurotrofica su cellule PC12.",
+        "note": "Riducono ALT e AST in cellule HepG2 trattate con H2O2; antinfiammatori e antifibrosi renale in provetta; alcuni triterpenoidi hanno attività neurotrofica su cellule PC12.",
         "fonti": [
           "peng2014-24559087",
           "zhang2025-40233858",
@@ -95,7 +99,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Alcaloidi (ganocochlearine)",
         "classe": "Alcaloidi",
-        "note": "Riducono la sovrapproduzione di fibronectina in cellule renali in provetta.",
+        "note": "Saggiati contro la fibrosi renale in cellule; l'esito non è riportato nel riassunto.",
         "fonti": [
           "wang2017-27894905"
         ]
@@ -104,7 +108,7 @@
         "slug": "fenoli",
         "nome": "2,5-diidrossiacetofenone",
         "classe": "Fenoli",
-        "note": "Inibisce la produzione di melanina nel pesce zebra (riassunto: efficace e sicuro nello studio).",
+        "note": "Inibisce la produzione di melanina nel pesce zebra (gli autori lo descrivono come efficace e sicuro nel pesce zebra; non è un dato di sicurezza per l'uomo).",
         "fonti": [
           "ning2025"
         ]
@@ -140,7 +144,7 @@
         ]
       },
       {
-        "testo": "Gancochlearoli e altri meroterpenoidi inibiscono enzimi in provetta. Bersagli molecolari: COX-2 (inibizione sotto 10 µM per i gancochlearoli A e B), iNOS, N-acetiltransferasi ((+)-gancochlearol C, IC50 5,29 µM), alfa-glucosidasi. Modello: provetta, composti isolati.",
+        "testo": "Gancochlearoli e altri meroterpenoidi inibiscono enzimi in provetta. Bersagli molecolari: COX-2 (inibizione sotto 10 µM per i gancochlearoli A e B, che ne riducono l'espressione), iNOS, N-acetiltransferasi ((+)-gancochlearol C, IC50 5,29 µM), alfa-glucosidasi. Modello: provetta, composti isolati.",
         "fonti": [
           "qin2020a",
           "sura2023",
@@ -149,7 +153,7 @@
         ]
       },
       {
-        "testo": "Meroterpenoidi, triterpenoidi e alcaloidi isolati riducono la sovrapproduzione di fibronectina in cellule renali; i ganorbifati stimolano la crescita dei neuriti in cellule PC12 e aumentano GAP-43 (marcatore misurato). Nessun bersaglio molecolare identificato per questi effetti nei riassunti. Modello: provetta.",
+        "testo": "Alcuni meroterpenoidi isolati riducono fibronectina e collagene di tipo I in cellule renali (cochlearoidi F-M e composti simili); altri frenano la proliferazione di fibroblasti renali stimolati con TGF-beta1 o, come il cochlearolo B, inibiscono la fosforilazione delle proteine Smad. Bersagli molecolari: via TGF-beta/Smad (solo per il cochlearolo B, enantiomero (-)). Alcuni triterpenoidi isolati stimolano la crescita dei neuriti in cellule PC12 e il composto 15, un trinorlanostanoide già noto, aumenta GAP-43 (marcatore misurato). Modello: provetta, composti isolati.",
         "fonti": [
           "wang2016-27765504",
           "wang2019a-30521858",
@@ -182,7 +186,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Citotossicità di composti isolati su linee tumorali: spirocochlealattone A IC50 7,14 µM su A549; dimeri su MDA-MB-231 con IC50 da 8,18 a 28,18 µM; ganomicina F IC50 19,47 µM su H1975; composti su K562 con IC50 6,68 e 7,68 µM.",
+        "sintesi": "Citotossicità di composti isolati su linee tumorali: spirocochlealattone A IC50 7,14 µM su A549; dimeri su MDA-MB-231 con IC50 da 8,18 a 28,18 µM (composti da funghi Ganoderma; la specie non è precisata nel riassunto); ganomicina F IC50 19,47 µM su H1975; composti su K562 con IC50 6,68 e 7,68 µM.",
         "fonti": [
           "qin2018",
           "qin2022",
@@ -193,7 +197,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Fibrosi renale: meroterpenoidi e alcaloidi inibiscono la sovrapproduzione di fibronectina in diverse linee di cellule renali.",
+        "sintesi": "Fibrosi renale: alcuni meroterpenoidi isolati riducono la fibronectina in cellule renali (da G. cochlear; i ganodermaoni A e B da G. cochlear e G. lucidum, non separati); altri frenano la proliferazione di fibroblasti renali o la fosforilazione di Smad; gli alcaloidi sono stati saggiati e l'esito non è nel riassunto.",
         "fonti": [
           "wang2016-27765504",
           "wang2019a-30521858",
@@ -205,7 +209,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Attività neurotrofica: otto dei sedici composti isolati a 10 µM stimolano la crescita dei neuriti in cellule PC12; nessun dato sull'uomo.",
+        "sintesi": "Attività neurotrofica: da sedici composti isolati, alcuni stimolano la crescita dei neuriti in cellule PC12 a 10 µM; nessun dato sull'uomo.",
         "fonti": [
           "yu2022-35609755"
         ]
@@ -247,7 +251,7 @@
       {
         "area": "renale",
         "livello": "preclinica",
-        "sintesi": "Composti isolati riducono la fibronectina in cellule renali in provetta; nessun dato sull'animale né sull'uomo.",
+        "sintesi": "Composti isolati mostrano attività contro la fibrosi in cellule renali in provetta; nessun dato sull'animale né sull'uomo.",
         "fonti": [
           "wang2016-27765504",
           "wang2019a-30521858",
@@ -260,7 +264,6 @@
         "sintesi": "Composti isolati citotossici su linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
         "fonti": [
           "qin2018",
-          "qin2022",
           "cheng2018"
         ]
       }

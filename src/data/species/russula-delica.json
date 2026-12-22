@@ -5,16 +5,22 @@
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
-    "en": [],
+    "en": [
+      "brittlegill"
+    ],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Molti studi riguardano gruppi di specie (cinque, otto o più funghi) senza separare i valori per R. delica: in questa scheda sono riportati solo i dati che il riassunto attribuisce alla specie. Nomi comuni in italiano, inglese, cinese e giapponese non confermati dalle fonti.",
+  "notaTassonomica": "Molti studi riguardano gruppi di specie (cinque, otto o più funghi) senza separare i valori per R. delica: in questa scheda sono riportati solo i dati che il riassunto attribuisce alla specie. Il nome inglese «brittlegill» è riportato in un riassunto; nomi comuni in italiano, cinese e giapponese non confermati dalle fonti.",
   "fontiNota": [
     "yaoita2003",
-    "yaoita2014"
+    "yaoita2014",
+    "blom2009",
+    "pacheco2024",
+    "sarikurkcu2021-33244695",
+    "dogan2016"
   ],
-  "sintesi": "Fungo ectomicorrizico commestibile, consumato in Turchia e da comunità indigene dell'India; un solo studio osservazionale sull'alimentazione, nessuno sulla salute. In provetta: dal corpo fruttifero sono state isolate una lectina dimerica e una ribonucleasi con attività antiproliferativa su cellule di epatoma e di mammella, la lectina inibisce anche la trascrittasi inversa dell'HIV-1; estratti inibiscono la formazione di biofilm e la crescita di batteri resistenti e la frazione idrosolubile ha frenato la leishmania nei macrofagi. Il rischio principale documentato è il cadmio.",
+  "sintesi": "Fungo ectomicorrizico commestibile, consumato in Turchia e da comunità indigene dell'India; un solo studio osservazionale sull'alimentazione, nessuno sulla salute. In provetta: dal corpo fruttifero sono state isolate una lectina dimerica e una ribonucleasi con attività antiproliferativa su cellule di epatoma e di mammella, la lectina inibisce anche la trascrittasi inversa dell'HIV-1; estratti inibiscono la formazione di biofilm e la crescita di batteri resistenti e la frazione idrosolubile ha frenato la leishmania nei macrofagi. Il punto di attenzione documentato è il cadmio, che varia con il suolo.",
   "ecologia": {
     "habitat": "Ectomicorrizico; in un castagneto dell'Italia centrale infetto da Phytophthora compare al posto di altre Russula.",
     "substrato": "Raccolto su suoli vulcanici e serpentinici, dove il contenuto di metalli varia.",
@@ -46,7 +52,7 @@
     "Uso tradizionale: nessun testo classico né fonte etnomicologica moderna che citi R. delica con un uso medicinale specifico.",
     "Oncologia: solo effetto antiproliferativo in provetta di una lectina e di una ribonucleasi purificate; nessun dato sull'animale né sull'uomo.",
     "Studi sull'uomo: nessuno studio di intervento; l'unico dato umano è un'indagine trasversale sull'alimentazione.",
-    "Nomi comuni e sinonimi: non confermati. Molti valori (MIC, contenuti per specie) non sono riportati separatamente nei riassunti.",
+    "Nomi comuni in italiano, cinese e giapponese e sinonimi: non confermati. Molti valori (MIC, contenuti per specie) non sono riportati separatamente nei riassunti.",
     "Rischi per chi è in terapia (anticoagulanti, immunosoppressori): nessuna fonte trovata."
   ],
   "ricerca": {
@@ -113,14 +119,14 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Indagine trasversale a metodi misti in quattro comunità indigene del Jharkhand: analisi dei nutrienti su 8 campioni; R. delica è tra le specie più ricche di proteine; consumo domestico una o due volte a settimana nel 30-60% delle famiglie. Nessun dato di esito sulla salute.",
+        "sintesi": "Indagine trasversale a metodi misti in quattro comunità indigene del Jharkhand: analisi dei nutrienti su 8 campioni; R. delica è tra le specie più ricche di proteine; consumo domestico di funghi selvatici una o due volte a settimana nel 30-60% delle famiglie (dato sui funghi selvatici nel complesso, non su R. delica). Nessun dato di esito sulla salute.",
         "fonti": [
           "singh2025"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto etanolico: attività antimicrobica contro batteri alimentari e di deterioramento e attività antiossidante (DPPH 26% a 10 mg/mL; chelazione del ferro 58% a 5 mg/mL).",
+        "sintesi": "Estratto etanolico: attività antimicrobica contro alcuni dei batteri alimentari e di deterioramento saggiati e attività antiossidante (DPPH 26% a 10 mg/mL; chelazione del ferro 58% a 5 mg/mL).",
         "fonti": [
           "yaltirak2009"
         ]
@@ -159,7 +165,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Fenoli, flavonoidi e attività antiossidante: R. delica ha uno dei contenuti più alti di fenoli e flavonoidi tra sei funghi turchi; per altre specie lo studio mostra valori diversi. In altri studi su gruppi di specie l'attività antiossidante è presente ma i valori non sono separati per R. delica.",
+        "sintesi": "Fenoli, flavonoidi e attività antiossidante: R. delica ha uno dei contenuti più alti di fenoli e flavonoidi tra sei funghi turchi; in uno studio su cinque funghi di Lesbo l'attività antiossidante è presente in tutte le specie, senza valori separati per R. delica. Glutatione, selenio e malondialdeide sono stati misurati in otto specie, R. delica inclusa, senza valori separati.",
         "fonti": [
           "bayram2024",
           "kalogeropoulos2013",
@@ -186,7 +192,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Commestibile secondo l'uso locale; nessun caso di intossicazione trovato. Il rischio documentato è il cadmio.",
+    "sintesi": "Commestibile secondo l'uso locale; nessun caso di intossicazione trovato. Il punto di attenzione documentato è il cadmio, che varia con il suolo.",
     "controindicazioni": [
       {
         "testo": "Cadmio: nei funghi di Çanakkale (Turchia) R. delica ha i valori più alti di cadmio, rame, piombo e zinco tra le tre specie esaminate e gli autori indicano il cadmio come fattore limitante del consumo.",

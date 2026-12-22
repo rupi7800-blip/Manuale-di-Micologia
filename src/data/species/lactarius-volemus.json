@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Lactarius volemus",
   "autoreTassonomico": "Fr.",
-  "famiglia": "Russulaceae",
+  "famiglia": "Russulaceae (da confermare)",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
@@ -11,12 +11,14 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "In Turchia la popolazione locale lo chiama «Tirmit» (nome riportato nel caso clinico). La famiglia non compare nei riassunti letti: è quella usata dalla classificazione corrente del genere e va confermata. In Italia il nome comune non è confermato dalle fonti.",
+  "notaTassonomica": "In Turchia la popolazione locale lo chiama «Tirmit» (nome riportato nel caso clinico). La famiglia non compare nei riassunti letti e va confermata con una fonte tassonomica. In Italia il nome comune non è confermato dalle fonti.",
   "fontiNota": [
     "tellosalgado2026",
-    "karahan2016"
+    "karahan2016",
+    "reis2011",
+    "keskin2021-33687630"
   ],
-  "sintesi": "Fungo con lattice, ectomicorrizico di bosco, raccolto e mangiato in Messico (Morelos), Turchia, Cina e India nord-orientale. Dati preclinici su polisaccaridi estratti dal corpo fruttifero (un mannano e un eteropolisaccaride): nel topo un polisaccaride migliora i disturbi metabolici da dieta ricca di grassi e fruttosio e la barriera intestinale, un altro stimola la risposta immunitaria; in provetta un polisaccaride frena la proliferazione di due linee tumorali. Sul piano della sicurezza esiste un caso clinico: due persone con dolore addominale, nausea e vomito dopo il consumo, una delle quali con pancreatite acuta e ricovero in terapia intensiva, poi guarite. Il fungo accumula mercurio.",
+  "sintesi": "Fungo di bosco con lattice, raccolto e mangiato in Messico (Morelos), Turchia, Cina e India nord-orientale. Dati preclinici su polisaccaridi estratti dal corpo fruttifero (un mannano e un eteropolisaccaride): nel topo un polisaccaride migliora i disturbi metabolici da dieta ricca di grassi e fruttosio e la barriera intestinale, un altro stimola la risposta immunitaria; in provetta un polisaccaride frena la proliferazione di due linee tumorali. Sul piano della sicurezza esiste un caso clinico: due persone con dolore addominale, nausea e vomito dopo il consumo, una delle quali con pancreatite acuta e ricovero in terapia intensiva, poi guarite. Il fungo accumula mercurio.",
   "ecologia": {
     "habitat": "Boschi e foreste; raccolto in montagna dalla popolazione locale in Turchia e campionato sul suolo forestale in Polonia.",
     "substrato": "Non descritto nei riassunti letti (un riassunto lo include tra i funghi micorrizici, ma parla del gruppo, non della specie).",
@@ -35,7 +37,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Consumo alimentare tradizionale della comunità di El Salto (Morelos, Messico), dove è la specie con la maggiore importanza culturale nelle interviste (certezza media); uno dei dieci funghi selvatici commestibili venduti nei mercati tradizionali delle tribù del Meghalaya, India (certezza media); consumo ripetuto per anni dalle popolazioni locali in Turchia, senza danni prima dell'episodio descritto (certezza media). Un riassunto lo definisce risorsa fungina commestibile e medicinale in Cina, senza testi, preparazioni o dosi (certezza bassa).",
+      "sintesi": "Consumo alimentare tradizionale della comunità di El Salto (Morelos, Messico), dove è la specie con la maggiore importanza culturale nelle interviste (certezza media); uno dei dieci funghi selvatici commestibili venduti nei mercati tradizionali delle tribù del Meghalaya, India (certezza media); in Turchia i due pazienti del caso clinico riferivano di raccoglierlo e mangiarlo da anni senza disturbi (certezza media). Un riassunto lo definisce risorsa fungina commestibile e medicinale in Cina, senza testi, preparazioni o dosi (certezza bassa).",
       "usi": [],
       "fonti": [
         "tellosalgado2026",
@@ -50,13 +52,14 @@
     "Oncologia: un solo dato in provetta su un polisaccaride; nessuno studio sull'animale con tumore né sull'uomo.",
     "Studi sull'uomo: nessuno studio di efficacia; l'unico dato umano di salute è un caso clinico di tossicità.",
     "Ricerca limitata: PubMed restituisce solo 14 articoli sulla specie, meno dell'obiettivo previsto; fonti lette solo come riassunto. Numero di animali e dosi spesso non riportati.",
-    "Nomi comuni in italiano, cinese e giapponese: non confermati. La data dello studio etnobotanico messicano è da verificare (2025 nel DOI, 2026 nei metadati)."
+    "Nomi comuni in italiano, cinese e giapponese: non confermati. La data dello studio etnobotanico messicano è da verificare (2025 nel DOI, 2026 nei metadati).",
+    "Meghalaya: nello studio sui funghi venduti nei mercati il riconoscimento morfologico era corretto solo in 4 gruppi su 10."
   ],
   "ricerca": {
     "composti": [
       {
         "slug": "polisaccaridi",
-        "nome": "Polisaccaride LVP (mannano)",
+        "nome": "Polisaccaridi LVP (mannano di 16,842 kDa in uno studio; un altro studio usa la stessa sigla senza dimostrare che sia la stessa molecola)",
         "classe": "Polisaccaridi",
         "note": "Peso molecolare medio 16,842 kDa; struttura descritta come mannano. Studiato nel topo per gli effetti immunologici e metabolici.",
         "fonti": [

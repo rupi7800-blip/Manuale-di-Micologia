@@ -9,16 +9,17 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il fungo è noto soprattutto come produttore di ciclosporina. Studi su altre entità del genere (T. ophioglossoides, T. sinense, Tolypocladium non identificati) non sono attribuiti a questa specie. La famiglia è quella indicata dagli studi di genomica; uno studio sulla diversità genomica segnala incertezza sull'affiliazione a livello di famiglia.",
+  "notaTassonomica": "Il fungo è noto soprattutto come produttore di ciclosporina. Studi su altre entità del genere (T. ophioglossoides, T. sinense, Tolypocladium non identificati) non sono attribuiti a questa specie. La famiglia è quella indicata da uno studio di genomica; uno studio sulla diversità genomica segnala incertezza sull'affiliazione a livello di famiglia.",
   "fontiNota": [
     "bushley2013",
-    "zhang2017-29034434"
+    "zhang2017-29034434",
+    "medina2025"
   ],
-  "sintesi": "Fungo del suolo, parassita di larve di insetti (coleotteri), non commestibile e privo di uso tradizionale documentato. È il fungo da cui deriva la ciclosporina, farmaco immunosoppressore usato nei trapianti. I dati sulla specie sono quasi tutti biotecnologici e di laboratorio (biosintesi, produzione per fermentazione, genomica). Sul piano farmacologico ci sono composti isolati in provetta: peptaibol (tolipocladamidi) e derivati dell'afidicolina citotossici su linee tumorali. Nessuno studio sull'uomo con il fungo o i suoi estratti; i dati clinici riguardano solo il farmaco ciclosporina.",
+  "sintesi": "Fungo del suolo, parassita di larve di insetti (coleotteri), senza uso alimentare né tradizionale documentato. È il fungo da cui deriva la ciclosporina, farmaco immunosoppressore usato nei trapianti. I dati sulla specie sono quasi tutti biotecnologici e di laboratorio (biosintesi, produzione per fermentazione, genomica). Sul piano farmacologico ci sono composti isolati in provetta: peptaibol (tolipocladamidi) e derivati dell'afidicolina citotossici su linee tumorali. Nessuno studio sull'uomo con il fungo o i suoi estratti; i dati clinici riguardano solo il farmaco ciclosporina.",
   "ecologia": {
     "habitat": "Fungo del suolo; ceppi isolati da suolo (uno egiziano e uno descritto come «soilborne»). Fungo entomopatogeno: infetta larve di coleotteri.",
     "substrato": "Larve di insetti come ospite; in laboratorio colture liquide e substrati agro-industriali.",
-    "distribuzione": "Ceppi da località lontane tra loro (Cina, Taiwan, Egitto, Iran, India nei lavori letti); la distribuzione naturale non è ricostruita nei riassunti.",
+    "distribuzione": "Ceppi citati in lavori da Cina, Taiwan, Egitto, Iran e India; l'origine naturale non è sempre indicata e la distribuzione non è ricostruita nei riassunti.",
     "coltivazione": "Coltivato per fermentazione sommersa e su substrato solido per produrre ciclosporina A; non è coltivato come alimento."
   },
   "partiUsate": [
@@ -44,7 +45,8 @@
     "Oncologia: solo citotossicità in provetta di composti isolati; nessuno studio sull'animale con tumore né sull'uomo.",
     "Studi sull'uomo: nessuno con il fungo o i suoi estratti; la ciclosporina è un farmaco, non il fungo.",
     "Nomi comuni in tutte le lingue e sinonimi: non confermati. Autore tassonomico e famiglia: dedotti da riassunti.",
-    "Ricerca limitata: la ricerca «Cordyceps inflatum» non è stata completata per limite di richieste a PubMed; fonti lette solo come riassunto."
+    "Ricerca limitata: la ricerca «Cordyceps inflatum» non è stata completata per limite di richieste a PubMed; fonti lette solo come riassunto.",
+    "Una revisione del genere del 2026 (PMID 42909249) è emersa nella ricerca ma non è stata letta: da verificare."
   ],
   "ricerca": {
     "composti": [
@@ -84,7 +86,7 @@
         "slug": "terpenoidi",
         "nome": "Paxillina e prenilpaxillina",
         "classe": "Indoli diterpenoidi",
-        "note": "Substrato e prodotto di un enzima (prenil-transferasi TolF) caratterizzato in provetta.",
+        "note": "Substrato e prodotto di un enzima (prenil-transferasi TolF) caratterizzato in provetta; non è documentato che il fungo produca questi composti.",
         "fonti": [
           "han2024-38530470"
         ]
@@ -110,7 +112,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Tolipocladamidi A-G: inibiscono l'interazione Raf-Ras. Bersagli molecolari: interazione Raf-Ras (nessun legame diretto con Ras in risonanza plasmonica di superficie). Modello: provetta (saggio cellulare e pannello di linee tumorali NCI-60, selettività limitata).",
+        "testo": "Tolipocladamidi A-G: inibiscono l'interazione Raf-Ras. Bersagli molecolari: interazione Raf-Ras nella via di segnale; bersaglio diretto non identificato (nessun legame con Ras dimostrato in risonanza plasmonica di superficie). Modello: provetta (saggio cellulare e pannello di linee tumorali NCI-60, selettività limitata).",
         "fonti": [
           "senadeera2022"
         ]
@@ -129,7 +131,7 @@
         ]
       },
       {
-        "testo": "Ciclosporina A (farmaco derivato dal fungo, non il fungo): classe degli inibitori della calcineurina, come indicato nel titolo di una revisione sull'immunosoppressione nei trapianti. Modello: uso clinico del farmaco, non del fungo.",
+        "testo": "Ciclosporina A (farmaco derivato dal fungo, non il fungo): Bersagli molecolari: calcineurina (del farmaco); la classe è indicata nel titolo di una revisione sull'immunosoppressione nei trapianti. Modello: uso clinico del farmaco, non del fungo.",
         "fonti": [
           "engwenyu2022",
           "doutre2002"
@@ -191,7 +193,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Fungo non commestibile e non usato come alimento o rimedio; i rischi documentati riguardano i metaboliti isolati e il farmaco ciclosporina, non il consumo del fungo.",
+    "sintesi": "Fungo senza uso alimentare o di rimedio documentato; i rischi documentati riguardano i metaboliti isolati e il farmaco ciclosporina, non il consumo del fungo.",
     "controindicazioni": [
       {
         "testo": "Un gruppo di geni simile a quello dell'aflatossina è presente in due ceppi su sei analizzati: il rischio di produzione di altri metaboliti tossici non è escluso per tutti i ceppi.",
@@ -226,7 +228,7 @@
         ]
       },
       {
-        "testo": "Citotossicità in provetta di peptaibol e afidicolina, senza dati sul consumo.",
+        "testo": "Citotossicità in provetta di peptaibol e derivati dell'afidicolina, senza dati sul consumo.",
         "fonti": [
           "senadeera2022",
           "lin2017-28704971"

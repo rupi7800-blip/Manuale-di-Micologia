@@ -12,20 +12,22 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Specie simili con distribuzione sovrapposta (P. roseus, P. spongiosus, P. hainanensis, nuova specie dell'isola di Hainan) sono distinte: i loro dati non sono attribuiti a P. portentosus, come quelli di P. sulphureus, P. lignicola e P. bruchii. Il riconoscimento tassonomico è rilevante per la sicurezza alimentare.",
+  "notaTassonomica": "Specie simili (P. roseus, P. spongiosus, P. hainanensis, nuova specie dell'isola di Hainan) sono distinte: i loro dati non sono attribuiti a P. portentosus, come quelli di P. sulphureus, P. lignicola e P. bruchii.",
   "fontiNota": [
     "zhang2015-25344264",
     "kumla2021",
     "mei2021",
     "kumla2020b",
-    "zhang2026-43105468"
+    "zhang2026-43105468",
+    "meng2025-40917997",
+    "yang2019-31507552"
   ],
   "sintesi": "Boleto tropicale dello Yunnan e della Thailandia settentrionale, unico boleto coltivato su scala industriale e popolare come alimento. Non ha uso tradizionale medicinale documentato. In provetta: dal corpo fruttifero sono stati isolati alcaloidi pirrolici con effetto neuroprotettivo e polisaccaridi con attività ipoglicemizzante su enzimi e cellule epatiche; alcuni composti sono citotossici su linee tumorali e attivi contro virus influenzali. Nessuno studio sull'animale o sull'uomo, nessun dato di tossicità. Gran parte della letteratura è genomica, di conservazione e di freschezza.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico tropicale (Yunnan, Cina; Thailandia settentrionale) con ecologia ambivalente: il genoma mostra segni di simbiosi ectomicorrizica e di vita saprotrofa.",
-    "substrato": "Simbionte facoltativo; in coltivazione cresce su terriccio di copertura. Forma galle fungo-insetto con cocciniglie radicali su radici di oltre 21 specie vegetali.",
+    "substrato": "Simbionte facoltativo; in coltivazione il substrato è coperto da uno strato di terriccio. Forma galle fungo-insetto con cocciniglie radicali su radici di oltre 21 specie vegetali.",
     "distribuzione": "Cina (Yunnan) e Thailandia settentrionale.",
-    "coltivazione": "Coltivato su scala industriale: è l'unico boleto coltivato così. Produce basidiomi anche senza pianta ospite su coltura pura. Il fungo perde qualità a temperatura ambiente e in frigorifero con punto critico al quarto giorno."
+    "coltivazione": "Coltivato su scala industriale: è l'unico boleto coltivato così. Produce basidiomi anche senza pianta ospite in coltura pura. Il fungo perde qualità a temperatura ambiente e in frigorifero con punto critico al quarto giorno."
   },
   "partiUsate": [
     {
@@ -60,9 +62,9 @@
     "composti": [
       {
         "slug": "metaboliti-fungini",
-        "nome": "Alcaloidi pirrolici (fillopine A-C e altri cinque)",
+        "nome": "Alcaloidi pirrolici (flebopine A-C e altri quattro)",
         "classe": "Alcaloidi",
-        "note": "Sette alcaloidi pirrolici dal corpo fruttifero, tre nuovi; il composto 7 ha effetto neuroprotettivo su cellule SH-SY5Y contro H2O2 e l'inibizione dell'acetilcolinesterasi è stata testata.",
+        "note": "Sette alcaloidi pirrolici dal corpo fruttifero, tre nuovi (flebopine A-C); il composto 7 ha effetto neuroprotettivo su cellule SH-SY5Y contro H2O2 e l'inibizione dell'acetilcolinesterasi è stata saggiata.",
         "fonti": [
           "sun2018-29772776"
         ]
@@ -71,7 +73,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Boletesine A e B, acido cis-xerocomico e altri (33 metaboliti: 15 alcaloidi, 4 pigmenti dell'acido pulvinico, 14 ergosteroli)",
         "classe": "Alcaloidi, pigmenti, ergosteroli",
-        "note": "Isolati da P. portentosus e da Butyriboletus roseoflavus. Attività in provetta: neuroprotettiva, citotossica su HeLa (IC50 10,76 µM per il composto 9; 20-30 µM su più linee per il composto 33), antivirale contro influenza A/H3N2 e B (EC50 da 3,6 a 9,6 µM).",
+        "note": "Isolati da P. portentosus e da Butyriboletus roseoflavus (il riassunto non precisa da quale). Attività in provetta: neuroprotettiva, citotossica su HeLa (IC50 10,76 µM per il composto 9; 20-30 µM su più linee per il composto 33), antivirale contro influenza A/H3N2 e B (EC50 da 3,6 a 9,6 µM).",
         "fonti": [
           "wangZ2025"
         ]
@@ -106,7 +108,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Gli alcaloidi pirrolici proteggono cellule neuronali SH-SY5Y dal danno da H2O2 e dal peptide amiloide beta 25-35 in provetta; l'inibizione dell'acetilcolinesterasi è stata testata. Bersagli molecolari: acetilcolinesterasi (esito non letto nel riassunto). Modello: provetta, composti isolati.",
+        "testo": "Un alcaloide pirrolico (composto 7) protegge cellule SH-SY5Y dal danno da H2O2. In un altro studio, su composti isolati da P. portentosus e da Butyriboletus roseoflavus (il riassunto non precisa da quale), i composti 18 e 19 proteggono dalla tossicità dell'amiloide beta 25-35 o da H2O2. L'inibizione dell'acetilcolinesterasi è stata saggiata, ma l'esito non è nel riassunto. Nessun bersaglio molecolare identificato. Modello: provetta, composti isolati.",
         "fonti": [
           "sun2018-29772776",
           "wangZ2025"
@@ -119,7 +121,7 @@
         ]
       },
       {
-        "testo": "Composti isolati citotossici su linee tumorali (HeLa, SGC7901, PC-3, BEL7402) e attivi contro virus influenzali A/H3N2 e B e coxsackievirus B3. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta, composti isolati.",
+        "testo": "Composti isolati da P. portentosus e da Butyriboletus roseoflavus (il riassunto non precisa da quale) citotossici su linee tumorali (HeLa, SGC7901, PC-3, BEL7402) e attivi contro virus influenzali A/H3N2 e B e coxsackievirus B3. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta, composti isolati.",
         "fonti": [
           "wangZ2025"
         ]
@@ -135,7 +137,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Alcaloidi pirrolici con effetto neuroprotettivo su cellule SH-SY5Y contro H2O2; altri composti con neuroprotezione, attività antivirale e citotossicità su HeLa, SGC7901, PC-3 e BEL7402.",
+        "sintesi": "Un alcaloide pirrolico con effetto neuroprotettivo su cellule SH-SY5Y contro H2O2; altri composti (isolati da P. portentosus e da Butyriboletus roseoflavus, senza precisare da quale) con neuroprotezione, attività antivirale e citotossicità su HeLa, SGC7901, PC-3 e BEL7402.",
         "fonti": [
           "sun2018-29772776",
           "wangZ2025"
@@ -151,7 +153,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti di funghi freschi, secchi, congelati e in salamoia (un anno): attività antiossidante e antibatterica su Gram-positivi e Gram-negativi; nei campioni congelati e secchi l'attività è simile al fresco.",
+        "sintesi": "Estratti di funghi freschi, secchi, congelati e in salamoia (un anno): gli estratti del fresco e del congelato inibiscono i Gram-positivi saggiati e Pseudomonas aeruginosa; nel saggio DPPH secco e congelato sono simili al fresco; la salamoia dà l'attività antiossidante più bassa.",
         "fonti": [
           "kumla2021"
         ]
@@ -176,7 +178,7 @@
       {
         "area": "neurocognitivo",
         "livello": "preclinica",
-        "sintesi": "Alcaloidi pirrolici isolati hanno effetto neuroprotettivo in cellule neuronali in provetta; nessuno studio sull'animale né sull'uomo.",
+        "sintesi": "Composti isolati hanno effetto neuroprotettivo in cellule neuronali in provetta; nessuno studio sull'animale né sull'uomo.",
         "fonti": [
           "sun2018-29772776",
           "wangZ2025"
@@ -185,7 +187,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Composti isolati citotossici su linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "sintesi": "Composti isolati (da P. portentosus e da Butyriboletus roseoflavus, senza precisare da quale) citotossici su linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
         "fonti": [
           "wangZ2025"
         ]
@@ -193,16 +195,16 @@
     ],
     "limiti": [
       "Nessuno studio sull'animale né sull'uomo.",
-      "Tutti i dati biologici sono in provetta e riguardano composti isolati o polisaccaridi, non il fungo intero.",
+      "Tutti i dati biologici sono in provetta e riguardano composti isolati, polisaccaridi o estratti, non il fungo intero.",
       "Gran parte della letteratura è genomica, tassonomica o di conservazione.",
       "Fonti lette solo come riassunto."
     ]
   },
   "sicurezza": {
-    "sintesi": "Commestibile e coltivato; nessun dato di tossicità. Il rischio concreto è la confusione con specie simili e il rapido deterioramento del fungo.",
+    "sintesi": "Commestibile e coltivato; nessun dato di tossicità. Il limite pratico documentato è il rapido deterioramento. Esistono specie simili di Phlebopus, due delle quali descritte come commestibili; nessun danno da scambio è riportato.",
     "controindicazioni": [
       {
-        "testo": "Il fungo perde qualità rapidamente a temperatura ambiente e in frigorifero: il consumo è raccomandato entro circa 4 giorni dalla raccolta in frigorifero; il rischio microbiologico non è stato studiato.",
+        "testo": "Il fungo perde qualità rapidamente: uno studio sulla freschezza classifica il fungo refrigerato come consigliato fino a 4 giorni e sconsigliato dal quinto al sesto, e segnala che oltre 5 giorni a 0-2 °C è molto esposto ad attacchi microbici; a 4 °C e a 25 °C la qualità peggiora, con punto critico al quarto giorno.",
         "fonti": [
           "kong2025",
           "wangL2021"
@@ -215,7 +217,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Le fonti sulla sicurezza sono solo tassonomiche, di conservazione e di freschezza: non esistono dati di tossicità, allergia o sicurezza in gravidanza, nei bambini o in chi è in terapia. Rischio di scambio con specie simili di Phlebopus (P. roseus, P. spongiosus, P. hainanensis)."
+    "note": "Le fonti sulla sicurezza sono solo tassonomiche, di conservazione e di freschezza: non esistono dati di tossicità, allergia o sicurezza in gravidanza, nei bambini o in chi è in terapia. Specie simili di Phlebopus: P. roseus, P. spongiosus, P. hainanensis."
   },
   "termini": [
     "metaboliti-fungini",
