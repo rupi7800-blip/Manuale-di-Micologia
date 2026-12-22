@@ -19,7 +19,7 @@
     "ludwig2004",
     "bento2014"
   ],
-  "sintesi": "Fungo della carie bianca del legno, noto solo come fonte di enzimi (laccasi, lignina perossidasi, cellobiosio deidrogenasi) per bonifica ambientale, sbiancamento della carta e biosensori. Non risultano usi tradizionali né medicinali, studi sull'uomo, sull'animale, oncologici o di tossicità. La scheda ha valore tecnico e di riconoscimento; non ha indicazioni d'uso.",
+  "sintesi": "Fungo della carie bianca del legno, noto solo come fonte di enzimi (laccasi, lignina perossidasi, cellobiosio deidrogenasi) per bonifica ambientale e idrolisi della lignocellulosa. Non risultano usi tradizionali né medicinali, studi sull'uomo, sull'animale, oncologici o di tossicità. La scheda ha valore tecnico e di riconoscimento; non ha indicazioni d'uso.",
   "ecologia": {
     "habitat": "Fungo basidiomicete della carie bianca, isolato da bosco di querce andino (2700-3000 m, Colombia), foresta pluviale in Brasile ed eucalipto.",
     "substrato": "Legno e lignocellulosa; in coltura bagassa di canna, paglia d'orzo e legno di eucalipto.",
@@ -49,7 +49,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Laccasi (TvL)",
         "classe": "Enzimi",
-        "note": "Ampiamente studiata per bonifica di coloranti e fenoli e sbiancamento della polpa di carta; dati solo di laboratorio, nessun uso medicinale.",
+        "note": "Studiata per la decolorazione di coloranti e nell'idrolisi della paglia d'orzo; dati solo di laboratorio, nessun uso medicinale.",
         "fonti": [
           "sanchezquitian2022",
           "coniglio2020",
@@ -60,7 +60,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Lignina perossidasi (TvLiP) e cellobiosio deidrogenasi",
         "classe": "Enzimi",
-        "note": "Primo gene della lignina perossidasi caratterizzato; la cellobiosio deidrogenasi serve per biosensori.",
+        "note": "Primo gene di lignina perossidasi caratterizzato in T. villosa (ceppo brasiliano); cellobiosio deidrogenasi di circa 90 kDa, caratterizzata insieme a quella di T. pubescens.",
         "fonti": [
           "tvlip2017",
           "ludwig2004"

@@ -46,7 +46,7 @@
     }
   ],
   "lacune": [
-    "Uso tradizionale medicinale: nessun riscontro nelle fonti lette; l'unica fonte trovata sulla medicina tradizionale è un caso forense.",
+    "Uso tradizionale medicinale: nessun riscontro nelle fonti lette.",
     "Oncologia: solo studi in provetta su polisaccaridi; nessuno studio sull'animale o clinico.",
     "Studi sull'uomo e sull'animale: nessuno.",
     "Un dato sull'attività dell'amilasi in cibi nigeriani è ambiguo (crudo/bollito) e non è usato.",
@@ -68,7 +68,7 @@
         "slug": "polisaccaridi",
         "nome": "Derivati solfatati (SRVP)",
         "classe": "Polisaccaridi",
-        "note": "Cinque derivati con grado di sostituzione 0,34-0,73; la tripla elica si perde oltre 0,34; attività antiossidante, anticoagulante, antibatterica e antitumorale in provetta.",
+        "note": "Derivati ottenuti per solfatazione chimica in laboratorio, non presenti nel fungo. Cinque derivati con grado di sostituzione 0,34-0,73; la tripla elica si perde oltre 0,34; attività antiossidante, anticoagulante, antibatterica e antitumorale in provetta.",
         "fonti": [
           "li2020-31733257"
         ],
@@ -120,7 +120,7 @@
     "studi": [
       {
         "tipo": "in-vitro",
-        "sintesi": "RVP-1 e RVP-2: inibizione di α-glucosidasi e α-amilasi, minore proliferazione di HepG-2, A549 e MCF-7 e attivazione di macrofagi con produzione di citochine; nessun dato in vivo.",
+        "sintesi": "RVP-1 e RVP-2: inibizione di α-glucosidasi e α-amilasi, minore proliferazione di HepG-2, A549 e MCF-7 e attivazione di macrofagi con produzione di citochine; nessun dato sull'animale.",
         "fonti": [
           "li2021-34126149"
         ],
@@ -128,7 +128,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Derivati solfatati: attività antiossidante, anticoagulante, antibatterica e antitumorale; SRVP 1-20 il più attivo contro batteri e tumori.",
+        "sintesi": "Derivati solfatati: attività antiossidante, anticoagulante, antibatterica e antitumorale; SRVP 1-20 il più attivo contro batteri e tumori. Dato dei derivati modificati chimicamente, non del fungo.",
         "fonti": [
           "li2020-31733257"
         ],
@@ -153,7 +153,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Polisaccaridi e derivati solfatati riducono la proliferazione di linee tumorali in provetta; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "sintesi": "Polisaccaridi isolati e loro derivati solfatati (modificati in laboratorio) riducono la proliferazione di linee tumorali in provetta; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
         "fonti": [
           "li2021-34126149",
           "li2020-31733257"
@@ -176,7 +176,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Contaminazione (non effetti avversi): uno studio sui metalli conclude che le concentrazioni accumulate, soprattutto di rame, possono comportare rischi per l'uomo e in particolare per i bambini (senila2024); in quattro specie di Russula, inclusa R. virescens, ferro 58,8-340 e zinco 19,7-99,6 mg/kg (busuioc2011), mentre in funghi cinesi la specie ha il valore più basso di arsenico e nichel (chen2009-19452115). Nel caso di morte improvvisa nello Yunnan la famiglia aveva mangiato R. virescens con altri funghi e gli estratti della specie non erano citotossici (long2023). Rischio di scambio con il gruppo «ally» dello Yunnan (cao2013). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+    "note": "Contaminazione (non effetti avversi): uno studio sui metalli conclude che le concentrazioni accumulate, soprattutto di rame, possono comportare rischi per l'uomo e in particolare per i bambini (senila2024); in quattro specie di Russula, inclusa R. virescens, ferro 58,8-340 e zinco 19,7-99,6 mg/kg, intervalli riferiti alle quattro specie insieme (busuioc2011), mentre in funghi cinesi la specie ha il valore più basso di arsenico e nichel (chen2009-19452115). Nel caso di morte improvvisa nello Yunnan la famiglia aveva mangiato R. virescens con altri funghi e gli estratti della specie non erano citotossici (long2023). Rischio di scambio con il gruppo «ally» dello Yunnan (cao2013). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
   },
   "termini": [
     "polisaccaridi",

@@ -26,7 +26,7 @@
     "zhang2015-26670230",
     "falandysz2026"
   ],
-  "sintesi": "Fungo commestibile selvatico simbionte delle termiti, raccolto in India, Cina, Etiopia e altri Paesi; non coltivato. Gli studi sono preclinici: una frazione di polisaccaridi accelera la guarigione di ulcere gastriche nel topo e inibisce in provetta Leishmania donovani; sono state caratterizzate glucani e un enzima. Non risultano studi sull'uomo né oncologici. Il rischio documentato è l'esposizione al tallio: con una porzione di 100 g fritti il quoziente di rischio è 3,3.",
+  "sintesi": "Fungo commestibile selvatico simbionte delle termiti, raccolto in India, Cina, Etiopia e altri Paesi; non coltivato. Gli studi sono preclinici: una frazione di polisaccaridi accelera la guarigione di ulcere gastriche nel topo e inibisce in provetta Leishmania donovani; sono stati caratterizzati glucani e un enzima. Non risultano studi sull'uomo né oncologici. Il rischio documentato è l'esposizione al tallio: con una porzione di 100 g fritti il quoziente di rischio è 3,3.",
   "ecologia": {
     "habitat": "Simbionte di termiti della sottofamiglia Macrotermitinae, che lo coltivano nei nidi; l'habitat specifico non è descritto.",
     "substrato": "Per il genere, crescita sul substrato dei nidi di termiti; per la specie da confermare.",
@@ -54,7 +54,7 @@
     "Uso tradizionale medicinale: nessun riscontro specifico per la specie; testi classici cinesi, kampo, ayurvedici e altri non verificati.",
     "Oncologia: nessuno studio su T. eurrhizus; i dati antitumorali di T. clypeatus e di ceppi non identificati non sono attribuiti.",
     "Studi sull'uomo: nessuno specifico per la specie; lo studio controllato su T. fuliginosus non è attribuibile.",
-    "Meccanismi: per i polisaccaridi nessun bersaglio molecolare verificato oltre a quelli riportati.",
+    "Meccanismi: nessun bersaglio molecolare verificato; solo marcatori (COX-1, COX-2, mieloperossidasi, citochine, ossido nitrico).",
     "Nomi comuni in italiano, inglese, cinese e giapponese; autore tassonomico: non confermati."
   ],
   "ricerca": {
@@ -98,7 +98,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "La frazione polisaccaridica accelera la guarigione dell'ulcera gastrica da indometacina nel topo. Bersagli molecolari: COX-1 e COX-2 (modulazione riportata nel riassunto). Marcatori misurati: mieloperossidasi, citochine con passaggio da pro- ad antinfiammatorie (IL-10). Modello: topo, frazione polisaccaridica (20 mg/kg).",
+        "testo": "La frazione polisaccaridica accelera la guarigione dell'ulcera gastrica da indometacina nel topo. Nessun bersaglio molecolare identificato; marcatori misurati: COX-1 e COX-2 (modulazione riportata nel riassunto), mieloperossidasi, citochine con passaggio da pro- ad antinfiammatorie (IL-10). Modello: topo, frazione polisaccaridica (20 mg/kg).",
         "fonti": [
           "chatterjee2013"
         ]

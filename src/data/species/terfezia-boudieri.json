@@ -6,8 +6,7 @@
   "nomiComuni": {
     "it": [],
     "en": [
-      "desert truffle",
-      "black desert truffle"
+      "desert truffle"
     ],
     "zh": [],
     "ja": []
@@ -64,7 +63,7 @@
     "Uso tradizionale: nessun testo storico verificato; riferimenti moderni generici all'uso medicinale in Turchia e Medio Oriente.",
     "Oncologia: solo studi in provetta, anche su più tartufi insieme; nessuno studio sull'animale oncologico né clinico; interazioni con chemioterapici non studiate.",
     "Studi sull'uomo, allergie, intossicazioni e interazioni: nessuna fonte trovata.",
-    "Nomi comuni in italiano, cinese e giapponese: non confermati; «Al-Kamah» indica i tartufi del deserto in generale."
+    "Nomi comuni in italiano, cinese e giapponese non confermati; «desert truffle» e «Al-Kamah» sono nomi generici dei tartufi del deserto."
   ],
   "ricerca": {
     "composti": [
@@ -171,8 +170,7 @@
         "sintesi": "Nanoparticelle d'argento (20-30 nm) sintetizzate con l'estratto acquoso: citotossicità e azione battericida dipendenti da concentrazione e tempo; linee cellulari non indicate nel passo letto. Dato del prodotto di sintesi, non del fungo.",
         "fonti": [
           "yaghoubi2021"
-        ],
-        "onco": true
+        ]
       },
       {
         "tipo": "in-vitro",
