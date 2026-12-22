@@ -36141,5 +36141,55 @@
     "pmid": "37630334",
     "verifica": "pubmed",
     "id": "liu2023-37630334"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang C, Ma L, Xiao D, Ying Z, Jiang X, Lin Y. Integration of ATAC-Seq and RNA-Seq Identifies Key Genes in Light-Induced Primordia Formation of Sparassis latifolia. Int J Mol Sci. 2019;21(1):185.",
+    "anno": "2019",
+    "doi": "10.3390/ijms21010185",
+    "pmid": "31888059",
+    "verifica": "pubmed",
+    "id": "yang2019-31888059"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shu L, Wang M, Wang S, Li Y, Xu H, Qiu Z, et al. Excessive Oxalic Acid Secreted by Sparassis latifolia Inhibits the Growth of Mycelia during Its Saprophytic Process. Cells. 2022;11(15):2423.",
+    "anno": "2022",
+    "doi": "10.3390/cells11152423",
+    "pmid": "35954267",
+    "verifica": "pubmed",
+    "id": "shu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Qiu Z, Wang X, Wang S, Cai N, Huang J, Wang M, et al. Transcriptome Analysis Revealed the Mechanism of Inhibition of Saprophytic Growth of Sparassis latifolia by Excessive Oxalic Acid. Cells. 2022;11(22):3636.",
+    "anno": "2022",
+    "doi": "10.3390/cells11223636",
+    "pmid": "36429064",
+    "verifica": "pubmed",
+    "id": "qiu2022-36429064"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Park H, Ka KH, Ryu SR. Enhancement of β-Glucan Content in the Cultivation of Cauliflower Mushroom (Sparassis latifolia) by Elicitation. Mycobiology. 2014;42(1):41-45.",
+    "anno": "2014",
+    "doi": "10.5941/MYCO.2014.42.1.41",
+    "pmid": "24808733",
+    "verifica": "pubmed",
+    "id": "park2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang C, Ma L, Xiao D, Liu X, Jiang X, Lin Y. Comparative transcriptomics reveals unique pine wood decay strategies in the Sparassis latifolia. Sci Rep. 2022;12(1):19875.",
+    "anno": "2022",
+    "doi": "10.1038/s41598-022-24171-z",
+    "pmid": "36400936",
+    "verifica": "pubmed",
+    "id": "yang2022-36400936"
   }
 ]

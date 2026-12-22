@@ -18,14 +18,24 @@
     "li2020-33213780",
     "yang2021-34021320",
     "qiu2026c",
-    "niazi2026"
+    "niazi2026",
+    "yang2019-31888059",
+    "shu2022",
+    "qiu2022-36429064",
+    "park2014",
+    "kim2020-32630366",
+    "yang2022-36400936",
+    "duan2019",
+    "liu2022-35160537",
+    "chandrasekaran2016",
+    "qiu2026b"
   ],
-  "sintesi": "Fungo coltivato su larga scala in Asia orientale e in Cina, studiato quasi solo per i polisaccaridi (SLP). Dati solo preclinici, in gran parte di un unico gruppo di ricerca cinese: in topi con alterazione del metabolismo del glucosio i polisaccaridi riducono la glicemia (via PI3K/AKT/FOXO1); in topi con cancro del colon riducono dimensione e numero dei tumori; in topi esposti al piombo ne riducono l'accumulo nella milza; polisaccaridi e beta-glucani attivano in provetta TLR4 e Dectin-1. Nessuno studio sull'uomo, nessun uso tradizionale documentato, nessun dato di tossicità specifico. Dosi e numero di animali spesso non sono nei riassunti.",
+  "sintesi": "Fungo coltivato su larga scala in Asia orientale e in Cina, studiato quasi solo per i polisaccaridi (SLP). Dati solo preclinici, in gran parte di un unico gruppo di ricerca cinese: in topi con alterazione del metabolismo del glucosio i polisaccaridi riducono la glicemia a digiuno (la via PI3K/AKT/FOXO1 è indicata dagli autori); in topi con cancro del colon riducono dimensione e numero dei tumori; in topi esposti al piombo ne riducono l'accumulo nella milza; polisaccaridi e beta-glucani attivano in provetta TLR4 e Dectin-1. Nessuno studio sull'uomo, nessun uso tradizionale documentato, nessun dato di tossicità specifico. Dosi e numero di animali spesso non sono nei riassunti.",
   "ecologia": {
     "habitat": "Cresce in natura nelle foreste di Pinus koraiensis, colonizzandone le radici.",
     "substrato": "Legno fresco di pino: segatura di pino, anche miscelata con gelso, come substrato di coltivazione.",
     "distribuzione": "Coltivato in Asia orientale e in Cina; ceppi selvatici descritti anche in Pakistan. Distribuzione naturale precisa non riportata nei riassunti letti.",
-    "coltivazione": "La luce è necessaria per la formazione dei primordi; l'acido ossalico che si accumula nella segatura rallenta la crescita del micelio; l'elicitazione enzimatica aumenta il beta-glucano."
+    "coltivazione": "La luce è necessaria per la formazione dei primordi; l'acido ossalico che si accumula nella segatura rallenta la crescita del micelio; l'elicitazione aumenta il beta-glucano."
   },
   "partiUsate": [
     {
@@ -126,13 +136,13 @@
         ]
       },
       {
-        "testo": "I polisaccaridi (SLPs, 100, 200 e 400 mg/kg per 8 settimane per sonda) in topi con dieta ricca di grassi e streptozotocina aumentano il glicogeno epatico e riducono l'area sotto la curva nel test del piruvato alle dosi media e alta. Bersagli molecolari: via PI3K/AKT/FOXO1. Modello: animale (numero di animali non riportato).",
+        "testo": "I polisaccaridi (SLPs, 100, 200 e 400 mg/kg per 8 settimane per sonda) in topi con dieta ricca di grassi e streptozotocina aumentano il glicogeno epatico e riducono l'area sotto la curva nel test del piruvato alle dosi media e alta. Nessun bersaglio molecolare diretto dimostrato; via PI3K/AKT/FOXO1 indicata dagli autori. Modello: animale (numero di animali non riportato).",
         "fonti": [
           "yang2026a"
         ]
       },
       {
-        "testo": "I polisaccaridi, da soli o con 5-fluorouracile, riducono dimensione e numero dei tumori in topi con cancro del colon indotto da AOM-DSS e modulano l'espressione genica; in un altro studio riducono TNF-alfa, IL-6 e NF-kB e modulano il microbiota. Nessun bersaglio molecolare identificato; marcatori misurati: dimensione dei tumori, TNF-alfa, IL-6, NF-kB, microbiota. Modello: animale (dosi e numero di animali non riportati).",
+        "testo": "I polisaccaridi, da soli o con 5-fluorouracile, riducono dimensione e numero dei tumori in topi con cancro del colon indotto da AOM-DSS e modulano l'espressione genica (studio con allenamento fisico associato; contributo del fungo non isolabile dal riassunto; forma somministrata da verificare); in un altro studio riducono TNF-alfa, IL-6 e NF-kB e modulano il microbiota. Nessun bersaglio molecolare identificato; marcatori misurati: dimensione dei tumori, TNF-alfa, IL-6, NF-kB, microbiota. Modello: animale (dosi e numero di animali non riportati).",
         "fonti": [
           "abedpoor2024",
           "wei2023-36649865"
@@ -163,7 +173,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con cancro del colon da AOM-DSS: SLPs, da soli o con 5-fluorouracile, riducono dimensione e numero dei tumori; gli autori parlano di possibile sostegno alla chemioterapia. Dato preclinico, non clinico; dose e numero di animali non riportati.",
+        "sintesi": "Topi con cancro del colon da AOM-DSS: SLPs, da soli o con 5-fluorouracile, riducono dimensione e numero dei tumori; gli autori parlano di possibile sostegno alla chemioterapia. Studio con allenamento fisico associato: contributo del fungo non isolabile dal riassunto. Dato preclinico, non clinico; dose e numero di animali non riportati.",
         "fonti": [
           "abedpoor2024"
         ],
@@ -186,7 +196,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi esposti al piombo: SLPs riducono il contenuto di piombo nella milza, migliorano la barriera intestinale e riducono lo stress ossidativo nel rene; in uno studio aumentano gli acidi grassi a catena corta. Dosi e numero di animali non riportati.",
+        "sintesi": "Topi esposti al piombo: SLPs riducono il contenuto di piombo nella milza, migliorano la barriera intestinale e riducono lo stress ossidativo nel rene; l'aumento degli acidi grassi a catena corta è descritto nel riassunto di uno solo dei tre studi. Dosi e numero di animali non riportati.",
         "fonti": [
           "wu2024-39353525",
           "lu2024-39128732",
@@ -228,7 +238,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "I polisaccaridi riducono tumori in topi con cancro del colon; nessun dato su pazienti. Non è un'indicazione d'uso.",
+        "sintesi": "I polisaccaridi riducono tumori in topi con cancro del colon (uno studio con allenamento fisico associato); nessun dato su pazienti. Non è un'indicazione d'uso.",
         "fonti": [
           "abedpoor2024",
           "wei2023-36649865"
@@ -255,7 +265,7 @@
     "sintesi": "Sicurezza non documentata, non dimostrata: nessuno studio sull'uomo e nessun dato di tossicità specifico per la specie nelle fonti lette.",
     "controindicazioni": [
       {
-        "testo": "Rischio di scambio con Sparassis crispa e altri «cauliflower mushroom»: uno studio li tratta come specie distinte, ma non è stata letta alcuna fonte di sicurezza su S. crispa.",
+        "testo": "Rischio di scambio con Sparassis crispa e altre specie chiamate in inglese «cauliflower mushroom» (esiste la scheda di Sparassis crispa): uno studio le tratta come specie distinte, ma non è stata letta alcuna fonte di sicurezza su S. crispa.",
         "fonti": [
           "li2020-33213780"
         ]
@@ -268,7 +278,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Nel topo i polisaccaridi con 5-fluorouracile riducono i tumori del colon più del solo farmaco secondo gli autori, che parlano di possibile sostegno alla chemioterapia: dato preclinico, senza dati di sicurezza sull'uomo; non autorizza l'uso in pazienti in chemioterapia.",
+        "testo": "Nel topo con cancro del colon (AOM-DSS), uno studio che combina Sparassis latifolia, allenamento fisico e 5-fluorouracile riporta tumori più piccoli e meno numerosi; il titolo parla di attenuazione degli effetti collaterali del farmaco. Dato preclinico: non dimostra né l'efficacia né la sicurezza dell'associazione nell'uomo, e un effetto su un chemioterapico può anche essere un'interazione indesiderata. Chi è in chemioterapia non lo assuma senza il parere dell'oncologo.",
         "fonti": [
           "abedpoor2024"
         ]
