@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Fomitopsis quercina",
-      "nota": "Nome corrente secondo una revisione tassonomica (combinazione di Spirin e Miettinen), che sinonimizza il genere Daedalea con Fomitopsis."
+      "nota": "Nome corrente secondo una revisione tassonomica (combinazione di Spirin e Miettinen), che riunisce il genere Daedalea in Fomitopsis."
     }
   ],
   "nomiComuni": {
@@ -24,12 +24,12 @@
     "baldrian2004",
     "rosecke2000-11014261"
   ],
-  "sintesi": "Poliporo di tronchi di quercia, noto in inglese come «oak mazegill». Non ha usi tradizionali né studi sull'uomo o sull'animale. I pochi dati sono di provetta: un cromene (quercinolo) che inibisce enzimi dell'infiammazione, un β-glucano, triterpeni e un estratto che inibisce l'α-glucosidasi. Raccolto in Turchia accumula cadmio, cobalto e piombo.",
+  "sintesi": "Poliporo di tronchi di quercia, noto in inglese come «oak mazegill». Non sono stati trovati usi tradizionali né studi sull'uomo o sull'animale. I pochi dati sono di provetta: un cromene (quercinolo) che inibisce enzimi dell'infiammazione, un β-glucano, triterpeni e un estratto che inibisce l'α-glucosidasi. In campioni raccolti in Turchia l'indice di rischio da metalli è elevato, soprattutto per cadmio, cobalto e piombo.",
   "ecologia": {
     "habitat": "Fungo lignicolo di tronchi di querce; corpi fruttiferi osservati in habitat naturali in Danimarca.",
     "substrato": "Legno di Quercus; descritto come fungo della carie bianca in uno studio sulle laccasi.",
     "distribuzione": "Dati puntuali: Danimarca e Turchia (noccioleti del Mar Nero); distribuzione complessiva non documentata.",
-    "coltivazione": "Solo micelio in coltura per isolare quercinolo e polisaccaridi; nessuna coltivazione commerciale documentata."
+    "coltivazione": "Solo micelio in coltura per isolare il quercinolo; nessuna coltivazione commerciale documentata."
   },
   "partiUsate": [
     {
@@ -52,7 +52,7 @@
     "Nomi in italiano, cinese e giapponese non confermati da fonti.",
     "Oncologia: nessuno studio trovato.",
     "Studi sull'uomo e sull'animale: nessuno.",
-    "Meccanismi: i bersagli sono saggi enzimatici in provetta con composti isolati.",
+    "Meccanismi: i bersagli vengono solo da saggi enzimatici in provetta, con un composto isolato (quercinolo) e con un estratto metanolico.",
     "Ricerca con il nome Fomitopsis quercina non completata."
   ],
   "ricerca": {
@@ -61,7 +61,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Quercinolo ((-)-(2S)-2-idrossimetil-2-metil-6-idrossicromene)",
         "classe": "Cromene",
-        "note": "Isolato da coltura del micelio; attività antinfiammatoria in provetta su enzimi a concentrazioni micromolari.",
+        "note": "Isolato da coltura del micelio; inibisce in provetta COX-2, xantina ossidasi e perossidasi di rafano a concentrazioni micromolari.",
         "fonti": [
           "gebhardt2007"
         ]
@@ -77,7 +77,7 @@
       },
       {
         "slug": "triterpenoidi",
-        "nome": "Derivati triterpenici (fra cui acido 16-O-acetilpolyporenic C)",
+        "nome": "Derivati triterpenici (fra cui acido 16-O-acetilpoliporenico C)",
         "classe": "Triterpeni",
         "note": "Cinque derivati nuovi isolati; attività non valutata nel riassunto.",
         "fonti": [
@@ -96,7 +96,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il quercinolo inibisce in provetta enzimi dell'infiammazione. Bersagli molecolari: ciclossigenasi-2 (COX-2), xantina ossidasi. Modello: provetta, saggio enzimatico con composto isolato.",
+        "testo": "Il quercinolo inibisce in provetta enzimi legati a infiammazione e stress ossidativo. Bersagli molecolari: ciclossigenasi-2 (COX-2), xantina ossidasi. Modello: provetta, saggio enzimatico con composto isolato.",
         "fonti": [
           "gebhardt2007"
         ]
@@ -111,7 +111,7 @@
     "studi": [
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto metanolico fra cinque funghi turchi: inibizione dell'α-glucosidasi del 70,79%, maggiore dell'acarbosio nello stesso saggio; attività antiossidante e anticolinesterasica riferite ai cinque funghi insieme.",
+        "sintesi": "Estratto metanolico fra cinque funghi turchi: inibizione dell'α-glucosidasi del 70,79%, simile all'acarbosio (67,01%) nello stesso saggio; attività antiossidante e anticolinesterasica riferite ai cinque funghi insieme.",
         "fonti": [
           "cayan2021"
         ]

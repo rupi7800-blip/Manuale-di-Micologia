@@ -24,7 +24,7 @@
   "ecologia": {
     "habitat": "Simbionte delle termiti della sottofamiglia Macrotermitinae; habitat selvatico non descritto.",
     "substrato": "Non documentato per la specie.",
-    "distribuzione": "Dati di campo solo dall'India: Jammu, Nagaland e Jharkhand.",
+    "distribuzione": "Raccolta e consumo documentati in India (Jammu, Nagaland, Jharkhand); altri studi di laboratorio usano campioni di provenienza non indicata nella scheda.",
     "coltivazione": "Descritta come una delle specie più difficili da coltivare; micelio coltivato in laboratorio."
   },
   "partiUsate": [
@@ -39,7 +39,8 @@
   ],
   "forme": [
     "corpo-fruttifero",
-    "estratto-acquoso"
+    "estratto-acquoso",
+    "estratto-alcolico"
   ],
   "tradizioni": [
     {
@@ -113,7 +114,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Su 23 funghi indiani T. heimii ha il primo indice antiossidante (100%), con 37 mg di fenoli/g nell'estratto acquoso; saggi chimici, non su cellule.",
+        "sintesi": "Su 23 funghi indiani T. heimii ha il primo indice antiossidante (100%), con fino a 37 mg di fenoli/g nell'estratto acquoso (dato riferito a T. heimii e T. mummiformis insieme); saggi chimici, non su cellule.",
         "fonti": [
           "puttaraju2006"
         ]
@@ -138,13 +139,6 @@
   "sicurezza": {
     "sintesi": "Nessun dato di tossicità, mutagenicità o caso clinico per T. heimii. Dati di altre specie del genere non sono attribuiti.",
     "controindicazioni": [
-      {
-        "testo": "Rischio di scambio con altre specie di Termitomyces: la letteratura segnala un uso confuso dei nomi e l'utilità di marcatori ITS per distinguerle.",
-        "fonti": [
-          "tang2026",
-          "ao2020"
-        ]
-      },
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
         "fonti": []

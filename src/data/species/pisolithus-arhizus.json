@@ -30,7 +30,7 @@
     "habitat": "Fungo ectomicorrizico: segnalato in vivai, aree urbane, frutteti, foreste e terreni minerari a cielo aperto; un isolato in suoli geotermici estremi.",
     "substrato": "Simbionte di radici di molti alberi: Abies, Betula, Carya, Eucalyptus, Pinus, Pseudotsuga, Quercus, Tsuga, Salix, Populus e altri (dati riferiti a P. tinctorius).",
     "distribuzione": "Presenza naturale confermata in 33 paesi e 38 stati degli USA (studio del 1977, come P. tinctorius).",
-    "coltivazione": "Non coltivato per uso alimentare o medicinale; molto usato come inoculo ectomicorrizico in vivaio e per il rimboschimento, con tolleranza al mercurio documentata in suoli di miniera."
+    "coltivazione": "Non coltivato per uso alimentare o medicinale; molto usato come inoculo ectomicorrizico in vivaio e per il rimboschimento, in suoli di miniera l'inoculo migliora la tolleranza al mercurio e la crescita di Trifolium repens."
   },
   "partiUsate": [
     {
@@ -79,7 +79,7 @@
       {
         "slug": "triterpenoidi",
         "nome": "Pisosterolo (da «P. tinctorius»)",
-        "classe": "Triterpeni",
+        "classe": "Triterpenoidi",
         "note": "Inibisce sette linee tumorali (IC50 1,55 µg/mL su CEM, 1,84 su HL-60, 1,65 su B16); nessuna attività su eritrociti di topo né su embrioni di riccio di mare.",
         "fonti": [
           "montenegro2004"
@@ -107,20 +107,20 @@
     ],
     "meccanismi": [
       {
-        "testo": "Due composti dell'estratto polare riducono in provetta la secrezione di IL-6. Bersagli molecolari: via di segnale STAT3 (riduzione di p-STAT3). Modello: provetta, composti isolati.",
+        "testo": "Due composti dell'estratto polare riducono in provetta la secrezione di IL-6. Bersagli molecolari: via di segnale IL-6/STAT3 (misurata come riduzione della fosforilazione di STAT3; nessun bersaglio diretto identificato). Modello: provetta, composti isolati.",
         "fonti": [
           "parisi2024"
         ]
       },
       {
-        "testo": "I triterpenoidi inducono apoptosi e blocco del ciclo cellulare in cellule U87MG. Nessun bersaglio molecolare identificato; esiti misurati: vitalità, apoptosi, ciclo cellulare. Modello: provetta, composti isolati.",
+        "testo": "I due triterpenoidi più attivi inducono apoptosi e blocco del ciclo cellulare in cellule U87MG. Nessun bersaglio molecolare identificato; esiti misurati: vitalità, apoptosi, ciclo cellulare. Modello: provetta, composti isolati.",
         "fonti": [
           "parisi2023"
         ],
         "onco": true
       },
       {
-        "testo": "Metaboliti dell'estratto metanolico agirebbero sulle pompe di efflusso di Staphylococcus aureus: bersagli molecolari: pompe di efflusso batteriche (predetto al calcolatore, con simulazione di attacco molecolare; il saggio sperimentale misura solo l'inibizione della crescita).",
+        "testo": "Metaboliti dell'estratto metanolico agirebbero sulle pompe di efflusso di Staphylococcus aureus. Bersagli molecolari: pompe di efflusso batteriche, solo predette al calcolatore con simulazione di attacco molecolare; il saggio sperimentale misura solo l'inibizione della crescita. Modello: provetta e calcolo, estratto e metaboliti.",
         "fonti": [
           "gul2026"
         ]
@@ -129,13 +129,13 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio osservazionale su 374 persone (lavoratori rurali, di piantagioni di eucalipto e studenti): prick test positivo nel 3,78%, 28,20% e 6,40%; l'82,75% dei positivi aveva sintomi respiratori (asma e rinite); IgE specifiche nei positivi. Specie citata come P. tinctorius; estratti di spore e micelio.",
+        "sintesi": "Studio osservazionale su 374 persone (lavoratori rurali, di piantagioni di eucalipto e studenti): test cutaneo per puntura positivo nel 3,78%, 28,20% e 6,40%; l'82,75% dei positivi aveva sintomi respiratori (asma e rinite); IgE specifiche nei positivi. Specie citata come P. tinctorius; estratti di spore e micelio.",
         "fonti": [
           "chavasco1997"
         ]
       },
       {
-        "tipo": "umano",
+        "tipo": "in-vitro",
         "sintesi": "Le spore inducono IL-1β in sangue intero umano criopreservato di volontari sani, confrontate con altri 10 basidiomiceti allergenici; valori non letti (riassunto troncato). È un saggio in provetta su sangue umano.",
         "fonti": [
           "rivera2014"
@@ -215,12 +215,6 @@
         "fonti": [
           "chavasco1997",
           "rivera2014"
-        ]
-      },
-      {
-        "testo": "Rischio di scambio con altre specie del genere (P. albus, P. microcarpus), i cui dati non valgono per questa scheda.",
-        "fonti": [
-          "plett2023"
         ]
       },
       {

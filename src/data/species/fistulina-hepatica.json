@@ -23,11 +23,11 @@
     "depinho2008",
     "ribeiro2008"
   ],
-  "sintesi": "Fungo di marciume bruno del legno di querce e castagni, commestibile in uso locale (Sicilia, India). Non ha usi medicinali tradizionali documentati. Gli studi sono di provetta: poliacetileni antibatterici, feldin antifungino, estratti con effetto antibatterico e sinergia con antibiotici. Un caso di avvelenamento del 2013 riguarda funghi identificati come F. hepatica ma attribuiti dagli autori a Hapalopilus rutilans: il rischio documentato è lo scambio di specie.",
+  "sintesi": "Fungo di marciume bruno del legno di latifoglie, soprattutto querce, commestibile in uso locale (Sicilia, India). Non ha usi medicinali tradizionali documentati. Gli studi sono di provetta: poliacetileni antibatterici, feldin antifungino, estratti con effetto antibatterico e sinergia con antibiotici. Due casi di avvelenamento descritti nel 2013 riguardano funghi identificati come F. hepatica ma attribuiti dagli autori a Hapalopilus rutilans: il rischio documentato è lo scambio di specie.",
   "ecologia": {
     "habitat": "Fungo del legno (marciume bruno); in Lituania a bassa abbondanza su ceppaie di Quercus robur.",
-    "substrato": "Legno di latifoglie: querce e castagni (le due specie nuove su Quercus e Castanopsis).",
-    "distribuzione": "Raccolta in Lituania, Sicilia, Portogallo, Spagna, Ucraina, Turchia (Mar Nero) e India (Ghati occidentali); non è una mappa completa.",
+    "substrato": "Legno di latifoglie; in Lituania su ceppaie di Quercus robur. Le specie affini descritte nel 2022 crescono su Quercus (F. americana) e Castanopsis (F. orientalis): dato non attribuito a F. hepatica.",
+    "distribuzione": "Raccolta in Lituania, Sicilia, Portogallo, Spagna, Turchia (Mar Nero) e India (Ghati occidentali); non è una mappa completa.",
     "coltivazione": "Non documentata nelle fonti lette."
   },
   "partiUsate": [
@@ -123,7 +123,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Su 34 basidiomiceti, F. hepatica è fra i più attivi contro tre batteri (articolo del 1981 in italiano, senza dati quantitativi).",
+        "sintesi": "Su 34 basidiomiceti, micelio e liquido di coltura di F. hepatica sono fra i più attivi contro tre batteri (articolo del 1981 in italiano, senza dati quantitativi).",
         "fonti": [
           "bianco1981"
         ]
@@ -150,7 +150,7 @@
     "sintesi": "Nessuna tossicità propria documentata. Il rischio descritto è lo scambio con altre specie (Hapalopilus rutilans), a cui un caso di avvelenamento è stato attribuito. Il piombo è fra i più bassi di 28 specie.",
     "controindicazioni": [
       {
-        "testo": "Scambio di specie: un avvelenamento con sintomi neurologici, digestivi e renali dopo funghi identificati come F. hepatica è attribuito dagli autori a Hapalopilus rutilans.",
+        "testo": "Scambio di specie: due casi di avvelenamento con sintomi neurologici, digestivi e renali dopo funghi identificati come F. hepatica è attribuito dagli autori a Hapalopilus rutilans.",
         "fonti": [
           "villa2013"
         ]
