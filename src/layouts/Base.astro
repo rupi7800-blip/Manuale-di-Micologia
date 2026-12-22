@@ -25,6 +25,8 @@ const voci = [
     <meta property="og:description" content={descrizione} />
     <meta property="og:locale" content="it_IT" />
     <link rel="icon" href={base('favicon.svg')} type="image/svg+xml" />
+    <link rel="manifest" href={base('manifest.webmanifest')} />
+    <link rel="apple-touch-icon" href={base('icona-192.png')} />
   </head>
   <body>
     <a class="vai-contenuto" href="#contenuto">Vai al contenuto</a>
@@ -45,5 +47,19 @@ const voci = [
         <p>Le fonti segnate «da verificare» non sono state controllate su una banca dati o sull'originale: leggi <a href={base('metodo/')}>Metodo e avvertenze</a>.</p>
       </div>
     </footer>
+    <script is:inline define:vars={{ swUrl: base('sw.js'), scopo: base() }}>
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register(swUrl, { scope: scopo }).catch(() => {});
+    </script>
+    <div id="installa" hidden style="position:fixed;bottom:1rem;right:1rem;z-index:50">
+      <button id="installa-btn" type="button" style="padding:.6rem 1rem;border-radius:.6rem;border:0;background:#2f4a37;color:#fff;font:inherit;cursor:pointer;box-shadow:0 2px 8px #0004">⬇ Installa l'app</button>
+    </div>
+    <script is:inline>
+      let evInst;
+      window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); evInst = e; document.getElementById('installa').hidden = false; });
+      document.getElementById('installa-btn').addEventListener('click', async () => {
+        if (!evInst) return; evInst.prompt(); await evInst.userChoice; evInst = null; document.getElementById('installa').hidden = true;
+      });
+      window.addEventListener('appinstalled', () => { document.getElementById('installa').hidden = true; });
+    </script>
   </body>
 </html>
