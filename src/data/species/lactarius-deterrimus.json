@@ -1,0 +1,204 @@
+{
+  "nomeScientifico": "Lactarius deterrimus",
+  "autoreTassonomico": "Gröger",
+  "famiglia": "Russulaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Nei riassunti letti Lactarius deliciosus è trattato come specie distinta e i suoi dati non sono attribuiti a questa specie. Autore e famiglia: l'autore è ricavato dai metadati di due articoli, la famiglia non compare nelle fonti lette e va confermata.",
+  "fontiNota": [
+    "muhlmann2006",
+    "giollant1993",
+    "munzenberger1990",
+    "geng2015",
+    "siric2025",
+    "kula2011"
+  ],
+  "sintesi": "Fungo ectomicorrizico dell'abete rosso, descritto come commestibile negli studi sui metalli; nessun uso tradizionale trovato. Dati solo preclinici: un estratto fenolico frena la proliferazione e la motilità di cellule di cancro gastrico AGS in provetta, e un estratto somministrato per via intraperitoneale riduce glicemia e stress ossidativo in ratti resi diabetici con streptozotocina. La lectina LDetL è stata isolata dal micelio. Nessuno studio sull'uomo. Il rischio documentato riguarda i metalli dell'ambiente di raccolta; nessun avvelenamento trovato.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico; in una foresta mista al limite alpino forma micorrize con l'abete rosso (Picea abies) e, in un'osservazione, anche con Arctostaphylos uva-ursi, il che smentisce in parte la stretta specificità per l'ospite.",
+    "substrato": "Simbionte delle radici di Picea abies; anche di Picea asperata in Cina.",
+    "distribuzione": "Citato in studi condotti in Croazia, Polonia, Turchia, Serbia, Austria e Cina.",
+    "coltivazione": "Nessuna coltivazione commerciale descritta nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da questo derivano gli estratti acquosi, metanolici e fenolici degli studi; la lectina LDetL è stata isolata dal micelio coltivato."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro per la specie nelle fonti lette; i testi classici non sono stati cercati con ricerche dedicate.",
+    "Studi sull'uomo: nessuno trovato. Gli studi sull'animale non riportano il numero di animali.",
+    "Oncologia: l'unico dato è su una linea cellulare gastrica (AGS) in provetta; nessun dato sull'animale con tumore né sull'uomo.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati. Famiglia da confermare.",
+    "Metalli: nei riassunti letti non ci sono valori specifici per la specie.",
+    "Ricerche non completate: interazioni con anticoagulanti e farmaci antidiabetici, allergia, rischio di confusione con altri Lactarius."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Estratto fenolico di L. deterrimus (LDE)",
+        "classe": "Fenoli",
+        "note": "Analizzato in HPLC: il riassunto parla di complessità dei composti senza nominarne uno; in un altro studio l'estratto contiene quantità relativamente piccole di fenoli e flavonoidi.",
+        "fonti": [
+          "krol2021",
+          "grdovic2012"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina LDetL",
+        "classe": "Proteine (lectina)",
+        "note": "Dimero di circa 37.000 Da con due subunità identiche, specifico per residui di beta-D-galattosil(1→3)-D-N-acetilgalattosammina; isolato dal micelio coltivato e presente nella parete cellulare. Nessun effetto sull'uomo studiato.",
+        "fonti": [
+          "giollant1993"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Frazione polisaccaridica acquosa",
+        "classe": "Polisaccaridi",
+        "note": "Nessuna attività antivirale contro l'influenza A/H1N1 nei due ceppi di L. deterrimus studiati.",
+        "fonti": [
+          "vlasenko2021"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Un estratto fenolico (LDE) inibisce proliferazione, attività metabolica e motilità di cellule di cancro gastrico AGS, con effetto citotossico e citostatico, stress ossidativo e calo dell'ATP; sinergia con cisplatino e 5-fluorouracile; effetti minori su fibroblasti gastrici normali. Nessun bersaglio molecolare identificato; marcatori misurati: proliferazione, motilità, stress ossidativo, ATP. Modello: provetta (estratto, dosi non riportate nel riassunto).",
+        "fonti": [
+          "krol2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto, per via intraperitoneale (60 mg/kg al giorno per 4 settimane), riduce glicemia, trigliceridi, emoglobina glicata e prodotti finali della glicazione, migliora lo stress ossidativo e aumenta le cellule beta insulino-positive in ratti con diabete da streptozotocina. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia, trigliceridi, HbA1c, AGE, stress ossidativo. Modello: animale (numero di animali non riportato; estratto non standardizzato).",
+        "fonti": [
+          "mihailovic2015"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con diabete da streptozotocina trattati per via intraperitoneale con l'estratto per 4 settimane (60 mg/kg al giorno): riduzione di glicemia, trigliceridi, HbA1c, proteine glicate e AGE, miglior stato ossidativo e più cellule beta insulino-positive. Numero di animali non riportato.",
+        "fonti": [
+          "mihailovic2015"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con diabete da streptozotocina: estratti di L. deterrimus e di Castanea sativa, singoli o combinati, 60 mg/kg per via intraperitoneale per 4 settimane; protezione di fegato e reni, minor stress ossidativo e glicazione. Il riassunto non separa l'effetto del solo L. deterrimus; numero di animali non riportato.",
+        "fonti": [
+          "jovanovic2017"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule di cancro gastrico AGS: l'estratto fenolico inibisce proliferazione, attività metabolica e motilità, con effetto citotossico e citostatico e sinergia con cisplatino e 5-fluorouracile; effetti minori sui fibroblasti normali.",
+        "fonti": [
+          "krol2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule beta pancreatiche danneggiate da streptozotocina: l'estratto da solo non modifica SOD e catalasi, ma elimina bene l'ossido nitrico; la miscela con Castanea sativa aumenta la vitalità e riduce il danno al DNA.",
+        "fonti": [
+          "grdovic2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico: forte attività antiossidante nei saggi beta-carotene/acido linoleico e DPPH; il risultato contrasta con l'effetto debole o moderato descritto in un altro studio, probabilmente per il diverso metodo di estrazione.",
+        "fonti": [
+          "sarikurkcu2008"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Frazione polisaccaridica acquosa di due ceppi contro il virus influenzale A/H1N1: nessun effetto antivirale; metodo non descritto nel riassunto.",
+        "fonti": [
+          "vlasenko2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Estratti per via intraperitoneale riducono glicemia e stress ossidativo in ratti con diabete da streptozotocina; nessun dato sull'uomo né per via orale.",
+        "fonti": [
+          "mihailovic2015",
+          "jovanovic2017"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un estratto fenolico inibisce proliferazione e motilità di una linea di cancro gastrico in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "krol2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Estratti non standardizzati; composizione non descritta; risultati antiossidanti discordanti tra studi.",
+      "Via intraperitoneale e modello con streptozotocina: non traducibili all'assunzione per bocca.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Descritto come commestibile; nessun avvelenamento trovato. Il rischio documentato riguarda i metalli dell'ambiente di raccolta, senza valori specifici per la specie.",
+    "controindicazioni": [
+      {
+        "testo": "Nessuna controindicazione clinica documentata nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Metalli pesanti (Croazia, Petrova Gora): per cadmio e piombo in quattro funghi selvatici, tra cui questa specie, l'indice di pericolo è inferiore a 1; il valore per la specie non è nel riassunto.",
+        "fonti": [
+          "siric2025"
+        ]
+      },
+      {
+        "testo": "Mercurio in tre specie di Lactarius (L. deliciosus, L. volemus, L. deterrimus): il riassunto dà il valore più alto per L. volemus e non riporta un valore separato per questa specie.",
+        "fonti": [
+          "falandysz2017"
+        ]
+      },
+      {
+        "testo": "Metalli in Turchia (Muğla, vicino a una centrale termica): intervalli di cadmio, piombo, mercurio, selenio, zinco e ferro per 17 specie, tra cui questa; nessun valore specifico per la specie nel riassunto.",
+        "fonti": [
+          "kula2011"
+        ]
+      }
+    ],
+    "note": "Il rischio documentato dipende dall'ambiente di raccolta e non da tossicità propria della specie. L'estratto è stato studiato in provetta insieme a cisplatino e 5-fluorouracile: nessun dato su pazienti, e non è un'indicazione d'uso. Nessun dato sulla tossicità acuta o cronica nell'uomo."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli",
+    "lectine"
+  ],
+  "slug": "lactarius-deterrimus"
+}

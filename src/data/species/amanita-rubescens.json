@@ -1,0 +1,180 @@
+{
+  "nomeScientifico": "Amanita rubescens",
+  "autoreTassonomico": "Pers.",
+  "famiglia": "Amanitaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "blusher"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Amanita rubescens è stata divisa in più specie: il complesso A. rubescens s.l. comprende anche A. cruentilemurum, A. brunneolocularis, A. orsonii, A. aureosubucula, A. novinupta e A. flavorubens, e A. rubescens s.s. indica ora la linea europea e quella asiatica, non presente in America. Gli studi letti usano il nome senza distinguere le linee: a quale entità si riferiscano va verificato caso per caso. La famiglia non compare nei metadati letti ed è da confermare.",
+  "fontiNota": [
+    "quinterocorrales2024",
+    "drewnowska2012",
+    "demkova2025",
+    "zsigmond2023",
+    "chen2024-39417445"
+  ],
+  "sintesi": "Scheda di sicurezza: fungo spesso confuso con specie tossiche, nessun uso medicinale trovato. Contiene la rubescenslisina, proteina emolitica che in provetta rompe le membrane di cellule e liposomi e fa degranulare i mastociti; la forma inattivata al calore non è attiva nel modello a liposomi. Accumula mercurio (e cadmio, rubidio, argento) con fattori di bioconcentrazione alti; in Slovacchia il consumo regolare è giudicato rischioso soprattutto in zone minerarie. Nessuno studio sull'uomo, nessun dato oncologico, nessun caso clinico di intossicazione da questa specie trovato.",
+  "ecologia": {
+    "habitat": "Non documentato nei riassunti letti.",
+    "substrato": "Fungo ectomicorrizico: compare tra le specie micorriziche degli esperimenti su suolo e nei parchi urbani della Romania.",
+    "distribuzione": "La specie in senso stretto ha due popolazioni separate, europea e asiatica, e non è naturalmente presente in America; gli studi sui metalli la riportano in Polonia e Slovacchia.",
+    "coltivazione": "Non documentata nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (cappello e gambo)",
+      "nota": "Analizzati separatamente per metalli e composti; il cappello contiene più acidi organici ed è la parte più attiva nel saggio antiossidante."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Nessun uso tradizionale storico né testo classico trovato. È documentato un consumo alimentare moderno regolare in Slovacchia e in Polonia; i riassunti non indicano la preparazione (certezza media).",
+      "usi": [],
+      "fonti": [
+        "demkova2025",
+        "drewnowska2012"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in testi classici o nella letteratura etnomicologica letta; i testi classici non sono stati cercati con ricerche dedicate.",
+    "Oncologia: nessuno studio su questa specie; la ricerca su citotossicità e attività antitumorale non ha dato risultati pertinenti.",
+    "Studi sull'uomo: nessuno sull'uso medicinale; gli studi sull'uomo riguardano solo la stima di esposizione al mercurio.",
+    "Cottura e preparazione: non confermate dai riassunti letti; lo stesso vale per il contenuto di amatossine della specie (un lavoro colombiano non riporta il valore per A. rubescens nel riassunto).",
+    "Due studi tossicologici sugli animali del 1980 e 1981 (PMID 7245221 e 7378144) non hanno riassunto in PubMed: dosi ed esiti non sono verificabili e non sono usati.",
+    "Nomi comuni in italiano, cinese e giapponese, famiglia, habitat selvatico: non confermati.",
+    "Meccanismi: i dati sulla rubescenslisina riguardano la proteina isolata in provetta, non gli effetti sull'uomo del fungo.",
+    "Ricerche non completate per il limite di richieste a PubMed: anticoagulanti, lectine, citotossicità e antiossidanti specifici."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Rubescenslisina",
+        "classe": "Proteina emolitica (citolisina)",
+        "note": "Rompe le membrane: emolitica, più attiva sui leucociti che sugli eritrociti; in provetta danneggia cuore, fegato e rene isolati di ratto e cavia e fa rilasciare marcatori da liposomi fosfolipidici e sfingomielinici; degranula i mastociti. La forma inattivata al calore non è attiva sui liposomi (test non clinico).",
+        "fonti": [
+          "odenthal1982",
+          "seeger1980",
+          "seegerwachter1981"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acidi organici (ossalico, citrico, malico, fumarico)",
+        "classe": "Acidi organici",
+        "note": "Contenuto totale più alto tra le quattro specie analizzate, concentrato nel cappello; tra i fenoli solo acido p-idrossibenzoico in tracce.",
+        "fonti": [
+          "ribeiro2008a"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti volatili",
+        "classe": "Composti aromatici",
+        "note": "Il profilo cambia con gli stadi di sviluppo; nei cappelli in marcescenza compaiono gli acidi 2-metil e 3-metilbutanoico.",
+        "fonti": [
+          "stefanikova2021"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La rubescenslisina rompe le membrane cellulari: lisi di leucociti ed eritrociti, danno rapido, dipendente dalla dose e quasi irreversibile su cuore, fegato e rene isolati, rilascio di marcatori da liposomi, degranulazione dei mastociti (95% delle cellule distrutto in 5 minuti a 37 °C). Bersagli molecolari: lipidi di membrana (modello a liposomi fosfolipidici e sfingomielinici). Modello: provetta e organi isolati di ratto e cavia (proteina isolata); tossicità, non effetto terapeutico.",
+        "fonti": [
+          "odenthal1982",
+          "seeger1980",
+          "seegerwachter1981"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Rubescenslisina su leucociti umani, cuore isolato di ratto e cavia, ileo di cavia, fegato e rene perfusi: effetti rapidi, dipendenti dalla dose e quasi irreversibili, con poca differenza di sensibilità tra organi e specie.",
+        "fonti": [
+          "odenthal1982"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Mastociti di ratto: con la rubescenslisina il 95% delle cellule è distrutto in 5 minuti a 37 °C; la potenza è in linea con quella emolitica.",
+        "fonti": [
+          "seeger1980"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Liposomi fosfolipidici e sfingomielinici: il rilascio di marcatori è dose-dipendente; la forma inattivata al calore non è attiva.",
+        "fonti": [
+          "seegerwachter1981"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio sull'uomo né oncologico.",
+      "I dati sulla rubescenslisina vengono da proteina isolata in provetta e organi isolati.",
+      "Metalli: valori specifici per specie non sempre nei riassunti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo da non confondere con specie tossiche; i rischi documentati sono lo scambio con A. pantherina, la tossicità in provetta della rubescenslisina e l'accumulo di mercurio e altri metalli. Cottura e contenuto di amatossine non sono confermati dalle fonti lette.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio: nell'avvelenamento da A. pantherina il riassunto dice che questa specie è facilmente scambiata per la commestibile A. rubescens.",
+        "fonti": [
+          "stribrny2012"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Tossicità in provetta della rubescenslisina su membrane, organi isolati e mastociti (vedi meccanismi): dato preclinico, di rilevanza clinica non stabilita.",
+        "fonti": [
+          "odenthal1982",
+          "seeger1980"
+        ]
+      },
+      {
+        "testo": "Mercurio in Polonia settentrionale: fattori di bioconcentrazione mediani 9,5-24 nei cappelli e 6,1-15 negli stipiti.",
+        "fonti": [
+          "rompa2008"
+        ]
+      },
+      {
+        "testo": "Mercurio in Slovacchia: il riassunto conclude che il consumo è rischioso, soprattutto in zone minerarie.",
+        "fonti": [
+          "demkova2025"
+        ]
+      },
+      {
+        "testo": "Cadmio, rubidio, argento e altri metalli nella Foresta Boema: fattori di bioconcentrazione 41 per il cadmio, 27 per il rubidio, 4,8 per l'argento, 2,1 per lo zinco e 1,4 per l'arsenico; secondo gli autori il consumo occasionale non causa effetti negativi.",
+        "fonti": [
+          "krejsa2024"
+        ]
+      }
+    ],
+    "note": "Nessun caso clinico di intossicazione da A. rubescens trovato: i casi trovati riguardano A. pantherina o altre specie. Il rischio da amatossine non è confermato né escluso dai riassunti letti. Il valore del fattore di bioconcentrazione del mercurio nei cappelli in Slovacchia ha nel riassunto unità incoerenti e va verificato nel testo completo."
+  },
+  "termini": [
+    "metaboliti-fungini"
+  ],
+  "slug": "amanita-rubescens"
+}

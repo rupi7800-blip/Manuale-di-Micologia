@@ -1,0 +1,205 @@
+{
+  "nomeScientifico": "Russula cyanoxantha",
+  "autoreTassonomico": "(Schaeff.) Fr.",
+  "famiglia": "Russulaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Russula cyanoxantha var. variata compare in una revisione iraniana con la sola indicazione di commestibilità; il rapporto con la specie non è verificato. Le segnalazioni di avvelenamento nel genere Russula riguardano nei titoli R. subnigricans, specie diversa. La famiglia è dedotta dal titolo di una fonte sui metalli e va confermata.",
+  "fontiNota": [
+    "zhong2025",
+    "badalyan2019",
+    "zsigmond2020",
+    "sarikurkcu2021-33244695",
+    "busuioc2011",
+    "khan2019"
+  ],
+  "sintesi": "Fungo di bosco commestibile, riportato in Cina, Romania, Turchia, Spagna meridionale, Marocco, Iran e India; nessun uso tradizionale trovato. Dati solo preclinici: due polisaccaridi (RCP-I e RCP-II) hanno effetto antiproliferativo su cellule HepG-2 e A549 e immunomodulante su macrofagi RAW264.7 in provetta; da corpi fruttiferi è stato isolato un ceramide nuovo. Nessuno studio sull'uomo né sull'animale. Il rischio documentato è l'accumulo di metalli, che varia con l'ambiente; nessun avvelenamento attribuito alla specie.",
+  "ecologia": {
+    "habitat": "Bosco: raccolte in foreste di Cluj-Napoca (Romania), nel Parco Nazionale di Soğuksu (Turchia), nelle foreste del Marocco e della Spagna meridionale e nel Mazandaran (Iran).",
+    "substrato": "Non documentato nei riassunti letti.",
+    "distribuzione": "Riportata in Cina (fungo commestibile), Romania, Turchia, Spagna meridionale, Marocco, Iran e India (Jharkhand).",
+    "coltivazione": "Non riportata: nessuna fonte letta descrive la coltivazione."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da questo è stato isolato il ceramide; per i polisaccaridi RCP-I e RCP-II la parte del fungo non è dichiarata nel riassunto."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro per la specie nelle fonti lette; i testi classici non sono stati cercati con ricerche dedicate.",
+    "Studi sull'uomo e sull'animale: nessuno trovato. Nessun dato di dose nei riassunti.",
+    "Oncologia: solo effetto antiproliferativo di un polisaccaride su due linee cellulari in provetta.",
+    "Nomi comuni, sinonimi e famiglia: non confermati. Substrato non documentato.",
+    "Letteratura scarsa: 17 fonti, molte che citano la specie solo in un elenco; citazioni senza volume e pagine nei metadati.",
+    "Ricerche sul genere Russula: i casi di avvelenamento trovati (rabdomiolisi, emolisi) riportano nei titoli R. subnigricans e non sono attribuiti a questa specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ceramide di tipo fitosfingosina (2S,3S,4R,2'R)-2-(2'-idrossitetracosanoilammino)ottadecano-1,3,4-triolo",
+        "classe": "Ceramidi",
+        "note": "Composto nuovo isolato dai corpi fruttiferi; struttura determinata con metodi spettroscopici e chimici.",
+        "fonti": [
+          "gao2001"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Epidiossi-ergostadieni ed ergostatrioli",
+        "classe": "Steroidi",
+        "note": "Isolati nello stesso lavoro insieme a inosina, adenina, acido L-piroglutammico, acido fumarico e D-allitolo.",
+        "fonti": [
+          "gao2001"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride RCP-I (15.138 Da)",
+        "classe": "Polisaccaridi",
+        "note": "Fucosio 10,22%, mannosio 24,00%, glucosio 21,33%, galattosio 44,44%; antiproliferativo su HepG-2 e A549, più forte di RCP-II (provetta).",
+        "fonti": [
+          "zhong2025"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride RCP-II (16.455 Da)",
+        "classe": "Polisaccaridi",
+        "note": "Fucosio 11,15%, mannosio 19,64%, glucosio 16,13%, galattosio 53,08%; effetto immunomodulante più forte su RAW264.7 (provetta).",
+        "fonti": [
+          "zhong2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acidi organici (ossalico, citrico, malico, chinico, fumarico)",
+        "classe": "Acidi organici",
+        "note": "Riportati per le nove specie del lavoro; valori per la sola specie non nel riassunto.",
+        "fonti": [
+          "ribeiro2006"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride RCP-I ha effetto antiproliferativo su cellule HepG-2 e A549, più forte di RCP-II. Nessun bersaglio molecolare identificato; marcatori misurati: proliferazione cellulare. Modello: provetta (polisaccaride purificato; parte del fungo non dichiarata; nessun dato di dose nel riassunto).",
+        "fonti": [
+          "zhong2025"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride RCP-II ha effetto immunomodulante più forte di RCP-I su macrofagi RAW264.7. Nessun bersaglio molecolare identificato; marcatori misurati nel riassunto non specificati. Modello: provetta (polisaccaride purificato).",
+        "fonti": [
+          "zhong2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi RCP-I e RCP-II ottenuti con acqua calda e ultrasuoni e purificati: RCP-I più antiproliferativo su cellule HepG-2 e A549; RCP-II più immunomodulante su macrofagi RAW264.7. Nessun dato di dose nel riassunto.",
+        "fonti": [
+          "zhong2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di nove funghi selvatici dell'India: R. cyanoxantha mostra la massima zona di inibizione contro Pseudomonas putida e Microsporum canis (effetto antimicrobico qualitativo); i saggi antiossidanti e sugli enzimi sono riferiti al gruppo, senza un valore per la specie.",
+        "fonti": [
+          "khan2019"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione dei macrofunghi del Mazandaran (Iran): R. cyanoxantha var. variata è elencata tra le specie commestibili, senza effetti medicinali riportati.",
+        "fonti": [
+          "badalyan2019"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride ha effetto antiproliferativo su due linee tumorali in provetta; nessun dato sull'animale né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "zhong2025"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride ha effetto immunomodulante su macrofagi in provetta; nessun dato sull'animale né sull'uomo.",
+        "fonti": [
+          "zhong2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo né sull'animale.",
+      "Dati in provetta su polisaccaridi isolati, non sul fungo intero.",
+      "Nessun dato di dose nei riassunti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Commestibile secondo le fonti; nessun avvelenamento attribuito alla specie. Il rischio documentato è l'accumulo di metalli, variabile con l'ambiente di raccolta.",
+    "controindicazioni": [
+      {
+        "testo": "Nessuna controindicazione specifica trovata nelle fonti lette.",
+        "fonti": []
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Cadmio a Cluj-Napoca: nei campioni urbani 0,39 ± 0,35 mg/kg contro 3,15-14,1 mg/kg nelle foreste; il riassunto indica che la specie passa da accumulatore a escludente di cadmio in città, mentre Cr, Fe, Mn e Ti sono più alti in città. Il testo completo non è stato letto.",
+        "fonti": [
+          "zsigmond2020"
+        ]
+      },
+      {
+        "testo": "Tra otto Russula della Turchia, R. cyanoxantha è sotto i limiti considerati sicuri per il consumo (fanno eccezione R. risigallina, R. olivacea e R. velenovskyi); nessun valore per la specie nel riassunto.",
+        "fonti": [
+          "sarikurkcu2021-33244695"
+        ]
+      },
+      {
+        "testo": "Ferro, zinco e rame nel gruppo di quattro specie (tra cui questa) in Romania: Fe 58,83-340,34, Zn 19,70-99,62 e Cu 5,03-9,37 mg/kg; valori non separati per specie; bioaccumulo basso e traslocazione alta.",
+        "fonti": [
+          "busuioc2011"
+        ]
+      },
+      {
+        "testo": "Su cinque specie commestibili selvatiche, tra cui questa, l'indice di rischio segnala preoccupazione per il mercurio con circa 300 g di funghi freschi al giorno in stagione; il dato è riferito a tutte le specie, non alla sola R. cyanoxantha.",
+        "fonti": [
+          "barea2022"
+        ]
+      }
+    ],
+    "note": "Il rischio documentato dipende dall'ambiente di raccolta e non da tossicità propria della specie. Nessuna allergia riportata nelle fonti lette."
+  },
+  "termini": [
+    "polisaccaridi",
+    "steroli",
+    "metaboliti-fungini"
+  ],
+  "slug": "russula-cyanoxantha"
+}
