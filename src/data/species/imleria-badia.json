@@ -1,0 +1,179 @@
+{
+  "nomeScientifico": "Imleria badia",
+  "autoreTassonomico": "(Fr.) Vizzini",
+  "famiglia": "Boletaceae",
+  "sinonimi": [
+    {
+      "nome": "Boletus badius",
+      "nota": "Nome precedente; molti studi usano ancora questo nome."
+    },
+    {
+      "nome": "Xerocomus badius",
+      "nota": "Nome precedente, usato in vari studi di contaminazione."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "bay bolete",
+      "bay boletus",
+      "bay mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Royoporus badius (Picipes badius) è un poliporo diverso e non un sinonimo: i suoi dati sono esclusi. Imleria floridana e I. pallida sono specie della Florida, distinte da I. badia (europea e nordamericana nord-orientale). Dati di altre specie nei confronti (Boletus edulis, Leccinum scabrum, Xerocomus spadiceus) non sono attribuiti a I. badia.",
+  "fontiNota": [
+    "farid2020",
+    "saniewski2016",
+    "ernst2022",
+    "kala2019",
+    "grzywacz2016",
+    "gasecka2017",
+    "sotek2025",
+    "zajac2015",
+    "galgowska2022",
+    "mleczek2016-27070346",
+    "proskura2017",
+    "skibniewski2025",
+    "harkut2021",
+    "orywal2021",
+    "skrkal2013",
+    "galgowska2012",
+    "galgowska2021-33725544",
+    "kojta2015",
+    "fischer2017",
+    "muszynska2012",
+    "schneider2005"
+  ],
+  "sintesi": "Boleto commestibile ectomicorrizico, molto raccolto in Europa centrale. Non risultano usi tradizionali medicinali, studi sull'uomo, sull'animale o oncologici. In provetta gli estratti riducono l'espressione di COX-2 in macrofagi attivati e contengono acido ascorbico e acido citrico in quantità alte tra tre boleti confrontati. Il profilo di rischio è la contaminazione: mercurio, cadmio, arsenico nei siti inquinati e radiocesio. Un caso raro di allergia alimentare è descritto.",
+  "ecologia": {
+    "habitat": "Bosco di latifoglie e di conifere; raccolto in aree forestali in Polonia, Boemia e Baviera.",
+    "substrato": "Ectomicorriza con alberi (confermata con sequenze ambientali).",
+    "distribuzione": "Soprattutto Nord America nord-orientale ed Europa.",
+    "coltivazione": "Non coltivato; negli studi il micelio è usato in coltura di laboratorio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; cappelli e gambi hanno contaminazioni diverse."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Solo studi di assorbimento di zinco."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; nessun testo classico verificato.",
+    "Oncologia: nessuno studio su I. badia.",
+    "Studi sull'uomo e sull'animale: nessuno.",
+    "Meccanismi: nessun bersaglio molecolare identificato; solo marcatori in cellule di topo.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido ascorbico e acido citrico",
+        "classe": "Vitamine e acidi organici",
+        "note": "Livelli più alti tra I. badia, Boletus edulis e Leccinum scabrum; capacità di catturare il radicale DPPH più forte in I. badia (provetta).",
+        "fonti": [
+          "sotek2025"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido protocatechico, acido caffeico e quercetina",
+        "classe": "Polifenoli",
+        "note": "Gli unici fenoli quantificati su 21 cercati nei corpi fruttiferi; il contenuto fenolico totale è più alto negli esemplari di aree inquinate.",
+        "fonti": [
+          "gasecka2017"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Zinco e indoli",
+        "classe": "Minerali e indoli",
+        "note": "Micelio coltivato su terreno arricchito di zinco: 176,01 mg/100 g di sostanza secca contro circa 12,13 del controllo; assorbimento valutato su cellule Caco-2 dopo digestione simulata.",
+        "fonti": [
+          "kala2019"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acidi grassi",
+        "classe": "Lipidi",
+        "note": "Profilo ricco di polinsaturi, con indici aterogeno e trombogenico bassi, giudicato favorevole (tre specie polacche confrontate).",
+        "fonti": [
+          "galgowska2022"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti di I. badia riducono l'espressione di COX-2 e della PGE2 sintasi nei macrofagi RAW 264.7 attivati da LPS. Nessun bersaglio molecolare identificato; marcatori misurati: espressione di COX-2 e della PGE2 sintasi. Modello: provetta, estratti.",
+        "fonti": [
+          "grzywacz2016"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Macrofagi RAW 264.7 attivati: gli estratti riducono l'espressione di COX-2 e della PGE2 sintasi rispetto al controllo con LPS.",
+        "fonti": [
+          "grzywacz2016"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule Caco-2: assorbimento di zinco e indoli dal micelio dopo digestione simulata.",
+        "fonti": [
+          "kala2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Rilascio di zinco da B. badius in fluidi gastrico e intestinale simulati: la quantità totale media più alta (4,13 mg/100 g) tra tre specie confrontate.",
+        "fonti": [
+          "zajac2015"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Molti dati di gruppo con altre specie.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è la contaminazione; un caso raro di allergia alimentare.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Allergia alimentare rara dopo ingestione di Boletus badius, descritta in una lettera breve; riassunto non disponibile, dettagli non noti.",
+        "fonti": [
+          "fischer2017"
+        ]
+      }
+    ],
+    "note": "Contaminazione (non effetti avversi): arsenico in B. badius fino a 49-450 mg/kg di sostanza secca in siti inquinati contro 0,03-0,37 in siti puliti (mleczek2016-27070346); cadmio 1,44 mg/kg nei cappelli e 2,01 nei gambi (proskura2017); mercurio medio 0,102 mg/kg in funghi di vendita (orywal2021) e più alto nei cappelli che nei gambi (skibniewski2025); radiocesio con media geometrica di 930 Bq/kg di sostanza secca in Repubblica Ceca (skrkal2013) e 11,8 kBq/kg nei cappelli nell'area di Opava, con dose efficace annua massima di 0,102 mSv nel 2011 (harkut2021); residui di DDT e di gamma-HCH presenti ma giudicati bassi (galgowska2012). Una stima di assunzione di mercurio per 300 g a settimana riguarda un'altra specie (X. spadiceus) e non I. badia (kojta2015). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "imleria-badia"
+}

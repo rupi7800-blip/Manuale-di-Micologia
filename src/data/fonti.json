@@ -32340,5 +32340,521 @@
     "pmid": "28229436",
     "verifica": "pubmed",
     "id": "zhou2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Farid A, Franck AR, Bolin J, Garey JR. Expansion of the genus Imleria in North America to include Imleria floridana, sp. nov., and Imleria pallida, comb. nov. Mycologia. 2020;112(2):423-437.",
+    "anno": "2020",
+    "doi": "10.1080/00275514.2019.1685359",
+    "pmid": "32074024",
+    "verifica": "pubmed",
+    "id": "farid2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Saniewski M, Zalewska T, Krasińska G, Szylke N, Wang Y, Falandysz J. (90)Sr in King Bolete Boletus edulis and certain other mushrooms consumed in Europe and China. Sci Total Environ. 2016;543(Pt A):287-294.",
+    "anno": "2016",
+    "doi": "10.1016/j.scitotenv.2015.11.042",
+    "pmid": "26590866",
+    "verifica": "pubmed",
+    "id": "saniewski2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Ernst AL, Reiter G, Piepenbring M, Bässler C. Spatial risk assessment of radiocesium contamination of edible mushrooms - Lessons from a highly frequented recreational area. Sci Total Environ. 2022;807(Pt 2):150861.",
+    "anno": "2022",
+    "doi": "10.1016/j.scitotenv.2021.150861",
+    "pmid": "34634344",
+    "verifica": "pubmed",
+    "id": "ernst2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kała K, Krakowska A, Gdula-Argasinska J, Opoka W, Muszynska B. Assessing the Bioavailability of Zinc and Indole Compounds from Mycelial Cultures of the Bay Mushroom Imleria badia (Agaricomycetes) Using In Vitro Models. Int J Med Mushrooms. 2019;21(4):343-352.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2019030328",
+    "pmid": "31002630",
+    "verifica": "pubmed",
+    "id": "kala2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Grzywacz A, Argasinska JG, Kala K, Opoka W, Muszynska B. Anti-Inflammatory Activity of Biomass Extracts of the Bay Mushroom, Imleria badia (Agaricomycetes), in RAW 264.7 Cells. Int J Med Mushrooms. 2016;18(9):769-779.",
+    "anno": "2016",
+    "doi": "10.1615/IntJMedMushrooms.v18.i9.20",
+    "pmid": "27910769",
+    "verifica": "pubmed",
+    "id": "grzywacz2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gąsecka M, Rzymski P, Mleczek M, Siwulski M, Budzyńska S, Magdziak Z, et al. The relationship between metal composition, phenolic acid and flavonoid content in Imleria badia from non-polluted and polluted areas. J Environ Sci Health B. 2017;52(3):171-177.",
+    "anno": "2017",
+    "doi": "10.1080/03601234.2017.1261541",
+    "pmid": "28121273",
+    "verifica": "pubmed",
+    "id": "gasecka2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zajac M, Muszynska B, Kala K, Sikora A, Opoka W. Popular species of edible mushrooms as a good source of zinc to be released to artificial digestive juices. J Physiol Pharmacol. 2015;66(5):763-9.",
+    "anno": "2015",
+    "pmid": "26579582",
+    "verifica": "pubmed",
+    "id": "zajac2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gałgowska M, Pietrzak-Fiećko R. Evaluation of the Nutritional and Health Values of Selected Polish Mushrooms Considering Fatty Acid Profiles and Lipid Indices. Molecules. 2022;27(19):da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/molecules27196193",
+    "pmid": "36234742",
+    "verifica": "pubmed",
+    "id": "galgowska2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Mleczek M, Niedzielski P, Rzymski P, Siwulski M, Gąsecka M, Kozak L. Variations of arsenic species content in edible Boletus badius growing at polluted sites over four years. J Environ Sci Health B. 2016;51(7):469-76.",
+    "anno": "2016",
+    "doi": "10.1080/03601234.2016.1159459",
+    "pmid": "27070346",
+    "verifica": "pubmed",
+    "id": "mleczek2016-27070346"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Proskura N, Podlasińska J, Skopicz-Radkiewicz L. Chemical composition and bioaccumulation ability of Boletus badius (Fr.) Fr. collected in western Poland. Chemosphere. 2017;168:106-111.",
+    "anno": "2017",
+    "doi": "10.1016/j.chemosphere.2016.10.003",
+    "pmid": "27776228",
+    "verifica": "pubmed",
+    "id": "proskura2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Skibniewski M, Skibniewski B, Lasocka I, Skibniewska E. The Assessment of Mercury Concentrations in Two Species of Edible Forest Mushrooms, Aureoboletus projectellus and Imleria badia, and Their Impact on Consumers' Health. Foods. 2025;14(4):da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/foods14040631",
+    "pmid": "40002075",
+    "verifica": "pubmed",
+    "id": "skibniewski2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Harkut O, Alexa P, Uhlář R. Radiocaesium Contamination of Mushrooms at High- and Low-Level Chernobyl Exposure Sites and Its Consequences for Public Health. Life (Basel). 2021;11(12):da-verificare.",
+    "anno": "2021",
+    "doi": "10.3390/life11121370",
+    "pmid": "34947901",
+    "verifica": "pubmed",
+    "id": "harkut2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Orywal K, Socha K, Nowakowski P, Zoń W, Kaczyński P, Mroczko B, et al. Health risk assessment of exposure to toxic elements resulting from consumption of dried wild-grown mushrooms available for sale. PLoS One. 2021;16(6):e0252834.",
+    "anno": "2021",
+    "doi": "10.1371/journal.pone.0252834",
+    "pmid": "34161345",
+    "verifica": "pubmed",
+    "id": "orywal2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Škrkal J, Rulík P, Fantínová K, Burianová J, Helebrant J. Long-term 137Cs activity monitoring of mushrooms in forest ecosystems of the Czech Republic. Radiat Prot Dosimetry. 2013;157(4):579-84.",
+    "anno": "2013",
+    "doi": "10.1093/rpd/nct172",
+    "pmid": "23838098",
+    "verifica": "pubmed",
+    "id": "skrkal2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Gałgowska M, Pietrzak-Fiećko R, Felkner-Poźniakowska B. Assessment of the chlorinated hydrocarbons residues contamination in edible mushrooms from the North-Eastern part of Poland. Food Chem Toxicol. 2012;50(11):4125-9.",
+    "anno": "2012",
+    "doi": "10.1016/j.fct.2012.07.039",
+    "pmid": "22889896",
+    "verifica": "pubmed",
+    "id": "galgowska2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Gałgowska M, Pietrzak-Fiećko R. The level of selected organochlorine compounds residues in popular edible mushrooms from north-eastern Poland. Food Chem. 2021;353:129441.",
+    "anno": "2021",
+    "doi": "10.1016/j.foodchem.2021.129441",
+    "pmid": "33725544",
+    "verifica": "pubmed",
+    "id": "galgowska2021-33725544"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Kojta AK, Zhang J, Wang Y, Li T, Saba M, Falandysz J. Mercury contamination of fungi genus Xerocomus in the Yunnan province in China and the region of Europe. J Environ Sci Health A Tox Hazard Subst Environ Eng. 2015;50(13):1342-50.",
+    "anno": "2015",
+    "doi": "10.1080/10934529.2015.1059108",
+    "pmid": "26251972",
+    "verifica": "pubmed",
+    "id": "kojta2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Fischer T, Eberlein B, Brockow K, Ollert M, Ring J, Darsow U. Rare Ingestive Food Allergy to Mushroom Boletus badius. Acta Derm Venereol. 2017;97(9):1134-1135.",
+    "anno": "2017",
+    "doi": "10.2340/00015555-2721",
+    "pmid": "28597023",
+    "verifica": "pubmed",
+    "id": "fischer2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Muszyńska B, Sułkowska-Ziaja K. Analysis of indole compounds in edible Basidiomycota species after thermal processing. Food Chem. 2012;132(1):455-9.",
+    "anno": "2012",
+    "doi": "10.1016/j.foodchem.2011.11.021",
+    "pmid": "26434315",
+    "verifica": "pubmed",
+    "id": "muszynska2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Strumińska-Parulska DI, Szymańska K, Krasińska G, Skwarzec B, Falandysz J. Determination of 210Po and 210Pb in red-capped scaber (Leccinum aurantiacum): bioconcentration and possible related dose assessment. Environ Sci Pollut Res Int. 2016;23(22):22606-22613.",
+    "anno": "2016",
+    "doi": "10.1007/s11356-016-7473-8",
+    "pmid": "27557963",
+    "verifica": "pubmed",
+    "id": "struminska2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Kowalewska I, Nnorom IC, Drewnowska M, Jarzyńska G. Mercury in Red Aspen Boletes (Leccinum aurantiacum) mushrooms and the soils. J Environ Sci Health A Tox Hazard Subst Environ Eng. 2012;47(11):1695-700.",
+    "anno": "2012",
+    "doi": "10.1080/10934529.2012.687277",
+    "pmid": "22702831",
+    "verifica": "pubmed",
+    "id": "falandysz2012-22702831"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J. Mercury in mushrooms and soil of the Tarnobrzeska Plain, south-eastern Poland. J Environ Sci Health A Tox Hazard Subst Environ Eng. 2002;37(3):343-52.",
+    "anno": "2002",
+    "doi": "10.1081/ese-120002833",
+    "pmid": "11929073",
+    "verifica": "pubmed",
+    "id": "falandysz2002-11929073"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Falandysz J, Lipka K, Danisiewicz D, Frankowska A, Apanasewicz D, Zurańska B, et al. [Content of mercury in edible mushrooms on the terrains of Morag and Lukta]. Rocz Panstw Zakl Hig. 2000;51(4):345-51.",
+    "anno": "2000",
+    "pmid": "11286085",
+    "verifica": "pubmed",
+    "id": "falandysz2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Szymańska K, Falandysz J, Skwarzec B, Strumińska-Parulska D. 210Po and 210Pb in forest mushrooms of genus Leccinum and topsoil from northern Poland and its contribution to the radiation dose. Chemosphere. 2018;213:133-140.",
+    "anno": "2018",
+    "doi": "10.1016/j.chemosphere.2018.09.022",
+    "pmid": "30216813",
+    "verifica": "pubmed",
+    "id": "szymanska2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Szymańska K, Strumińska-Parulska D, Falandysz J. Uranium (234U, 238U) and thorium (230Th, 232Th) in mushrooms of genus Leccinum and Leccinellum and the potential effective ionizing radiation dose assessment for human. Chemosphere. 2020;250:126242.",
+    "anno": "2020",
+    "doi": "10.1016/j.chemosphere.2020.126242",
+    "pmid": "32088620",
+    "verifica": "pubmed",
+    "id": "szymanska2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Brzezicha-Cirocka J, Mędyk M, Falandysz J, Szefer P. Bio- and toxic elements in edible wild mushrooms from two regions of potentially different environmental conditions in eastern Poland. Environ Sci Pollut Res Int. 2016;23(21):21517-21522.",
+    "anno": "2016",
+    "doi": "10.1007/s11356-016-7371-0",
+    "pmid": "27510166",
+    "verifica": "pubmed",
+    "id": "brzezicha2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Brzezicha-Cirocka J, Grembecka M, Grochowska I, Falandysz J, Szefer P. Elemental composition of selected species of mushrooms based on a chemometric evaluation. Ecotoxicol Environ Saf. 2019;173:353-365.",
+    "anno": "2019",
+    "doi": "10.1016/j.ecoenv.2019.02.036",
+    "pmid": "30784799",
+    "verifica": "pubmed",
+    "id": "brzezicha2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Mleczek M, Siwulski M, Stuper-Szablewska K, Sobieralski K, Magdziak Z, Goliński P. Accumulation of elements by edible mushroom species II. A comparison of aluminium, barium and nutritional element contents. J Environ Sci Health B. 2013;48(4):308-17.",
+    "anno": "2013",
+    "doi": "10.1080/03601234.2013.743799",
+    "pmid": "23374050",
+    "verifica": "pubmed",
+    "id": "mleczek2013-23374050"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Den Bakker HC, Zuccarello GC, Kuyper TW, Noordeloos ME. Evolution and host specificity in the ectomycorrhizal genus Leccinum. New Phytol. 2004;163(1):201-215.",
+    "anno": "2004",
+    "doi": "10.1111/j.1469-8137.2004.01090.x",
+    "pmid": "33873790",
+    "verifica": "pubmed",
+    "id": "denbakker2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pedneault K, Angers P, Gosselin A, Tweddell RJ. Fatty acid composition of lipids from mushrooms belonging to the family Boletaceae. Mycol Res. 2006;110(Pt 10):1179-83.",
+    "anno": "2006",
+    "doi": "10.1016/j.mycres.2006.05.006",
+    "pmid": "16959482",
+    "verifica": "pubmed",
+    "id": "pedneault2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pietrzak-Fiećko R, Gałgowska M, Falandysz J. Impact of Mushrooms' Vegetative Places and Morphological Parts of a Fruiting Body on the Fatty Acids Profile of Wild Leccinum aurantiacum and Leccinum versipelle. Chem Biodivers. 2020;17(4):e2000032.",
+    "anno": "2020",
+    "doi": "10.1002/cbdv.202000032",
+    "pmid": "32125078",
+    "verifica": "pubmed",
+    "id": "pietrzak2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Radzki W, Sławińska A, Jabłońska-Ryś E, Gustaw W. Antioxidant capacity and polyphenolic content of dried wild edible mushrooms from Poland. Int J Med Mushrooms. 2014;16(1):65-75.",
+    "anno": "2014",
+    "doi": "10.1615/intjmedmushr.v16.i1.60",
+    "pmid": "24940905",
+    "verifica": "pubmed",
+    "id": "radzki2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Radzki W, Sławińska A, Skrzypczak K, Michalak-Majewska M. The Impact of Drying of Wild-Growing Mushrooms on the Content and Antioxidant Capacity of Water-Soluble Polysaccharides. Int J Med Mushrooms. 2019;21(4):393-400.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2019030345",
+    "pmid": "31002634",
+    "verifica": "pubmed",
+    "id": "radzki2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hrselová H, Soukupová L, Gryndler M. Humic acid-like material from sewage sludge stimulates culture growth of ectomycorrhizal fungi in vitro. Folia Microbiol (Praha). 2007;52(6):627-30.",
+    "anno": "2007",
+    "doi": "10.1007/BF02932192",
+    "pmid": "18450225",
+    "verifica": "pubmed",
+    "id": "hrselova2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gzogian LA, Proskuriakov MT, Ievleva EV, Valueva TA. [Trypsin-like proteinases and trypsin inhibitors in fruiting bodies of higher fungi]. Prikl Biokhim Mikrobiol. 2005;41(6):612-5.",
+    "anno": "2005",
+    "pmid": "16358748",
+    "verifica": "pubmed",
+    "id": "gzogian2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang F, Zhao C, Huang X, Guo Y, Zheng J, Zhang Z, et al. Assessing the suitability of boiling in the boletus species: a multimodal analysis of texture, flavor, and volatile profiles. Food Chem X. 2025;31:103090.",
+    "anno": "2025",
+    "doi": "10.1016/j.fochx.2025.103090",
+    "pmid": "41140609",
+    "verifica": "pubmed",
+    "id": "zhang2025-41140609"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Chwaluk P. [Rhabdomyolysis as an unspecyfic symptom of mushroom poisoning--a case report]. Przegl Lek. 2013;70(8):684-6.",
+    "anno": "2013",
+    "pmid": "24466721",
+    "verifica": "pubmed",
+    "id": "chwaluk2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Alanne AL, Issakainen J, Pihlaja K, Jokioja J, Sinkkonen J. Metabolomic discrimination of the edible mushrooms Kuehneromyces mutabilis and Hypholoma capnoides (Strophariaceae, Agaricales) by NMR spectroscopy. Z Naturforsch C J Biosci. 2019;74(7-8):201-210.",
+    "anno": "2019",
+    "doi": "10.1515/znc-2018-0214",
+    "pmid": "31199781",
+    "verifica": "pubmed",
+    "id": "alanne2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Tian EJ, Matheny PB. A phylogenetic assessment of Pholiota and the new genus Pyrrhulomyces. Mycologia. 2021;113(1):146-167.",
+    "anno": "2021",
+    "doi": "10.1080/00275514.2020.1816067",
+    "pmid": "33175650",
+    "verifica": "pubmed",
+    "id": "tian2021-33175650"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Vanyolos A, Kovacs B, Bozsity N, Zupko I, Hohmann J. Antiproliferative Activity of Some Higher Mushrooms from Hungary against Human Cancer Cell Lines. Int J Med Mushrooms. 2015;17(12):1145-9.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i12.40",
+    "pmid": "26854101",
+    "verifica": "pubmed",
+    "id": "vanyolos2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Orban A, Jerschow JJ, Birk F, Suarez C, Schnell S, Rühl M. Effect of bacterial volatiles on the mycelial growth of mushrooms. Microbiol Res. 2023;266:127250.",
+    "anno": "2023",
+    "doi": "10.1016/j.micres.2022.127250",
+    "pmid": "36343596",
+    "verifica": "pubmed",
+    "id": "orban2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Belmondo S, Daghino S, Miyauchi S, Chiapello M, Shelest E, Bortolot M, Kohler A, Jacob C, Perotto S, Martino E. Polyketide synthase gene clusters in the ericoid mycorrhizal fungus Oidiodendron maius: genome-wide prediction, expression profiling, and functional characterization of knockout mutants. Front Plant Sci. 2026;17:1924430.",
+    "anno": "2026",
+    "doi": "10.3389/fpls.2026.1924430",
+    "pmid": "42818742",
+    "verifica": "pubmed",
+    "id": "belmondo2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jafari T, Alanne AL, Issakainen J, Pihlaja K, Sinkkonen J. Suitability of dried herbarium specimens for NMR metabolomics of mushrooms. A comparison of four species of the genera Kuehneromyces and Hypholoma (Strophariaceae). Fungal Biol. 2018;122(2-3):138-146.",
+    "anno": "2018",
+    "doi": "10.1016/j.funbio.2017.11.007",
+    "pmid": "29458717",
+    "verifica": "pubmed",
+    "id": "jafari2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zhang AQ, Liu YX, Sun HJ, Tarafder E, Chen HL, Xu JZ. Morphology and multigene phylogeny reveal a new species of Kuehneromyces from Xizang, China. BMC Microbiol. 2026;26(1):da-verificare.",
+    "anno": "2026",
+    "doi": "10.1186/s12866-026-05249-4",
+    "pmid": "42393514",
+    "verifica": "pubmed",
+    "id": "zhang2026-42393514"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cao B, Yang WQ, Feng HY, He MQ, Li JX, Zhao RL, Phurbu D. Taxonomic diversity and psilocybin detection in \"superfamily\" Strophariacea from China, with descriptions of two new species. IMA Fungus. 2026;17:e204344.",
+    "anno": "2026",
+    "doi": "10.3897/imafungus.17.204344",
+    "pmid": "43101472",
+    "verifica": "pubmed",
+    "id": "cao2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang L, Hou Y. Determination of trace elements in anti-influenza virus mushrooms. Biol Trace Elem Res. 2011;143(3):1799-807.",
+    "anno": "2011",
+    "doi": "10.1007/s12011-011-8986-0",
+    "pmid": "21301988",
+    "verifica": "pubmed",
+    "id": "wang2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Argiroff WA, Zak DR, Upchurch RA, Salley SO, Grandy AS. Anthropogenic N deposition alters soil organic matter biochemistry and microbial communities on decaying fine roots. Glob Chang Biol. 2019;25(12):4369-4382.",
+    "anno": "2019",
+    "doi": "10.1111/gcb.14770",
+    "pmid": "31314956",
+    "verifica": "pubmed",
+    "id": "argiroff2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zorn H, Langhoff S, Scheibner M, Berger RG. Cleavage of beta,beta-carotene to flavor compounds by fungi. Appl Microbiol Biotechnol. 2003;62(4):331-6.",
+    "anno": "2003",
+    "doi": "10.1007/s00253-003-1309-4",
+    "pmid": "12719936",
+    "verifica": "pubmed",
+    "id": "zorn2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dou Y, Yao Q, Li Z, Zhai X, Wang LA, Lv J, Zhang J. Purification and biochemical characterization of laccase from Kuehneromyces mutabilis. 3 Biotech. 2025;15(10):336.",
+    "anno": "2025",
+    "doi": "10.1007/s13205-025-04512-1",
+    "pmid": "40951877",
+    "verifica": "pubmed",
+    "id": "dou2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gramss G, Voigt KD. Basidiospores from Wood-Decay Fungi Transform Laccase Substrates in the Absence of Glucose and Nitrogen Supplements. J Fungi (Basel). 2020;6(2):62.",
+    "anno": "2020",
+    "doi": "10.3390/jof6020062",
+    "pmid": "32423046",
+    "verifica": "pubmed",
+    "id": "gramss2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sack U, Heinze TM, Deck J, Cerniglia CE, Martens R, Zadrazil F, Fritsche W. Comparison of phenanthrene and pyrene degradation by different wood-decaying fungi. Appl Environ Microbiol. 1997;63(10):3919-25.",
+    "anno": "1997",
+    "doi": "10.1128/aem.63.10.3919-3925.1997",
+    "pmid": "9327556",
+    "verifica": "pubmed",
+    "id": "sack1997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gramss G, Voigt KD. Clues for regulatory processes in fungal uptake and transfer of minerals to the basidiospore. Biol Trace Elem Res. 2013;154(1):140-9.",
+    "anno": "2013",
+    "doi": "10.1007/s12011-013-9719-3",
+    "pmid": "23761201",
+    "verifica": "pubmed",
+    "id": "gramss2013"
   }
 ]

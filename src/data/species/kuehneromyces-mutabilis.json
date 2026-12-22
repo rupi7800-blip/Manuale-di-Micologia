@@ -1,0 +1,138 @@
+{
+  "nomeScientifico": "Kuehneromyces mutabilis",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Strophariaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "sheathed woodtuft"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Kuehneromicine A e B provengono da un Kuehneromyces non identificato come K. mutabilis e non sono attribuite alla specie. Nello studio sull'animale con estratti antinfluenzali la specie è parte di un gruppo.",
+  "fontiNota": [
+    "alanne2019",
+    "tian2021-33175650",
+    "vanyolos2015",
+    "bisht2024",
+    "orban2023",
+    "belmondo2026",
+    "jafari2018",
+    "zhang2026-42393514",
+    "cao2026",
+    "wang2011",
+    "argiroff2019",
+    "gramss2013"
+  ],
+  "sintesi": "Fungo del legno, coltivabile e descritto come commestibile. Non risultano usi tradizionali, studi sull'uomo né dati di tossicità. In provetta un estratto è tra i tre più antiproliferativi su quattro linee tumorali umane tra 16 basidiomiceti (valori non letti); sono caratterizzati una laccasi e la conversione del beta-carotene in diidroattinidiolide. Nessuna psilocibina è stata rilevata nel genere.",
+  "ecologia": {
+    "habitat": "Fungo che cresce su legno; habitat selvatico non descritto nei riassunti letti.",
+    "substrato": "Legno: coltivato su tronchi di faggio (Fagus sylvatica); fungo lignicolo.",
+    "distribuzione": "Non documentata nei riassunti letti.",
+    "coltivazione": "Specie coltivabile, descritta come commestibile."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; fonte degli estratti."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Fonte della laccasi e delle conversioni studiate."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; testi classici non cercati.",
+    "Oncologia: un solo studio in provetta su estratti, senza valori letti.",
+    "Meccanismi: nessun meccanismo né bersaglio molecolare identificato.",
+    "Studi sull'uomo: nessuno. Studi sull'animale: uno solo, su un gruppo di funghi, non attribuibile.",
+    "Tossicità, avvelenamento, commestibilità ed etnomicologia: ricerca incompleta per il limite di richieste a PubMed.",
+    "Nomi comuni in italiano, cinese e giapponese; autore tassonomico: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Diidroattinidiolide",
+        "classe": "Norisoprenoide",
+        "note": "Unico prodotto di conversione del beta-carotene in coltura sommersa; studio di provetta sull'aroma.",
+        "fonti": [
+          "zorn2003"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi Kmlac (circa 70 kDa)",
+        "classe": "Enzima",
+        "note": "Purificata dalla coltura; ottimo a 60 °C e pH 4,0; inibita da DTT, L-cisteina e fenolo; decolora coloranti.",
+        "fonti": [
+          "dou2025"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi e organici di 16 basidiomiceti su cellule HeLa, A431, A2780 e MCF7: K. mutabilis è tra le tre specie con maggiore attività antiproliferativa; valori numerici non letti nel riassunto.",
+        "fonti": [
+          "vanyolos2015"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Le spore germinano in acqua e in soluzioni senza azoto e rilasciano laccasi che trasformano guaiacolo e ABTS.",
+        "fonti": [
+          "gramss2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Mineralizza il fenantrene (4,3% in coltura liquida, 5,0% su paglia) e il pirene (1,4% e 6,7%) in 63 giorni: studio di bonifica ambientale.",
+        "fonti": [
+          "sack1997"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti antiproliferativi su linee tumorali umane in provetta, in un confronto di 16 funghi; valori non letti; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "vanyolos2015"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Riassunti senza valori numerici.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità trovato; la ricerca sulla tossicità è incompleta.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Nessuna fonte letta descrive avvelenamento da K. mutabilis. Nessuna psilocibina rilevata in campioni del genere Kuehneromyces (cao2026; numero di campioni della specie non letto). Basidiomi coltivati su legno di faggio in suoli arricchiti di metalli hanno metalli essenziali e non essenziali simili a quelli delle colture comuni (gramss2013). Rischio di scambio con altre Strophariaceae (Hypholoma capnoides e H. fasciculare, confrontate in alanne2019 e jafari2018) non trattato nelle fonti. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini"
+  ],
+  "slug": "kuehneromyces-mutabilis"
+}

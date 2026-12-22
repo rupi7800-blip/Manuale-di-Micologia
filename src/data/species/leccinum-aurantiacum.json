@@ -1,0 +1,136 @@
+{
+  "nomeScientifico": "Leccinum aurantiacum",
+  "autoreTassonomico": "(Bull.) Gray",
+  "famiglia": "Boletaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "red-capped scaber",
+      "red aspen bolete"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Leccinum rufum compare in alcuni studi come nome di un taxon distinto, senza chiarire il rapporto con L. aurantiacum: non è registrato come sinonimo. In un altro studio l'autorità è citata come (Fr.) Sing. I casi di intossicazione con funghi del genere Leccinum, senza indicazione della specie, non sono attribuiti a L. aurantiacum.",
+  "fontiNota": [
+    "struminska2016",
+    "falandysz2012-22702831",
+    "falandysz2002-11929073",
+    "falandysz2004",
+    "falandysz2000",
+    "szymanska2018",
+    "szymanska2020",
+    "perevolotskaia2014",
+    "brzezicha2016",
+    "brzezicha2019",
+    "mleczek2013-23374050",
+    "denbakker2004",
+    "pedneault2006",
+    "pietrzak2020",
+    "radzki2014",
+    "radzki2019",
+    "hrselova2007",
+    "gzogian2005",
+    "zhang2025-41140609",
+    "chwaluk2013",
+    "bakaitis2025",
+    "budau2026"
+  ],
+  "sintesi": "Boleto commestibile ectomicorrizico con molte essenze arboree, studiato soprattutto per l'accumulo di mercurio e di radionuclidi. Non risultano usi tradizionali, studi sull'uomo, sull'animale o oncologici sulla specie; una rassegna del genere riporta attività antiossidante, immunomodulante e antitumorale sperimentale senza separare le specie. Il rischio è ambientale: con 300 g di cappelli freschi il mercurio può raggiungere il 186% della dose giornaliera di riferimento in un sito polacco.",
+  "ecologia": {
+    "habitat": "Foreste boreali e temperate; raccolto nel nord e nel sud-est della Polonia.",
+    "substrato": "Ectomicorriza con un'ampia gamma di ospiti arborei, caso raro nel genere, in cui la maggior parte delle specie è specifica per l'ospite.",
+    "distribuzione": "Il genere è diffuso nelle regioni boreali, temperate e mediterranee; la specie è stata studiata soprattutto in Polonia.",
+    "coltivazione": "Nessun dato letto."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento; cappelli e gambi hanno contenuti diversi di metalli."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette.",
+    "Oncologia: la rassegna del genere Leccinum (293 pubblicazioni) non separa i dati per L. aurantiacum; nessuno studio sulla specie.",
+    "Studi sull'uomo e sull'animale: nessuno.",
+    "Meccanismi: nessun meccanismo né bersaglio molecolare sulla specie.",
+    "Nomi comuni in italiano, cinese e giapponese; sinonimia con L. rufum: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Lipidi non polari",
+        "classe": "Lipidi",
+        "note": "Contenuto più basso insieme a Boletus erythropus tra 11 specie di Boletaceae: 2,0% del peso secco contro un massimo di 5,4%.",
+        "fonti": [
+          "pedneault2006"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Inibitori della tripsina",
+        "classe": "Proteine",
+        "note": "Tra le Boletaceae con la più alta attività nei corpi fruttiferi (dato di provetta, senza effetti su organismi).",
+        "fonti": [
+          "gzogian2005"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi idrosolubili",
+        "classe": "Polisaccaridi",
+        "note": "Intervallo 36,3-105,9 mg/g di sostanza secca su cinque specie, tra cui L. aurantiacum: il valore della specie non è separato.",
+        "fonti": [
+          "radzki2019"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Rassegna del genere Leccinum su 293 pubblicazioni: proteine, polisaccaridi, polifenoli e peptidi con attività antiossidante, immunomodulante e antitumorale dimostrata in studi sperimentali; dati non separati per L. aurantiacum.",
+        "fonti": [
+          "budau2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Capacità antiossidante (DPPH e FRAP) di estratti di sei specie essiccate, L. aurantiacum incluso; il valore della specie non è nel riassunto.",
+        "fonti": [
+          "radzki2014"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio clinico o su animali.",
+      "Dati spesso di gruppo.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun caso clinico attribuito alla specie; il rischio documentato è l'accumulo di mercurio e radionuclidi.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): mercurio nei cappelli 0,27-1,3 µg/g di peso secco, fattore di bioconcentrazione 130 ± 66 e 110 ± 13 in due siti; un pasto di 300 g di cappelli freschi darebbe 8,1 µg di mercurio (39% della dose giornaliera di riferimento) in un sito e 39 µg (186%) nell'altro (falandysz2012-22702831). Polonio-210 e piombo-210 sono stati misurati nel genere (szymanska2018, szymanska2020). Un caso di rabdomiolisi in un uomo di 57 anni dopo consumo ripetuto di grandi quantità di Leccinum e Boletus stufati (chwaluk2013) e due persone malate dopo funghi presunti Leccinum del complesso Boletus edulis (bakaitis2025) riguardano il genere o specie non identificate: non sono attribuiti a L. aurantiacum. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "polisaccaridi"
+  ],
+  "slug": "leccinum-aurantiacum"
+}
