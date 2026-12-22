@@ -194,7 +194,7 @@
         ]
       },
       {
-        "testo": "Osso: l'antcina K (triterpenoide isolato) sopprime la formazione degli osteoclasti da RANKL e riduce il riassorbimento osseo alveolare. Bersagli molecolari: via FAK-PI3K (inibita); rapporto RANKL/OPG (marcatore). Modello: provetta e ratti con periodontite da legatura, composto isolato.",
+        "testo": "Osso: l'antcina K (triterpenoide isolato) sopprime la formazione degli osteoclasti da RANKL e riduce il riassorbimento osseo alveolare. Bersagli molecolari: via FAK-PI3K (inibita); rapporto RANKL/OPG (marcatore). Modello: provetta e ratti con parodontite da legatura, composto isolato.",
         "fonti": [
           "wu2026-42689030"
         ]
@@ -303,7 +303,7 @@
       {
         "area": "osteoarticolare",
         "livello": "preclinica",
-        "sintesi": "Un estratto previene la perdita ossea in ratte ovariectomizzate e inibisce gli osteoclasti da RANKL; due composti isolati (antroquinonolo e antcina K) ne riducono formazione e riassorbimento in provetta e nella parodontite del ratto. Nessuno studio sull'uomo.",
+        "sintesi": "Un estratto previene la perdita ossea in ratte ovariectomizzate e inibisce gli osteoclasti da RANKL; due composti isolati (4-acetilantroquinonolo B e antcina K) ne riducono formazione e riassorbimento in provetta e nella parodontite del ratto. Nessuno studio sull'uomo.",
         "fonti": [
           "pochun2024",
           "wu2020b",
@@ -317,7 +317,7 @@
       "Gli studi di laboratorio sull'antroquinonolo sono su roditori o cellule; nessuna dose umana stabilita.",
       "I prodotti commerciali (micelio, Golden-Antrodia, MB-6) non coincidono con il fungo selvatico.",
       "Una ricerca in PubMed su epatotossicità non ha trovato segnalazioni umane.",
-      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

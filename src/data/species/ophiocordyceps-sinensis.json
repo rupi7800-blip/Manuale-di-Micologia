@@ -263,7 +263,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Estratto (riportato come Cordyceps sinensis), 100-500 mg/kg/die per 8 settimane in ratti con sospensione degli arti: previene la perdita ossea da disuso e il peggioramento della microarchitettura trabecolare, riduce i marcatori del turnover osseo.",
+        "sintesi": "Estratto (riportato come Cordyceps sinensis), 100, 300 o 500 mg/kg/die per 8 settimane (effetto alle dosi più alte) in ratti con sospensione degli arti: previene la perdita ossea da disuso e il peggioramento della microarchitettura trabecolare, riduce i marcatori del turnover osseo.",
         "fonti": [
           "qi2012"
         ]
@@ -349,7 +349,7 @@
       {
         "area": "osteoarticolare",
         "livello": "preclinica",
-        "sintesi": "Estratti, isoflavoni e un peptide di C. sinensis (nome storico di O. sinensis) riducono la perdita ossea e i marcatori di riassorbimento in ratti ovariectomizzati, diabetici o con sospensione degli arti; un estratto inibisce gli osteoclasti in provetta. Il materiale non è distinto tra corpo fruttifero e micelio coltivato nei riassunti; nessuno studio sull'uomo.",
+        "sintesi": "Estratti, isoflavoni e un peptide purificato di C. sinensis (frazioni, non il fungo intero) (nome storico di O. sinensis) riducono la perdita ossea e i marcatori di riassorbimento in ratti ovariectomizzati, diabetici o con sospensione degli arti; un estratto inibisce gli osteoclasti in provetta. Il materiale non è distinto tra corpo fruttifero e micelio coltivato nei riassunti; nessuno studio sull'uomo.",
         "fonti": [
           "mizuha2007",
           "qi2012",
@@ -363,7 +363,7 @@
       "I prodotti fermentati (Bailing, Jinshuibao, Zhiling) non coincidono con il fungo selvatico: i risultati non si trasferiscono automaticamente.",
       "Mancano studi con esiti clinici duri (progressione renale, mortalità, eventi cardiovascolari).",
       "La nomenclatura «Cordyceps» comprende organismi diversi e rende ambigua la lettura di parte della letteratura.",
-      "Osso: gli studi usano il nome Cordyceps sinensis e non distinguono sempre corpo fruttifero, micelio coltivato e prodotti arricchiti; Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: gli studi usano il nome Cordyceps sinensis e non distinguono sempre corpo fruttifero, micelio coltivato e prodotti arricchiti; nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

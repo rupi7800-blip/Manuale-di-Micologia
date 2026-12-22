@@ -190,10 +190,16 @@
         ]
       },
       {
-        "testo": "Osso: l'estratto del corpo fruttifero aumenta ALP e osteocalcina negli osteoblasti e riduce le cellule TRAP-positive e le aree di riassorbimento; i bersagli molecolari non sono nel riassunto. L'ergosterolo perossido (composto isolato) inibisce la differenziazione osteoclastica fino al 62% a 1,0 µg/mL. Modello: provetta e animali ovariectomizzati.",
+        "testo": "Osso: l'estratto del corpo fruttifero aumenta ALP e osteocalcina negli osteoblasti e riduce le cellule TRAP-positive e le aree di riassorbimento; Bersagli molecolari: Runx2 e osteoprotegerina (OPG, secreta dagli osteoblasti); marcatori misurati: ALP, osteocalcina e cellule TRAP-positive. L'ergosterolo perossido (composto isolato) inibisce la differenziazione osteoclastica fino al 62% a 1,0 µg/mL. Modello: provetta e animali ovariectomizzati.",
         "fonti": [
           "kim2006-16359759",
           "yokoyama2012"
+        ]
+      },
+      {
+        "testo": "Osso: l'estratto etanolico del corpo fruttifero mostra attività estrogenica in cellule MCF-7, bloccata dall'antagonista ICI 182.780. Bersaglio molecolare: recettore degli estrogeni (dedotto dal blocco con l'antagonista). Modello: provetta e ratte ovariectomizzate.",
+        "fonti": [
+          "shimizu2006"
         ]
       }
     ],
@@ -347,7 +353,7 @@
       {
         "area": "osteoarticolare",
         "livello": "preclinica",
-        "sintesi": "Estratto e un composto isolato riducono gli osteoclasti in provetta e uno studio nel ratto mostra prevenzione della perdita ossea, ma un altro studio nel ratto non trova effetti: risultati discordanti, nessuno studio sull'uomo.",
+        "sintesi": "Estratto e un composto isolato riducono gli osteoclasti in provetta e due studi su roditori mostrano prevenzione della perdita ossea, ma uno studio nel ratto non trova effetti: risultati discordanti, nessuno studio sull'uomo.",
         "fonti": [
           "kim2006-16359759",
           "shimizu2006",
@@ -362,7 +368,7 @@
       "Molti riassunti non riportano dosi né numero di animali.",
       "Tassonomia varietale incoerente.",
       "Fonti lette solo come riassunto.",
-      "Osso: risultati discordanti tra gli studi sul ratto (un effetto protettivo e uno senza effetto); Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: risultati discordanti tra gli studi sul ratto (un effetto protettivo e uno senza effetto); nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

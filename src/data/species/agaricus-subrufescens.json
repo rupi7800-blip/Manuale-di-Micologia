@@ -166,7 +166,7 @@
         ]
       },
       {
-        "testo": "Osso: il polisaccaride ABMP (riportato come Agaricus blazei) riduce perdita di osso alveolare e osteoclasti TRAP-positivi nella periodontite del topo e l'infiammazione in cellule del legamento parodontale; l'effetto è legato all'autofagia. Bersagli molecolari: autofagia e NF-kB. Modello: topo e provetta, polisaccaride purificato.",
+        "testo": "Osso: il polisaccaride ABMP (riportato come Agaricus blazei) riduce perdita di osso alveolare e osteoclasti TRAP-positivi nella parodontite del topo e l'infiammazione in cellule del legamento parodontale; l'effetto è legato all'autofagia. Bersagli molecolari: asse H2S/NRF2 e autofagia; marcatore misurato: osteoclasti TRAP-positivi. Modello: topo e provetta, polisaccaride (grado di purificazione non indicato nel riassunto).",
         "fonti": [
           "yuan2023-37775336"
         ]
@@ -278,7 +278,7 @@
       {
         "area": "osteoarticolare",
         "livello": "preclinica",
-        "sintesi": "Un polisaccaride riduce la perdita di osso alveolare nella periodontite del topo; nel ratto ovariectomizzato un secondo polisaccaride ha solo effetto antinfiammatorio. Dati su polisaccaridi purificati; nessuno studio sull'uomo.",
+        "sintesi": "Un polisaccaride riduce la perdita di osso alveolare nella parodontite del topo; nel ratto ovariectomizzato un secondo polisaccaride ha solo effetto antinfiammatorio. Dati su polisaccaridi; nessuno studio sull'uomo.",
         "fonti": [
           "yuan2023-37775336",
           "wang2013-24348690"
@@ -290,7 +290,7 @@
       "Quasi tutti gli studi clinici usano formulazioni commerciali (AndoSan), non il fungo intero.",
       "La sicurezza epatica è discordante tra studi animali e revisioni cliniche.",
       "Nessuna meta-analisi; casi clinici di epatotossicità solo in una piccola serie di 3 pazienti oncologici (mukai2006), con nesso causale probabile ma non certo.",
-      "Osso: la sinonimia con A. blazei è dal nome usato negli studi e va confermata; Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: gli studi usano il nome A. blazei (vedi nota tassonomica); nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

@@ -228,14 +228,14 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Acido siringico (composto, dal micelio) 100 mg/kg/die per 10 settimane in topi ovariectomizzati: riduce la perdita ossea, con meno osteoclasti e più osteoblasti.",
+        "sintesi": "Acido siringico (composto isolato, non il fungo intero) 100 mg/kg/die per 10 settimane in topi ovariectomizzati: riduce la perdita ossea, con meno osteoclasti e più osteoblasti.",
         "fonti": [
           "tanaka2017"
         ]
       },
       {
         "tipo": "animale",
-        "sintesi": "Funghi essiccati irradiati con UV (arricchiti di vitamina D2) al 5-20% della dieta in topi con dieta povera di calcio e vitamina D: migliorano densità e mineralizzazione del femore e il trasporto attivo del calcio; l'effetto è attribuito alla vitamina D2.",
+        "sintesi": "Funghi essiccati irradiati con UV (arricchiti di calcio e vitamina D2) al 5-20% della dieta in topi con dieta povera di calcio e vitamina D: migliorano densità e mineralizzazione del femore e il trasporto attivo del calcio; l'effetto non è separabile dal calcio e dalla vitamina D2 aggiunti.",
         "fonti": [
           "lee2009-19093162"
         ]
@@ -294,7 +294,7 @@
       "Nella meta-analisi 2026 non emerge un vantaggio di sopravvivenza per gli estratti orali.",
       "Per l'AHCC non ci sono studi oncologici con risultati: uno è un protocollo senza esiti.",
       "Il lentinano usato negli studi è un farmaco iniettabile, non il fungo consumato come alimento.",
-      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

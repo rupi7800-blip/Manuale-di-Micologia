@@ -196,7 +196,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Cordicepina, 20 mg/kg per via intraperitoneale a giorni alterni: migliora l'osteoporosi da irradiazione e microgravità e inibisce l'adipogenesi del midollo; protegge l'osteogenesi dallo stress ossidativo in cellule staminali umane e in topi ovariectomizzati e anziani.",
+        "sintesi": "Cordicepina, 20 mg/kg per via intraperitoneale a giorni alterni, in topi con irradiazione e sospensione degli arti: migliora l'osteoporosi e inibisce l'adipogenesi del midollo. In un altro studio protegge l'osteogenesi dallo stress ossidativo in cellule staminali umane e, in topi ovariectomizzati e anziani, riduce lo stress ossidativo e modula geni osteogenici (dose non riportata).",
         "fonti": [
           "xu2026-43074550",
           "wang2015"
@@ -240,7 +240,7 @@
       {
         "area": "osteoarticolare",
         "livello": "preclinica",
-        "sintesi": "Estratto e cordicepina inibiscono gli osteoclasti da RANKL e attenuano la perdita ossea in topi con LPS, irradiati o ovariectomizzati; la cordicepina favorisce anche gli osteoblasti. Dati in parte su composto isolato; nessuno studio sull'uomo.",
+        "sintesi": "Estratto e cordicepina inibiscono gli osteoclasti da RANKL in provetta; l'estratto attenua la perdita ossea da LPS nel topo; la cordicepina (composto presente in C. militaris, origine del campione non indicata) migliora l'osteoporosi da irradiazione e microgravità, favorisce gli osteoblasti e in topi ovariectomizzati e anziani riduce lo stress ossidativo e modula geni osteogenici. Nessuno studio sull'uomo.",
         "fonti": [
           "kim2015-25789604",
           "yu2018",
@@ -254,7 +254,7 @@
       "Prodotti molto diversi (bevanda fermentata, estratto standardizzato, micelio): non confrontabili.",
       "Non esistono revisioni sistematiche o meta-analisi dedicate: solo revisioni narrative.",
       "Dosi non indicate negli abstract degli studi animali.",
-      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

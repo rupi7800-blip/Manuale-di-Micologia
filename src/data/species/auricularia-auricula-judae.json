@@ -210,7 +210,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Peptide legato al calcio da idrolisato proteico (non il fungo intero né un estratto grezzo): in osteoblasti e in topi a sospensione della coda aumenta calcio e fosfatasi alcalina, migliora la densità minerale ossea e riduce TRAP sierica e la perdita ossea da disuso.",
+        "sintesi": "Peptide legato al calcio da idrolisato proteico (riportato come Auricularia auricula; non il fungo intero né un estratto grezzo): in osteoblasti e in topi a sospensione della coda aumenta calcio e fosfatasi alcalina, migliora la densità minerale ossea e riduce TRAP sierica e la perdita ossea da disuso.",
         "fonti": [
           "qu2019"
         ]
@@ -259,7 +259,7 @@
       "Quasi tutte le attività descritte vengono da polisaccaridi purificati in cellule e animali, non dal fungo mangiato.",
       "Specie dichiarata non uniforme: A. auricula-judae, A. heimuer e A. cornea sono usate in modo intercambiabile in parte della letteratura.",
       "Tutte le sintesi si basano su abstract e metadati di PubMed, non sui testi completi.",
-      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

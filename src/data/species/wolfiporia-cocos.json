@@ -247,7 +247,7 @@
         ]
       },
       {
-        "testo": "Osso: il polisaccaride PCP inibisce formazione e riassorbimento degli osteoclasti da RANKL. Bersagli molecolari: NFATc1 e c-Fos; fosforilazione di STAT3, p38, ERK e JNK; enzimi TRAP e catepsina K (ridotti). Modello: provetta, polisaccaride purificato.",
+        "testo": "Osso: il polisaccaride PCP inibisce formazione e riassorbimento degli osteoclasti da RANKL. Bersagli molecolari: NFATc1 e c-Fos; fosforilazione di STAT3, p38, ERK e JNK; marcatori misurati: TRAP e catepsina K (ridotti). Modello: provetta, polisaccaride (grado di purificazione non indicato).",
         "fonti": [
           "song2018-29678628"
         ]
@@ -348,7 +348,7 @@
       {
         "area": "osteoarticolare",
         "livello": "preclinica",
-        "sintesi": "Estratto e polisaccaride dello sclerozio inibiscono gli osteoclasti in provetta (NFATc1, c-Fos, MAP chinasi) e l'estratto riduce la perdita ossea nel topo ovariectomizzato; l'acido pachimico agisce sulle cellule staminali mesenchimali. Nessuno studio sull'uomo.",
+        "sintesi": "Estratto e polisaccaride dello sclerozio inibiscono gli osteoclasti in provetta (NFATc1, c-Fos, MAP chinasi) e l'estratto riduce la perdita ossea nel topo ovariectomizzato. Nessuno studio sull'uomo.",
         "fonti": [
           "hwang2020",
           "song2018-29678628"
@@ -360,7 +360,7 @@
       "Prove prevalentemente precliniche, spesso di gruppi cinesi.",
       "Dose umana standard non riportata negli riassunto letti.",
       "Sicurezza in anziani polimedicati quasi assente.",
-      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

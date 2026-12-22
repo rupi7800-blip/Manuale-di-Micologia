@@ -145,6 +145,13 @@
           "alexander2013"
         ],
         "onco": true
+      },
+      {
+        "testo": "Osso: i polisaccaridi idrosolubili (GFP) attenuano l'osteoporosi da ovariectomia nel topo. Bersagli molecolari: via PINK1/Parkin (livelli ridotti); marcatori misurati: IL-1beta, IL-6, TNF-alfa, SOD, GSH, MPO, MDA, Beclin-1 e LC3-II. Modello: topi, polisaccaride. I peptidi chelati con calcio modulano le vie di adesione focale, dei recettori della matrice extracellulare e PI3K-Akt nel topo con osteoporosi senile; prodotto a base di peptidi, non il fungo intero.",
+        "fonti": [
+          "liu2024-38763253",
+          "xiong2024-38685878"
+        ]
       }
     ],
     "studi": [
@@ -247,7 +254,7 @@
       {
         "area": "osteoarticolare",
         "livello": "preclinica",
-        "sintesi": "Polisaccaridi e peptidi con calcio riducono l'osteoporosi in topi ovariectomizzati o con osteoporosi senile; dati su composti, senza meccanismi sugli osteoclasti nei riassunti; nessuno studio sull'uomo con questa specie.",
+        "sintesi": "Polisaccaridi e peptidi con calcio attenuano la perdita ossea in modelli murini (ovariectomia e osteoporosi senile); dati su composti, senza meccanismi sugli osteoclasti nei riassunti; nessuno studio sull'uomo con questa specie.",
         "fonti": [
           "liu2024-38763253",
           "xiong2024-38685878"

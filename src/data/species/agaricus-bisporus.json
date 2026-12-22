@@ -145,6 +145,12 @@
         "fonti": [
           "alshaebi2026"
         ]
+      },
+      {
+        "testo": "Osso: la glucosamina cloridrato ottenuta dalla parete cellulare (derivato della chitina, non il fungo intero) favorisce sviluppo e riparazione dello scheletro nello zebrafish, anche nei modelli di osteoporosi da ferro. Bersagli molecolari: via di segnale Bmp, a valle del recettore. Modello: zebrafish.",
+        "fonti": [
+          "peng2021"
+        ]
       }
     ],
     "studi": [
@@ -298,7 +304,7 @@
       "Molti studi usano un ceppo, un estratto o un polisaccaride: non sono generalizzabili al fungo intero.",
       "Dati di altre specie (A. blazei, A. subrufescens) non attribuiti ad A. bisporus.",
       "Fonti lette solo come riassunto.",
-      "Osso: un solo studio su un composto derivato nello zebrafish; Nessuno studio sull'uomo sul riassorbimento osseo."
+      "Osso: un solo studio su un composto derivato nello zebrafish; nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {
