@@ -1,0 +1,339 @@
+{
+  "nomeScientifico": "Ganoderma resinaceum",
+  "autoreTassonomico": "Boud. (autore per esteso e anno non verificati)",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Studi con «G. cf. resinaceum» hanno identificazione incerta. G. mbrekobenum e G. australe sono specie distinte; alcuni studi le mescolano con G. resinaceum, o con Serpula similis e G. lucidum. Un titolo la chiama «reishi» e «red lingzhi», nomi che di solito indicano G. lucidum: non sono usati come nomi di questa specie. Un lavoro attribuisce la resinacein S a G. lucidum e non è usato qui.",
+  "fontiNota": [
+    "stamets2018",
+    "silva2013",
+    "saltarelli2015",
+    "diamantopoulou2021",
+    "alisyed2024",
+    "huang2020b",
+    "chen2018-29490285",
+    "nong2025",
+    "mariani2024",
+    "bleha2022"
+  ],
+  "sintesi": "Poliporo lignicolo del genere Ganoderma, usato come medicinale tradizionale cinese secondo citazioni moderne, per la salute del fegato e l'immunoregolazione. Gli studi sono tutti preclinici: triterpenoidi del corpo fruttifero (resinacein S) che nel topo riducono l'aumento di peso, un estratto che prolunga il sonno nel topo, polisaccaridi chemiopreventivi nel ratto, e composti con attività su cellule tumorali in provetta. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo che degrada il legno; habitat selvatico non descritto nei riassunti letti.",
+    "substrato": "Legno in decomposizione.",
+    "distribuzione": "Esemplari selvatici raccolti in Serbia; ceppi egiziani; un campione dal Pakistan confrontato con sequenze di Cina e India.",
+    "coltivazione": "Coltivato in fermentazione liquida e su substrati solidi con cereali fermentati; micelio su paglia di colza per biocompositi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (basidioma)",
+      "nota": "Fonte di triterpenoidi lanostanici e polisaccaridi."
+    },
+    {
+      "parte": "Micelio e biomassa di fermentazione",
+      "nota": "Ergosterolo perossido, α-spinasterolo, polisaccaridi, ergotioneina."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Citazioni moderne: fungo medicinale tradizionale per migliorare la salute e trattare epatopatie croniche; in altre citazioni usato per immunoregolazione, glicemia alta e malattie del fegato, senza area geografica. Certezza media; nessun testo classico citato nei riassunti.",
+      "usi": [
+        {
+          "uso": "Epatopatie croniche (citazione moderna)",
+          "aree": [
+            "epatico"
+          ],
+          "fonti": [
+            "shi2020-32344184"
+          ]
+        },
+        {
+          "uso": "Immunoregolazione, glicemia alta e malattie del fegato (etnomedicina, area non specificata)",
+          "aree": [
+            "immunita",
+            "metabolico",
+            "epatico"
+          ],
+          "fonti": [
+            "chen2017-28657576"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico verificabile; solo citazioni moderne.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese non confermati da fonti.",
+    "Studi sull'uomo: nessuno.",
+    "Oncologia: solo studi in provetta e un modello di chemioprevenzione nel ratto.",
+    "Sicurezza: nessun dato umano; nessun dato su gravidanza, allergia o insufficienza d'organo."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici e acidi ganoderici",
+        "classe": "Triterpenoidi",
+        "note": "43 triterpenoidi isolati dal corpo fruttifero, 16 nuovi (attività antiossidanti in cheratinociti); un composto con citotossicità moderata su cellule Hep-2 (IC50 2,5 µg/mL); inibizione dell'α-glucosidasi in provetta.",
+        "fonti": [
+          "luo2026-41507591",
+          "niu2007",
+          "chen2018-29490285"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Resinacein S",
+        "classe": "Triterpenoide",
+        "note": "Nel topo con dieta ricca di grassi riduce l'aumento di peso e migliora l'omeostasi di glucosio e lipidi.",
+        "fonti": [
+          "wei2025-40243376"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo perossido e acido ganoderico AMI (micelio)",
+        "classe": "Steroidi e triterpenoidi",
+        "note": "L'ergosterolo perossido inibisce MCF-7 (IC50 1,18 µM) più di MDA-MB-231 (12,82 µM) in provetta.",
+        "fonti": [
+          "elsherif2020"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "steroli",
+        "nome": "α-spinasterolo (micelio)",
+        "classe": "Fitosterolo",
+        "note": "Induce apoptosi in MCF-7 e SKOV-3 in provetta; dosi non riportate.",
+        "fonti": [
+          "sedky2018"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (mannogalattano e β-glucani ramificati)",
+        "classe": "Polisaccaridi",
+        "note": "Dal basidioma; i polisaccaridi GRP I e GRP II sono usati nello studio chemiopreventivo sul ratto.",
+        "fonti": [
+          "bleha2022",
+          "sipping2022"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fip-fve",
+        "nome": "FIP-Gre e FIP-gre2 (proteine immunomodulanti)",
+        "classe": "Proteine",
+        "note": "Circa 12,5 kDa; IC50 di 21,27 µg/mL su A549, 29,96 su HepG2, 43,34 su MCF-7, senza tossicità su cellule HEK-293; FIP-gre2 inibisce T-47D e MCF-7 con IC50 di 3,66 µg/mL a 24 ore.",
+        "fonti": [
+          "ameen2026",
+          "shen2026"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina da fermentazione",
+        "classe": "Aminoacido solforato",
+        "note": "Circa 4,10 mg/L con purezza del 43,72% dopo purificazione; inibisce la xantina ossidasi in provetta.",
+        "fonti": [
+          "yu2025-39819524",
+          "huang2022-36445290"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La resinacein S riduce l'aumento di peso nel topo con dieta ricca di grassi e favorisce il tessuto adiposo bruno. Bersagli molecolari: via AMPK-PGC1α (attivata in cellule). Modello: topo e cellule, composto isolato.",
+        "fonti": [
+          "wei2025-40243376"
+        ]
+      },
+      {
+        "testo": "Triterpenoidi inibiscono l'α-glucosidasi e un composto da fermentazione inibisce la xantina ossidasi in provetta. Bersagli molecolari: α-glucosidasi, xantina ossidasi. Modello: provetta, composti isolati.",
+        "fonti": [
+          "chen2018-29490285",
+          "yu2025-39819524"
+        ]
+      },
+      {
+        "testo": "L'α-spinasterolo e le proteine FIP riducono la vitalità di cellule tumorali in provetta. Nessun bersaglio molecolare identificato; marcatori misurati: p53 e Bax (α-spinasterolo), IC50. Modello: provetta, composti isolati.",
+        "fonti": [
+          "sedky2018",
+          "ameen2026"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto alcolico prolunga nel topo il sonno indotto da pentobarbitale e riduce la L-glutammina nel cervello. Nessun bersaglio molecolare identificato. Modello: topo, estratto.",
+        "fonti": [
+          "chen2022"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con estratto alcolico per 30 giorni (1000 mg/kg): sonno da pentobarbitale più lungo e minore L-glutammina nel cervello; numero di animali non riportato. Topi con insonnia e ansia con estratto acquoso da fermentazione allo stato solido: minore ansia e asse HPA migliorato; una dose 30 volte maggiore non ha causato tossicità acuta nei topi sani.",
+        "fonti": [
+          "chen2022",
+          "huang2022-36445290"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar con carcinoma epatico da dietilnitrosammina: GRP I e GRP II a 125 e 250 mg/kg riducono la distorsione dell'architettura epatica, ALT, AST, AFP e citochine infiammatorie; la doxorubicina (10 mg/kg) è solo comparatore. È uno studio di chemioprevenzione.",
+        "fonti": [
+          "sipping2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi C57BL/6 con dieta ricca di grassi e resinacein S; ratti diabetici con estratto acquoso (migliori lipidi, funzione renale e ALT; confronto con G. pfeifferi). Dosi e numeri non riportati.",
+        "fonti": [
+          "wei2025-40243376",
+          "raseta2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Api con estratto di micelio in prove sul campo: virus DWV ridotto di 79 volte e LSV di 45.000 volte; pesci zebra invecchiati con D-galattosio e polisaccaride di avena fermentato. Non sono studi su mammiferi.",
+        "fonti": [
+          "stamets2018",
+          "ren2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linee MCF-7, MDA-MB-231, SKOV-3, A549, HepG2, HCT 116: citotossicità variabile (HepG2 IC50 72,32 µg/mL contro >100 µg/mL su cellule epatiche normali BNL; MCF-7 IC50 4,88 µg/mL con estratto acquoso a 24 ore); effetto trascurabile su U937 e HepG2 in due studi.",
+        "fonti": [
+          "elsherif2020",
+          "sedky2018",
+          "ameen2026",
+          "toson2025",
+          "raseta2024",
+          "rikame2023",
+          "saltarelli2015",
+          "silva2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antinfiammatoria, antiossidante e antiapoptotica su microglia BV-2 e SH-SY5Y; fotoinvecchiamento UV su cheratinociti; epatoprotezione da acqua ossigenata in HepG2; adipociti bruni.",
+        "fonti": [
+          "kou2022",
+          "luo2026-41507591",
+          "peng2013",
+          "shi2020-32344184",
+          "huang2020-32846515"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Composti e proteine riducono la vitalità di linee tumorali in provetta e polisaccaridi hanno effetto chemiopreventivo nel ratto; effetti trascurabili in due studi; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "sipping2022",
+          "elsherif2020",
+          "ameen2026"
+        ],
+        "onco": true
+      },
+      {
+        "area": "sonno-stress",
+        "livello": "preclinica",
+        "sintesi": "Estratti prolungano il sonno e riducono ansia e insonnia nel topo; nessuno studio sull'uomo.",
+        "fonti": [
+          "chen2022",
+          "huang2022-36445290"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Resinacein S riduce l'aumento di peso nel topo; un estratto migliora i lipidi nel ratto diabetico; nessuno studio sull'uomo.",
+        "fonti": [
+          "wei2025-40243376",
+          "raseta2024"
+        ]
+      }
+    ],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'uomo.",
+      "Diversi studi mescolano G. resinaceum con altre specie e non sono attribuiti.",
+      "Dosi e numeri spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato clinico di tossicità né caso clinico. Nel topo una dose 30 volte superiore a quella attiva non ha causato tossicità acuta; in provetta l'estratto è più tossico per cellule tumorali che per cellule epatiche normali.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con altre specie: diversi studi mescolano G. resinaceum con G. mbrekobenum, G. australe, Serpula similis o G. lucidum.",
+        "fonti": [
+          "elesseily2025",
+          "toson2025",
+          "rikame2023",
+          "saltarelli2015"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Con sedativi: l'estratto alcolico prolunga nel topo il sonno da pentobarbitale; nessuno studio sull'uomo.",
+        "fonti": [
+          "chen2022"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Con antidiabetici: inibizione dell'α-glucosidasi in provetta e riduzione della glicemia in ratti diabetici; nessuno studio sull'uomo.",
+        "fonti": [
+          "chen2018-29490285",
+          "raseta2024"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso umano documentato; nel topo nessuna tossicità acuta con una dose 30 volte maggiore di quella attiva.",
+        "fonti": [
+          "huang2022-36445290"
+        ]
+      }
+    ],
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "triterpenoidi",
+    "ergosterolo",
+    "steroli",
+    "polisaccaridi",
+    "fip-fve",
+    "ergotioneina"
+  ],
+  "slug": "ganoderma-resinaceum"
+}

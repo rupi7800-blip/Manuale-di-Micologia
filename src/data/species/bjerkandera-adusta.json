@@ -1,0 +1,218 @@
+{
+  "nomeScientifico": "Bjerkandera adusta",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "da confermare (fungo poliporoide)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il termine «anamorfo» riferito al ceppo CCBAS 930 indica lo stadio riproduttivo, non un sinonimo. Il ceppo antartico B-7 è attribuito al genere solo per identificazione molecolare. Dati su altri funghi (Aspergillus, altri basidiomiceti filamentosi) non sono attribuiti.",
+  "fontiNota": [
+    "pristas2022",
+    "rech2021",
+    "liu2014-24499133",
+    "kornillowicz2020",
+    "rybczynska2020",
+    "cicero2025"
+  ],
+  "sintesi": "Fungo lignicolo del marciume bianco, comune in tutto il mondo. Non ha usi alimentari o medicinali documentati. È descritto come allergene e patogeno opportunista: in Giappone è associato a tosse cronica da fungo e a rare infezioni (rinosinusite invasiva, aspergillosi broncopolmonare allergica), soprattutto in persone immunodepresse. I dati di laboratorio riguardano l'azione di enzimi che degradano coloranti e farmaci antitumorali, un estratto antivirale in provetta e la rimozione di aflatossina.",
+  "ecologia": {
+    "habitat": "Fungo di legno morto; ceppi isolati da suolo, da pini e da polvere asiatica in aerosol.",
+    "substrato": "Legno in decomposizione (marciume bianco).",
+    "distribuzione": "Descritta come comune in tutto il mondo; isolati segnalati in Giappone, Polonia, Cina, Egitto e Brasile.",
+    "coltivazione": "Coltivabile in laboratorio su mezzi liquidi e solidi; sviluppo ottimale a 24 °C su terreno patata-destrosio-malto."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio e colture liquide",
+      "nota": "Usati negli studi di biodegradazione e di composti; nessun uso medicinale del corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso alimentare o medicinale trovato in PubMed; testi classici e Kampo non trovati.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese, autore e famiglia non confermati da fonti.",
+    "Oncologia: nessun dato di attività antitumorale del fungo; gli studi collegati riguardano la degradazione di farmaci antitumorali da parte dei suoi enzimi.",
+    "Studi sull'uomo: solo casi clinici e serie retrospettive di allergia e infezione; nessun studio controllato.",
+    "Meccanismi: i bersagli noti riguardano la risposta allergica, non un effetto terapeutico.",
+    "Ricerca sugli antiossidanti non completata per limite di richieste."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Perossidasi ligninolitiche (HRP-like, MnP, LiP, VP)",
+        "classe": "Enzimi",
+        "note": "Principali enzimi di degradazione; usati nella biodegradazione di coloranti e di farmaci antitumorali, non come farmaco.",
+        "fonti": [
+          "rybczynska2022"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Trealosio",
+        "classe": "Zuccheri",
+        "note": "Isolato per la prima volta nel genere in coltura; nessuna attività biologica studiata.",
+        "fonti": [
+          "rech2021"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici e antimicrobici di estratti da coltura",
+        "classe": "Fenoli",
+        "note": "Attività su batteri e Candida albicans in provetta; composto non identificato.",
+        "fonti": [
+          "soliman2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratto da coltura con attività antivirale",
+        "classe": "Estratto",
+        "note": "Attivo su virus respiratorio sinciziale e herpes simplex tipo 2 in provetta, senza citotossicità; composto attivo non identificato.",
+        "fonti": [
+          "florio2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'esposizione ripetuta a B. adusta induce nel topo infiltrazione di eosinofili e citochine Th2. Bersagli molecolari: recettore TLR2 e proteina adattatrice MyD88 (vie di riconoscimento dell'allergene). Modello: topo, esposizione intratracheale; è un meccanismo di allergia, non terapeutico.",
+        "fonti": [
+          "he2015-26641462"
+        ]
+      },
+      {
+        "testo": "Un estratto da coltura inibisce virus RSV e HSV-2 in provetta. Nessun bersaglio molecolare identificato; esito misurato: attività antivirale. Modello: provetta, estratto.",
+        "fonti": [
+          "florio2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Serie retrospettive giapponesi di tosse cronica associata a fungo: 8 pazienti; 17 pazienti, 11 sensibilizzati a B. adusta, con recidive più frequenti e remissione più lenta; su 23 pazienti con tosse cronica B. adusta è stata rilevata con PCR in 10 dei 14 con tosse non spiegata e in 2 dei 9 con altre cause, con miglioramento sotto itraconazolo nella maggioranza; incidenza del 42,86% nei casi. Piccoli numeri, senza gruppo di controllo.",
+        "fonti": [
+          "ogawa2009",
+          "ogawa2011",
+          "tone2019",
+          "yamaura2013"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico giapponese di rinosinusite cronica invasiva da B. adusta in una persona con diabete, trattata con voriconazolo con esito favorevole; lettere cliniche su aspergillosi broncopolmonare allergica con B. adusta come nuovo patogeno.",
+        "fonti": [
+          "kurata2025",
+          "tone2022"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sistematica di 253 casi di infezione umana da basidiomiceti filamentosi, con B. adusta nel 29,2%: rischio di morte maggiore con immunodepressione (aOR 7,12) e con invasione dei tessuti (aOR 3,19); il voriconazolo è fra gli antifungini più attivi in provetta. Altra rassegna su 218 casi globali.",
+        "fonti": [
+          "vinayan2026",
+          "chowdhary2014"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi BALB/c, C57BL/6 e knockout per TLR esposti a B. adusta: eosinofili e citochine Th2 via TLR2 e MyD88; topi ICR con polvere asiatica e fungo inattivato: infiammazione polmonare aggravata; topi CD-1 con ovalbumina: reazione allergica polmonare. Numeri e dosi non riportati.",
+        "fonti": [
+          "he2015-26641462",
+          "he2016",
+          "liu2014-24499133"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Degradazione di antrachinoni e antibiotici antitumorali (daunomicina, doxorubicina, mitoxantrone) da parte di perossidasi fungine, con riduzione di genotossicità e citotossicità in fibroblasti umani; alcuni metaboliti restano tossici per batteri e piante. Nessuna attività antitumorale del fungo.",
+        "fonti": [
+          "kornillowicz2020",
+          "rybczynska2021",
+          "rybczynska2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto da coltura con attività antivirale su RSV e HSV-2; rimozione dell'aflatossina B1 per il 96,3% in 14 giorni, per legame ai residui cellulari; attività antimicrobica di estratti fenolici.",
+        "fonti": [
+          "florio2025",
+          "choo2021",
+          "soliman2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Fonti lette solo come riassunto; alcuni non disponibili.",
+      "Nessuno studio controllato sull'uomo.",
+      "Gli studi clinici sono retrospettivi, con pochi pazienti.",
+      "I dati di biodegradazione non sono dati terapeutici."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è di allergia e infezione da fungo vivo o inattivato, non di tossicità da consumo alimentare: nessuna fonte descrive un uso alimentare o medicinale. Il fungo non va usato.",
+    "controindicazioni": [
+      {
+        "testo": "Persone sensibilizzate al fungo o con tosse cronica da fungo: l'esposizione aggrava la reazione allergica.",
+        "fonti": [
+          "ogawa2009",
+          "ogawa2011",
+          "he2015-26641462"
+        ]
+      },
+      {
+        "testo": "Persone immunodepresse: rischio maggiore di esito fatale nelle infezioni da basidiomiceti filamentosi.",
+        "fonti": [
+          "vinayan2026"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Tosse cronica e allergia respiratoria in persone sensibilizzate; eosinofilia polmonare e citochine Th2 nel topo.",
+        "fonti": [
+          "ogawa2011",
+          "he2015-26641462",
+          "he2016",
+          "liu2014-24499133"
+        ]
+      },
+      {
+        "testo": "Rinosinusite invasiva e aspergillosi broncopolmonare allergica nei casi clinici.",
+        "fonti": [
+          "kurata2025",
+          "tone2022"
+        ]
+      },
+      {
+        "testo": "Nella revisione sistematica sulle infezioni da basidiomiceti filamentosi (B. adusta nel 29,2% dei casi) l'esito è fatale in 33 dei 238 pazienti con esito noto (13,9%); il dato riguarda l'insieme delle specie.",
+        "fonti": [
+          "vinayan2026"
+        ]
+      }
+    ],
+    "note": "Nei casi clinici gli antifungini itraconazolo e voriconazolo sono stati usati con esito favorevole; non sono documentate interazioni. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "bjerkandera-adusta"
+}

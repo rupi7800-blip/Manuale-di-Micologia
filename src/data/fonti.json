@@ -27144,5 +27144,1073 @@
     "pmid": "32720080",
     "verifica": "pubmed",
     "id": "yang2020-32720080"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Pristas P, Beck T, Piknová M, Gaperová S, Sebesta M, Gaper J. Intragenomic variability of ITS sequences in Bjerkandera adusta. J Fungi (Basel). 2022;8(7):654.",
+    "anno": "2022",
+    "doi": "10.3390/jof8070654",
+    "pmid": "35887411",
+    "verifica": "pubmed",
+    "id": "pristas2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rech KS, de Oliveira CF, Moura PF, de Oliveira CSP, Hirota BCK, de Oliveira M, et al. Optimisation of Bjerkandera adusta culture conditions for the production of α-α-trehalose. Nat Prod Res. 2021;35(21):4206-4209.",
+    "anno": "2021",
+    "doi": "10.1080/14786419.2020.1758092",
+    "pmid": "32370630",
+    "verifica": "pubmed",
+    "id": "rech2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu B, Ichinose T, He M, Kobayashi F, Maki T, Yoshida S, et al. Lung inflammation by fungus, Bjerkandera adusta isolated from Asian sand dust (ASD) aerosol and enhancement of ovalbumin-induced lung eosinophilia by ASD and the fungus in mice. Allergy Asthma Clin Immunol. 2014;10(1):10.",
+    "anno": "2014",
+    "doi": "10.1186/1710-1492-10-10",
+    "pmid": "24499133",
+    "verifica": "pubmed",
+    "id": "liu2014-24499133"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Korniłłowicz-Kowalska T, Rybczyńska-Tkaczyk K. Growth conditions, physiological properties, and selection of optimal parameters of biodegradation of anticancer drug daunomycin in industrial effluents by Bjerkandera adusta CCBAS930. Int Microbiol. 2020;23(2):287-301.",
+    "anno": "2020",
+    "doi": "10.1007/s10123-019-00102-3",
+    "pmid": "31720871",
+    "verifica": "pubmed",
+    "id": "kornillowicz2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rybczyńska-Tkaczyk K, Korniłłowicz-Kowalska T, Szychowski KA, Gmiński J. Biotransformation and toxicity effect of monoanthraquinone dyes during Bjerkandera adusta CCBAS 930 cultures. Ecotoxicol Environ Saf. 2020;191:110203.",
+    "anno": "2020",
+    "doi": "10.1016/j.ecoenv.2020.110203",
+    "pmid": "31972453",
+    "verifica": "pubmed",
+    "id": "rybczynska2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Cicero I, Mirabile G, Venturella G. Potential medicinal fungi from freshwater environments as resources of bioactive compounds. J Fungi (Basel). 2025;11(1):54.",
+    "anno": "2025",
+    "doi": "10.3390/jof11010054",
+    "pmid": "39852473",
+    "verifica": "pubmed",
+    "id": "cicero2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rybczyńska-Tkaczyk K. Bioremoval and detoxification of the anticancer drug mitoxantrone using immobilized crude versatile peroxidase (icVP/Ba) Bjerkandera adusta CCBAS 930. Biology (Basel). 2022;11(11):1553.",
+    "anno": "2022",
+    "doi": "10.3390/biology11111553",
+    "pmid": "36358256",
+    "verifica": "pubmed",
+    "id": "rybczynska2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Soliman ERS, El-Sayed H. Molecular identification and antimicrobial activities of some wild Egyptian mushrooms: Bjerkandera adusta as a promising source of bioactive antimicrobial phenolic compounds. J Genet Eng Biotechnol. 2021;19(1):106.",
+    "anno": "2021",
+    "doi": "10.1186/s43141-021-00200-8",
+    "pmid": "34279789",
+    "verifica": "pubmed",
+    "id": "soliman2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Florio Furno M, Laizé V, Arduino I, Pham GN, Spina F, Mehiri M, et al. Bioprospecting marine fungi from the plastisphere: osteogenic and antiviral activities of fungal extracts. Mar Drugs. 2025;23(3):115.",
+    "anno": "2025",
+    "doi": "10.3390/md23030115",
+    "pmid": "40137301",
+    "verifica": "pubmed",
+    "id": "florio2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "He M, Ichinose T, Song Y, Yoshida Y, Kobayashi F, Maki T, et al. The role of Toll-like receptors and myeloid differentiation factor 88 in Bjerkandera adusta-induced lung inflammation. Int Arch Allergy Immunol. 2015;168(2):96-106.",
+    "anno": "2015",
+    "doi": "10.1159/000441895",
+    "pmid": "26641462",
+    "verifica": "pubmed",
+    "id": "he2015-26641462"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Ogawa H, Fujimura M, Takeuchi Y, Makimura K. Is Bjerkandera adusta important to fungus-associated chronic cough as an allergen? Eight cases' reports. J Asthma. 2009;46(8):849-55.",
+    "anno": "2009",
+    "doi": "10.3109/02770900903199946",
+    "pmid": "19863292",
+    "verifica": "pubmed",
+    "id": "ogawa2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Ogawa H, Fujimura M, Takeuchi Y, Makimura K, Satoh K. Sensitization to Bjerkandera adusta enhances severity of cough symptom in patients with fungus-associated chronic cough (FACC). Med Mycol J. 2011;52(3):205-12.",
+    "anno": "2011",
+    "doi": "10.3314/mmj.52.205",
+    "pmid": "21891982",
+    "verifica": "pubmed",
+    "id": "ogawa2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Tone K, Ogawa H, Alshahni MM, Kuwano K, Makimura K. Real-Time PCR Detection of the Basidiomycetous Fungus Bjerkandera adusta: A Tool to Identify Itraconazole Responder Patients with Unexplained Chronic Cough. Respiration. 2019;97(1):84-91.",
+    "anno": "2019",
+    "doi": "10.1159/000492118",
+    "pmid": "30343287",
+    "verifica": "pubmed",
+    "id": "tone2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Yamaura M, Satoh K, Yamazaki T, Ogawa H, Makimura K. Specific detection of Bjerkandera adusta by polymerase chain reaction and its incidence in fungus-associated chronic cough. Mycopathologia. 2013;176(5-6):337-43.",
+    "anno": "2013",
+    "doi": "10.1007/s11046-013-9711-7",
+    "pmid": "24293169",
+    "verifica": "pubmed",
+    "id": "yamaura2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Kurata Y, Kimizuka Y, Yaguchi T, Ito K, Yamamoto T, Serizawa Y, et al. Bjerkandera adusta fungi as causative agent of invasive chronic rhinosinusitis. Emerg Infect Dis. 2025;31(2):355-358.",
+    "anno": "2025",
+    "doi": "10.3201/eid3102.241275",
+    "pmid": "39983679",
+    "verifica": "pubmed",
+    "id": "kurata2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tone K, Ogawa H, Gochi M, Nagano Y, Furube A, Inaki S, et al. Allergic bronchopulmonary mycosis associated with a novel pathogen: Bjerkandera adusta. Allergol Int. 2022;71(4):542-544.",
+    "anno": "2022",
+    "doi": "10.1016/j.alit.2022.05.005",
+    "pmid": "35717377",
+    "verifica": "pubmed",
+    "id": "tone2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione-sistematica",
+    "citazione": "Vinayan S, Nagarathna S, Samaddar A. Human infections caused by filamentous basidiomycetes: A global systematic review. Med Mycol. 2026;64(11):myag115.",
+    "anno": "2026",
+    "doi": "10.1093/mmy/myag115",
+    "pmid": "42949671",
+    "verifica": "pubmed",
+    "id": "vinayan2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Chowdhary A, Kathuria S, Agarwal K, Meis JF. Recognizing filamentous basidiomycetes as agents of human disease: a review. Med Mycol. 2014;52(8):782-97.",
+    "anno": "2014",
+    "doi": "10.1093/mmy/myu047",
+    "pmid": "25202126",
+    "verifica": "pubmed",
+    "id": "chowdhary2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "He M, Ichinose T, Liu B, Song Y, Yoshida Y, Kobayashi F, et al. Silica-carrying particulate matter enhances Bjerkandera adusta-induced murine lung eosinophilia. Environ Toxicol. 2016;31(1):93-105.",
+    "anno": "2016",
+    "doi": "10.1002/tox.22025",
+    "pmid": "25044538",
+    "verifica": "pubmed",
+    "id": "he2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rybczyńska-Tkaczyk K, Korniłłowicz-Kowalska T, Szychowski KA. Possibility to biotransform anthracyclines by peroxidases produced by Bjerkandera adusta CCBAS 930 with reduction of geno- and cytotoxicity and pro-oxidative activity. Molecules. 2021;26(2):462.",
+    "anno": "2021",
+    "doi": "10.3390/molecules26020462",
+    "pmid": "33477273",
+    "verifica": "pubmed",
+    "id": "rybczynska2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Choo MJ, Hong SY, Chung SH, Om AS. Removal of aflatoxin B1 by edible mushroom-forming fungi and its mechanism. Toxins (Basel). 2021;13(9):668.",
+    "anno": "2021",
+    "doi": "10.3390/toxins13090668",
+    "pmid": "34564672",
+    "verifica": "pubmed",
+    "id": "choo2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang Y, Tan ZM, Zhang DC, et al. Phylogenetic and populational study of the Tuber indicum complex. Mycol Res. 2006;110(Pt 9):1034-45.",
+    "anno": "2006",
+    "doi": "10.1016/j.mycres.2006.06.013",
+    "pmid": "16930973",
+    "verifica": "pubmed",
+    "id": "wang2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Chen J, Guo SX, Liu PG, et al. Species recognition and cryptic species in the Tuber indicum complex. PLoS One. 2011;6(1):e14625.",
+    "anno": "2011",
+    "doi": "10.1371/journal.pone.0014625",
+    "pmid": "21297969",
+    "verifica": "pubmed",
+    "id": "chen2011-21297969"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Qiao P, Tian W, Liu P, et al. Phylogeography and population genetic analyses reveal the speciation of the Tuber indicum complex. Fungal Genet Biol. 2018;113:14-23.",
+    "anno": "2018",
+    "doi": "10.1016/j.fgb.2018.02.001",
+    "pmid": "29448031",
+    "verifica": "pubmed",
+    "id": "qiao2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Qing Y, Ji L, Li TX, et al. [Topographical and pedological factors adapted to the growth of domestic truffles (Tuber indicum)]. Ying Yong Sheng Tai Xue Bao. 2015;26(6):1793-800.",
+    "anno": "2015",
+    "pmid": "26572034",
+    "verifica": "pubmed",
+    "id": "qing2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mi L, Guo W, Zhang G, et al. Bacterial Communities Associated With Tuber indicum From the Nujiang River Basin, China. J Basic Microbiol. 2026;66(8):e70198.",
+    "anno": "2026",
+    "doi": "10.1002/jobm.70198",
+    "pmid": "42656081",
+    "verifica": "pubmed",
+    "id": "mi2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang D, Xu Q, Guo W, et al. Microbial communities of ascocarps and soils in a natural habitat of Tuber indicum. Arch Microbiol. 2022;204(3):189.",
+    "anno": "2022",
+    "doi": "10.1007/s00203-022-02763-7",
+    "pmid": "35194691",
+    "verifica": "pubmed",
+    "id": "wang2022-35194691"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Huang L, Li Y, Yuan J, et al. Tuber indicum and T. lijiangense colonization differentially regulates plant physiological responses and mycorrhizosphere bacterial community of Castanopsis rockii seedlings. Front Plant Sci. 2023;14:1134446.",
+    "anno": "2023",
+    "doi": "10.3389/fpls.2023.1134446",
+    "pmid": "37123847",
+    "verifica": "pubmed",
+    "id": "huang2023-37123847"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Huang L, Wan S, Liu Y, et al. Tuber indicum colonization enhances plant drought tolerance by modifying physiological, rhizosphere metabolic and bacterial community responses in Pinus armandii. Front Plant Sci. 2025;16:1642071.",
+    "anno": "2025",
+    "doi": "10.3389/fpls.2025.1642071",
+    "pmid": "41230232",
+    "verifica": "pubmed",
+    "id": "huang2025-41230232"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang X, Li X, Ye L, et al. Colonization by Tuber melanosporum and Tuber indicum affects the growth of Pinus armandii and phoD alkaline phosphatase encoding bacterial community in the rhizosphere. Microbiol Res. 2020;239:126520.",
+    "anno": "2020",
+    "doi": "10.1016/j.micres.2020.126520",
+    "pmid": "32526628",
+    "verifica": "pubmed",
+    "id": "zhang2020-32526628"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li Q, Yan L, Ye L, et al. Chinese Black Truffle (Tuber indicum) Alters the Ectomycorrhizosphere and Endoectomycosphere Microbiome and Metabolic Profiles of the Host Tree Quercus aliena. Front Microbiol. 2018;9:2202.",
+    "anno": "2018",
+    "doi": "10.3389/fmicb.2018.02202",
+    "pmid": "30283422",
+    "verifica": "pubmed",
+    "id": "li2018-30283422"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Miao Y, Chen C, Ma Q, et al. Effects of soaking with natural additives in combinations with vacuum or modified atmosphere packaging on microbial populations and shelf life of fresh truffles (Chinese Tuber indicum). J Food Sci. 2014;79(10):M2040-7.",
+    "anno": "2014",
+    "doi": "10.1111/1750-3841.12651",
+    "pmid": "25227959",
+    "verifica": "pubmed",
+    "id": "miao2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mix T, Janneschütz J, Ludwig R, et al. From Nontargeted to Targeted Analysis: Feature Selection in the Differentiation of Truffle Species (Tuber spp.) Using 1H NMR Spectroscopy and Support Vector Machine. J Agric Food Chem. 2023;71(46):18074-84.",
+    "anno": "2023",
+    "doi": "10.1021/acs.jafc.3c05786",
+    "pmid": "37934755",
+    "verifica": "pubmed",
+    "id": "mix2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Morin E, Murat C, Cichocki N, et al. Draft Genome Sequences of the Black Truffles Tuber brumale Vittad. and Tuber indicum Cook & Massee. Microbiol Resour Announc. 2021;10(4).",
+    "anno": "2021",
+    "doi": "10.1128/MRA.00799-20",
+    "pmid": "33509981",
+    "verifica": "pubmed",
+    "id": "morin2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li JM, Liang HQ, Qiao P, et al. Chemical Composition and Antioxidant Activity of Tuber indicum from Different Geographical Regions of China. Chem Biodivers. 2019;16(3):e1800609.",
+    "anno": "2019",
+    "doi": "10.1002/cbdv.201800609",
+    "pmid": "30605248",
+    "verifica": "pubmed",
+    "id": "li2019-30605248"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li Y, Liang H, Zhou D, et al. Phenolics, Flavonoids Content and Antioxidant Activities of Tuber indicum at Different Maturity Stages. Chem Biodivers. 2022;19(3):e202100830.",
+    "anno": "2022",
+    "doi": "10.1002/cbdv.202100830",
+    "pmid": "34997953",
+    "verifica": "pubmed",
+    "id": "li2022-34997953"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang B, Zhang X, Yan L, et al. Different maturities drive proteomic and metabolomic changes in Chinese black truffle. Food Chem. 2021;342:128233.",
+    "anno": "2021",
+    "doi": "10.1016/j.foodchem.2020.128233",
+    "pmid": "33067042",
+    "verifica": "pubmed",
+    "id": "zhang2021-33067042"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang R, Yang Q, Yao X, et al. Transcriptome analysis reveals the effect of cold storage time on the expression of genes related to oxidative metabolism in Chinese black truffle. Front Nutr. 2024;11:1375386.",
+    "anno": "2024",
+    "doi": "10.3389/fnut.2024.1375386",
+    "pmid": "38895661",
+    "verifica": "pubmed",
+    "id": "zhang2024-38895661"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Luo Q, Zhang J, Yan L, et al. Composition and antioxidant activity of water-soluble polysaccharides from Tuber indicum. J Med Food. 2011;14(12):1609-16.",
+    "anno": "2011",
+    "doi": "10.1089/jmf.2011.1659",
+    "pmid": "21877953",
+    "verifica": "pubmed",
+    "id": "luo2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ji H, Li M, Mao D, et al. Structural Characteristics and Gut Microbiota-Mediated Immunomodulatory Mechanisms of Water- and Alkali-Extracted Polysaccharides from Tuber indicum. Nutrients. 2026;18(13):2202.",
+    "anno": "2026",
+    "doi": "10.3390/nu18132202",
+    "pmid": "42451205",
+    "verifica": "pubmed",
+    "id": "ji2026-42451205"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xiao C, Feng S, Wang H, et al. Purification and characterization of a ribonuclease with antiproliferative activity from the mystical wild mushroom Tuber indicum. J Basic Microbiol. 2014;54 Suppl 1:S102-8.",
+    "anno": "2014",
+    "doi": "10.1002/jobm.201300018",
+    "pmid": "23787947",
+    "verifica": "pubmed",
+    "id": "xiao2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li SN, Li XA, Zhang Q, et al. Chemical constitutes from Tuber indicum with immunosuppressive activity uncovered by transcriptome analysis. Fitoterapia. 2024;173:105773.",
+    "anno": "2024",
+    "doi": "10.1016/j.fitote.2023.105773",
+    "pmid": "38097020",
+    "verifica": "pubmed",
+    "id": "li2024-38097020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao LQ, Zhao YL, He YJ, et al. Tuberindine A, a Truffle Alkaloid with an Unprecedented Skeleton Exhibiting Anti-hyperuricemic Bioactivity. Org Lett. 2022;24(24):4333-7.",
+    "anno": "2022",
+    "doi": "10.1021/acs.orglett.2c01421",
+    "pmid": "35699727",
+    "verifica": "pubmed",
+    "id": "zhao2022-35699727"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jinming G, Lin H, Jikai L. A novel sterol from Chinese truffles Tuber indicum. Steroids. 2001;66(10):771-5.",
+    "anno": "2001",
+    "doi": "10.1016/s0039-128x(01)00105-2",
+    "pmid": "11522340",
+    "verifica": "pubmed",
+    "id": "jinming2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gao JM, Zhang AL, Chen H, et al. Molecular species of ceramides from the ascomycete truffle Tuber indicum. Chem Phys Lipids. 2004;131(2):205-13.",
+    "anno": "2004",
+    "doi": "10.1016/j.chemphyslip.2004.05.004",
+    "pmid": "15351272",
+    "verifica": "pubmed",
+    "id": "gao2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao W, Wang XH, Li HM, et al. Isolation and characterization of polysaccharides with the antitumor activity from Tuber fruiting bodies and fermentation system. Appl Microbiol Biotechnol. 2014;98(5):1991-2002.",
+    "anno": "2014",
+    "doi": "10.1007/s00253-013-5379-7",
+    "pmid": "24272369",
+    "verifica": "pubmed",
+    "id": "zhao2014-24272369"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Arenas F, Navarro-Ródenas A, Chávez D. Mycelium of Terfezia claveryi as inoculum source to produce desert truffle mycorrhizal plants. Mycorrhiza. 2018;28(7):691-701.",
+    "anno": "2018",
+    "doi": "10.1007/s00572-018-0867-3",
+    "pmid": "30238152",
+    "verifica": "pubmed",
+    "id": "arenas2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gutiérrez A, Morte A, Honrubia M. Morphological characterization of the mycorrhiza formed by Helianthemum almeriense Pau with Terfezia claveryi Chatin and Picoa lefebvrei (Pat.) Maire. Mycorrhiza. 2003;13(6):299-307.",
+    "anno": "2003",
+    "doi": "10.1007/s00572-003-0236-7",
+    "pmid": "12721817",
+    "verifica": "pubmed",
+    "id": "gutierrez2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Guarnizo ÁL, Marqués-Gálvez JE, Arenas F, et al. Morphological and molecular development of Terfezia claveryi ectendomycorrhizae exhibits three well-defined stages. Mycorrhiza. 2025;35(2):31.",
+    "anno": "2025",
+    "doi": "10.1007/s00572-025-01205-8",
+    "pmid": "40232537",
+    "verifica": "pubmed",
+    "id": "guarnizo2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Arenas F, Navarro-Ródenas A, Marqués-Gálvez JE, et al. Different patterns in root and soil fungal diversity drive plant productivity of the desert truffle Terfezia claveryi in plantation. Environ Microbiol. 2021;23(10):5917-5933.",
+    "anno": "2021",
+    "doi": "10.1111/1462-2920.15688",
+    "pmid": "34320277",
+    "verifica": "pubmed",
+    "id": "arenas2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Arenas F, Morte A, Navarro-Ródenas A, et al. Design and Validation of qPCR-Specific Primers for Quantification of the Marketed Terfezia claveryi and Terfezia crassiverrucosa in Soil. J Fungi (Basel). 2022;8(10):da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/jof8101095",
+    "pmid": "36294660",
+    "verifica": "pubmed",
+    "id": "arenas2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Arenas F, Marqués-Gálvez JE, Guarnizo ÁL, et al. Winter soil mycelium dynamics of Terfezia claveryi are shaped by rainfall and temperature in Mediterranean shrublands. Sci Rep. 2025;15(1):40727.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-24621-4",
+    "pmid": "41257969",
+    "verifica": "pubmed",
+    "id": "arenas2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zitouni-Haouar FE, Fortas Z, Chevalier G. Morphological characterization of mycorrhizae formed between three Terfezia species (desert truffles) and several Cistaceae and Aleppo pine. Mycorrhiza. 2014;24(5):397-403.",
+    "anno": "2014",
+    "doi": "10.1007/s00572-013-0550-7",
+    "pmid": "24384787",
+    "verifica": "pubmed",
+    "id": "zitounihaouar2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Murcia MA, Martínez-Tomé M, Jiménez AM, et al. Antioxidant activity of edible fungi (truffles and mushrooms): losses during industrial processing. J Food Prot. 2002;65(10):1614-22.",
+    "anno": "2002",
+    "doi": "10.4315/0362-028x-65.10.1614",
+    "pmid": "12380748",
+    "verifica": "pubmed",
+    "id": "murcia2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pérez-Gilabert M, Sánchez-Felipe I, García-Carmona F. Purification and partial characterization of lipoxygenase from desert truffle (Terfezia claveryi Chatin) ascocarps. J Agric Food Chem. 2005;53(9):3666-71.",
+    "anno": "2005",
+    "doi": "10.1021/jf048087l",
+    "pmid": "15853417",
+    "verifica": "pubmed",
+    "id": "perezgilabert2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pérez-Gilabert M, Morte A, Honrubia M, et al. Partial purification, characterization, and histochemical localization of fully latent desert truffle (Terfezia claveryi Chatin) polyphenol oxidase. J Agric Food Chem. 2001;49(4):1922-7.",
+    "anno": "2001",
+    "doi": "10.1021/jf001009n",
+    "pmid": "11308347",
+    "verifica": "pubmed",
+    "id": "perezgilabert2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dabbour IR, Takruri HR. Protein quality of four types of edible mushrooms found in Jordan. Plant Foods Hum Nutr. 2002;57(1):1-11.",
+    "anno": "2002",
+    "doi": "10.1023/a:1013166623496",
+    "pmid": "11855617",
+    "verifica": "pubmed",
+    "id": "dabbour2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Janakat S, Al-Fakhiri S, Sallal AK. A promising peptide antibiotic from Terfezia claveryi aqueous extract against Staphylococcus aureus in vitro. Phytother Res. 2004;18(10):810-3.",
+    "anno": "2004",
+    "doi": "10.1002/ptr.1563",
+    "pmid": "15551385",
+    "verifica": "pubmed",
+    "id": "janakat2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gouzi H, Belyagoubi L, Abdelali KN, et al. In vitro antibacterial activities of aqueous extracts from Algerian desert truffles (Terfezia and Tirmania, Ascomycetes) against Pseudomonas aeruginosa and Staphylococcus aureus. Int J Med Mushrooms. 2011;13(6):553-8.",
+    "anno": "2011",
+    "doi": "10.1615/intjmedmushr.v13.i6.70",
+    "pmid": "22181843",
+    "verifica": "pubmed",
+    "id": "gouzi2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bradai L, Neffar S, Amrani K, et al. Ethnomycological survey of traditional usage and indigenous knowledge on desert truffles among the native Sahara Desert people of Algeria. J Ethnopharmacol. 2015;162:31-8.",
+    "anno": "2015",
+    "doi": "10.1016/j.jep.2014.12.031",
+    "pmid": "25554641",
+    "verifica": "pubmed",
+    "id": "bradai2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Khojah HMJ, Abdelhalim OB, Mostafa MAH, et al. Antimicrobial efficacy of extracts of Saudi Arabian desert Terfezia claveryi truffles. Saudi J Biol Sci. 2022;29(11):103462.",
+    "anno": "2022",
+    "doi": "10.1016/j.sjbs.2022.103462",
+    "pmid": "36267911",
+    "verifica": "pubmed",
+    "id": "khojah2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Abul Barkat M. Therapeutic Potential of Desert Truffles in the Management of Eye Infections: Demystifying the Fact. Comb Chem High Throughput Screen. 2026;29(5):818-828.",
+    "anno": "2026",
+    "doi": "10.2174/0113862073356481250128045428",
+    "pmid": "39931852",
+    "verifica": "pubmed",
+    "id": "abulbarkat2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Abu-Odeh A, Shehadeh M, Suaifan GARY, et al. In Vitro and In Vivo Antidiabetic Activity, Phenolic Content and Microscopical Characterization of Terfezia claveryi. Molecules. 2022;27(15):da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/molecules27154843",
+    "pmid": "35956793",
+    "verifica": "pubmed",
+    "id": "abuodeh2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alotaibi M, Al Quraishy S, Almohawis N, et al. Ameliorative effects of desert truffle Terfezia claveryi extract on Hysterothylacium thalassini-induced oxidative damage in C57BL/6 mice. Front Cell Infect Microbiol. 2026;16:1774323.",
+    "anno": "2026",
+    "doi": "10.3389/fcimb.2026.1774323",
+    "pmid": "41859466",
+    "verifica": "pubmed",
+    "id": "alotaibi2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dahham SS, Al-Rawi SS, Ibrahim AH, et al. Antioxidant, anticancer, apoptosis properties and chemical composition of black truffle Terfezia claveryi. Saudi J Biol Sci. 2018;25(8):1524-1534.",
+    "anno": "2018",
+    "doi": "10.1016/j.sjbs.2016.01.031",
+    "pmid": "30591773",
+    "verifica": "pubmed",
+    "id": "dahham2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dawood AS, Sedeek MS, Farag MA, Abdelnaser A. Terfezia boudieri and Terfezia claveryi inhibit the LPS/IFN-γ-mediated inflammation in RAW 264.7 macrophages through an Nrf2-independent mechanism. Sci Rep. 2023;13(1):10106.",
+    "anno": "2023",
+    "doi": "10.1038/s41598-023-35612-8",
+    "pmid": "37344506",
+    "verifica": "pubmed",
+    "id": "dawood2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alotaibi M, Abdel-Gaber R, Al Quraishy S, et al. Immunomodulatory effects of Terfezia claveryi extract against experimental Hysterothylacium thalassini infection in mice. Helminthologia. 2025;62(4):340-351.",
+    "anno": "2025",
+    "doi": "10.2478/helm-2025-0038",
+    "pmid": "41777286",
+    "verifica": "pubmed",
+    "id": "alotaibi2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Saleh KK, Kirbag S, Dalkılıç S. Inhibitory Effects of Terfezia (Ascomycota) Desert Truffles on PANC-1 Cell Growth via Upregulation of Proapoptotic Genes TP53, CDKN1A, and BAX and Downregulation of Antiapoptotic Gene BCL2. Int J Med Mushrooms. 2022;24(8):61-70.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022044383",
+    "pmid": "35997095",
+    "verifica": "pubmed",
+    "id": "saleh2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Popovici V, Bucur L, Gîrd CE, Rambu D, Calcan SI, Cucolea EI, et al. Antioxidant, Cytotoxic, and Rheological Properties of Canola Oil Extract of Usnea barbata (L.) Weber ex F.H. Wigg from Călimani Mountains, Romania. Plants. 2022;11(7):854.",
+    "anno": "2022",
+    "doi": "10.3390/plants11070854",
+    "pmid": "35406834",
+    "verifica": "pubmed",
+    "id": "popovici2022d"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Popovici V, Bucur L, Gîrd CE, Popescu A, Matei E, Cozaru GC, et al. Phenolic Secondary Metabolites and Antiradical and Antibacterial Activities of Different Extracts of Usnea barbata (L.) Weber ex F.H.Wigg from Călimani Mountains, Romania. Pharmaceuticals. 2022;15(7):829.",
+    "anno": "2022",
+    "doi": "10.3390/ph15070829",
+    "pmid": "35890128",
+    "verifica": "pubmed",
+    "id": "popovici2022e"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bazarnova Y, Politaeva N, Lyskova N. Research for the lichen Usnea barbata metabolites. Z Naturforsch C J Biosci. 2018;73(7-8):291-296.",
+    "anno": "2018",
+    "doi": "10.1515/znc-2017-0177",
+    "pmid": "29596056",
+    "verifica": "pubmed",
+    "id": "bazarnova2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zugic A, Lunter DJ, Daniels R, Pantelic I, Tasic Kostov M, Tadic V, et al. Usnea barbata CO2-supercritical extract in alkyl polyglucoside-based emulsion system: contribution of Confocal Raman imaging to the formulation development of a natural product. Pharm Dev Technol. 2016;21(5):563-75.",
+    "anno": "2016",
+    "doi": "10.3109/10837450.2015.1026606",
+    "pmid": "26135231",
+    "verifica": "pubmed",
+    "id": "zugic2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Basiouni S, Fayed MAA, Tarabees R, El-Sayed M, Elkhatam A, Töllner KR, et al. Characterization of Sunflower Oil Extracts from the Lichen Usnea barbata. Metabolites. 2020;10(9):353.",
+    "anno": "2020",
+    "doi": "10.3390/metabo10090353",
+    "pmid": "32878015",
+    "verifica": "pubmed",
+    "id": "basiouni2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Popovici V, Matei E, Cozaru GC, Bucur L, Schröder V, Ozon EA, et al. In Vitro Anticancer Activity of Mucoadhesive Oral Films Loaded with Usnea barbata (L.) F. H. Wigg Dry Acetone Extract, with Potential Applications in Oral Squamous Cell Carcinoma Complementary Therapy. Antioxidants. 2022;11(10):1934.",
+    "anno": "2022",
+    "doi": "10.3390/antiox11101934",
+    "pmid": "36290658",
+    "verifica": "pubmed",
+    "id": "popovici2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Popovici V, Musuc AM, Matei E, Karampelas O, Ozon EA, Cozaru GC, et al. ROS-Induced DNA-Damage and Autophagy in Oral Squamous Cell Carcinoma by Usnea barbata Oil Extract-An In Vitro Study. Int J Mol Sci. 2022;23(23):14836.",
+    "anno": "2022",
+    "doi": "10.3390/ijms232314836",
+    "pmid": "36499160",
+    "verifica": "pubmed",
+    "id": "popovici2022a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dobrescu D, Tănăsescu M, Mezdrea A, Ivan C, Ordosch E, Neagoe F, et al. Contributions to the complex study of some lichens-Usnea genus. Pharmacological studies on Usnea barbata and Usnea hirta species. Rom J Physiol. 1993;30(1-2):101-7.",
+    "anno": "1993",
+    "pmid": "7982010",
+    "verifica": "pubmed",
+    "id": "dobrescu1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Stamets PE, Naeger NL, Evans JD, et al. Extracts of Polypore Mushroom Mycelia Reduce Viruses in Honey Bees. Sci Rep. 2018;8(1):13936.",
+    "anno": "2018",
+    "doi": "10.1038/s41598-018-32194-8",
+    "pmid": "30287824",
+    "verifica": "pubmed",
+    "id": "stamets2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Silva AM, Miranda A, Fernandes E, et al. Endopolysaccharides from Ganoderma resinaceum, Phlebia rufa, and Trametes versicolor affect differently the proliferation rate of HepG2 cells. Appl Biochem Biotechnol. 2013;169(6):1919-26.",
+    "anno": "2013",
+    "doi": "10.1007/s12010-013-0107-4",
+    "pmid": "23354498",
+    "verifica": "pubmed",
+    "id": "silva2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Saltarelli R, Ceccaroli P, Buffalini M, et al. Biochemical characterization and antioxidant and antiproliferative activities of different Ganoderma collections. J Mol Microbiol Biotechnol. 2015;25(1):16-25.",
+    "anno": "2015",
+    "doi": "10.1159/000369212",
+    "pmid": "25662590",
+    "verifica": "pubmed",
+    "id": "saltarelli2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Diamantopoulou P, Gardeli C, Papanikolaou S. Impact of olive mill wastewaters on the physiological behavior of a wild-type new Ganoderma resinaceum isolate. Environ Sci Pollut Res Int. 2021;28(16):20570-20585.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-020-11835-4",
+    "pmid": "33410062",
+    "verifica": "pubmed",
+    "id": "diamantopoulou2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ali Syed I, Alvi IA, Fiaz M, et al. Synthesis of Silver Nanoparticles from Ganoderma Species and Their Activity against Multi Drug Resistant Pathogens. Chem Biodivers. 2024;21(4):e202301304.",
+    "anno": "2024",
+    "doi": "10.1002/cbdv.202301304",
+    "pmid": "37926683",
+    "verifica": "pubmed",
+    "id": "alisyed2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Huang Y, Li X, Peng X, et al. NMR-based Structural Classification, Identification, and Quantification of Triterpenoids from Edible Mushroom Ganoderma resinaceum. J Agric Food Chem. 2020;68(9):2816-2825.",
+    "anno": "2020",
+    "doi": "10.1021/acs.jafc.9b07791",
+    "pmid": "32040905",
+    "verifica": "pubmed",
+    "id": "huang2020b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen XQ, Zhao J, Chen LX, et al. Lanostane triterpenes from the mushroom Ganoderma resinaceum and their inhibitory activities against α-glucosidase. Phytochemistry. 2018;149:103-115.",
+    "anno": "2018",
+    "doi": "10.1016/j.phytochem.2018.01.007",
+    "pmid": "29490285",
+    "verifica": "pubmed",
+    "id": "chen2018-29490285"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nong Y, Shi D, Li S, et al. Comprehensive high-throughput screening and efficient preparation of active components of Ganoderma resinaceum and in vitro evaluation of therapeutic effect on gout. J Pharm Biomed Anal. 2025;264:116919.",
+    "anno": "2025",
+    "doi": "10.1016/j.jpba.2025.116919",
+    "pmid": "40367576",
+    "verifica": "pubmed",
+    "id": "nong2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mariani ME, Juncos NS, Grosso NR, Olmedo RH. Use of mushrooms as antioxidants in a lipid oxidation model under indirect and direct oxidation tests: ethanolic extracts of Ganoderma resinaceum and Phlebopus bruchii. J Sci Food Agric. 2024;104(11):6706-6713.",
+    "anno": "2024",
+    "doi": "10.1002/jsfa.13497",
+    "pmid": "38551381",
+    "verifica": "pubmed",
+    "id": "mariani2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bleha R, Třešnáková L, Sushytskyi L, et al. Polysaccharides from Basidiocarps of the Polypore Fungus Ganoderma resinaceum: Isolation and Structure. Polymers (Basel). 2022;14(2):255.",
+    "anno": "2022",
+    "doi": "10.3390/polym14020255",
+    "pmid": "35054662",
+    "verifica": "pubmed",
+    "id": "bleha2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shi QQ, Huang YJ, Su HG, et al. Structurally diverse lanostane triterpenoids from medicinal and edible mushroom Ganoderma resinaceum Boud. Bioorg Chem. 2020;100:103871.",
+    "anno": "2020",
+    "doi": "10.1016/j.bioorg.2020.103871",
+    "pmid": "32344184",
+    "verifica": "pubmed",
+    "id": "shi2020-32344184"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chen XQ, Chen LX, Zhao J, Tang YP, Li SP. Nortriterpenoids from the Fruiting Bodies of the Mushroom Ganoderma resinaceum. Molecules. 2017;22(7):1073.",
+    "anno": "2017",
+    "doi": "10.3390/molecules22071073",
+    "pmid": "28657576",
+    "verifica": "pubmed",
+    "id": "chen2017-28657576"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Luo Y, Liu XC, Li YJ, Qiu MH, Peng XR. Novel triterpenoids from Ganoderma resinaceum attenuate UV-induced photoaging via modulating Nrf2 and MAPK signaling pathways. Nat Prod Bioprospect. 2026;16(1):5.",
+    "anno": "2026",
+    "doi": "10.1007/s13659-025-00558-z",
+    "pmid": "41507591",
+    "verifica": "pubmed",
+    "id": "luo2026-41507591"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Niu XM, Li SH, Xiao WL, Sun HD, Che CT. Two new lanostanoids from Ganoderma resinaceum. J Asian Nat Prod Res. 2007;9(6-8):659-64.",
+    "anno": "2007",
+    "doi": "10.1080/10286020600979910",
+    "pmid": "17943562",
+    "verifica": "pubmed",
+    "id": "niu2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wei G, Shen FJ, Liu JL, et al. Resinacein S, a novel triterpenoid from functional mushroom Ganoderma resinaceum, curbs obesity by regulating thermogenesis and energy metabolism. J Food Sci. 2025;90(4):e70161.",
+    "anno": "2025",
+    "doi": "10.1111/1750-3841.70161",
+    "pmid": "40243376",
+    "verifica": "pubmed",
+    "id": "wei2025-40243376"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "El-Sherif NF, Ahmed SA, Ibrahim AK, et al. Ergosterol Peroxide from the Egyptian Red Lingzhi or Reishi Mushroom, Ganoderma resinaceum (Agaricomycetes), Showed Preferred Inhibition of MCF-7 over MDA-MB-231 Breast Cancer Cell Lines. Int J Med Mushrooms. 2020;22(4):389-396.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020034223",
+    "pmid": "32558503",
+    "verifica": "pubmed",
+    "id": "elsherif2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sedky NK, El Gammal ZH, Wahba AE, et al. The molecular basis of cytotoxicity of α-spinasterol from Ganoderma resinaceum: Induction of apoptosis and overexpression of p53 in breast and ovarian cancer cell lines. J Cell Biochem. 2018;119(5):3892-3902.",
+    "anno": "2018",
+    "doi": "10.1002/jcb.26515",
+    "pmid": "29143969",
+    "verifica": "pubmed",
+    "id": "sedky2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sipping MTK, Mediesse FK, Kenmogne LV, et al. Polysaccharide-Rich Fractions from Ganoderma resinaceum (Ganodermataceae) as Chemopreventive Agents in N-Diethylnitrosamine-Induced Hepatocellular Carcinoma in Wistar Rats. Evid Based Complement Altern Med. 2022;2022:8198859.",
+    "anno": "2022",
+    "doi": "10.1155/2022/8198859",
+    "pmid": "35463072",
+    "verifica": "pubmed",
+    "id": "sipping2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ameen R, Sumrin A. Characterization and anticancer bioactivity of the fungal immunomodulatory protein FIP-Gre from Ganoderma resinaceum. Mol Biol Rep. 2026;53(1).",
+    "anno": "2026",
+    "doi": "10.1007/s11033-026-11649-6",
+    "pmid": "41817769",
+    "verifica": "pubmed",
+    "id": "ameen2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shen Y, Zuo Z, Zhou Z, et al. Molecular characterization of a novel fungal immunomodulatory protein from Ganoderma cf. resinaceum: cloning, heterologous expression and bioactivity. BMC Biotechnol. 2026;26(1).",
+    "anno": "2026",
+    "doi": "10.1186/s12896-026-01224-z",
+    "pmid": "43133414",
+    "verifica": "pubmed",
+    "id": "shen2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu YH, Ye ZW, Huang YM, et al. Optimization of Fermentation Conditions in Ergothioneine Biosynthesis from Ganoderma resinaceum (Agaricomycetes) and an Evaluation of Their Inhibitory Activity on Xanthine Oxidase. Int J Med Mushrooms. 2025;27(3):71-85.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2024057485",
+    "pmid": "39819524",
+    "verifica": "pubmed",
+    "id": "yu2025-39819524"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang JH, Li Y, Zhang S, et al. Amelioration effect of water extract from Ganoderma resinaceum FQ23 solid-state fermentation fungal substance with high-yield ergothioneine on anxiety-like insomnia mice. Food Funct. 2022;13(24):12925-12937.",
+    "anno": "2022",
+    "doi": "10.1039/d2fo01847k",
+    "pmid": "36445290",
+    "verifica": "pubmed",
+    "id": "huang2022-36445290"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen T, Zhang F, Chen J, et al. Effects of Alcohol Extracts From Ganoderma resinaceum on Sleep in Mice Using Combined Transcriptome and Metabolome Analysis. Front Nutr. 2022;9:745624.",
+    "anno": "2022",
+    "doi": "10.3389/fnut.2022.745624",
+    "pmid": "35165654",
+    "verifica": "pubmed",
+    "id": "chen2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rašeta M, Kebert M, Mišković J, et al. Ganoderma pfeifferi Bres. and Ganoderma resinaceum Boud. as Potential Therapeutic Agents: A Comparative Study on Antiproliferative and Lipid-Lowering Properties. J Fungi (Basel). 2024;10(7):501.",
+    "anno": "2024",
+    "doi": "10.3390/jof10070501",
+    "pmid": "39057386",
+    "verifica": "pubmed",
+    "id": "raseta2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ren F, Shang S, Liu Y, Tan B. Polysaccharides From Ganoderma resinaceum-Fermented Whole Oats: Physicochemical, In Vitro Digestive, Antioxidant and Anti-Aging Properties. J Food Sci. 2026;91(10).",
+    "anno": "2026",
+    "doi": "10.1111/1750-3841.71587",
+    "pmid": "42934482",
+    "verifica": "pubmed",
+    "id": "ren2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Toson EA, El-Fallal AA, Oransa MA, El-Gharabawy HM. In vitro antitumor effects of methanolic extracts of three Ganoderema mushrooms. Sci Rep. 2025;15(1):2274.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-86162-0",
+    "pmid": "39824924",
+    "verifica": "pubmed",
+    "id": "toson2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rikame TN, Ranawade PS, Mittal SPK, Barvkar VT, Borde MY, Tak RD. Characterization and Biological Studies of the Terpenoids from Ganoderma resinaceum and Serpula similis (Agaricomycetes). Int J Med Mushrooms. 2023;25(12):15-31.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023050771",
+    "pmid": "37947061",
+    "verifica": "pubmed",
+    "id": "rikame2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kou RW, Xia B, Wang ZJ, et al. Triterpenoids and meroterpenoids from the edible Ganoderma resinaceum and their potential anti-inflammatory, antioxidant and anti-apoptosis activities. Bioorg Chem. 2022;121:105689.",
+    "anno": "2022",
+    "doi": "10.1016/j.bioorg.2022.105689",
+    "pmid": "35217377",
+    "verifica": "pubmed",
+    "id": "kou2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng XR, Liu JQ, Han ZH, Yuan XX, Luo HR, Qiu MH. Protective effects of triterpenoids from Ganoderma resinaceum on H2O2-induced toxicity in HepG2 cells. Food Chem. 2013;141(2):920-6.",
+    "anno": "2013",
+    "doi": "10.1016/j.foodchem.2013.03.071",
+    "pmid": "23790868",
+    "verifica": "pubmed",
+    "id": "peng2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang Y, Wei G, Peng X, et al. Triterpenoids from functional mushroom Ganoderma resinaceum and the novel role of Resinacein S in enhancing the activity of brown/beige adipocytes. Food Res Int. 2020;136:109303.",
+    "anno": "2020",
+    "doi": "10.1016/j.foodres.2020.109303",
+    "pmid": "32846515",
+    "verifica": "pubmed",
+    "id": "huang2020-32846515"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "El-Esseily SR, El-Fallal AA, El-Dein MMN, El-Sayed AKA. Evaluation of Favorable Conditions to Improve Biomass Production and Antioxidant Activity by the Egyptian Ganoderma resinaceum EGM and Ganoderma mbrekobenum EGDA (Agaricomycetes). Int J Med Mushrooms. 2025;27(4):53-70.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2024057141",
+    "pmid": "39912607",
+    "verifica": "pubmed",
+    "id": "elesseily2025"
   }
 ]

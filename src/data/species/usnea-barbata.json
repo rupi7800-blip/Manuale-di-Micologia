@@ -1,0 +1,208 @@
+{
+  "nomeScientifico": "Usnea barbata",
+  "autoreTassonomico": "(L.) Weber ex F.H. Wigg. (un altro studio riporta «(L.) Mott»)",
+  "famiglia": "Parmeliaceae (riportata per il genere; da confermare per la specie)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Lichene (simbiosi di fungo e alga). Gli studi su Usnea in generale, sul solo acido usnico o con estratti non separati per specie non sono attribuiti a U. barbata. I campioni degli studi romeni vengono dai monti Călimani (luogo di raccolta, non distribuzione della specie). Uno studio sull'estratto in olio di girasole su pollame è di uso veterinario.",
+  "fontiNota": [
+    "popovici2022d",
+    "popovici2022e",
+    "guo2008",
+    "chen2025-38904414",
+    "kwong2020",
+    "sepahvand2021",
+    "ingolfsdottir2002",
+    "luzina2018",
+    "bazarnova2018",
+    "zugic2016",
+    "shahrajabian2024",
+    "devkota2017"
+  ],
+  "sintesi": "Lichene barbuto citato nella tradizione popolare romena come antibiotico. Gli studi sono preclinici: estratti con attività antimicrobica e antiossidante, un estratto in olio di canola che induce stress ossidativo e arresto del ciclo cellulare in cellule di carcinoma orale in provetta, e uno studio sugli animali degli anni Novanta su tossicità e attività antinfiammatoria. L'acido usnico, composto principale, è associato a epatotossicità. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Non descritto nei riassunti letti.",
+    "distribuzione": "Campioni raccolti nei monti Călimani (Romania); distribuzione della specie non documentata.",
+    "coltivazione": "Nessuna fonte; il lichene è raccolto in natura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo intero essiccato",
+      "nota": "Estratti in acetone, etanolo, acqua, olio di canola, olio di girasole o con CO2 supercritica."
+    }
+  ],
+  "forme": [
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Medicina popolare romena: l'acido usnico è indicato come antibiotico ad ampio spettro e il lichene ha nomi popolari (traducibili «barba d'orso», «forfora degli alberi»); è citata un'indicazione del 1929, ma il testo originale non è stato letto. Certezza bassa. Usi di «Usnea» in generale (Iran, Nepal) non sono attribuiti a questa specie.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: fonti solo di seconda mano (un riassunto del 1993); testi classici non letti.",
+    "Nomi in italiano, cinese e giapponese non confermati da fonti.",
+    "Studi sull'uomo: nessuno su U. barbata.",
+    "Oncologia: solo in provetta su un tipo di cellule tumorali.",
+    "Dosi orali, interazioni e uso in gravidanza: nessun dato.",
+    "Meccanismi: non identificati; i dati riguardano estratti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido usnico",
+        "classe": "Dibenzofurano",
+        "note": "Principale metabolita; circa 1,6 mg/mL nell'estratto in olio di girasole (circa 80 mg per g di lichene essiccato); 42,32 µg per film orale da 175 µg di estratto secco.",
+        "fonti": [
+          "basiouni2020",
+          "popovici2022b"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli totali e flavonoidi",
+        "classe": "Polifenoli",
+        "note": "Circa 220 mg/g (equivalenti di acido gallico) e 13,7 mg/g (equivalenti di rutina) nell'estratto in olio di girasole; dosaggi diversi negli estratti in acetone, etanolo e acqua.",
+        "fonti": [
+          "basiouni2020",
+          "popovici2022e"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto in olio di canola induce in cellule di carcinoma squamoso orale CLS-354 aumento dei ROS, arresto in G0/G1, autofagia e frammentazione del DNA, con effetto maggiore che sulle cellule ematiche. Nessun bersaglio molecolare identificato; marcatori misurati: ROS, ciclo cellulare. Modello: provetta, estratto.",
+        "fonti": [
+          "popovici2022a",
+          "popovici2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Acido usnico ed estratti inducono apoptosi e danno al DNA, con aumento dei ROS, in cellule ematiche umane di un donatore sano a concentrazioni alte. Nessun bersaglio molecolare identificato. Modello: provetta.",
+        "fonti": [
+          "popovici2021"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi e ratti con estratti idroalcolici: DL50 per via intraperitoneale 22,53 g di materiale per kg e per via endovenosa 7,43 g/kg; per os nessuna mortalità fino a 32 g/kg; attività antinfiammatoria, analgesica e antipiretica paragonabile a farmaci di riferimento. Numero di animali e dosi terapeutiche non riportati (1993).",
+        "fonti": [
+          "dobrescu1993"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Pollame con isolati clinici di Enterococcus faecalis: attività antibatterica dell'estratto in olio di girasole, potenziata dai sali di zinco. Uso veterinario.",
+        "fonti": [
+          "basiouni2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule CLS-354 con estratto in olio di canola e film orali mucoadesivi: stress ossidativo e arresto in G0/G1; tossicità preliminare su Artemia salina.",
+        "fonti": [
+          "popovici2022a",
+          "popovici2022b",
+          "popovici2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antibatterica per diffusione su disco contro S. aureus, S. pneumoniae, P. aeruginosa e K. pneumoniae (resistente); attività antiossidante (DPPH IC50 0,942 mg/mL contro 1,361 dell'olio di canola da solo); estratti secchi su Bacillus subtilis e Pseudomonas fluorescens.",
+        "fonti": [
+          "popovici2022e",
+          "popovici2022d",
+          "bazarnova2018"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sulla tossicità dell'acido usnico e di U. barbata (epatotossicità come effetto principale) e sul genere Usnea (attività antimicrobica per lo più in provetta).",
+        "fonti": [
+          "guo2008",
+          "chen2025-38904414",
+          "kwong2020",
+          "sepahvand2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un estratto in olio di canola riduce la vitalità di cellule di carcinoma orale in provetta; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "popovici2022a",
+          "popovici2022"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'uomo su U. barbata.",
+      "Uno studio ritrattato è stato escluso.",
+      "Estratti diversi non equivalenti al lichene intero."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "L'acido usnico, componente principale, è associato a epatotossicità; per l'uso orale di U. barbata non esistono dati clinici.",
+    "controindicazioni": [
+      {
+        "testo": "Epatotossicità dell'acido usnico: le revisioni indicano cautela in presenza di malattie epatiche (inferenza prudenziale, non verificata in studi clinici su U. barbata).",
+        "fonti": [
+          "guo2008",
+          "chen2025-38904414",
+          "kwong2020"
+        ]
+      },
+      {
+        "testo": "Allergia da contatto: un test cutaneo su 48 pazienti con dermatite da Frullania ha dato positività a Usnea (genere, non specie) con acido d-usnico ed evernico come allergeni principali.",
+        "fonti": [
+          "goncalo1987"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Epatotossicità da integratori con acido usnico: oltre 20 segnalazioni alla FDA dal 2000 e avvertimento del 2001 per il prodotto LipoKinetix; dato riferito ai prodotti con acido usnico.",
+        "fonti": [
+          "guo2008",
+          "kwong2020"
+        ]
+      },
+      {
+        "testo": "Genotossicità in vitro a concentrazioni alte su cellule ematiche umane (danno al DNA e apoptosi); non verificata in vivo.",
+        "fonti": [
+          "popovici2021"
+        ]
+      }
+    ],
+    "note": "Tossicità acuta nei roditori: per os nessuna mortalità fino a 32 g di materiale per kg con estratti idroalcolici (1993); non è una dose terapeutica. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "lichene",
+    "acidi-lichenici",
+    "fenoli"
+  ],
+  "slug": "usnea-barbata"
+}

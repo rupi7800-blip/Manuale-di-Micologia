@@ -1,0 +1,281 @@
+{
+  "nomeScientifico": "Terfezia claveryi",
+  "autoreTassonomico": "Chatin",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Desert truffle"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Molti studi riguardano T. boudieri, Tirmania nivea, T. arenaria o più specie insieme e non sono attribuiti a T. claveryi. Esistono primer di PCR quantitativa per distinguerla da T. crassiverrucosa. Nome locale in arabo del Bahrein: «Ikhlasi».",
+  "fontiNota": [
+    "arenas2018",
+    "gutierrez2003",
+    "guarnizo2025",
+    "arenas2021",
+    "arenas2022",
+    "arenas2025",
+    "zitounihaouar2014",
+    "tejedorcalvo2022",
+    "murcia2002",
+    "perezgilabert2005",
+    "perezgilabert2001",
+    "dabbour2002",
+    "janakat2004",
+    "gouzi2011"
+  ],
+  "sintesi": "Tartufo del deserto, ectendomicorrizico con le Cistaceae (Helianthemum), raccolto e consumato in Medio Oriente e Nord Africa e coltivato in Spagna. Ha un uso tradizionale documentato da interviste (infezioni oculari, debolezza, fertilità maschile, diabete). Gli studi sono solo su topi e in provetta: estratti con effetto ipoglicemizzante, antiossidante e antibatterico, ed estratti con attività su cellule tumorali. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Zone aride e semiaride; boscaglie mediterranee; deserto del Sahara algerino e del Bahrein meridionale.",
+    "substrato": "Simbiosi ectendomicorrizica con Cistaceae: Helianthemum almeriense e H. lippii.",
+    "distribuzione": "Spagna sud-orientale (coltivazione), Algeria, Bahrein, Arabia Saudita, Iraq e Medio Oriente.",
+    "coltivazione": "Prima specie di tartufo del deserto coltivata, con piantine micorrizate di Helianthemum; la produttività dipende dalla comunità fungina di suolo e radici."
+  },
+  "partiUsate": [
+    {
+      "parte": "Ascocarpo (corpo fruttifero)",
+      "nota": "Alimento e materiale di studio."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Per la coltivazione e studi di crescita in laboratorio."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Uso alimentare e medicinale riportato da indagini moderne: nel Sahara algerino su 60 raccoglitori (infezioni oculari 22%, debolezza 19%, fertilità maschile 19%); in Arabia Saudita contro infezioni e disturbi oftalmici; fra i guaritori del Medio Oriente contro il diabete. In Bahrein è lessato con sale e spezie o fritto nel grasso di agnello; la motivazione principale non è medicinale. Certezza media; nessun testo classico.",
+      "usi": [
+        {
+          "uso": "Infezioni oculari (interviste, Sahara algerino)",
+          "aree": ["immunita"],
+          "fonti": [
+            "bradai2015"
+          ]
+        },
+        {
+          "uso": "Debolezza e fertilità maschile (interviste, Sahara algerino)",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "bradai2015"
+          ]
+        },
+        {
+          "uso": "Infezioni e disturbi oftalmici (Arabia Saudita, citazione moderna)",
+          "aree": [
+            "immunita"
+          ],
+          "fonti": [
+            "khojah2022",
+            "abulbarkat2026"
+          ]
+        },
+        {
+          "uso": "Diabete (guaritori del Medio Oriente, citazione moderna; effetto ipoglicemizzante mostrato solo nel topo)",
+          "aree": [
+            "metabolico"
+          ],
+          "fonti": [
+            "abuodeh2022"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico; le fonti sono indagini etnomicologiche (Algeria, Bahrein) e citazioni moderne.",
+    "Nomi in italiano, cinese e giapponese e famiglia non confermati da fonti.",
+    "Studi sull'uomo: nessuno; solo indagini su 60 raccoglitori in Algeria e in Bahrein.",
+    "Oncologia: solo studi in provetta; uno studio su tre specie di Terfezia insieme.",
+    "Sicurezza: nessun dato clinico; dati sui metalli riferiti ad altre specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli totali (estratto in metanolo e acqua)",
+        "classe": "Fenoli",
+        "note": "46,72 ± 2,43 µg/mL nell'estratto; macerato ed estratto a microonde i più ricchi di fenoli.",
+        "fonti": [
+          "alotaibi2026",
+          "abuodeh2022"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Stigmasterolo, β-sitosterolo, squalene, lupeolo e acidi grassi",
+        "classe": "Steroli, triterpeni e lipidi",
+        "note": "Estratto esanico analizzato per GC; attività antitumorale in provetta (IC50 50 µg/mL su U-87 MG).",
+        "fonti": [
+          "dahham2018"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi e steroli fungini",
+        "classe": "Polisaccaridi e steroli",
+        "note": "Con acqua a pressione si ottengono frazioni fino al 68% di polisaccaridi; con etanolo steroli fino al 12,5%.",
+        "fonti": [
+          "tejedorcalvo2022"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Frazione proteica antibatterica",
+        "classe": "Peptidi",
+        "note": "Attività su Staphylococcus aureus; struttura non descritta.",
+        "fonti": [
+          "janakat2004"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Estratti di T. claveryi e T. boudieri riducono in provetta NO, iNOS, TNF-α e i microRNA miR-21, miR-146a e miR-155 in macrofagi RAW 264.7; l'effetto non passa per Nrf2. Nessun bersaglio molecolare identificato; marcatori misurati: NO, iNOS, TNF-α, microRNA. Modello: provetta, estratti di due specie.",
+        "fonti": [
+          "dawood2023"
+        ]
+      },
+      {
+        "testo": "L'estratto orale (250 mg/kg) ripristina nel topo enzimi antiossidanti (CAT, SOD, GPx, GSH) e riduce MDA, H2O2, NO e iNOS nella milza. Nessun bersaglio molecolare identificato. Modello: topo, estratto.",
+        "fonti": [
+          "alotaibi2026"
+        ]
+      },
+      {
+        "testo": "L'estratto esanico induce apoptosi mitocondriale e inibisce l'angiogenesi ex vivo. Nessun bersaglio molecolare identificato. Modello: provetta, estratto.",
+        "fonti": [
+          "dahham2018"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta ricca di grassi e alloxan: macerato a 250 mg/kg riduce la glicemia del 29,4% a 4 ore; macerato e infuso a 500 mg/kg del 29,3% e 32,4% a 6 ore. Numero di animali non riportato.",
+        "fonti": [
+          "abuodeh2022"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi C57BL/6 infettati con larve di Hysterothylacium thalassini (40 animali in 8 gruppi): l'estratto migliora emoglobina, globuli rossi, ematocrito e piastrine e riduce splenomegalia e caspasi-3; dose non riportata.",
+        "fonti": [
+          "alotaibi2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi C57BL/6 maschi con estratto orale a 250 mg/kg: ripristino degli enzimi antiossidanti e minore danno alla milza.",
+        "fonti": [
+          "alotaibi2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linee HT29, MCF-7, PC3 e U-87 MG con estratto esanico: citotossicità moderata, apoptosi mitocondriale, inibizione dell'angiogenesi ex vivo fino al 100%.",
+        "fonti": [
+          "dahham2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule PANC-1 con estratto acquoso di tre specie di Terfezia (T. claveryi compresa): minore crescita e geni pro-apoptotici alterati; i dati non sono separati per specie.",
+        "fonti": [
+          "saleh2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antibatterica (zone di inibizione oltre 16 mm su batteri gram-positivi e gram-negativi) e antibiofilm su S. aureus di un estratto metanolico; estratti acquosi di T. claveryi e Tirmania nivea attivi su P. aeruginosa e S. aureus.",
+        "fonti": [
+          "khojah2022",
+          "gouzi2011"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sulle proprietà oculari dei tartufi del deserto (specie non precisata), senza studi clinici dettagliati.",
+        "fonti": [
+          "abulbarkat2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Macerato e infuso riducono la glicemia di circa il 30% in topi diabetici; l'uso tradizionale contro il diabete riportato in Medio Oriente non è confermato nell'uomo.",
+        "fonti": [
+          "abuodeh2022"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un estratto esanico riduce la vitalità di linee tumorali in provetta; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "dahham2018"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Fonti lette solo come riassunto; alcuni letti in parte.",
+      "Nessuno studio sull'uomo.",
+      "Molti studi riguardano altre specie di Terfezia o più specie insieme.",
+      "Dosi e numero di animali spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun rischio di tossicità documentato per T. claveryi; nessuno studio clinico di sicurezza. Nei topi non sono segnalati effetti avversi alle dosi testate.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "L'effetto ipoglicemizzante osservato nel topo può sommarsi a quello di farmaci antidiabetici; non esistono dati umani.",
+        "fonti": [
+          "abuodeh2022"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso segnalato nei topi alle dosi testate (250 e 500 mg/kg).",
+        "fonti": [
+          "abuodeh2022",
+          "alotaibi2026"
+        ]
+      }
+    ],
+    "note": "Contaminazione: i dati sui metalli riguardano T. boudieri o più specie di Terfezia e Picoa, non T. claveryi. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "steroli",
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "terfezia-claveryi"
+}

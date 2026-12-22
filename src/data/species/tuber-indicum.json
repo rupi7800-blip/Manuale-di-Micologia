@@ -1,0 +1,251 @@
+{
+  "nomeScientifico": "Tuber indicum",
+  "autoreTassonomico": "Cooke & Massee (grafia da confermare)",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Chinese black truffle"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "T. indicum indica un complesso di specie molto vicine (specie criptiche), la cui delimitazione è dibattuta. Tuber himalayense e T. sinense sono citati nel complesso, la relazione di sinonimia non è confermata; T. pseudohimalayense è una specie distinta. I polisaccaridi da fermentazione di più specie di Tuber non sono attribuiti a T. indicum.",
+  "fontiNota": [
+    "wang2006",
+    "chen2011-21297969",
+    "qiao2018",
+    "qing2015",
+    "mi2026",
+    "wang2022-35194691",
+    "huang2023-37123847",
+    "huang2025-41230232",
+    "zhang2020-32526628",
+    "li2018-30283422",
+    "miao2014",
+    "krosser2021",
+    "mix2023",
+    "strojnik2020",
+    "morin2021",
+    "li2019-30605248",
+    "li2022-34997953",
+    "zhang2021-33067042",
+    "zhang2024-38895661"
+  ],
+  "sintesi": "Tartufo nero cinese, ipogeo ed ectomicorrizico, edule e di grande valore commerciale, coltivato su piantine micorrizate di pino e quercia. Non ha usi tradizionali documentati. Gli studi sono preclinici: polisaccaridi che ripristinano i linfociti nei topi trattati con ciclofosfamide, una ribonucleasi antiproliferativa su cellule tumorali, composti nuovi antinfiammatori e antiiperuricemici. Nessuno studio sull'uomo; il rischio descritto è la frode con specie simili.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico ipogeo; ascocarpi sotterranei, in aree prive di vegetazione dette «brûlé».",
+    "substrato": "Simbionte di Pinus armandii, Quercus aliena e Castanopsis rockii (studi di micorrizazione in serra).",
+    "distribuzione": "Asia orientale, Cina sud-occidentale; fattori del suolo studiati in nove siti di Yunnan, Sichuan e Tibet.",
+    "coltivazione": "Coltivabile con micorrizazione di piantine di Pinus armandii."
+  },
+  "partiUsate": [
+    {
+      "parte": "Ascocarpo (corpo fruttifero ipogeo)",
+      "nota": "Edule; fonte di polisaccaridi e ribonucleasi."
+    },
+    {
+      "parte": "Micelio di fermentazione",
+      "nota": "Fonte alternativa di polisaccaridi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in medicina tradizionale cinese, Kampo, ayurvedica o europea; solo uso alimentare moderno.",
+    "Nomi in italiano, cinese e giapponese non confermati da fonti; famiglia da confermare.",
+    "Studi sull'uomo: nessuno.",
+    "Oncologia: solo studi in provetta e un modello di immunosoppressione da chemioterapia.",
+    "Sicurezza: nessun dato di tossicità specifico, né umano né animale."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi idrosolubili TIP1-1 e TIP2-1",
+        "classe": "Polisaccaridi",
+        "note": "TIP1-1 (circa 1,75×10^4 Da): mannosio, glucosio, galattosio e ramnosio; TIP2-1 (circa 5,73×10^3 Da): mannosio, glucosio, arabinosio; antiossidanti e protettivi su cellule PC12 da acqua ossigenata in provetta.",
+        "fonti": [
+          "luo2011"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi TIWP e TIAP (estratti in acqua e in alcali)",
+        "classe": "Polisaccaridi",
+        "note": "Fino a 2,65×10^7 e 3,87×10^7 Da; effetti immunomodulanti nei topi trattati con ciclofosfamide.",
+        "fonti": [
+          "ji2026-42451205"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ribonucleasi (28 kDa)",
+        "classe": "Proteine",
+        "note": "Attività su poli(A); inibisce la proliferazione di HepG2 (IC50 12,6 µM) e MCF7 (IC50 16,6 µM) in provetta.",
+        "fonti": [
+          "xiao2014"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Poliketide e due lattami (composti nuovi)",
+        "classe": "Composti nuovi",
+        "note": "Il composto 2 riduce NO, ROS, IL-6, TNF-α, COX-2 e iNOS in macrofagi RAW264.7 e inibisce la via PI3K/Akt; effetto antinfiammatorio confermato in zebrafish.",
+        "fonti": [
+          "li2024-38097020"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Tuberindine A e B",
+        "classe": "Alcaloidi",
+        "note": "Scheletro inedito; la tuberindina A aumenta OAT1 e ABCG2 con attività antiiperuricemica in provetta e in vivo.",
+        "fonti": [
+          "zhao2022-35699727"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Tuberoside e ceramidi",
+        "classe": "Steroidi e lipidi",
+        "note": "Tuberoside: nuovo glucoside di un ergosterolo poliidrossilato; ceramidi in tre famiglie; solo descrizione strutturale.",
+        "fonti": [
+          "jinming2001",
+          "gao2004"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli e flavonoidi",
+        "classe": "Fenoli",
+        "note": "Fenoli fino a 4,78 mg/g di sostanza secca e flavonoidi fino a 3,89 mg/g in diverse fasi di maturazione.",
+        "fonti": [
+          "li2022-34997953"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il composto 2 inibisce in provetta la via PI3K/Akt e riduce mediatori infiammatori. Bersagli molecolari: via di segnale PI3K/Akt. Modello: provetta e zebrafish, composto isolato.",
+        "fonti": [
+          "li2024-38097020"
+        ]
+      },
+      {
+        "testo": "La tuberindina A aumenta i trasportatori renali OAT1 e ABCG2. Bersagli molecolari: OAT1 (SLC22A6) e ABCG2. Modello: provetta e animale (specie non riportata), composto isolato.",
+        "fonti": [
+          "zhao2022-35699727"
+        ]
+      },
+      {
+        "testo": "La ribonucleasi riduce la proliferazione di cellule tumorali. Nessun bersaglio molecolare identificato oltre l'attività enzimatica su poli(A). Modello: provetta, proteina purificata.",
+        "fonti": [
+          "xiao2014"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi trattati con ciclofosfamide: i polisaccaridi TIWP e TIAP ripristinano i linfociti T CD3+ e B CD19+ nel sangue e nella milza e riducono il danno a milza e colon; il microbiota cambia in modo diverso fra i due. Numero e dose non riportati.",
+        "fonti": [
+          "ji2026-42451205"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Tuberindina A: attività antiiperuricemica in vivo; specie, numero e dose non riportati.",
+        "fonti": [
+          "zhao2022-35699727"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Ribonucleasi su HepG2 e MCF7; polisaccaridi (TIP) con effetto antiossidante su cellule PC12; composto 2 su macrofagi RAW264.7.",
+        "fonti": [
+          "xiao2014",
+          "luo2011",
+          "li2024-38097020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi da fermentazione e corpo fruttifero di più specie di Tuber (52 frazioni) con attività su cinque linee tumorali; i dati non sono separati per T. indicum.",
+        "fonti": [
+          "zhao2014-24272369"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Una ribonucleasi riduce la proliferazione di cellule tumorali in provetta; polisaccaridi riducono il danno immunitario da ciclofosfamide nel topo; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "xiao2014",
+          "ji2026-42451205"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi ripristinano i linfociti nei topi immunosoppressi; nessuno studio sull'uomo.",
+        "fonti": [
+          "ji2026-42451205"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'uomo.",
+      "Specie del complesso non sempre distinte.",
+      "Dosi e numeri spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità specifico, umano o animale. Il rischio descritto è la frode: specie più economiche vendute come T. indicum o altri tartufi di pregio.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di frode e di scambio di specie, riconoscibile con NMR, aromi e proteomica.",
+        "fonti": [
+          "krosser2021",
+          "mix2023",
+          "strojnik2020"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso umano documentato.",
+        "fonti": []
+      }
+    ],
+    "note": "Contaminazione (non effetti avversi): cadmio e piombo sono descritti in tartufi durante la conservazione, senza quantità nel riassunto (zhang2024). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "steroli",
+    "fenoli"
+  ],
+  "slug": "tuber-indicum"
+}
