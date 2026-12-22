@@ -1,0 +1,142 @@
+{
+  "nomeScientifico": "Trichaptum abietinum",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "T. fuscoviolaceum è una specie vicina e distinta geneticamente, non un sinonimo: i suoi dati non sono attribuiti a T. abietinum. La sinonimia con Hirschioporus abietinus non è stata controllata.",
+  "fontiNota": [
+    "seierstad2021",
+    "kauserud2003a",
+    "lu2024-39317194",
+    "lu2025-40770925",
+    "oner2009",
+    "son2011",
+    "dogan2006",
+    "mohamed2021",
+    "jia2012a",
+    "jia2010",
+    "smith2017"
+  ],
+  "sintesi": "Fungo del legno morto di conifere, comune e pioniere nella decomposizione. Non risultano usi tradizionali, commestibilità documentata, studi sull'uomo o sull'animale. In provetta un estratto di una raccolta turca inibisce la crescita di cellule di tumore polmonare A549, gli enzimi alfa-amilasi e alfa-glucosidasi e le colinesterasi; il ceppo 1302BG degrada la microcistina. È un accumulatore di piombo e cadmio, usato come bioindicatore.",
+  "ecologia": {
+    "habitat": "Saprotrofo su legno di conifere; pioniere nella decomposizione del legno; diffuso nelle regioni temperate.",
+    "substrato": "Legno morto di conifere (abete e pini), tronchi e ceppi; anche su pini attaccati dal coleottero Dendroctonus ponderosae in Canada.",
+    "distribuzione": "Regioni temperate: Europa (tre rifugi glaciali), Asia e Nord America; raccolte in Turchia e Canada.",
+    "coltivazione": "Crescita in coltura su mezzo sintetico, ottimo a 27 °C."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Materiale degli estratti studiati."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Ceppo 1302BG in studi ambientali."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro (la ricerca dedicata ha dato zero risultati).",
+    "Oncologia: un solo studio in provetta su cellule A549, senza valori di IC50.",
+    "Studi sull'uomo e sull'animale: nessuno. Commestibilità e micotossine: nessuna fonte.",
+    "Composti attivi: non identificati nei riassunti letti.",
+    "Nomi comuni in tutte le lingue, autore e famiglia: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli totali",
+        "classe": "Polifenoli",
+        "note": "19,773 mg equivalenti di acido gallico/g nell'estratto di corpo fruttifero di una raccolta turca; attività DPPH 75,680 mg TE/g e FRAP 92,880 mg TE/g; composti non identificati.",
+        "fonti": [
+          "bal2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratti in etanolo 80%, metanolo 50%, acqua e NaOH 5%",
+        "classe": "Frazioni grezze",
+        "note": "Usate per saggiare crescita cellulare e attività immunomodulante; composti attivi non identificati.",
+        "fonti": [
+          "smith2017"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto di corpo fruttifero di una raccolta turca inibisce enzimi digestivi e nervosi. Bersagli molecolari: alfa-amilasi (0,67 mmol ACE/g), alfa-glucosidasi (0,98 mmol ACE/g), acetilcolinesterasi (94,58 µg/mL) e butirrilcolinesterasi (117,42 µg/mL), inibizione enzimatica. Modello: provetta, estratti.",
+        "fonti": [
+          "bal2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di corpo fruttifero di una raccolta turca: attività antiossidante, inibizione di alfa-amilasi, alfa-glucosidasi e colinesterasi e azione antiproliferativa dose-dipendente su cellule A549 di tumore polmonare; valori di IC50 non riportati.",
+        "fonti": [
+          "bal2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Tra cinque funghi selvatici della Columbia Britannica, T. abietinum mostra forte attività immunostimolante (TNF-alfa in macrofagi RAW 264.7) e forte attività antinfiammatoria (inibizione del TNF-alfa da LPS); dati numerici non nel riassunto.",
+        "fonti": [
+          "smith2017"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Il ceppo 1302BG degrada la microcistina-LR in colture di Microcystis aeruginosa e distrugge cellule algali in co-coltura: studi ambientali, non sulla salute.",
+        "fonti": [
+          "jia2012a",
+          "jia2010"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratto di corpo fruttifero antiproliferativo su cellule di tumore polmonare A549 in provetta; nessuno studio sull'animale o sull'uomo; valori non riportati. Nessuna indicazione d'uso.",
+        "fonti": [
+          "bal2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Valori numerici spesso assenti nei riassunti.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità intrinseca; accumula piombo e cadmio.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): il massimo di piombo (39 mg/kg) e di cadmio (3,72 mg/kg) tra 32 specie raccolte a Konya, in Turchia, è in T. abietinum (dogan2006); una raccolta turca ha cadmio 6,53, rame 119,72 e piombo 24,66 mg/kg (il riassunto riporta il piombo con due valori diversi) e gli autori lo propongono come bioindicatore (bal2025). Commestibilità non documentata. Rischio di scambio con T. fuscoviolaceum non valutato nelle fonti di sicurezza. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "trichaptum-abietinum"
+}

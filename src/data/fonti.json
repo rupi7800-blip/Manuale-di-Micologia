@@ -32856,5 +32856,273 @@
     "pmid": "23761201",
     "verifica": "pubmed",
     "id": "gramss2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Yuan Y, Wu YD, Wang YR, Zhou M, Qiu JZ, Li DW, Vlasák J, Liu HG, Dai YC. Two new forest pathogens in Phaeolus (Polyporales, Basidiomycota) on Chinese coniferous trees were confirmed by molecular phylogeny. Front Microbiol. 2022;13:942603.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.942603",
+    "pmid": "36212865",
+    "verifica": "pubmed",
+    "id": "yuan2022-36212865"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Geiszler DR, Gara RI, Driver CH, Gallucci VF, Martin RE. Fire, fungi, and beetle influences on a lodgepole pine ecosystem of south-central Oregon. Oecologia. 1980;46(2):239-243.",
+    "anno": "1980",
+    "doi": "10.1007/BF00540132",
+    "pmid": "28309679",
+    "verifica": "pubmed",
+    "id": "geiszler1980"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pearce RB, Callow ME, Macaskie LE. Fungal volatilization of arsenic and antimony and the sudden infant death syndrome. FEMS Microbiol Lett. 1998;158(2):261-265.",
+    "anno": "1998",
+    "doi": "10.1111/j.1574-6968.1998.tb12830.x",
+    "pmid": "9465397",
+    "verifica": "pubmed",
+    "id": "pearce1998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Macaskie LE, Dean AC. Trimethyl lead degradation by free and immobilized cells of an Arthrobacter sp. and by the wood decay fungus Phaeolus schweinitzii. Appl Microbiol Biotechnol. 1990;33(1):81-87.",
+    "anno": "1990",
+    "doi": "10.1007/BF00170576",
+    "pmid": "1366364",
+    "verifica": "pubmed",
+    "id": "macaskie1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han JJ, Bao L, He LW, Zhang XQ, Yang XL, Li SJ, Yao YJ, Liu HW. Phaeolschidins A-E, five hispidin derivatives with antioxidant activity from the fruiting body of Phaeolus schweinitzii collected in the Tibetan Plateau. J Nat Prod. 2013;76(8):1448-1453.",
+    "anno": "2013",
+    "doi": "10.1021/np400234u",
+    "pmid": "23869482",
+    "verifica": "pubmed",
+    "id": "han2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Smolskaite L, Slapšyte G, Mierauskiene J, Dedonyte V, Venskutonis PR. Antioxidant and Genotoxic Properties of Hispidin Isolated from the Velvet-Top Mushroom, Phaeolus schweinitzii (Agaricomycetes). Int J Med Mushrooms. 2017;19(11):967-980.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.2017024522",
+    "pmid": "29345559",
+    "verifica": "pubmed",
+    "id": "smolskaite2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Seierstad KS, Fossdal R, Miettinen O, Carlsen T, Skrede I, Kauserud H. Contrasting genetic structuring in the closely related basidiomycetes Trichaptum abietinum and Trichaptum fuscoviolaceum (Hymenochaetales). Fungal Biol. 2021;125(4):269-275.",
+    "anno": "2021",
+    "doi": "10.1016/j.funbio.2020.11.001",
+    "pmid": "33766305",
+    "verifica": "pubmed",
+    "id": "seierstad2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Kauserud H, Schumacher T. Regional and local population structure of the pioneer wood-decay fungus Trichaptum abietinum. Mycologia. 2003;95(3):416-425.",
+    "anno": "2003",
+    "pmid": "21156630",
+    "verifica": "pubmed",
+    "id": "kauserud2003a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Lu DS, Peris D, Sønstebø JH, James TY, Rieseberg LH, Maurice S, et al. Reticulate evolution and rapid development of reproductive barriers upon secondary contact in a forest fungus. Curr Biol. 2024;34(19):4513-4525.e6.",
+    "anno": "2024",
+    "doi": "10.1016/j.cub.2024.08.046",
+    "pmid": "39317194",
+    "verifica": "pubmed",
+    "id": "lu2024-39317194"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Lu DS, Methlie IH, Sønstebø JH, Andersen A, Peris D, Maurice S, et al. Postglacial History of a Widespread Wood-Decaying Fungus in Europe Suggests Migration out of Multiple Refugia Followed by Admixture. Mol Ecol. 2025;34(22):e70053.",
+    "anno": "2025",
+    "doi": "10.1111/mec.70053",
+    "pmid": "40770925",
+    "verifica": "pubmed",
+    "id": "lu2025-40770925"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Öner N, Doğan HH, Öztürk C, Gürer M. Determination of fungal diseases, site and stand characteristics in mixed stands in Ilgaz-Yenice forest district, Cankiri, Turkey. J Environ Biol. 2009;30(4):567-575.",
+    "anno": "2009",
+    "pmid": "20120498",
+    "verifica": "pubmed",
+    "id": "oner2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Son E, Kim JJ, Lim YW, Au-Yeung TT, Yang CYH, Breuil C. Diversity and decay ability of basidiomycetes isolated from lodgepole pines killed by the mountain pine beetle. Can J Microbiol. 2011;57(1):33-41.",
+    "anno": "2011",
+    "doi": "10.1139/w10-102",
+    "pmid": "21217795",
+    "verifica": "pubmed",
+    "id": "son2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Mohamed ZA, Hashem M, Alamri S, Campos A, Vasconcelos V. Fungal biodegradation and removal of cyanobacteria and microcystins: potential applications and research needs. Environ Sci Pollut Res Int. 2021;28(28):37041-37050.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-021-14623-w",
+    "pmid": "34053035",
+    "verifica": "pubmed",
+    "id": "mohamed2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jia Y, Du J, Song F, Zhao G, Tian X. A fungus capable of degrading microcystin-LR in the algal culture of Microcystis aeruginosa PCC7806. Appl Biochem Biotechnol. 2012;166(4):987-996.",
+    "anno": "2012",
+    "doi": "10.1007/s12010-011-9486-6",
+    "pmid": "22167691",
+    "verifica": "pubmed",
+    "id": "jia2012a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jia Y, Han G, Wang C, Guo P, Jiang W, Li X, Tian X. The efficacy and mechanisms of fungal suppression of freshwater harmful algal bloom species. J Hazard Mater. 2010;183(1-3):176-181.",
+    "anno": "2010",
+    "doi": "10.1016/j.jhazmat.2010.07.009",
+    "pmid": "20675050",
+    "verifica": "pubmed",
+    "id": "jia2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Smith A, Javed S, Barad A, Myhre V, Li WM, Reimer K, et al. Growth-Inhibitory and Immunomodulatory Activities of Wild Mushrooms from North-Central British Columbia (Canada). Int J Med Mushrooms. 2017;19(6):485-497.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.v19.i6.10",
+    "pmid": "29199559",
+    "verifica": "pubmed",
+    "id": "smith2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bal C, Eraslan EC, Krupodorova TA, Sevindik M. Antioxidant, Antiproliferative, and Enzyme Inhibitory Activities and Elemental Profile of Hymenochaetoid Mushroom Trichaptum abietinum (Agaricomycetes) Collected in Turkey. Int J Med Mushrooms. 2025;27(10):33-42.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2025059241",
+    "pmid": "40749183",
+    "verifica": "pubmed",
+    "id": "bal2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhirnov AA, Kudryashova NN, Kudryashova OB, Korovina NV, Pavlenko AA, Titov SS. Spores of puffball fungus Lycoperdon pyriforme as a reference standard of stable monodisperse aerosol for calibration of optical instruments. PLoS One. 2019;14(1):e0210754.",
+    "anno": "2019",
+    "doi": "10.1371/journal.pone.0210754",
+    "pmid": "30699153",
+    "verifica": "pubmed",
+    "id": "zhirnov2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Nedele AK, Schiebelbein R, Bär A, Kaup A, Zhang Y. Reduction of aldehydes with green odor in soy products during fermentation with Lycoperdon pyriforme and analysis of their degradation products. Food Res Int. 2022;152:110909.",
+    "anno": "2022",
+    "doi": "10.1016/j.foodres.2021.110909",
+    "pmid": "35181081",
+    "verifica": "pubmed",
+    "id": "nedele2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Nedele AK, Gross S, Rigling M, Zhang Y. Reduction of green off-flavor compounds: Comparison of key odorants during fermentation of soy drink with Lycoperdon pyriforme. Food Chem. 2021;334:127591.",
+    "anno": "2021",
+    "doi": "10.1016/j.foodchem.2020.127591",
+    "pmid": "32721838",
+    "verifica": "pubmed",
+    "id": "nedele2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Prasad R, Varshney VK, Harsh NSK, Kumar M. Antioxidant Capacity and Total Phenolics Content of the Fruiting Bodies and Submerged Cultured Mycelia of Sixteen Higher Basidiomycetes Mushrooms from India. Int J Med Mushrooms. 2015;17(10):933-41.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i10.30",
+    "pmid": "26756185",
+    "verifica": "pubmed",
+    "id": "prasad2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Strand RD, Neuhauser EB, Sornberger CF. Lycoperdonosis. N Engl J Med. 1967;277(2):89-91.",
+    "anno": "1967",
+    "doi": "10.1056/NEJM196707132770209",
+    "pmid": "6027138",
+    "verifica": "pubmed",
+    "id": "strand1967"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Buckeridge D, Torrance A, Daly M. Puffball mushroom toxicosis (lycoperdonosis) in a two-year-old dachshund. Vet Rec. 2011;168(11):304b.",
+    "anno": "2011",
+    "doi": "10.1136/vr.c6353",
+    "pmid": "21498199",
+    "verifica": "pubmed",
+    "id": "buckeridge2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yavuz-Dokgöz E, Güleç M, İzbudak B, Şahin O, Bal-Öztürk A. Isolation, Characterization, and Wound-Healing Potential of β-D-Glucan from Lycoperdon pyriforme Schaeff. ChemistryOpen. 2025;14(11):e202500131.",
+    "anno": "2025",
+    "doi": "10.1002/open.202500131",
+    "pmid": "40717328",
+    "verifica": "pubmed",
+    "id": "yavuz2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pope AM, Davies DA. The influence of carbohydrases on the growth of fungal pathogens in vitro and in vivo. Postgrad Med J. 1979;55(647):674-6.",
+    "anno": "1979",
+    "doi": "10.1136/pgmj.55.647.674",
+    "pmid": "523359",
+    "verifica": "pubmed",
+    "id": "pope1979"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hammami R, Aouadhi C, Mendili M, Khadhri A. Mycochemical Contents and Biological Activities of Three Wild Mushrooms from Tunisia. Int J Med Mushrooms. 2021;23(10):69-81.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021039982",
+    "pmid": "34595893",
+    "verifica": "pubmed",
+    "id": "hammami2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Krzesłowska M, Mleczek P, Budka A, Siwulski M, Budzyńska S, Niedzielski P, Árvay J, Mleczek M. Elemental uptake and accumulation by wood decay fungi in relation to their nutrition strategy, rot type and mineral profile of the colonized wood. Fungal Biol. 2025;129(5):101592.",
+    "anno": "2025",
+    "doi": "10.1016/j.funbio.2025.101592",
+    "pmid": "40707114",
+    "verifica": "pubmed",
+    "id": "krzeslowska2025"
   }
 ]

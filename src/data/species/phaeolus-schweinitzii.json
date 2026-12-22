@@ -1,0 +1,109 @@
+{
+  "nomeScientifico": "Phaeolus schweinitzii",
+  "autoreTassonomico": "(Fr.) Pat.",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "velvet-top"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome «schweinitzii» copre più taxa: in Asia orientale due specie nuove (P. asiae-orientalis e P. yunnanensis) e in Nord America almeno tre taxa distinti, tra cui P. tabulaeformis. Materiale di origine diversa può non corrispondere allo stesso taxon.",
+  "fontiNota": [
+    "yuan2022-36212865",
+    "geiszler1980",
+    "pearce1998",
+    "macaskie1990",
+    "krzeslowska2025"
+  ],
+  "sintesi": "Fungo a marciume bruno delle conifere, parassita forestale; non risultano usi tradizionali, studi sull'uomo o sull'animale. Dal corpo fruttifero sono stati isolati pironi fenolici (idrossipirone, phaeolschidine) con attività antiossidante in provetta; l'idrossipirone isolato non ha mostrato mutazioni in provetta ma ha aumentato gli scambi di cromatidi fratelli in linfociti umani coltivati. Il significato per l'uomo non è noto.",
+  "ecologia": {
+    "habitat": "Fungo legnivoro su conifere (Larix, Picea, Pinus), patogeno forestale comune nell'emisfero nord.",
+    "substrato": "Legno di conifera vivo o morto; marciume bruno.",
+    "distribuzione": "Eurasia (sensu stricto); taxa distinti in Cina e in Nord America. In Oregon indebolisce i pini lodgepole di 80-150 anni e predispone agli attacchi del coleottero Dendroctonus ponderosae.",
+    "coltivazione": "Non trattata; in coltura è usato in studi ambientali."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei pironi fenolici studiati (Altopiano tibetano)."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette.",
+    "Oncologia: nessuno studio sulla specie.",
+    "Meccanismi: nessun meccanismo né bersaglio molecolare identificato.",
+    "Studi sull'uomo e sull'animale: nessuno. Sicurezza alimentare e casi clinici: ricerca non completata per il limite di richieste a PubMed.",
+    "Nomi comuni in italiano, cinese e giapponese; famiglia: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "hispidina",
+        "nome": "Idrossipirone",
+        "classe": "Pironi fenolici",
+        "note": "Isolato dal corpo fruttifero dell'Altopiano tibetano; il più forte antiossidante del gruppo nel saggio DPPH e lipidico.",
+        "fonti": [
+          "han2013",
+          "smolskaite2017"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Phaeolschidine A-E",
+        "classe": "Pironi fenolici",
+        "note": "Cinque composti nuovi (quattro bis-idrossipironi e un derivato con pirrolidin-2-one) isolati dallo stesso fungo, con attività antiossidante in provetta.",
+        "fonti": [
+          "han2013"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Idrossipironi da corpi fruttiferi: attività antiossidante nei saggi DPPH, di capacità antiossidante totale e di perossidazione lipidica; studio chimico-analitico.",
+        "fonti": [
+          "han2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Idrossipirone isolato: antiossidante nei saggi su radicali, ORAC e FRAP; su linfociti umani in provetta nessun aumento significativo di aberrazioni cromosomiche, micronuclei e danno al DNA e nessuna mutazione inversa su Salmonella; aumento dose-dipendente degli scambi di cromatidi fratelli e riduzione dell'indice di replicazione.",
+        "fonti": [
+          "smolskaite2017"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Dati su composti isolati, non sul fungo intero.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato clinico; l'idrossipirone isolato ha mostrato un effetto genotossico parziale in provetta.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Genotossicità in provetta (non effetto avverso dimostrato): l'idrossipirone isolato aumenta in modo dose-dipendente gli scambi di cromatidi fratelli in linfociti umani coltivati, senza altri segni di danno al DNA (smolskaite2017); nessuno studio in vivo. Contaminazione: i funghi a marciume bruno accumulano meno elementi tossici (Al, As, Cd, Pb, Tl) di quelli a marciume bianco (krzeslowska2025); valori della specie non letti. In coltura produce composti volatili dell'arsenico; l'ipotesi di una relazione con la morte improvvisa infantile non è confermata (pearce1998). Rischio di scambio con taxa affini del complesso (yuan2022-36212865). Nessun caso di avvelenamento trovato. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "hispidina",
+    "fenoli"
+  ],
+  "slug": "phaeolus-schweinitzii"
+}

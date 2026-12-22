@@ -1,0 +1,175 @@
+{
+  "nomeScientifico": "Lycoperdon pyriforme",
+  "autoreTassonomico": "Schaeff.",
+  "famiglia": "Lycoperdaceae",
+  "sinonimi": [
+    {
+      "nome": "Apioperdon pyriforme",
+      "nota": "Nel riassunto di uno studio tassonomico il genere Apioperdon è distinto da Lycoperdon e include A. pyriforme; la sinonimia non è dichiarata e va confermata. Lo studio sulla melanina usa il nome A. pyriforme."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "puffball"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "«Puffball» è un nome generico delle vesce. Molti casi di lycoperdonosi (malattia respiratoria da inalazione di spore) riguardano il genere o specie non confermate e non sono attribuiti a L. pyriforme.",
+  "fontiNota": [
+    "zhirnov2019",
+    "alenghat2010",
+    "krakhmalnyi2023",
+    "falandysz2008",
+    "nedele2022",
+    "nedele2021",
+    "prasad2015",
+    "makarevich2024",
+    "strand1967",
+    "lecuyer2024",
+    "navarro2026",
+    "buckeridge2011"
+  ],
+  "sintesi": "Vescia che cresce su legno, usata in medicina popolare nell'ex Unione Sovietica e nel Kashmir secondo indagini che citano il genere o la specie senza dettagli. Gli studi sono preclinici: un beta-D-glucano senza tossicità fino a 1000 µg/mL, una melanina protettiva su cellule SH-SY5Y, estratti attivi su virus influenzali in cellule, una miscela di enzimi che nel topo cura infezioni fungine (1979). Nessuno studio sull'uomo né oncologico. Il rischio documentato per il genere è la lycoperdonosi, malattia respiratoria da inalazione delle spore.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Non documentato.",
+    "distribuzione": "Raccolto in Siberia occidentale, Kashmir occidentale, Tunisia settentrionale e Israele (primo ritrovamento).",
+    "coltivazione": "Non riportata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di glucano, estratti ed enzimi."
+    },
+    {
+      "parte": "Spore",
+      "nota": "Usate come standard di taratura di strumenti ottici; rischio da inalazione."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "spore"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "russa",
+      "sintesi": "Nell'area dell'ex Unione Sovietica occidentale il genere Lycoperdon è indicato come fungo medicinale popolare sia nelle fonti storiche sia nelle interviste sul campo (certezza media); la specie non è precisata. In Kashmir occidentale L. pyriforme è tra le specie principali dichiarate da 923 informatori, senza usi specifici (certezza bassa). Una fonte clinica scandinava definisce le vesce molto usate in medicina popolare, senza forma né scopo (certezza bassa).",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: usi del genere o senza dettagli; nessun testo classico verificato.",
+    "Oncologia: nessuno studio su L. pyriforme.",
+    "Studi sull'uomo: nessuno; i casi di lycoperdonosi riguardano il genere.",
+    "Meccanismi: nessun bersaglio molecolare identificato.",
+    "Nomi comuni in italiano, cinese e giapponese; sinonimia con Apioperdon pyriforme: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-D-glucano (legami beta-1,3 e beta-1,6)",
+        "classe": "Polisaccaridi",
+        "note": "Da corpi fruttiferi raccolti in natura; nessuna tossicità su cellule NIH 3T3 fino a 1000 µg/mL e emolisi sotto il 5%; migrazione e chiusura della ferita a 20, 100 e 500 µg/mL; solo dati di provetta.",
+        "fonti": [
+          "yavuz2025"
+        ]
+      },
+      {
+        "slug": "melanine",
+        "nome": "Melanina (da A. pyriforme)",
+        "classe": "Pigmenti",
+        "note": "Protegge cellule SH-SY5Y dal perossido di idrogeno a 10 µg/mL, con attività simile alla N-acetilcisteina; il riassunto non dice da quale parte del fungo derivi.",
+        "fonti": [
+          "nguyen2026"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Miscela di enzimi micolitici",
+        "classe": "Enzimi",
+        "note": "Libera protoplasti dai tessuti fungini; bassa tossicità nei mammiferi per via parenterale.",
+        "fonti": [
+          "pope1979"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La melanina protegge le cellule SH-SY5Y dal perossido di idrogeno e da MPP+ (modello di Parkinson). Nessun bersaglio molecolare identificato; marcatore misurato: specie reattive dell'ossigeno ridotte. Modello: provetta, pigmento isolato (nome A. pyriforme).",
+        "fonti": [
+          "nguyen2026"
+        ]
+      },
+      {
+        "testo": "Gli estratti acquosi ed etanolici sono attivi su cellule MDCK infettate dai virus dell'influenza A H3N2 e H5N1; per L. pyriforme il riassunto indica attività superiore all'oseltamivir contro H5N1, senza valori letti. Nessun bersaglio molecolare identificato. Modello: provetta, estratti.",
+        "fonti": [
+          "makarevich2024"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con infezioni fungine sistemiche (1979): la miscela enzimatica ottenuta da L. pyriforme cura da sola o con amfotericina B; numero di animali e dosi non nel riassunto. Dato della miscela di enzimi, non del fungo intero.",
+        "fonti": [
+          "pope1979"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Beta-D-glucano su cellule NIH 3T3: migrazione cellulare e prova di emocompatibilità; efficacia clinica non valutata.",
+        "fonti": [
+          "yavuz2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti attivi su virus influenzali in cellule MDCK, confrontati con L. perlatum e Phallus impudicus.",
+        "fonti": [
+          "makarevich2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi di una raccolta tunisina: composti fenolici, flavonoidi, attività antiossidante e antimicrobica, confrontati con altre due specie; valori non letti.",
+        "fonti": [
+          "hammami2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dati su composti ed estratti isolati.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato per il genere è l'inalazione delle spore; nessuna tossicità da ingestione documentata.",
+    "controindicazioni": [
+      {
+        "testo": "Inalazione delle spore delle vesce: rischio di lycoperdonosi (polmonite interstiziale o da ipersensibilità), documentato per il genere nell'uomo e negli animali; le spore di L. pyriforme inducono IL-1beta in sangue umano in provetta e sono indicate come possibili allergeni. Specie dei casi clinici non confermata.",
+        "fonti": [
+          "rivera2014",
+          "henriksen1976"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Casi di lycoperdonosi: bambina con polmonite protratta e guarigione dopo corticosteroidi (henriksen1976); due cani, di cui uno letale, con DNA polmonare più vicino a L. pyriforme ma specie delle spore non confermata (alenghat2010); altri casi canini in lecuyer2024 e navarro2026. Nessuna fonte descrive tossicità da ingestione. Il caso canino di buckeridge2011 ha riassunto non disponibile. Il selenio (circa 5 µg/g di peso secco) è un dato di genere (falandysz2008). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "beta-glucani",
+    "melanine",
+    "metaboliti-fungini"
+  ],
+  "slug": "lycoperdon-pyriforme"
+}
