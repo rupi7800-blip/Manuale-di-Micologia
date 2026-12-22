@@ -1,0 +1,210 @@
+{
+  "nomeScientifico": "Aspergillus oryzae",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Aspergillaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Aspergillus sojae",
+      "nota": "usato per soia e salsa di soia; una revisione riporta evidenza morfologica e molecolare di conspecificità con A. oryzae, ma i ceppi di riferimento sono classificati in modo discordante"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "koji mold"
+    ],
+    "zh": [],
+    "ja": [
+      "kōji"
+    ]
+  },
+  "notaTassonomica": "A. oryzae e A. sojae appartengono al gruppo di A. flavus, che include i parenti selvatici A. flavus e A. parasiticus. Dati su altri funghi o sui parenti produttori di aflatossine non sono attribuiti al koji.",
+  "fontiNota": [
+    "jorgensen2007",
+    "kurahashi2021",
+    "kusumoto2021",
+    "lehmbeck2025",
+    "allwood2021",
+    "singh2019",
+    "son2018",
+    "li2023-36869527",
+    "kitamoto2015",
+    "kholif2024",
+    "tanaka2021",
+    "he2019",
+    "matsuzawa2024",
+    "yang2024-38248944",
+    "higuchi2021",
+    "tanaka2024",
+    "desai2003",
+    "dambrosio2025"
+  ],
+  "sintesi": "Muffa del koji, coltivata da oltre mille anni nell'Asia orientale per miso, salsa di soia, sake e amazake; in Giappone è considerata «microrganismo nazionale». È un alimento fermentato, non un fungo medicinale: non risultano usi nelle medicine tradizionali classiche. Gli studi sull'uomo sono pochi (uno studio controllato su una bevanda di amazake con koji e effetto cutaneo). Il rischio documentato riguarda ceppi non verificati: alcuni ceppi identificati come A. oryzae o A. sojae hanno i geni delle aflatossine.",
+  "ecologia": {
+    "habitat": "Presentato come fungo coltivato; l'habitat in natura non è descritto nei riassunti letti.",
+    "substrato": "Riso e soia cotti (koji, miso, salsa di soia, amazake).",
+    "distribuzione": "Uso documentato in Giappone e in Asia orientale; distribuzione naturale non riportata.",
+    "coltivazione": "Fermentazione allo stato solido (koji) e sommersa; metabolismo ed enzimi dipendono dal substrato."
+  },
+  "partiUsate": [
+    {
+      "parte": "Spore e micelio su substrato (koji)",
+      "nota": "Uso alimentare; non il corpo fruttifero selvatico."
+    },
+    {
+      "parte": "Enzimi secreti (amilasi, proteasi)",
+      "nota": "Usati nella fermentazione."
+    }
+  ],
+  "forme": [
+    "spore",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Uso alimentare tradizionale giapponese del koji per miso, salsa di soia, sake e amazake (bevanda dolce, con effetti su digestione e pelle citati in revisioni moderne). Certezza alta per l'uso alimentare; nessun uso medicinale classico trovato (cinese, kampo, coreano, ayurvedico, europeo, russo).",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Oncologia: nessuno studio su A. oryzae o sul koji trovato; il rischio per chi è in terapia oncologica non è valutabile.",
+    "Meccanismi: nessun meccanismo d'azione o bersaglio molecolare verificato per effetti sull'uomo.",
+    "Studi sull'uomo: un solo studio controllato, su amazake al latte, che non nomina A. oryzae nel riassunto.",
+    "Allergia ed esposizione professionale (polvere di koji): nessuna fonte pertinente trovata.",
+    "Nomi cinesi, autore e habitat selvatico: non confermati da fonti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Enzimi amilolitici e proteolitici",
+        "classe": "Enzimi",
+        "note": "Idrolasi, amilasi, proteasi e carboidrasi: principale caratteristica del koji; l'espressione dei geni è regolata da fattori di trascrizione e dalla repressione da glucosio.",
+        "fonti": [
+          "tanaka2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido kojico e acido L-malico",
+        "classe": "Metaboliti secondari",
+        "note": "Prodotti in coltura industriale; nessun dato clinico.",
+        "fonti": [
+          "sun2024-38667919"
+        ]
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina e oligosaccaridi dell'amazake da koji",
+        "classe": "Altri",
+        "note": "Componenti descritti in una revisione; effetti sulla salute non confermati da studi clinici specifici.",
+        "fonti": [
+          "kurahashi2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Aflatossine, acido ciclopiazonico e acido 3-nitropropionico",
+        "classe": "Micotossine",
+        "note": "Non prodotte dal ceppo industriale BECh1, ma possibili in ceppi selvatici e in alcuni ceppi identificati come A. oryzae o A. sojae; è tossina dei parenti, non del koji in generale.",
+        "fonti": [
+          "lehmbeck2025",
+          "jorgensen2007"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato, in doppio cieco, con placebo, 8 settimane, 40 adulti sani: amazake al latte una volta al giorno; aumento dell'elasticità cutanea rispetto al basale e al placebo, riduzione della perdita d'acqua transepidermica rispetto al basale. Il riassunto parla di «koji mold» senza nominare A. oryzae; non riporta effetti avversi.",
+        "fonti": [
+          "shoji2023"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione su amazake da koji: circa 100 mL al giorno non modificano glicemia e peso; i benefici sulla motilità intestinale sono i più studiati. Studi singoli non letti.",
+        "fonti": [
+          "kurahashi2021"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni su miso e koji: il miso è associato in una coorte giapponese (citata, non letta) a minor rischio di morte; dato non confermato dalla fonte originale.",
+        "fonti": [
+          "kusumoto2021",
+          "allwood2021"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione narrativa: postbiotici da A. oryzae con possibili effetti su microbiota, barriera epiteliale, sistema immunitario e metabolismo; dati per lo più in provetta e sull'animale.",
+        "fonti": [
+          "seidler2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "A. oryzae e A. sojae sono considerati non tossigeni ma sono parenti stretti di A. flavus e A. parasiticus; alcuni ceppi identificati come tali hanno il gruppo genico dell'aflatossina; la tossigenicità va verificata per singolo ceppo.",
+        "fonti": [
+          "jorgensen2007"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti da fermentazione allo stato solido del ceppo KCCM 12698: attività antimicrobica maggiore; studio di laboratorio.",
+        "fonti": [
+          "son2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Confronto proteomico fra A. oryzae e A. sojae nel koji per salsa di soia: 210 proteine con espressione diversa; A. oryzae ha più attività di alcune carboidrasi. Studio di processo.",
+        "fonti": [
+          "li2023-36869527"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cutaneo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio su 40 adulti sani con una bevanda di amazake da koji migliora l'elasticità della pelle; il riassunto non nomina A. oryzae; nessuna indicazione d'uso.",
+        "fonti": [
+          "shoji2023"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio controllato sull'uomo, piccolo e con esito cutaneo.",
+      "Nessuno studio sull'animale con A. oryzae come alimento letto.",
+      "Fonti lette come riassunto; singoli studi citati dalle revisioni non letti."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il koji è un alimento tradizionale, ma la sicurezza dipende dal ceppo: ceppi non verificati possono avere i geni delle aflatossine. Nessun caso clinico trovato.",
+    "controindicazioni": [
+      {
+        "testo": "Ceppi non selezionati: non tutti i ceppi chiamati A. oryzae o A. sojae sono privi di aflatossine; l'identificazione del ceppo non basta a garantirlo.",
+        "fonti": [
+          "jorgensen2007",
+          "lehmbeck2025"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Nessun effetto avverso nel riassunto dello studio sull'uomo. Allergia e polvere di koji: nessuna fonte pertinente. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "ergotioneina"
+  ],
+  "slug": "aspergillus-oryzae"
+}

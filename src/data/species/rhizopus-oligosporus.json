@@ -1,0 +1,250 @@
+{
+  "nomeScientifico": "Rhizopus oligosporus",
+  "autoreTassonomico": "Saito",
+  "famiglia": "Mucoraceae",
+  "sinonimi": [
+    {
+      "nome": "Rhizopus microsporus var. oligosporus",
+      "nota": "forma usata in due fonti, che lo includono nel gruppo R. microsporus; il gruppo comprende taxa con metaboliti tossici e non va trattato come sinonimo"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "tempeh mould"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "«Tempeh» indica il prodotto alimentare fermentato, non il fungo. Molti studi riguardano tempeh con altri microrganismi (batteri lattici) o altri substrati: non sono attribuiti al solo fungo. La tossina dei ceppi di R. microsporus (rizoxine, rizonine) non è prodotta dai sei ceppi di R. oligosporus testati.",
+  "fontiNota": [
+    "rizzo2024",
+    "yarlina2026",
+    "dimidi2019",
+    "elhalis2024",
+    "hachmeister1993",
+    "golbitz1995",
+    "kridawati2025",
+    "kuck2024",
+    "jennessen2008",
+    "jennessen2005",
+    "takeda2016",
+    "pramudito2024",
+    "yit2025",
+    "wicaksono2024",
+    "wicaksono2024b",
+    "amelly2023",
+    "xu2024-38542820",
+    "lee2023",
+    "ahnanwinarno2021"
+  ],
+  "sintesi": "Fungo starter del tempeh, alimento indonesiano di soia fermentata ricco di proteine. Non è un fungo medicinale: nessun uso tradizionale classico, solo l'uso alimentare indonesiano. Tre studi sull'uomo riguardano il tempeh (assorbimento di calcio, funzione cognitiva in anziani con declino lieve, anemia in gravidanza), piccoli e con limiti. Studi preclinici su glicemia e ossa riguardano il tempeh intero, spesso con batteri lattici. In oncologia nessun effetto dimostrato.",
+  "ecologia": {
+    "habitat": "Non documentato nei riassunti letti; il ceppo è descritto come domesticato.",
+    "substrato": "Soia, cereali e leguminose, okara e altri residui (usati come substrato di fermentazione).",
+    "distribuzione": "Il tempeh è un prodotto indonesiano; la distribuzione del fungo non è documentata.",
+    "coltivazione": "Fermentazione allo stato solido del substrato inoculato con spore; il micelio cotonoso lega i semi in una massa compatta."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio come starter alimentare",
+      "nota": "Il tempeh è il substrato colonizzato, non il fungo isolato."
+    }
+  ],
+  "forme": [
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fermentazione di semi di soia, cereali e leguminose per produrre il tempeh, alimento tradizionale indonesiano a basso costo e ricco di proteine (concordanza di più riassunti). Origine storica e datazione non confermate; nessun uso medicinale classico trovato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Oncologia: solo due studi in provetta (uno sul tempeh, uno sulla tossina di un batterio), senza effetti dimostrati; nessuno studio clinico.",
+    "Nomi comuni italiano, cinese e giapponese: non confermati da fonti.",
+    "Vitamina B12: non misurata nel tempeh nelle fonti lette; il dato metagenomico riguarda batteri, non il fungo.",
+    "Interazioni con farmaci: non cercate in modo mirato.",
+    "Casi clinici di infezione da R. oligosporus: nessuno trovato."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Isoflavoni aglicone",
+        "classe": "Isoflavoni",
+        "note": "La fermentazione ne aumenta il contenuto nel residuo di soia (provetta e topo con diabete indotto); dato di fermentato con altri microrganismi.",
+        "fonti": [
+          "hariyanto2022"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "GABA e peptidi bioattivi",
+        "classe": "Amminoacido e peptidi",
+        "note": "Aumento di GABA riportato nel fermentato; peptidi con attività antiossidante e inibitoria dell'enzima di conversione dell'angiotensina in provetta (revisione di omica).",
+        "fonti": [
+          "yarlina2026",
+          "hariyanto2022"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Selenio organico (selenometionina, metilselenocisteina)",
+        "classe": "Minerale organico",
+        "note": "Solo nel tempeh arricchito di selenio: inibizione dell'α-glucosidasi in provetta (IC50 1,66-2,89 mg/mL); non vale per il tempeh senza selenio.",
+        "fonti": [
+          "wang2025-40870811"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il tempeh di soia arricchito di selenio inibisce l'α-glucosidasi in provetta (IC50 1,66-2,89 mg/mL). Bersagli molecolari: enzima α-glucosidasi. Modello: provetta, estratto di tempeh biofortificato; non vale per il tempeh normale.",
+        "fonti": [
+          "wang2025-40870811"
+        ]
+      },
+      {
+        "testo": "Peptidi del tempeh inibiscono in provetta l'enzima di conversione dell'angiotensina (ACE) e hanno attività antiossidante (dati di revisione). Bersagli molecolari: enzima ACE. Modello: provetta, peptidi.",
+        "fonti": [
+          "yarlina2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio incrociato randomizzato su 20 donne malesi in postmenopausa: assorbimento di calcio 36,9% dal tempeh (206 g) e 34,3% dal latte (114 g), differenza non significativa.",
+        "fonti": [
+          "haron2010"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio con gruppo di controllo (randomizzazione non dichiarata) su 90 anziani con declino cognitivo lieve (84 completati): 100 g al giorno di due tempeh per 6 mesi; punteggio cognitivo globale aumentato in entrambi i gruppi, dominio linguistico solo con il tempeh con meno microrganismi.",
+        "fonti": [
+          "handajani2020"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato a grappoli su 252 donne indonesiane in gravidanza: dieta con circa 600 g a settimana di tempeh e altri alimenti; nessuna differenza complessiva su emoglobina, ferritina e ferro; nelle donne con carenza di ferro calo minore di ferritina (p 0,046).",
+        "fonti": [
+          "wijayaerhardt2011"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "40 ratte ovariectomizzate: marcatori di turnover osseo più alti con tempeh rispetto ai controlli; effetto estrogenico degli isoflavoni ipotizzato, non misurato.",
+        "fonti": [
+          "harahap2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con diabete da streptozotocina e dieta grassa: tempeh co-fermentato con Lactobacillus plantarum riduce glicemia, colesterolo e trigliceridi; l'effetto è attribuito soprattutto al lattobacillo.",
+        "fonti": [
+          "huang2018-30135362"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con iperglicemia da streptozotocina: residuo di soia fermentato con R. oligosporus e L. plantarum migliora glicemia e parametri ematici; numero di animali non letto.",
+        "fonti": [
+          "hariyanto2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto di tempeh commerciale su carcinoma orale a cellule squamose HSC-3: nessuna inibizione della migrazione cellulare rispetto al doxorubicina; il tempeh non ha dimostrato effetti antitumorali in questo modello.",
+        "fonti": [
+          "amtha2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisioni sul tempeh come alimento funzionale: i dati umani sono pochi e si chiedono studi clinici; nessuno studio randomizzato sul tempeh per la salute gastrointestinale.",
+        "fonti": [
+          "rizzo2024",
+          "yarlina2026",
+          "dimidi2019"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "neurocognitivo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio su 84 anziani con declino cognitivo lieve, con randomizzazione non dichiarata; nessuna indicazione d'uso.",
+        "fonti": [
+          "handajani2020"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Fermentati di soia con R. oligosporus (spesso con batteri lattici) riducono la glicemia nei roditori diabetici; nessuno studio sull'uomo con esito metabolico.",
+        "fonti": [
+          "huang2018-30135362",
+          "hariyanto2022"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "nessuna",
+        "sintesi": "Un solo studio in provetta su cellule di carcinoma orale non ha mostrato effetti del tempeh; nessuno studio sull'animale o sull'uomo.",
+        "fonti": [
+          "amtha2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Studi sull'uomo piccoli, con limiti di disegno; due su tre non riportano eventi avversi.",
+      "Molti studi riguardano fermentati con batteri lattici o substrati diversi dalla soia.",
+      "Fonti lette come riassunto; alcune ricerche (vitamine, antiossidanti) incomplete."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il tempeh è un alimento; il fungo starter non ha casi clinici di infezione o tossicità nelle fonti lette. I rischi documentati riguardano igiene e contaminazione batterica del prodotto.",
+    "controindicazioni": [
+      {
+        "testo": "Tempeh prodotto senza standard igienici: più enterobatteri e più geni di resistenza agli antibiotici nel tempeh tradizionale con igiene scarsa; più enterobatteri nel tempeh avvolto in foglie di banana che in plastica.",
+        "fonti": [
+          "wicaksono2024",
+          "wicaksono2024b"
+        ]
+      },
+      {
+        "testo": "Scambio con altri funghi del gruppo R. microsporus: alcuni ceppi producono rizoxine e rizonine, tossiche; i sei ceppi di R. oligosporus testati no.",
+        "fonti": [
+          "jennessen2005"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Gli isoflavoni hanno attività simile agli estrogeni (ipotesi di due fonti): rilevante in terapia ormonale; non studiato direttamente sul tempeh.",
+        "fonti": [
+          "kridawati2025",
+          "harahap2024"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "I riassunti di due studi sull'uomo sul tempeh non riportano eventi avversi. L'acido bongkrekico, tossina del batterio Burkholderia cocovenans nel tempeh di cocco contaminato, non è del fungo (takeda2016). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "metaboliti-fungini",
+    "acido-bongkrekico"
+  ],
+  "slug": "rhizopus-oligosporus"
+}

@@ -1,0 +1,121 @@
+{
+  "nomeScientifico": "Peltigera canina",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Peltigeraceae (confermata per il genere; da confermare per la specie)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "P. canina fa parte di un complesso di specie molto vicine, difficile da delimitare morfologicamente e geneticamente: i dati di specie vicine del genere Peltigera non sono attribuiti. «Dog lichen» e «pelt lichen» sono nomi del genere, non di questa specie.",
+  "fontiNota": [
+    "miadlikowska2003",
+    "vecherskii2022",
+    "akpinar2021",
+    "alam2015",
+    "diaz2011",
+    "diaz2009",
+    "burkin2013",
+    "kaasalainen2009",
+    "wang2021-34263045",
+    "anwar2023"
+  ],
+  "sintesi": "Lichene terricolo con il cianobionte Nostoc (cianolicheno), non usato in alcuna tradizione trovata. Gli studi sono di laboratorio: eteroglicani con attività mitogena sui linfociti di ratto e stimolo di citochine in provetta, una lectina che lega le cellule del cianobionte e un lavoro agricolo su suolo contaminato da DDT. Nessuno studio sull'uomo né dati di tossicità. Il rischio da verificare è la possibile produzione di microcistine nei cianolicheni, descritta per altre specie del genere.",
+  "ecologia": {
+    "habitat": "Lichene terricolo.",
+    "substrato": "Suolo.",
+    "distribuzione": "Non documentata nelle fonti lette.",
+    "coltivazione": "Crescita in camera climatica a 6-28 °C; la crescita è più rapida a 13/8 °C con idratazione di 24 ore."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo (lichene intero)",
+      "nota": "Fonte degli eteroglicani negli studi di laboratorio; nessun uso medicinale."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette per P. canina; una fonte cita l'uso medicinale tradizionale di alcune specie del genere, senza luogo, preparazione o dose.",
+    "Oncologia: nessuna attività antitumorale studiata su P. canina; i dati riguardano altre specie del genere.",
+    "Meccanismi: nessun bersaglio molecolare identificato per P. canina nelle fonti lette.",
+    "Tossicità sull'uomo: nessun dato; rischio di microcistine nei cianolicheni da verificare.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese per la specie: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteroglicani Pc-1, Pc-2, Pc-3 e Pc-4",
+        "classe": "Polisaccaridi",
+        "note": "Isolati da estratti acquosi e alcalini; mannosio e galattosio sono le unità prevalenti; peso molecolare non riportato nel riassunto.",
+        "fonti": [
+          "omarsdottir2005"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina con attività arginasica",
+        "classe": "Lectina",
+        "note": "Attira e lega le cellule del cianobionte Nostoc; studio di biologia del lichene, senza uso medicinale.",
+        "fonti": [
+          "diaz2009",
+          "diaz2011"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Eteroglicani su cellule di ratto: attività mitogena sulla proliferazione dei splenociti e stimolo della secrezione di IL-10; nei macrofagi peritoneali stimolo di TNF-α ma non di IL-10.",
+        "fonti": [
+          "omarsdottir2005"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Lectina fungina arginasica: attira e lega le cellule di Nostoc; studio di biologia del cianobionte.",
+        "fonti": [
+          "diaz2009",
+          "diaz2011"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Eteroglicani stimolano splenociti e citochine in cellule di ratto in provetta; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "omarsdottir2005"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Gli studi agricoli (suolo con DDT) e di ecofisiologia non sono dati medici.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità su P. canina nelle fonti lette. Il lichene non va usato come alimento o rimedio sulla base di queste fonti.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Dati del genere (non di P. canina): non sono state rilevate micotossine nel genere Peltigera; in un cianolicheno del genere (P. leucophlebia) il cianobionte Nostoc produce microcistine epatotossiche in situ (kaasalainen2009). P. canina ha anch'essa Nostoc, quindi il rischio non si può escludere e va verificato. Rischio di confusione con altre specie del complesso P. canina. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "lichene",
+    "polisaccaridi",
+    "lectine"
+  ],
+  "slug": "peltigera-canina"
+}

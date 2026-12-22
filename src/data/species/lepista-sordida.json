@@ -1,0 +1,246 @@
+{
+  "nomeScientifico": "Lepista sordida",
+  "autoreTassonomico": "(Schumach.) Singer",
+  "famiglia": "Tricholomataceae (da verificare: una fonte recente propone una nuova classificazione)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Autore da una sola fonte; la famiglia è da verificare. Le sostanze «fairy chemicals» sono regolatori di crescita vegetale e non sono composti alimentari. Le nanoparticelle di zinco sintetizzate con metaboliti del fungo non sono attribuite al fungo.",
+  "fontiNota": [
+    "hu2023-37522531",
+    "choi2022",
+    "yu2020-35516923",
+    "sunuwar2025",
+    "kotajima2023",
+    "aranha2022",
+    "ito2022",
+    "kobori2022",
+    "zhang2025-40083419",
+    "ito2020",
+    "wu2020-32684620",
+    "takano2019",
+    "mazur1996",
+    "kang2017",
+    "zhong2013-23811078",
+    "graf2008",
+    "choi2010",
+    "elfallal2026",
+    "ma2015-26208741",
+    "yin2021",
+    "saviuc2002",
+    "sheng2024"
+  ],
+  "sintesi": "Fungo che forma gli «anelli delle fate», citato come commestibile in uso locale in Algeria. Non ci sono studi sull'uomo né usi tradizionali verificati. Gli studi sono preclinici: polisaccaridi del corpo fruttifero e del micelio che inducono apoptosi in cellule di carcinoma in provetta e riducono un tumore nel topo, effetto antiossidante nel topo invecchiato con D-galattosio e due diterpeni che inducono la differenziazione di cellule leucemiche.",
+  "ecologia": {
+    "habitat": "Fungo che forma anelli delle fate in interazione con piante; habitat esatto non dettagliato nei riassunti letti.",
+    "substrato": "Coltivato su paglia di riso, pannocchie di mais e paglia di soia.",
+    "distribuzione": "Uso locale in Algeria occidentale; distribuzione non descritta nei riassunti letti.",
+    "coltivazione": "Su substrati agricoli e in coltura liquida; metalli pesanti dei corpi fruttiferi coltivati entro i limiti cinesi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei polisaccaridi LSPc1 e dei composti isolati."
+    },
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Fonte di polisaccaridi antiossidanti."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo selvatico commestibile consumato allo stato naturale in Algeria occidentale, da una fonte moderna (nessun testo classico citato). Certezza media; nessun uso medicinale tradizionale trovato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale medicinale: nessun riscontro nelle fonti lette.",
+    "Studi sull'uomo: nessuno; la ricerca è limitata alle interrogazioni su PubMed fatte.",
+    "Oncologia: solo studi in provetta e sul topo, su polisaccaridi e composti isolati.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
+    "Tossicità sull'uomo: nessun dato."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride LSPc1",
+        "classe": "Polisaccaridi acidi",
+        "note": "Fra quattro polisaccaridi (57-156 kDa) è il più attivo su cellule Hep-2; induce apoptosi per via mitocondriale in provetta.",
+        "fonti": [
+          "miao2013a",
+          "miao2013b"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride LS-P a basso peso molecolare",
+        "classe": "Polisaccaridi",
+        "note": "13.135 Da; glucosio e galattosio 8:5; attivo su macrofagi RAW264.7 e cellule gastriche MFC in provetta.",
+        "fonti": [
+          "li2025-40081683"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi da micelio (LSP-UMSE, CLSP)",
+        "classe": "Polisaccaridi",
+        "note": "Glucosio, mannosio, galattosio e ribosio; attività antiossidante in provetta e nel topo invecchiato con D-galattosio; effetto prebiotico su Lactobacillus casei in provetta.",
+        "fonti": [
+          "wang2022-36713178",
+          "zhong2013-23811078"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Due diterpeni nuovi",
+        "classe": "Diterpeni",
+        "note": "Inducono la differenziazione di cellule leucemiche HL-60; struttura non riportata nel riassunto.",
+        "fonti": [
+          "mazur1996"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Lepistatine A-C",
+        "classe": "Sesquiterpeni clorurati",
+        "note": "Tre sesquiterpeni nuovi con scheletro indanonico; attività non riportata.",
+        "fonti": [
+          "kang2017"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride LSP inibisce in provetta nelle cellule HepG2 l'enzima IDO e la via STAT1 indotta dall'interferone-γ. Bersagli molecolari: enzima IDO (indoleamina 2,3-diossigenasi) e via STAT1. Modello: provetta, polisaccaride purificato.",
+        "fonti": [
+          "luo2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "LSPc1 induce apoptosi in cellule Hep-2 per via mitocondriale. Nessun bersaglio molecolare identificato; marcatori misurati: rapporto Bax/Bcl-2, rilascio di citocromo c, caspasi 3 e 9. Modello: provetta, polisaccaride purificato.",
+        "fonti": [
+          "miao2013b"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore Hep-2 trattati per 2 settimane con LSPc1: volume e peso del tumore ridotti; dose e numero non riportati.",
+        "fonti": [
+          "miao2013a"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con invecchiamento indotto da D-galattosio trattati per 6 settimane con polisaccaridi del micelio: meno MDA, più SOD e GSH-Px in cervello e siero; numero e dosi non riportati.",
+        "fonti": [
+          "zhong2013-23811078"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi trattati con estratto acquoso: maturazione delle cellule dendritiche, più Th1 e attivazione di CD40, CD80 e MHC di classe II; dose e numero non riportati.",
+        "fonti": [
+          "li2018-30593740"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule Hep-2: LSPc1 induce apoptosi mitocondriale (Bax/Bcl-2, citocromo c, caspasi 3 e 9).",
+        "fonti": [
+          "miao2013b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HepG2: il polisaccaride LSP inibisce IDO e STAT1 in presenza di interferone-γ.",
+        "fonti": [
+          "luo2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaride a basso peso molecolare su cellule gastriche MFC e linfociti Raji e Jurkat e macrofagi RAW264.7: crescita dei linfociti stimolata, citoscheletro di actina F alterato nelle MFC.",
+        "fonti": [
+          "li2025-40081683"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti del micelio su macrofagi J774-A1 e cellule Vero: citotossicità maggiore sui macrofagi.",
+        "fonti": [
+          "aranha2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi del micelio e forme chelate col ferro: attività antiossidante (DPPH, radicale idrossile, superossido).",
+        "fonti": [
+          "yu2020-35516923"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi riducono la vitalità di cellule tumorali in provetta e il volume di un tumore Hep-2 nel topo; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "miao2013a",
+          "miao2013b",
+          "luo2018"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "L'estratto acquoso attiva cellule dendritiche e risposta Th1 nel topo; nessuno studio sull'uomo.",
+        "fonti": [
+          "li2018-30593740"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Citato come commestibile in Algeria; nessun dato umano di tossicità o sicurezza. Nei riassunti sul topo e in provetta nessun effetto avverso riportato.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): mercurio, piombo, arsenico e cadmio nei corpi fruttiferi coltivati su tre substrati sono entro i limiti nazionali cinesi (sheng2024). Stress da cadmio e rame nel micelio: aumento di enzimi antiossidanti e malondialdeide, non un dato di tossicità umana. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "lepista-sordida"
+}
