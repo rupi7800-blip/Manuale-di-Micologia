@@ -11,7 +11,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "R. botrytoides compare come specie distinta in altri studi: non è chiarito se sia un sinonimo e i suoi dati non sono attribuiti a R. botrytis. Le fonti sulla tossicità di altre Ramaria (R. flavobrunnescens, R. rufescens, R. sanguinea, R. flava) non riguardano questa specie.",
+  "notaTassonomica": "R. botrytoides compare come specie distinta in studi non registrati nella scheda: non è chiarito se sia un sinonimo e i suoi dati non sono attribuiti a R. botrytis. Le fonti sulla tossicità di altre Ramaria (R. flavobrunnescens, R. rufescens, R. sanguinea, R. flava) non riguardano questa specie.",
   "fontiNota": [
     "bhanja2013",
     "lee2005",
@@ -29,7 +29,7 @@
     "delucio2025",
     "li2017-28360933"
   ],
-  "sintesi": "Fungo coralloide ectomicorrizico, popolare come alimento nei Paesi asiatici. Una rassegna ricorda che è «ampiamente prescritto» per antinvecchiamento e immunità, senza testo, area né preparazione. Gli studi sono di laboratorio: pistillarina antiossidante, polisaccaridi, un glucano immunostimolante su cellule di topo e una proteina simile all'ubiquitina che induce apoptosi in cellule di carcinoma polmonare. Nessuno studio sull'uomo. Altre specie di Ramaria sono tossiche: occorre il riconoscimento certo.",
+  "sintesi": "Fungo coralloide ectomicorrizico, popolare come alimento nei Paesi asiatici (sakemi2022). L'introduzione di li2017-28360933 riporta che è «ampiamente prescritto» per antinvecchiamento e immunità, senza testo, area né preparazione. Gli studi sono di laboratorio: pistillarina antiossidante, polisaccaridi, un glucano immunostimolante su cellule di topo e una proteina simile all'ubiquitina che induce apoptosi in cellule di carcinoma polmonare. Nessuno studio sull'uomo. Altre specie di Ramaria sono tossiche: occorre il riconoscimento certo.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Simbionte ectomicorrizico con le radici degli alberi; specie arborea non indicata.",
@@ -53,7 +53,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Una rassegna lo definisce «ampiamente prescritto» per antinvecchiamento e per migliorare l'immunità, senza indicare testo, area geografica né preparazione (certezza bassa); alimento apprezzato nei Paesi asiatici per la consistenza croccante. Nessun testo classico verificato.",
+      "sintesi": "L'introduzione di li2017-28360933 lo definisce «ampiamente prescritto» per antinvecchiamento e per migliorare l'immunità, senza indicare testo, area geografica né preparazione (certezza bassa); alimento popolare nei Paesi asiatici per la consistenza croccante (sakemi2022). Nessun testo classico verificato.",
       "usi": []
     }
   ],
@@ -70,7 +70,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Pistillarina e pistillarina B",
         "classe": "Metaboliti",
-        "note": "Pistillarina descritta per la prima volta in R. botrytis (riassunto); classe chimica non indicata.",
+        "note": "Pistillarina riportata per la prima volta in R. botrytis; pistillarina B, composto nuovo trovato nel fungo salato (inibizione della perossidazione lipidica IC50 6,88 µM); classe chimica non indicata.",
         "fonti": [
           "sakemi2022"
         ]

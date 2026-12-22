@@ -31,7 +31,7 @@
     "habitat": "Foresta: montana (Camerun), Miombo (Tanzania), subtropicale (Xishuangbanna, Cina), foresta universitaria in Indonesia.",
     "substrato": "Simbionte esterno di termiti coltivatrici di funghi (dato di genere); substrato specifico non letto.",
     "distribuzione": "Camerun, Etiopia, Tanzania, Sudafrica, Cina (Yunnan), India settentrionale, Indonesia; in Nigeria è citato come uso.",
-    "coltivazione": "Coltivato come micelio sommerso per studi di morfologia dei pellet; nessuna coltivazione su substrato nei riassunti letti."
+    "coltivazione": "Micelio di Termitomyces in coltura sommersa studiato per la forma degli aggregati miceliali (desouza2018-29415572; il riassunto va riferito alla specie solo se la nomina); nessuna coltivazione su substrato nei riassunti letti."
   },
   "partiUsate": [
     {
@@ -40,13 +40,12 @@
     }
   ],
   "forme": [
-    "corpo-fruttifero",
-    "estratto-acquoso"
+    "corpo-fruttifero"
   ],
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Nigeria: uso medicinale per la gonorrea riferito da erboristi tradizionali, che non rivelano preparazione e composizione (certezza media). Camerun nord-occidentale: elencato tra i funghi usati come medicina, senza malattia, preparazione o dose (certezza media). Etiopia: fungo edule, terzo per preferenza locale. India settentrionale: fungo «culinario-medicinale» nel titolo di uno studio, senza dettagli per la specie (certezza bassa). Nessun testo classico verificato.",
+      "sintesi": "Nigeria (oyetayo2011): uso medicinale per la gonorrea riferito da erboristi tradizionali, che non rivelano preparazione e composizione (certezza media). Camerun nord-occidentale (teke2018): elencato tra i funghi usati come medicina, senza malattia, preparazione o dose (certezza media). Etiopia (sitotaw2020): fungo edule, terzo per preferenza locale. India settentrionale: fungo «culinario-medicinale» nel titolo di atri2012, senza dettagli per la specie (certezza bassa). Nessun testo classico verificato.",
       "usi": []
     }
   ],
@@ -60,7 +59,7 @@
   "ricerca": {
     "composti": [
       {
-        "slug": "beta-glucani",
+        "slug": "polisaccaridi",
         "nome": "Glucano idrosolubile",
         "classe": "Polisaccaridi",
         "note": "Unità ripetitiva con legami alfa-1,4 e beta-1,3 del glucosio (riassunto troncato); nel riassunto non compaiono attività biologiche.",
@@ -147,7 +146,7 @@
     "note": "Nessun caso clinico o avvelenamento trovato. Rischio di confusione tassonomica con T. fragilis e altre specie del genere (kobayashi2022, ye2019); l'identificazione molecolare di un esemplare indiano ha identità dell'82% con la banca dati (das2013). Un'analisi di elementi su funghi selvatici del Sudafrica, T. microcarpus incluso, indica basse concentrazioni di metalli tossici nei commestibili (rasalanavho2019). Il test di tossicità su Artemia è citato in masalu2012 senza valore per la specie. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
   },
   "termini": [
-    "beta-glucani",
+    "polisaccaridi",
     "proteoglicani",
     "fenoli",
     "metaboliti-fungini"

@@ -13,7 +13,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "In uno studio l'autorità è citata come (Bull. ex Fr.) S. F. Gray: è lo stesso taxon. Casi di intossicazione con funghi del genere Leccinum, senza indicazione della specie, non sono attribuiti a L. scabrum.",
+  "notaTassonomica": "Nomi inglesi: «common scaber stalk» in falandysz2002b, «birch bolete» in medyk2018, «red birch boletus» in jennemann2001a e jennemann2001b (riferito a L. scabrum nei riassunti). In uno studio l'autorità è citata come (Bull. ex Fr.) S. F. Gray: è lo stesso taxon. Casi di intossicazione con funghi del genere Leccinum, senza indicazione della specie, non sono attribuiti a L. scabrum.",
   "fontiNota": [
     "witkowska2011",
     "gasecka2020",
@@ -41,7 +41,7 @@
     "falandysz2002b",
     "grodzinskaya2022"
   ],
-  "sintesi": "Boleto commestibile micorrizico con la betulla, molto studiato per l'accumulo di mercurio, metalli e cesio radioattivo. Gli studi di attività sono pochi e di laboratorio: un estratto in acetato di etile inibisce alfa-glucosidasi e alfa-amilasi in provetta. Non risultano usi tradizionali, studi sull'uomo né oncologici. Per sicurezza conta la contaminazione, soprattutto mercurio e cesio-137.",
+  "sintesi": "Boleto commestibile micorrizico con la betulla, molto studiato per l'accumulo di mercurio, metalli e cesio radioattivo. Gli studi di attività sono pochi e di laboratorio: un estratto in acetato di etile inibisce alfa-glucosidasi e alfa-amilasi in provetta; altri estratti hanno attività antimicrobica e antiossidante. Non risultano usi tradizionali, studi sull'uomo né oncologici. Per sicurezza conta la contaminazione, soprattutto mercurio e cesio-137.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico con la betulla (Betula pendula): le micorrize si sviluppano su piantine di campo non disturbate.",
     "substrato": "Suoli acidi (podsol, Polonia nord-occidentale).",
@@ -88,15 +88,6 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Estratto in acetato di etile",
-        "classe": "Estratto",
-        "note": "Il più attivo sull'alfa-glucosidasi: IC50 0,42 ± 0,02 µg/mL contro 25,4 ± 0,6 µg/mL del riferimento.",
-        "fonti": [
-          "ferraro2024"
-        ]
-      },
-      {
-        "slug": "metaboliti-fungini",
         "nome": "Basidiolipidi (glicoinositolfosfosfingolipidi)",
         "classe": "Lipidi",
         "note": "Isolati insieme ad altre cinque specie; reagiscono con anticorpi eterofili del siero umano.",
@@ -120,6 +111,20 @@
         "sintesi": "Estratti da microonde: inibizione di alfa-glucosidasi e alfa-amilasi, massima per l'estratto in acetato di etile (IC50 0,42 µg/mL sull'alfa-glucosidasi); test preliminare su Drosophila.",
         "fonti": [
           "ferraro2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi da microonde e da ultrasuoni di L. scabrum (Foresta di Białowieża) inibiscono tutti i batteri testati; MIC bassa per Listeria monocytogenes ed Escherichia coli (microonde) e per Salmonella enterica e L. monocytogenes (ultrasuoni).",
+        "fonti": [
+          "gargano2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Tra Boletus edulis, Imleria badia e L. scabrum, quest'ultimo ha la capacità antiossidante più alta con ABTS e FRAP e accumula acido chinico e catechina; cadmio, piombo e nichel entro i limiti europei per gli alimenti.",
+        "fonti": [
+          "sotek2025"
         ]
       },
       {
