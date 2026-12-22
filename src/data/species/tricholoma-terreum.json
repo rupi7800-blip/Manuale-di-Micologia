@@ -1,0 +1,292 @@
+{
+  "nomeScientifico": "Tricholoma terreum",
+  "autoreTassonomico": "(Schaeff.) P. Kumm.",
+  "famiglia": "Tricholomataceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "grey knight",
+      "gray knight"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Tricholoma saponaceum compare in uno studio come origine del saponaceolide B; il rapporto con T. terreum non è chiarito e i suoi dati non sono attribuiti a questa specie. Autore e famiglia sono ricavati da un solo riassunto e vanno confermati.",
+  "fontiNota": [
+    "clericuzio2024",
+    "falandysz1999",
+    "siric2020",
+    "sadi2016",
+    "karakas2023",
+    "dabbour2002",
+    "mankel2002",
+    "huai2003",
+    "zhang2025-41159893"
+  ],
+  "sintesi": "Fungo ectomicorrizico descritto come commestibile in alcuni studi e venduto nel mercato di Bolu (Turchia), ma la sua commestibilità è contestata: un gruppo cinese ha isolato da campioni francesi triterpenoidi (saponaceolidi B e M) tossici per via orale nel topo con aumento della creatin-chinasi, mentre in campioni italiani questi composti non sono stati trovati; un commento e una risposta degli autori restano discordanti. Dati preclinici: un estratto etanolico riduce la vitalità di cellule MCF-7 in provetta, triterpenoidi isolati inibiscono l'ossido nitrico in macrofagi. Nessuno studio sull'uomo, nessun uso tradizionale medicinale. Accumula mercurio, boro e cesio-137 in funzione del luogo di raccolta.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico: con Pinus sylvestris come ospite in uno studio; in una piantagione artificiale di Larix principis-rupprechtii in Cina le fruttificazioni formano piccoli genet (non oltre 0,5 m), e la propagazione per spore è importante nel ciclo vitale.",
+    "substrato": "Suolo forestale vicino alle radici dell'ospite (dedotto dal contesto ectomicorrizico degli studi, non descritto direttamente nei riassunti).",
+    "distribuzione": "Segnalato in Europa (Italia, Polonia, Croazia, Francia), Turchia, Giordania e Cina.",
+    "coltivazione": "Non riportata nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da questo derivano gli estratti etanolici, metanolici e i composti isolati degli studi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo descritto come commestibile in Europa e in Cina, venduto nel mercato pubblico di Bolu (Turchia) e citato come commestibile comune in Giordania; nessun uso medicinale tradizionale. La commestibilità è contestata (vedi Sicurezza) e non è un'indicazione d'uso (certezza media).",
+      "usi": [],
+      "fonti": [
+        "zhang2025-41159893",
+        "karakas2023",
+        "dabbour2002"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale né testo classico trovato nelle fonti lette; i testi classici non sono stati cercati con ricerche dedicate.",
+    "Studi sull'uomo: nessuno trovato. Casi clinici di avvelenamento da questa specie: non trovati; la ricerca su rabdomiolisi non è riuscita e va ripetuta con una query più stretta.",
+    "Oncologia: solo studi in provetta su linee cellulari; nessun dato sull'animale con tumore né sull'uomo.",
+    "Interazioni con farmaci: ricerche mirate non effettuate.",
+    "Nomi comuni in italiano, cinese e giapponese; famiglia e autore da confermare.",
+    "Tossicità: la presenza dei composti tossici varia con il campione (Francia, Cina, Italia) e non è confermata da fonti indipendenti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Terreolidi A-F e saponaceolidi H-P",
+        "classe": "Triterpenoidi",
+        "note": "Isolati da campioni raccolti in Francia; saponaceolide B e M sono tossici per via orale nel topo (LD50 88,3 e 63,7 mg/kg). In campioni italiani non sono stati trovati terreolidi, terreumoli né saponaceolidi H-S.",
+        "fonti": [
+          "yin2014",
+          "clericuzio2024"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Terreumoli A-D (meroterpenoidi con anello a 10 termini) e analoghi ossidati",
+        "classe": "Meroterpenoidi",
+        "note": "Citotossicità valutata per tre terreumoli (valori non riportati nel riassunto); analoghi ossidati citotossici.",
+        "fonti": [
+          "yin2013",
+          "frichert2017"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Saponaceolidi Q-S",
+        "classe": "Triterpenoidi",
+        "note": "Un composto ha citotossicità verso quattro linee tumorali umane; valori non riportati nel riassunto.",
+        "fonti": [
+          "feng2015"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Tricholoterreine A-G (lanostani)",
+        "classe": "Triterpenoidi",
+        "note": "Inibiscono la produzione di ossido nitrico in macrofagi RAW264.7 con IC50 sotto 25 µM (tranne un composto); due composti riducono TNF-alfa, IL-6, iNOS e COX-2.",
+        "fonti": [
+          "zhang2025-41159893"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Tricholosteroli A-D",
+        "classe": "Derivati dell'ergosterolo",
+        "note": "Quattro nuovi derivati; nel riassunto non sono riportate attività biologiche.",
+        "fonti": [
+          "jin2023-36549636"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido gallico, acido siringico, acido p-cumarico",
+        "classe": "Fenoli",
+        "note": "Acido gallico 246,49 µg/g di peso secco.",
+        "fonti": [
+          "ekin2025",
+          "gulum2026-42074264"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I saponaceolidi B e M, composti purificati, danno tossicità orale acuta nel topo con aumento della creatin-chinasi sierica, interpretato come segno possibile di rabdomiolisi. Nessun bersaglio molecolare identificato; marcatori misurati: creatin-chinasi sierica, letalità. Modello: animale (composti purificati da campioni francesi; non trovati in campioni italiani; numero di animali non riportato).",
+        "fonti": [
+          "yin2014",
+          "clericuzio2024"
+        ]
+      },
+      {
+        "testo": "Un estratto etanolico riduce la vitalità di cellule MCF-7 (3,64% dopo 72 ore), con arresto in G0/G1 e apoptosi, risparmiando fibroblasti sani; l'espressione genica di DHFR, TK1 ed ENO1 (enzimi) diminuisce. Bersagli molecolari: espressione genica di DHFR, TK1 ed ENO1. Modello: provetta (estratto, dose non riportata nel riassunto).",
+        "fonti": [
+          "gulum2026-42074264"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Triterpenoidi isolati (tricholoterreine) inibiscono la produzione di ossido nitrico in macrofagi RAW264.7 stimolati con LPS; due composti riducono TNF-alfa, IL-6, iNOS e COX-2. Bersagli molecolari: espressione di iNOS e COX-2. Modello: provetta (composti purificati, non il fungo intero).",
+        "fonti": [
+          "zhang2025-41159893"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con somministrazione orale acuta dei saponaceolidi B e M: LD50 di 88,3 e 63,7 mg/kg e aumento della creatin-chinasi sierica. Numero di animali non riportato; composti purificati da campioni francesi, non trovati in campioni italiani.",
+        "fonti": [
+          "yin2014",
+          "clericuzio2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti alimentati per 3 giorni con un estratto: più degranulazione e più mastociti nella dura madre; gli autori ipotizzano un legame con la cefalea simile all'emicrania (ipotesi speculativa, non verificata nell'uomo).",
+        "fonti": [
+          "kilinc2017"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule MCF-7: l'estratto etanolico riduce la vitalità al 3,64% dopo 72 ore, risparmia fibroblasti sani, con arresto in G0/G1 (71,92%) e apoptosi.",
+        "fonti": [
+          "gulum2026-42074264"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HT-29: l'estratto metanolico ha il 27% di effetto citotossico; l'attività antiossidante totale è più alta di quella di Sarcosphaera crassa.",
+        "fonti": [
+          "yuvali2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Macrofagi RAW264.7 con LPS: i triterpenoidi inibiscono ossido nitrico, TNF-alfa e IL-6.",
+        "fonti": [
+          "zhang2025-41159893"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antibatterica contro 10 patogeni umani: forte contro Staphylococcus epidermidis, Serratia marcescens e Proteus vulgaris.",
+        "fonti": [
+          "karakas2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Inibizione della xantina ossidasi e profilo di fenoli, vitamine, acidi grassi ed elementi.",
+        "fonti": [
+          "ekin2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti riducono la vitalità di linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "gulum2026-42074264",
+          "yuvali2022"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Triterpenoidi isolati inibiscono mediatori infiammatori in macrofagi in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2025-41159893"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Sicurezza controversa: gli studi sui composti tossici danno conclusioni diverse.",
+      "Dosi, numero di animali e durata spesso non riportati nei riassunti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza controversa: uno studio descrive composti tossici nel topo in campioni francesi, altri studi lo trattano come commestibile e in campioni italiani i composti non sono stati trovati. Nessun caso clinico trovato. Accumula mercurio, boro e cesio-137 secondo il luogo di raccolta.",
+    "controindicazioni": [
+      {
+        "testo": "Commestibilità contestata: uno studio descrive la specie come velenosa; un commento di altri autori sostiene che resti commestibile e gli autori dello studio difendono i propri dati. In campioni italiani i composti tossici non sono stati trovati.",
+        "fonti": [
+          "yin2014",
+          "davoli2016",
+          "yin2016",
+          "clericuzio2024"
+        ]
+      },
+      {
+        "testo": "Pazienti oncologici in terapia: nessun dato clinico; gli effetti citotossici sono solo in provetta.",
+        "fonti": [
+          "gulum2026-42074264",
+          "yuvali2022"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Topo: tossicità orale acuta dei saponaceolidi B e M purificati (LD50 88,3 e 63,7 mg/kg) con aumento della creatin-chinasi; non è un dato sul fungo intero.",
+        "fonti": [
+          "yin2014"
+        ]
+      },
+      {
+        "testo": "Ratto: aumento della degranulazione dei mastociti della dura madre dopo 3 giorni di estratto; il legame con la cefalea è un'ipotesi degli autori, non verificata.",
+        "fonti": [
+          "kilinc2017"
+        ]
+      },
+      {
+        "testo": "Mercurio: nei cappelli 0,10-0,71 mg/kg di peso secco in aree non inquinate di Polonia e Croazia; in uno studio polacco la specie ha tra le concentrazioni più basse.",
+        "fonti": [
+          "siric2020",
+          "falandysz2000"
+        ]
+      },
+      {
+        "testo": "Boro vicino a miniere turche: 69,52 mg/kg, tra i valori più alti del campione.",
+        "fonti": [
+          "sen2012"
+        ]
+      },
+      {
+        "testo": "Cesio-137: nei campioni di Tekirdağ da 3,9 a 127,8 Bq/kg; la specie è tra quelle con concentrazioni notevolmente più alte.",
+        "fonti": [
+          "akkaya2025"
+        ]
+      }
+    ],
+    "note": "Il rischio tossicologico è controverso e non è stata trovata alcuna conferma indipendente dei composti tossici. Nessun caso clinico di avvelenamento da questa specie trovato; nel genere Tricholoma esistono specie con avvelenamenti documentati, non attribuiti a T. terreum. Scheda di sicurezza: nessuna indicazione d'uso."
+  },
+  "termini": [
+    "triterpenoidi",
+    "steroli",
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "tricholoma-terreum"
+}

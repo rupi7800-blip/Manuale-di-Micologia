@@ -35411,5 +35411,275 @@
     "pmid": "18807911",
     "verifica": "pubmed",
     "id": "rompa2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Clericuzio M, Serra S, Vidari G. No Evidence Was Found for the Presence of Terreolides, Terreumols or Saponaceolides H-S in the Fruiting Bodies of Tricholoma terreum (Basidiomycota, Agaricales). Molecules. 2024;29(8).",
+    "anno": "2024",
+    "doi": "10.3390/molecules29081794",
+    "pmid": "38675614",
+    "verifica": "pubmed",
+    "id": "clericuzio2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mankel A, Krause K, Kothe E. Identification of a hydrophobin gene that is developmentally regulated in the ectomycorrhizal fungus Tricholoma terreum. Appl Environ Microbiol. 2002;68(3):1408-13.",
+    "anno": "2002",
+    "doi": "10.1128/AEM.68.3.1408-1413.2002",
+    "pmid": "11872494",
+    "verifica": "pubmed",
+    "id": "mankel2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Huai WX, Guo LD, He W. Genetic diversity of an ectomycorrhizal fungus Tricholoma terreum in a Larix principis-rupprechtii stand assessed using random amplified polymorphic DNA. Mycorrhiza. 2003;13(5):265-70.",
+    "anno": "2003",
+    "doi": "10.1007/s00572-003-0227-8",
+    "pmid": "14593520",
+    "verifica": "pubmed",
+    "id": "huai2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang G, Du JX, Huang SS, Li HF, Luo XW, Yin JL, et al. Tricholoma and Lanostane Triterpenoids from Tricholoma terreum and Their Anti-Inflammatory Assessment. J Agric Food Chem. 2025;73(45):28838-28847.",
+    "anno": "2025",
+    "doi": "10.1021/acs.jafc.5c09424",
+    "pmid": "41159893",
+    "verifica": "pubmed",
+    "id": "zhang2025-41159893"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yin X, Feng T, Shang JH, Zhao YL, Wang F, Li ZH, et al. Chemical and toxicological investigations of a previously unknown poisonous European mushroom Tricholoma terreum. Chemistry. 2014;20(23):7001-9.",
+    "anno": "2014",
+    "doi": "10.1002/chem.201400226",
+    "pmid": "24753190",
+    "verifica": "pubmed",
+    "id": "yin2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yin X, Feng T, Li ZH, Dong ZJ, Li Y, Liu JK. Highly oxygenated meroterpenoids from fruiting bodies of the mushroom Tricholoma terreum. J Nat Prod. 2013;76(7):1365-8.",
+    "anno": "2013",
+    "doi": "10.1021/np400359y",
+    "pmid": "23837944",
+    "verifica": "pubmed",
+    "id": "yin2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Frichert A, Jones PG, Brönstrup M, Lindel T. Oxidation of the Meroterpenoid (-)-Terreumol C from the Mushroom Tricholoma terreum: Discovery of Cytotoxic Analogues. J Nat Prod. 2017;80(10):2652-2658.",
+    "anno": "2017",
+    "doi": "10.1021/acs.jnatprod.7b00236",
+    "pmid": "28956915",
+    "verifica": "pubmed",
+    "id": "frichert2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Feng T, He J, Ai HL, Huang R, Li ZH, Liu JK. Three New Triterpenoids from European Mushroom Tricholoma terreum. Nat Prod Bioprospect. 2015;5(4):205-8.",
+    "anno": "2015",
+    "doi": "10.1007/s13659-015-0071-5",
+    "pmid": "26351102",
+    "verifica": "pubmed",
+    "id": "feng2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin YX, Chi MJ, Wei WK, Zhao YQ, Wang GK, Feng T. Tricholosterols A-D, four new ergosterol derivatives from the mushroom Tricholoma terreum. Steroids. 2023;191:109157.",
+    "anno": "2023",
+    "doi": "10.1016/j.steroids.2022.109157",
+    "pmid": "36549636",
+    "verifica": "pubmed",
+    "id": "jin2023-36549636"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gülüm L, Güler E, Çapkınoğlu E, Çelik AB, Tutar Y. Transcriptional Reprogramming of Cancer Metabolism: Tricholoma terreum Inhibits Nucleotide Biosynthesis and Energy Flux in MCF-7 Cells by Downregulating DHFR, TK1, and ENO1. Int J Mol Sci. 2026;27(8).",
+    "anno": "2026",
+    "doi": "10.3390/ijms27083626",
+    "pmid": "42074264",
+    "verifica": "pubmed",
+    "id": "gulum2026-42074264"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kilinc E, Dagistan Y, Kotan B, Cetinkaya A. Effects of Nigella sativa seeds and certain species of fungi extracts on number and activation of dural mast cells in rats. Physiol Int. 2017;104(1):15-24.",
+    "anno": "2017",
+    "doi": "10.1556/2060.104.2017.1.8",
+    "pmid": "28361577",
+    "verifica": "pubmed",
+    "id": "kilinc2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yuvali G, Onbasli D. Cytotoxicity of Sarcosphaera crassa and Tricholoma terreum extracts on colon cancer cell line (HT-29) in conjunction with their antioxidant properties. Int J Environ Health Res. 2022;32(10):2286-2297.",
+    "anno": "2022",
+    "doi": "10.1080/09603123.2021.1955094",
+    "pmid": "34292102",
+    "verifica": "pubmed",
+    "id": "yuvali2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Davoli P, Floriani M, Assisi F, Kob K, Sitta N. Comment on «Chemical and Toxicological Investigations of a Previously Unknown Poisonous European Mushroom Tricholoma terreum». Chemistry. 2016;22(16):5786-8.",
+    "anno": "2016",
+    "doi": "10.1002/chem.201406655",
+    "pmid": "26969909",
+    "verifica": "pubmed",
+    "id": "davoli2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yin X, Feng T, Li ZH, Liu JK. Response to the «Comment on Chemical and Toxicological Investigations of a Previously Unknown Poisonous European Mushroom Tricholoma terreum». Chemistry. 2016;22(16):5789-92.",
+    "anno": "2016",
+    "doi": "10.1002/chem.201504410",
+    "pmid": "26945891",
+    "verifica": "pubmed",
+    "id": "yin2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sen I, Alli H, Cöl B. Boron contents of some wild-growing mushrooms collected from the vicinity of boron mines in Balikesir, Turkey. Biol Trace Elem Res. 2012;145(2):233-9.",
+    "anno": "2012",
+    "doi": "10.1007/s12011-011-9170-2",
+    "pmid": "21861132",
+    "verifica": "pubmed",
+    "id": "sen2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Akkaya A, Aktaş S. Radioactive Contaminants in Edible Mushrooms: A Comparative Study of 137Cs and Natural Radionuclides in Amasya and Tekirdağ, Türkiye. J Fungi (Basel). 2025;11(5).",
+    "anno": "2025",
+    "doi": "10.3390/jof11050351",
+    "pmid": "40422685",
+    "verifica": "pubmed",
+    "id": "akkaya2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Liu H, Zhang J, Li T, Shi Y, Wang Y. Mineral element levels in wild edible mushrooms from Yunnan, China. Biol Trace Elem Res. 2012;147(1-3):341-5.",
+    "anno": "2012",
+    "doi": "10.1007/s12011-012-9321-0",
+    "pmid": "22234825",
+    "verifica": "pubmed",
+    "id": "liu2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li Z, Wu R, Luo M, Xiao Y, Yu F. Spatial Variation in Mycosphere Soil Bacterial Communities of Leucopaxillus giganteus and Its Environmental Drivers in Shanxi, China. Microorganisms. 2026;14(9):pagine da-verificare.",
+    "anno": "2026",
+    "doi": "10.3390/microorganisms14092029",
+    "pmid": "42795610",
+    "verifica": "pubmed",
+    "id": "li2026-42795610"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chen P, Li Z, Cao N, Wu RX, Kuang ZR, Yu F. Comparison of Bacterial Communities in Five Ectomycorrhizal Fungi Mycosphere Soil. Microorganisms. 2024;12(7):pagine da-verificare.",
+    "anno": "2024",
+    "doi": "10.3390/microorganisms12071329",
+    "pmid": "39065098",
+    "verifica": "pubmed",
+    "id": "chen2024-39065098"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Malya IY, Wu J, Harada E, Toda M, D'Alessandro-Gabazza CN, Yasuma T, et al. Plant growth regulators and Axl and immune checkpoint inhibitors from the edible mushroom Leucopaxillus giganteus. Biosci Biotechnol Biochem. 2020;84(7):1332-1338.",
+    "anno": "2020",
+    "doi": "10.1080/09168451.2020.1743170",
+    "pmid": "32200702",
+    "verifica": "pubmed",
+    "id": "malya2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ren G, Zhao YP, Yang L, Fu CX. Anti-proliferative effect of clitocine from the mushroom Leucopaxillus giganteus on human cervical cancer HeLa cells by inducing apoptosis. Cancer Lett. 2008;262(2):190-200.",
+    "anno": "2008",
+    "doi": "10.1016/j.canlet.2007.12.013",
+    "pmid": "18222036",
+    "verifica": "pubmed",
+    "id": "ren2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun JG, Yeung CA, Co NN, Tsang TY, Yau E, Luo K, et al. Clitocine reversal of P-glycoprotein associated multi-drug resistance through down-regulation of transcription factor NF-κB in R-HepG2 cell line. PLoS One. 2012;7(8):e40720.",
+    "anno": "2012",
+    "doi": "10.1371/journal.pone.0040720",
+    "pmid": "22927901",
+    "verifica": "pubmed",
+    "id": "sun2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Niu L, Wu Y, Liu H, Wang Q, Li M, Jia Q. The Structural Characterization of a Novel Water-Soluble Polysaccharide from Edible Mushroom Leucopaxillus giganteus and Its Antitumor Activity on H22 Tumor-Bearing Mice. Chem Biodivers. 2021;18(6):e2001010.",
+    "anno": "2021",
+    "doi": "10.1002/cbdv.202001010",
+    "pmid": "33861503",
+    "verifica": "pubmed",
+    "id": "niu2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang C, Guo Y, Guo S, Li Y, Xu L. Enzymatic extraction and response surface method optimization for efficient extraction of bioactive peptides and functional activities from Leucopaxillus giganteus. Front Nutr. 2026;13:1940279.",
+    "anno": "2026",
+    "doi": "10.3389/fnut.2026.1940279",
+    "pmid": "42787102",
+    "verifica": "pubmed",
+    "id": "zhangC2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ribeiro B, Andrade PB, Baptista P, Barros L, Ferreira ICFR, Seabra RM, Valentão P. Leucopaxillus giganteus mycelium: effect of nitrogen source on organic acids and alkaloids. J Agric Food Chem. 2008;56(12):4769-74.",
+    "anno": "2008",
+    "doi": "10.1021/jf8001526",
+    "pmid": "18494481",
+    "verifica": "pubmed",
+    "id": "ribeiro2008-18494481"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rabie AM, El Idrissi IG. Potent halt of SARS-CoV-2 replication using clitocine-induced emergent-viral-RNA editing and disruption. RSC Adv. 2026;16(44):55191-55210.",
+    "anno": "2026",
+    "doi": "10.1039/d6ra00276e",
+    "pmid": "42746313",
+    "verifica": "pubmed",
+    "id": "rabie2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang R, El Mabrouk H, Has C, Sayar SB. Clitocine for translational Readthrough in junctional epidermolysis bullosa. Matrix Biol. 2026;150:102058.",
+    "anno": "2026",
+    "doi": "10.1016/j.matbio.2026.102058",
+    "pmid": "42874790",
+    "verifica": "pubmed",
+    "id": "zhangR2026"
   }
 ]

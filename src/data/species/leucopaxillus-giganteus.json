@@ -1,0 +1,230 @@
+{
+  "nomeScientifico": "Leucopaxillus giganteus",
+  "autoreTassonomico": "da verificare",
+  "famiglia": "Tricholomataceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "In uno studio sullo Yunnan accanto a L. giganteus compare Macrocybe gigantea come specie distinta; una possibile sinonimia non è confermata. I dati su altre specie del genere (L. amarus, L. albissimus, L. candidus, L. tricolor, L. gentianeus) non sono attribuiti a questa specie. Autore e famiglia non sono confermati dai riassunti letti.",
+  "fontiNota": [
+    "liu2012",
+    "li2026-42795610",
+    "chen2024-39065098"
+  ],
+  "sintesi": "Fungo selvatico dello Yunnan e dello Shanxi (Cina), da cui è stata isolata la clitocina, un nucleoside studiato in provetta e in modelli animali come composto purificato. Dati preclinici sul fungo: un polisaccaride (LGP) inibisce in modo dose-dipendente la crescita di un tumore H22 nel topo, con apoptosi per arresto in fase S e via mitocondriale; piccole molecole inibiscono Axl, PD-L1 e PD-L2 in cellule A549; estratti hanno attività antibatterica in provetta. Nessuno studio sull'uomo, nessun uso tradizionale. La sicurezza è non documentata, non dimostrata.",
+  "ecologia": {
+    "habitat": "Conflitto tra le fonti: una lo descrive come saprotrofo selvatico, un'altra lo include tra cinque funghi ectomicorrizici.",
+    "substrato": "Terreno della micosfera; substrato di crescita non descritto.",
+    "distribuzione": "Cina: Shanxi, con variazione geografica tra sei regioni, e Yunnan come fungo selvatico commestibile.",
+    "coltivazione": "Nessuna coltivazione artificiale su larga scala secondo uno studio dello Shanxi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da questo sono isolati la clitocina e le piccole molecole citate."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Solo per acidi organici e alcaloidi totali; non attribuire al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; uno studio afferma un valore medicinale senza citare tradizioni. I testi classici non sono stati cercati con ricerche dedicate.",
+    "Studi sull'uomo: nessuno. Sicurezza non documentata: nessun dato sulla tossicità dei corpi fruttiferi.",
+    "Oncologia: solo studi preclinici, con clitocina purificata o con polisaccaride; nessun dato su pazienti.",
+    "Clitocina: studi su linee resistenti del colon, del seno e xenotrapianti (PMID 24563182, 27421828, 42260538) non nominano L. giganteus nel riassunto e non sono inclusi; uno studio sul topo con clitocina da un altro fungo (Lepista inversa) non è attribuito a questa specie.",
+    "Nomi comuni, autore e famiglia: non confermati. Ecologia in conflitto tra le fonti.",
+    "Dosi e concentrazioni minime inibenti spesso non riportate nei riassunti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido (R)-4-etossi-2-idrossi-4-ossobutanoico (composto 1, nuovo) e sei composti noti",
+        "classe": "Piccole molecole",
+        "note": "Isolati dai corpi fruttiferi; il composto 1 inibisce l'espressione di Axl, PD-L1 e PD-L2 in cellule A549 e la crescita di lattuga.",
+        "fonti": [
+          "malya2020"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Clitocina",
+        "classe": "Nucleosidi",
+        "note": "Nucleoside analogo con gruppo nitro sull'anello pirimidinico, isolato da L. giganteus secondo le fonti; le attività descritte sono del composto purificato e non del fungo.",
+        "fonti": [
+          "ren2008",
+          "sun2012"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride LGP idrosolubile in acqua fredda",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare medio 1,78 × 10^6 Da; galattosio, xilosio, glucosio e fucosio in rapporto molare 2,568:1,209:1:0,853.",
+        "fonti": [
+          "niu2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Peptidi bioattivi da idrolisi enzimatica",
+        "classe": "Peptidi",
+        "note": "Resa 28,93%; attività DPPH e zone di inibizione 9,02 mm (E. coli), 6,15 mm (B. subtilis), 8,67 mm (S. aureus); inibiscono la proliferazione di Caco-2 e HepG2 in provetta.",
+        "fonti": [
+          "zhangC2026"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acidi organici del micelio (citrico, ossalico, cis-aconitico, fumarico)",
+        "classe": "Acidi organici",
+        "note": "Dal micelio in coltura; profilo dipendente dalla fonte di azoto; nessun fenolo identificato.",
+        "fonti": [
+          "ribeiro2008-18494481"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride LGP inibisce in modo dose-dipendente la crescita del tumore H22 nel topo e protegge gli organi immunitari, con apoptosi per arresto in fase S e via mitocondriale. Nessun bersaglio molecolare identificato; marcatori misurati: crescita tumorale, indici degli organi immunitari, ciclo cellulare. Modello: animale (polisaccaride purificato; dosi e numero di animali non riportati).",
+        "fonti": [
+          "niu2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La clitocina induce apoptosi in cellule HeLa tramite caspasi 3, 8 e 9, rilascio del citocromo c e aumento del rapporto Bax:Bcl-2; in cellule resistenti alla doxorubicina riduce P-glicoproteina e NF-kB p65 e aumenta l'accumulo di doxorubicina. Bersagli molecolari: caspasi 3, 8 e 9, rapporto Bax:Bcl-2, P-glicoproteina, NF-kB p65. Modello: provetta e tumori di topo (composto purificato isolato dal fungo, non il fungo intero).",
+        "fonti": [
+          "ren2008",
+          "sun2012"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il composto 1 inibisce l'espressione di Axl, PD-L1 e PD-L2 a livello di RNA messaggero in cellule A549. Bersagli molecolari: espressione di Axl, PD-L1 e PD-L2. Modello: provetta (composto purificato).",
+        "fonti": [
+          "malya2020"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore H22 trattati con il polisaccaride LGP: protezione degli organi immunitari e inibizione dose-dipendente della crescita tumorale; numero di animali e dosi non riportati.",
+        "fonti": [
+          "niu2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Clitocina in cellule R-HepG2 e MES-SA/Dx5 resistenti alla doxorubicina, con conferma in tumori di topo con immunoistochimica: riduzione di P-glicoproteina e NF-kB p65; dati quantitativi non riportati. Composto purificato.",
+        "fonti": [
+          "sun2012"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Clitocina su cellule HeLa: apoptosi tramite caspasi 3, 8 e 9, rilascio del citocromo c e rapporto Bax:Bcl-2 aumentato; concentrazioni non riportate.",
+        "fonti": [
+          "ren2008"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Piccole molecole dai corpi fruttiferi su cellule A549: inibizione di Axl, PD-L1 e PD-L2 a livello di RNA messaggero.",
+        "fonti": [
+          "malya2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Peptidi dai corpi fruttiferi: attività antiossidante, antibatterica e antiproliferativa su Caco-2 e HepG2.",
+        "fonti": [
+          "zhangC2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti contro batteri multiresistenti: biofilm di E. coli inibito al 47,8%; effetto sinergico con antibiotici, migliore contro E. coli ESBL; attività battericida su Pasteurella multocida, Streptococcus pyogenes e S. agalactiae. Concentrazioni minime inibenti non riportate.",
+        "fonti": [
+          "alves2014b",
+          "alves2014",
+          "alves2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Clitocina e clitocina-trifosfato contro SARS-CoV-2 (variante resistente a nirmatrelvir): inibizione di RdRp ed ExoN, con simulazioni di attacco molecolare. Studio antivirale su composti purificati, non oncologico.",
+        "fonti": [
+          "rabie2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride inibisce un tumore H22 nel topo; la clitocina purificata ha effetti in provetta; nessun dato sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "niu2021",
+          "ren2008",
+          "sun2012"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti dati riguardano la clitocina purificata, non il fungo intero.",
+      "Dosi, numero di animali e concentrazioni spesso non riportati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata, non dimostrata: nessun dato di tossicità dei corpi fruttiferi né caso clinico trovato. La clitocina purificata è tossica per cheratinociti normali a concentrazioni più alte in provetta.",
+    "controindicazioni": [
+      {
+        "testo": "Nessuna controindicazione specifica trovata nelle fonti lette; altre specie del genere hanno dati di tossicità diversi, non attribuibili a questa.",
+        "fonti": []
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Clitocina purificata: tossicità a concentrazioni più alte in cheratinociti normali in provetta; non è un dato sul fungo intero.",
+        "fonti": [
+          "zhangR2026"
+        ]
+      },
+      {
+        "testo": "Cromo e ferro: tra dieci specie selvatiche dello Yunnan, questa ha il contenuto più alto; i valori non sono nel riassunto.",
+        "fonti": [
+          "liu2012"
+        ]
+      }
+    ],
+    "note": "Nessun dato di tossicità umana o caso di intossicazione attribuibile a L. giganteus nelle fonti lette. Scheda senza indicazioni d'uso."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "leucopaxillus-giganteus"
+}
