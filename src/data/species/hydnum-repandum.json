@@ -1,0 +1,212 @@
+{
+  "nomeScientifico": "Hydnum repandum",
+  "autoreTassonomico": "L.",
+  "famiglia": "Hydnaceae",
+  "sinonimi": [
+    {
+      "nome": "Hydnum repandum var. album",
+      "nota": "varietà citata come fonte del repandiolo; il rapporto con la specie tipo non è chiarito nei riassunti letti"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "sweet tooth mushroom",
+      "wood hedgehog"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "In Costa Rica è stata descritta Hydnum pallideflavum, indicata come sosia di H. repandum; i riassunti non dicono se sia presente in Europa o in Asia. I dati di altre specie del genere non sono attribuiti a H. repandum.",
+  "fontiNota": [
+    "herrera2025",
+    "alves2015",
+    "karakas2023",
+    "ozen2011",
+    "cayan2021",
+    "murcia2002",
+    "khalil2025",
+    "elmastas2026",
+    "miroczuk2017",
+    "ozen2019",
+    "sulkowska2015",
+    "melgar2021",
+    "tucakovic2018",
+    "peksen2013",
+    "garcia2015-25700093",
+    "barnett1999",
+    "sarikurkcu2020-32363460",
+    "keskin2022",
+    "takahashi1992",
+    "millard2004"
+  ],
+  "sintesi": "Fungo commestibile micorrizico, raccolto in ambienti naturali di Europa e Turchia e presente nei mercati. Non risultano usi tradizionali né studi sull'uomo. Le ricerche sono di laboratorio: estratti con attività antiossidante e antibatterica in provetta e attività antiproliferativa su due linee tumorali; ne è stato isolato il repandiolo, un diepossido citotossico che forma legami incrociati nel DNA ed è descritto come micotossina. Nessun caso di avvelenamento trovato. I dati di sicurezza riguardano soprattutto contaminazione da cesio-137 e metalli.",
+  "ecologia": {
+    "habitat": "Fungo micorrizico, raccolto in ambienti naturali; l'habitat preciso non è descritto nei riassunti letti.",
+    "substrato": "Vive in simbiosi con alberi; la specie ospite non è indicata nei riassunti letti.",
+    "distribuzione": "Luoghi di raccolta degli studi: Turchia, Serbia, Croazia, Galizia (Spagna), Gran Bretagna, Polonia, Canada (Haida Gwaii). Non è l'areale complessivo.",
+    "coltivazione": "Nessuna coltivazione commerciale descritta. Il micelio cresce in laboratorio a pH 5,5 e 20-25 °C, non a 30 °C, con glucosio o mannitolo come fonte di carbonio (peksen2013)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Oggetto della maggior parte degli studi."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Studiato solo per le condizioni di crescita."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; nessun testo classico o fonte etnomicologica trovata in PubMed.",
+    "Oncologia: solo studi in provetta (repandiolo citotossico, estratto etanolico antiproliferativo su MCF-7 e HT-29); nessuno studio sull'animale o clinico.",
+    "Meccanismi: per gli estratti nessun bersaglio molecolare identificato; il solo meccanismo verificato è quello del repandiolo (composto isolato).",
+    "Repandiolo: concentrazione negli alimenti, dose tossica e effetto della cottura non noti.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati da fonti.",
+    "Studi sull'uomo, allergie e interazioni con farmaci: nessuna fonte trovata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Repandiolo",
+        "classe": "Diepossido",
+        "note": "(2R,3R,8R,9R)-4,6-decadiino-2,3:8,9-diepossido-1,10-diolo, isolato da H. repandum e dalla varietà album; citotossico su diverse cellule tumorali in provetta; descritto come micotossina.",
+        "fonti": [
+          "takahashi1992",
+          "millard2004"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli totali",
+        "classe": "Polifenoli",
+        "note": "Negli estratti serbi in etanolo e metanolo 27-28 mg di equivalenti di acido gallico per g di sostanza secca; l'estratto in acetone ha la massima attività antiossidante.",
+        "fonti": [
+          "raseta2025-38598360"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Miricetina e apigenina",
+        "classe": "Flavonoidi",
+        "note": "Presenti in quantità elevata nell'estratto etanolico con effetto antiproliferativo su MCF-7 e HT-29 (provetta).",
+        "fonti": [
+          "dizeci2021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido chinico",
+        "classe": "Acido organico",
+        "note": "Composto prevalente negli estratti polari di campioni serbi (analisi LC-MS/MS).",
+        "fonti": [
+          "raseta2025-38598360"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il repandiolo forma legami incrociati tra i due filamenti del DNA. Bersaglio molecolare: DNA (deossiguanosine su filamenti opposti, nelle sequenze 5'-GNC e 5'-GNNC). Modello: provetta, composto sintetizzato e isolato; efficacia inferiore ai diepossialcani di confronto. Il meccanismo spiega la citotossicità osservata su cellule tumorali.",
+        "fonti": [
+          "millard2004",
+          "takahashi1992"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico: attività antiossidante, antimicrobica e antibiofilm; effetto antiproliferativo su cellule MCF-7 (seno) e HT-29 (colon); sinergia con kanamicina e ampicillina contro MRSA e altri ceppi batterici.",
+        "fonti": [
+          "dizeci2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di funghi di Haida Gwaii: per H. repandum descritte per la prima volta attività antiproliferativa, immunostimolante e antinfiammatoria; numero di campioni e concentrazioni non riportati nel riassunto.",
+        "fonti": [
+          "deo2019"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti serbi: attività antiossidante (DPPH, ABTS, FRAP), massima per l'acetone.",
+        "fonti": [
+          "raseta2025-38598360"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici di funghi turchi commestibili: H. repandum con attività antiossidante superiore ad α-tocoferolo e BHT in alcuni test e attività antimicrobica forte su E. coli.",
+        "fonti": [
+          "ozen2011"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Funghi commerciali in Turchia: H. repandum inibisce fortemente batteri Gram-positivi (S. aureus, S. epidermidis, S. pyogenes).",
+        "fonti": [
+          "karakas2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Il fungo crudo, congelato e in scatola: la conservazione in scatola riduce l'attività antiossidante.",
+        "fonti": [
+          "murcia2002"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Irraggiamento gamma ed elettronico fino a 10 kGy: l'attività antimicrobica degli estratti contro ceppi clinici multiresistenti non cambia in modo significativo.",
+        "fonti": [
+          "alves2015"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Repandiolo citotossico su cellule tumorali con legami incrociati nel DNA; estratto etanolico antiproliferativo su MCF-7 e HT-29. Solo in provetta; il repandiolo è descritto come micotossina. Nessuna indicazione d'uso.",
+        "fonti": [
+          "takahashi1992",
+          "millard2004",
+          "dizeci2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Nessuna concentrazione efficace riportata per il repandiolo nel riassunto.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun caso di avvelenamento trovato. Il repandiolo è un diepossido citotossico descritto come micotossina; la sua quantità nel fungo commestibile non è nota.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Repandiolo: citotossico in provetta; quantità negli alimenti ed effetto della cottura non noti, quindi un rischio non si può escludere (takahashi1992, millard2004). Contaminazione (non effetti avversi): grande accumulo di cesio-137, fino a 30,5 kBq/kg di sostanza secca in Galles (barnett1999) e 1016 Bq/kg in Galizia, senza campioni sopra il limite europeo di 600 Bq/kg di peso fresco (garcia2015); accumulo molto più alto che nei porcini in Croazia (tucakovic2018); i metalli stimati rientrano nei limiti (sarikurkcu2020, keskin2022). Rischio di confusione con H. pallideflavum (Costa Rica). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "hydnum-repandum"
+}

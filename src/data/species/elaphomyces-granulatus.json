@@ -1,0 +1,116 @@
+{
+  "nomeScientifico": "Elaphomyces granulatus",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Elaphomycetaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Le specie del genere sono difficili da distinguere; il rischio di scambio con E. muricatus, che ha lo stesso profilo di accumulo di arsenico, non è escluso. La citotossicità su cellule HT-29 riportata in uno studio vale per E. mutabilis, non per E. granulatus. «Deer truffle» è un nome generico del genere.",
+  "fontiNota": [
+    "molia2020",
+    "paz2017",
+    "houbraken2020",
+    "quandt2015",
+    "nohrstedt1983",
+    "ohanlon2012",
+    "ulusu2025",
+    "braeuer2018",
+    "stanikunaite2009"
+  ],
+  "sintesi": "Ascomicete ipogeo ectomicorrizico delle foreste europee, che non si coltiva. Non risultano usi tradizionali né studi sull'animale o sull'uomo. Dall'estratto etanolico del corpo fruttifero sono stati isolati l'acido siringico e la siringaldeide, inibitori della ciclossigenasi-2 in provetta. Accumula arsenico (120-660 mg/kg di sostanza secca nei campioni cechi), anche in forma trivalente tossica, senza dati di sicurezza per l'uomo.",
+  "ecologia": {
+    "habitat": "Ectomicorriza con alberi di foreste temperate e subartiche; in un querceto nativo è tra i taxa più frequenti.",
+    "substrato": "Suolo, in simbiosi con le radici; il substrato specifico non è descritto.",
+    "distribuzione": "Nord e centro Europa: epitipo dalla Svezia meridionale, campioni dalla Repubblica Ceca.",
+    "coltivazione": "Non coltivabile: simbionte obbligato difficile da mantenere in coltura (quandt2015)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (ascocarpo)",
+      "nota": "Estratto etanolico negli studi di laboratorio; nessun uso medicinale documentato."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette.",
+    "Oncologia: nessuno studio su E. granulatus; la citotossicità selettiva su cellule HT-29 riguarda E. mutabilis.",
+    "Studi sull'animale e sull'uomo: nessuno trovato.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese per la specie: non confermati da fonti.",
+    "Autore tassonomico e substrato specifico: non confermati nei riassunti letti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Acido siringico",
+        "classe": "Acido fenolico",
+        "note": "Isolato dall'estratto etanolico del corpo fruttifero; inibisce la COX-2 (IC50 0,4 µg/mL) e ha attività antiossidante in cellule HL-60 (IC50 0,7 µg/mL), in provetta.",
+        "fonti": [
+          "stanikunaite2009"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Siringaldeide",
+        "classe": "Aldeide fenolica",
+        "note": "Inibizione moderata della COX-2 (IC50 3,5 µg/mL); nessuna attività antiossidante nel saggio, in provetta.",
+        "fonti": [
+          "stanikunaite2009"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Acido siringico e siringaldeide, isolati dall'estratto etanolico, inibiscono la ciclossigenasi-2. Bersaglio molecolare: enzima COX-2 (l'estratto inibisce il 68% a 50 µg/mL). Modello: provetta, macrofagi RAW 264.7 e cellule HL-60; composti isolati.",
+        "fonti": [
+          "stanikunaite2009"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico del corpo fruttifero: inibizione della COX-2 del 68% a 50 µg/mL in macrofagi RAW 264.7; attività antiossidante (IC50 41 µg/mL) in cellule HL-60; isolamento guidato dall'attività di siringaldeide e acido siringico.",
+        "fonti": [
+          "stanikunaite2009"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti in metanolo e acqua di tre specie di Elaphomyces: l'estratto metanolico di E. granulatus ha la massima attività sul radicale DPPH e forte chelazione dei metalli; il valore numerico non è nel riassunto letto.",
+        "fonti": [
+          "ulusu2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Solo studi in provetta; nessuno studio sull'animale o sull'uomo.",
+      "Un solo gruppo ha isolato composti attivi.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità sull'uomo. Il rischio documentato è l'accumulo di arsenico nei corpi fruttiferi.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): arsenico totale 120-660 mg/kg di sostanza secca in E. granulatus ed E. muricatus, valori molto alti per organismi terrestri; l'acido metilarsonoso, trivalente e molto tossico, è presente in quasi tutti i campioni (braeuer2018). Il dato viene da nove campioni cechi, non verificato altrove. Nessun limite di consumo né dato di tossicità sull'uomo nelle fonti lette. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli"
+  ],
+  "slug": "elaphomyces-granulatus"
+}

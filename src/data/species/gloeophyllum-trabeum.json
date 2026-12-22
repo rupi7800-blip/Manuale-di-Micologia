@@ -1,0 +1,122 @@
+{
+  "nomeScientifico": "Gloeophyllum trabeum",
+  "autoreTassonomico": "(Pers.) Murrill",
+  "famiglia": "da confermare (ordine Gloeophyllales)",
+  "sinonimi": [
+    {
+      "nome": "Lenzites trabea",
+      "nota": "nome usato in due studi del 1961 e 1964; sinonimia da confermare con una fonte tassonomica"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Studi su nanoparticelle d'argento prodotte con Gloeophyllum striatum riguardano un'altra specie e non sono attribuiti a G. trabeum. Gli studi sul legno trattato con conservanti usano il fungo come bersaglio e non descrivono un'attività del fungo.",
+  "fontiNota": [
+    "umezawa2020",
+    "kaffenberger2013",
+    "esenther1961",
+    "duncan1964"
+  ],
+  "sintesi": "Fungo della carie bruna del legno, decompositore di conifere e latifoglie; non è un fungo medicinale né alimentare. Non risultano usi tradizionali, studi sull'uomo, sull'animale né oncologici. Gli unici dati bioattivi sono di laboratorio: estratti con attività antiossidante e inibizione moderata delle colinesterasi (insieme ad altre due specie del genere) e isocumarine della coltura con attività su Bacillus subtilis in provetta.",
+  "ecologia": {
+    "habitat": "Decompositore del legno nelle foreste di conifere (carie bruna).",
+    "substrato": "Legno di conifere e latifoglie; in laboratorio anche steli di mais e paglia di grano.",
+    "distribuzione": "Non documentata nei riassunti letti.",
+    "coltivazione": "Coltivabile in laboratorio su legno e residui agricoli; nessuna coltivazione a scopo alimentare o medicinale."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio in coltura e corpo fruttifero",
+      "nota": "Solo per estratti di laboratorio; nessun uso medicinale."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette.",
+    "Oncologia: nessuno studio su G. trabeum.",
+    "Studi sull'animale e sull'uomo: nessuno trovato.",
+    "Meccanismi: nessun bersaglio verificato sperimentalmente; l'unico è predetto al calcolatore.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
+    "Famiglia: non confermata nelle fonti lette."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Oospoglicolo, oosponolo e naftazarin-6,7-diidrodiolo",
+        "classe": "Poliketidi (isocumarine e naftochinoni)",
+        "note": "Isolati dalle colture filtrate; oosponolo e oospoglicolo hanno attività antimicrobica su Bacillus subtilis in provetta.",
+        "fonti": [
+          "alsalihi2026"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido ferulico",
+        "classe": "Acido fenolico",
+        "note": "11,67 µg/g nell'estratto di G. trabeum, composto principale; dati riportati con quelli di G. odoratum e G. sepiarium.",
+        "fonti": [
+          "telcayan2019"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti di tre specie di Gloeophyllum inibiscono in modo moderato le colinesterasi. Bersagli molecolari: enzimi acetilcolinesterasi e butirilcolinesterasi; i dati non sono separati per specie. Modello: provetta, estratti.",
+        "fonti": [
+          "telcayan2019"
+        ]
+      },
+      {
+        "testo": "Simulazione di attacco molecolare (predetto al calcolatore): l'oosponolo è indicato come candidato per la proteina UspA1 di Moraxella catarrhalis; nessun dato sperimentale.",
+        "fonti": [
+          "alsalihi2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici ed esanici di G. odoratum, G. sepiarium e G. trabeum: attività antiossidante (CUPRAC, DPPH, ABTS, chelazione) e inibizione moderata di acetilcolinesterasi e butirilcolinesterasi; dati non separati per specie.",
+        "fonti": [
+          "telcayan2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Antagonismo su piastra contro E. coli, Saccharomyces cerevisiae e Bacillus subtilis (effetto maggiore su B. subtilis); isolamento di quattro composti.",
+        "fonti": [
+          "alsalihi2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Solo studi in provetta o al calcolatore.",
+      "Dati su tre specie di Gloeophyllum non separati.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza: nessuna fonte valuta il consumo di G. trabeum come alimento o rimedio. Non va usato come tale sulla base di queste fonti.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Gli studi tossicologici trovati riguardano conservanti per il legno, oli essenziali e composti sintetici testati contro il fungo, non la sicurezza per l'uomo. Rischio di confusione con altre specie di Gloeophyllum (G. striatum). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "gloeophyllum-trabeum"
+}

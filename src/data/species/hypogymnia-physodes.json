@@ -1,0 +1,243 @@
+{
+  "nomeScientifico": "Hypogymnia physodes",
+  "autoreTassonomico": "(L.) Nyl.",
+  "famiglia": "Parmeliaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "puffed lichen"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Dati su altre specie di Hypogymnia o su licheni con acidi simili non sono attribuiti a H. physodes.",
+  "fontiNota": [
+    "latkowska2015",
+    "hauck2007",
+    "hauck2008",
+    "kovacik2020",
+    "ramic2019",
+    "merdan2025",
+    "koscielniak2025",
+    "klimek2015",
+    "frenak2026",
+    "kosanic2011",
+    "turkez2012"
+  ],
+  "sintesi": "Lichene epifita molto diffuso su corteccia, usato nel biomonitoraggio dell'inquinamento. Non risultano usi tradizionali né studi sull'uomo. Gli studi sono di laboratorio: gli acidi fisodico e fisodalico (depsidoni) e gli estratti acetonico e metanolico hanno attività antiossidante e antimicrobica e frenano in provetta la crescita di linee di glioblastoma, cancro del seno, colon, cervice e leucemia, con effetto minore su cellule non tumorali. Accumula metalli pesanti e radionuclidi dall'aria.",
+  "ecologia": {
+    "habitat": "Lichene epifita, cresce spesso sui rami e sulla corteccia degli alberi, anche dell'abete rosso.",
+    "substrato": "Corteccia di alberi; usato in trapianto come biomonitor.",
+    "distribuzione": "Campionamenti in Polonia, Bosnia ed Erzegovina, Turchia, Romania, Russia, Serbia, Croazia, Canada e Germania; non è l'areale complessivo.",
+    "coltivazione": "Non documentata; nessuna fonte sulla coltivazione."
+  },
+  "partiUsate": [
+    {
+      "parte": "Tallo (lichene intero)",
+      "nota": "Estratti acetonici e metanolici negli studi di laboratorio; nessun uso medicinale."
+    }
+  ],
+  "forme": [
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; la ricerca su PubMed con termini di etnobotanica e medicina tradizionale non ha dato risultati. I testi classici non sono stati cercati direttamente.",
+    "Oncologia: solo studi in provetta, con dosi spesso non traducibili all'uomo; nessuno studio clinico.",
+    "Studi sull'uomo, allergie e interazioni con farmaci: nessuna fonte trovata.",
+    "Nomi comuni in italiano, cinese e giapponese e sinonimi: non confermati da fonti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido fisodico",
+        "classe": "Depsidone",
+        "note": "Componente maggiore; citotossico su linee di cancro del seno (IC50 46,0-93,9 µM) e inattivo su MCF-10A non tumorale (IC50 >100 µM); attraversa la barriera emato-encefalica nel modello PAMPA-BBB. In provetta.",
+        "fonti": [
+          "studzinska2016",
+          "studzinska2021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido fisodalico e depsidoni P1-P3",
+        "classe": "Depsidoni",
+        "note": "I depsidoni P1-P3 sono fino al 70% dell'estratto metanolico; riducono l'assorbimento di Cu(2+) e Mn(2+) nel lichene.",
+        "fonti": [
+          "stojanovic2014",
+          "hauck2007",
+          "hauck2008"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido 3-idrossifisodico",
+        "classe": "Depsidone",
+        "note": "IC50 su cellule HeLa a 72 h di 63 µg/mL; a 1 µg/mL riduce i micronuclei in linfociti umani in provetta.",
+        "fonti": [
+          "stojanovic2014",
+          "stojanovic2013"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Acido isofisodico",
+        "classe": "Depsidone",
+        "note": "Isolato per la prima volta da H. physodes; nessun dato quantitativo nel riassunto.",
+        "fonti": [
+          "pavlovic2013"
+        ]
+      },
+      {
+        "slug": "acidi-lichenici",
+        "nome": "Atranorina e cloroatranorina",
+        "classe": "Depsidi",
+        "note": "Metaboliti della corteccia superiore con ruolo fotoprotettivo.",
+        "fonti": [
+          "prokopiev2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto acetonico e l'acido fisodico frenano la crescita di linee di glioblastoma (A-172, T98G, U-138 MG). Bersagli molecolari: enzimi ciclossigenasi-2 e ialuronidasi (attività inibitoria riportata nel riassunto, senza dosi complete). Modello: provetta, estratto e composto isolato.",
+        "fonti": [
+          "studzinska2021"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto metanolico riduce la proliferazione di cellule di cancro del seno (MCF-7, MDA-MB-231). Nessun bersaglio molecolare identificato; marcatore misurato: apoptosi (M30); la genotossicità compare solo a concentrazioni più alte. Modello: provetta, estratto.",
+        "fonti": [
+          "ari2014"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli acidi F1 e F2 aumentano la citotossicità. Nessun bersaglio molecolare identificato; marcatori misurati: specie reattive dell'ossigeno e potenziale di membrana mitocondriale. Modello: provetta, timociti di ratto, composti isolati.",
+        "fonti": [
+          "pavlovic2013"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto acetonico e acido fisodico su glioblastoma A-172, T98G e U-138 MG: forte inibizione della proliferazione e forte attività antiossidante; l'acido attraversa la barriera emato-encefalica nel modello PAMPA-BBB.",
+        "fonti": [
+          "studzinska2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Acido fisodico su MDA-MB-231, MCF-7 e T-47D: IC50 46,0-93,9 µM; estratto acetonico IC50 46,2-110,4 µg/mL; inattivo su MCF-10A non tumorale.",
+        "fonti": [
+          "studzinska2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico su MCF-7 e MDA-MB-231: effetto antiproliferativo a basse concentrazioni, genotossico solo a concentrazioni più alte.",
+        "fonti": [
+          "ari2014"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Depsidoni P1-P3 e estratto metanolico su cellule HeLa: IC50 a 24 e 72 h rispettivamente di 964 e 283 (P1), 171 e 66 (P2), 97 e 63 (P3), 254 e 68 µg/mL (estratto).",
+        "fonti": [
+          "stojanovic2014"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico con la più alta attività antiossidante tra cinque licheni, attività antimicrobica alta e effetto antiproliferativo con apoptosi su HCT-116 (colon).",
+        "fonti": [
+          "mitrovic2011"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti su cellule HL-60 (leucemia promielocitica): IC50 99,4 µg/mL (HP1) e 136,5 µg/mL (HP), la più bassa tra i licheni testati.",
+        "fonti": [
+          "hawryl2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Depsidoni 1-3 su linfociti umani: a 1 µg/mL riducono i micronuclei (fino a -30,3%).",
+        "fonti": [
+          "stojanovic2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi su linfociti umani (0-2000 mg/L): nessun effetto mutageno, con attività antiossidante.",
+        "fonti": [
+          "turkez2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acetonici e metanolici con attività antimicrobica; gli estratti acquosi sono inattivi.",
+        "fonti": [
+          "rankovic2007"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto con attività nematocida su Caenorhabditis elegans (invertebrato); acido fisodico con LC50 >200 µM.",
+        "fonti": [
+          "frenak2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti e acido fisodico frenano in provetta la crescita di linee tumorali (glioblastoma, seno, colon, cervice, leucemia) con effetto minore su cellule non tumorali. Nessuno studio sull'animale o sull'uomo; dosi non traducibili.",
+        "fonti": [
+          "studzinska2021",
+          "studzinska2016",
+          "ari2014",
+          "mitrovic2011",
+          "hawryl2020"
+        ]
+      }
+    ],
+    "limiti": [
+      "Solo studi in provetta; nessuno studio sull'uomo o sull'animale.",
+      "Dosi non riportate in alcuni riassunti.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza sull'uomo: non esistono studi o casi su un uso alimentare o medicinale. Il rischio documentato è l'accumulo ambientale di metalli e radionuclidi.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): come biomonitor il lichene accumula cadmio, piombo, zinco, rame, mercurio e cesio-137 dall'aria (klimek2015, ramic2019, merdan2025, koscielniak2025); se usato come alimento o rimedio, il rischio andrebbe valutato caso per caso. In provetta gli acidi F1 e F2 aumentano citotossicità e stress ossidativo in timociti di ratto (pavlovic2013). Rischio di confusione con altri licheni non studiato. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "acidi-lichenici",
+    "lichene",
+    "fenoli"
+  ],
+  "slug": "hypogymnia-physodes"
+}

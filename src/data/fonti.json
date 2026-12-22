@@ -30269,5 +30269,674 @@
     "pmid": "16008123",
     "verifica": "pubmed",
     "id": "omarsdottir2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Herrera M, Wilson AW, Mueller GM. Fungal diversity in the Neotropics: update on the diversity and taxonomy of Hydnaceae in Costa Rica. Mycologia. 2025;117(4):725-748.",
+    "anno": "2025",
+    "doi": "10.1080/00275514.2025.2491289",
+    "pmid": "40455567",
+    "verifica": "pubmed",
+    "id": "herrera2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alves MJ, Fernandes Â, Barreira JCM, Lourenço I, Fernandes D, Moura A, et al. How gamma-rays and electron-beam irradiation would affect the antimicrobial activity of differently processed wild mushroom extracts? J Appl Microbiol. 2015;118(3):592-8.",
+    "anno": "2015",
+    "doi": "10.1111/jam.12718",
+    "pmid": "25487785",
+    "verifica": "pubmed",
+    "id": "alves2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Karakas FP, Turker AU, Bozat BG. Phenolic Content, Antibacterial and Antioxidant Potential of Several Edible Agaricomycetes Mushrooms Sold in Public Bazaar in Bolu, Turkey. Int J Med Mushrooms. 2023;25(1):45-56.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2022046526",
+    "pmid": "36734918",
+    "verifica": "pubmed",
+    "id": "karakas2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ozen T, Darcan C, Aktop O, Turkekul I. Screening of antioxidant, antimicrobial activities and chemical contents of edible mushrooms wildly grown in the Black Sea region of Turkey. Comb Chem High Throughput Screen. 2011;14(2):72-84.",
+    "anno": "2011",
+    "doi": "10.2174/138620711794474079",
+    "pmid": "20958253",
+    "verifica": "pubmed",
+    "id": "ozen2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Khalil ASE, Lukasiewicz M. Optimized Extraction of Bioactive Polysaccharides from Wild Mushrooms: Toward Enhanced Yield and Antioxidant Activity. Molecules. 2025;30(23):4647.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30234647",
+    "pmid": "41375242",
+    "verifica": "pubmed",
+    "id": "khalil2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Elmastaş M, Zorlu A, Türkekul İ, Kayır Ö. Wild Edible Mushrooms, Including 10 Ramaria Taxa, Show Predominantly Unsaturated and Nutritionally Favorable Fatty-Acid Profiles. Lipids. 2026 Oct 15. [volume e pagine non presenti nei metadati letti]",
+    "anno": "2026",
+    "doi": "10.1002/lipd.70087",
+    "pmid": "42878627",
+    "verifica": "pubmed",
+    "id": "elmastas2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ozen T, Kizil D, Yenigun S, Cesur H, Turkekul I. Evaluation of Bioactivities, Phenolic and Metal Content of Ten Wild Edible Mushrooms from Western Black Sea Region of Turkey. Int J Med Mushrooms. 2019;21(10):979-994.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2019031927",
+    "pmid": "32450035",
+    "verifica": "pubmed",
+    "id": "ozen2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sułkowska-Ziaja K, Muszyńska B, Szewczyk A. Antioxidant components of selected indigenous edible mushrooms of the obsolete order Aphyllophorales. Rev Iberoam Micol. 2015;32(2):99-102.",
+    "anno": "2015",
+    "doi": "10.1016/j.riam.2013.10.011",
+    "pmid": "24657542",
+    "verifica": "pubmed",
+    "id": "sulkowska2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Melgar MJ, García MÁ. Natural radioactivity and total K content in wild-growing or cultivated edible mushrooms and soils from Galicia (NW, Spain). Environ Sci Pollut Res Int. 2021;28(38):52925-52935.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-021-14423-2",
+    "pmid": "34018117",
+    "verifica": "pubmed",
+    "id": "melgar2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Takahashi A, Endo T, Nozoe S. Repandiol, a new cytotoxic diepoxide from the mushrooms Hydnum repandum and H. repandum var. album. Chem Pharm Bull (Tokyo). 1992;40(12):3181-4.",
+    "anno": "1992",
+    "doi": "10.1248/cpb.40.3181",
+    "pmid": "1294319",
+    "verifica": "pubmed",
+    "id": "takahashi1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Millard JT, Katz JL, Goda J, Frederick ED, Pierce SE, Speed TJ, Thamattoor DM. DNA interstrand cross-linking by a mycotoxic diepoxide. Biochimie. 2004;86(6):419-23.",
+    "anno": "2004",
+    "doi": "10.1016/j.biochi.2004.03.010",
+    "pmid": "15358058",
+    "verifica": "pubmed",
+    "id": "millard2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rašeta M, Mišković J, Berežni S, Kostić S, Kebert M, Matavulj M, Karaman M. Antioxidant proficiency in Serbian mushrooms: a comparative study on Hydnum repandum L. 1753 from mycorrhizal and edible niches. Nat Prod Res. 2025;39(12):3525-3532.",
+    "anno": "2025",
+    "doi": "10.1080/14786419.2024.2341300",
+    "pmid": "38598360",
+    "verifica": "pubmed",
+    "id": "raseta2025-38598360"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dizeci N, Karaca B, Onar O, Cihan AC, Akata I, Yildirim O. The Remarkable Antibiofilm Activity of the Sweet Tooth Mushroom, Hydnum repandum (Agaricomycetes), Displaying Synergetic Interactions with Antibiotics. Int J Med Mushrooms. 2021;23(10):45-60.",
+    "anno": "2021",
+    "doi": "10.1615/IntJMedMushrooms.2021040148",
+    "pmid": "34595891",
+    "verifica": "pubmed",
+    "id": "dizeci2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Deo GS, Khatra J, Buttar S, Li WM, Tackaberry LE, Massicotte HB, Egger KN, Reimer K, Lee CH. Antiproliferative, Immunostimulatory, and Anti-Inflammatory Activities of Extracts Derived from Mushrooms Collected in Haida Gwaii, British Columbia (Canada). Int J Med Mushrooms. 2019;21(7):629-643.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2019031193",
+    "pmid": "31679298",
+    "verifica": "pubmed",
+    "id": "deo2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Liu YY, et al. Exploring the molecular tapestry of Sarcodon secondary metabolites: chemical structures, activities, and biosynthesis. Mycology. 2025;16(1):158-179.",
+    "anno": "2025",
+    "doi": "10.1080/21501203.2024.2380381",
+    "pmid": "40083417",
+    "verifica": "pubmed",
+    "id": "liu2025-40083417"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, et al. Sarcodon imbricatus polysaccharides protect against cyclophosphamide-induced immunosuppression via regulating Nrf2-mediated oxidative stress. Int J Biol Macromol. 2018;120(Pt A):736-744.",
+    "anno": "2018",
+    "doi": "10.1016/j.ijbiomac.2018.08.157",
+    "pmid": "30171947",
+    "verifica": "pubmed",
+    "id": "wang2018a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, et al. Antifatigue Potential Activity of Sarcodon imbricatus in Acute Excise-Treated and Chronic Fatigue Syndrome in Mice via Regulation of Nrf2-Mediated Oxidative Stress. Oxid Med Cell Longev. 2018;2018:9140896.",
+    "anno": "2018",
+    "doi": "10.1155/2018/9140896",
+    "pmid": "30050662",
+    "verifica": "pubmed",
+    "id": "wang2018c"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shomali N, et al. Investigation of the Polyphenol Composition, Biological Activities, and Detoxification Properties of Some Medicinal Mushrooms from Turkey. Turk J Pharm Sci. 2019;16(2):155-160.",
+    "anno": "2019",
+    "doi": "10.4274/tjps.galenos.2018.03274",
+    "pmid": "32454708",
+    "verifica": "pubmed",
+    "id": "shomali2019-32454708"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Saba M, Falandysz J, Loganathan B. Accumulation Pattern of Inorganic Elements in Scaly Tooth Mushroom (Sarcodon imbricatus) from Northern Poland. Chem Biodivers. 2020;17(5):e2000167.",
+    "anno": "2020",
+    "doi": "10.1002/cbdv.202000167",
+    "pmid": "32233068",
+    "verifica": "pubmed",
+    "id": "saba2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lo TH, Zheng X, Chen K, He J, Yang X, Shen Y, et al. Two low molecular weight-polysaccharides isolated from the edible fungus Sarcodon imbricatus: Isolation, characterization, immunomodulatory and intestinal barrier-protective effects. Carbohydr Polym. 2026;381:125161.",
+    "anno": "2026",
+    "doi": "10.1016/j.carbpol.2026.125161",
+    "pmid": "41943383",
+    "verifica": "pubmed",
+    "id": "lo2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin Yang H, Kwon EB, Choi JG, Li W. Sarcodonol A-D from fruiting bodies of Sarcodon imbricatus inhibits HCoV-OC43 induced apoptosis in MRC-5 cells. Bioorg Chem. 2023;140:106824.",
+    "anno": "2023",
+    "doi": "10.1016/j.bioorg.2023.106824",
+    "pmid": "37669581",
+    "verifica": "pubmed",
+    "id": "jinyang2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang FM, Wang YH, Zhao P, Yu FQ. A new p-terphenyl derivative from the fruiting bodies of Sarcodon imbricatus (L.) P. Karst. Nat Prod Res. 2021;35(15):2482-2488.",
+    "anno": "2021",
+    "doi": "10.1080/14786419.2019.1680664",
+    "pmid": "31674837",
+    "verifica": "pubmed",
+    "id": "zhang2021-31674837"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang HJ, et al. Antiviral-effect of nitrogen-containing compounds isolated from Sarcodon imbricatus on influenza A virus through regulation of ZBP-1 mediated [titolo troncato nella risposta, da verificare]. Biomed Pharmacother. 2025;182:117732.",
+    "anno": "2025",
+    "doi": "10.1016/j.biopha.2024.117732",
+    "pmid": "39671721",
+    "verifica": "pubmed",
+    "id": "yang2025-39671721"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, et al. Sarcodon imbricatus polysaccharides improve mouse hematopoietic function after cyclophosphamide-induced damage via G-CSF mediated JAK2/STAT3. Cell Death Dis. 2018;9(6):578.",
+    "anno": "2018",
+    "doi": "10.1038/s41419-018-0634-6",
+    "pmid": "29784961",
+    "verifica": "pubmed",
+    "id": "wang2018b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meng F, et al. Investigation on the immunomodulatory activities of Sarcodon imbricatus extracts in a cyclophosphamide (CTX)-induced immunosuppressed mouse model. Saudi Pharm J. 2017;25(4):460-463.",
+    "anno": "2017",
+    "doi": "10.1016/j.jsps.2017.04.006",
+    "pmid": "28579875",
+    "verifica": "pubmed",
+    "id": "meng2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tan X, et al. Anti-tumor and immunomodulatory activity of the aqueous extract of Sarcodon imbricatus in vitro and in vivo. Food Funct. 2020;11(1):1110-1121.",
+    "anno": "2020",
+    "doi": "10.1039/c9fo01230c",
+    "pmid": "31825431",
+    "verifica": "pubmed",
+    "id": "tan2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Debnath S, Sen D. Mushrooms are potential foods against cancer: identified by molecular docking and molecular dynamics simulation. Nat Prod Res. 2022;36(10):2604-2609.",
+    "anno": "2022",
+    "doi": "10.1080/14786419.2021.1912041",
+    "pmid": "33974466",
+    "verifica": "pubmed",
+    "id": "debnath2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Molia A, Larsson E, Jeppson M, Læssøe T, Larsson KH. Elaphomyces section Elaphomyces (Eurotiales, Ascomycota) - taxonomy and phylogeny of North European taxa, with the introduction of three new species. Fungal Syst Evol. 2020;5:283-300.",
+    "anno": "2020",
+    "doi": "10.3114/fuse.2020.05.14",
+    "pmid": "32467925",
+    "verifica": "pubmed",
+    "id": "molia2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Paz A, Bellanger JM, Lavoise C, Molia A, Ławrynowicz M, Larsson E, et al. The genus Elaphomyces (Ascomycota, Eurotiales): a ribosomal DNA-based phylogeny and revised systematics of European 'deer truffles'. Persoonia. 2017;38:197-239.",
+    "anno": "2017",
+    "doi": "10.3767/003158517X697309",
+    "pmid": "29151633",
+    "verifica": "pubmed",
+    "id": "paz2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Houbraken J, Kocsubé S, Visagie CM, Yilmaz N, Wang XC, Meijer M, et al. Classification of Aspergillus, Penicillium, Talaromyces and related genera (Eurotiales): An overview of families, genera, subgenera, sections, series and species. Stud Mycol. 2020;95:5-169.",
+    "anno": "2020",
+    "doi": "10.1016/j.simyco.2020.05.002",
+    "pmid": "32855739",
+    "verifica": "pubmed",
+    "id": "houbraken2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Quandt CA, Kohler A, Hesse CN, Sharpton TJ, Martin F, Spatafora JW. Metagenome sequence of Elaphomyces granulatus from sporocarp tissue reveals Ascomycota ectomycorrhizal fingerprints of genome expansion and a Proteobacteria-rich microbiome. Environ Microbiol. 2015;17(8):2952-68.",
+    "anno": "2015",
+    "doi": "10.1111/1462-2920.12840",
+    "pmid": "25753751",
+    "verifica": "pubmed",
+    "id": "quandt2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Nohrstedt HÖ, Kers LE. Ethylene production by ascocarps of Elaphomyces species. Oecologia. 1983;59(2-3):409-410.",
+    "anno": "1983",
+    "doi": "10.1007/BF00378871",
+    "pmid": "28310267",
+    "verifica": "pubmed",
+    "id": "nohrstedt1983"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "O'Hanlon R, Harrington TJ. Similar taxonomic richness but different communities of ectomycorrhizas in native forests and non-native plantation forests. Mycorrhiza. 2012;22(5):371-82.",
+    "anno": "2012",
+    "doi": "10.1007/s00572-011-0412-0",
+    "pmid": "21947779",
+    "verifica": "pubmed",
+    "id": "ohanlon2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ulusu F, Emsen B, Karapinar HS, Uzun Y, Kaya A. HPLC based identification of phenolics and biological activities in Elaphomyces mushroom extracts. Sci Rep. 2025;15(1):27182.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-07036-z",
+    "pmid": "40715160",
+    "verifica": "pubmed",
+    "id": "ulusu2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Stanikunaite R, Khan SI, Trappe JM, Ross SA. Cyclooxygenase-2 inhibitory and antioxidant compounds from the truffle Elaphomyces granulatus. Phytother Res. 2009;23(4):575-8.",
+    "anno": "2009",
+    "doi": "10.1002/ptr.2698",
+    "pmid": "19067382",
+    "verifica": "pubmed",
+    "id": "stanikunaite2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Umezawa K, Niikura M, Kojima Y, Goodell B, Yoshida M. Transcriptome analysis of the brown rot fungus Gloeophyllum trabeum during lignocellulose degradation. PLoS One. 2020;15(12):e0243984.",
+    "anno": "2020",
+    "doi": "10.1371/journal.pone.0243984",
+    "pmid": "33315957",
+    "verifica": "pubmed",
+    "id": "umezawa2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kaffenberger JT, Schilling JS. Using a grass substrate to compare decay among two clades of brown rot fungi. Appl Microbiol Biotechnol. 2013;97(19):8831-8840.",
+    "anno": "2013",
+    "doi": "10.1007/s00253-013-5142-0",
+    "pmid": "23917637",
+    "verifica": "pubmed",
+    "id": "kaffenberger2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Esenther GR, Allen TC, Casida JE, Shenefelt RD. Termite Attractant from Fungus-Infected Wood. Science. 1961;134(3471):50.",
+    "anno": "1961",
+    "doi": "10.1126/science.134.3471.50",
+    "pmid": "17834302",
+    "verifica": "pubmed",
+    "id": "esenther1961"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Duncan CG, Deverall FJ. Degradation of Wood Preservatives by Fungi. Appl Microbiol. 1964;12(1):57-62.",
+    "anno": "1964",
+    "doi": "10.1128/am.12.1.57-62.1964",
+    "pmid": "16349644",
+    "verifica": "pubmed",
+    "id": "duncan1964"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Al-Salihi SAA, Dao TT, Maulana S, Bailey AM. Exploring rare coumarins biosynthesis by Gloeophyllum trabeum: an integrated computational genomics, molecular docking and spectroscopic approach. World J Microbiol Biotechnol. 2026;42(9). [Pagine non estratte dai metadati]",
+    "anno": "2026",
+    "doi": "10.1007/s11274-026-05181-9",
+    "pmid": "42599545",
+    "verifica": "pubmed",
+    "id": "alsalihi2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tel-Çayan G. Phenolic profiles, antioxidant, and anticholinesterase activities of three Gloeophyllum species with chemometric approach. J Food Biochem. 2019;43(4):e12790. [Autori: nei metadati compare un solo autore; da verificare la lista completa]",
+    "anno": "2019",
+    "doi": "10.1111/jfbc.12790",
+    "pmid": "31353576",
+    "verifica": "pubmed",
+    "id": "telcayan2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Latkowska E, Bober B, Chrapusta E, Adamski M, Kaminski A, Bialczyk J. Secondary metabolites of the lichen Hypogymnia physodes (L.) Nyl. and their presence in spruce (Picea abies (L.) H. Karst.) bark. Phytochemistry. 2015;118:116-23.",
+    "anno": "2015",
+    "doi": "10.1016/j.phytochem.2015.08.016",
+    "pmid": "26342621",
+    "verifica": "pubmed",
+    "id": "latkowska2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hauck M, Huneck S. Lichen substances affect metal adsorption in Hypogymnia physodes. J Chem Ecol. 2007;33(1):219-23.",
+    "anno": "2007",
+    "doi": "10.1007/s10886-006-9225-6",
+    "pmid": "17136464",
+    "verifica": "pubmed",
+    "id": "hauck2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hauck M. Metal homeostasis in Hypogymnia physodes is controlled by lichen substances. Environ Pollut. 2008;153(2):304-8.",
+    "anno": "2008",
+    "doi": "10.1016/j.envpol.2007.08.023",
+    "pmid": "17964034",
+    "verifica": "pubmed",
+    "id": "hauck2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kováčik J, Dresler S, Babula P, Hladký J, Sowa I. Calcium has protective impact on cadmium-induced toxicity in lichens. Plant Physiol Biochem. 2020;156:591-599.",
+    "anno": "2020",
+    "doi": "10.1016/j.plaphy.2020.10.007",
+    "pmid": "33069113",
+    "verifica": "pubmed",
+    "id": "kovacik2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ramić E, Huremović J, Muhić-Šarac T, Đug S, Žero S, Olovčić A. Biomonitoring of Air Pollution in Bosnia and Herzegovina Using Epiphytic Lichen Hypogymnia physodes. Bull Environ Contam Toxicol. 2019;102(6):763-769.",
+    "anno": "2019",
+    "doi": "10.1007/s00128-019-02595-0",
+    "pmid": "30918996",
+    "verifica": "pubmed",
+    "id": "ramic2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Merdan S, Huremović J, Nuhanović M, Smječanin N, Ramić E, Karadža A. Transplanted lichen Hypogymnia physodes as bioindicator of heavy metals and radionuclides air pollution in Sarajevo, Bosnia and Herzegovina. J Environ Sci Health A Tox Hazard Subst Environ Eng. 2025;60(4):165-171.",
+    "anno": "2025",
+    "doi": "10.1080/10934529.2025.2574784",
+    "pmid": "41091596",
+    "verifica": "pubmed",
+    "id": "merdan2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kościelniak R, Wiśniowska I, Kadłub D, Albrycht M, Betleja L, Gawrońska K, et al. Temporal and spatial variation in the composition of the lichen Hypogymnia physodes from the Niepołomice Forest (Poland). Sci Rep. 2025;15(1):45114.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-31463-7",
+    "pmid": "41429854",
+    "verifica": "pubmed",
+    "id": "koscielniak2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Klimek B, Tarasek A, Hajduk J. Trace element concentrations in lichens collected in the Beskidy Mountains, the Outer Western Carpathians. Bull Environ Contam Toxicol. 2015;94(4):532-6.",
+    "anno": "2015",
+    "doi": "10.1007/s00128-015-1478-8",
+    "pmid": "25634324",
+    "verifica": "pubmed",
+    "id": "klimek2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Frenák R, Vaneková Z, Lager S, Medvecová V, Kello M, Rollinger JM, et al. Lichens as a Source of Nematocidal Compounds: Identification of Sphaerophorin and Divaricatic Acid Active against Caenorhabditis elegans. ACS Omega. 2026;11(38):57213-57221.",
+    "anno": "2026",
+    "doi": "10.1021/acsomega.6c05106",
+    "pmid": "42824575",
+    "verifica": "pubmed",
+    "id": "frenak2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kosanić M, Ranković B. Antioxidant and antimicrobial properties of some lichens and their constituents. J Med Food. 2011;14(12):1624-30.",
+    "anno": "2011",
+    "doi": "10.1089/jmf.2010.0316",
+    "pmid": "21861720",
+    "verifica": "pubmed",
+    "id": "kosanic2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Studzińska-Sroka E, Piotrowska H, Kucińska M, Murias M, Bylka W. Cytotoxic activity of physodic acid and acetone extract from Hypogymnia physodes against breast cancer cell lines. Pharm Biol. 2016;54(11):2480-2485.",
+    "anno": "2016",
+    "doi": "10.3109/13880209.2016.1160936",
+    "pmid": "27049956",
+    "verifica": "pubmed",
+    "id": "studzinska2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Studzińska-Sroka E, Majchrzak-Celińska A, Zalewski P, Szwajgier D, Baranowska-Wójcik E, Żarowski M, et al. Permeability of Hypogymnia physodes Extract Component-Physodic Acid through the Blood-Brain Barrier as an Important Argument for Its Anticancer and Neuroprotective Activity within the Central Nervous System. Cancers. 2021;13(7):da-verificare (pagine non riportate nei metadati).",
+    "anno": "2021",
+    "doi": "10.3390/cancers13071717",
+    "pmid": "33916370",
+    "verifica": "pubmed",
+    "id": "studzinska2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Stojanović IZ, Najman S, Jovanović O, Petrović G, Najdanović J, Vasiljević P, et al. Effects of depsidones from Hypogymnia physodes on HeLa cell viability and growth. Folia Biol (Praha). 2014;60(2):89-94.",
+    "anno": "2014",
+    "doi": "10.14712/fb2014060020089",
+    "pmid": "24785112",
+    "verifica": "pubmed",
+    "id": "stojanovic2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Stojanović IZ, Stanković M, Jovanović O, Petrović G, Smelcerović A, Stojanović GS. Effect of Hypogymnia physodes extracts and their depsidones on micronucleus distribution in human lymphocytes. Nat Prod Commun. 2013;8(1):109-12.",
+    "anno": "2013",
+    "pmid": "23472471",
+    "verifica": "pubmed",
+    "id": "stojanovic2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pavlovic V, Stojanovic I, Jadranin M, Vajs V, Djordjević I, Smelcerovic A, et al. Effect of four lichen acids isolated from Hypogymnia physodes on viability of rat thymocytes. Food Chem Toxicol. 2013;51:160-4.",
+    "anno": "2013",
+    "doi": "10.1016/j.fct.2012.04.043",
+    "pmid": "22579670",
+    "verifica": "pubmed",
+    "id": "pavlovic2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Prokopiev IA, Pozhvanov GA, Ivanova AN, Zholobova ZO, Frolova DA, Shavarda AL. Atranorin Fluorescence: A Possible Photoprotective Role in Lichen Defense Against UV and Blue-Violet Radiation. J Fungi (Basel). 2026;12(10):da-verificare (pagine non riportate nei metadati).",
+    "anno": "2026",
+    "doi": "10.3390/jof12100768",
+    "pmid": "42930733",
+    "verifica": "pubmed",
+    "id": "prokopiev2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ari F, Celikler S, Oran S, Balikci N, Ozturk S, Ozel MZ, et al. Genotoxic, cytotoxic, and apoptotic effects of Hypogymnia physodes (L.) Nyl. on breast cancer cells. Environ Toxicol. 2014;29(7):804-13.",
+    "anno": "2014",
+    "doi": "10.1002/tox.21809",
+    "pmid": "22907900",
+    "verifica": "pubmed",
+    "id": "ari2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mitrović T, Stamenković S, Cvetković V, Tošić S, Stanković M, Radojević I, et al. Antioxidant, antimicrobial and antiproliferative activities of five lichen species. Int J Mol Sci. 2011;12(8):5428-48.",
+    "anno": "2011",
+    "doi": "10.3390/ijms12085428",
+    "pmid": "21954369",
+    "verifica": "pubmed",
+    "id": "mitrovic2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hawrył A, Hawrył M, Hajnos-Stolarz A, Abramek J, Bogucka-Kocka A, Komsta Ł. HPLC Fingerprint Analysis with the Antioxidant and Cytotoxic Activities of Selected Lichens Combined with the Chemometric Calculations. Molecules. 2020;25(18):da-verificare (pagine non riportate nei metadati).",
+    "anno": "2020",
+    "doi": "10.3390/molecules25184301",
+    "pmid": "32961727",
+    "verifica": "pubmed",
+    "id": "hawryl2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ranković B, Misić M, Sukdolak S. Antimicrobial activity of extracts of the lichens Cladonia furcata, Parmelia caperata, Parmelia pertusa, Hypogymnia physodes and Umbilicaria polyphylla. Br J Biomed Sci. 2007;64(4):143-8.",
+    "anno": "2007",
+    "doi": "10.1080/09674845.2007.11732776",
+    "pmid": "18236733",
+    "verifica": "pubmed",
+    "id": "rankovic2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tucaković I, Barišić D, Grahek Ž, Kasap A, Širić I. 137Cs in mushrooms from Croatia sampled 15-30 years after Chernobyl. J Environ Radioact. 2018;181:147-151.",
+    "anno": "2018",
+    "doi": "10.1016/j.jenvrad.2017.11.004",
+    "pmid": "29150187",
+    "verifica": "pubmed",
+    "id": "tucakovic2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Peksen A, Kibar B, Yakupoglu G. Favourable culture conditions for mycelial growth of Hydnum repandum, a medicinal mushroom. Afr J Tradit Complement Altern Med. 2013;10(6):431-4.",
+    "anno": "2013",
+    "doi": "10.4314/ajtcam.v10i6.4",
+    "pmid": "24311862",
+    "verifica": "pubmed",
+    "id": "peksen2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "García MA, Alonso J, Melgar MJ. Radiocaesium activity concentrations in macrofungi from Galicia (NW Spain): Influence of environmental and genetic factors. Ecotoxicol Environ Saf. 2015;115:152-8.",
+    "anno": "2015",
+    "doi": "10.1016/j.ecoenv.2015.02.005",
+    "pmid": "25700093",
+    "verifica": "pubmed",
+    "id": "garcia2015-25700093"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sarikurkcu C, Akata I, Guven G, Tepe B. Metal concentration and health risk assessment of wild mushrooms collected from the Black Sea region of Turkey. Environ Sci Pollut Res Int. 2020;27(21):26419-26441.",
+    "anno": "2020",
+    "doi": "10.1007/s11356-020-09025-3",
+    "pmid": "32363460",
+    "verifica": "pubmed",
+    "id": "sarikurkcu2020-32363460"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Mędyk M, Chudzińska M, Barałkiewicz D, Falandysz J. Specific accumulation of cadmium and other trace elements in Sarcodon imbricatus using ICP-MS with a chemometric approach. J Environ Sci Health B. 2017;52(5):361-366.",
+    "anno": "2017",
+    "doi": "10.1080/03601234.2017.1283145",
+    "pmid": "28277082",
+    "verifica": "pubmed",
+    "id": "medyk2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Braeuer S, Borovička J, Goessler W. A unique arsenic speciation profile in Elaphomyces spp. ('deer truffles') - trimethylarsine oxide and methylarsonous acid as significant arsenic compounds. Anal Bioanal Chem. 2018;410(9):2283-2290.",
+    "anno": "2018",
+    "doi": "10.1007/s00216-018-0903-3",
+    "pmid": "29430602",
+    "verifica": "pubmed",
+    "id": "braeuer2018"
   }
 ]
