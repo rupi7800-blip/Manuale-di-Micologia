@@ -9,7 +9,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Autore da una sola fonte; la famiglia è da verificare. Le sostanze «fairy chemicals» sono regolatori di crescita vegetale e non sono composti alimentari. Le nanoparticelle di zinco sintetizzate con metaboliti del fungo non sono attribuite al fungo.",
+  "notaTassonomica": "Autore da una sola fonte; la famiglia è da verificare. Le sostanze degli anelli delle fate (in inglese «fairy chemicals») sono regolatori di crescita vegetale e non sono composti alimentari. Le nanoparticelle di ossido di zinco sintetizzate con metaboliti del fungo non sono attribuite al fungo.",
   "fontiNota": [
     "hu2023-37522531",
     "choi2022",
@@ -31,14 +31,13 @@
     "elfallal2026",
     "ma2015-26208741",
     "yin2021",
-    "saviuc2002",
     "sheng2024"
   ],
-  "sintesi": "Fungo che forma gli «anelli delle fate», citato come commestibile in uso locale in Algeria. Non ci sono studi sull'uomo né usi tradizionali verificati. Gli studi sono preclinici: polisaccaridi del corpo fruttifero e del micelio che inducono apoptosi in cellule di carcinoma in provetta e riducono un tumore nel topo, effetto antiossidante nel topo invecchiato con D-galattosio e due diterpeni che inducono la differenziazione di cellule leucemiche.",
+  "sintesi": "Fungo che forma gli «anelli delle fate», descritto come commestibile coltivato in una fonte. Non ci sono studi sull'uomo né usi tradizionali verificati. Gli studi sono preclinici: polisaccaridi del corpo fruttifero e del micelio che inducono apoptosi in cellule di carcinoma in provetta e riducono un tumore nel topo, effetto antiossidante nel topo invecchiato con D-galattosio e due diterpeni che inducono la differenziazione di cellule leucemiche.",
   "ecologia": {
     "habitat": "Fungo che forma anelli delle fate in interazione con piante; habitat esatto non dettagliato nei riassunti letti.",
     "substrato": "Coltivato su paglia di riso, pannocchie di mais e paglia di soia.",
-    "distribuzione": "Uso locale in Algeria occidentale; distribuzione non descritta nei riassunti letti.",
+    "distribuzione": "Non descritta nei riassunti letti.",
     "coltivazione": "Su substrati agricoli e in coltura liquida; metalli pesanti dei corpi fruttiferi coltivati entro i limiti cinesi."
   },
   "partiUsate": [
@@ -55,15 +54,9 @@
     "corpo-fruttifero",
     "micelio"
   ],
-  "tradizioni": [
-    {
-      "tradizione": "locale",
-      "sintesi": "Fungo selvatico commestibile consumato allo stato naturale in Algeria occidentale, da una fonte moderna (nessun testo classico citato). Certezza media; nessun uso medicinale tradizionale trovato.",
-      "usi": []
-    }
-  ],
+  "tradizioni": [],
   "lacune": [
-    "Uso tradizionale medicinale: nessun riscontro nelle fonti lette.",
+    "Uso tradizionale: nessun riscontro nelle fonti lette; l'uso alimentare locale in Algeria è citato senza fonte verificata (da verificare).",
     "Studi sull'uomo: nessuno; la ricerca è limitata alle interrogazioni su PubMed fatte.",
     "Oncologia: solo studi in provetta e sul topo, su polisaccaridi e composti isolati.",
     "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
@@ -86,7 +79,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaride LS-P a basso peso molecolare",
         "classe": "Polisaccaridi",
-        "note": "13.135 Da; glucosio e galattosio 8:5; attivo su macrofagi RAW264.7 e cellule gastriche MFC in provetta.",
+        "note": "13.135 Da; glucosio e galattosio 8:5; attivo su macrofagi RAW264.7 e cellule di carcinoma gastrico murino MFC in provetta.",
         "fonti": [
           "li2025-40081683"
         ],
@@ -124,7 +117,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il polisaccaride LSP inibisce in provetta nelle cellule HepG2 l'enzima IDO e la via STAT1 indotta dall'interferone-γ. Bersagli molecolari: enzima IDO (indoleamina 2,3-diossigenasi) e via STAT1. Modello: provetta, polisaccaride purificato.",
+        "testo": "Il polisaccaride LSP inibisce in provetta nelle cellule HepG2 l'enzima IDO e la via STAT1 indotta dall'interferone-γ. Bersagli molecolari: espressione dell'enzima IDO (indoleamina 2,3-diossigenasi) e via JAK-STAT1-PKC-δ. Modello: provetta, polisaccaride purificato.",
         "fonti": [
           "luo2018"
         ],
@@ -179,7 +172,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Polisaccaride a basso peso molecolare su cellule gastriche MFC e linfociti Raji e Jurkat e macrofagi RAW264.7: crescita dei linfociti stimolata, citoscheletro di actina F alterato nelle MFC.",
+        "sintesi": "Polisaccaride a basso peso molecolare su cellule di carcinoma gastrico murino MFC, linee tumorali linfoidi Raji (linfoma di Burkitt) e Jurkat (leucemia T) e macrofagi RAW264.7: crescita dei linfociti stimolata, citoscheletro di actina filamentosa alterato nelle MFC.",
         "fonti": [
           "li2025-40081683"
         ],
@@ -194,7 +187,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Polisaccaridi del micelio e forme chelate col ferro: attività antiossidante (DPPH, radicale idrossile, superossido).",
+        "sintesi": "Polisaccaridi da co-coltura di L. sordida con Pholiota nameko e loro chelati con il ferro(III): attività antiossidante; dato non attribuibile al solo L. sordida (DPPH, radicale idrossile, superossido).",
         "fonti": [
           "yu2020-35516923"
         ]
@@ -227,7 +220,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Citato come commestibile in Algeria; nessun dato umano di tossicità o sicurezza. Nei riassunti sul topo e in provetta nessun effetto avverso riportato.",
+    "sintesi": "Descritto come fungo commestibile coltivato in una fonte (zhang2025); nessun dato umano di tossicità o sicurezza. Nei riassunti sul topo e in provetta nessun effetto avverso riportato.",
     "controindicazioni": [
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",

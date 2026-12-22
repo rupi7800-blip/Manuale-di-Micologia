@@ -2,23 +2,16 @@
   "nomeScientifico": "Aspergillus oryzae",
   "autoreTassonomico": "da confermare",
   "famiglia": "Aspergillaceae (da confermare)",
-  "sinonimi": [
-    {
-      "nome": "Aspergillus sojae",
-      "nota": "usato per soia e salsa di soia; una revisione riporta evidenza morfologica e molecolare di conspecificità con A. oryzae, ma i ceppi di riferimento sono classificati in modo discordante"
-    }
-  ],
+  "sinonimi": [],
   "nomiComuni": {
     "it": [],
     "en": [
       "koji mold"
     ],
     "zh": [],
-    "ja": [
-      "kōji"
-    ]
+    "ja": []
   },
-  "notaTassonomica": "A. oryzae e A. sojae appartengono al gruppo di A. flavus, che include i parenti selvatici A. flavus e A. parasiticus. Dati su altri funghi o sui parenti produttori di aflatossine non sono attribuiti al koji.",
+  "notaTassonomica": "A. oryzae e A. sojae appartengono al gruppo di A. flavus, con i parenti selvatici A. flavus e A. parasiticus. Secondo una revisione, la separazione di A. oryzae da A. flavus e di A. sojae da A. parasiticus è incoerente e le prove morfologiche e molecolari sostengono la conspecificità. A. sojae è un taxon usato per soia e salsa di soia; non è trattato come sinonimo. Dati su altri funghi o sui parenti produttori di aflatossine non sono attribuiti al koji.",
   "fontiNota": [
     "jorgensen2007",
     "kurahashi2021",
@@ -29,15 +22,7 @@
     "son2018",
     "li2023-36869527",
     "kitamoto2015",
-    "kholif2024",
-    "tanaka2021",
-    "he2019",
-    "matsuzawa2024",
-    "yang2024-38248944",
-    "higuchi2021",
-    "tanaka2024",
-    "desai2003",
-    "dambrosio2025"
+    "tanaka2021"
   ],
   "sintesi": "Muffa del koji, coltivata da oltre mille anni nell'Asia orientale per miso, salsa di soia, sake e amazake; in Giappone è considerata «microrganismo nazionale». È un alimento fermentato, non un fungo medicinale: non risultano usi nelle medicine tradizionali classiche. Gli studi sull'uomo sono pochi (uno studio controllato su una bevanda di amazake con koji e effetto cutaneo). Il rischio documentato riguarda ceppi non verificati: alcuni ceppi identificati come A. oryzae o A. sojae hanno i geni delle aflatossine.",
   "ecologia": {
@@ -63,7 +48,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Uso alimentare tradizionale giapponese del koji per miso, salsa di soia, sake e amazake (bevanda dolce, con effetti su digestione e pelle citati in revisioni moderne). Certezza alta per l'uso alimentare; nessun uso medicinale classico trovato (cinese, kampo, coreano, ayurvedico, europeo, russo).",
+      "sintesi": "Uso alimentare tradizionale giapponese del koji per miso, salsa di soia, sake e amazake (bevanda dolce). Certezza alta per l'uso alimentare; nessun uso medicinale classico trovato (cinese, kampo, coreano, ayurvedico, europeo, russo).",
       "usi": []
     }
   ],
@@ -72,7 +57,7 @@
     "Meccanismi: nessun meccanismo d'azione o bersaglio molecolare verificato per effetti sull'uomo.",
     "Studi sull'uomo: un solo studio controllato, su amazake al latte, che non nomina A. oryzae nel riassunto.",
     "Allergia ed esposizione professionale (polvere di koji): nessuna fonte pertinente trovata.",
-    "Nomi cinesi, autore e habitat selvatico: non confermati da fonti."
+    "Nomi cinesi e giapponesi, autore e habitat selvatico: non confermati da fonti."
   ],
   "ricerca": {
     "composti": [
@@ -89,7 +74,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Acido kojico e acido L-malico",
         "classe": "Metaboliti secondari",
-        "note": "Prodotti in coltura industriale; nessun dato clinico.",
+        "note": "Prodotti in coltura industriale, anche da ceppi modificati geneticamente; nessun dato clinico.",
         "fonti": [
           "sun2024-38667919"
         ]
@@ -107,7 +92,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Aflatossine, acido ciclopiazonico e acido 3-nitropropionico",
         "classe": "Micotossine",
-        "note": "Non prodotte dal ceppo industriale BECh1, ma possibili in ceppi selvatici e in alcuni ceppi identificati come A. oryzae o A. sojae; è tossina dei parenti, non del koji in generale.",
+        "note": "Non prodotte dal ceppo industriale BECh1; possibili in alcuni ceppi identificati come A. oryzae o A. sojae e nei parenti selvatici A. flavus e A. parasiticus. La tossigenicità va verificata ceppo per ceppo.",
         "fonti": [
           "lehmbeck2025",
           "jorgensen2007"
@@ -132,7 +117,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisioni su miso e koji: il miso è associato in una coorte giapponese (citata, non letta) a minor rischio di morte; dato non confermato dalla fonte originale.",
+        "sintesi": "Revisioni su miso e koji: processo e comunità microbica. Il miso è fermentato anche da batteri lattici e lieviti, quindi gli eventuali dati sulla salute (coorte giapponese citata, non letta) non sono attribuibili ad A. oryzae.",
         "fonti": [
           "kusumoto2021",
           "allwood2021"
@@ -154,7 +139,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti da fermentazione allo stato solido del ceppo KCCM 12698: attività antimicrobica maggiore; studio di laboratorio.",
+        "sintesi": "Estratti da fermentazione allo stato solido del ceppo KCCM 12698: attività antimicrobica maggiore rispetto alla fermentazione sommersa; studio di laboratorio.",
         "fonti": [
           "son2018"
         ]
@@ -187,7 +172,7 @@
     "sintesi": "Il koji è un alimento tradizionale, ma la sicurezza dipende dal ceppo: ceppi non verificati possono avere i geni delle aflatossine. Nessun caso clinico trovato.",
     "controindicazioni": [
       {
-        "testo": "Ceppi non selezionati: non tutti i ceppi chiamati A. oryzae o A. sojae sono privi di aflatossine; l'identificazione del ceppo non basta a garantirlo.",
+        "testo": "Ceppi non selezionati: non tutti i ceppi chiamati A. oryzae o A. sojae sono privi di aflatossine; il nome della specie non basta a garantirlo.",
         "fonti": [
           "jorgensen2007",
           "lehmbeck2025"

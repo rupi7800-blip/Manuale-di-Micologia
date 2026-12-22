@@ -32,7 +32,7 @@
     "qing2004",
     "chen2015-25973001"
   ],
-  "sintesi": "Fungo terricolo che non ha usi tradizionali né studi sull'uomo. La sua letteratura è quasi tutta preclinica e oncologica, su composti isolati: grifolina, acido grifolico, neogrifolina e neoalbaconolo riducono in provetta la crescita di molte linee tumorali e, per l'acido grifolico e il neoalbaconolo, di xenotrapianti nel topo. Le fonti sono discordanti sulla commestibilità (due lo dicono non commestibile, due commestibile). Nessuna indicazione d'uso.",
+  "sintesi": "Fungo che non ha usi tradizionali né studi sull'uomo. La sua letteratura è quasi tutta preclinica e oncologica, su composti isolati: grifolina, acido grifolico, neogrifolina e neoalbaconolo riducono in provetta la crescita di molte linee tumorali e, per l'acido grifolico e il neoalbaconolo, di xenotrapianti nel topo. Le fonti sono discordanti sulla commestibilità (due lo dicono non commestibile, due commestibile). Nessuna indicazione d'uso.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti letti.",
     "substrato": "Non documentato nei riassunti letti.",
@@ -84,8 +84,7 @@
         "classe": "Meroterpenoidi",
         "note": "Apoptosi in linee di osteosarcoma attraverso AKT, in provetta.",
         "fonti": [
-          "chen2015-25973001",
-          "qing2004"
+          "chen2015-25973001"
         ],
         "onco": true
       },
@@ -93,12 +92,10 @@
         "slug": "fenoli",
         "nome": "Confluentina",
         "classe": "Prenilfenoli",
-        "note": "Debole antagonista del recettore VR1; potenziale attività antitumorale in provetta.",
+        "note": "Debole antagonista del recettore VR1 in provetta.",
         "fonti": [
-          "hellwig2003",
-          "hirabayashi2026"
-        ],
-        "onco": true
+          "hellwig2003"
+        ]
       },
       {
         "slug": "metaboliti-fungini",
@@ -117,57 +114,84 @@
         "slug": "fenoli",
         "nome": "Albaconolo",
         "classe": "Resorcinoli prenilati",
-        "note": "Contrae la trachea di cavia in provetta (agonista del recettore VR); inibisce la topoisomerasi II e sopprime NF-κB in macrofagi e cellule dendritiche in provetta.",
+        "note": "Inibisce la crescita di linee tumorali umane (K562, A549, BGC-823, Bcap-37; IC50 3-8 µM) e la topoisomerasi II in provetta; contrae la trachea di cavia; sopprime NF-κB in macrofagi e cellule dendritiche.",
         "fonti": [
           "yang2003",
           "qing2004",
           "liu2008"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Aurovertina B ed E",
+        "nome": "Aurovertina B",
         "classe": "Polienpironi",
-        "note": "L'aurovertina B rende cellule di cancro del colon più riconoscibili dalle cellule NK in provetta.",
+        "note": "Rende cellule di cancro del colon più riconoscibili dalle cellule NK in provetta; origine da A. confluens da verificare nella fonte.",
         "fonti": [
           "zhu2018"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Conflamidi, albatredine, albatrellina",
-        "classe": "Composti eterociclici e dimeri",
-        "note": "Conflamidi D ed E inibiscono la proliferazione dei linfociti B (IC50 1,48 e 5,71 µM); albatredina A debole immunosoppressore; albatrellina citotossica su HepG2 (IC50 1,55 µg/mL).",
+        "nome": "Albatrellina",
+        "classe": "Dimero meroterpenoide",
+        "note": "Citotossica su HepG2 (IC50 1,55 µg/mL), in provetta.",
+        "fonti": [
+          "yang2008"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Conflamidi e albatredine",
+        "classe": "Composti eterociclici",
+        "note": "Conflamidi D ed E inibiscono la proliferazione dei linfociti B (IC50 1,48 e 5,71 µM); albatredina A debole immunosoppressore (IC50 2,99 µM).",
         "fonti": [
           "zhang2018-30047265",
-          "zhang2018b",
-          "yang2008"
+          "zhang2018b"
         ]
       }
     ],
     "meccanismi": [
       {
-        "testo": "Il neoalbaconolo induce necroptosi e riduce la crescita di tumori nel topo. Bersagli molecolari: via PDK1/PI3K/AKT (inibita). Modello: provetta e xenotrapianti nel topo, composto isolato.",
+        "testo": "Il neoalbaconolo induce necroptosi e riduce la crescita di tumori nel topo. Bersagli molecolari: PDK1 e via PI3K/AKT (inibita), produzione di VEGF dipendente da EGFR, aumento di PTEN; necroptosi dipendente da RIPK. Modello: provetta e xenotrapianti nel topo, composto isolato.",
         "fonti": [
+          "deng2013-24052072",
           "yu2015",
-          "deng2013-24052072"
+          "yu2017",
+          "zhou2016-27158342"
         ],
         "onco": true
       },
       {
-        "testo": "La grifolina riduce in provetta la crescita di linee tumorali. Bersagli molecolari: vie ERK1/2 e PI3K/AKT. Modello: provetta, composto isolato; dati su più linee (nasofaringe, ovaio, osteosarcoma).",
+        "testo": "La grifolina riduce in provetta la crescita di linee tumorali. Bersagli molecolari: ERK1/2 (legame diretto), vie PI3K/AKT e AKT/mTOR/S6K; aumento di DAPK1 tramite p53. Modello: provetta, composto isolato; dati su più linee (nasofaringe, ovaio, osteosarcoma).",
         "fonti": [
+          "bouyahya2022",
+          "che2016",
+          "jin2007-17333316",
+          "luo2011-20943371",
+          "luo2015",
           "son2024",
-          "bouyahya2022"
+          "wang2024-38644824",
+          "yan2017",
+          "ye2007"
         ],
         "onco": true
       },
       {
-        "testo": "L'albaconolo contrae il muscolo liscio della trachea di cavia e sopprime la produzione di citochine nei macrofagi. Bersagli molecolari: recettore VR1/TRPV1 (agonista), enzima topoisomerasi II (inibito in provetta) e via NF-κB. Modello: tessuto isolato e cellule, composto isolato.",
+        "testo": "L'albaconolo ha azione simile alla capsaicina sulla trachea di cavia, inibisce la topoisomerasi II e riduce le citochine nei macrofagi. Bersagli molecolari: enzima topoisomerasi II (inibito, complesso di scissione stabilizzato); recettore VR1/TRPV1 (azione simile alla capsaicina sulla trachea; debole antagonismo sul recettore isolato: dati discordanti). Marcatori misurati: TNF-α, IL-6, IL-1β, ossido nitrico, via NF-κB. Modello: tessuto isolato e cellule, composto isolato.",
         "fonti": [
-          "yang2003",
+          "liu2008",
           "qing2004",
-          "liu2008"
+          "yang2003"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Grifolina e acido grifolico inibiscono la sfingomielina sintasi e nel topo con dieta grassa riducono il peso e la steatosi. Bersagli molecolari: enzimi sfingomielina sintasi 1 e 2 (SMS1 e SMS2); marcatore: calo dell'enzima CYP24A1. Modello: provetta e topo, composti isolati dal fungo.",
+        "fonti": [
+          "enkhbat2025"
         ]
       }
     ],
@@ -199,8 +223,8 @@
         ]
       },
       {
-        "tipo": "animale",
-        "sintesi": "Trachea di cavia isolata: l'albaconolo causa contrazione del muscolo liscio bronchiale, meno potente della capsaicina, e desensibilizza la risposta successiva.",
+        "tipo": "in-vitro",
+        "sintesi": "Trachea di cavia isolata (tessuto isolato): l'albaconolo causa contrazione del muscolo liscio bronchiale, meno potente della capsaicina, e desensibilizza la risposta successiva.",
         "fonti": [
           "yang2003"
         ]
@@ -209,10 +233,12 @@
         "tipo": "in-vitro",
         "sintesi": "Grifolina, neoalbaconolo e acido grifolico su molte linee tumorali (nasofaringe, ovaio, osteosarcoma, polmone, colon, stomaco, mammella): apoptosi, arresto del ciclo, autofagia.",
         "fonti": [
-          "son2024",
           "bouyahya2022",
           "luo2015",
-          "luo2016"
+          "luo2016",
+          "son2024",
+          "wang2024-38644824",
+          "zhao2018-29710661"
         ],
         "onco": true
       },
@@ -233,10 +259,34 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Derivati della grifolina inibiscono in provetta la transizione da cellule a ife di Candida albicans (composti 3 e 9 attivi a 1,5 e 3,1 µM).",
+        "sintesi": "Composti isolati da A. yasudae e A. confluens (un composto nuovo viene da A. confluens): inibizione in provetta della transizione da cellule a ife di Candida albicans; quali composti attivi vengano da A. confluens va verificato.",
         "fonti": [
           "hirabayashi2026"
         ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Aurovertina B rende cellule di cancro del colon più sensibili al riconoscimento da parte delle cellule NK; origine da A. confluens da verificare.",
+        "fonti": [
+          "zhu2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Albaconolo su linee tumorali umane (K562, A549, BGC-823, Bcap-37) con IC50 di 3-8 µM e stabilizzazione del complesso di scissione della topoisomerasi II.",
+        "fonti": [
+          "qing2004"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Grifolina e neogrifolina: attività antielmintica su Caenorhabditis elegans; derivati sintetici con attività su Schistosoma mansoni e su linee PC-3 (IC50 16,1 µM) e HT-29 (33,7 µM).",
+        "fonti": [
+          "dube2022"
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
@@ -249,8 +299,7 @@
           "zhao2018-29710661",
           "yu2015",
           "deng2013-24052072"
-        ],
-        "onco": true
+        ]
       },
       {
         "area": "metabolico",

@@ -5,18 +5,16 @@
   "sinonimi": [
     {
       "nome": "Rhizopus microsporus var. oligosporus",
-      "nota": "forma usata in due fonti, che lo includono nel gruppo R. microsporus; il gruppo comprende taxa con metaboliti tossici e non va trattato come sinonimo"
+      "nota": "nome usato da due fonti che lo considerano varietà di R. microsporus; i metaboliti tossici di altri ceppi del gruppo non sono attribuiti a R. oligosporus"
     }
   ],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "tempeh mould"
-    ],
+    "en": [],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "«Tempeh» indica il prodotto alimentare fermentato, non il fungo. Molti studi riguardano tempeh con altri microrganismi (batteri lattici) o altri substrati: non sono attribuiti al solo fungo. La tossina dei ceppi di R. microsporus (rizoxine, rizonine) non è prodotta dai sei ceppi di R. oligosporus testati.",
+  "notaTassonomica": "«Tempeh» indica il prodotto alimentare fermentato, non il fungo. Molti studi riguardano tempeh con altri microrganismi (batteri lattici) o altri substrati: non sono attribuiti al solo fungo. Le tossine di alcuni ceppi del gruppo R. microsporus (rizossine, rizonine) non sono prodotte dai sei ceppi di R. oligosporus testati.",
   "fontiNota": [
     "rizzo2024",
     "yarlina2026",
@@ -25,20 +23,14 @@
     "hachmeister1993",
     "golbitz1995",
     "kridawati2025",
-    "kuck2024",
     "jennessen2008",
     "jennessen2005",
-    "takeda2016",
-    "pramudito2024",
-    "yit2025",
     "wicaksono2024",
     "wicaksono2024b",
     "amelly2023",
-    "xu2024-38542820",
-    "lee2023",
     "ahnanwinarno2021"
   ],
-  "sintesi": "Fungo starter del tempeh, alimento indonesiano di soia fermentata ricco di proteine. Non è un fungo medicinale: nessun uso tradizionale classico, solo l'uso alimentare indonesiano. Tre studi sull'uomo riguardano il tempeh (assorbimento di calcio, funzione cognitiva in anziani con declino lieve, anemia in gravidanza), piccoli e con limiti. Studi preclinici su glicemia e ossa riguardano il tempeh intero, spesso con batteri lattici. In oncologia nessun effetto dimostrato.",
+  "sintesi": "Fungo starter del tempeh, alimento indonesiano di soia fermentata ricco di proteine. Non è un fungo medicinale: nessun uso tradizionale classico, solo l'uso alimentare indonesiano. Tre studi sull'uomo riguardano il tempeh (assorbimento di calcio, funzione cognitiva in anziani con declino lieve, anemia in gravidanza), piccoli e con limiti; altri due studi controllati usano biscotti con okara o trebbie di birra fermentate con il fungo. Studi preclinici su glicemia e ossa riguardano il tempeh intero, spesso con batteri lattici. In oncologia nessun effetto dimostrato.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti letti; il ceppo è descritto come domesticato.",
     "substrato": "Soia, cereali e leguminose, okara e altri residui (usati come substrato di fermentazione).",
@@ -62,8 +54,8 @@
     }
   ],
   "lacune": [
-    "Oncologia: solo due studi in provetta (uno sul tempeh, uno sulla tossina di un batterio), senza effetti dimostrati; nessuno studio clinico.",
-    "Nomi comuni italiano, cinese e giapponese: non confermati da fonti.",
+    "Oncologia: un solo studio in provetta su estratto di tempeh, senza effetti dimostrati; nessuno studio sull'animale o clinico.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
     "Vitamina B12: non misurata nel tempeh nelle fonti lette; il dato metagenomico riguarda batteri, non il fungo.",
     "Interazioni con farmaci: non cercate in modo mirato.",
     "Casi clinici di infezione da R. oligosporus: nessuno trovato."
@@ -83,7 +75,7 @@
         "slug": "metaboliti-fungini",
         "nome": "GABA e peptidi bioattivi",
         "classe": "Amminoacido e peptidi",
-        "note": "Aumento di GABA riportato nel fermentato; peptidi con attività antiossidante e inibitoria dell'enzima di conversione dell'angiotensina in provetta (revisione di omica).",
+        "note": "Aumento di GABA riportato nel fermentato; peptidi con attività antiossidante e inibitoria dell'enzima di conversione dell'angiotensina in provetta (revisione di omica). Il dato sul GABA viene in parte da un fermentato con Lactiplantibacillus plantarum, quindi non è attribuibile al solo fungo.",
         "fonti": [
           "yarlina2026",
           "hariyanto2022"
@@ -130,9 +122,17 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato a grappoli su 252 donne indonesiane in gravidanza: dieta con circa 600 g a settimana di tempeh e altri alimenti; nessuna differenza complessiva su emoglobina, ferritina e ferro; nelle donne con carenza di ferro calo minore di ferritina (p 0,046).",
+        "sintesi": "Studio randomizzato a grappoli su 252 donne indonesiane in gravidanza: circa 600 g a settimana di tempeh insieme a frutta ricca di vitamina C; nessuna differenza complessiva su emoglobina, ferritina e ferro; nelle donne con carenza di ferro calo minore di ferritina (p 0,046).",
         "fonti": [
           "wijayaerhardt2011"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studi incrociati randomizzati su biscotti con substrati fermentati con R. oligosporus (non tempeh): okara in adulti di Singapore per 3 settimane, con più acidi grassi a catena corta nel siero; trebbie di birra in 15 persone con sindrome metabolica, con minore risposta glicemica dopo il pasto.",
+        "fonti": [
+          "lee2023",
+          "xu2024-38542820"
         ]
       },
       {
@@ -158,7 +158,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto di tempeh commerciale su carcinoma orale a cellule squamose HSC-3: nessuna inibizione della migrazione cellulare rispetto al doxorubicina; il tempeh non ha dimostrato effetti antitumorali in questo modello.",
+        "sintesi": "Estratto di tempeh commerciale su carcinoma orale a cellule squamose HSC-3: nessuna inibizione della migrazione cellulare rispetto alla doxorubicina; il tempeh non ha dimostrato effetti antitumorali in questo modello.",
         "fonti": [
           "amtha2025"
         ],
@@ -211,7 +211,7 @@
     "sintesi": "Il tempeh è un alimento; il fungo starter non ha casi clinici di infezione o tossicità nelle fonti lette. I rischi documentati riguardano igiene e contaminazione batterica del prodotto.",
     "controindicazioni": [
       {
-        "testo": "Tempeh prodotto senza standard igienici: più enterobatteri e più geni di resistenza agli antibiotici nel tempeh tradizionale con igiene scarsa; più enterobatteri nel tempeh avvolto in foglie di banana che in plastica.",
+        "testo": "Tempeh prodotto senza standard igienici: più geni di resistenza agli antibiotici (soprattutto pompe di efflusso) nel tempeh senza igiene standardizzata, che ha però una comunità batterica più varia con geni potenzialmente utili alla salute; più enterobatteri nel tempeh avvolto in foglie di banana che in plastica.",
         "fonti": [
           "wicaksono2024",
           "wicaksono2024b"
@@ -239,7 +239,7 @@
       }
     ],
     "effettiAvversi": [],
-    "note": "I riassunti di due studi sull'uomo sul tempeh non riportano eventi avversi. L'acido bongkrekico, tossina del batterio Burkholderia cocovenans nel tempeh di cocco contaminato, non è del fungo (takeda2016). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "I riassunti di due studi sull'uomo sul tempeh non riportano eventi avversi. L'acido bongkrekico, tossina di Burkholderia gladioli pv. cocovenenans nel tempeh di cocco contaminato, non è prodotto dal fungo (fonte da-verificare). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "fenoli",

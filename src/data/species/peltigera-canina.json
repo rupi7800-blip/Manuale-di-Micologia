@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Peltigera canina",
   "autoreTassonomico": "da confermare",
-  "famiglia": "Peltigeraceae (confermata per il genere; da confermare per la specie)",
+  "famiglia": "Peltigeraceae",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
@@ -9,7 +9,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "P. canina fa parte di un complesso di specie molto vicine, difficile da delimitare morfologicamente e geneticamente: i dati di specie vicine del genere Peltigera non sono attribuiti. «Dog lichen» e «pelt lichen» sono nomi del genere, non di questa specie.",
+  "notaTassonomica": "P. canina fa parte di un complesso di specie molto vicine, difficile da delimitare morfologicamente e geneticamente: i dati di specie vicine del genere Peltigera non sono attribuiti.",
   "fontiNota": [
     "miadlikowska2003",
     "vecherskii2022",
@@ -22,7 +22,7 @@
     "wang2021-34263045",
     "anwar2023"
   ],
-  "sintesi": "Lichene terricolo con il cianobionte Nostoc (cianolicheno), non usato in alcuna tradizione trovata. Gli studi sono di laboratorio: eteroglicani con attività mitogena sui linfociti di ratto e stimolo di citochine in provetta, una lectina che lega le cellule del cianobionte e un lavoro agricolo su suolo contaminato da DDT. Nessuno studio sull'uomo né dati di tossicità. Il rischio da verificare è la possibile produzione di microcistine nei cianolicheni, descritta per altre specie del genere.",
+  "sintesi": "Lichene terricolo con il cianobionte Nostoc (cianolichene), non usato in alcuna tradizione trovata. Gli studi sono di laboratorio: eteroglicani con attività mitogena sui linfociti di ratto e stimolo di citochine in provetta, una lectina che lega le cellule del cianobionte e un lavoro agricolo su suolo contaminato da DDT. Nessuno studio sull'uomo né dati di tossicità. Il rischio da verificare è la possibile produzione di microcistine nei cianolicheni, descritta per un'altra specie del genere (P. leucophlebia).",
   "ecologia": {
     "habitat": "Lichene terricolo.",
     "substrato": "Suolo.",
