@@ -1,0 +1,144 @@
+{
+  "nomeScientifico": "Postia placenta",
+  "autoreTassonomico": "(Fr.) M.J. Larsen & Lombard",
+  "famiglia": "da confermare",
+  "sinonimi": [
+    {
+      "nome": "Rhodonia placenta",
+      "nota": "Nome usato in uno studio come «fungo modello di carie bruna»; l'equivalenza non è confermata da una fonte tassonomica letta."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Fungo modello della carie bruna del legno. Gli studi medici sono pochi e riguardano una proteina ricombinante e un estratto di coltura, non il corpo fruttifero.",
+  "fontiNota": [
+    "zhang2022-35150839",
+    "ichinose2018"
+  ],
+  "sintesi": "Fungo del legno a carie bruna, usato soprattutto come modello di decomposizione del legno. Non risultano usi tradizionali, alimentari, studi sull'uomo o sull'animale. In provetta una proteina immunomodulante ricombinante (FIP-ppl), derivata dal gene del fungo ed espressa in E. coli, stimola la proliferazione di cellule di milza di topo e frena la crescita di cellule tumorali umane; un estratto di coltura inibisce batteri associati alla fibrosi cistica.",
+  "ecologia": {
+    "habitat": "Non documentato nei riassunti letti.",
+    "substrato": "Legno: è il fungo modello della carie bruna.",
+    "distribuzione": "Non documentata nei riassunti letti.",
+    "coltivazione": "Coltura di laboratorio su legno e substrati sperimentali; nessuna coltivazione alimentare documentata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Estratto colturale antibatterico."
+    },
+    {
+      "parte": "Proteina ricombinante FIP-ppl",
+      "nota": "Ottenuta da gene del fungo espresso in E. coli: non è un estratto del fungo."
+    }
+  ],
+  "forme": [
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette.",
+    "Oncologia: un solo studio in provetta su una proteina ricombinante, senza valori numerici nel riassunto.",
+    "Studi sull'uomo e sull'animale: nessuno.",
+    "Nomi comuni, famiglia e distribuzione: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "FIP-ppl",
+        "classe": "Proteina immunomodulante fungina ricombinante",
+        "note": "Stimola la proliferazione di splenociti di topo e il rilascio di IL-2; antiproliferativa e pro-apoptotica su cellule tumorali umane in provetta (più sensibili le gastriche MGC823; anche epatiche HepG2); agglutina globuli rossi di coniglio, non umani.",
+        "fonti": [
+          "li2015-25662032"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Metaboliti extracellulari antibatterici",
+        "classe": "Non identificati",
+        "note": "Estratti di coltura inibiscono tutti i 12 isolati batterici testati (Pseudomonas aeruginosa, Burkholderia cenocepacia, Stenotrophomonas maltophilia); composto attivo non identificato.",
+        "fonti": [
+          "mcilroy2021"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Sesquiterpeni protoilludeni",
+        "classe": "Sesquiterpenoidi",
+        "note": "Sintesi e modificazione enzimatica descritte in uno studio di biosintesi; nessun test di attività biologica.",
+        "fonti": [
+          "ichinose2018"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La proteina ricombinante FIP-ppl è antiproliferativa e pro-apoptotica su cellule MGC823 e HepG2 e stimola splenociti di topo. Nessun bersaglio molecolare identificato; marcatori misurati: rilascio di IL-2, proliferazione e apoptosi. Modello: provetta, proteina ricombinante, non il fungo.",
+        "fonti": [
+          "li2015-25662032"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di coltura inibisce batteri associati alla fibrosi cistica. Nessun bersaglio molecolare identificato; composto attivo non identificato. Modello: provetta.",
+        "fonti": [
+          "mcilroy2021"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Proteina FIP-ppl ricombinante: effetto antiproliferativo e pro-apoptotico su cellule tumorali umane (gastriche MGC823, epatiche HepG2) e stimolo su splenociti di topo; nessuna concentrazione numerica nel riassunto.",
+        "fonti": [
+          "li2015-25662032"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di coltura di 10 funghi su 12 isolati di batteri associati alla fibrosi cistica: solo P. placenta li inibisce tutti; un antagonismo con la ciprofloxacina è significativo solo per altri funghi; nessuna concentrazione nel riassunto.",
+        "fonti": [
+          "mcilroy2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Proteina ricombinante FIP-ppl antiproliferativa su cellule tumorali umane in provetta; nessuno studio sull'animale o sull'uomo; il dato non riguarda il fungo intero. Nessuna indicazione d'uso.",
+        "fonti": [
+          "li2015-25662032"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Dati su una proteina ricombinante e su un estratto di coltura, non sul corpo fruttifero.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza sull'uomo; non è un fungo commestibile.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Nessuna fonte letta riporta tossicità, avvelenamenti o micotossine. Nell'unico studio sull'interazione con un antibiotico (ciprofloxacina) l'estratto di coltura non era significativo, a differenza di altri funghi testati. Assenza di dati, non di rischio."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "terpenoidi"
+  ],
+  "slug": "postia-placenta"
+}

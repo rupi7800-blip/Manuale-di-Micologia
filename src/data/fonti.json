@@ -33124,5 +33124,251 @@
     "pmid": "40707114",
     "verifica": "pubmed",
     "id": "krzeslowska2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Yue L, Tuo YL, Qi ZX, Hu JJ, Liu YJ, Li XF, et al. Morphology and molecular phylogeny of Neolentinus in northern China. PeerJ. 2023;11:e16470.",
+    "anno": "2023",
+    "doi": "10.7717/peerj.16470",
+    "pmid": "38050612",
+    "verifica": "pubmed",
+    "id": "yue2023-38050612"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Castillo TA, Pereira JRG, Alves JMA, Teixeira MFS. Mycelial Growth and Antimicrobial Activity of Species of Genus Lentinus (Agaricomycetes) from Brazil. Int J Med Mushrooms. 2017;19(12):1135-43.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.2017024708",
+    "pmid": "29431074",
+    "verifica": "pubmed",
+    "id": "castillo2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Quintero-Cabello KP, Palafox-Rivera P, Lugo-Flores MA, Gaitán-Hernández R, González-Aguilar GA, Silva-Espinoza BA, et al. Contribution of Bioactive Compounds to the Antioxidant Capacity of the Edible Mushroom Neolentinus lepideus. Chem Biodivers. 2021;18(7):e2100085.",
+    "anno": "2021",
+    "doi": "10.1002/cbdv.202100085",
+    "pmid": "34046999",
+    "verifica": "pubmed",
+    "id": "quintero2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "animale",
+    "citazione": "Yoon KN, Lee JS, Kim HY, Lee KR, Shin PG, Cheong JC, et al. Appraisal of Antihyperlipidemic Activities of Lentinus lepideus in Hypercholesterolemic Rats. Mycobiology. 2011;39(4):283-9.",
+    "anno": "2011",
+    "doi": "10.5941/MYCO.2011.39.4.283",
+    "pmid": "22783117",
+    "verifica": "pubmed",
+    "id": "yoon2011a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yoon KN, Alam N, Lee KR, Shin PG, Cheong JC, Yoo YB, et al. Antioxidant and antityrosinase activities of various extracts from the fruiting bodies of Lentinus lepideus. Molecules. 2011;16(3):2334-47.",
+    "anno": "2011",
+    "doi": "10.3390/molecules16032334",
+    "pmid": "21394078",
+    "verifica": "pubmed",
+    "id": "yoon2011b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Garibay-Orijel R, Caballero J, Estrada-Torres A, Cifuentes J. Understanding cultural significance, the edible mushrooms case. J Ethnobiol Ethnomed. 2007;3:4.",
+    "anno": "2007",
+    "doi": "10.1186/1746-4269-3-4",
+    "pmid": "17217539",
+    "verifica": "pubmed",
+    "id": "garibay2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hosoe T, Sakai H, Ichikawa M, Itabashi T, Ishizaki T, Kawai K, et al. Lepidepyrone, a new gamma-pyrone derivative, from Neolentinus lepideus, inhibits hyaluronidase. J Antibiot (Tokyo). 2007;60(6):388-90.",
+    "anno": "2007",
+    "doi": "10.1038/ja.2007.53",
+    "pmid": "17617697",
+    "verifica": "pubmed",
+    "id": "hosoe2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ishihara A, Ide Y, Bito T, Ube N, Endo N, Sotome K, et al. Novel tyrosinase inhibitors from liquid culture of Neolentinus lepideus. Biosci Biotechnol Biochem. 2018;82(1):22-30.",
+    "anno": "2018",
+    "doi": "10.1080/09168451.2017.1415125",
+    "pmid": "29297258",
+    "verifica": "pubmed",
+    "id": "ishihara2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Y, Bao L, Song B, Han J, Li H, Zhao F, et al. A new benzoquinone and a new benzofuran from the edible mushroom Neolentinus lepideus and their inhibitory activity in NO production inhibition assay. Food Chem. 2013;141(3):1614-8.",
+    "anno": "2013",
+    "doi": "10.1016/j.foodchem.2013.04.133",
+    "pmid": "23870867",
+    "verifica": "pubmed",
+    "id": "li2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin M, Jung HJ, Choi JJ, Jeon H, Oh JH, Kim B, et al. Activation of selective transcription factors and cytokines by water-soluble extract from Lentinus lepideus. Exp Biol Med (Maywood). 2003;228(6):749-58.",
+    "anno": "2003",
+    "doi": "10.1177/153537020322800615",
+    "pmid": "12773708",
+    "verifica": "pubmed",
+    "id": "jin2003a-12773708"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "animale",
+    "citazione": "Jin M, Jeon H, Jung HJ, Kim B, Shin SS, Choi JJ, et al. Enhancement of repopulation and hematopoiesis of bone marrow cells in irradiated mice by oral administration of PG101, a water-soluble extract from Lentinus lepideus. Exp Biol Med (Maywood). 2003;228(6):759-66.",
+    "anno": "2003",
+    "doi": "10.1177/153537020322800616",
+    "pmid": "12773709",
+    "verifica": "pubmed",
+    "id": "jin2003b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin M, Kim S, Kim BK. Induction of B cell proliferation and NF-kappa B activation by a water soluble glycan from Lentinus lepideus. Int J Immunopharmacol. 1996;18(8-9):439-48.",
+    "anno": "1996",
+    "doi": "10.1016/s0192-0561(96)00018-5",
+    "pmid": "9023583",
+    "verifica": "pubmed",
+    "id": "jin1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jung YS, Yang BK, Jeong YT, Islam R, Kim SM, Song CH. Immunomodulating activities of water-soluble exopolysaccharides obtained from submerged culture of Lentinus lepideus. J Microbiol Biotechnol. 2008;18(8):1431-8.",
+    "anno": "2008",
+    "pmid": "18756105",
+    "verifica": "pubmed",
+    "id": "jung2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee WY, Ahn JK, Kim D, Ka KH. Factors influencing the production of water-soluble endopolysaccharides and exopolysaccharides from Lentinus lepideus and their effects on immune cytokine production. J Microbiol Biotechnol. 2008;18(3):560-7.",
+    "anno": "2008",
+    "pmid": "18388477",
+    "verifica": "pubmed",
+    "id": "lee2008-18388477"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Choi JJ, Jin M, Lee JK, Lee WY, Park YI, Han YN, et al. Control of cytokine gene expression by PG101, a water-soluble extract prepared from Lentinus lepideus. Biochem Biophys Res Commun. 2006;339(3):880-7.",
+    "anno": "2006",
+    "doi": "10.1016/j.bbrc.2005.11.109",
+    "pmid": "16344041",
+    "verifica": "pubmed",
+    "id": "choi2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Park KM, Park YN, Kwon OY, Lee SH. Orally administration of Neolentinus lepideus extracts attenuated ethanol induced accumulation of hepatic lipid in mice. Food Sci Biotechnol. 2019;28(1):243-251.",
+    "anno": "2019",
+    "doi": "10.1007/s10068-018-0451-9",
+    "pmid": "30815316",
+    "verifica": "pubmed",
+    "id": "park2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang J, Meng Markillie L, Mitchell HD, Gaffrey MJ, Orr G, Schilling JS. Distinctive carbon repression effects in the carbohydrate-selective wood decay fungus Rhodonia placenta. Fungal Genet Biol. 2022;159:103673.",
+    "anno": "2022",
+    "doi": "10.1016/j.fgb.2022.103673",
+    "pmid": "35150839",
+    "verifica": "pubmed",
+    "id": "zhang2022-35150839"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ichinose H, Kitaoka T. Insight into metabolic diversity of the brown-rot basidiomycete Postia placenta responsible for sesquiterpene biosynthesis: semi-comprehensive screening of cytochrome P450 monooxygenase involved in protoilludene metabolism. Microb Biotechnol. 2018;11(5):952-965.",
+    "anno": "2018",
+    "doi": "10.1111/1751-7915.13304",
+    "pmid": "30105900",
+    "verifica": "pubmed",
+    "id": "ichinose2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li SY, Shi LJ, Ding Y, Nie Y, Tang XM. Identification and functional characterization of a novel fungal immunomodulatory protein from Postia placenta. Food Chem Toxicol. 2015;78:64-70.",
+    "anno": "2015",
+    "doi": "10.1016/j.fct.2015.01.013",
+    "pmid": "25662032",
+    "verifica": "pubmed",
+    "id": "li2015-25662032"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "McIlroy R, Nelson DW, Millar BC, Murphy A, Rao JR, Downey DG, Moore JE. Discovery of inhibition of Burkholderia cenocepacia, Pseudomonas aeruginosa and Stenotrophomonas maltophilia by the Brown Rot Basidiomycete Fungus, Postia placenta. Ulster Med J. 2021;90(3):168-174.",
+    "anno": "2021",
+    "pmid": "34815596",
+    "verifica": "pubmed",
+    "id": "mcilroy2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo H, Feng T, Li ZH, Liu JK. Two new sesquiterpenoids from basidiomycete Tyromyces chioneus. Yao Xue Xue Bao. 2014;49(11):1578-81.",
+    "anno": "2014",
+    "pmid": "25757285",
+    "verifica": "pubmed",
+    "id": "guo2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Islam M, Wai A, Hausner G, Yuan Q. Effect of lignocellulosic enzymes on the treatment of mature landfill leachate. J Environ Manage. 2019;233:400-409.",
+    "anno": "2019",
+    "doi": "10.1016/j.jenvman.2018.12.045",
+    "pmid": "30590269",
+    "verifica": "pubmed",
+    "id": "islam2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu DZ, Wang F, Yang LM, Zheng YT, Liu JK. A new cadinane sesquiterpene with significant anti-HIV-1 activity from the cultures of the basidiomycete Tyromyces chioneus. J Antibiot (Tokyo). 2007;60(5):332-4.",
+    "anno": "2007",
+    "doi": "10.1038/ja.2007.44",
+    "pmid": "17551214",
+    "verifica": "pubmed",
+    "id": "liu2007-17551214"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bosse AK, Fraatz MA, Zorn H. Formation of complex natural flavours by biotransformation of apple pomace with basidiomycetes. Food Chem. 2013;141(3):2952-9.",
+    "anno": "2013",
+    "doi": "10.1016/j.foodchem.2013.05.116",
+    "pmid": "23871045",
+    "verifica": "pubmed",
+    "id": "bosse2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Islam M, Yuan Q. Fungal treatment of mature landfill leachate utilizing woodchips and wheat-straw as co-substrates. Biodegradation. 2020;31(1-2):109-122.",
+    "anno": "2020",
+    "doi": "10.1007/s10532-020-09897-9",
+    "pmid": "32249363",
+    "verifica": "pubmed",
+    "id": "islam2020"
   }
 ]

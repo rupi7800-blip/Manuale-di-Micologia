@@ -1,0 +1,278 @@
+{
+  "nomeScientifico": "Neolentinus lepideus",
+  "autoreTassonomico": "(Fr.) Redhead & Ginns",
+  "famiglia": "Gloeophyllaceae",
+  "sinonimi": [
+    {
+      "nome": "Lentinus lepideus",
+      "nota": "Nome usato in molti studi dal 1940 in poi; l'equivalenza è dedotta da uno studio che scrive Neolentinus lepideus per la stessa specie citata come Lentinus lepideus. Il basionimo non è stato letto."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Nel genere Neolentinus uno studio su raccolte cinesi descrive specie affini (N. adhaerens, N. cyathiformis, N. longifolius) distinte da N. lepideus: i loro dati non sono attribuiti a questa specie. Gli studi coreani più vecchi usano il nome Lentinus lepideus.",
+  "fontiNota": [
+    "yue2023-38050612",
+    "castillo2017",
+    "quintero2021"
+  ],
+  "sintesi": "Fungo del legno a carie bruna, consumato come commestibile in Corea, in Messico (zapotechi di Oaxaca) e, secondo un'analisi chimica, in comunità rurali dell'America centrale e dell'Asia; in Corea è anche coltivato. Gli studi sono preclinici: in ratti con colesterolo alto la dieta con il 5% di corpi fruttiferi ha ridotto colesterolo totale, trigliceridi e LDL; un estratto acquoso ha ridotto l'accumulo di grasso epatico da etanolo nel topo; un estratto idrosolubile del micelio (PG101) ha stimolato citochine e la ripresa del midollo in topi irradiati. Da colture sono stati isolati composti inibitori della ialuronidasi, della tirosinasi e dell'ossido nitrico. Non esistono studi sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo del legno, parassita o saprofita di legno di latifoglie o conifere in decomposizione; l'habitat specifico della specie non è stato letto.",
+    "substrato": "Legno morto o in decomposizione; provoca carie bruna.",
+    "distribuzione": "Specie descritta anche su raccolte cinesi; consumata in Messico (Oaxaca), Corea, America centrale e Asia rurale; ceppi di collezione in Brasile. Distribuzione dettagliata non letta.",
+    "coltivazione": "Coltivato in Corea come fungo commerciale; parametri di coltivazione non letti. In coltura sommersa il micelio è usato in studi su polisaccaridi e composti bioattivi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento e materiale degli studi su ratti, vitamina E, ergosterolo e fenoli."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Fonte dell'estratto PG101, degli esopolisaccaridi e dei composti isolati da colture liquide."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo commestibile e, secondo un riassunto coreano, usato a scopo nutrizionale e medicinale: affermazione generica, senza fonte storica, preparazione o dose (certezza media). In Messico è tra le specie con più alto significato culturale, alimentare ed economico per gli zapotechi di Oaxaca (indice su 95 questionari, 2003; certezza media). Consumato per il sapore ricco da comunità rurali dell'America centrale e dell'Asia (certezza media).",
+      "usi": [],
+      "fonti": [
+        "yoon2011a",
+        "yoon2011b",
+        "garibay2007",
+        "quintero2021"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, europei o russi nelle fonti lette; solo uso alimentare locale moderno.",
+    "Oncologia: nessuno studio su tumori; la citotossicità su cellule di colon e il dato sul midollo di topi irradiati non permettono di indicare un effetto antitumorale.",
+    "Studi sull'uomo: nessuno. Dosi e numero di animali non sono riportati nei riassunti di diversi studi sull'animale.",
+    "Nomi comuni in tutte le lingue: non confermati. Contaminanti, micotossine e allergie: nessuna fonte letta."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "ergosterolo",
+        "nome": "Alfa-tocoferolo ed ergosterolo",
+        "classe": "Lipidi e vitamine",
+        "note": "Alfa-tocoferolo 3370,35 mg/100 g e ergosterolo 11,70 mg/100 g di peso secco in un solo campione analizzato.",
+        "fonti": [
+          "quintero2021"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici",
+        "classe": "Polifenoli",
+        "note": "Fenoli totali 164,80 mg equivalenti di acido gallico/100 g, nove composti identificati; la capacità antiossidante maggiore è nell'estratto lipofilo.",
+        "fonti": [
+          "quintero2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Lepidepirone",
+        "classe": "Gamma-pironi",
+        "note": "Nuovo composto da colture, inibitore della ialuronidasi (IC50 3,3 mM, in provetta).",
+        "fonti": [
+          "hosoe2007"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "1,3-diidroisobenzofuran-4,5,7-triolo e 5-metossi-1,3-diidroisobenzofuran-4,7-diolo",
+        "classe": "Benzofurani",
+        "note": "Da coltura liquida; inibiscono la tirosinasi (IC50 173 e 263 µg/mL); il primo a 15 µg/mL riduce la melanina in cellule B16 senza frenarne la proliferazione.",
+        "fonti": [
+          "ishihara2018"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Benzochinone e benzofurano nuovi, con sei derivati dell'acido cinnamico",
+        "classe": "Benzochinoni, benzofurani, cinnamati",
+        "note": "Inibiscono l'ossido nitrico in macrofagi stimolati con LPS (IC50 6,2 e 88,8 µM); il secondo ha attività antiossidante DPPH con IC50 68,6 µM.",
+        "fonti": [
+          "li2013"
+        ]
+      },
+      {
+        "slug": "proteoglicani",
+        "nome": "PG101",
+        "classe": "Estratto idrosolubile del micelio (polisaccaride/proteoglicano)",
+        "note": "Induce citochine (TNF-alfa, IL-1beta, IL-10, IL-12) in cellule mononucleate umane in provetta; non tossico in ratti e cellule a concentrazioni circa 20 volte quelle attive (dose esatta non letta).",
+        "fonti": [
+          "jin2003a-12773708",
+          "jin2003b"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Glicano idrosolubile di circa 47 kDa",
+        "classe": "Polisaccaridi",
+        "note": "Induce la proliferazione di cellule B della milza di topo e l'attivazione di NF-kB.",
+        "fonti": [
+          "jin1996"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Esopolisaccaridi e frazioni LL-EX",
+        "classe": "Polisaccaridi",
+        "note": "Frazioni di circa 1986 e 21 kDa; aumentano l'attività enzimatica lisosomiale dei macrofagi fino al 464% a 100 µg/mL; non citotossiche per cellule AGS.",
+        "fonti": [
+          "jung2008",
+          "lee2008-18388477"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto idrosolubile del micelio (PG101) induce citochine in cellule mononucleate umane. Bersagli molecolari: attivazione del fattore di trascrizione NF-kB; marcatori misurati: TNF-alfa, IL-1beta, IL-10, IL-12, MIP-1alfa, IL-8. Modello: provetta (cellule umane e linea U937).",
+        "fonti": [
+          "jin2003a-12773708",
+          "choi2006"
+        ]
+      },
+      {
+        "testo": "Un glicano idrosolubile di circa 47 kDa stimola la proliferazione delle cellule B della milza. Bersagli molecolari: attivazione di NF-kB. Modello: provetta, cellule di topo.",
+        "fonti": [
+          "jin1996"
+        ]
+      },
+      {
+        "testo": "Un estratto acquoso riduce l'accumulo di grasso epatico indotto da etanolo; in cellule AML-12 con etanolo riduce MAP chinasi, NF-kB, CYP2E1 e SREBP-1 (segnalazione e enzimi, misurati come livelli). Modello: provetta e topo.",
+        "fonti": [
+          "park2019"
+        ]
+      },
+      {
+        "testo": "Composti isolati da colture inibiscono enzimi. Bersagli molecolari: ialuronidasi (lepidepirone), tirosinasi (benzofurani); inibizione della produzione di ossido nitrico in macrofagi (marcatore misurato, bersaglio non identificato). Modello: provetta.",
+        "fonti": [
+          "hosoe2007",
+          "ishihara2018",
+          "li2013"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con ipercolesterolemia, dieta con il 5% di corpi fruttiferi (tre gruppi da 10): riduzione di colesterolo totale, trigliceridi, LDL e del rapporto LDL/HDL, senza effetti negativi sui parametri biochimici ed enzimatici; riduzione del peso corporeo.",
+        "fonti": [
+          "yoon2011a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con etanolo acuto e cronico: l'estratto acquoso riduce i trigliceridi nel sangue e l'accumulo di lipidi nel fegato; dose e numero di animali non letti nel riassunto.",
+        "fonti": [
+          "park2019"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi irradiati a 6 Gy, PG101 per bocca per 24 giorni: aumento delle colonie di progenitori midollari (CFU-GM, BFU-E) e dei granulociti; aumento nel siero di GM-CSF, IL-6 e IL-1beta; TNF-alfa ai valori basali. Gli autori propongono PG101 come immunostimolante durante radio e chemioterapia: non è stato provato su topi con tumore.",
+        "fonti": [
+          "jin2003b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di polipori dell'Europa centrale su neutrofili umani: N. lepideus è tra le cinque specie che aumentano la fagocitosi (155%); citotossicità su cellule di colon Caco-2 e HT-29, più forte su Caco-2, senza che il riassunto precisi per quali specie; gli autori lo ritengono commestibile e probabilmente sicuro, ma sulla base di prove in provetta.",
+        "fonti": [
+          "doskocil2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Esopolisaccaridi e frazioni LL-EX su macrofagi e linfociti di topo e cellule umane; le frazioni non sono direttamente tossiche per le cellule di adenocarcinoma gastrico AGS; l'effetto sulle citochine dipende dalle condizioni di coltura.",
+        "fonti": [
+          "jung2008",
+          "lee2008-18388477"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di corpi fruttiferi (acetone, metanolo, acqua calda): attività antiossidante e antitirosinasi.",
+        "fonti": [
+          "yoon2011b"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Ceppi di N. lepideus e Lentinus citrinus testati per crescita e attività antimicrobica contro Candida albicans, Cryptococcus laurentii, Aspergillus flavus, E. coli e Mycobacterium smegmatis; i risultati per N. lepideus non sono dettagliati nel riassunto.",
+        "fonti": [
+          "castillo2017"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Ratti ipercolesterolemici con il 5% di corpi fruttiferi nella dieta e topi con steatosi da etanolo trattati con estratto acquoso: riduzione di lipidi nel sangue e nel fegato; nessuno studio sull'uomo.",
+        "fonti": [
+          "yoon2011a",
+          "park2019"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "L'estratto PG101 stimola citochine e NF-kB in cellule umane in provetta e favorisce la ripresa del midollo in topi irradiati; nessuno studio sull'uomo.",
+        "fonti": [
+          "jin2003a-12773708",
+          "jin2003b",
+          "choi2006"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali spesso non riportati nei riassunti.",
+      "Molti dati riguardano estratti di micelio o composti isolati, non il corpo fruttifero.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Commestibile secondo l'uso locale; nessun caso di avvelenamento né dato di tossicità sull'uomo nelle fonti lette.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di errore di identificazione: nel genere esistono specie affini distinte (N. adhaerens, N. cyathiformis, N. longifolius).",
+        "fonti": [
+          "yue2023-38050612"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Il giudizio «probabilmente sicuro» dello studio sui polipori dell'Europa centrale si basa su prove in provetta, non su studi di tossicità o di consumo. L'estratto PG101 non è risultato tossico in ratti e cellule a concentrazioni circa 20 volte quelle attive; nei ratti e nei topi dei due studi sull'animale i riassunti non descrivono effetti avversi. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio). Contaminanti, micotossine e allergie: nessuna fonte letta."
+  },
+  "termini": [
+    "ergosterolo",
+    "fenoli",
+    "metaboliti-fungini",
+    "proteoglicani",
+    "polisaccaridi"
+  ],
+  "slug": "neolentinus-lepideus"
+}
