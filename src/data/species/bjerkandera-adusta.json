@@ -9,7 +9,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il termine «anamorfo» riferito al ceppo CCBAS 930 indica lo stadio riproduttivo, non un sinonimo. Il ceppo antartico B-7 è attribuito al genere solo per identificazione molecolare. Dati su altri funghi (Aspergillus, altri basidiomiceti filamentosi) non sono attribuiti.",
+  "notaTassonomica": "Il termine «anamorfo» riferito al ceppo CCBAS 930 indica lo stadio asessuato, non un sinonimo. Dati su altri funghi (Aspergillus, altri basidiomiceti filamentosi) non sono attribuiti.",
   "fontiNota": [
     "pristas2022",
     "rech2021",
@@ -18,7 +18,7 @@
     "rybczynska2020",
     "cicero2025"
   ],
-  "sintesi": "Fungo lignicolo del marciume bianco, comune in tutto il mondo. Non ha usi alimentari o medicinali documentati. È descritto come allergene e patogeno opportunista: in Giappone è associato a tosse cronica da fungo e a rare infezioni (rinosinusite invasiva, aspergillosi broncopolmonare allergica), soprattutto in persone immunodepresse. I dati di laboratorio riguardano l'azione di enzimi che degradano coloranti e farmaci antitumorali, un estratto antivirale in provetta e la rimozione di aflatossina.",
+  "sintesi": "Fungo lignicolo del marciume bianco, comune in tutto il mondo. Non ha usi alimentari o medicinali documentati. È descritto come allergene e patogeno opportunista: in Giappone è associato a tosse cronica da fungo e a rare infezioni (rinosinusite invasiva, micosi broncopolmonare allergica), soprattutto in persone immunodepresse. I dati di laboratorio riguardano l'azione di enzimi che degradano coloranti e farmaci antitumorali, un estratto antivirale in provetta e la rimozione di aflatossina.",
   "ecologia": {
     "habitat": "Fungo di legno morto; ceppi isolati da suolo, da pini e da polvere asiatica in aerosol.",
     "substrato": "Legno in decomposizione (marciume bianco).",
@@ -31,9 +31,7 @@
       "nota": "Usati negli studi di biodegradazione e di composti; nessun uso medicinale del corpo fruttifero."
     }
   ],
-  "forme": [
-    "micelio"
-  ],
+  "forme": [],
   "tradizioni": [],
   "lacune": [
     "Uso tradizionale: nessun uso alimentare o medicinale trovato in PubMed; testi classici e Kampo non trovati.",
@@ -41,25 +39,25 @@
     "Oncologia: nessun dato di attività antitumorale del fungo; gli studi collegati riguardano la degradazione di farmaci antitumorali da parte dei suoi enzimi.",
     "Studi sull'uomo: solo casi clinici e serie retrospettive di allergia e infezione; nessun studio controllato.",
     "Meccanismi: i bersagli noti riguardano la risposta allergica, non un effetto terapeutico.",
-    "Ricerca sugli antiossidanti non completata per limite di richieste."
+    "Antiossidanti: ricerca su PubMed non completata."
   ],
   "ricerca": {
     "composti": [
       {
         "slug": "metaboliti-fungini",
-        "nome": "Perossidasi ligninolitiche (HRP-like, MnP, LiP, VP)",
+        "nome": "Perossidasi ligninolitiche (simili alla perossidasi di rafano, perossidasi del manganese, lignina perossidasi, perossidasi versatile)",
         "classe": "Enzimi",
         "note": "Principali enzimi di degradazione; usati nella biodegradazione di coloranti e di farmaci antitumorali, non come farmaco.",
         "fonti": [
+          "rybczynska2021",
           "rybczynska2022"
-        ],
-        "onco": true
+        ]
       },
       {
         "slug": "metaboliti-fungini",
         "nome": "Trealosio",
         "classe": "Zuccheri",
-        "note": "Isolato per la prima volta nel genere in coltura; nessuna attività biologica studiata.",
+        "note": "Prodotto in coltura con condizioni ottimizzate; nessuna attività biologica studiata.",
         "fonti": [
           "rech2021"
         ]
@@ -100,7 +98,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Serie retrospettive giapponesi di tosse cronica associata a fungo: 8 pazienti; 17 pazienti, 11 sensibilizzati a B. adusta, con recidive più frequenti e remissione più lenta; su 23 pazienti con tosse cronica B. adusta è stata rilevata con PCR in 10 dei 14 con tosse non spiegata e in 2 dei 9 con altre cause, con miglioramento sotto itraconazolo nella maggioranza; incidenza del 42,86% nei casi. Piccoli numeri, senza gruppo di controllo.",
+        "sintesi": "Serie giapponesi di tosse cronica associata a fungo: 8 pazienti; 17 pazienti, 11 sensibilizzati a B. adusta, con recidive più frequenti e remissione più lenta; su 23 pazienti con tosse cronica B. adusta è stata rilevata con PCR in 10 dei 14 con tosse non spiegata e in 2 dei 9 con altre cause, con miglioramento sotto itraconazolo nella maggioranza; in uno studio con PCR specifica il fungo è stato rilevato nel 42,86% dei casi di tosse cronica associata a fungo. Piccoli numeri, senza gruppo di controllo.",
         "fonti": [
           "ogawa2009",
           "ogawa2011",
@@ -110,7 +108,7 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Caso clinico giapponese di rinosinusite cronica invasiva da B. adusta in una persona con diabete, trattata con voriconazolo con esito favorevole; lettere cliniche su aspergillosi broncopolmonare allergica con B. adusta come nuovo patogeno.",
+        "sintesi": "Caso clinico giapponese di rinosinusite cronica invasiva da B. adusta in una persona con diabete, trattata con voriconazolo con esito favorevole; lettera clinica su una micosi broncopolmonare allergica con B. adusta come nuovo patogeno.",
         "fonti": [
           "kurata2025",
           "tone2022"
@@ -118,7 +116,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisione sistematica di 253 casi di infezione umana da basidiomiceti filamentosi, con B. adusta nel 29,2%: rischio di morte maggiore con immunodepressione (aOR 7,12) e con invasione dei tessuti (aOR 3,19); il voriconazolo è fra gli antifungini più attivi in provetta. Altra rassegna su 218 casi globali.",
+        "sintesi": "Revisione sistematica di 253 casi di infezione umana da basidiomiceti filamentosi, con B. adusta nel 29,2%: rischio di morte maggiore con immunodepressione (odds ratio aggiustato 7,12) e con invasione dei tessuti (odds ratio aggiustato 3,19); il voriconazolo è fra gli antifungini più attivi in provetta. Altra rassegna su 218 casi globali.",
         "fonti": [
           "vinayan2026",
           "chowdhary2014"
@@ -126,7 +124,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi BALB/c, C57BL/6 e knockout per TLR esposti a B. adusta: eosinofili e citochine Th2 via TLR2 e MyD88; topi ICR con polvere asiatica e fungo inattivato: infiammazione polmonare aggravata; topi CD-1 con ovalbumina: reazione allergica polmonare. Numeri e dosi non riportati.",
+        "sintesi": "Topi BALB/c, C57BL/6 e privi dei geni TLR o MyD88 esposti a B. adusta: eosinofili e citochine Th2 via TLR2 e MyD88; topi ICR con polvere asiatica e fungo inattivato: infiammazione polmonare aggravata; particolato con silice: eosinofilia polmonare aggravata; topi CD-1 con ovalbumina: reazione allergica polmonare. Numeri e dosi non riportati.",
         "fonti": [
           "he2015-26641462",
           "he2016",
@@ -140,8 +138,7 @@
           "kornillowicz2020",
           "rybczynska2021",
           "rybczynska2022"
-        ],
-        "onco": true
+        ]
       },
       {
         "tipo": "in-vitro",
@@ -195,20 +192,14 @@
         ]
       },
       {
-        "testo": "Rinosinusite invasiva e aspergillosi broncopolmonare allergica nei casi clinici.",
+        "testo": "Rinosinusite invasiva e micosi broncopolmonare allergica nei casi clinici.",
         "fonti": [
           "kurata2025",
           "tone2022"
         ]
-      },
-      {
-        "testo": "Nella revisione sistematica sulle infezioni da basidiomiceti filamentosi (B. adusta nel 29,2% dei casi) l'esito è fatale in 33 dei 238 pazienti con esito noto (13,9%); il dato riguarda l'insieme delle specie.",
-        "fonti": [
-          "vinayan2026"
-        ]
       }
     ],
-    "note": "Nei casi clinici gli antifungini itraconazolo e voriconazolo sono stati usati con esito favorevole; non sono documentate interazioni. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Nella revisione sistematica sulle infezioni da basidiomiceti filamentosi (B. adusta nel 29,2% dei casi) l'esito è fatale in 33 dei 238 pazienti con esito noto (13,9%): il dato riguarda l'insieme delle specie. Nei casi clinici gli antifungini itraconazolo e voriconazolo sono stati usati con esito favorevole. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "metaboliti-fungini",

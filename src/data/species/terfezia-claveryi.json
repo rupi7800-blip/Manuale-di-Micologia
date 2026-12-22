@@ -14,19 +14,20 @@
   "notaTassonomica": "Molti studi riguardano T. boudieri, Tirmania nivea, T. arenaria o più specie insieme e non sono attribuiti a T. claveryi. Esistono primer di PCR quantitativa per distinguerla da T. crassiverrucosa. Nome locale in arabo del Bahrein: «Ikhlasi».",
   "fontiNota": [
     "arenas2018",
-    "gutierrez2003",
-    "guarnizo2025",
     "arenas2021",
     "arenas2022",
     "arenas2025",
-    "zitounihaouar2014",
-    "tejedorcalvo2022",
-    "murcia2002",
-    "perezgilabert2005",
-    "perezgilabert2001",
     "dabbour2002",
+    "gouzi2011",
+    "guarnizo2025",
+    "gutierrez2003",
     "janakat2004",
-    "gouzi2011"
+    "mandeel2007",
+    "murcia2002",
+    "perezgilabert2001",
+    "perezgilabert2005",
+    "tejedorcalvo2022",
+    "zitounihaouar2014"
   ],
   "sintesi": "Tartufo del deserto, ectendomicorrizico con le Cistaceae (Helianthemum), raccolto e consumato in Medio Oriente e Nord Africa e coltivato in Spagna. Ha un uso tradizionale documentato da interviste (infezioni oculari, debolezza, fertilità maschile, diabete). Gli studi sono solo su topi e in provetta: estratti con effetto ipoglicemizzante, antiossidante e antibatterico, ed estratti con attività su cellule tumorali. Nessuno studio sull'uomo.",
   "ecologia": {
@@ -54,17 +55,19 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Uso alimentare e medicinale riportato da indagini moderne: nel Sahara algerino su 60 raccoglitori (infezioni oculari 22%, debolezza 19%, fertilità maschile 19%); in Arabia Saudita contro infezioni e disturbi oftalmici; fra i guaritori del Medio Oriente contro il diabete. In Bahrein è lessato con sale e spezie o fritto nel grasso di agnello; la motivazione principale non è medicinale. Certezza media; nessun testo classico.",
+      "sintesi": "Uso alimentare e medicinale riportato da indagini moderne: nel Sahara algerino su 60 raccoglitori (tartufi del deserto in generale; T. claveryi è la specie più apprezzata) (infezioni oculari 22%, debolezza 19%, fertilità maschile 19%); in Arabia Saudita contro infezioni e disturbi oftalmici; fra i guaritori del Medio Oriente contro il diabete. In Bahrein (indagine di Mandeel) è lessato con sale e spezie o fritto nel grasso di agnello; la motivazione principale non è medicinale. Certezza media; nessun testo classico.",
       "usi": [
         {
-          "uso": "Infezioni oculari (interviste, Sahara algerino)",
-          "aree": ["immunita"],
+          "uso": "Infezioni oculari (interviste, Sahara algerino); dato riferito ai tartufi del deserto in generale (T. claveryi, T. arenaria, Tirmania nivea)",
+          "aree": [
+            "immunita"
+          ],
           "fonti": [
             "bradai2015"
           ]
         },
         {
-          "uso": "Debolezza e fertilità maschile (interviste, Sahara algerino)",
+          "uso": "Debolezza e fertilità maschile (interviste, Sahara algerino); dato riferito ai tartufi del deserto in generale (T. claveryi, T. arenaria, Tirmania nivea)",
           "aree": [
             "vitalita"
           ],
@@ -78,8 +81,7 @@
             "immunita"
           ],
           "fonti": [
-            "khojah2022",
-            "abulbarkat2026"
+            "khojah2022"
           ]
         },
         {
@@ -98,7 +100,7 @@
     "Uso tradizionale: nessun testo classico; le fonti sono indagini etnomicologiche (Algeria, Bahrein) e citazioni moderne.",
     "Nomi in italiano, cinese e giapponese e famiglia non confermati da fonti.",
     "Studi sull'uomo: nessuno; solo indagini su 60 raccoglitori in Algeria e in Bahrein.",
-    "Oncologia: solo studi in provetta; uno studio su tre specie di Terfezia insieme.",
+    "Oncologia: solo studi in provetta; uno studio su tre specie di Terfezia insieme non è attribuito.",
     "Sicurezza: nessun dato clinico; dati sui metalli riferiti ad altre specie."
   ],
   "ricerca": {
@@ -117,7 +119,7 @@
         "slug": "steroli",
         "nome": "Stigmasterolo, β-sitosterolo, squalene, lupeolo e acidi grassi",
         "classe": "Steroli, triterpeni e lipidi",
-        "note": "Estratto esanico analizzato per GC; attività antitumorale in provetta (IC50 50 µg/mL su U-87 MG).",
+        "note": "Estratto esanico analizzato per GC; l'estratto intero ha attività in provetta (IC50 50 µg/mL su U-87 MG); i singoli composti non sono stati saggiati.",
         "fonti": [
           "dahham2018"
         ],
@@ -150,7 +152,7 @@
         ]
       },
       {
-        "testo": "L'estratto orale (250 mg/kg) ripristina nel topo enzimi antiossidanti (CAT, SOD, GPx, GSH) e riduce MDA, H2O2, NO e iNOS nella milza. Nessun bersaglio molecolare identificato. Modello: topo, estratto.",
+        "testo": "In topi infettati con Hysterothylacium thalassini l'estratto orale (250 mg/kg) ripristina enzimi antiossidanti (CAT, SOD, GPx, GSH) e riduce MDA, H2O2, NO e iNOS nella milza. Nessun bersaglio molecolare identificato. Modello: topo, estratto.",
         "fonti": [
           "alotaibi2026"
         ]
@@ -180,7 +182,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi C57BL/6 maschi con estratto orale a 250 mg/kg: ripristino degli enzimi antiossidanti e minore danno alla milza.",
+        "sintesi": "Topi C57BL/6 maschi infettati con H. thalassini, estratto orale a 250 mg/kg: ripristino degli enzimi antiossidanti e minore danno alla milza.",
         "fonti": [
           "alotaibi2026"
         ]
@@ -190,14 +192,6 @@
         "sintesi": "Linee HT29, MCF-7, PC3 e U-87 MG con estratto esanico: citotossicità moderata, apoptosi mitocondriale, inibizione dell'angiogenesi ex vivo fino al 100%.",
         "fonti": [
           "dahham2018"
-        ],
-        "onco": true
-      },
-      {
-        "tipo": "in-vitro",
-        "sintesi": "Cellule PANC-1 con estratto acquoso di tre specie di Terfezia (T. claveryi compresa): minore crescita e geni pro-apoptotici alterati; i dati non sono separati per specie.",
-        "fonti": [
-          "saleh2022"
         ],
         "onco": true
       },
@@ -244,7 +238,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessun rischio di tossicità documentato per T. claveryi; nessuno studio clinico di sicurezza. Nei topi non sono segnalati effetti avversi alle dosi testate.",
+    "sintesi": "Nessun rischio di tossicità documentato per T. claveryi; nessuno studio clinico di sicurezza. I riassunti degli studi sui topi non riportano effetti avversi alle dosi testate; non è uno studio di tossicità.",
     "controindicazioni": [
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",

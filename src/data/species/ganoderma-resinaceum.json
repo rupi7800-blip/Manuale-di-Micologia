@@ -22,12 +22,12 @@
     "mariani2024",
     "bleha2022"
   ],
-  "sintesi": "Poliporo lignicolo del genere Ganoderma, usato come medicinale tradizionale cinese secondo citazioni moderne, per la salute del fegato e l'immunoregolazione. Gli studi sono tutti preclinici: triterpenoidi del corpo fruttifero (resinacein S) che nel topo riducono l'aumento di peso, un estratto che prolunga il sonno nel topo, polisaccaridi chemiopreventivi nel ratto, e composti con attività su cellule tumorali in provetta. Nessuno studio sull'uomo.",
+  "sintesi": "Poliporo lignicolo del genere Ganoderma, descritto come fungo medicinale tradizionale in citazioni moderne, per la salute del fegato e l'immunoregolazione. Gli studi sono tutti preclinici: triterpenoidi del corpo fruttifero (resinacein S) che nel topo riducono l'aumento di peso, un estratto che prolunga il sonno nel topo, polisaccaridi chemiopreventivi nel ratto, e composti con attività su cellule tumorali in provetta. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo lignicolo che degrada il legno; habitat selvatico non descritto nei riassunti letti.",
     "substrato": "Legno in decomposizione.",
     "distribuzione": "Esemplari selvatici raccolti in Serbia; ceppi egiziani; un campione dal Pakistan confrontato con sequenze di Cina e India.",
-    "coltivazione": "Coltivato in fermentazione liquida e su substrati solidi con cereali fermentati; micelio su paglia di colza per biocompositi."
+    "coltivazione": "Coltivato in fermentazione liquida e su substrati solidi con cereali fermentati."
   },
   "partiUsate": [
     {
@@ -48,7 +48,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Citazioni moderne: fungo medicinale tradizionale per migliorare la salute e trattare epatopatie croniche; in altre citazioni usato per immunoregolazione, glicemia alta e malattie del fegato, senza area geografica. Certezza media; nessun testo classico citato nei riassunti.",
+      "sintesi": "Citazione moderna: fungo medicinale tradizionale per migliorare la salute e trattare epatopatie croniche; nessun testo classico citato nel riassunto. Certezza media.",
       "usi": [
         {
           "uso": "Epatopatie croniche (citazione moderna)",
@@ -58,9 +58,15 @@
           "fonti": [
             "shi2020-32344184"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "tradizione": "locale",
+      "sintesi": "Etnomedicina d'area non specificata: immunoregolazione, glicemia alta e malattie del fegato, da un solo riassunto. Certezza bassa.",
+      "usi": [
         {
-          "uso": "Immunoregolazione, glicemia alta e malattie del fegato (etnomedicina, area non specificata)",
+          "uso": "Immunoregolazione, glicemia alta e malattie del fegato (area non specificata)",
           "aree": [
             "immunita",
             "metabolico",
@@ -116,7 +122,7 @@
       {
         "slug": "steroli",
         "nome": "α-spinasterolo (micelio)",
-        "classe": "Fitosterolo",
+        "classe": "Sterolo",
         "note": "Induce apoptosi in MCF-7 e SKOV-3 in provetta; dosi non riportate.",
         "fonti": [
           "sedky2018"
@@ -138,7 +144,7 @@
         "slug": "fip-fve",
         "nome": "FIP-Gre e FIP-gre2 (proteine immunomodulanti)",
         "classe": "Proteine",
-        "note": "Circa 12,5 kDa; IC50 di 21,27 µg/mL su A549, 29,96 su HepG2, 43,34 su MCF-7, senza tossicità su cellule HEK-293; FIP-gre2 inibisce T-47D e MCF-7 con IC50 di 3,66 µg/mL a 24 ore.",
+        "note": "Circa 12,5 kDa; IC50 di 21,27 µg/mL su A549, 29,96 su HepG2, 43,34 su MCF-7, senza tossicità su cellule HEK-293; FIP-gre2 (da un ceppo identificato solo come G. cf. resinaceum) inibisce T-47D e MCF-7 con IC50 di 3,66 µg/mL a 24 ore.",
         "fonti": [
           "ameen2026",
           "shen2026"
@@ -164,7 +170,7 @@
         ]
       },
       {
-        "testo": "Triterpenoidi inibiscono l'α-glucosidasi e un composto da fermentazione inibisce la xantina ossidasi in provetta. Bersagli molecolari: α-glucosidasi, xantina ossidasi. Modello: provetta, composti isolati.",
+        "testo": "Triterpenoidi inibiscono l'α-glucosidasi e l'ergotioneina da fermentazione, parzialmente purificata (43,72%), inibisce la xantina ossidasi in provetta. Bersagli molecolari: α-glucosidasi, xantina ossidasi. Modello: provetta.",
         "fonti": [
           "chen2018-29490285",
           "yu2025-39819524"
@@ -183,12 +189,18 @@
         "fonti": [
           "chen2022"
         ]
+      },
+      {
+        "testo": "Triterpenoidi nuovi attenuano in provetta il fotoinvecchiamento da UV in cheratinociti. Bersagli molecolari: vie di segnale Nrf2 e MAPK. Modello: provetta, composti isolati.",
+        "fonti": [
+          "luo2026-41507591"
+        ]
       }
     ],
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi con estratto alcolico per 30 giorni (1000 mg/kg): sonno da pentobarbitale più lungo e minore L-glutammina nel cervello; numero di animali non riportato. Topi con insonnia e ansia con estratto acquoso da fermentazione allo stato solido: minore ansia e asse HPA migliorato; una dose 30 volte maggiore non ha causato tossicità acuta nei topi sani.",
+        "sintesi": "Topi con estratto alcolico per 30 giorni (1000 mg/kg): sonno da pentobarbitale più lungo e minore L-glutammina nel cervello; numero di animali non riportato. Topi con insonnia e ansia con estratto acquoso da fermentazione allo stato solido: minore ansia e asse ipotalamo-ipofisi-surrene migliorato; una dose 30 volte maggiore non ha causato tossicità acuta nei topi sani.",
         "fonti": [
           "chen2022",
           "huang2022-36445290"
@@ -212,7 +224,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Api con estratto di micelio in prove sul campo: virus DWV ridotto di 79 volte e LSV di 45.000 volte; pesci zebra invecchiati con D-galattosio e polisaccaride di avena fermentato. Non sono studi su mammiferi.",
+        "sintesi": "Api con estratto di micelio in prove sul campo: virus DWV ridotto di 79 volte e LSV di 45.000 volte; pesci zebra invecchiati con D-galattosio e polisaccaride di avena fermentata dal fungo (prodotto misto, non attribuibile al solo fungo). Non sono studi su mammiferi.",
         "fonti": [
           "stamets2018",
           "ren2026"
@@ -220,15 +232,12 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Linee MCF-7, MDA-MB-231, SKOV-3, A549, HepG2, HCT 116: citotossicità variabile (HepG2 IC50 72,32 µg/mL contro >100 µg/mL su cellule epatiche normali BNL; MCF-7 IC50 4,88 µg/mL con estratto acquoso a 24 ore); effetto trascurabile su U937 e HepG2 in due studi.",
+        "sintesi": "Linee MCF-7, MDA-MB-231, SKOV-3, A549, HepG2: citotossicità variabile (MCF-7 IC50 4,88 µg/mL con estratto acquoso a 24 ore); effetto trascurabile su HepG2 per un polisaccaride.",
         "fonti": [
           "elsherif2020",
           "sedky2018",
           "ameen2026",
-          "toson2025",
           "raseta2024",
-          "rikame2023",
-          "saltarelli2015",
           "silva2013"
         ],
         "onco": true
@@ -280,21 +289,13 @@
       "Fonti lette solo come riassunto.",
       "Nessuno studio sull'uomo.",
       "Diversi studi mescolano G. resinaceum con altre specie e non sono attribuiti.",
-      "Dosi e numeri spesso non riportati."
+      "Dosi e numeri spesso non riportati.",
+      "Diversi studi mescolano G. resinaceum con G. mbrekobenum, G. australe, Serpula similis o G. lucidum (elesseily2025, toson2025, rikame2023, saltarelli2015): non sono attribuiti."
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessun dato clinico di tossicità né caso clinico. Nel topo una dose 30 volte superiore a quella attiva non ha causato tossicità acuta; in provetta l'estratto è più tossico per cellule tumorali che per cellule epatiche normali.",
+    "sintesi": "Nessun dato clinico di tossicità né caso clinico. Nel topo una dose 30 volte superiore a quella attiva non ha causato tossicità acuta.",
     "controindicazioni": [
-      {
-        "testo": "Rischio di scambio con altre specie: diversi studi mescolano G. resinaceum con G. mbrekobenum, G. australe, Serpula similis o G. lucidum.",
-        "fonti": [
-          "elesseily2025",
-          "toson2025",
-          "rikame2023",
-          "saltarelli2015"
-        ]
-      },
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
         "fonti": []
@@ -310,10 +311,9 @@
       },
       {
         "tipo": "teorica",
-        "testo": "Con antidiabetici: inibizione dell'α-glucosidasi in provetta e riduzione della glicemia in ratti diabetici; nessuno studio sull'uomo.",
+        "testo": "Con antidiabetici: inibizione dell'α-glucosidasi in provetta; nessuno studio sull'uomo.",
         "fonti": [
-          "chen2018-29490285",
-          "raseta2024"
+          "chen2018-29490285"
         ]
       }
     ],

@@ -35,7 +35,7 @@
   ],
   "sintesi": "Tartufo nero cinese, ipogeo ed ectomicorrizico, edule e di grande valore commerciale, coltivato su piantine micorrizate di pino e quercia. Non ha usi tradizionali documentati. Gli studi sono preclinici: polisaccaridi che ripristinano i linfociti nei topi trattati con ciclofosfamide, una ribonucleasi antiproliferativa su cellule tumorali, composti nuovi antinfiammatori e antiiperuricemici. Nessuno studio sull'uomo; il rischio descritto è la frode con specie simili.",
   "ecologia": {
-    "habitat": "Fungo ectomicorrizico ipogeo; ascocarpi sotterranei, in aree prive di vegetazione dette «brûlé».",
+    "habitat": "Fungo ectomicorrizico ipogeo; ascocarpi sotterranei, in aree prive di vegetazione dette «brûlé» (termine francese).",
     "substrato": "Simbionte di Pinus armandii, Quercus aliena e Castanopsis rockii (studi di micorrizazione in serra).",
     "distribuzione": "Asia orientale, Cina sud-occidentale; fattori del suolo studiati in nove siti di Yunnan, Sichuan e Tibet.",
     "coltivazione": "Coltivabile con micorrizazione di piantine di Pinus armandii."
@@ -96,9 +96,9 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Poliketide e due lattami (composti nuovi)",
+        "nome": "Polichetide e due lattami (composti nuovi)",
         "classe": "Composti nuovi",
-        "note": "Il composto 2 riduce NO, ROS, IL-6, TNF-α, COX-2 e iNOS in macrofagi RAW264.7 e inibisce la via PI3K/Akt; effetto antinfiammatorio confermato in zebrafish.",
+        "note": "Il composto 2 riduce NO, ROS, IL-6, TNF-α, COX-2 e iNOS in macrofagi RAW264.7 e inibisce la via PI3K/Akt; effetto antinfiammatorio confermato in zebrafish; lo studio descrive anche un'attività immunosoppressiva.",
         "fonti": [
           "li2024-38097020"
         ]
@@ -140,7 +140,7 @@
         ]
       },
       {
-        "testo": "La tuberindina A aumenta i trasportatori renali OAT1 e ABCG2. Bersagli molecolari: OAT1 (SLC22A6) e ABCG2. Modello: provetta e animale (specie non riportata), composto isolato.",
+        "testo": "La tuberindina A aumenta i trasportatori renali OAT1 e ABCG2. Nessun bersaglio molecolare diretto identificato; marcatori misurati: espressione dei trasportatori OAT1 (SLC22A6) e ABCG2. Modello: provetta e animale (specie non riportata), composto isolato.",
         "fonti": [
           "zhao2022-35699727"
         ]
@@ -156,7 +156,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi trattati con ciclofosfamide: i polisaccaridi TIWP e TIAP ripristinano i linfociti T CD3+ e B CD19+ nel sangue e nella milza e riducono il danno a milza e colon; il microbiota cambia in modo diverso fra i due. Numero e dose non riportati.",
+        "sintesi": "Topi senza tumore trattati con ciclofosfamide: i polisaccaridi TIWP e TIAP ripristinano i linfociti T CD3+ e B CD19+ nel sangue e nella milza e riducono il danno a milza e colon; il microbiota cambia in modo diverso fra i due. Numero e dose non riportati.",
         "fonti": [
           "ji2026-42451205"
         ],
@@ -171,21 +171,19 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Ribonucleasi su HepG2 e MCF7; polisaccaridi (TIP) con effetto antiossidante su cellule PC12; composto 2 su macrofagi RAW264.7.",
+        "sintesi": "Ribonucleasi su HepG2 e MCF7: proliferazione ridotta.",
         "fonti": [
-          "xiao2014",
-          "luo2011",
-          "li2024-38097020"
+          "xiao2014"
         ],
         "onco": true
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Polisaccaridi da fermentazione e corpo fruttifero di più specie di Tuber (52 frazioni) con attività su cinque linee tumorali; i dati non sono separati per T. indicum.",
+        "sintesi": "Polisaccaridi (TIP) con effetto antiossidante su cellule PC12; composto 2 su macrofagi RAW264.7.",
         "fonti": [
-          "zhao2014-24272369"
-        ],
-        "onco": true
+          "luo2011",
+          "li2024-38097020"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -220,14 +218,6 @@
     "sintesi": "Nessun dato di tossicità specifico, umano o animale. Il rischio descritto è la frode: specie più economiche vendute come T. indicum o altri tartufi di pregio.",
     "controindicazioni": [
       {
-        "testo": "Rischio di frode e di scambio di specie, riconoscibile con NMR, aromi e proteomica.",
-        "fonti": [
-          "krosser2021",
-          "mix2023",
-          "strojnik2020"
-        ]
-      },
-      {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
         "fonti": []
       }
@@ -239,7 +229,7 @@
         "fonti": []
       }
     ],
-    "note": "Contaminazione (non effetti avversi): cadmio e piombo sono descritti in tartufi durante la conservazione, senza quantità nel riassunto (zhang2024). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Rischio di frode e di scambio di specie, riconoscibile con NMR, aromi e proteomica (krosser2021, mix2023, strojnik2020). Contaminazione (non effetti avversi): uno studio sulla conservazione a freddo riporta un effetto negativo di cadmio e piombo sulla produzione di specie reattive dell'ossigeno nei tartufi, senza quantità (zhang2024). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "polisaccaridi",

@@ -9,22 +9,23 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Lichene (simbiosi di fungo e alga). Gli studi su Usnea in generale, sul solo acido usnico o con estratti non separati per specie non sono attribuiti a U. barbata. I campioni degli studi romeni vengono dai monti Călimani (luogo di raccolta, non distribuzione della specie). Uno studio sull'estratto in olio di girasole su pollame è di uso veterinario.",
+  "notaTassonomica": "Lichene (simbiosi di fungo e alga). Gli studi su Usnea in generale, sul solo acido usnico o con estratti non separati per specie non sono attribuiti a U. barbata. I campioni degli studi romeni vengono dai monti Călimani (luogo di raccolta, non distribuzione della specie).",
   "fontiNota": [
+    "bazarnova2018",
+    "chen2025-38904414",
+    "devkota2017",
+    "dobrescu1993",
+    "guo2008",
+    "ingolfsdottir2002",
+    "kwong2020",
+    "luzina2018",
     "popovici2022d",
     "popovici2022e",
-    "guo2008",
-    "chen2025-38904414",
-    "kwong2020",
     "sepahvand2021",
-    "ingolfsdottir2002",
-    "luzina2018",
-    "bazarnova2018",
-    "zugic2016",
     "shahrajabian2024",
-    "devkota2017"
+    "zugic2016"
   ],
-  "sintesi": "Lichene barbuto citato nella tradizione popolare romena come antibiotico. Gli studi sono preclinici: estratti con attività antimicrobica e antiossidante, un estratto in olio di canola che induce stress ossidativo e arresto del ciclo cellulare in cellule di carcinoma orale in provetta, e uno studio sugli animali degli anni Novanta su tossicità e attività antinfiammatoria. L'acido usnico, composto principale, è associato a epatotossicità. Nessuno studio sull'uomo.",
+  "sintesi": "Lichene citato nella tradizione popolare romena, in fonti di seconda mano, per l'acido usnico ad azione antibiotica. Gli studi sono preclinici: estratti con attività antimicrobica e antiossidante, un estratto in olio di canola che induce stress ossidativo e arresto del ciclo cellulare in cellule di carcinoma orale in provetta, e uno studio sugli animali degli anni Novanta su tossicità e attività antinfiammatoria. L'acido usnico, composto principale, è associato a epatotossicità. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Non descritto nei riassunti letti.",
@@ -44,7 +45,7 @@
   "tradizioni": [
     {
       "tradizione": "europea",
-      "sintesi": "Medicina popolare romena: l'acido usnico è indicato come antibiotico ad ampio spettro e il lichene ha nomi popolari (traducibili «barba d'orso», «forfora degli alberi»); è citata un'indicazione del 1929, ma il testo originale non è stato letto. Certezza bassa. Usi di «Usnea» in generale (Iran, Nepal) non sono attribuiti a questa specie.",
+      "sintesi": "Medicina popolare romena: nel 1929 il lichene era fra le piante con nomi popolari («Bear's beard», «Trees' dandruff», «Woman's long hair» nella traduzione inglese del riassunto); testi romeni successivi lo dicono contenitore di acido usnico, sostanza ad ampio spettro antibiotico. Testi originali non letti. Certezza bassa. Usi di «Usnea» in generale (Iran, Nepal) non sono attribuiti a questa specie.",
       "usi": []
     }
   ],
@@ -89,7 +90,7 @@
         "onco": true
       },
       {
-        "testo": "Acido usnico ed estratti inducono apoptosi e danno al DNA, con aumento dei ROS, in cellule ematiche umane di un donatore sano a concentrazioni alte. Nessun bersaglio molecolare identificato. Modello: provetta.",
+        "testo": "Acido usnico purificato ed estratti, saggiati separatamente, inducono apoptosi e danno al DNA, con aumento dei ROS, in cellule ematiche umane di un donatore sano a concentrazioni alte. Nessun bersaglio molecolare identificato. Modello: provetta. È un meccanismo di tossicità, non terapeutico.",
         "fonti": [
           "popovici2021"
         ]
@@ -98,21 +99,21 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi e ratti con estratti idroalcolici: DL50 per via intraperitoneale 22,53 g di materiale per kg e per via endovenosa 7,43 g/kg; per os nessuna mortalità fino a 32 g/kg; attività antinfiammatoria, analgesica e antipiretica paragonabile a farmaci di riferimento. Numero di animali e dosi terapeutiche non riportati (1993).",
+        "sintesi": "Topi e ratti con estratti idroalcolici: DL50 per via intraperitoneale 22,53 g di materiale per kg e per via endovenosa 7,43 g/kg; per os nessuna mortalità fino a 32 g/kg; attività antinfiammatoria, analgesica e antipiretica paragonabile a farmaci di riferimento. Numero di animali e dosi terapeutiche non riportati (1993). Lo stesso studio saggia anche U. hirta.",
         "fonti": [
           "dobrescu1993"
         ]
       },
       {
-        "tipo": "animale",
-        "sintesi": "Pollame con isolati clinici di Enterococcus faecalis: attività antibatterica dell'estratto in olio di girasole, potenziata dai sali di zinco. Uso veterinario.",
+        "tipo": "in-vitro",
+        "sintesi": "Isolati di Enterococcus faecalis e altri batteri da pollame: attività antibatterica dell'estratto in olio di girasole, potenziata dai sali di zinco (prova di diffusione su agar).",
         "fonti": [
           "basiouni2020"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule CLS-354 con estratto in olio di canola e film orali mucoadesivi: stress ossidativo e arresto in G0/G1; tossicità preliminare su Artemia salina.",
+        "sintesi": "Cellule CLS-354 con estratto in olio di canola e con film orali contenenti estratto secco in acetone: stress ossidativo e arresto in G0/G1; tossicità preliminare su Artemia salina.",
         "fonti": [
           "popovici2022a",
           "popovici2022b",
@@ -122,7 +123,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Attività antibatterica per diffusione su disco contro S. aureus, S. pneumoniae, P. aeruginosa e K. pneumoniae (resistente); attività antiossidante (DPPH IC50 0,942 mg/mL contro 1,361 dell'olio di canola da solo); estratti secchi su Bacillus subtilis e Pseudomonas fluorescens.",
+        "sintesi": "Attività antibatterica per diffusione su disco contro S. aureus, S. pneumoniae, P. aeruginosa e K. pneumoniae (esito sul ceppo resistente non chiaro nel riassunto); attività antiossidante (DPPH IC50 0,942 mg/mL contro 1,361 dell'olio di canola da solo); estratti secchi su Bacillus subtilis e Pseudomonas fluorescens.",
         "fonti": [
           "popovici2022e",
           "popovici2022d",
@@ -171,12 +172,6 @@
         ]
       },
       {
-        "testo": "Allergia da contatto: un test cutaneo su 48 pazienti con dermatite da Frullania ha dato positività a Usnea (genere, non specie) con acido d-usnico ed evernico come allergeni principali.",
-        "fonti": [
-          "goncalo1987"
-        ]
-      },
-      {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
         "fonti": []
       }
@@ -184,20 +179,14 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Epatotossicità da integratori con acido usnico: oltre 20 segnalazioni alla FDA dal 2000 e avvertimento del 2001 per il prodotto LipoKinetix; dato riferito ai prodotti con acido usnico.",
+        "testo": "Epatotossicità da integratori con acido usnico: oltre 20 segnalazioni alla FDA dal 2000 e avvertimento del 2001 per il prodotto LipoKinetix; dato riferito a integratori con acido usnico purificato, non a preparati di U. barbata.",
         "fonti": [
           "guo2008",
           "kwong2020"
         ]
-      },
-      {
-        "testo": "Genotossicità in vitro a concentrazioni alte su cellule ematiche umane (danno al DNA e apoptosi); non verificata in vivo.",
-        "fonti": [
-          "popovici2021"
-        ]
       }
     ],
-    "note": "Tossicità acuta nei roditori: per os nessuna mortalità fino a 32 g di materiale per kg con estratti idroalcolici (1993); non è una dose terapeutica. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Dato di provetta: acido usnico ed estratti danneggiano il DNA di cellule ematiche umane a concentrazioni alte (popovici2021). Allergia da contatto: un test cutaneo su 48 pazienti con dermatite da Frullania ha dato positività a Usnea (genere, non specie), con acido d-usnico ed evernico come allergeni principali (goncalo1987). Tossicità acuta nei roditori: per os nessuna mortalità fino a 32 g di materiale per kg con estratti idroalcolici (1993); non è una dose terapeutica. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "lichene",
