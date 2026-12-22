@@ -17,7 +17,8 @@
   "notaTassonomica": "Molti studi usano il nome Pycnoporus cinnabarinus e solo sei record PubMed usano Trametes cinnabarina. P. sanguineus è un'altra specie, già schedata, e i suoi dati non sono attribuiti qui. La letteratura riguarda soprattutto gli enzimi (lacasi, glicossal ossidasi) e la biotecnologia.",
   "fontiNota": [
     "li1999",
-    "daou2017"
+    "daou2017",
+    "levasseur2014"
   ],
   "sintesi": "Fungo del legno dal carpoforo arancio-rosso, pigmentato dalla cinnabarina. La letteratura è soprattutto sugli enzimi. I dati medici sono pochi e di provetta: la cinnabarina e altri composti purificati hanno mostrato attività antitumorale e l'estratto etanolico è citotossico su cellule di carcinoma del colon. Nessuno studio sull'uomo e nessuna tradizione.",
   "ecologia": {
@@ -46,8 +47,7 @@
     "Nomi comuni in italiano, inglese, cinese e giapponese non trovati; autorità da confermare.",
     "Studi sull'uomo: nessuno.",
     "Oncologia: solo provetta su estratti e composti purificati, con linee e dosi spesso non specificate nei riassunti.",
-    "Meccanismi: nessun bersaglio molecolare dei composti antitumorali o antimicrobici è nominato nei riassunti letti.",
-    "Ordine dei valori IC50 su Caco-2 e HT-29 (81 e 31 µg/mL) incongruente con la frase del riassunto: da verificare."
+    "Meccanismi: nessun bersaglio molecolare dei composti antitumorali o antimicrobici è nominato nei riassunti letti."
   ],
   "ricerca": {
     "composti": [
@@ -90,9 +90,36 @@
           "judzentiene2025"
         ],
         "onco": true
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Acido cinnabarinico",
+        "classe": "Fenossazinoni",
+        "note": "Pigmento rosso che si accumula nei corpi fruttiferi e nelle colture liquide; si forma quando la laccasi secreta dal fungo ossida l'acido 3-idrossiantranilico. La sua formazione è necessaria all'attività antibatterica del liquido di coltura.",
+        "fonti": [
+          "eggert1997a"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi",
+        "classe": "Enzima (ossidoreduttasi)",
+        "note": "Enzima extracellulare molto stabile, centrale nella produzione del pigmento e usato in biotecnologia per sintesi e trasformazioni (derivati dell'1-aminobenzotriazolo, trasformazione del triclosan). Dati su enzima purificato, non sul fungo.",
+        "fonti": [
+          "eggert1997a",
+          "hahn2010",
+          "hundt2000"
+        ]
       }
     ],
-    "meccanismi": [],
+    "meccanismi": [
+      {
+        "testo": "L'acido cinnabarinico, formato dalla laccasi del fungo a partire dall'acido 3-idrossiantranilico, spiega l'attività antibatterica del liquido di coltura (massima su Gram-positivi del genere Streptococcus). Bersagli molecolari: nessun bersaglio nell'ospite o nel batterio identificato; la laccasi è l'enzima che produce il pigmento. Modello: provetta (liquido di coltura e pigmento sintetizzato con laccasi purificata).",
+        "fonti": [
+          "eggert1997a"
+        ]
+      }
+    ],
     "studi": [
       {
         "tipo": "in-vitro",
@@ -104,7 +131,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto etanolico su Caco-2 e HT-29 (carcinoma del colon): citotossico, con IC50 di 81 e 31 µg/mL (ordine da verificare); il riassunto indica come più promettenti gli estratti di altre due specie.",
+        "sintesi": "Estratto etanolico su Caco-2 e HT-29 (carcinoma del colon): citotossico, con IC50 di 81 e 31 µg/mL (81 su Caco-2 e 31 su HT-29, come nel riassunto); il riassunto indica come più promettenti gli estratti di altre due specie.",
         "fonti": [
           "doskocil2016"
         ],
@@ -130,6 +157,27 @@
         "fonti": [
           "judzentiene2025"
         ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Liquido di coltura concentrato: inibizione di diversi batteri, più forte sui Gram-positivi che sui Gram-negativi, massima su Streptococcus; attività quasi identica a quella dell'acido cinnabarinico sintetizzato con laccasi purificata.",
+        "fonti": [
+          "eggert1997a"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Derivati dell'azolo 1-aminobenzotriazolo ottenuti con la laccasi del fungo (e di Myceliophthora thermophila): attività antibatterica, antifungina e citotossica bassa ma superiore ai reagenti di partenza. È un dato di biotecnologia, non sul fungo.",
+        "fonti": [
+          "hahn2010"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Trasformazione del triclosan da parte del fungo: i prodotti hanno citotossicità e attività microbicida inferiori al triclosan. Dato di bonifica ambientale, non medicinale.",
+        "fonti": [
+          "hundt2000"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -148,6 +196,7 @@
       "Tutte le fonti sono lette solo come riassunto.",
       "La maggior parte della letteratura riguarda enzimi e biotecnologie (vanillina, pigmenti, bonifica), non il fungo come medicinale.",
       "Gli enzimi (lacasi, glicossal ossidasi) sono proteine purificate o ricombinanti e non il fungo intero.",
+      "Decine di studi riguardano enzimi, biotrasformazioni (vanillina, p-idrossibenzaldeide, HMF) e genoma, senza dati medici; per questo non sono schedati uno a uno (revisione sui glicossal ossidasi e genoma citati nelle note).",
       "La ricerca sulla cinnabarina con una domanda dedicata non è stata completata."
     ]
   },

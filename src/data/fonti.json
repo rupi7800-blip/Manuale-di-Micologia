@@ -34687,5 +34687,45 @@
     "pmid": "39826973",
     "verifica": "pubmed",
     "id": "medina2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Eggert C. Laccase-catalyzed formation of cinnabarinic acid is responsible for antibacterial activity of Pycnoporus cinnabarinus. Microbiol Res. 1997;152(3):315-8.",
+    "anno": "1997",
+    "doi": "10.1016/S0944-5013(97)80046-8",
+    "pmid": "9352667",
+    "verifica": "pubmed",
+    "id": "eggert1997a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hahn V, Mikolasch A, Wende K, Bartrow H, Lindequist U, Schauer F. Derivatization of the azole 1-aminobenzotriazole using laccase of Pycnoporus cinnabarinus and Myceliophthora thermophila: influence of methanol on the reaction and biological evaluation of the derivatives. Biotechnol Appl Biochem. 2010;56(2):43-8.",
+    "anno": "2010",
+    "doi": "10.1042/BA20100078",
+    "pmid": "20441569",
+    "verifica": "pubmed",
+    "id": "hahn2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hundt K, Martin D, Hammer E, Jonas U, Kindermann MK, Schauer F. Transformation of triclosan by Trametes versicolor and Pycnoporus cinnabarinus. Appl Environ Microbiol. 2000;66(9):4157-60.",
+    "anno": "2000",
+    "doi": "10.1128/AEM.66.9.4157-4160.2000",
+    "pmid": "10966448",
+    "verifica": "pubmed",
+    "id": "hundt2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Levasseur A, Lomascolo A, Chabrol O, Ruiz-Dueñas FJ, Boukhris-Uzan E, Piumi F, et al. The genome of the white-rot fungus Pycnoporus cinnabarinus: a basidiomycete model with a versatile arsenal for lignocellulosic biomass breakdown. BMC Genomics. 2014;15:486.",
+    "anno": "2014",
+    "doi": "10.1186/1471-2164-15-486",
+    "pmid": "24942338",
+    "verifica": "pubmed",
+    "id": "levasseur2014"
   }
 ]
