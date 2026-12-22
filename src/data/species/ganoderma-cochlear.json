@@ -1,0 +1,297 @@
+{
+  "nomeScientifico": "Ganoderma cochlear",
+  "autoreTassonomico": "(Blume & T. Nees) Bres.",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Un riassunto indica che per morfologia G. cochlear è identico a G. sinense, con lo stipite situato sul retro del cappello: la relazione tassonomica non è risolta nei riassunti letti. Per questo i dati sono attribuiti solo agli studi che citano G. cochlear; la scheda di G. sinense resta separata. Tre casi clinici di epatotossicità da Ganoderma riguardano G. lingzhi o G. lucidum e non sono attribuiti a questa specie.",
+  "fontiNota": [
+    "yu2022-35609755"
+  ],
+  "sintesi": "Specie del genere Ganoderma di cui la letteratura riguarda quasi solo la chimica: una grande famiglia di meroterpenoidi (cochlearine, cochlearoidi, gancochlearoli, ganomicine) e di triterpenoidi isolati dai corpi fruttiferi. In provetta e nel topo alcuni composti agiscono su bersagli precisi: il meroterpenoide Z16b stabilizza il recettore della rianodina RyR2 e previene l'aritmia in un modello murino; la ganomicina C blocca i canali del calcio Cav3.1 e Cav3.2 e attenua dolore e crisi di assenza nel topo; un altro composto lega il recettore FPR2. Numerosi composti sono citotossici su linee tumorali e riducono la fibronectina in cellule renali. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Non documentato nei riassunti letti.",
+    "substrato": "Non documentato nei riassunti letti.",
+    "distribuzione": "Non documentata nei riassunti letti; è citato tra le specie di Ganoderma studiate.",
+    "coltivazione": "Non documentata nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di tutti i composti isolati negli studi letti; un riassunto cita anche le spore nell'uso tradizionale."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Un riassunto di studio etnofarmacologico riferisce che corpi fruttiferi e spore sono usati tradizionalmente per calmare, migliorare il sonno, contro i disturbi della memoria, contro l'invecchiamento e per prolungare la vita; un altro riassunto lo definisce un noto fungo della medicina tradizionale cinese con effetti sul sistema nervoso. Il testo di origine, la preparazione e la dose non sono indicati (certezza bassa).",
+      "usi": [],
+      "fonti": [
+        "yu2022-35609755",
+        "dong2025"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in testi classici (Shennong Bencao Jing, Bencao Gangmu, kampo, Donguibogam) nei riassunti letti; l'unico riferimento tradizionale è un riassunto senza testo di origine.",
+    "Oncologia: solo citotossicità in linee cellulari (IC50 micromolari); nessuno studio sull'animale con tumore né sull'uomo.",
+    "Studi sull'uomo: nessuno.",
+    "Nomi comuni in tutte le lingue: non confermati. Ecologia, distribuzione e coltivazione: non documentate nei riassunti letti.",
+    "Sicurezza: nessun dato di tossicità, controindicazioni o interazioni della specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Meroterpenoidi (cochlearine, cochlearoidi, gancochlearoli, ganomicine, ganocochlearcine)",
+        "classe": "Meroterpenoidi",
+        "note": "Famiglia di composti più studiata della specie, spesso isolata come coppie di enantiomeri o dimeri. Attività in provetta: inibizione di COX-2, citotossicità, riduzione della fibronectina in cellule renali, attività antiossidante, inibizione dell'alfa-glucosidasi.",
+        "fonti": [
+          "peng2018",
+          "qin2018",
+          "fang2023",
+          "qin2022b",
+          "qin2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Z16b",
+        "classe": "Meroterpenoide",
+        "note": "Stabilizzatore del recettore RyR2; IC50 3,2 µM sulla frequenza delle scintille di calcio in cardiomiociti di topo con mutazione R2474S.",
+        "fonti": [
+          "wan2022"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ganomicina C",
+        "classe": "Meroterpenoide",
+        "note": "Il più potente tra otto meroterpenoidi come inibitore dei canali del calcio a bassa soglia, con selettività circa cinque volte maggiore per Cav3.1 e Cav3.2 rispetto a Cav3.3.",
+        "fonti": [
+          "dong2025"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi (fornicatine, cochlati, ganodercocleari, ganorbifati)",
+        "classe": "Triterpenoidi",
+        "note": "Riducono ALT e AST in cellule HepG2 trattate con H2O2; antinfiammatori e antifibrosi renale in provetta; i ganorbifati hanno attività neurotrofica su cellule PC12.",
+        "fonti": [
+          "peng2014-24559087",
+          "zhang2025-40233858",
+          "yu2022-35609755"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Alcaloidi (ganocochlearine)",
+        "classe": "Alcaloidi",
+        "note": "Riducono la sovrapproduzione di fibronectina in cellule renali in provetta.",
+        "fonti": [
+          "wang2017-27894905"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "2,5-diidrossiacetofenone",
+        "classe": "Fenoli",
+        "note": "Inibisce la produzione di melanina nel pesce zebra (riassunto: efficace e sicuro nello studio).",
+        "fonti": [
+          "ning2025"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli prenilati (cochlearoli, cochlearoidi)",
+        "classe": "Fenoli",
+        "note": "Attività antiossidante in saggi di cattura dei radicali.",
+        "fonti": [
+          "peng2015-25308666"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il meroterpenoide Z16b stabilizza il canale RyR2 del calcio cardiaco: forma legami a idrogeno con Arg626, His1670 e Gln2126 e mantiene una conformazione stretta tra dominio amminoterminale e dominio centrale. Bersagli molecolari: recettore della rianodina RyR2. Modello: cardiomiociti di topo, miociti umani derivati da cellule staminali pluripotenti indotte e topi (composto isolato, non il fungo).",
+        "fonti": [
+          "wan2022"
+        ]
+      },
+      {
+        "testo": "La ganomicina C inibisce i canali del calcio a bassa soglia. Bersagli molecolari: Cav3.1 e Cav3.2 (selettività circa cinque volte maggiore rispetto a Cav3.3). Modello: neuroni isolati, fette di tessuto e topi (composto isolato). I cochlearoidi e le cochlearine inibiscono Cav3.1 in provetta, con selettività rispetto a Cav1.2, Cav2.1, Cav2.2 e hERG.",
+        "fonti": [
+          "dong2025",
+          "zhou2015-26024438"
+        ]
+      },
+      {
+        "testo": "Il composto 18, ottenuto dalla specie, lega il recettore FPR2 e ne cambia la conformazione, bloccando il segnale del suo agonista. Bersagli molecolari: recettore dei peptidi formilati FPR2; marcatori misurati: produzione di superossido e chemiotassi (ridotte). Modello: provetta (composto isolato; il valore di IC50 è giudicato non ottimale dagli autori).",
+        "fonti": [
+          "wang2020-32265709"
+        ]
+      },
+      {
+        "testo": "Gancochlearoli e altri meroterpenoidi inibiscono enzimi in provetta. Bersagli molecolari: COX-2 (inibizione sotto 10 µM per i gancochlearoli A e B), iNOS, N-acetiltransferasi ((+)-gancochlearol C, IC50 5,29 µM), alfa-glucosidasi. Modello: provetta, composti isolati.",
+        "fonti": [
+          "qin2020a",
+          "sura2023",
+          "cheng2018",
+          "fang2023"
+        ]
+      },
+      {
+        "testo": "Meroterpenoidi, triterpenoidi e alcaloidi isolati riducono la sovrapproduzione di fibronectina in cellule renali; i ganorbifati stimolano la crescita dei neuriti in cellule PC12 e aumentano GAP-43 (marcatore misurato). Nessun bersaglio molecolare identificato per questi effetti nei riassunti. Modello: provetta.",
+        "fonti": [
+          "wang2016-27765504",
+          "wang2019a-30521858",
+          "wang2017-27894905",
+          "yu2022-35609755"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tachicardia ventricolare polimorfa catecolaminergica (mutazione R2474S): Z16b 0,5 mg/kg per via intraperitoneale in pretrattamento previene l'aritmia in 9 topi su 10 e, dato dopo l'inizio dell'aritmia, la interrompe in 9 su 12. Composto isolato, non il fungo.",
+        "fonti": [
+          "wan2022"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi in quattro modelli di dolore e in un modello di crisi di assenza: la ganomicina C ha mostrato antinocicezione paragonabile a un inibitore sperimentale in tre modelli e ha attenuato le crisi di assenza meglio dell'etosuccimide. Composto isolato; dosi non riportate nel riassunto.",
+        "fonti": [
+          "dong2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Lesione polmonare acuta nel topo: effetto antinfiammatorio di un composto isolato dal fungo (dati del riassunto).",
+        "fonti": [
+          "qin2020b"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Citotossicità di composti isolati su linee tumorali: spirocochlealattone A IC50 7,14 µM su A549; dimeri su MDA-MB-231 con IC50 da 8,18 a 28,18 µM; ganomicina F IC50 19,47 µM su H1975; composti su K562 con IC50 6,68 e 7,68 µM.",
+        "fonti": [
+          "qin2018",
+          "qin2022",
+          "cheng2018",
+          "qin2019"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fibrosi renale: meroterpenoidi e alcaloidi inibiscono la sovrapproduzione di fibronectina in diverse linee di cellule renali.",
+        "fonti": [
+          "wang2016-27765504",
+          "wang2019a-30521858",
+          "wang2017-27894905",
+          "dou2014",
+          "meng2021-33962091",
+          "zhang2020-32450386"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività neurotrofica: otto dei sedici composti isolati a 10 µM stimolano la crescita dei neuriti in cellule PC12; nessun dato sull'uomo.",
+        "fonti": [
+          "yu2022-35609755"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Epatoprotezione: triterpenoidi riducono ALT e AST in cellule HepG2 trattate con H2O2.",
+        "fonti": [
+          "peng2014-24559087"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Due revisioni sul genere Ganoderma (metaboliti secondari; componenti chimici) elencano G. cochlear tra le specie, senza essere dedicate ad essa.",
+        "fonti": [
+          "baby2015",
+          "gong2019"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Un composto isolato (Z16b) previene l'aritmia in un modello murino di tachicardia ventricolare catecolaminergica; nessun dato sull'uomo né sul fungo intero.",
+        "fonti": [
+          "wan2022"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Un composto isolato (ganomicina C) attenua dolore e crisi di assenza nel topo; altri composti stimolano i neuriti in cellule PC12. Nessun dato sull'uomo né sul fungo intero.",
+        "fonti": [
+          "dong2025",
+          "yu2022-35609755"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Composti isolati riducono la fibronectina in cellule renali in provetta; nessun dato sull'animale né sull'uomo.",
+        "fonti": [
+          "wang2016-27765504",
+          "wang2019a-30521858",
+          "wang2017-27894905"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Composti isolati citotossici su linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "qin2018",
+          "qin2022",
+          "cheng2018"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati riguardano composti isolati, non il fungo né un estratto.",
+      "Le dosi dell'animale sono riportate solo in parte (riassunti troncati).",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza sull'uomo; nessuna tossicità documentata per la specie.",
+    "controindicazioni": [
+      {
+        "testo": "Nessuna controindicazione specifica documentata per la specie nei riassunti letti.",
+        "fonti": []
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Il genere Ganoderma è associato a epatotossicità in casi clinici che riguardano G. lingzhi e G. lucidum, non G. cochlear: il rischio di confusione con altre specie e di prodotti in polvere va tenuto presente. Dati di tossicità preclinica (DL50, dose ripetuta) non trovati."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "triterpenoidi",
+    "fenoli"
+  ],
+  "slug": "ganoderma-cochlear"
+}

@@ -1,0 +1,225 @@
+{
+  "nomeScientifico": "Phlebopus portentosus",
+  "autoreTassonomico": "(Berk. & Broome) Boedijn",
+  "famiglia": "Boletinellaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "tropical black bolete",
+      "black bolete"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Specie simili con distribuzione sovrapposta (P. roseus, P. spongiosus, P. hainanensis, nuova specie dell'isola di Hainan) sono distinte: i loro dati non sono attribuiti a P. portentosus, come quelli di P. sulphureus, P. lignicola e P. bruchii. Il riconoscimento tassonomico è rilevante per la sicurezza alimentare.",
+  "fontiNota": [
+    "zhang2015-25344264",
+    "kumla2021",
+    "mei2021",
+    "kumla2020b",
+    "zhang2026-43105468"
+  ],
+  "sintesi": "Boleto tropicale dello Yunnan e della Thailandia settentrionale, unico boleto coltivato su scala industriale e popolare come alimento. Non ha uso tradizionale medicinale documentato. In provetta: dal corpo fruttifero sono stati isolati alcaloidi pirrolici con effetto neuroprotettivo e polisaccaridi con attività ipoglicemizzante su enzimi e cellule epatiche; alcuni composti sono citotossici su linee tumorali e attivi contro virus influenzali. Nessuno studio sull'animale o sull'uomo, nessun dato di tossicità. Gran parte della letteratura è genomica, di conservazione e di freschezza.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico tropicale (Yunnan, Cina; Thailandia settentrionale) con ecologia ambivalente: il genoma mostra segni di simbiosi ectomicorrizica e di vita saprotrofa.",
+    "substrato": "Simbionte facoltativo; in coltivazione cresce su terriccio di copertura. Forma galle fungo-insetto con cocciniglie radicali su radici di oltre 21 specie vegetali.",
+    "distribuzione": "Cina (Yunnan) e Thailandia settentrionale.",
+    "coltivazione": "Coltivato su scala industriale: è l'unico boleto coltivato così. Produce basidiomi anche senza pianta ospite su coltura pura. Il fungo perde qualità a temperatura ambiente e in frigorifero con punto critico al quarto giorno."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di alcaloidi pirrolici e polisaccaridi; consumato come alimento."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo commestibile selvatico popolare nel nord della Thailandia e nello Yunnan; consumato in Cina e Thailandia, senza preparazioni tradizionali descritte (certezza media). Un riassunto lo definisce «edule e medicinale» senza usi, testi o preparazioni specifici (certezza bassa).",
+      "usi": [],
+      "fonti": [
+        "kumla2012",
+        "zhang2015-25344264",
+        "wan2021",
+        "kang2025"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico, nome vernacolare in cinese o giapponese o preparazione tradizionale riscontrati nelle fonti lette.",
+    "Oncologia: solo citotossicità in provetta di composti isolati; nessuno studio sull'animale né sull'uomo.",
+    "Studi sull'uomo e sull'animale: nessuno trovato nelle ricerche condotte; non si può escludere che esistano studi non indicizzati.",
+    "Sicurezza: nessuno studio di tossicità acuta o cronica, allergia o interazioni; una ricerca di sicurezza è stata limitata dai limiti di richieste a PubMed.",
+    "Un riassunto sulle nanoparticelle d'argento è troncato: gli esiti oltre la capacità di eliminare radicali non sono verificati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Alcaloidi pirrolici (fillopine A-C e altri cinque)",
+        "classe": "Alcaloidi",
+        "note": "Sette alcaloidi pirrolici dal corpo fruttifero, tre nuovi; il composto 7 ha effetto neuroprotettivo su cellule SH-SY5Y contro H2O2 e l'inibizione dell'acetilcolinesterasi è stata testata.",
+        "fonti": [
+          "sun2018-29772776"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Boletesine A e B, acido cis-xerocomico e altri (33 metaboliti: 15 alcaloidi, 4 pigmenti dell'acido pulvinico, 14 ergosteroli)",
+        "classe": "Alcaloidi, pigmenti, ergosteroli",
+        "note": "Isolati da P. portentosus e da Butyriboletus roseoflavus. Attività in provetta: neuroprotettiva, citotossica su HeLa (IC50 10,76 µM per il composto 9; 20-30 µM su più linee per il composto 33), antivirale contro influenza A/H3N2 e B (EC50 da 3,6 a 9,6 µM).",
+        "fonti": [
+          "wangZ2025"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride neutro PPP-0A (13,2 kDa)",
+        "classe": "Polisaccaridi",
+        "note": "Galattosio, fucosio, glucosio, mannosio e xilosio (rapporto 62,26:16,96:15,23:4,68:0,87); attività ipoglicemizzante in saggi enzimatici e in cellule HepG2 con insulino-resistenza.",
+        "fonti": [
+          "pan2025"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi estratti con alcali (APBP)",
+        "classe": "Polisaccaridi",
+        "note": "Riducono la digeribilità dell'amido di patata in provetta: l'amido resistente passa da 8,61% a 23,85% con la frazione APBP-80.",
+        "fonti": [
+          "zheng2026"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Geosmina e altri composti volatili",
+        "classe": "Composti volatili",
+        "note": "La geosmina è la principale responsabile dell'odore terroso; i metaboliti cambiano con la conservazione a 4 °C.",
+        "fonti": [
+          "li2023-37457983"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli alcaloidi pirrolici proteggono cellule neuronali SH-SY5Y dal danno da H2O2 e dal peptide amiloide beta 25-35 in provetta; l'inibizione dell'acetilcolinesterasi è stata testata. Bersagli molecolari: acetilcolinesterasi (esito non letto nel riassunto). Modello: provetta, composti isolati.",
+        "fonti": [
+          "sun2018-29772776",
+          "wangZ2025"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride PPP-0A ha attività ipoglicemizzante in saggi enzimatici e in cellule HepG2 con insulino-resistenza. Nessun bersaglio molecolare specifico identificato nel riassunto. Modello: provetta, polisaccaride.",
+        "fonti": [
+          "pan2025"
+        ]
+      },
+      {
+        "testo": "Composti isolati citotossici su linee tumorali (HeLa, SGC7901, PC-3, BEL7402) e attivi contro virus influenzali A/H3N2 e B e coxsackievirus B3. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta, composti isolati.",
+        "fonti": [
+          "wangZ2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaride PPP-0A con attività ipoglicemizzante su enzimi e cellule HepG2 con insulino-resistenza.",
+        "fonti": [
+          "pan2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Alcaloidi pirrolici con effetto neuroprotettivo su cellule SH-SY5Y contro H2O2; altri composti con neuroprotezione, attività antivirale e citotossicità su HeLa, SGC7901, PC-3 e BEL7402.",
+        "fonti": [
+          "sun2018-29772776",
+          "wangZ2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Nanoparticelle d'argento ottenute da un polisaccaride: attività di eliminazione dei radicali liberi (il titolo riporta anche attività antidiabetica, anticancro e antimicrobica, non verificate nel riassunto troncato). Non è un dato sul fungo intero.",
+        "fonti": [
+          "li2024-37918606"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di funghi freschi, secchi, congelati e in salamoia (un anno): attività antiossidante e antibatterica su Gram-positivi e Gram-negativi; nei campioni congelati e secchi l'attività è simile al fresco.",
+        "fonti": [
+          "kumla2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi e digeribilità dell'amido di patata in provetta, senza uso nell'uomo.",
+        "fonti": [
+          "zheng2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride ha attività ipoglicemizzante in saggi enzimatici e in cellule HepG2 in provetta; nessuno studio sull'animale né sull'uomo.",
+        "fonti": [
+          "pan2025"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Alcaloidi pirrolici isolati hanno effetto neuroprotettivo in cellule neuronali in provetta; nessuno studio sull'animale né sull'uomo.",
+        "fonti": [
+          "sun2018-29772776",
+          "wangZ2025"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Composti isolati citotossici su linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "wangZ2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'animale né sull'uomo.",
+      "Tutti i dati biologici sono in provetta e riguardano composti isolati o polisaccaridi, non il fungo intero.",
+      "Gran parte della letteratura è genomica, tassonomica o di conservazione.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Commestibile e coltivato; nessun dato di tossicità. Il rischio concreto è la confusione con specie simili e il rapido deterioramento del fungo.",
+    "controindicazioni": [
+      {
+        "testo": "Il fungo perde qualità rapidamente a temperatura ambiente e in frigorifero: il consumo è raccomandato entro circa 4 giorni dalla raccolta in frigorifero; il rischio microbiologico non è stato studiato.",
+        "fonti": [
+          "kong2025",
+          "wangL2021"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Le fonti sulla sicurezza sono solo tassonomiche, di conservazione e di freschezza: non esistono dati di tossicità, allergia o sicurezza in gravidanza, nei bambini o in chi è in terapia. Rischio di scambio con specie simili di Phlebopus (P. roseus, P. spongiosus, P. hainanensis)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "polisaccaridi"
+  ],
+  "slug": "phlebopus-portentosus"
+}

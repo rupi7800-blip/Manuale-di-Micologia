@@ -33879,5 +33879,733 @@
     "pmid": "25777819",
     "verifica": "pubmed",
     "id": "jeong2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Tello-Salgado I, Martínez-Carrera D, Hernandez-Villegas Q, Montiel-Arcos E, Nava-García E, Urquiza VN, Blancas J, Petlacalco B. Traditional Knowledge and Study of Medicinal Properties of the Weeping Milk Cap Mushroom Lactarius volemus (Agaricomycetes) in México. Int J Med Mushrooms. 2026;28(4):97-105.",
+    "anno": "2026",
+    "doi": "10.1615/IntJMedMushrooms.2025062397",
+    "pmid": "41915575",
+    "verifica": "pubmed",
+    "id": "tellosalgado2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Khaund P, Joshi SR. DNA barcoding of wild edible mushrooms consumed by the ethnic tribes of India. Gene. 2014;550(1):123-30.",
+    "anno": "2014",
+    "doi": "10.1016/j.gene.2014.08.027",
+    "pmid": "25130907",
+    "verifica": "pubmed",
+    "id": "khaund2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang YY, Yu JJ, Huang J, Liu DM, Liang MH. Structural characterization of a novel Lactarius volemus Fr. polysaccharide and its immunity activity in BALB/c mice. RSC Adv. 2020;10(51):30254-30264.",
+    "anno": "2020",
+    "doi": "10.1039/d0ra05176d",
+    "pmid": "35516011",
+    "verifica": "pubmed",
+    "id": "huang2020-35516011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu H, Zhang T, Zhou Z, Gao T, Zhao R, Chen L. Polysaccharides from Lactarius volemus Fr. ameliorate high-fat and high-fructose diet induced metabolic disorders and intestinal barrier dysfunction. Int J Biol Macromol. 2025;287:138341.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2024.138341",
+    "pmid": "39638176",
+    "verifica": "pubmed",
+    "id": "xu2025-39638176"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhong RF, Yang JJ, Geng JH, Chen J. Structural characteristics, anti-proliferative and immunomodulatory activities of a purified polysaccharide from Lactarius volemus Fr. Int J Biol Macromol. 2021;192:967-977.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2021.10.049",
+    "pmid": "34655586",
+    "verifica": "pubmed",
+    "id": "zhong2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shi R, He Y, Wang Q, Cai J, Gantumur MA, Jiang Z. Insight into the physicochemical characteristics, functionalities and digestion behavior of protein isolate derived from Lactarius volemus (L. volemus): Impacts of microwave-assisted extraction. Food Chem. 2024;431:137070.",
+    "anno": "2024",
+    "doi": "10.1016/j.foodchem.2023.137070",
+    "pmid": "37579611",
+    "verifica": "pubmed",
+    "id": "shi2024-37579611"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shen Q, Sun L, He Z, Xie J, Zhuang Y. Isolation, taste characterization and molecular docking study of novel umami peptides from Lactarius volemus (Fr.). Food Chem. 2023;401:134137.",
+    "anno": "2023",
+    "doi": "10.1016/j.foodchem.2022.134137",
+    "pmid": "36103739",
+    "verifica": "pubmed",
+    "id": "shen2023-36103739"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang S, Gantumur MA, He Y, Bilawal A, Jiang Z, Yang Y. Characterization and comparison of chemical compositions and biological activities of an edible mushroom (Lactarius volemus) of three different sizes. Food Chem. 2025;464(Pt 2):141690.",
+    "anno": "2025",
+    "doi": "10.1016/j.foodchem.2024.141690",
+    "pmid": "39476584",
+    "verifica": "pubmed",
+    "id": "zhang2025-39476584"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yaoita Y, Ono H, Kikuchi M. A new norsesquiterpenoid from Russula delica Fr. Chem Pharm Bull (Tokyo). 2003;51(8):1003-5.",
+    "anno": "2003",
+    "doi": "10.1248/cpb.51.1003",
+    "pmid": "12913246",
+    "verifica": "pubmed",
+    "id": "yaoita2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Yaoita Y, Kikuchi M, Machida K. Terpenoids and sterols from some Japanese mushrooms. Nat Prod Commun. 2014;9(3):419-26.",
+    "anno": "2014",
+    "pmid": "24689228",
+    "verifica": "pubmed",
+    "id": "yaoita2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yaltirak T, Aslim B, Ozturk S, Alli H. Antimicrobial and antioxidant activities of Russula delica Fr. Food Chem Toxicol. 2009;47(8):2052-6.",
+    "anno": "2009",
+    "doi": "10.1016/j.fct.2009.05.029",
+    "pmid": "19481130",
+    "verifica": "pubmed",
+    "id": "yaltirak2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao S, Zhao Y, Li S, Zhao J, Zhang G, Wang H, et al. A novel lectin with highly potent antiproliferative and HIV-1 reverse transcriptase inhibitory activities from the edible wild mushroom Russula delica. Glycoconj J. 2010;27(2):259-65.",
+    "anno": "2010",
+    "doi": "10.1007/s10719-009-9274-5",
+    "pmid": "20187295",
+    "verifica": "pubmed",
+    "id": "zhao2010a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao S, Zhao Y, Li S, Zhang G, Wang H, Ng TB. An antiproliferative ribonuclease from fruiting bodies of the wild mushroom Russula delica. J Microbiol Biotechnol. 2010;20(4):693-9.",
+    "anno": "2010",
+    "doi": "10.4014/jmb.0911.11022",
+    "pmid": "20467240",
+    "verifica": "pubmed",
+    "id": "zhao2010b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bayram OF, Marah S, Turkekul I, Ozen T. Phytochemical profile, bioactivity, and molecular docking studies of natural edible mushrooms grown in Tokat and Sivas provinces of Turkey. J Food Sci. 2024;89(9):5928-50.",
+    "anno": "2024",
+    "doi": "10.1111/1750-3841.17292",
+    "pmid": "39138636",
+    "verifica": "pubmed",
+    "id": "bayram2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kalogeropoulos N, Yanni AE, Koutrotsios G, Aloupi M. Bioactive microconstituents and antioxidant properties of wild edible mushrooms from the island of Lesvos, Greece. Food Chem Toxicol. 2013;55:378-85.",
+    "anno": "2013",
+    "doi": "10.1016/j.fct.2013.01.010",
+    "pmid": "23354393",
+    "verifica": "pubmed",
+    "id": "kalogeropoulos2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Aloupi M, Koutrotsios G, Koulousaris M, Kalogeropoulos N. Trace metal contents in wild edible mushrooms growing on serpentine and volcanic soils on the island of Lesvos, Greece. Ecotoxicol Environ Saf. 2012;78:184-94.",
+    "anno": "2012",
+    "doi": "10.1016/j.ecoenv.2011.11.018",
+    "pmid": "22172519",
+    "verifica": "pubmed",
+    "id": "aloupi2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang CX, He MX, Cao Y, Liu J, Gao F, Wang WB, et al. Fungus-insect gall of Phlebopus portentosus. Mycologia. 2015;107(1):12-20.",
+    "anno": "2015",
+    "doi": "10.3852/13-267",
+    "pmid": "25344264",
+    "verifica": "pubmed",
+    "id": "zhang2015-25344264"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kumla J, Suwannarach N, Tanruean K, Lumyong S. Comparative Evaluation of Chemical Composition, Phenolic Compounds, and Antioxidant and Antimicrobial Activities of Tropical Black Bolete Mushroom Using Different Preservation Methods. Foods. 2021;10(4):781.",
+    "anno": "2021",
+    "doi": "10.3390/foods10040781",
+    "pmid": "33916446",
+    "verifica": "pubmed",
+    "id": "kumla2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Mei Y, Liu CY, Li SH, Guerin-Laguette A, et al. Phlebopus roseus, a new edible bolete from China, is associated with insects and plants. Mycologia. 2021;113(1):33-42.",
+    "anno": "2021",
+    "doi": "10.1080/00275514.2020.1816781",
+    "pmid": "33337985",
+    "verifica": "pubmed",
+    "id": "mei2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Kumla J, Suwannarach N, Lumyong S. A New Report on Edible Tropical Bolete, Phlebopus spongiosus in Thailand and Its Fruiting Body Formation without the Need for a Host Plant. Mycobiology. 2020;48(4):263-275.",
+    "anno": "2020",
+    "doi": "10.1080/12298093.2020.1784592",
+    "pmid": "32952409",
+    "verifica": "pubmed",
+    "id": "kumla2020b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zhang SQ, Wang C, Zhang X, Deng H, et al. The cultivable bolete genus Phlebopus (Boletinellaceae, Boletales) in China: A new species and revised accounts of two known taxa. MycoKeys. 2026;143:235-257.",
+    "anno": "2026",
+    "doi": "10.3897/mycokeys.143.213268",
+    "pmid": "43105468",
+    "verifica": "pubmed",
+    "id": "zhang2026-43105468"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kumla J, Bussaban B, Suwannarach N, Lumyong S. Basidiome formation of an edible wild, putatively ectomycorrhizal fungus, Phlebopus portentosus without host plant. Mycologia. 2012;104(3):597-603.",
+    "anno": "2012",
+    "doi": "10.3852/11-074",
+    "pmid": "22453121",
+    "verifica": "pubmed",
+    "id": "kumla2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wan JN, Li Y, Guo T, Ji GY. Whole-Genome and Transcriptome Sequencing of Phlebopus portentosus Reveals Its Associated Ectomycorrhizal Niche and Conserved Pathways Involved in Fruiting Body Development. Front Microbiol. 2021;12:732458.",
+    "anno": "2021",
+    "doi": "10.3389/fmicb.2021.732458",
+    "pmid": "34659161",
+    "verifica": "pubmed",
+    "id": "wan2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kang Z, Yuan X, Zhang C, Wang Y, Li L, Zheng Y, et al. Genomic and Multi-Omics Analysis of Phlebopus portentosus: Effects of Cultivation on Secondary Metabolites. J Fungi (Basel). 2025;11(4):323.",
+    "anno": "2025",
+    "doi": "10.3390/jof11040323",
+    "pmid": "40278143",
+    "verifica": "pubmed",
+    "id": "kang2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun Z, Hu M, Sun Z, Zhu N, et al. Pyrrole Alkaloids from the Edible Mushroom Phlebopus portentosus with Their Bioactive Activities. Molecules. 2018;23(5):1198.",
+    "anno": "2018",
+    "doi": "10.3390/molecules23051198",
+    "pmid": "29772776",
+    "verifica": "pubmed",
+    "id": "sun2018-29772776"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Z, Zhou W, He Y, Zhao Z. Bioactive Secondary Metabolites of Two Chinese Edible Boletes, Phlebopus portentosus and Butyriboletus roseoflavus. Molecules. 2025;30(6):1197.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30061197",
+    "pmid": "40141975",
+    "verifica": "pubmed",
+    "id": "wangZ2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pan ZC, Li AZ, Zeng NK, Yang XQ. Structural characteristics and hypoglycemic activity of a polysaccharide from an edible bolete Phlebopus portentosus. Int J Biol Macromol. 2025;308(Pt 3):142587.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.142587",
+    "pmid": "40154713",
+    "verifica": "pubmed",
+    "id": "pan2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng T, Fan Y, Shen X, Xiao Z, et al. Modulation in physicochemical properties and digestibility of potato starch by ethanol-fractionated polysaccharides from Phlebopus portentosus. Int J Biol Macromol. 2026;362:151952.",
+    "anno": "2026",
+    "doi": "10.1016/j.ijbiomac.2026.151952",
+    "pmid": "41967550",
+    "verifica": "pubmed",
+    "id": "zheng2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Li XB, Hu CM, Li CH, Ji GY. LC/MS- and GC/MS-based metabolomic profiling to determine changes in flavor quality and bioactive components of Phlebopus portentosus under low-temperature storage. Front Nutr. 2023;10:1168025.",
+    "anno": "2023",
+    "doi": "10.3389/fnut.2023.1168025",
+    "pmid": "37457983",
+    "verifica": "pubmed",
+    "id": "li2023-37457983"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li HF, Pan ZC, Chen JM, Zeng LX. Green synthesis of silver nanoparticles using Phlebopus portentosus polysaccharide and their antioxidant, antidiabetic, anticancer, and antimicrobial activities. Int J Biol Macromol. 2024;254(Pt 1):127579.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2023.127579",
+    "pmid": "37918606",
+    "verifica": "pubmed",
+    "id": "li2024-37918606"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kong Q, Lin S, Wang R, Chen S. Changes in quality, endogenous enzyme activities, and their relationships during post-harvest storage of Phlebopus portentosus- an edible fungus. Food Chem. 2025;474:143240.",
+    "anno": "2025",
+    "doi": "10.1016/j.foodchem.2025.143240",
+    "pmid": "39923520",
+    "verifica": "pubmed",
+    "id": "kong2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang L, Li J, Li T, Liu H. Method Superior to Traditional Spectral Identification: FT-NIR Two-Dimensional Correlation Spectroscopy Combined with Deep Learning to Identify the Shelf Life of Fresh Phlebopus portentosus. ACS Omega. 2021;6(30):19665-19674.",
+    "anno": "2021",
+    "doi": "10.1021/acsomega.1c02317",
+    "pmid": "34368554",
+    "verifica": "pubmed",
+    "id": "wangL2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bushley KE, Raja R, Jaiswal P, Cumbie JS, Nonogaki M, Boyd AE, et al. The genome of Tolypocladium inflatum: evolution, organization, and expression of the cyclosporin biosynthetic gene cluster. PLoS Genet. 2013;9(6):e1003496.",
+    "anno": "2013",
+    "doi": "10.1371/journal.pgen.1003496",
+    "pmid": "23818858",
+    "verifica": "pubmed",
+    "id": "bushley2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang YJ, Yang XQ, Zhang S, Humber RA, Xu J. Genomic analyses reveal low mitochondrial and high nuclear diversity in the cyclosporin-producing fungus Tolypocladium inflatum. Appl Microbiol Biotechnol. 2017;101(23-24):8517-8531.",
+    "anno": "2017",
+    "doi": "10.1007/s00253-017-8574-0",
+    "pmid": "29034434",
+    "verifica": "pubmed",
+    "id": "zhang2017-29034434"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang X, Feng P, Yin Y, Bushley K, Spatafora JW, Wang C. Cyclosporine Biosynthesis in Tolypocladium inflatum Benefits Fungal Adaptation to the Environment. mBio. 2018;9(5):da-verificare.",
+    "anno": "2018",
+    "doi": "10.1128/mBio.01211-18",
+    "pmid": "30279281",
+    "verifica": "pubmed",
+    "id": "yang2018-30279281"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falah F, Samie A, Mortazavi SA, Danesh A, Yazdi FT, Ramezani M. Bio-synthesis, purification and structural analysis of Cyclosporine-A produced by Tolypocladium inflatum with valorization of agro-industrial wastes. Sci Rep. 2024;14(1):12540.",
+    "anno": "2024",
+    "doi": "10.1038/s41598-024-63110-y",
+    "pmid": "38822034",
+    "verifica": "pubmed",
+    "id": "falah2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Abrol V, Kushwaha M, Mallubhotla S, Jaglan S. Chemical mutagenesis and high throughput media optimization in Tolypocladium inflatum MTCC-3538 leads to enhanced production of cyclosporine A. 3 Biotech. 2022;12(8):158.",
+    "anno": "2022",
+    "doi": "10.1007/s13205-022-03219-x",
+    "pmid": "35814036",
+    "verifica": "pubmed",
+    "id": "abrol2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Senadeera SPD, Wang D, Kim CK, Smith EA, Durrant DE, Alexander PA, et al. Tolypocladamides A-G: Cytotoxic Peptaibols from Tolypocladium inflatum. J Nat Prod. 2022;85(6):1603-1616.",
+    "anno": "2022",
+    "doi": "10.1021/acs.jnatprod.2c00240",
+    "pmid": "35696348",
+    "verifica": "pubmed",
+    "id": "senadeera2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tehan RM, Blount RR, Goold RL, Mattos DR, Spatafora NR, Tabima JF, et al. Tolypocladamide H and the Proposed Tolypocladamide NRPS in Tolypocladium Species. J Nat Prod. 2022;85(5):1363-1373.",
+    "anno": "2022",
+    "doi": "10.1021/acs.jnatprod.2c00153",
+    "pmid": "35500108",
+    "verifica": "pubmed",
+    "id": "tehan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lin J, Niu S, Ding Z, Wang R, Dai Q, Wei W, et al. Isolation and Characterization of Aphidicolin Derivatives from Tolypocladium inflatum. Molecules. 2017;22(7):1168.",
+    "anno": "2017",
+    "doi": "10.3390/molecules22071168",
+    "pmid": "28704971",
+    "verifica": "pubmed",
+    "id": "lin2017-28704971"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lin J, Chen X, Cai X, Yu X, Liu X, Cao Y, et al. Isolation and characterization of aphidicolin and chlamydosporol derivatives from Tolypocladium inflatum. J Nat Prod. 2011;74(8):1798-1804.",
+    "anno": "2011",
+    "doi": "10.1021/np200431k",
+    "pmid": "21812410",
+    "verifica": "pubmed",
+    "id": "lin2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Han H, Peng S, Wang Q, Wang H, Wang P, Li C, et al. Biochemical characterization of a multiple prenyltransferase from Tolypocladium inflatum. Appl Microbiol Biotechnol. 2024;108(1):275.",
+    "anno": "2024",
+    "doi": "10.1007/s00253-024-13113-6",
+    "pmid": "38530470",
+    "verifica": "pubmed",
+    "id": "han2024-38530470"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chiang CY, Chang CH, Tseng TY, Nguyen VAT, Su PY, Truong TTT, et al. Volatile Compounds Emitted by Plant Growth-Promoting Fungus Tolypocladium inflatum GT22 Alleviate Copper and Pathogen Stress. Plant Cell Physiol. 2024;65(2):199-215.",
+    "anno": "2024",
+    "doi": "10.1093/pcp/pcad120",
+    "pmid": "37951591",
+    "verifica": "pubmed",
+    "id": "chiang2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Fadel HHM, Asker MMS, Mahmoud MG, Hamed SR, Lotfy SN. Optimization of the production of roasted-nutty aroma by a newly isolated fungus Tolypocladium inflatum SRH81 and impact of encapsulation on its quality. J Genet Eng Biotechnol. 2022;20(1):159.",
+    "anno": "2022",
+    "doi": "10.1186/s43141-022-00445-x",
+    "pmid": "36418666",
+    "verifica": "pubmed",
+    "id": "fadel2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Engwenyu LR, Anderson AS. A Comprehensive Review of Calcineurin Inhibitors Used for Immunosuppression in Cardiac Transplantation. Handb Exp Pharmacol. 2022;272:27-38.",
+    "anno": "2022",
+    "doi": "10.1007/164_2021_549",
+    "pmid": "34865188",
+    "verifica": "pubmed",
+    "id": "engwenyu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Doutre MS. [Ciclosporin]. Ann Dermatol Venereol. 2002;129(4 Pt 1):392-404.",
+    "anno": "2002",
+    "pmid": "12055538",
+    "verifica": "pubmed",
+    "id": "doutre2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Olarte RA, Menke J, Zhang Y, Sullivan S, Slot JC, Huang Y, et al. Chromosome rearrangements shape the diversification of secondary metabolism in the cyclosporin producing fungus Tolypocladium inflatum. BMC Genomics. 2019;20(1):120.",
+    "anno": "2019",
+    "doi": "10.1186/s12864-018-5399-x",
+    "pmid": "30732559",
+    "verifica": "pubmed",
+    "id": "olarte2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu C, Cao CY, Shi PD, Yang AA, Yang YX, Huang DS, et al. Highly oxygenated chemical constitutes and rearranged derivatives with neurotrophic activity from Ganoderma cochlear. J Ethnopharmacol. 2022;295:115393.",
+    "anno": "2022",
+    "doi": "10.1016/j.jep.2022.115393",
+    "pmid": "35609755",
+    "verifica": "pubmed",
+    "id": "yu2022-35609755"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong D, Quan S, Wu M, Du S, Yan H, Gong Y, et al. Ganomycin C, a Ganoderma Meroterpenoid, Alleviates Pain and Absence Seizures in Mice by Targeting Cav3.1 and Cav3.2 Low-Voltage-Gated Calcium Channels. Phytother Res. 2025 Mar 27; volume e pagine da-verificare (metadati incompleti).",
+    "anno": "2025",
+    "doi": "10.1002/ptr.8486",
+    "pmid": "40148070",
+    "verifica": "pubmed",
+    "id": "dong2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng X, Wang X, Chen L, Yang H, Li L, Lu S, et al. Racemic meroterpenoids from Ganoderma cochlear. Fitoterapia. 2018;127:286-292.",
+    "anno": "2018",
+    "doi": "10.1016/j.fitote.2018.03.005",
+    "pmid": "29540310",
+    "verifica": "pubmed",
+    "id": "peng2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qin FY, Yan YM, Tu ZC, Cheng YX. Meroterpenoid dimers from Ganoderma cochlear and their cytotoxic and COX-2 inhibitory activities. Fitoterapia. 2018;129:167-172.",
+    "anno": "2018",
+    "doi": "10.1016/j.fitote.2018.06.019",
+    "pmid": "29969649",
+    "verifica": "pubmed",
+    "id": "qin2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fang DS, Cheng CR, Qiu MH, Peng XR. Diverse meroterpenoids with α-glucosidase inhibitory activity from Ganoderma cochlear. Fitoterapia. 2023;165:105420.",
+    "anno": "2023",
+    "doi": "10.1016/j.fitote.2022.105420",
+    "pmid": "36586625",
+    "verifica": "pubmed",
+    "id": "fang2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qin FY, Wang DW, Xu T, Zhang BS, Cheng YX. Meroterpenoids containing benzopyran or benzofuran motif from Ganoderma cochlear. Phytochemistry. 2022;199:113184.",
+    "anno": "2022",
+    "doi": "10.1016/j.phytochem.2022.113184",
+    "pmid": "35405148",
+    "verifica": "pubmed",
+    "id": "qin2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qin FY, Xu T, Li YP, Zhang HX, Cai D, Liu LZ, et al. Terminal Cyclohexane-Type Meroterpenoids from the Fruiting Bodies of Ganoderma cochlear. Front Chem. 2021;9:783705.",
+    "anno": "2021",
+    "doi": "10.3389/fchem.2021.783705",
+    "pmid": "34926404",
+    "verifica": "pubmed",
+    "id": "qin2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wan JF, Wang G, Qin FY, Huang DL, Wang Y, Su AL, et al. Z16b, a natural compound from Ganoderma cochlear is a novel RyR2 stabilizer preventing catecholaminergic polymorphic ventricular tachycardia. Acta Pharmacol Sin. 2022;43(9):2340-2350.",
+    "anno": "2022",
+    "doi": "10.1038/s41401-022-00870-1",
+    "pmid": "35190699",
+    "verifica": "pubmed",
+    "id": "wan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng XR, Liu JQ, Wang CF, Li XY, Shu Y, Zhou L, et al. Hepatoprotective effects of triterpenoids from Ganoderma cochlear. J Nat Prod. 2014;77(4):737-743.",
+    "anno": "2014",
+    "doi": "10.1021/np400323u",
+    "pmid": "24559087",
+    "verifica": "pubmed",
+    "id": "peng2014-24559087"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang JB, Li SH, Li ZY, Yan YM, Cheng YX. Triterpenoids from Ganoderma cochlear against inflammation and renal fibrosis. Fitoterapia. 2025;183:106543. (Corrigendum: Fitoterapia 2025;183:106581, PMID 40348639.)",
+    "anno": "2025",
+    "doi": "10.1016/j.fitote.2025.106543",
+    "pmid": "40233858",
+    "verifica": "pubmed",
+    "id": "zhang2025-40233858"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang XL, Dou M, Luo Q, Cheng LZ, Yan YM, Li RT, et al. Racemic alkaloids from the fungus Ganoderma cochlear. Fitoterapia. 2017;116:93-98.",
+    "anno": "2017",
+    "doi": "10.1016/j.fitote.2016.11.011",
+    "pmid": "27894905",
+    "verifica": "pubmed",
+    "id": "wang2017-27894905"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ning M, Liu XC, He M, Peng XR, Qiu MH. 2,5-Dihydroxyphenylethanone: an anti-melanogenic bioactive compound isolated from Ganoderma cochlear. J Enzyme Inhib Med Chem. 2025;40(1):2495364.",
+    "anno": "2025",
+    "doi": "10.1080/14756366.2025.2495364",
+    "pmid": "40302176",
+    "verifica": "pubmed",
+    "id": "ning2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng X, Liu J, Wang C, Han Z, Shu Y, Li X, et al. Unusual prenylated phenols with antioxidant activities from Ganoderma cochlear. Food Chem. 2015;171:251-257.",
+    "anno": "2015",
+    "doi": "10.1016/j.foodchem.2014.08.127",
+    "pmid": "25308666",
+    "verifica": "pubmed",
+    "id": "peng2015-25308666"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou FJ, Nian Y, Yan Y, Gong Y, Luo Q, Zhang Y, et al. Two New Classes of T-Type Calcium Channel Inhibitors with New Chemical Scaffolds from Ganoderma cochlear. Org Lett. 2015;17(12):3082-3085.",
+    "anno": "2015",
+    "doi": "10.1021/acs.orglett.5b01353",
+    "pmid": "26024438",
+    "verifica": "pubmed",
+    "id": "zhou2015-26024438"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang H, Peng X, Ge Y, Zhang S, Wang Z, Fan Y, et al. A Ganoderma-Derived Compound Exerts Inhibitory Effect Through Formyl Peptide Receptor 2. Front Pharmacol. 2020;11:337.",
+    "anno": "2020",
+    "doi": "10.3389/fphar.2020.00337",
+    "pmid": "32265709",
+    "verifica": "pubmed",
+    "id": "wang2020-32265709"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qin FY, Yan YM, Tu ZC, Cheng YX. (±) Gancochlearols A and B: cytotoxic and COX-2 inhibitory meroterpenoids from Ganoderma cochlear. Nat Prod Res. 2020;34(16):2269-2275.",
+    "anno": "2020",
+    "doi": "10.1080/14786419.2018.1531859",
+    "pmid": "30518262",
+    "verifica": "pubmed",
+    "id": "qin2020a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sura MB, Peng YL, Cai D, Cheng YX. COX-2 and iNOS inhibitory epimeric meroterpenoids from Ganoderma cochlear and structure revision of cochlearol Q. Fitoterapia. 2023;164:105390.",
+    "anno": "2023",
+    "doi": "10.1016/j.fitote.2022.105390",
+    "pmid": "36513292",
+    "verifica": "pubmed",
+    "id": "sura2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cheng LZ, Qin FY, Ma XC, Wang SM, Yan YM, Cheng YX. Cytotoxic and N-Acetyltransferase Inhibitory Meroterpenoids from Ganoderma cochlear. Molecules. 2018;23(7):1797.",
+    "anno": "2018",
+    "doi": "10.3390/molecules23071797",
+    "pmid": "30037018",
+    "verifica": "pubmed",
+    "id": "cheng2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang XL, Zhou FJ, Dou M, Yan YM, Wang SM, Di L, et al. Cochlearoids F-K: Phenolic meroterpenoids from the fungus Ganoderma cochlear and their renoprotective activity. Bioorg Med Chem Lett. 2016;26(22):5507-5512.",
+    "anno": "2016",
+    "doi": "10.1016/j.bmcl.2016.10.011",
+    "pmid": "27765504",
+    "verifica": "pubmed",
+    "id": "wang2016-27765504"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang XL, Wu ZH, Di L, Zhou FJ, Yan YM, Cheng YX. Renoprotective meroterpenoids from the fungus Ganoderma cochlear. Fitoterapia. 2019;132:88-93.",
+    "anno": "2019",
+    "doi": "10.1016/j.fitote.2018.12.002",
+    "pmid": "30521858",
+    "verifica": "pubmed",
+    "id": "wang2019a-30521858"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qin FY, Zhang HX, Di QQ, Wang Y, Yan YM, Chen WL, et al. Ganoderma cochlear Metabolites as Probes to Identify a COX-2 Active Site and as in Vitro and in Vivo Anti-Inflammatory Agents. Org Lett. 2020;22(7):2574-2578.",
+    "anno": "2020",
+    "doi": "10.1021/acs.orglett.0c00452",
+    "pmid": "32167308",
+    "verifica": "pubmed",
+    "id": "qin2020b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qin FY, Chen YY, Zhang JJ, Cheng YX. Meroterpenoid Dimers from Ganoderma Mushrooms and Their Biological Activities Against Triple Negative Breast Cancer Cells. Front Chem. 2022;10:888371.",
+    "anno": "2022",
+    "doi": "10.3389/fchem.2022.888371",
+    "pmid": "35592305",
+    "verifica": "pubmed",
+    "id": "qin2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qin FY, Yan YM, Tu ZC, Cheng YX. (±) Cochlearoids N-P: three pairs of phenolic meroterpenoids from the fungus Ganoderma cochlear and their bioactivities. J Asian Nat Prod Res. 2019;21(6):542-550.",
+    "anno": "2019",
+    "doi": "10.1080/10286020.2018.1481052",
+    "pmid": "29985069",
+    "verifica": "pubmed",
+    "id": "qin2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dou M, Di L, Zhou LL, Yan YM, Wang XL, Zhou FJ, et al. Cochlearols A and B, polycyclic meroterpenoids from the fungus Ganoderma cochlear that have renoprotective activities. Org Lett. 2014;16(23):6064-6067.",
+    "anno": "2014",
+    "doi": "10.1021/ol502806j",
+    "pmid": "25402560",
+    "verifica": "pubmed",
+    "id": "dou2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meng XH, Qin FY, Jiang XT, Li Y, Cheng YX. (±)-Gancochlearols J - N, renoprotective meroterpenoids from Ganoderma cochlear. Bioorg Chem. 2021;112:104950.",
+    "anno": "2021",
+    "doi": "10.1016/j.bioorg.2021.104950",
+    "pmid": "33962091",
+    "verifica": "pubmed",
+    "id": "meng2021-33962091"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang JJ, Qin FY, Meng XH, Yan YM, Cheng YX. Renoprotective ganodermaones A and B with rearranged meroterpenoid carbon skeletons from Ganoderma fungi (G. cochlear e G. lucidum). Bioorg Chem. 2020;100:103930.",
+    "anno": "2020",
+    "doi": "10.1016/j.bioorg.2020.103930",
+    "pmid": "32450386",
+    "verifica": "pubmed",
+    "id": "zhang2020-32450386"
   }
 ]

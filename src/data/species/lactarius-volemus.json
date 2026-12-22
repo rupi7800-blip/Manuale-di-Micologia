@@ -1,0 +1,248 @@
+{
+  "nomeScientifico": "Lactarius volemus",
+  "autoreTassonomico": "Fr.",
+  "famiglia": "Russulaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "weeping milk cap"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "In Turchia la popolazione locale lo chiama «Tirmit» (nome riportato nel caso clinico). La famiglia non compare nei riassunti letti: è quella usata dalla classificazione corrente del genere e va confermata. In Italia il nome comune non è confermato dalle fonti.",
+  "fontiNota": [
+    "tellosalgado2026",
+    "karahan2016"
+  ],
+  "sintesi": "Fungo con lattice, ectomicorrizico di bosco, raccolto e mangiato in Messico (Morelos), Turchia, Cina e India nord-orientale. Dati preclinici su polisaccaridi estratti dal corpo fruttifero (un mannano e un eteropolisaccaride): nel topo un polisaccaride migliora i disturbi metabolici da dieta ricca di grassi e fruttosio e la barriera intestinale, un altro stimola la risposta immunitaria; in provetta un polisaccaride frena la proliferazione di due linee tumorali. Sul piano della sicurezza esiste un caso clinico: due persone con dolore addominale, nausea e vomito dopo il consumo, una delle quali con pancreatite acuta e ricovero in terapia intensiva, poi guarite. Il fungo accumula mercurio.",
+  "ecologia": {
+    "habitat": "Boschi e foreste; raccolto in montagna dalla popolazione locale in Turchia e campionato sul suolo forestale in Polonia.",
+    "substrato": "Non descritto nei riassunti letti (un riassunto lo include tra i funghi micorrizici, ma parla del gruppo, non della specie).",
+    "distribuzione": "Segnalato in Cina, Turchia, Polonia, Portogallo nord-orientale, India nord-orientale (Meghalaya) e Messico (Morelos).",
+    "coltivazione": "Non riportata: le fonti parlano di raccolta spontanea."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Cappello e gambo analizzati separatamente per il mercurio; fonte di polisaccaridi, proteine e peptidi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Consumo alimentare tradizionale della comunità di El Salto (Morelos, Messico), dove è la specie con la maggiore importanza culturale nelle interviste (certezza media); uno dei dieci funghi selvatici commestibili venduti nei mercati tradizionali delle tribù del Meghalaya, India (certezza media); consumo ripetuto per anni dalle popolazioni locali in Turchia, senza danni prima dell'episodio descritto (certezza media). Un riassunto lo definisce risorsa fungina commestibile e medicinale in Cina, senza testi, preparazioni o dosi (certezza bassa).",
+      "usi": [],
+      "fonti": [
+        "tellosalgado2026",
+        "khaund2014",
+        "karahan2016",
+        "huang2020-35516011"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, europei o russi nelle fonti lette; solo uso alimentare locale. Il riferimento cinese è generico.",
+    "Oncologia: un solo dato in provetta su un polisaccaride; nessuno studio sull'animale con tumore né sull'uomo.",
+    "Studi sull'uomo: nessuno studio di efficacia; l'unico dato umano di salute è un caso clinico di tossicità.",
+    "Ricerca limitata: PubMed restituisce solo 14 articoli sulla specie, meno dell'obiettivo previsto; fonti lette solo come riassunto. Numero di animali e dosi spesso non riportati.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati. La data dello studio etnobotanico messicano è da verificare (2025 nel DOI, 2026 nei metadati)."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride LVP (mannano)",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare medio 16,842 kDa; struttura descritta come mannano. Studiato nel topo per gli effetti immunologici e metabolici.",
+        "fonti": [
+          "huang2020-35516011",
+          "xu2025-39638176"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride LVF-I",
+        "classe": "Polisaccaridi",
+        "note": "12,894 kDa; composto da fucosio, mannosio, glucosio e galattosio, con catena principale e ramificazioni caratterizzate.",
+        "fonti": [
+          "zhong2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteine isolate e peptidi umami",
+        "classe": "Proteine e peptidi",
+        "note": "Estrazione a microonde: la resa aumenta del 30,00% a 20 minuti e del 47,98% a 60 minuti. Quattro peptidi identificati con soglia di riconoscimento dell'umami tra 0,0625 e 0,250 mg/mL.",
+        "fonti": [
+          "shi2024-37579611",
+          "shen2023-36103739"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici e flavonoidi",
+        "classe": "Polifenoli",
+        "note": "Il corpo fruttifero di dimensione piccola ne contiene di più; valori non riportati nel riassunto.",
+        "fonti": [
+          "zhang2025-39476584"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride LVP, nel topo con dieta ricca di grassi e fruttosio, migliora lipidi, glicemia, resistenza insulinica e steatosi epatica e rinforza la barriera intestinale modificando il microbiota. Nessun bersaglio molecolare identificato nel riassunto. Modello: topo (polisaccaride, dosi non riportate).",
+        "fonti": [
+          "xu2025-39638176"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride LVF-I aumenta in provetta la risposta degli splenociti e la fagocitosi dei macrofagi; marcatori misurati: monossido di azoto, IL-6 e TNF-alfa (aumentati). Nessun bersaglio molecolare identificato. Modello: provetta (cellule di topo).",
+        "fonti": [
+          "zhong2021"
+        ]
+      },
+      {
+        "testo": "Estratti dei corpi fruttiferi inibiscono enzimi in provetta. Bersagli molecolari: alfa-amilasi, alfa-glucosidasi e xantina ossidasi (migliore effetto nel corpo fruttifero piccolo). I peptidi umami sono stati studiati con una simulazione di attacco molecolare sul recettore del gusto T1R3 (previsione al computer, non prova sperimentale). Modello: provetta e calcolo.",
+        "fonti": [
+          "zhang2025-39476584",
+          "shen2023-36103739"
+        ]
+      },
+      {
+        "testo": "Pancreatite acuta dopo il consumo: il meccanismo e la tossina responsabile non sono identificati nel riassunto del caso clinico.",
+        "fonti": [
+          "karahan2016"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico di due persone (marito e moglie) con dolore addominale, nausea e vomito 20 ore dopo il consumo; il marito è stato ricoverato in terapia intensiva con pancreatite acuta, la moglie ha avuto sintomi più lievi; entrambi sono guariti senza esiti. Nessuno studio randomizzato né osservazionale clinico.",
+        "fonti": [
+          "karahan2016"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Studio etnobotanico a El Salto (Morelos, Messico): nelle interviste è la specie con la maggiore importanza culturale. È osservazionale e non misura effetti sulla salute.",
+        "fonti": [
+          "tellosalgado2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi C57BL/6 con dieta ricca di grassi e fruttosio: il polisaccaride LVP riduce iperlipidemia, iperglicemia, resistenza insulinica e steatosi epatica, e migliora barriera intestinale e microbiota. Numero di animali e dosi non riportati.",
+        "fonti": [
+          "xu2025-39638176"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi BALB/c: LVP per via intraperitoneale aumenta in modo dose-dipendente gli indici di timo, milza e fegato e stimola la risposta immunitaria e la fagocitosi. Dosi e numero di animali non riportati.",
+        "fonti": [
+          "huang2020-35516011"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "LVF-I (250-1000 µg/mL) frena la proliferazione delle cellule H1299 (polmone) e MCF-7 (mammella) e stimola splenociti e macrofagi RAW264.7.",
+        "fonti": [
+          "zhong2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto di esemplari messicani: attività antiossidante (DPPH 355,63 µg/mL; ABTS 742,13 µg/mL) e antibatterica con concentrazione minima battericida di 28,94 mg/mL contro E. coli e S. agalactiae.",
+        "fonti": [
+          "tellosalgado2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici: inibizione della perossidazione dei lipidi del 61,44% e attività antimicrobica forte, soprattutto contro E. coli (valori per l'attività DPPH da verificare).",
+        "fonti": [
+          "ozen2011"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti del corpo fruttifero piccolo, medio e grande: il piccolo ha la composizione più ricca e la migliore inibizione di alfa-amilasi, alfa-glucosidasi e xantina ossidasi.",
+        "fonti": [
+          "zhang2025-39476584"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride migliora lipidi, glicemia e steatosi nel topo con dieta ricca di grassi e fruttosio; inibizione di enzimi digestivi in provetta; nessuno studio sull'uomo.",
+        "fonti": [
+          "xu2025-39638176",
+          "zhang2025-39476584"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi stimolano risposta immunitaria e fagocitosi nel topo e in cellule in provetta; nessuno studio sull'uomo.",
+        "fonti": [
+          "huang2020-35516011",
+          "zhong2021"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride frena la proliferazione di due linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "zhong2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio di efficacia sull'uomo.",
+      "Dati su polisaccaridi isolati, non sul fungo intero.",
+      "Dosi e numero di animali non riportati nei riassunti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Specie consumata localmente, ma con un caso clinico di pancreatite acuta dopo il consumo e accumulo di mercurio: non è un fungo di cui indicare un uso.",
+    "controindicazioni": [
+      {
+        "testo": "Mercurio: nel campione polacco il cappello contiene 3,7 mg/kg di sostanza secca e il gambo 1,9 mg/kg, anche su suolo poco contaminato (0,11 mg/kg). Esemplari raccolti vicino a una fonderia possono superare i limiti di assunzione giornaliera.",
+        "fonti": [
+          "falandysz2017"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Pancreatite acuta e sintomi gastrointestinali (dolore addominale, nausea, vomito) a 20 ore dal pasto in un caso clinico di due persone; una in terapia intensiva; entrambe guarite. Tossina non identificata e preparazione non descritta nel riassunto.",
+        "fonti": [
+          "karahan2016"
+        ]
+      }
+    ],
+    "note": "Un solo caso clinico: il nesso causale con il fungo è proposto dagli autori ma non è dimostrato né è noto se dipenda da specie, preparazione o persona. Tra i funghi commestibili di Istanbul analizzati per 12 elementi compare anche L. volemus, ma i valori della specie non sono riportati nel riassunto."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "lactarius-volemus"
+}

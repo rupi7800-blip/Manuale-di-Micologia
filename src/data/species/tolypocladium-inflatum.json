@@ -1,0 +1,243 @@
+{
+  "nomeScientifico": "Tolypocladium inflatum",
+  "autoreTassonomico": "Gams",
+  "famiglia": "Ophiocordycipitaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il fungo è noto soprattutto come produttore di ciclosporina. Studi su altre entità del genere (T. ophioglossoides, T. sinense, Tolypocladium non identificati) non sono attribuiti a questa specie. La famiglia è quella indicata dagli studi di genomica; uno studio sulla diversità genomica segnala incertezza sull'affiliazione a livello di famiglia.",
+  "fontiNota": [
+    "bushley2013",
+    "zhang2017-29034434"
+  ],
+  "sintesi": "Fungo del suolo, parassita di larve di insetti (coleotteri), non commestibile e privo di uso tradizionale documentato. È il fungo da cui deriva la ciclosporina, farmaco immunosoppressore usato nei trapianti. I dati sulla specie sono quasi tutti biotecnologici e di laboratorio (biosintesi, produzione per fermentazione, genomica). Sul piano farmacologico ci sono composti isolati in provetta: peptaibol (tolipocladamidi) e derivati dell'afidicolina citotossici su linee tumorali. Nessuno studio sull'uomo con il fungo o i suoi estratti; i dati clinici riguardano solo il farmaco ciclosporina.",
+  "ecologia": {
+    "habitat": "Fungo del suolo; ceppi isolati da suolo (uno egiziano e uno descritto come «soilborne»). Fungo entomopatogeno: infetta larve di coleotteri.",
+    "substrato": "Larve di insetti come ospite; in laboratorio colture liquide e substrati agro-industriali.",
+    "distribuzione": "Ceppi da località lontane tra loro (Cina, Taiwan, Egitto, Iran, India nei lavori letti); la distribuzione naturale non è ricostruita nei riassunti.",
+    "coltivazione": "Coltivato per fermentazione sommersa e su substrato solido per produrre ciclosporina A; non è coltivato come alimento."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Fonte della ciclosporina e dei composti isolati."
+    },
+    {
+      "parte": "Conidi",
+      "nota": "Studi sulla produzione di conidi sotto luce."
+    },
+    {
+      "parte": "Colture fermentate",
+      "nota": "Fonte di sostanze volatili, pirazine e peptaibol."
+    }
+  ],
+  "forme": [
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro in testi classici cinesi, giapponesi, coreani, ayurvedici, europei o russi, né uso locale moderno, nelle fonti lette.",
+    "Oncologia: solo citotossicità in provetta di composti isolati; nessuno studio sull'animale con tumore né sull'uomo.",
+    "Studi sull'uomo: nessuno con il fungo o i suoi estratti; la ciclosporina è un farmaco, non il fungo.",
+    "Nomi comuni in tutte le lingue e sinonimi: non confermati. Autore tassonomico e famiglia: dedotti da riassunti.",
+    "Ricerca limitata: la ricerca «Cordyceps inflatum» non è stata completata per limite di richieste a PubMed; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ciclosporina A",
+        "classe": "Peptide ciclico (undecapeptide)",
+        "note": "Composto principale del fungo, isolato come antifungino e sviluppato come farmaco immunosoppressore; biosintesi con la sintetasi peptidica non ribosomiale SimA e la polichetide sintasi SimG. Rese fino a 578 mg/L dopo purificazione in coltura; un mutante con terreno ottimizzato ha prodotto fino a 16 volte di più.",
+        "fonti": [
+          "yang2018-30279281",
+          "bushley2013",
+          "falah2024",
+          "abrol2022"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Tolipocladamidi A-G e tolipocladamide H",
+        "classe": "Peptaibol (undecapeptidi con acido grasso N-terminale)",
+        "note": "Citotossici. Tolipocladamidi A-G inibiscono l'interazione Raf-Ras con IC50 da 0,5 a 5,0 µM in un saggio cellulare, senza legame diretto con Ras dimostrato. La tolipocladamide H è tossica per cellule di mammifero a concentrazioni micromolari e ha attività antibatterica modesta.",
+        "fonti": [
+          "senadeera2022",
+          "tehan2022"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Afidicolina e derivati (inflatine A-G)",
+        "classe": "Diterpenoidi",
+        "note": "Citotossicità modesta su linee tumorali umane (A549, CNE1-MP1, A375, MCF-7).",
+        "fonti": [
+          "lin2017-28704971",
+          "lin2011"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Paxillina e prenilpaxillina",
+        "classe": "Indoli diterpenoidi",
+        "note": "Substrato e prodotto di un enzima (prenil-transferasi TolF) caratterizzato in provetta.",
+        "fonti": [
+          "han2024-38530470"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Limonene e altre sostanze volatili",
+        "classe": "Composti organici volatili",
+        "note": "Il limonene emesso da un ceppo del suolo favorisce crescita e tolleranza allo stress nella pianta modello Arabidopsis.",
+        "fonti": [
+          "chiang2024"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Pirazine (2-metilpirazina)",
+        "classe": "Aromi",
+        "note": "Aroma tostato-nocciolato prodotto in coltura, con possibile uso come aroma alimentare.",
+        "fonti": [
+          "fadel2022"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Tolipocladamidi A-G: inibiscono l'interazione Raf-Ras. Bersagli molecolari: interazione Raf-Ras (nessun legame diretto con Ras in risonanza plasmonica di superficie). Modello: provetta (saggio cellulare e pannello di linee tumorali NCI-60, selettività limitata).",
+        "fonti": [
+          "senadeera2022"
+        ]
+      },
+      {
+        "testo": "Tolipocladamide H: tossicità per cellule di mammifero a concentrazioni micromolari e attività antibatterica modesta. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta.",
+        "fonti": [
+          "tehan2022"
+        ]
+      },
+      {
+        "testo": "Afidicolina e derivati (inflatine): citotossicità modesta su linee tumorali umane. Nessun bersaglio molecolare identificato nei riassunti letti. Modello: provetta.",
+        "fonti": [
+          "lin2017-28704971",
+          "lin2011"
+        ]
+      },
+      {
+        "testo": "Ciclosporina A (farmaco derivato dal fungo, non il fungo): classe degli inibitori della calcineurina, come indicato nel titolo di una revisione sull'immunosoppressione nei trapianti. Modello: uso clinico del farmaco, non del fungo.",
+        "fonti": [
+          "engwenyu2022",
+          "doutre2002"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Nessuno studio sull'uomo con il fungo o suoi estratti. Le revisioni cliniche sulla ciclosporina riguardano il farmaco, non il fungo, e vanno lette solo come contesto.",
+        "fonti": [
+          "doutre2002",
+          "engwenyu2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Tolipocladamidi A-G: citotossicità e inibizione dell'interazione Raf-Ras in cellule e nel pannello NCI-60, con selettività limitata. Afidicolina e derivati: citotossicità su linee tumorali umane.",
+        "fonti": [
+          "senadeera2022",
+          "lin2011",
+          "lin2017-28704971"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Tolipocladamide H: tossicità per cellule di mammifero a concentrazioni micromolari e attività antibatterica modesta.",
+        "fonti": [
+          "tehan2022"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "I composti volatili di un ceppo del suolo attenuano lo stress da rame e da patogeni nella pianta Arabidopsis; è un dato sulla pianta, non sull'animale né sull'uomo.",
+        "fonti": [
+          "chiang2024"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Composti isolati (peptaibol e derivati dell'afidicolina) citotossici su linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "senadeera2022",
+          "lin2017-28704971",
+          "lin2011"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo con il fungo o i suoi estratti.",
+      "I dati di citotossicità e tossicità sono solo in provetta, su composti isolati.",
+      "Nessun uso tradizionale riscontrato.",
+      "Fonti lette solo come riassunto.",
+      "Molti articoli sono su biosintesi e produzione di ciclosporina, non sull'effetto del fungo sulla salute."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Fungo non commestibile e non usato come alimento o rimedio; i rischi documentati riguardano i metaboliti isolati e il farmaco ciclosporina, non il consumo del fungo.",
+    "controindicazioni": [
+      {
+        "testo": "Un gruppo di geni simile a quello dell'aflatossina è presente in due ceppi su sei analizzati: il rischio di produzione di altri metaboliti tossici non è escluso per tutti i ceppi.",
+        "fonti": [
+          "olarte2019"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Le interazioni della ciclosporina (farmaco derivato dal fungo) sono note ma non sono interazioni del fungo; per il fungo non sono state trovate interazioni nelle fonti lette.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Ciclosporina (farmaco, non il fungo): nefrotossicità e ipertensione arteriosa, con rischio di neoplasie riportato nelle revisioni cliniche.",
+        "fonti": [
+          "doutre2002",
+          "engwenyu2022"
+        ]
+      },
+      {
+        "testo": "Tolipocladamide H: tossicità per cellule di mammifero a concentrazioni micromolari, in provetta.",
+        "fonti": [
+          "tehan2022"
+        ]
+      },
+      {
+        "testo": "Citotossicità in provetta di peptaibol e afidicolina, senza dati sul consumo.",
+        "fonti": [
+          "senadeera2022",
+          "lin2017-28704971"
+        ]
+      }
+    ],
+    "note": "Nessun caso di intossicazione da consumo o contatto con il fungo è stato trovato nelle fonti lette. Il rischio di scambio con altre specie non è stato valutato."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "terpenoidi"
+  ],
+  "slug": "tolypocladium-inflatum"
+}

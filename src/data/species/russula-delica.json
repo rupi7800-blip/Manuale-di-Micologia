@@ -1,0 +1,219 @@
+{
+  "nomeScientifico": "Russula delica",
+  "autoreTassonomico": "Fr.",
+  "famiglia": "Russulaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Molti studi riguardano gruppi di specie (cinque, otto o più funghi) senza separare i valori per R. delica: in questa scheda sono riportati solo i dati che il riassunto attribuisce alla specie. Nomi comuni in italiano, inglese, cinese e giapponese non confermati dalle fonti.",
+  "fontiNota": [
+    "yaoita2003",
+    "yaoita2014"
+  ],
+  "sintesi": "Fungo ectomicorrizico commestibile, consumato in Turchia e da comunità indigene dell'India; un solo studio osservazionale sull'alimentazione, nessuno sulla salute. In provetta: dal corpo fruttifero sono state isolate una lectina dimerica e una ribonucleasi con attività antiproliferativa su cellule di epatoma e di mammella, la lectina inibisce anche la trascrittasi inversa dell'HIV-1; estratti inibiscono la formazione di biofilm e la crescita di batteri resistenti e la frazione idrosolubile ha frenato la leishmania nei macrofagi. Il rischio principale documentato è il cadmio.",
+  "ecologia": {
+    "habitat": "Ectomicorrizico; in un castagneto dell'Italia centrale infetto da Phytophthora compare al posto di altre Russula.",
+    "substrato": "Raccolto su suoli vulcanici e serpentinici, dove il contenuto di metalli varia.",
+    "distribuzione": "Turchia, Grecia (Lesbo), Italia centrale, India e Messico secondo le fonti lette; fungo selvatico commestibile dei boschi.",
+    "coltivazione": "Non riportata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte della lectina e della ribonucleasi; estratti etanolici e metanolici."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Alimento in Turchia (riassunto senza preparazione né dose) e fungo selvatico consumato nel periodo dei monsoni da comunità indigene dello Jharkhand, India (certezza media; il riassunto non separa il consumo di questa specie). Nel folklore dei Santal (India) i funghi sono usati come rimedio, ma il riassunto non attribuisce a R. delica un uso specifico (certezza bassa).",
+      "usi": [],
+      "fonti": [
+        "yaltirak2009",
+        "singh2025",
+        "mallick2014"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico né fonte etnomicologica moderna che citi R. delica con un uso medicinale specifico.",
+    "Oncologia: solo effetto antiproliferativo in provetta di una lectina e di una ribonucleasi purificate; nessun dato sull'animale né sull'uomo.",
+    "Studi sull'uomo: nessuno studio di intervento; l'unico dato umano è un'indagine trasversale sull'alimentazione.",
+    "Nomi comuni e sinonimi: non confermati. Molti valori (MIC, contenuti per specie) non sono riportati separatamente nei riassunti.",
+    "Rischi per chi è in terapia (anticoagulanti, immunosoppressori): nessuna fonte trovata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Catechina e fenoli dell'estratto etanolico",
+        "classe": "Polifenoli",
+        "note": "Catechina 5,33 mg/L componente principale; fenoli totali 6,23 mg/g; acido ascorbico 2,93 mg/g; beta-carotene 0,11 mg/g; licopene 0,03 mg/g.",
+        "fonti": [
+          "yaltirak2009"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Russulanorolo",
+        "classe": "Norsesquiterpenoide",
+        "note": "Nuovo composto dai corpi fruttiferi, con nuovo scheletro carbonioso, in miscela di due stereoisomeri.",
+        "fonti": [
+          "yaoita2003"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina dimerica",
+        "classe": "Lectine",
+        "note": "60 kDa (due subunità da 30 kDa); emoagglutinante; IC50 0,88 µM su HepG2, 0,52 µM su MCF-7 e 0,26 µM contro la trascrittasi inversa dell'HIV-1.",
+        "fonti": [
+          "zhao2010a"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ribonucleasi antiproliferativa",
+        "classe": "Enzima (ribonucleasi)",
+        "note": "14 kDa; pH ottimale 5, temperatura ottimale 60 °C; IC50 8,6 µM su HepG2 e 7,2 µM su MCF-7; senza attività antifungina né inibizione della trascrittasi inversa dell'HIV-1.",
+        "fonti": [
+          "zhao2010b"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La lectina purificata inibisce un enzima virale in provetta. Bersagli molecolari: trascrittasi inversa dell'HIV-1 (IC50 0,26 µM). L'effetto antiproliferativo su HepG2 e MCF-7 non ha bersaglio identificato nel riassunto. Modello: provetta (proteina purificata).",
+        "fonti": [
+          "zhao2010a"
+        ]
+      },
+      {
+        "testo": "La ribonucleasi purificata frena la proliferazione di HepG2 e MCF-7. Nessun bersaglio molecolare identificato oltre alla sua attività enzimatica sull'RNA; non inibisce la trascrittasi inversa dell'HIV-1. Modello: provetta (proteina purificata).",
+        "fonti": [
+          "zhao2010b"
+        ]
+      },
+      {
+        "testo": "Estratti inibiscono la formazione di biofilm (53,1% su Proteus mirabilis; circa 29% su Acinetobacter baumannii) e la crescita di batteri Gram-negativi e Gram-positivi resistenti; la frazione idrosolubile inibisce la replicazione intracellulare degli amastigoti di Leishmania nei macrofagi in modo dose-dipendente. Nessun bersaglio molecolare identificato. Modello: provetta.",
+        "fonti": [
+          "alves2014b",
+          "alves2012",
+          "mallick2014"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Indagine trasversale a metodi misti in quattro comunità indigene del Jharkhand: analisi dei nutrienti su 8 campioni; R. delica è tra le specie più ricche di proteine; consumo domestico una o due volte a settimana nel 30-60% delle famiglie. Nessun dato di esito sulla salute.",
+        "fonti": [
+          "singh2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico: attività antimicrobica contro batteri alimentari e di deterioramento e attività antiossidante (DPPH 26% a 10 mg/mL; chelazione del ferro 58% a 5 mg/mL).",
+        "fonti": [
+          "yaltirak2009"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Lectina purificata: effetto antiproliferativo su cellule di epatoma HepG2 e di carcinoma mammario MCF-7 e inibizione della trascrittasi inversa dell'HIV-1; ribonucleasi purificata: effetto antiproliferativo su HepG2 e MCF-7. Nessun dato sull'animale.",
+        "fonti": [
+          "zhao2010a",
+          "zhao2010b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di cinque funghi selvatici, R. delica inclusa, contro la formazione di biofilm di quattro batteri Gram-negativi isolati da urina; estratti di 13 specie contro isolati clinici resistenti, con R. delica tra le più promettenti; estratto più efficace di quello di un'altra specie contro due ceppi di E. coli resistenti. Valori MIC non riportati nei riassunti.",
+        "fonti": [
+          "alves2014b",
+          "alves2012",
+          "alves2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Irradiazione gamma ed elettronica fino a 10 kGy: l'attività antimicrobica non cambia in modo significativo con 2 kGy, in forma fresca, essiccata o liofilizzata.",
+        "fonti": [
+          "alves2015"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Frazione idrosolubile di R. delica contro Leishmania negli amastigoti intracellulari dei macrofagi: inibizione dose-dipendente, non tossica per splenociti murini. Non è un dato su leishmaniosi umana.",
+        "fonti": [
+          "mallick2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fenoli, flavonoidi e attività antiossidante: R. delica ha uno dei contenuti più alti di fenoli e flavonoidi tra sei funghi turchi; per altre specie lo studio mostra valori diversi. In altri studi su gruppi di specie l'attività antiossidante è presente ma i valori non sono separati per R. delica.",
+        "fonti": [
+          "bayram2024",
+          "kalogeropoulos2013",
+          "dogan2016"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Una lectina e una ribonucleasi purificate frenano la proliferazione di due linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "zhao2010a",
+          "zhao2010b"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo sulla salute.",
+      "Dati su proteine purificate ed estratti in provetta, non sul fungo intero.",
+      "Molti valori non sono separati per specie nei riassunti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Commestibile secondo l'uso locale; nessun caso di intossicazione trovato. Il rischio documentato è il cadmio.",
+    "controindicazioni": [
+      {
+        "testo": "Cadmio: nei funghi di Çanakkale (Turchia) R. delica ha i valori più alti di cadmio, rame, piombo e zinco tra le tre specie esaminate e gli autori indicano il cadmio come fattore limitante del consumo.",
+        "fonti": [
+          "cayir2010"
+        ]
+      },
+      {
+        "testo": "Cadmio a Lesbo: il consumo regolare di R. delica raccolta su suoli vulcanici copre il 12% della dose giornaliera tollerabile e il 53% su suoli serpentinici; gli autori considerano sicuro il consumo regolare dei funghi dell'isola.",
+        "fonti": [
+          "aloupi2012"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Nessun caso di intossicazione né studio di tossicità sulla specie nelle fonti lette. In analisi su otto specie di Russula i valori di metalli di R. delica sono entro i limiti di consumo sicuro (valori specifici non letti). Interazioni con farmaci: nessuna documentata; per gli antibiotici esiste solo uno studio in provetta."
+  },
+  "termini": [
+    "fenoli",
+    "terpenoidi",
+    "lectine",
+    "metaboliti-fungini"
+  ],
+  "slug": "russula-delica"
+}
