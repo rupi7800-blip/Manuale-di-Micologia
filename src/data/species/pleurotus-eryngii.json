@@ -188,6 +188,13 @@
         "fonti": [
           "ellefsen2023"
         ]
+      },
+      {
+        "testo": "Osso: l'estratto del corpo fruttifero aumenta ALP e osteocalcina negli osteoblasti e riduce le cellule TRAP-positive e le aree di riassorbimento; i bersagli molecolari non sono nel riassunto. L'ergosterolo perossido (composto isolato) inibisce la differenziazione osteoclastica fino al 62% a 1,0 µg/mL. Modello: provetta e animali ovariectomizzati.",
+        "fonti": [
+          "kim2006-16359759",
+          "yokoyama2012"
+        ]
       }
     ],
     "studi": [
@@ -287,6 +294,20 @@
         "fonti": [
           "hininger2026"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto etanolico in ratte con deficit di calcio ovariectomizzate: previene la perdita ossea, con attività estrogenica senza effetto sostanziale sull'utero.",
+        "fonti": [
+          "shimizu2006"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Risultato negativo: l'estratto etanolico in ratte Wistar ovariectomizzate non modifica densità minerale ossea né metabolismo osseo e non riduce la perdita ossea post-menopausale.",
+        "fonti": [
+          "ohyama2014"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -322,6 +343,17 @@
           "ellefsen2021",
           "wang2022"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Estratto e un composto isolato riducono gli osteoclasti in provetta e uno studio nel ratto mostra prevenzione della perdita ossea, ma un altro studio nel ratto non trova effetti: risultati discordanti, nessuno studio sull'uomo.",
+        "fonti": [
+          "kim2006-16359759",
+          "shimizu2006",
+          "yokoyama2012",
+          "ohyama2014"
+        ]
       }
     ],
     "limiti": [
@@ -329,7 +361,8 @@
       "Nessuno studio clinico oncologico.",
       "Molti riassunti non riportano dosi né numero di animali.",
       "Tassonomia varietale incoerente.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: risultati discordanti tra gli studi sul ratto (un effetto protettivo e uno senza effetto); Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

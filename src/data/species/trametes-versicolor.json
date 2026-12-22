@@ -156,6 +156,13 @@
         "fonti": [
           "cortes2026"
         ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi di T. versicolor, Grifola frondosa e Lentinula edodes (studio su quattro funghi con Pleurotus ostreatus): inibiscono l'attività degli osteoclasti primari di ratto; L. edodes aumenta la mineralizzazione osteoblastica; in vivo si è testata solo la miscela di G. frondosa e L. edodes (riduce la perdita ossea trabecolare lombare); T. versicolor non è stata testata nell'animale.",
+        "fonti": [
+          "erjavec2016"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -195,13 +202,22 @@
         "fonti": [
           "nci-pdq-funghi"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Un estratto acquoso inibisce gli osteoclasti di ratto in provetta; non è stato testato nell'animale; nessuno studio sull'uomo.",
+        "fonti": [
+          "erjavec2016"
+        ]
       }
     ],
     "limiti": [
       "La maggior parte delle prove riguarda prodotti specifici (PSK giapponese, gel vaginale), non il fungo intero.",
       "Le prove oncologiche sono di certezza bassa o molto bassa (Cochrane 2022).",
       "Possibili conflitti di interesse: possibili legami di alcuni autori con aziende (da verificare); la dichiarazione FIGO critica la promozione commerciale dei gel.",
-      "Nessuna prova di efficacia dell'uso tradizionale nelle fonti consultate."
+      "Nessuna prova di efficacia dell'uso tradizionale nelle fonti consultate.",
+      "Osso: l'unico studio è in provetta; Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

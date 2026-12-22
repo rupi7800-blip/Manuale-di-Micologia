@@ -243,6 +243,13 @@
           "xu2012"
         ],
         "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Glucosamina cloridrato ottenuta dalla parete cellulare (composto derivato dalla chitina) in zebrafish con osteoporosi da ferro elevato: favorisce la formazione e la riparazione ossea; nessun effetto diretto sugli osteoclasti nel riassunto.",
+        "fonti": [
+          "peng2021"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -290,7 +297,8 @@
       "Oncologia clinica: un solo studio di fase I senza controllo; nessun RCT oncologico.",
       "Molti studi usano un ceppo, un estratto o un polisaccaride: non sono generalizzabili al fungo intero.",
       "Dati di altre specie (A. blazei, A. subrufescens) non attribuiti ad A. bisporus.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: un solo studio su un composto derivato nello zebrafish; Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

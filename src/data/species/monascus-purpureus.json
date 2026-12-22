@@ -242,6 +242,20 @@
           "hong2011"
         ],
         "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Meta-analisi di 11 studi sugli animali sul riso fermentato con Monascus e suo estratto: aumenta la densità minerale ossea (SMD 3,12) e la proliferazione degli osteoblasti con espressione di ALP nei ratti.",
+        "fonti": [
+          "wu2020a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Dioscorea fermentata con Monascus (con monacolina K e diosgenina) in ratte ovariectomizzate: aumenta densità di tibia e femore, volume e numero trabecolare.",
+        "fonti": [
+          "chiang2011"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -275,7 +289,8 @@
       "Esiti clinici (eventi coronarici, mortalità) solo per Xuezhikang, estratto parziale non coincidente con il riso rosso intero.",
       "Contenuto di monacolina K e di citrinina non standardizzato tra prodotti (Gordon 2010).",
       "Nessuno studio clinico oncologico.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: prodotti fermentati, non il fungo; effetti in parte attribuibili a monacolina K e diosgenina."
     ]
   },
   "sicurezza": {

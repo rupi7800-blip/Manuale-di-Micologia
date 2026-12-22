@@ -292,6 +292,13 @@
           "he2024",
           "wang2024-39116988"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Polisaccaride anionico solfatato SADIP (13,42 kDa): riduce la perdita ossea indotta da microgravità (test di flessione e microtomografia); marcatori di stress ossidativo misurati; nessun dato sugli osteoclasti.",
+        "fonti": [
+          "li2025-39828153"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -339,7 +346,8 @@
       "Quasi tutti gli studi riguardano polisaccaridi estratti con metodi diversi e non standardizzati.",
       "Incertezza tassonomica del gruppo: uno studio su «Dictyophora» o su Phallus indusiatus può riguardare un'altra specie.",
       "In molti studi animali dosi e numero di animali non sono nel riassunto.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: specie animale non indicata nel riassunto; dato su polisaccaride isolato."
     ]
   },
   "sicurezza": {

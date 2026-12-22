@@ -61,6 +61,10 @@
       "nome": "Ginecologico",
       "definizione": "Salute dell'apparato genitale femminile: lesioni cervicali da HPV, ovulazione, miomi."
     },
+    "osteoarticolare": {
+      "nome": "Osso",
+      "definizione": "Riassorbimento osseo patologico (attività degli osteoclasti, asse RANKL-NFATc1), osteoporosi, perdita ossea da disuso o da farmaci e distruzione dell'osso alveolare nella parodontite. Tutti i dati sono preclinici, salvo rare eccezioni."
+    },
     "cutaneo": {
       "nome": "Pelle",
       "definizione": "Idratazione e barriera cutanea, guarigione delle ferite e condizioni della pelle. Gli studi umani sono per lo più piccoli e su esiti di superficie (per esempio la perdita d'acqua transepidermica)."

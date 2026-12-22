@@ -168,6 +168,12 @@
         "fonti": [
           "yang2026-42928628"
         ]
+      },
+      {
+        "testo": "Osso: un estratto acquoso inibisce la differenziazione degli osteoclasti da RANKL senza citotossicità e favorisce l'osteogenesi in presenza di BMP-2. Bersagli molecolari: c-Fos e NFATc1 (inibiti tramite la fosforilazione di ERK e JNK); Runx2 e Smad (attivati). Modello: provetta (RAW 264.7 e osteoblasti).",
+        "fonti": [
+          "kim2024-39467699"
+        ]
       }
     ],
     "studi": [
@@ -201,6 +207,13 @@
           "miao2020"
         ],
         "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Peptide legato al calcio da idrolisato proteico (non il fungo intero né un estratto grezzo): in osteoblasti e in topi a sospensione della coda aumenta calcio e fosfatasi alcalina, migliora la densità minerale ossea e riduce TRAP sierica e la perdita ossea da disuso.",
+        "fonti": [
+          "qu2019"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -230,13 +243,23 @@
           "tang2024",
           "miao2020"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Un estratto acquoso inibisce gli osteoclasti da RANKL (c-Fos, NFATc1 via ERK e JNK) e favorisce gli osteoblasti in provetta; un peptide-calcio riduce la perdita ossea da disuso nel topo. Nessuno studio sull'uomo.",
+        "fonti": [
+          "kim2024-39467699",
+          "qu2019"
+        ]
       }
     ],
     "limiti": [
       "Un solo studio randomizzato sull'uomo, piccolo e non in cieco.",
       "Quasi tutte le attività descritte vengono da polisaccaridi purificati in cellule e animali, non dal fungo mangiato.",
       "Specie dichiarata non uniforme: A. auricula-judae, A. heimuer e A. cornea sono usate in modo intercambiabile in parte della letteratura.",
-      "Tutte le sintesi si basano su abstract e metadati di PubMed, non sui testi completi."
+      "Tutte le sintesi si basano su abstract e metadati di PubMed, non sui testi completi.",
+      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

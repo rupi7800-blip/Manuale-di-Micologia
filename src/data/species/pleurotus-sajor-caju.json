@@ -121,6 +121,13 @@
           "assis2013"
         ],
         "onco": true
+      },
+      {
+        "testo": "Osso: l'oligosaccaride beta-1,3-glucano (Ps-GOS, da idrolisi del beta-glucano) inibisce la formazione degli osteoclasti multinucleati e il riassorbimento; in osteoblasti MC3T3-E1 favorisce proliferazione e mineralizzazione. Bersagli molecolari: RANK (espressione ridotta), via RANKL, NF-kB, c-Fos, NFATc1; enzimi TRAP e catepsina K; marcatore osteoblastico ALP. Modello: provetta, composto derivato.",
+        "fonti": [
+          "rattajak2024",
+          "yodthong2020"
+        ]
       }
     ],
     "studi": [
@@ -183,13 +190,23 @@
           "zajac2021"
         ],
         "onco": true
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Un oligosaccaride derivato dal beta-glucano inibisce gli osteoclasti da RANKL e favorisce gli osteoblasti in provetta. Dato su composto derivato, solo in provetta; nessuno studio sull'animale o sull'uomo.",
+        "fonti": [
+          "rattajak2024",
+          "yodthong2020"
+        ]
       }
     ],
     "limiti": [
       "Tutte le fonti sono lette solo come riassunto; circa 40 delle 196 voci della ricerca sono state lette.",
       "Gli studi con estratti misti (con Agaricus bisporus, P. columbinus, Auricularia e altri) non sono attribuiti alla specie.",
       "Le nanoparticelle d'argento, oro e ossido di zinco sintetizzate con l'estratto sono preparati, non effetti del fungo.",
-      "I riassunti non indicano dosi e numero di animali di diversi studi sul topo."
+      "I riassunti non indicano dosi e numero di animali di diversi studi sul topo.",
+      "Osso: solo studi in provetta su un oligosaccaride derivato."
     ]
   },
   "sicurezza": {

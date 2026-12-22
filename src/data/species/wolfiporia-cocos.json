@@ -239,6 +239,18 @@
         "fonti": [
           "wang2025-40076875"
         ]
+      },
+      {
+        "testo": "Osso: un estratto idroetanolico dello sclerozio (riportato come Poria cocos, dieci triterpenoidi identificati) inibisce formazione e riassorbimento degli osteoclasti indotti da RANKL e nel topo ovariectomizzato riduce la perdita ossea trabecolare e i lipidi del midollo. Bersagli molecolari: NFATc1. Modello: provetta e topi ovariectomizzati.",
+        "fonti": [
+          "hwang2020"
+        ]
+      },
+      {
+        "testo": "Osso: il polisaccaride PCP inibisce formazione e riassorbimento degli osteoclasti da RANKL. Bersagli molecolari: NFATc1 e c-Fos; fosforilazione di STAT3, p38, ERK e JNK; enzimi TRAP e catepsina K (ridotti). Modello: provetta, polisaccaride purificato.",
+        "fonti": [
+          "song2018-29678628"
+        ]
       }
     ],
     "studi": [
@@ -275,6 +287,13 @@
         "sintesi": "Test di genotossicità in vitro (Ames e micronucleo) su un materiale di Poria: negativi.",
         "fonti": [
           "sun2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti isolati dallo sclerozio (steroli, diterpeni, triterpeni) su cellule staminali mesenchimali di topo: gli steroli sopprimono l'adipogenesi e i diterpeni favoriscono l'osteogenesi; effetto sugli osteoclasti non nel riassunto.",
+        "fonti": [
+          "lee2018"
         ]
       }
     ],
@@ -325,13 +344,23 @@
           "sun2025"
         ],
         "onco": true
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Estratto e polisaccaride dello sclerozio inibiscono gli osteoclasti in provetta (NFATc1, c-Fos, MAP chinasi) e l'estratto riduce la perdita ossea nel topo ovariectomizzato; l'acido pachimico agisce sulle cellule staminali mesenchimali. Nessuno studio sull'uomo.",
+        "fonti": [
+          "hwang2020",
+          "song2018-29678628"
+        ]
       }
     ],
     "limiti": [
       "Nessuno studio randomizzato su Poria come singola sostanza: le prove umane riguardano formule multi-erba.",
       "Prove prevalentemente precliniche, spesso di gruppi cinesi.",
       "Dose umana standard non riportata negli riassunto letti.",
-      "Sicurezza in anziani polimedicati quasi assente."
+      "Sicurezza in anziani polimedicati quasi assente.",
+      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

@@ -246,6 +246,12 @@
         "fonti": [
           "arakaki2026"
         ]
+      },
+      {
+        "testo": "Osso: il polipeptide IHP, purificato dal corpo fruttifero, riduce la distruzione dell'osso alveolare e la risposta osteoclastica infiammatoria nella parodontite. Bersagli molecolari: via beta-catenina e NF-kB. Modello: ratti con parodontite da legatura, cellule RAW264.7 e persone con parodontite (studio piccolo).",
+        "fonti": [
+          "wu2025-39645101"
+        ]
       }
     ],
     "studi": [
@@ -360,6 +366,14 @@
           "han2024-37797875",
           "zhao2026"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Un polipeptide purificato riduce la distruzione dell'osso alveolare nel ratto con parodontite e migliora i parametri clinici in un piccolo studio su persone con parodontite; dato su polipeptide, non sul fungo intero.",
+        "fonti": [
+          "wu2025-39645101"
+        ]
       }
     ],
     "limiti": [
@@ -367,7 +381,8 @@
       "Molti studi non riportano dosi, numero di animali o durata.",
       "Gran parte degli studi viene da pochi gruppi cinesi: le ripetizioni indipendenti sono poche.",
       "La composizione varia con ospite, ceppo e metodo di estrazione: i risultati non sono sempre confrontabili.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: lo studio clinico sulla parodontite riguarda un polipeptide purificato."
     ]
   },
   "sicurezza": {

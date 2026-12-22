@@ -103,6 +103,12 @@
         "fonti": [
           "huang2025-41200858"
         ]
+      },
+      {
+        "testo": "Osso: il lievito vivo riduce la perdita ossea nel topo ovariectomizzato riducendo l'osteoclastogenesi infiammatoria, senza agire sugli osteoclasti normali. Bersagli molecolari: recettori di riconoscimento Tlr2, Dectin-1 e Mincle, regolatori degli osteoclasti infiammatori, i cui agonisti ne inibiscono la differenziazione in provetta. Modello: topi ovariectomizzati e provetta.",
+        "fonti": [
+          "madel2023"
+        ]
       }
     ],
     "studi": [
@@ -216,6 +222,14 @@
           "roysarkar2021",
           "mohammadi2025"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Il lievito probiotico riduce la perdita ossea nel topo ovariectomizzato inibendo gli osteoclasti infiammatori; non è un fungo e non c'è studio sull'uomo.",
+        "fonti": [
+          "madel2023"
+        ]
       }
     ],
     "limiti": [
@@ -224,7 +238,8 @@
       "La sperimentazione su C. difficile ha 120 pazienti, un solo studio; la cura clinica è uguale nei due gruppi.",
       "Fungemia: metodi di laboratorio che non distinguono S. cerevisiae da S. boulardii.",
       "Nessuno studio specifico in pazienti oncologici.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

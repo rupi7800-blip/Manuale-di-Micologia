@@ -150,6 +150,13 @@
         "fonti": [
           "li2023-36869527"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto di soia germinata fermentata con A. oryzae (isoflavoni), 0,5-2 g/kg/die in ratte ovariectomizzate: attenua la perdita ossea e aumenta il volume trabecolare alla dose più alta; attività estrogenica moderata.",
+        "fonti": [
+          "jeong2016"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -165,7 +172,8 @@
     "limiti": [
       "Un solo studio controllato sull'uomo, piccolo e con esito cutaneo.",
       "Nessuno studio sull'animale con A. oryzae come alimento letto.",
-      "Fonti lette come riassunto; singoli studi citati dalle revisioni non letti."
+      "Fonti lette come riassunto; singoli studi citati dalle revisioni non letti.",
+      "Osso: l'effetto riguarda un prodotto di soia fermentata, non il fungo."
     ]
   },
   "sicurezza": {

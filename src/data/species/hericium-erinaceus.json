@@ -246,6 +246,13 @@
           "menon2025"
         ],
         "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti isolati dai corpi fruttiferi (cinque aromatici e sei steroli, tra cui cerevisterolo 6-cinnamato): alcuni inibiscono in modo moderato la differenziazione osteoclastica indotta da RANKL; attività antiossidante.",
+        "fonti": [
+          "li2017-28085076"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -292,7 +299,8 @@
       "Alcuni autori sono affiliati ai produttori dei preparati testati: serve una replicazione indipendente.",
       "Gli studi usano preparati diversi (polvere di corpo fruttifero, micelio arricchito in erinacina A) e non sono sovrapponibili.",
       "L'aumento dell'NGF in coltura o nel topo non dimostra un beneficio cognitivo nell'uomo.",
-      "Nessun dato sulla sicurezza a lungo termine."
+      "Nessun dato sulla sicurezza a lungo termine.",
+      "Osso: un solo studio in provetta su composti isolati; una rassegna riporta risultati incoerenti per Hericium."
     ]
   },
   "sicurezza": {

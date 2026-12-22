@@ -256,6 +256,32 @@
         "fonti": [
           "li2024-39619618"
         ]
+      },
+      {
+        "testo": "Osso: un estratto etanolico e l'acido ganoderico DM inibiscono la differenziazione e la fusione degli osteoclasti indotte da RANKL. Bersagli molecolari: via RANKL con c-Fos, NFATc1 e DC-STAMP (ridotti); marcatore misurato: TNF-alfa. Modello: provetta e ratte ovariectomizzate (estratto e composto isolato).",
+        "fonti": [
+          "miyamoto2009"
+        ]
+      },
+      {
+        "testo": "Osso: la ganomicina I (meroterpenoide isolato da materiale vietnamita) inibisce osteoclastogenesi, anello di actina e riassorbimento. Bersagli molecolari: MAP chinasi ERK, JNK e p38; c-Fos; NFATc1; enzimi e proteine c-Src, catepsina K, TRAP, MMP-9, OSCAR e DC-STAMP. Modello: provetta, composto isolato.",
+        "fonti": [
+          "tran2019"
+        ]
+      },
+      {
+        "testo": "Osso: la proteina ricombinante rLZ-8 inibisce la differenziazione degli osteoclasti e ne promuove l'apoptosi; nei ratti con osteoporosi da desametasone aumenta il rapporto OPG/RANKL. Bersagli molecolari: via RANK-TRAF6-JNK; RANKL e OPG; marcatori misurati: TRACP5b, CTX-1, idrossiprolina, osteocalcina, ALP, IL-1beta, IL-6, TNF-alfa. Modello: provetta e ratti, proteina ricombinante, non il fungo intero.",
+        "fonti": [
+          "ruan2019",
+          "yang2020b"
+        ]
+      },
+      {
+        "testo": "Osso: l'acido ganoderico A (composto isolato) previene la perdita ossea da ovariectomia e favorisce gli osteoblasti. Bersagli molecolari: PIK3CA e p-Akt; TWIST1; in un secondo studio, sulla frattura, legame diretto al recettore degli estrogeni alfa (ERalfa); marcatori misurati: p-ERK1/2, RUNX2 e BMP2. Gli effetti sugli osteoclasti non sono descritti. Modello: topi ovariectomizzati e cellule MC3T3-E1.",
+        "fonti": [
+          "zhao2025-40236832",
+          "tang2026-42540370"
+        ]
       }
     ],
     "studi": [
@@ -281,6 +307,36 @@
           "xu2011"
         ],
         "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto etanolico e acido ganoderico DM in ratte Sprague-Dawley ovariectomizzate: migliora la densità ossea; in cellule di midollo osseo e RAW-D inibisce differenziazione e fusione degli osteoclasti.",
+        "fonti": [
+          "miyamoto2009"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Proteina ricombinante rLZ-8: nei ratti con osteopenia da acido retinoico ripristina la massa ossea; nei ratti con osteoporosi da desametasone previene e inverte la perdita ossea e riduce i marcatori di riassorbimento (TRACP5b, CTX-1, idrossiprolina).",
+        "fonti": [
+          "ruan2019",
+          "yang2020b"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Acido ganoderico A in topi ovariectomizzati: previene la perdita ossea e favorisce la guarigione di una frattura del femore; in cellule MC3T3-E1 favorisce la differenziazione osteogenica.",
+        "fonti": [
+          "zhao2025-40236832",
+          "tang2026-42540370"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Acidi ganoderici isolati su cellule RAW264: inibiscono la differenziazione osteoclastica; il gruppo carbonilico in C7 è essenziale per l'attività.",
+        "fonti": [
+          "liu2010"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -342,13 +398,25 @@
         "fonti": [
           "farmacopea-rpc-lingzhi"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Estratto etanolico, acidi ganoderici isolati e proteina ricombinante rLZ-8 inibiscono osteoclasti e perdita ossea in ratti e topi ovariectomizzati o con osteoporosi da farmaci; la via comune è RANKL-NFATc1-c-Fos con MAP chinasi. Dati su composti e proteine, non sul fungo intero; nessuno studio sull'uomo.",
+        "fonti": [
+          "miyamoto2009",
+          "tran2019",
+          "ruan2019",
+          "yang2020b"
+        ]
       }
     ],
     "limiti": [
       "Prodotti molto eterogenei (corpo fruttifero, micelio, spore, estratti): i risultati non sono intercambiabili.",
       "Incertezza tassonomica tra G. lucidum e G. lingzhi: il materiale studiato non è sempre identificato in modo univoco.",
       "Gli studi clinici disponibili sono pochi, piccoli e di qualità metodologica limitata.",
-      "Una parte rilevante dei dati sui composti proviene da saggi in vitro, la cui trasferibilità all'uomo non è dimostrata."
+      "Una parte rilevante dei dati sui composti proviene da saggi in vitro, la cui trasferibilità all'uomo non è dimostrata.",
+      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo. Molti dati riguardano composti isolati o la proteina ricombinante rLZ-8."
     ]
   },
   "sicurezza": {

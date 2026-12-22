@@ -188,6 +188,12 @@
           "jayakumar2014"
         ],
         "onco": true
+      },
+      {
+        "testo": "Osso: un estratto acquoso (riportato come Cordyceps sinensis) inibisce la differenziazione osteoclastica indotta da RANKL. Bersagli molecolari: recettore della calcitonina, catepsina K, MMP-9, NFATc1 (mRNA ridotti); NF-kB tramite la fosforilazione di IkBalpha (prevenuta). Modello: provetta, cellule di midollo osseo e RAW 264.7.",
+        "fonti": [
+          "mizuha2007"
+        ]
       }
     ],
     "studi": [
@@ -254,6 +260,34 @@
           "wang2024-cs"
         ],
         "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto (riportato come Cordyceps sinensis), 100-500 mg/kg/die per 8 settimane in ratti con sospensione degli arti: previene la perdita ossea da disuso e il peggioramento della microarchitettura trabecolare, riduce i marcatori del turnover osseo.",
+        "fonti": [
+          "qi2012"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Isoflavoni ottenuti da C. sinensis in ratte ovariectomizzate: riducono la perdita ossea; marcatori misurati TRAP, CTX e IFN-gamma ridotti, osteocalcina ed estradiolo aumentati.",
+        "fonti": [
+          "zhang2014-25496560"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Peptide purificato cordimina in ratti diabetici (20-100 mg/kg/die per 5 settimane): protegge dall'osteopenia diabetica, aumenta contenuto e densità minerale ossea, riduce TRAP e ALP.",
+        "fonti": [
+          "qi2013"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto acquoso caldo (50 mg/kg/die per 3 settimane) in topi trattati con paclitaxel: favorisce la differenziazione osteoblastica e sopprime RANKL nel midollo.",
+        "fonti": [
+          "liu2008-18367634"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -311,13 +345,25 @@
           "wang2024-cs",
           "msk-cordyceps"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Estratti, isoflavoni e un peptide di C. sinensis (nome storico di O. sinensis) riducono la perdita ossea e i marcatori di riassorbimento in ratti ovariectomizzati, diabetici o con sospensione degli arti; un estratto inibisce gli osteoclasti in provetta. Il materiale non è distinto tra corpo fruttifero e micelio coltivato nei riassunti; nessuno studio sull'uomo.",
+        "fonti": [
+          "mizuha2007",
+          "qi2012",
+          "zhang2014-25496560",
+          "qi2013"
+        ]
       }
     ],
     "limiti": [
       "Molti studi sono cinesi, piccoli e con rischio di bias alto o non chiaro; la certezza delle prove è spesso bassa o molto bassa.",
       "I prodotti fermentati (Bailing, Jinshuibao, Zhiling) non coincidono con il fungo selvatico: i risultati non si trasferiscono automaticamente.",
       "Mancano studi con esiti clinici duri (progressione renale, mortalità, eventi cardiovascolari).",
-      "La nomenclatura «Cordyceps» comprende organismi diversi e rende ambigua la lettura di parte della letteratura."
+      "La nomenclatura «Cordyceps» comprende organismi diversi e rende ambigua la lettura di parte della letteratura.",
+      "Osso: gli studi usano il nome Cordyceps sinensis e non distinguono sempre corpo fruttifero, micelio coltivato e prodotti arricchiti; Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

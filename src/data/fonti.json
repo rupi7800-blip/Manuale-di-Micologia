@@ -33370,5 +33370,514 @@
     "pmid": "32249363",
     "verifica": "pubmed",
     "id": "islam2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Miyamoto I, Liu J, Shimizu K, Sato M, Kukita A, Kukita T, et al. Regulation of osteoclastogenesis by ganoderic acid DM isolated from Ganoderma lucidum. Eur J Pharmacol. 2009;602(1):1-7.",
+    "anno": "2009",
+    "doi": "10.1016/j.ejphar.2008.11.005",
+    "pmid": "19026632",
+    "verifica": "pubmed",
+    "id": "miyamoto2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tran PT, Dat NT, Dang NH, Van Cuong P, Lee S, Hwangbo C, et al. Ganomycin I from Ganoderma lucidum attenuates RANKL-mediated osteoclastogenesis by inhibiting MAPKs and NFATc1. Phytomedicine. 2019;55:1-8.",
+    "anno": "2019",
+    "doi": "10.1016/j.phymed.2018.10.029",
+    "pmid": "30668419",
+    "verifica": "pubmed",
+    "id": "tran2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ruan L, Jiang N, Guo F, Xu H, Zhang J, Sun J. The antiresoptive effects of recombinant Lingzhi-8 protein against retinoic acid-induced osteopenia. Eur J Pharmacol. 2019;863:172669.",
+    "anno": "2019",
+    "doi": "10.1016/j.ejphar.2019.172669",
+    "pmid": "31542486",
+    "verifica": "pubmed",
+    "id": "ruan2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang Y, Yu T, Tang H, Ren Z, Li Q, Jia J, et al. Ganoderma lucidum Immune Modulator Protein rLZ-8 Could Prevent and Reverse Bone Loss in Glucocorticoids-Induced Osteoporosis Rat Model. Front Pharmacol. 2020;11:731.",
+    "anno": "2020",
+    "doi": "10.3389/fphar.2020.00731",
+    "pmid": "32508652",
+    "verifica": "pubmed",
+    "id": "yang2020b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao J, Fan Y, Li H, Wang C, Fan S, Sun H, et al. Ganoderic Acid A Prevented Osteoporosis by Modulating the PIK3CA/p-Akt/TWIST1 Signaling Pathway. Food Sci Nutr. 2025;13(4):e70177.",
+    "anno": "2025",
+    "doi": "10.1002/fsn3.70177",
+    "pmid": "40236832",
+    "verifica": "pubmed",
+    "id": "zhao2025-40236832"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tang K, Chen Y, Yu Y, Huang Z, Zhang H, Tian Y, et al. Ganoderic acid A accelerates osteoporotic fracture healing by promoting osteogenic differentiation via estrogen receptor alpha binding. J Orthop Translat. 2026;60:101173.",
+    "anno": "2026",
+    "doi": "10.1016/j.jot.2026.101173",
+    "pmid": "42540370",
+    "verifica": "pubmed",
+    "id": "tang2026-42540370"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu J, Shiono J, Shimizu K, Kondo R. Ganoderic acids from Ganoderma lucidum: inhibitory activity of osteoclastic differentiation and structural criteria. Planta Med. 2010;76(2):137-9.",
+    "anno": "2010",
+    "doi": "10.1055/s-0029-1186035",
+    "pmid": "19670160",
+    "verifica": "pubmed",
+    "id": "liu2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Po-Chun C, Su HK, Liu SC, Thuong LHH, Wu YC, Chen HT, et al. Antrodia cinnamomea prevents ovariectomized-promoted bone loss by inhibiting osteoclast formation. Environ Toxicol. 2024;39(6):3381-3388.",
+    "anno": "2024",
+    "doi": "10.1002/tox.24212",
+    "pmid": "38445413",
+    "verifica": "pubmed",
+    "id": "pochun2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu CH, Ou CH, Yen IC, Lee SY. 4-Acetylantroquinonol B Inhibits Osteoclastogenesis by Inhibiting the Autophagy Pathway in a Simulated Microgravity Model. Int J Mol Sci. 2020;21(18).",
+    "anno": "2020",
+    "doi": "10.3390/ijms21186971",
+    "pmid": "32971944",
+    "verifica": "pubmed",
+    "id": "wu2020b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu YH, Kuo YH, Lin YY, Chang TC, Ghule SS, Tang CH. Antcin K suppresses osteoclastogenesis through modulation of the focal adhesion kinase and phosphoinositide 3-kinase pathways and attenuates ligature-induced periodontitis. J Dent Sci. 2026;21(2):1015-1024.",
+    "anno": "2026",
+    "doi": "10.1016/j.jds.2025.11.013",
+    "pmid": "42689030",
+    "verifica": "pubmed",
+    "id": "wu2026-42689030"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu HY, Huang CF, Li CH, Tsai CY, Chen WH, Wei HJ, et al. Osteoporosis Recovery by Antrodia camphorata Alcohol Extracts through Bone Regeneration in SAMP8 Mice. Evid Based Complement Alternat Med. 2016;2016:2617868.",
+    "anno": "2016",
+    "doi": "10.1155/2016/2617868",
+    "pmid": "27143981",
+    "verifica": "pubmed",
+    "id": "liu2016-27143981"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rengamanar H, Chen WC, Kuo YH, Wu CY, Tsai HC, Fong YC, et al. HMGCR-Dependent Cholesterol Metabolism Controls Ergostatrien-3β-ol-Blocked Breast Cancer Osteolytic Bone Metastasis. Phytother Res. 2026.",
+    "anno": "2026",
+    "doi": "10.1002/ptr.70547",
+    "pmid": "43085364",
+    "verifica": "pubmed",
+    "id": "rengamanar2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim J, Lee H, Kang KS, Chun KH, Hwang GS. Cordyceps militaris mushroom and cordycepin inhibit RANKL-induced osteoclast differentiation. J Med Food. 2015;18(4):446-52.",
+    "anno": "2015",
+    "doi": "10.1089/jmf.2014.3215",
+    "pmid": "25789604",
+    "verifica": "pubmed",
+    "id": "kim2015-25789604"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu SB, Kim HJ, Kang HM, Park BS, Lee JH, Kim IR. Cordycepin Accelerates Osteoblast Mineralization and Attenuates Osteoclast Differentiation In Vitro. Evid Based Complement Alternat Med. 2018;2018:5892957.",
+    "anno": "2018",
+    "doi": "10.1155/2018/5892957",
+    "pmid": "30410556",
+    "verifica": "pubmed",
+    "id": "yu2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu KX, Wang Y, Shi CM. Cordycepin ameliorates bone-fat imbalance in irradiation and microgravity-induced osteoporosis by activating A2BR/cAMP/PKA signaling. Sheng Li Xue Bao. 2026;78(5):1185-1201.",
+    "anno": "2026",
+    "doi": "10.13294/j.aps.2026.0122",
+    "pmid": "43074550",
+    "verifica": "pubmed",
+    "id": "xu2026-43074550"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang F, Yin P, Lu Y, Zhou Z, Jiang C, Liu Y, et al. Cordycepin prevents oxidative stress-induced inhibition of osteogenesis. Oncotarget. 2015;6(34):35496-508.",
+    "anno": "2015",
+    "doi": "10.18632/oncotarget.6072",
+    "pmid": "26462178",
+    "verifica": "pubmed",
+    "id": "wang2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mizuha Y, Yamamoto H, Sato T, Tsuji M, Masuda M, Uchida M, et al. Water extract of Cordyceps sinensis (WECS) inhibits the RANKL-induced osteoclast differentiation. Biofactors. 2007;30(2):105-16.",
+    "anno": "2007",
+    "doi": "10.1002/biof.5520300204",
+    "pmid": "18356582",
+    "verifica": "pubmed",
+    "id": "mizuha2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qi W, Yan YB, Lei W, Wu ZX, Zhang Y, Liu D, et al. Prevention of disuse osteoporosis in rats by Cordyceps sinensis extract. Osteoporos Int. 2012;23(9):2347-57.",
+    "anno": "2012",
+    "doi": "10.1007/s00198-011-1842-4",
+    "pmid": "22159671",
+    "verifica": "pubmed",
+    "id": "qi2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang DW, Wang ZL, Qi W, Zhao GY. The effects of Cordyceps sinensis phytoestrogen on estrogen deficiency-induced osteoporosis in ovariectomized rats. BMC Complement Altern Med. 2014;14:484.",
+    "anno": "2014",
+    "doi": "10.1186/1472-6882-14-484",
+    "pmid": "25496560",
+    "verifica": "pubmed",
+    "id": "zhang2014-25496560"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qi W, Zhang Y, Yan YB, Lei W, Wu ZX, Liu N, et al. The Protective Effect of Cordymin, a Peptide Purified from the Medicinal Mushroom Cordyceps sinensis, on Diabetic Osteopenia in Alloxan-Induced Diabetic Rats. Evid Based Complement Alternat Med. 2013;2013:985636.",
+    "anno": "2013",
+    "doi": "10.1155/2013/985636",
+    "pmid": "24174985",
+    "verifica": "pubmed",
+    "id": "qi2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu WC, Chuang WL, Tsai ML, Hong JH, McBride WH, Chiang CS. Cordyceps sinensis health supplement enhances recovery from taxol-induced leukopenia. Exp Biol Med (Maywood). 2008;233(4):447-55.",
+    "anno": "2008",
+    "doi": "10.3181/0708-RM-230",
+    "pmid": "18367634",
+    "verifica": "pubmed",
+    "id": "liu2008-18367634"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hwang YH, Jang SA, Lee A, Kim T, Ha H. Poria Cocos Ameliorates Bone Loss in Ovariectomized Mice and Inhibits Osteoclastogenesis In Vitro. Nutrients. 2020;12(5).",
+    "anno": "2020",
+    "doi": "10.3390/nu12051383",
+    "pmid": "32408635",
+    "verifica": "pubmed",
+    "id": "hwang2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song D, Cao Z, Tickner J, Qiu H, Wang C, Chen K, et al. Poria cocos polysaccharide attenuates RANKL-induced osteoclastogenesis by suppressing NFATc1 activity and phosphorylation of ERK and STAT3. Arch Biochem Biophys. 2018;647:76-83.",
+    "anno": "2018",
+    "doi": "10.1016/j.abb.2018.04.011",
+    "pmid": "29678628",
+    "verifica": "pubmed",
+    "id": "song2018-29678628"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee S, Choi E, Yang SM, Ryoo R, Moon E, Kim SH, et al. Bioactive compounds from sclerotia extract of Poria cocos that control adipocyte and osteoblast differentiation. Bioorg Chem. 2018;81:27-34.",
+    "anno": "2018",
+    "doi": "10.1016/j.bioorg.2018.07.031",
+    "pmid": "30092384",
+    "verifica": "pubmed",
+    "id": "lee2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim SH, Shin HL, Son TH, Kim D, Kim HG, Cho JH, et al. The Biphasic Activity of Auricularia Auricula-Judae Extract on Bone Homeostasis through Inhibition of Osteoclastogenesis and Modulation of Osteogenic Activity. J Microbiol Biotechnol. 2024;34(12):2576-2585.",
+    "anno": "2024",
+    "doi": "10.4014/jmb.2408.08055",
+    "pmid": "39467699",
+    "verifica": "pubmed",
+    "id": "kim2024-39467699"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qu H, Yi J, Gao X, Zhao H, Wang Z. Anti-Disuse Osteoporosis Activity of a Complex of Calcium-Binding Peptide from Auricularia auricula Protein Hydrolysates. J Food Sci. 2019;84(7):1909-1919.",
+    "anno": "2019",
+    "doi": "10.1111/1750-3841.14697",
+    "pmid": "31237973",
+    "verifica": "pubmed",
+    "id": "qu2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee H, Lee K, Lee S, Lee J, Jeong WT, Lim HB, et al. Ethyl Acetate Fraction of Aqueous Extract of Lentinula edodes Inhibits Osteoclastogenesis by Suppressing NFATc1 Expression. Int J Mol Sci. 2020;21(4).",
+    "anno": "2020",
+    "doi": "10.3390/ijms21041347",
+    "pmid": "32079267",
+    "verifica": "pubmed",
+    "id": "lee2020-32079267"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tanaka T, Kawaguchi N, Zaima N, Moriyama T, Fukuta Y, Shirasaka N. Antiosteoporotic activity of a syringic acid diet in ovariectomized mice. J Nat Med. 2017;71(4):632-641.",
+    "anno": "2017",
+    "doi": "10.1007/s11418-017-1105-6",
+    "pmid": "28681119",
+    "verifica": "pubmed",
+    "id": "tanaka2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee GS, Byun HS, Yoon KH, Lee JS, Choi KC, Jeung EB. Dietary calcium and vitamin D2 supplementation with enhanced Lentinula edodes improves osteoporosis-like symptoms and induces duodenal and renal active calcium transport gene expression in mice. Eur J Nutr. 2009;48(2):75-83.",
+    "anno": "2009",
+    "doi": "10.1007/s00394-008-0763-2",
+    "pmid": "19093162",
+    "verifica": "pubmed",
+    "id": "lee2009-19093162"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rattajak P, Aroonkesorn A, Smythe C, Wititsuwannakul R, Pitakpornpreecha T. Pleurotus sajor-caju (Fr.) Singer β-1,3-Glucanoligosaccharide (Ps-GOS) Suppresses RANKL-Induced Osteoclast Differentiation and Function in Pre-Osteoclastic RAW 264.7 Cells by Inhibiting the RANK/NFκB/cFOS/NFATc1 Signalling Pathway. Molecules. 2024;29(9).",
+    "anno": "2024",
+    "doi": "10.3390/molecules29092113",
+    "pmid": "38731604",
+    "verifica": "pubmed",
+    "id": "rattajak2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yodthong T, Kedjarune-Leggat U, Smythe C, Sukprasirt P, Aroonkesorn A, Wititsuwannakul R, et al. Enhancing Activity of Pleurotus sajor-caju (Fr.) Sing β-1,3-Glucanoligosaccharide (Ps-GOS) on Proliferation, Differentiation, and Mineralization of MC3T3-E1 Cells through the Involvement of BMP-2/Runx2/MAPK/Wnt/β-Catenin Signaling Pathway. Biomolecules. 2020;10(2).",
+    "anno": "2020",
+    "doi": "10.3390/biom10020190",
+    "pmid": "32012654",
+    "verifica": "pubmed",
+    "id": "yodthong2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim SW, Kim HG, Lee BE, Hwang HH, Baek DH, Ko SY. Effects of mushroom, Pleurotus eryngii, extracts on bone metabolism. Clin Nutr. 2006;25(1):166-70.",
+    "anno": "2006",
+    "doi": "10.1016/j.clnu.2005.10.014",
+    "pmid": "16359759",
+    "verifica": "pubmed",
+    "id": "kim2006-16359759"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yokoyama S, Bang TH, Shimizu K, Kondo R. Osteoclastogenesis inhibitory effect of ergosterol peroxide isolated from Pleurotus eryngii. Nat Prod Commun. 2012;7(9):1163-4.",
+    "anno": "2012",
+    "pmid": "23074896",
+    "verifica": "pubmed",
+    "id": "yokoyama2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shimizu K, Yamanaka M, Gyokusen M, Kaneko S, Tsutsui M, Sato J, et al. Estrogen-like activity and prevention effect of bone loss in calcium deficient ovariectomized rats by the extract of Pleurotus eryngii. Phytother Res. 2006;20(8):659-64.",
+    "anno": "2006",
+    "doi": "10.1002/ptr.1927",
+    "pmid": "16767794",
+    "verifica": "pubmed",
+    "id": "shimizu2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ohyama Y, Matsushita H, Minami A, Kanazawa H, Suzuki T, Watanabe K, et al. Effect of the ethanol extract of Pleurotus eryngii on bone metabolism in ovariectomized rats. Climacteric. 2014;17(4):492-9.",
+    "anno": "2014",
+    "doi": "10.3109/13697137.2014.891197",
+    "pmid": "24502200",
+    "verifica": "pubmed",
+    "id": "ohyama2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Erjavec I, Brkljacic J, Vukicevic S, Jakopovic B, Jakopovich I. Mushroom Extracts Decrease Bone Resorption and Improve Bone Formation. Int J Med Mushrooms. 2016;18(7):559-69.",
+    "anno": "2016",
+    "doi": "10.1615/intjmedmushrooms.v18.i7.10",
+    "pmid": "27649725",
+    "verifica": "pubmed",
+    "id": "erjavec2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yuan W, Huang M, Wu Y, Liu J, Zhou X, Wang J, et al. Agaricus blazei Murrill Polysaccharide Attenuates Periodontitis via H2S/NRF2 Axis-Boosted Appropriate Level of Autophagy in PDLCs. Mol Nutr Food Res. 2023;67(22):e2300112.",
+    "anno": "2023",
+    "doi": "10.1002/mnfr.202300112",
+    "pmid": "37775336",
+    "verifica": "pubmed",
+    "id": "yuan2023-37775336"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang P, Li XT, Sun L, Shen L. Anti-Inflammatory Activity of Water-Soluble Polysaccharide of Agaricus blazei Murill on Ovariectomized Osteopenic Rats. Evid Based Complement Alternat Med. 2013;2013:164817.",
+    "anno": "2013",
+    "doi": "10.1155/2013/164817",
+    "pmid": "24348690",
+    "verifica": "pubmed",
+    "id": "wang2013-24348690"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Peng W, Zhang W, Wu Q, Cai S, Jia T, Sun J, et al. Agaricus bisporus-Derived Glucosamine Hydrochloride Facilitates Skeletal Injury Repair through Bmp Signaling in Zebrafish Osteoporosis Model. J Nat Prod. 2021;84(4):1294-1305.",
+    "anno": "2021",
+    "doi": "10.1021/acs.jnatprod.1c00002",
+    "pmid": "33635072",
+    "verifica": "pubmed",
+    "id": "peng2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu J, Fushimi K, Tokuyama S, Ohno M, Miwa T, Koyama T, et al. Functional-food constituents in the fruiting bodies of Stropharia rugosoannulata. Biosci Biotechnol Biochem. 2011;75(8):1631-4.",
+    "anno": "2011",
+    "doi": "10.1271/bbb.110308",
+    "pmid": "21821923",
+    "verifica": "pubmed",
+    "id": "wu2011-21821923"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li W, Lee SH, Jang HD, Ma JY, Kim YH. Antioxidant and Anti-Osteoporotic Activities of Aromatic Compounds and Sterols from Hericium erinaceum. Molecules. 2017;22(1).",
+    "anno": "2017",
+    "doi": "10.3390/molecules22010108",
+    "pmid": "28085076",
+    "verifica": "pubmed",
+    "id": "li2017-28085076"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Madel MB, Halper J, Ibáñez L, Claire L, Rouleau M, Boutin A, et al. Specific targeting of inflammatory osteoclastogenesis by the probiotic yeast S. boulardii CNCM I-745 reduces bone loss in osteoporosis. Elife. 2023;12.",
+    "anno": "2023",
+    "doi": "10.7554/eLife.82037",
+    "pmid": "36848406",
+    "verifica": "pubmed",
+    "id": "madel2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu Q, Yao Q, Li C, Yang H, Liang Y, Yang H, et al. Bone protective effects of the polysaccharides from Grifola frondosa on ovariectomy-induced osteoporosis in mice via inhibiting PINK1/Parkin signaling, oxidative stress and inflammation. Int J Biol Macromol. 2024;270(Pt 2):132370.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.132370",
+    "pmid": "38763253",
+    "verifica": "pubmed",
+    "id": "liu2024-38763253"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xiong Y, Li JR, Peng PZ, Liu B, Zhao LN. Positive effect of peptide-calcium chelates from Grifola frondosa on a mouse model of senile osteoporosis. J Food Sci. 2024;89(6):3816-3828.",
+    "anno": "2024",
+    "doi": "10.1111/1750-3841.17073",
+    "pmid": "38685878",
+    "verifica": "pubmed",
+    "id": "xiong2024-38685878"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang X, Yang Q, Chang S, Liu Y, Wang X, Liu Z, et al. Potential osteoporosis-blocker Sparassis crispa polysaccharide: Isolation, purification and structure elucidation. Int J Biol Macromol. 2024;261(Pt 2):129879.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.129879",
+    "pmid": "38311133",
+    "verifica": "pubmed",
+    "id": "huang2024-38311133"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Q, Wang Y, Jiang S, Xie S, Wu F, Zeng X, et al. Structural characterization and anti-weightless bone loss activity of an anionic polysaccharide from Dictyophora indusiata. Int J Biol Macromol. 2025;299:140006.",
+    "anno": "2025",
+    "doi": "10.1016/j.ijbiomac.2025.140006",
+    "pmid": "39828153",
+    "verifica": "pubmed",
+    "id": "li2025-39828153"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pei Y, Fu Q. The effects of vanadium (V) absorbed by Coprinus comatus on bone in streptozotocin-induced diabetic rats. Biol Trace Elem Res. 2011;142(3):748-59.",
+    "anno": "2011",
+    "doi": "10.1007/s12011-010-8825-8",
+    "pmid": "20734239",
+    "verifica": "pubmed",
+    "id": "pei2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mühlbauer RC, Lozano A, Reinli A, Wetli H. Various selected vegetables, fruits, mushrooms and red wine residue inhibit bone resorption in rats. J Nutr. 2003;133(11):3592-7.",
+    "anno": "2003",
+    "doi": "10.1093/jn/133.11.3592",
+    "pmid": "14608079",
+    "verifica": "pubmed",
+    "id": "muhlbauer2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Wu B, Huang JF, He BJ, Huang CW, Lu JH. Promotion of Bone Formation by Red Yeast Rice in Experimental Animals: A Systematic Review and Meta-Analysis. Biomed Res Int. 2020;2020:7231827.",
+    "anno": "2020",
+    "doi": "10.1155/2020/7231827",
+    "pmid": "32832555",
+    "verifica": "pubmed",
+    "id": "wu2020a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chiang SS, Chang SP, Pan TM. Osteoprotective effect of Monascus-fermented dioscorea in ovariectomized rat model of postmenopausal osteoporosis. J Agric Food Chem. 2011;59(17):9150-7.",
+    "anno": "2011",
+    "doi": "10.1021/jf201640j",
+    "pmid": "21800902",
+    "verifica": "pubmed",
+    "id": "chiang2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jeong M, Lee DS, Suh HJ, Park Y. Aspergillus oryzae fermented germinated soybean extract alleviates perimenopausal symptoms in ovariectomised rats. J Sci Food Agric. 2016;96(3):979-87.",
+    "anno": "2016",
+    "doi": "10.1002/jsfa.7174",
+    "pmid": "25777819",
+    "verifica": "pubmed",
+    "id": "jeong2016"
   }
 ]

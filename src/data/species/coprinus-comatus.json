@@ -244,6 +244,13 @@
           "cao2020",
           "shamim2023"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Funghi con vanadio assorbito (0,18 mg di vanadio/kg/die per 12 settimane) in ratte diabetiche: aumentano il volume osseo trabecolare e la superficie osteoblastica; il numero di osteoclasti non cambia. L'effetto è attribuito al vanadio assorbito.",
+        "fonti": [
+          "pei2011"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -285,7 +292,8 @@
       "Dosi nei ratti di 250-750 mg/kg di estratto, non convertibili per l'uomo.",
       "Estratti non standardizzati e gruppi di ricerca concentrati (Cina, Serbia e Indonesia).",
       "Gli studi sul vanadio riguardano micelio arricchito, non il fungo naturale.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: l'effetto è ascritto al vanadio, non al fungo di per sé."
     ]
   },
   "sicurezza": {

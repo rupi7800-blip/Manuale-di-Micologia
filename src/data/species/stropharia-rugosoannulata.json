@@ -158,6 +158,13 @@
           "wangq2025"
         ],
         "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Nove composti isolati dai corpi fruttiferi: sette (1-5, 8 e 9) sopprimono la formazione di osteoclasti in provetta; i bersagli non sono nel riassunto.",
+        "fonti": [
+          "wu2011-21821923"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -202,7 +209,8 @@
       "Dosi e numero di animali spesso non riportati.",
       "Non è sempre specificato se i polisaccaridi vengano dal corpo fruttifero o dal micelio.",
       "Nessuna tradizione medicinale documentata.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: un solo studio in provetta su composti isolati."
     ]
   },
   "sicurezza": {

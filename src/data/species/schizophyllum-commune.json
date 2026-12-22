@@ -242,6 +242,14 @@
           "kimura1994",
           "borchers1999"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Il sizofiran inibisce gli osteoclasti (c-Fos e NFATc1 tramite JNK e p38) e favorisce gli osteoblasti, con effetto antiriassorbitivo nella perdita ossea da LPS; dato su polisaccaride purificato, in provetta e nell'animale (specie non indicata nel riassunto).",
+        "fonti": [
+          "kim2024"
+        ]
       }
     ],
     "limiti": [
@@ -249,7 +257,8 @@
       "Quasi tutti combinano il sizofiran con radioterapia o chemioterapia: l'effetto del solo sizofiran non è isolabile.",
       "I benefici di sopravvivenza sono incerti e in parte limitati a sottogruppi (stadio II cervicale a 48 mesi, resezione curativa gastrica); nel complesso gli studi gastrici sono negativi.",
       "Il sizofiran è un farmaco purificato: le conclusioni non si applicano al fungo né a integratori.",
-      "I nomi sizofiran, schizofillano, SPG e Sonifilan non sono chiariti come lo stesso prodotto in tutte le fonti."
+      "I nomi sizofiran, schizofillano, SPG e Sonifilan non sono chiariti come lo stesso prodotto in tutte le fonti.",
+      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

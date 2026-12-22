@@ -135,6 +135,20 @@
           "zheng2020-32730909"
         ],
         "onco": true
+      },
+      {
+        "testo": "Osso: un estratto (CME) e la cordicepina inibiscono la differenziazione osteoclastica indotta da RANKL e attenuano la perdita ossea da LPS nel topo. Bersagli molecolari: NFATc1; fosforilazione di p38 e NF-kB (inibita dalla cordicepina); marcatori misurati (mRNA): TRAP, catepsina K, MMP-9. Modello: provetta (RAW 264.7) e topi ICR.",
+        "fonti": [
+          "kim2015-25789604"
+        ]
+      },
+      {
+        "testo": "Osso: la cordicepina (composto isolato) favorisce la differenziazione osteoblastica e inibisce formazione e riassorbimento degli osteoclasti; in cellule staminali del midollo e nel topo irradiato con sospensione degli arti protegge l'osso e favorisce gli osteoblasti. Bersagli molecolari: BMP2/Runx2/Osterix; recettore A2B-cAMP-PKA; via Wnt. Modello: provetta e topi, composto isolato.",
+        "fonti": [
+          "yu2018",
+          "xu2026-43074550",
+          "wang2015"
+        ]
       }
     ],
     "studi": [
@@ -172,6 +186,21 @@
         "fonti": [
           "zhang2025"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto in topi con perdita ossea indotta da LPS: attenua la perdita ossea (microtomografia dei femori).",
+        "fonti": [
+          "kim2015-25789604"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Cordicepina, 20 mg/kg per via intraperitoneale a giorni alterni: migliora l'osteoporosi da irradiazione e microgravità e inibisce l'adipogenesi del midollo; protegge l'osteogenesi dallo stress ossidativo in cellule staminali umane e in topi ovariectomizzati e anziani.",
+        "fonti": [
+          "xu2026-43074550",
+          "wang2015"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -207,13 +236,25 @@
         "fonti": [
           "wei2021"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Estratto e cordicepina inibiscono gli osteoclasti da RANKL e attenuano la perdita ossea in topi con LPS, irradiati o ovariectomizzati; la cordicepina favorisce anche gli osteoblasti. Dati in parte su composto isolato; nessuno studio sull'uomo.",
+        "fonti": [
+          "kim2015-25789604",
+          "yu2018",
+          "xu2026-43074550",
+          "wang2015"
+        ]
       }
     ],
     "limiti": [
       "Campioni piccoli (da 12 a circa 80) e follow-up brevi (una dose oppure 8 settimane).",
       "Prodotti molto diversi (bevanda fermentata, estratto standardizzato, micelio): non confrontabili.",
       "Non esistono revisioni sistematiche o meta-analisi dedicate: solo revisioni narrative.",
-      "Dosi non indicate negli abstract degli studi animali."
+      "Dosi non indicate negli abstract degli studi animali.",
+      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

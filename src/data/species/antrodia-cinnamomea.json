@@ -180,6 +180,24 @@
           "tsai2018"
         ],
         "onco": true
+      },
+      {
+        "testo": "Osso: un estratto (ACE) inibisce la formazione degli osteoclasti indotta da RANKL e antagonizza la perdita ossea da ovariectomia; i bersagli specifici non sono nel riassunto. Modello: provetta (RAW 264.7) e ratte ovariectomizzate, estratto.",
+        "fonti": [
+          "pochun2024"
+        ]
+      },
+      {
+        "testo": "Osso: il 4-acetilantroquinonolo B (composto isolato) inibisce osteoclastogenesi e riassorbimento indotti da microgravità simulata e RANKL, induce apoptosi e arresto del ciclo cellulare. Bersagli molecolari: NFATc1, c-Fos e DC-STAMP (ridotti); autofagia (soppressa). Modello: provetta (RAW 264.7).",
+        "fonti": [
+          "wu2020b"
+        ]
+      },
+      {
+        "testo": "Osso: l'antcina K (triterpenoide isolato) sopprime la formazione degli osteoclasti da RANKL e riduce il riassorbimento osseo alveolare. Bersagli molecolari: via FAK-PI3K (inibita); rapporto RANKL/OPG (marcatore). Modello: provetta e ratti con periodontite da legatura, composto isolato.",
+        "fonti": [
+          "wu2026-42689030"
+        ]
       }
     ],
     "studi": [
@@ -227,6 +245,21 @@
           "angamuthu2019"
         ],
         "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto alcolico (ACAE) in topi SAMP8 ovariectomizzati: previene la perdita ossea, aumenta volume osseo, numero trabecolare e densità; in preosteoblasti MC3T3-E1 favorisce mineralizzazione e rapporto OPG/RANKL (marcatori RUNX2, OPN, OCN aumentati); citotossico a 25 µg/mL sui preosteoblasti.",
+        "fonti": [
+          "liu2016-27143981"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Ergostatrienolo EK100 (composto isolato): in cellule di cancro al seno attenua la formazione di osteoclasti promossa dai tumori e la metastasi osteolitica nell'animale; l'effetto principale riportato riguarda la motilità delle cellule tumorali.",
+        "fonti": [
+          "rengamanar2026"
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
@@ -266,13 +299,25 @@
         "fonti": [
           "yang2025"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Un estratto previene la perdita ossea in ratte ovariectomizzate e inibisce gli osteoclasti da RANKL; due composti isolati (antroquinonolo e antcina K) ne riducono formazione e riassorbimento in provetta e nella parodontite del ratto. Nessuno studio sull'uomo.",
+        "fonti": [
+          "pochun2024",
+          "wu2020b",
+          "wu2026-42689030",
+          "liu2016-27143981"
+        ]
       }
     ],
     "limiti": [
       "Studi umani piccoli e brevi; possibili legami con i produttori (da verificare).",
       "Gli studi di laboratorio sull'antroquinonolo sono su roditori o cellule; nessuna dose umana stabilita.",
       "I prodotti commerciali (micelio, Golden-Antrodia, MB-6) non coincidono con il fungo selvatico.",
-      "Una ricerca in PubMed su epatotossicità non ha trovato segnalazioni umane."
+      "Una ricerca in PubMed su epatotossicità non ha trovato segnalazioni umane.",
+      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

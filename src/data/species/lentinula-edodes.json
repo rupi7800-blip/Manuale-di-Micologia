@@ -170,6 +170,12 @@
         "fonti": [
           "wangx2019"
         ]
+      },
+      {
+        "testo": "Osso: la frazione in acetato di etile (LEA) dell'estratto acquoso inibisce la differenziazione e la formazione degli osteoclasti. Bersagli molecolari: NFATc1, c-Fos e NF-kB (attività trascrizionale di p65 e NFATc1). Modello: provetta e zebrafish con osteoporosi da glucocorticoidi, frazione di estratto.",
+        "fonti": [
+          "lee2020-32079267"
+        ]
       }
     ],
     "studi": [
@@ -219,6 +225,20 @@
         "fonti": [
           "kim2014"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Acido siringico (composto, dal micelio) 100 mg/kg/die per 10 settimane in topi ovariectomizzati: riduce la perdita ossea, con meno osteoclasti e più osteoblasti.",
+        "fonti": [
+          "tanaka2017"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Funghi essiccati irradiati con UV (arricchiti di vitamina D2) al 5-20% della dieta in topi con dieta povera di calcio e vitamina D: migliorano densità e mineralizzazione del femore e il trasporto attivo del calcio; l'effetto è attribuito alla vitamina D2.",
+        "fonti": [
+          "lee2009-19093162"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -257,13 +277,24 @@
         "fonti": [
           "zhangm2019"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Una frazione di estratto inibisce gli osteoclasti (NFATc1, c-Fos, NF-kB); l'acido siringico riduce la perdita ossea nel topo ovariectomizzato e i funghi irradiati con UV migliorano la mineralizzazione. Dati su frazione, composto e prodotto arricchito; nessuno studio sull'uomo.",
+        "fonti": [
+          "lee2020-32079267",
+          "tanaka2017",
+          "lee2009-19093162"
+        ]
       }
     ],
     "limiti": [
       "Quasi tutti gli studi sul lentinano sono cinesi o giapponesi, con qualità metodologica spesso bassa.",
       "Nella meta-analisi 2026 non emerge un vantaggio di sopravvivenza per gli estratti orali.",
       "Per l'AHCC non ci sono studi oncologici con risultati: uno è un protocollo senza esiti.",
-      "Il lentinano usato negli studi è un farmaco iniettabile, non il fungo consumato come alimento."
+      "Il lentinano usato negli studi è un farmaco iniettabile, non il fungo consumato come alimento.",
+      "Osso: Nessuno studio sull'uomo sul riassorbimento osseo."
     ]
   },
   "sicurezza": {

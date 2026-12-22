@@ -249,6 +249,13 @@
           "tan2022-35597089",
           "deroman2006"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Fungo essiccato, 1 g/die, in ratti Wistar: inibisce il riassorbimento osseo (trizio urinario da osso marcato); lo studio comprende anche Agaricus hortensis e altri alimenti.",
+        "fonti": [
+          "muhlbauer2003"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -278,7 +285,8 @@
       "Evidenza clinica limitata a casi di allergia e a uno studio osservazionale sulle intossicazioni.",
       "Studi di laboratorio su estratti e molecole isolate, non sul fungo come alimento.",
       "Identità della specie nel complesso B. edulis non sempre verificata.",
-      "Fonti lette solo come riassunto."
+      "Fonti lette solo come riassunto.",
+      "Osso: studio di nutrizione su ratti, senza meccanismi."
     ]
   },
   "sicurezza": {

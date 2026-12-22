@@ -255,6 +255,13 @@
           "wei2023-36649865"
         ],
         "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaride idrosolubile purificato (SCPS) su osteoblasti murini: favorisce proliferazione e differenziazione; nessun dato sugli osteoclasti.",
+        "fonti": [
+          "huang2024-38311133"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -313,7 +320,8 @@
       "Le prove sono quasi tutte su cellule e animali, con dosi spesso non riportate.",
       "Il gruppo di ricerca è in gran parte lo stesso; eventuali conflitti di interesse non sono stati verificati.",
       "Confusione tassonomica tra S. crispa, S. latifolia e S. radicata.",
-      "Tutte le sintesi si basano su riassunti e metadati di PubMed."
+      "Tutte le sintesi si basano su riassunti e metadati di PubMed.",
+      "Osso: un solo studio in provetta, solo osteoblasti."
     ]
   },
   "sicurezza": {

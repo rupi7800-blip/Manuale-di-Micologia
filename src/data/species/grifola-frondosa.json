@@ -192,6 +192,20 @@
         "fonti": [
           "masuda2026"
         ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Polisaccaridi idrosolubili (GFP) 10-40 mg/kg in topi femmina ovariectomizzati: alleviano l'osteoporosi e riducono citochine infiammatorie e stress ossidativo.",
+        "fonti": [
+          "liu2024-38763253"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Peptidi chelati con calcio (LLgps-Ca) in topi con osteoporosi senile da D-galattosio: migliorano i parametri sierici e le lesioni ossee.",
+        "fonti": [
+          "xiong2024-38685878"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -229,13 +243,23 @@
         "fonti": [
           "chen2010"
         ]
+      },
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi e peptidi con calcio riducono l'osteoporosi in topi ovariectomizzati o con osteoporosi senile; dati su composti, senza meccanismi sugli osteoclasti nei riassunti; nessuno studio sull'uomo con questa specie.",
+        "fonti": [
+          "liu2024-38763253",
+          "xiong2024-38685878"
+        ]
       }
     ],
     "limiti": [
       "Pochi studi umani, piccoli (circa 40-50 partecipanti) e spesso con un solo centro.",
       "La meta-analisi è preclinica: gli effetti antitumorali nell'uomo non sono dimostrati.",
       "Le revisioni sono prevalentemente cinesi e sui polisaccaridi.",
-      "Due studi non riportano il numero di partecipanti nell'abstract."
+      "Due studi non riportano il numero di partecipanti nell'abstract.",
+      "Osso: lo studio sull'uomo trovato riguarda Grifola gargal, specie diversa, e non è attribuito a G. frondosa."
     ]
   },
   "sicurezza": {
