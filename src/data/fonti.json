@@ -30938,5 +30938,415 @@
     "pmid": "29430602",
     "verifica": "pubmed",
     "id": "braeuer2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Steffen C. [Red yeast rice: An unsafe food supplement?]. Bundesgesundheitsblatt Gesundheitsforschung Gesundheitsschutz. 2017;60(3):292-296.",
+    "anno": "2017",
+    "doi": "10.1007/s00103-016-2503-8",
+    "pmid": "28054118",
+    "verifica": "pubmed",
+    "id": "steffen2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lin TS, Chiu SH, Chen CC, Lin CH. Investigation of monacolin K, yellow pigments, and citrinin production capabilities of Monascus purpureus and Monascus ruber (Monascus pilosus). J Food Drug Anal. 2023;31(1):85-94.",
+    "anno": "2023",
+    "doi": "10.38212/2224-6614.3438",
+    "pmid": "37224553",
+    "verifica": "pubmed",
+    "id": "lin2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yoon HR, Ku D, Han S, Shin SC. Safety evaluation of mycotoxin citrinin production from Monascus ruber through whole-genome sequencing and analytical evaluation. 3 Biotech. 2022;12(9):214.",
+    "anno": "2022",
+    "doi": "10.1007/s13205-022-03287-z",
+    "pmid": "35959167",
+    "verifica": "pubmed",
+    "id": "yoon2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Liu Q, Zheng Y, Liu B, Tang F. Histone deacetylase MrHos3 negatively regulates the production of citrinin and pigments in Monascus ruber. J Basic Microbiol. 2023;63(10):1128-1138.",
+    "anno": "2023",
+    "doi": "10.1002/jobm.202300138",
+    "pmid": "37236161",
+    "verifica": "pubmed",
+    "id": "liu2023-37236161"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "He Y, Zhu L, Dong X, Li A. Metabolic Regulation of Two pksCT Gene Transcripts in Monascus ruber Impacts Citrinin Biosynthesis. J Fungi. 2023;9(12):da-verificare.",
+    "anno": "2023",
+    "doi": "10.3390/jof9121174",
+    "pmid": "38132775",
+    "verifica": "pubmed",
+    "id": "he2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kuang L, Ma P, He X, Wang L. Effects of VeA Gene on the Growth, Pigment and Citrinin Synthesis of Monascus ruber M7. Microorganisms. 2026;14(1):da-verificare.",
+    "anno": "2026",
+    "doi": "10.3390/microorganisms14010137",
+    "pmid": "41597656",
+    "verifica": "pubmed",
+    "id": "kuang2026-41597656"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang BB, Xing HB, Jiang BJ, Chen L, Xu GR, Jiang Y, Zhang DY. Using millet as substrate for efficient production of monacolin K by solid-state fermentation of Monascus ruber. J Biosci Bioeng. 2018;125(3):333-338.",
+    "anno": "2018",
+    "doi": "10.1016/j.jbiosc.2017.10.011",
+    "pmid": "29157871",
+    "verifica": "pubmed",
+    "id": "zhang2018-29157871"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao C, Qu Q, Yang F, Li Z, Yang P, Han L. Monascus ruber fermented Panax ginseng ameliorates lipid metabolism disorders and modulate gut microbiota in rats fed a high-fat diet. J Ethnopharmacol. 2021;278:114300.",
+    "anno": "2021",
+    "doi": "10.1016/j.jep.2021.114300",
+    "pmid": "34098018",
+    "verifica": "pubmed",
+    "id": "zhao2021-34098018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao C, Yang F, Lin F, Qu Q, Li Z, Liu X, et al. Process optimization in ginseng fermentation by Monascus ruber and study on bile acid-binding ability of fermentation products in vitro. Prep Biochem Biotechnol. 2021;51(2):120-126.",
+    "anno": "2021",
+    "doi": "10.1080/10826068.2020.1799389",
+    "pmid": "33342390",
+    "verifica": "pubmed",
+    "id": "zhao2021b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dudek A, Pietrzak M, Benkowska-Biernacka D, Pruchnik H, Boratyński F, El-Sayed ER. Nanoliposomal Encapsulation of Red, Yellow, and Orange Natural Pigments from Monascus ruber: Characterization, Stability, and Biological Activities. Curr Microbiol. 2025;82(6):259.",
+    "anno": "2025",
+    "doi": "10.1007/s00284-025-04238-6",
+    "pmid": "40272526",
+    "verifica": "pubmed",
+    "id": "dudek2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chen YP, Wu HT, Hwang IE, Chen FF, Yao JY, Yin Y. Identification of the high-yield monacolin K strain from Monascus spp. and its submerged fermentation using different medicinal plants. Bot Stud. 2022;63(1):20.",
+    "anno": "2022",
+    "doi": "10.1186/s40529-022-00351-y",
+    "pmid": "35779152",
+    "verifica": "pubmed",
+    "id": "chen2022-35779152"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Penagos-Tabares F, Khiaosa-Ard R, Schmidt M, Pacífico C, Faas J, Jenkins T. Fungal species and mycotoxins in mouldy spots of grass and maize silages in Austria. Mycotoxin Res. 2022;38(2):117-136.",
+    "anno": "2022",
+    "doi": "10.1007/s12550-022-00453-3",
+    "pmid": "35347677",
+    "verifica": "pubmed",
+    "id": "penagos2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jayaraman V, Arumugam MK, Balachandran S, Boopathy L, Arumugam S, Srirangaramasamy J, et al. Anticancer Effects of Monacolin X Against Human Liver Cancer Cell Line: Exploring the Apoptosis Using AO/EB and DCFHDA Fluorescent Staining. Luminescence. 2025;40(6):e70229.",
+    "anno": "2025",
+    "doi": "10.1002/bio.70229",
+    "pmid": "40524641",
+    "verifica": "pubmed",
+    "id": "jayaraman2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ran YQ, Lan WJ, Qiu Y, Guo Q, Feng GK, Deng R, et al. Monarubins A-C from the Marine Shellfish-Associated Fungus Monascus ruber BB5. Mar Drugs. 2020;18(2):da-verificare.",
+    "anno": "2020",
+    "doi": "10.3390/md18020100",
+    "pmid": "32028626",
+    "verifica": "pubmed",
+    "id": "ran2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tan H, Xing Z, Chen G, Tian X, Wu Z. Evaluating Antitumor and Antioxidant Activities of Yellow Monascus Pigments from Monascus ruber Fermentation. Molecules. 2018;23(12):da-verificare.",
+    "anno": "2018",
+    "doi": "10.3390/molecules23123242",
+    "pmid": "30544614",
+    "verifica": "pubmed",
+    "id": "tan2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "El-Sayed ER, Gach J, Olejniczak T, Boratyński F. A new endophyte Monascus ruber SRZ112 as an efficient production platform of natural pigments using agro-industrial wastes. Sci Rep. 2022;12(1):12611.",
+    "anno": "2022",
+    "doi": "10.1038/s41598-022-16269-1",
+    "pmid": "35871189",
+    "verifica": "pubmed",
+    "id": "el-sayed2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Iriart X, Fior A, Blanchet D, Berry A, Neron P, Aznar C, et al. Monascus ruber: invasive gastric infection caused by dried and salted fish consumption. J Clin Microbiol. 2010;48(10):3800-2.",
+    "anno": "2010",
+    "doi": "10.1128/JCM.01000-10",
+    "pmid": "20686087",
+    "verifica": "pubmed",
+    "id": "iriart2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Bouksir K, Kazzaz M, Fassi Fehri H, Bouziane H, Bouksir H, El Haskouri F. Monascus ruber: A new of onychomycosis in the north of Morocco (Tetouan). J Mycol Med. 2018;28(3):502-509.",
+    "anno": "2018",
+    "doi": "10.1016/j.mycmed.2018.07.004",
+    "pmid": "30098908",
+    "verifica": "pubmed",
+    "id": "bouksir2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "de Souza TFC, da Cunha LC, de Oliveira Neto JR, de Oliveira de Melo MP, Boas ATV, Briceno JCC, et al. Physicochemical characterization and OECD-guided toxicological evaluation of a beer extract supplemented with Monascus ruber-fermented Rice. Food Res Int. 2026;242(Pt 3):120039.",
+    "anno": "2026",
+    "doi": "10.1016/j.foodres.2026.120039",
+    "pmid": "42680332",
+    "verifica": "pubmed",
+    "id": "desouza2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Huang H, Zhu W, Huang B, Fu Z, Xiong Y, Cao D, et al. Structural insights into the biochemical mechanism of the E2/E3 hybrid enzyme UBE2O. Structure. 2025;33(2):274-288.e4.",
+    "anno": "2025",
+    "doi": "10.1016/j.str.2024.12.002",
+    "pmid": "39740670",
+    "verifica": "pubmed",
+    "id": "huang2025-39740670"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Civzele A, Mezule L. Isolation and screening of wood-decaying fungi for lignocellulolytic enzyme production and bioremediation processes. Front Fungal Biol. 2024;5:1494182.",
+    "anno": "2024",
+    "doi": "10.3389/ffunb.2024.1494182",
+    "pmid": "39749140",
+    "verifica": "pubmed",
+    "id": "civzele2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Benison KC, Hallsworth JE, Zalar P, Glavina M, Gunde-Cimerman N. Extremophilic and common fungi in acid brines and their halite. Extremophiles. 2025;29(1):15.",
+    "anno": "2025",
+    "doi": "10.1007/s00792-025-01382-6",
+    "pmid": "39934511",
+    "verifica": "pubmed",
+    "id": "benison2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Reyes C, Sajó Z, Lucas MS, Sinha A, Schwarze FWMR, Ribera J, Nyström G. Cocultivation of white-rot fungi and microalgae in the presence of nanocellulose. Microbiol Spectr. 2022;10(5):e0304122.",
+    "anno": "2022",
+    "doi": "10.1128/spectrum.03041-22",
+    "pmid": "36154147",
+    "verifica": "pubmed",
+    "id": "reyes2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gaitan IJ, Medina SC, González JC, Rodríguez A, Espejo AJ, Osma JF, et al. Evaluation of toxicity and degradation of a chlorophenol mixture by the laccase produced by Trametes pubescens. Bioresour Technol. 2011;102(3):3632-5.",
+    "anno": "2011",
+    "doi": "10.1016/j.biortech.2010.11.040",
+    "pmid": "21115244",
+    "verifica": "pubmed",
+    "id": "gaitan2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Strong PJ. Improved laccase production by Trametes pubescens MB89 in distillery wastewaters. Enzyme Res. 2011;2011:379176.",
+    "anno": "2011",
+    "doi": "10.4061/2011/379176",
+    "pmid": "22191017",
+    "verifica": "pubmed",
+    "id": "strong2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Si J, Cui BK. Study of the physiological characteristics of the medicinal mushroom Trametes pubescens (higher Basidiomycetes) during the laccase-producing process. Int J Med Mushrooms. 2013;15(2):199-210.",
+    "anno": "2013",
+    "doi": "10.1615/intjmedmushr.v15.i2.90",
+    "pmid": "23557372",
+    "verifica": "pubmed",
+    "id": "si2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Peng M, Bervoets S, Chin-A-Woeng T, Granchi Z, Hildén K, Mäkelä MR, de Vries RP. The transcriptomic response of two basidiomycete fungi to plant biomass is modulated by temperature to a different extent. Microbiol Res. 2023;270:127333.",
+    "anno": "2023",
+    "doi": "10.1016/j.micres.2023.127333",
+    "pmid": "36804127",
+    "verifica": "pubmed",
+    "id": "peng2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Galhaup C, Goller S, Peterbauer CK, Strauss J, Haltrich D. Characterization of the major laccase isoenzyme from Trametes pubescens and regulation of its synthesis by metal ions. Microbiology. 2002;148(Pt 7):2159-2169.",
+    "anno": "2002",
+    "doi": "10.1099/00221287-148-7-2159",
+    "pmid": "12101303",
+    "verifica": "pubmed",
+    "id": "galhaup2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Nikitina OV, Shleev SV, Gorshina ES, Rusinova TV, Serezhenkov VA, Burbaev DSh, et al. Isolation and purification of enzymes from ligninolytic complex of the basidial fungus Trametes pubescens (Schumach.) Pilát and study of their properties. Biochemistry (Mosc). 2005;70(11):1274-9.",
+    "anno": "2005",
+    "doi": "10.1007/s10541-005-0259-0",
+    "pmid": "16336189",
+    "verifica": "pubmed",
+    "id": "nikitina2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Si J, Peng F, Cui B. Purification, biochemical characterization and dye decolorization capacity of an alkali-resistant and metal-tolerant laccase from Trametes pubescens. Bioresour Technol. 2013;128:49-57.",
+    "anno": "2013",
+    "doi": "10.1016/j.biortech.2012.10.085",
+    "pmid": "23196221",
+    "verifica": "pubmed",
+    "id": "si2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rekik H, Zaraî Jaouadi N, Bouacem K, Zenati B, Kourdali S, Badis A, et al. Physical and enzymatic properties of a new manganese peroxidase from the white-rot fungus Trametes pubescens strain i8 for lignin biodegradation and textile-dyes biodecolorization. Int J Biol Macromol. 2019;125:514-525.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2018.12.053",
+    "pmid": "30528991",
+    "verifica": "pubmed",
+    "id": "rekik2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ludwig R, Salamon A, Varga J, Zámocky M, Peterbauer CK, Kulbe KD, Haltrich D. Characterisation of cellobiose dehydrogenases from the white-rot fungi Trametes pubescens and Trametes villosa. Appl Microbiol Biotechnol. 2004;64(2):213-22.",
+    "anno": "2004",
+    "doi": "10.1007/s00253-003-1501-6",
+    "pmid": "14666391",
+    "verifica": "pubmed",
+    "id": "ludwig2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Im KH, Nguyen TK, Choi J, Lee TS. In vitro antioxidant, anti-diabetes, anti-dementia, and inflammation inhibitory effect of Trametes pubescens fruiting body extracts. Molecules. 2016;21(5):639.",
+    "anno": "2016",
+    "doi": "10.3390/molecules21050639",
+    "pmid": "27196881",
+    "verifica": "pubmed",
+    "id": "im2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kolesnikova LI, Kolesnikov SI, Romanova ED, Chkhenkeli VA, Darenskaya MA, Grebenkina LA, et al. Effect of preparation based on Trametes pubescens xylotroph fungi on lipid peroxidation in the blood of experimental animals under conditions of dark stress. Bull Exp Biol Med. 2017;162(6):762-764.",
+    "anno": "2017",
+    "doi": "10.1007/s10517-017-3707-0",
+    "pmid": "28429215",
+    "verifica": "pubmed",
+    "id": "kolesnikova2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu J, Fu P, Wang L, Lin X, Enayatizamir N. A fungus (Trametes pubescens) resists cadmium toxicity by rewiring nitrogen metabolism and enhancing energy metabolism. Front Microbiol. 2022;13:1040579.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.1040579",
+    "pmid": "36504813",
+    "verifica": "pubmed",
+    "id": "liu2022-36504813"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Graziosi S, Lombini A, Puliga F, Righini H, Dalla Pozza L, Zuffi V, et al. Analysis of Plant-Fungus Interactions in Calocybe gambosa Fairy Rings. Plants (Basel). 2025;14(18):2884.",
+    "anno": "2025",
+    "doi": "10.3390/plants14182884",
+    "pmid": "41012036",
+    "verifica": "pubmed",
+    "id": "graziosi2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Šíma J, Kobera M, Šeda M, Rokos L, Vondruška J, Krejsa J, et al. The three-year monitoring of 18 elements in five edible mushroom species collected from an old orchard. J Environ Sci Health B. 2020;55(4):319-328.",
+    "anno": "2020",
+    "doi": "10.1080/03601234.2019.1696618",
+    "pmid": "31793393",
+    "verifica": "pubmed",
+    "id": "sima2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Villares A. Polysaccharides from the edible mushroom Calocybe gambosa: structure and chain conformation of a (1→4),(1→6)-linked glucan. Carbohydr Res. 2013;375:153-157.",
+    "anno": "2013",
+    "doi": "10.1016/j.carres.2013.04.017",
+    "pmid": "23711570",
+    "verifica": "pubmed",
+    "id": "villares2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Villares A, Mateo-Vivaracho L, García-Lafuente A, Guillamón E. Storage temperature and UV-irradiation influence on the ergosterol content in edible mushrooms. Food Chem. 2014;147:252-256.",
+    "anno": "2014",
+    "doi": "10.1016/j.foodchem.2013.09.144",
+    "pmid": "24206714",
+    "verifica": "pubmed",
+    "id": "villares2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Venturini ME, Reyes JE, Rivera CS, Oria R, Blanco D. Microbiological quality and safety of fresh cultivated and wild mushrooms commercialized in Spain. Food Microbiol. 2011;28(8):1492-1498.",
+    "anno": "2011",
+    "doi": "10.1016/j.fm.2011.08.007",
+    "pmid": "21925034",
+    "verifica": "pubmed",
+    "id": "venturini2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dagne E, Asmellash S, Abate D. An antifungal polyacetylenic compound from the culture filtrate of the fungus Trametes pubescens. J Nat Prod. 1994;57(3):390-2.",
+    "anno": "1994",
+    "doi": "10.1021/np50105a010",
+    "pmid": "8201314",
+    "verifica": "pubmed",
+    "id": "dagne1994"
   }
 ]

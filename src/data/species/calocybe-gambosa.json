@@ -1,0 +1,112 @@
+{
+  "nomeScientifico": "Calocybe gambosa",
+  "autoreTassonomico": "(Fr.) Donk",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Tricholoma georgii compare in una fonte di analisi dei metalli, ma la sinonimia con C. gambosa non è confermata: quel dato non è attribuito a questa specie.",
+  "fontiNota": [
+    "graziosi2025",
+    "sima2020",
+    "villares2013",
+    "villares2014",
+    "venturini2011",
+    "ruckert1990",
+    "ragucci2021"
+  ],
+  "sintesi": "Fungo primaverile commestibile, molto apprezzato in Italia, che forma anelli delle fate nei prati. Non risultano usi tradizionali medicinali né studi sull'uomo, sull'animale o oncologici. La letteratura è chimica ed ecologica: un glucano di circa 145 kDa, ergosterolo, effetti del micelio su una pianta erbacea. Come dati di sicurezza: Listeria monocytogenes nel 40% dei campioni selvatici venduti in Spagna e radiocesio molto basso dopo Chernobyl.",
+  "ecologia": {
+    "habitat": "Forma anelli delle fate in ambiente erboso, con una zona di vegetazione morta sul fronte del micelio e una cintura più verde all'interno.",
+    "substrato": "Non descritto nei riassunti letti; la vegetazione erbacea compare solo come bersaglio delle interazioni.",
+    "distribuzione": "Molto apprezzato in Italia; raccolto in Spagna e nell'area di Karlsruhe; areale non descritto.",
+    "coltivazione": "Non descritta nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da cui sono stati estratti polisaccaridi ed ergosterolo."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; uso alimentare apprezzato in Italia senza fonte storica.",
+    "Oncologia: nessuno studio su C. gambosa.",
+    "Meccanismi: nessun meccanismo né bersaglio molecolare verificato; il polisaccaride è solo caratterizzato chimicamente.",
+    "Studi sull'animale e sull'uomo, allergie e interazioni: nessuna fonte trovata.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
+    "Famiglia e substrato: non confermati nei riassunti letti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Glucano (1→4),(1→6) legato",
+        "classe": "Polisaccaride",
+        "note": "Circa 145 kDa, ramificazione del 4%, conformazione a tripla elica; isolato con acqua fredda, acqua calda e soda; nessuna attività biologica riportata nel riassunto.",
+        "fonti": [
+          "villares2013"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo",
+        "classe": "Sterolo",
+        "note": "3,3-4,0 mg/g di sostanza secca, riferiti a un gruppo di quattro specie e non a C. gambosa da sola.",
+        "fonti": [
+          "villares2014"
+        ]
+      },
+      {
+        "slug": "ribotossine",
+        "nome": "Gambositina",
+        "classe": "Proteina simile alle ribotossine",
+        "note": "Citata in una revisione come ribonucleasi di C. gambosa; nessun dato sperimentale nei riassunti letti.",
+        "fonti": [
+          "ragucci2021"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sulle proteine simili alle ribotossine dei funghi commestibili: cita la gambositina di C. gambosa, senza dati specifici; la revisione riguarda soprattutto l'ageritina di Cyclocybe aegerita.",
+        "fonti": [
+          "ragucci2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio sulla salute, sull'animale o sull'uomo.",
+      "Dati chimici e ecologici soltanto.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun caso di intossicazione trovato. I dati di sicurezza riguardano la contaminazione microbica e radioattiva.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): Listeria monocytogenes nel 40% dei campioni selvatici di C. gambosa venduti in Spagna, numero di campioni non riportato (venturini2011); radiocesio molto basso o nullo nell'area di Karlsruhe dopo Chernobyl, dato storico e locale (ruckert1990); per i metalli i valori specifici della specie non sono nel riassunto (sima2020). Rischio di scambio con altre specie non valutato nelle fonti lette. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "ergosterolo",
+    "ribotossine"
+  ],
+  "slug": "calocybe-gambosa"
+}

@@ -1,0 +1,180 @@
+{
+  "nomeScientifico": "Trametes pubescens",
+  "autoreTassonomico": "(Schumach.) Pilát",
+  "famiglia": "Polyporaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "MB 89, FBCC735, CBS 696.94, i8, MUT 2400 e BCC153 sono designazioni di ceppi, non sinonimi. Il rapporto con l'Huaier (Trametes robiniophila) non è risolto nelle fonti lette: i dati dell'Huaier non sono attribuiti a T. pubescens e viceversa.",
+  "fontiNota": [
+    "huang2025-39740670",
+    "civzele2024",
+    "benison2025",
+    "reyes2022",
+    "gaitan2011",
+    "strong2011",
+    "si2013",
+    "peng2023",
+    "dagne1994"
+  ],
+  "sintesi": "Fungo lignicolo della carie bianca del legno, soprattutto noto come fonte di enzimi (laccasi, perossidasi, cellobiosio deidrogenasi) usati in biotecnologia e bonifica. Una sola fonte moderna lo descrive come fungo medicinale con uso popolare asiatico contro cancro e malattie gastrointestinali, senza testi classici né dati antitumorali. Gli studi sulla salute sono di laboratorio: estratti con attività antiossidante, antinfiammatoria nel ratto e inibizione di enzimi digestivi e colinesterasi; un preparato di coltura (Trametin) in animali stressati. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo saprobio lignicolo, agente di carie bianca.",
+    "substrato": "Legno; isolato da legno di Cinnamomum camphora in Algeria; cresce su paglia di grano e abete rosso in coltura.",
+    "distribuzione": "Ceppi isolati o descritti in Finlandia, Algeria, Lettonia e altri studi di laboratorio; areale non descritto.",
+    "coltivazione": "Coltivabile in laboratorio in coltura liquida e su substrati lignocellulosici."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti metanolici e in acqua calda negli studi in provetta."
+    },
+    {
+      "parte": "Micelio e coltura liquida",
+      "nota": "Il preparato Trametin viene da coltura liquida."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Una fonte moderna riporta l'uso in medicina popolare in Paesi asiatici contro disturbi come il cancro e le malattie gastrointestinali; nessun testo classico letto, nessuna preparazione né dose. Certezza bassa.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Oncologia: l'uso popolare contro il cancro è citato senza alcun saggio antitumorale nel riassunto; la struttura della proteina UBE2O non è un effetto del fungo.",
+    "Meccanismi: nessun bersaglio molecolare per effetti sulla salute oltre agli enzimi inibiti da estratti.",
+    "Studi sull'uomo, tossicità, interazioni e allergie: nessuna fonte trovata.",
+    "Nomi comuni in italiano, inglese, cinese, giapponese e russo: non confermati da fonti.",
+    "Poliacetilene antifungino (dagne1994): riassunto non disponibile in PubMed; struttura non verificata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi",
+        "classe": "Enzimi",
+        "note": "Isoenzimi indotti dal rame, caratterizzati in più ceppi; usati in biotecnologia, non a fini medici.",
+        "fonti": [
+          "galhaup2002",
+          "nikitina2005",
+          "si2012"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Perossidasi del manganese e deidrogenasi del cellobiosio",
+        "classe": "Enzimi",
+        "note": "MnP di 55,2 kDa (ceppo i8) e cellobiosio deidrogenasi di circa 90 kDa; uso biotecnologico.",
+        "fonti": [
+          "rekik2019",
+          "ludwig2004"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli (undici composti)",
+        "classe": "Polifenoli",
+        "note": "Rilevati con HPLC negli estratti di corpi fruttiferi; non nominati nel riassunto.",
+        "fonti": [
+          "im2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Trametin",
+        "classe": "Preparato di coltura",
+        "note": "Composizione chimica non riportata nel riassunto.",
+        "fonti": [
+          "kolesnikova2017"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti metanolici e in acqua calda inibiscono enzimi digestivi e colinesterasi. Bersagli molecolari: alfa-amilasi e alfa-glucosidasi (inibizione inferiore all'acarbosio), acetilcolinesterasi e butirrilcolinesterasi (inibizione moderata). Marcatori misurati: attività antiossidante, ossido nitrico e iNOS in macrofagi RAW 264.7. Modello: provetta, estratti di corpo fruttifero.",
+        "fonti": [
+          "im2016"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici e in acqua calda: attività antiossidante (DPPH) e chelante, inibizione di alfa-amilasi, alfa-glucosidasi, acetilcolinesterasi e butirrilcolinesterasi, neuroprotezione su cellule PC-12 a 2-40 µg/mL, riduzione di ossido nitrico e iNOS in macrofagi RAW 264.7. Nessun saggio antitumorale nel riassunto.",
+        "fonti": [
+          "im2016"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Edema della zampa da carragenina nel ratto: effetto antinfiammatorio significativo dell'estratto; dose non riportata.",
+        "fonti": [
+          "im2016"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Preparato Trametin in animali in condizioni di stress da buio: riduzione della perossidazione lipidica nel sangue, più attività antiossidante, superossido dismutasi e glutatione ridotto. Specie, numero e dose non riportati nel riassunto.",
+        "fonti": [
+          "kolesnikova2017"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Esposizione del fungo al cadmio: riprogrammazione del metabolismo dell'azoto e dell'energia; nel modello con riso, minore accumulo di cadmio nei tessuti. Studio ambientale, non sulla salute umana.",
+        "fonti": [
+          "liu2022-36504813"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Estratti inibiscono alfa-amilasi e alfa-glucosidasi in provetta, meno dell'acarbosio. Nessuno studio sull'animale o sull'uomo.",
+        "fonti": [
+          "im2016"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Inibizione moderata delle colinesterasi e neuroprotezione su cellule PC-12 in provetta. Nessuno studio sull'uomo.",
+        "fonti": [
+          "im2016"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e specie animali non riportate nei riassunti.",
+      "Fonti lette come riassunto; un riassunto non disponibile."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza alimentare o farmaceutica nelle fonti lette: il fungo è studiato soprattutto per enzimi e bonifica.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "I dati di tossicità trovati riguardano sostanze chimiche e reflui, non il consumo del fungo. Rischio di scambio con altre specie di Trametes (compreso l'Huaier) non valutato. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "trametes-pubescens"
+}

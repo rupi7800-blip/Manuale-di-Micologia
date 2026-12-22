@@ -1,0 +1,258 @@
+{
+  "nomeScientifico": "Monascus ruber",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "da confermare",
+  "sinonimi": [
+    {
+      "nome": "Monascus pilosus",
+      "nota": "citato come «Monascus ruber (pilosus)» in un solo riassunto; sinonimia da confermare con una fonte tassonomica"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il riso rosso fermentato è attribuito a M. ruber da una fonte e a M. purpureus da altre: i dati sul prodotto non sono attribuiti con certezza alla specie. «Red yeast rice», angkak e hongqu indicano il prodotto fermentato, non il fungo. La scheda di M. purpureus è separata.",
+  "fontiNota": [
+    "steffen2017",
+    "lin2023",
+    "yoon2022",
+    "liu2023-37236161",
+    "he2023",
+    "kuang2026-41597656",
+    "zhang2018-29157871",
+    "zhao2021-34098018",
+    "zhao2021b",
+    "dudek2025",
+    "chen2022-35779152",
+    "penagos2022"
+  ],
+  "sintesi": "Muffa usata nella fermentazione del riso (riso rosso, hongqu) e per produrre pigmenti e monacolina K; la sua identificazione come fonte del riso rosso è discussa. Non risultano studi clinici sull'uomo con un prodotto verificato per specie: solo due casi clinici di infezione (stomaco in una paziente con adenocarcinoma gastrico, dopo consumo di pesce secco e salato; unghie). In provetta ha mostrato attività citotossica su linee tumorali con pigmenti, monacolina X e composti isolati da ceppi marini. Il rischio principale è la citrinina, micotossina nefrotossica ed epatotossica, la cui produzione dipende dal ceppo.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti; trovato anche in foraggi e silo di mais ammuffiti in Austria.",
+    "substrato": "Riso, miglio e altri cereali in fermentazione in stato solido.",
+    "distribuzione": "Ceppi di laboratorio da Cina, Taiwan, Corea e India; areale naturale non descritto.",
+    "coltivazione": "Coltivato in fermentazione in stato solido su riso, miglio e altri substrati; nessun uso dei corpi fruttiferi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Riso o cereale fermentato",
+      "nota": "Alimento e preparato; la attribuzione a M. ruber è discussa."
+    },
+    {
+      "parte": "Pigmenti estratti dalla coltura",
+      "nota": "Rossi, gialli e arancioni (azafiloni)."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Riso rosso fermentato usato in Asia orientale per colorare e conservare gli alimenti (hongqu). Una fonte cita M. ruber e M. purpureus come muffe con lunga storia d'uso come alimento e medicina nella medicina tradizionale cinese; nessun testo classico verificato. Certezza media.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Oncologia: solo studi in provetta (pigmenti, monacolina X, composti di ceppi marini); nessuno studio sull'animale o clinico in pazienti oncologici.",
+    "Meccanismi: per i pigmenti e i composti di ceppi marini nessun bersaglio molecolare identificato; la monacolina K è un metabolita noto, ma nelle fonti lette non è studiato un suo bersaglio per questa specie.",
+    "Studi sull'uomo: nessuno con prodotto verificato per specie; gli studi clinici sul riso rosso indicano M. purpureus o non la specie.",
+    "Citrinina: produzione per ceppo non risolta (una fonte dice che M. ruber non la produce, altre la studiano nei ceppi M7 e KACC 46666).",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati; testi classici non letti.",
+    "Autore tassonomico e famiglia: non confermati nei riassunti letti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "lovastatina",
+        "nome": "Monacolina K (lovastatina)",
+        "classe": "Polichetide",
+        "note": "Prodotta da ceppi di M. ruber in riso e miglio, fino a 19,81 mg/g in fermentazione ottimizzata; 85,5 µg/g di lovastatina in ginseng fermentato (dato del prodotto, non del solo fungo).",
+        "fonti": [
+          "zhang2018-29157871",
+          "lin2023",
+          "zhao2021b"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Monacolina X",
+        "classe": "Polichetide",
+        "note": "Da un ceppo simbionte di spugna marina; IC50 72,4 µM su cellule HepG2 con apoptosi in provetta.",
+        "fonti": [
+          "jayaraman2025"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Monarubine A-C, lunatinina e composti associati",
+        "classe": "Alcaloidi e isocumarine",
+        "note": "Isolati da un ceppo marino (BB5); monarubina B con IC50 1,72 µM su HepG2 e 0,71 µM su QGY7701, lunatinina 9,60 µM su HepG2, in provetta.",
+        "fonti": [
+          "ran2020"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Pigmenti gialli, rossi e arancioni",
+        "classe": "Azafiloni",
+        "note": "I pigmenti gialli idrosolubili inibiscono del 26,5% la crescita di cellule MCF-7 a 32 µg/mL dopo 48 ore (provetta); nanoliposomi dei pigmenti con attività antimicrobica, antinfiammatoria, antiossidante e citotossica in provetta.",
+        "fonti": [
+          "tan2018",
+          "dudek2025",
+          "el-sayed2022"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Citrinina",
+        "classe": "Micotossina",
+        "note": "Nefrotossica ed epatotossica; la produzione da parte di M. ruber dipende dal ceppo (non prodotta secondo lin2023; studiata nei ceppi M7 e KACC 46666).",
+        "fonti": [
+          "lin2023",
+          "liu2023-37236161",
+          "he2023",
+          "yoon2022",
+          "kuang2026-41597656"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I pigmenti gialli idrosolubili del ceppo CGMCC 10910 inibiscono crescita, migrazione e invasione di cellule MCF-7. Nessun bersaglio molecolare identificato; marcatori misurati: MMP e VEGF ridotti. Modello: provetta, pigmenti.",
+        "fonti": [
+          "tan2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La monacolina X riduce la vitalità di cellule HepG2. Nessun bersaglio molecolare identificato; marcatori misurati: apoptosi, specie reattive dell'ossigeno, IL-6, IL-1β, TNF-α, Bax, Bcl-2. Modello: provetta, composto di un ceppo simbionte di spugna marina.",
+        "fonti": [
+          "jayaraman2025"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico: infezione gastrica invasiva da M. ruber in una paziente della Guyana francese con adenocarcinoma gastrico; via di infezione più probabile il consumo di pesce secco e salato contaminato.",
+        "fonti": [
+          "iriart2010"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico: onicomicosi da M. ruber in una donna di 57 anni (Marocco), diagnosticata con coltura e sequenziamento del DNA.",
+        "fonti": [
+          "bouksir2018"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar: estratto di birra con riso fermentato da M. ruber, dose singola fino a 2000 mg/kg e 28 giorni fino a 1000 mg/kg/die; nessuna mortalità né segno clinico legato al trattamento; minore aumento di peso, creatinina lievemente aumentata e creatinchinasi ridotta senza riscontri clinici. Il riassunto chiede di verificare citrinina e monacolina; prodotto fermentato, non il solo fungo.",
+        "fonti": [
+          "desouza2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con dieta grassa: ginseng fermentato con M. ruber con effetti su obesità, iperlipidemia, steatosi epatica e microbiota; dosi e numero di animali non letti; prodotto fermentato, non attribuibile al solo fungo.",
+        "fonti": [
+          "zhao2021-34098018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Pigmenti gialli idrosolubili di M. ruber CGMCC 10910 su cellule MCF-7: inibizione di crescita, migrazione e invasione.",
+        "fonti": [
+          "tan2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti di un ceppo marino (BB5): citotossicità su linee di carcinoma nasofaringeo (CNE1, CNE2, SUNE1, HONE1) ed epatocellulare (QGY7701, HepG2).",
+        "fonti": [
+          "ran2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Ginseng fermentato con M. ruber lega i sali biliari (taurocolato e colato) più del ginseng non fermentato; effetto ipolipemizzante solo in provetta.",
+        "fonti": [
+          "zhao2021b"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sul riso rosso, presentato come prodotto di M. ruber: discute interazioni con farmaci e alimenti, effetti avversi delle statine e presenza di citrinina; altre fonti attribuiscono il riso rosso a M. purpureus.",
+        "fonti": [
+          "steffen2017"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Pigmenti, monacolina X e composti di ceppi marini citotossici su linee tumorali in provetta; nessuno studio sull'animale o clinico. Nessuna indicazione d'uso.",
+        "fonti": [
+          "tan2018",
+          "ran2020",
+          "jayaraman2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico con prodotto verificato per specie.",
+      "Molti dati vengono da ceppi marini o simbionti, non rappresentativi della specie.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è la possibile citrinina (dipende dal ceppo) e due casi di infezione. Nessuna tossicità intrinseca emersa dai riassunti.",
+    "controindicazioni": [
+      {
+        "testo": "Ceppi non verificati: la produzione di citrinina, micotossina nefrotossica ed epatotossica, dipende dal ceppo.",
+        "fonti": [
+          "lin2023",
+          "yoon2022"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Infezione gastrica invasiva da M. ruber in una paziente con adenocarcinoma gastrico, dopo consumo di pesce secco e salato (caso clinico).",
+        "fonti": [
+          "iriart2010"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Onicomicosi da M. ruber in una donna di 57 anni (caso clinico).",
+        "fonti": [
+          "bouksir2018"
+        ]
+      }
+    ],
+    "note": "La revisione sul riso rosso discute interazioni con statine e farmaci, ma attribuisce il prodotto a M. ruber mentre altre fonti indicano M. purpureus; non è attribuibile con certezza a questa specie (steffen2017). Nei ratti nessun segno clinico di tossicità con un prodotto fermentato (desouza2026). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "lovastatina",
+    "pigmenti-fungini",
+    "metaboliti-fungini"
+  ],
+  "slug": "monascus-ruber"
+}
