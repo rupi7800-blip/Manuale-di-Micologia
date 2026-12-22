@@ -1,0 +1,287 @@
+{
+  "nomeScientifico": "Sparassis latifolia",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "da-verificare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "cauliflower mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Sparassis crispa è trattata come specie distinta in uno studio e già presente in catalogo: i suoi dati non sono attribuiti a questa specie e nessun riassunto di S. crispa è stato letto per questa scheda. Autore, anno di descrizione e famiglia non sono confermati dai metadati letti.",
+  "fontiNota": [
+    "qiu2026a",
+    "ghafoor2023",
+    "li2020-33213780",
+    "yang2021-34021320",
+    "qiu2026c",
+    "niazi2026"
+  ],
+  "sintesi": "Fungo coltivato su larga scala in Asia orientale e in Cina, studiato quasi solo per i polisaccaridi (SLP). Dati solo preclinici, in gran parte di un unico gruppo di ricerca cinese: in topi con alterazione del metabolismo del glucosio i polisaccaridi riducono la glicemia (via PI3K/AKT/FOXO1); in topi con cancro del colon riducono dimensione e numero dei tumori; in topi esposti al piombo ne riducono l'accumulo nella milza; polisaccaridi e beta-glucani attivano in provetta TLR4 e Dectin-1. Nessuno studio sull'uomo, nessun uso tradizionale documentato, nessun dato di tossicità specifico. Dosi e numero di animali spesso non sono nei riassunti.",
+  "ecologia": {
+    "habitat": "Cresce in natura nelle foreste di Pinus koraiensis, colonizzandone le radici.",
+    "substrato": "Legno fresco di pino: segatura di pino, anche miscelata con gelso, come substrato di coltivazione.",
+    "distribuzione": "Coltivato in Asia orientale e in Cina; ceppi selvatici descritti anche in Pakistan. Distribuzione naturale precisa non riportata nei riassunti letti.",
+    "coltivazione": "La luce è necessaria per la formazione dei primordi; l'acido ossalico che si accumula nella segatura rallenta la crescita del micelio; l'elicitazione enzimatica aumenta il beta-glucano."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da questo si estraggono polisaccaridi e beta-glucani."
+    },
+    {
+      "parte": "Pseudosclerozi",
+      "nota": "Scarto della coltivazione, da cui si estraggono polisaccaridi."
+    },
+    {
+      "parte": "Micelio e brodo di fermentazione",
+      "nota": "Da questi si estraggono polisaccaridi a basso peso molecolare."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; i riassunti descrivono la specie come commestibile e medicinale dell'Asia orientale, ma è una descrizione moderna. I testi classici non sono stati cercati con ricerche dedicate.",
+    "Studi sull'uomo: nessuno trovato. Dosi e numero di animali spesso non riportati nei riassunti.",
+    "Oncologia: solo due studi sul topo con cancro del colon; nessun dato su pazienti.",
+    "Sicurezza: nessun dato di tossicità né di contaminazione specifico per la specie; nessun dato sulla dose sicura.",
+    "Gran parte della letteratura viene da un solo gruppo di ricerca e dalla stessa famiglia di polisaccaridi: le fonti non sono del tutto indipendenti.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride neutro SLNP",
+        "classe": "Polisaccaridi",
+        "note": "Arabinosio, galattosio, glucosio, xilosio e mannosio in rapporto molare 6:12:63:10:5; peso molecolare 3,2 × 10^5 Da; immunomodulante in cellule RAW264.7 tramite TLR4 (provetta).",
+        "fonti": [
+          "qiao2022"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi a basso peso molecolare (30-50 kDa)",
+        "classe": "Polisaccaridi",
+        "note": "Dal micelio e dal brodo di fermentazione; attività antiossidante in provetta (DPPH e radicale idrossilico) correlata alla ramificazione.",
+        "fonti": [
+          "duan2019"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-1,3 e beta-1,6-glucani",
+        "classe": "Beta-glucani",
+        "note": "Dal corpo fruttifero, attivano il recettore Dectin-1 in provetta; il contenuto aumenta con l'elicitazione fino al 59,74% nel gambo.",
+        "fonti": [
+          "liu2022-35160537",
+          "kim2020-32630366"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi dei pseudosclerozi",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare 1225 kDa, acido uronico 9,74%; formano idrogel termoreversibili con attività antiossidante in provetta e nel topo (dosi non riportate).",
+        "fonti": [
+          "qiu2026b"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina",
+        "classe": "Proteine",
+        "note": "Isolata dai corpi fruttiferi; attività antibatterica su E. coli e ceppi resistenti di S. aureus e P. aeruginosa e antifungina su Candida e Fusarium, in provetta.",
+        "fonti": [
+          "chandrasekaran2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Lacasi",
+        "classe": "Enzimi",
+        "note": "Purificata, 65 kDa; decolora il rosso Congo fino al 98,6%. Dato di biotecnologia, non medicinale.",
+        "fonti": [
+          "niazi2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride neutro SLNP ha attività immunomodulante in cellule RAW264.7 tramite il recettore TLR4. Bersagli molecolari: TLR4. Modello: provetta (polisaccaride purificato).",
+        "fonti": [
+          "qiao2022"
+        ]
+      },
+      {
+        "testo": "I beta-glucani del corpo fruttifero attivano in provetta il recettore Dectin-1. Bersagli molecolari: Dectin-1. Modello: provetta (beta-glucani estratti).",
+        "fonti": [
+          "liu2022-35160537"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi (SLPs, 100, 200 e 400 mg/kg per 8 settimane per sonda) in topi con dieta ricca di grassi e streptozotocina aumentano il glicogeno epatico e riducono l'area sotto la curva nel test del piruvato alle dosi media e alta. Bersagli molecolari: via PI3K/AKT/FOXO1. Modello: animale (numero di animali non riportato).",
+        "fonti": [
+          "yang2026a"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi, da soli o con 5-fluorouracile, riducono dimensione e numero dei tumori in topi con cancro del colon indotto da AOM-DSS e modulano l'espressione genica; in un altro studio riducono TNF-alfa, IL-6 e NF-kB e modulano il microbiota. Nessun bersaglio molecolare identificato; marcatori misurati: dimensione dei tumori, TNF-alfa, IL-6, NF-kB, microbiota. Modello: animale (dosi e numero di animali non riportati).",
+        "fonti": [
+          "abedpoor2024",
+          "wei2023-36649865"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I polisaccaridi in topi immunodepressi con ciclofosfamide riducono ALT, AST e l'infiammazione epatica, con effetti sulle vie JAK/STAT e MAPK. Bersagli molecolari: vie JAK/STAT e MAPK. Modello: animale (dose non riportata).",
+        "fonti": [
+          "jin2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta ricca di grassi e streptozotocina, SLPs a 100, 200 e 400 mg/kg per 8 settimane per sonda: dosi media e alta riducono l'area sotto la curva nel test del piruvato e aumentano il glicogeno epatico. Numero di animali non riportato.",
+        "fonti": [
+          "yang2026a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con dieta ricca di grassi e zuccheri e streptozotocina: SLPs riducono la glicemia a digiuno di circa il 40% e migliorano microbiota e gluconeogenesi intestinale. Dose e numero di animali non riportati.",
+        "fonti": [
+          "wei2026-42486675"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con cancro del colon da AOM-DSS: SLPs, da soli o con 5-fluorouracile, riducono dimensione e numero dei tumori; gli autori parlano di possibile sostegno alla chemioterapia. Dato preclinico, non clinico; dose e numero di animali non riportati.",
+        "fonti": [
+          "abedpoor2024"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con cancro del colon: SLPs migliorano la morfologia del colon, riducono TNF-alfa, IL-6 e NF-kB e modulano il microbiota e 35 metaboliti. Dose non riportata.",
+        "fonti": [
+          "wei2023-36649865"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi immunodepressi con ciclofosfamide: SLPs riducono ALT, AST e infiammazione epatica. Dose non riportata.",
+        "fonti": [
+          "jin2025"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi esposti al piombo: SLPs riducono il contenuto di piombo nella milza, migliorano la barriera intestinale e riducono lo stress ossidativo nel rene; in uno studio aumentano gli acidi grassi a catena corta. Dosi e numero di animali non riportati.",
+        "fonti": [
+          "wu2024-39353525",
+          "lu2024-39128732",
+          "cheng2023-37879574"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi a basso peso molecolare (30-50 kDa): attività antiossidante in provetta.",
+        "fonti": [
+          "duan2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Lectina: attività antibatterica e antifungina in provetta.",
+        "fonti": [
+          "chandrasekaran2016"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule di rene felino infette da coronavirus felino: nessuna attività antivirale (dato negativo).",
+        "fonti": [
+          "ryoo2024"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "I polisaccaridi riducono la glicemia in topi con alterazione del glucosio; nessun dato sull'uomo.",
+        "fonti": [
+          "yang2026a",
+          "wei2026-42486675"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "I polisaccaridi riducono tumori in topi con cancro del colon; nessun dato su pazienti. Non è un'indicazione d'uso.",
+        "fonti": [
+          "abedpoor2024",
+          "wei2023-36649865"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi e beta-glucani attivano TLR4 e Dectin-1 in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "qiao2022",
+          "liu2022-35160537"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Letteratura in gran parte di un solo gruppo di ricerca.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata, non dimostrata: nessuno studio sull'uomo e nessun dato di tossicità specifico per la specie nelle fonti lette.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con Sparassis crispa e altri «cauliflower mushroom»: uno studio li tratta come specie distinte, ma non è stata letta alcuna fonte di sicurezza su S. crispa.",
+        "fonti": [
+          "li2020-33213780"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nel topo i polisaccaridi con 5-fluorouracile riducono i tumori del colon più del solo farmaco secondo gli autori, che parlano di possibile sostegno alla chemioterapia: dato preclinico, senza dati di sicurezza sull'uomo; non autorizza l'uso in pazienti in chemioterapia.",
+        "fonti": [
+          "abedpoor2024"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Le ricerche su tossicità, effetti avversi e sicurezza non hanno trovato dati di tossicità del fungo per l'uomo; i riassunti sugli animali non trattano gli eventi avversi in modo sistematico, quindi l'assenza di segnalazioni non è un dato di sicurezza. Nessun dato su consumo come alimento secco né sulla dose sicura."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "lectine",
+    "metaboliti-fungini"
+  ],
+  "slug": "sparassis-latifolia"
+}

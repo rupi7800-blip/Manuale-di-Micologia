@@ -1,0 +1,335 @@
+{
+  "nomeScientifico": "Sanghuangporus vaninii",
+  "autoreTassonomico": "(Ljub.) L.W. Zhou & Y.C. Dai",
+  "famiglia": "da-verificare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Sanghuang mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "La tassonomia non è risolta nelle fonti: Phellinus linteus (usato negli studi clinici con protocollo e in una revisione) e Inonotus linteus complex non sono confermati come sinonimi; S. sanghuang, S. baumii e S. mongolicus sono specie distinte e in catalogo esistono schede separate. Gli studi su queste entità non sono attribuiti a S. vaninii. Una fonte indica l'ordine Hymenochaetales nel titolo ma Polyporaceae nel riassunto: la famiglia va chiarita con una fonte tassonomica.",
+  "fontiNota": [
+    "guo2022",
+    "song2021-33796753",
+    "song2023",
+    "wan2022-34823804",
+    "huang2024-39593990",
+    "jiang2025"
+  ],
+  "sintesi": "Fungo perenne dell'Asia orientale (campione raccolto a Qiandaohu, Zhejiang), coltivato su larga scala in Cina; il nome «Sanghuang» designa più specie. Fonti moderne ne riportano l'uso nella pratica cinese per disturbi femminili da più di 2000 anni, senza testi originali letti. Dati solo preclinici: polisaccaridi riducono glicemia e lipidi in modelli animali, un estratto riduce l'acido urico nel topo, polisaccaridi e composti isolati hanno effetti antitumorali in provetta e nel topo. Nessuno studio clinico con esiti sulla specie da sola: i due studi randomizzati trovati usano il preparato Sanghuang-Danshen e non sono attribuiti a S. vaninii. Dati di tossicità solo sul ratto e sul topo.",
+  "ecologia": {
+    "habitat": "Fungo perenne; habitat naturale non descritto nei riassunti letti.",
+    "substrato": "Non documentato nei riassunti letti.",
+    "distribuzione": "Campione raccolto a Qiandaohu (Zhejiang, Cina sudorientale); uso e raccolta in Cina, Corea e Giappone secondo riassunti generici.",
+    "coltivazione": "Coltivato su larga scala in Cina; micelio coltivato in liquido, con produzione di esopolisaccaridi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei polisaccaridi e degli estratti degli studi."
+    },
+    {
+      "parte": "Micelio in coltura liquida",
+      "nota": "Esopolisaccaridi: dati da non attribuire al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Fonti moderne riferiscono un uso nella pratica cinese per disturbi femminili (perdite vaginali, amenorrea, sanguinamento uterino), con una storia di più di 2000 anni; i testi originali non sono stati letti, e natura, sapore, meridiano, preparazione e dose non sono riportati (certezza media). Un riassunto cita testi antichi («Zheng Jia Ji Ju», interpretato come tumori, e «Xue Li», come ematochezia) senza identificarne il testo originale (certezza bassa). Una revisione sull'uso tradizionale riguarda Phellinus linteus e non è attribuita a questa specie.",
+      "usi": [
+        {
+          "uso": "Disturbi femminili (perdite vaginali, amenorrea, sanguinamento uterino), secondo una fonte moderna",
+          "aree": [
+            "ginecologico"
+          ],
+          "fonti": [
+            "liu2024-37844741"
+          ]
+        },
+        {
+          "uso": "Tumori (interpretazione moderna di un testo antico non identificato); certezza bassa",
+          "aree": [
+            "oncologico"
+          ],
+          "fonti": [
+            "wang2026-41974235"
+          ]
+        }
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico letto nell'originale; gli usi derivano da riassunti moderni. I testi classici non sono stati cercati con ricerche dedicate.",
+    "Studi sull'uomo: nessuno con esiti sulla specie da sola. Due studi randomizzati con il preparato Sanghuang-Danshen (PMID 30621047 e 31278329) non indicano la specie di Sanghuang e combinano il fungo con Salvia miltiorrhiza; tre protocolli senza esiti (PMID 32080074, 34838112, 32011496) riguardano Phellinus linteus. Nessuno è attribuito a S. vaninii.",
+    "Oncologia: solo studi in provetta e sul topo; nessun dato su pazienti oncologici.",
+    "Dosi e numero di animali spesso non riportati; unità incoerenti (mg/mL e mg/kg) nel riassunto dello studio tossicologico sul topo.",
+    "Nomi comuni in italiano, cinese con caratteri e giapponese: non confermati; autore e famiglia da confermare.",
+    "Sicurezza: nessun dato su gravidanza, bambini, insufficienza renale o epatica; ricerche su antiossidanti e tassonomia non completate per il limite di richieste a PubMed."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (SVP e frazioni)",
+        "classe": "Polisaccaridi",
+        "note": "Eteropolisaccaridi, glucani e galattani; pesi molecolari riportati da 3,156 × 10^4 Da a 4,13-5,90 × 10^5 Da nelle diverse frazioni e studi.",
+        "fonti": [
+          "wan2020",
+          "qu2023",
+          "li2025-41203176",
+          "zhang2025-40942068",
+          "guo2026-42883581",
+          "wan2022-34823804"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Davallialactone",
+        "classe": "Lattoni",
+        "note": "Inibitore misto della xantina ossidasi, IC50 90,07 ± 2,12 µM, purezza 97,726% (provetta).",
+        "fonti": [
+          "song2023"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Inoscavin A",
+        "classe": "Pironi",
+        "note": "Attività antitumorale del colon in cellule HT-29 e in topi nudi, attraverso la via hedgehog.",
+        "fonti": [
+          "qiu2022"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Flavonoidi (PBF)",
+        "classe": "Flavonoidi",
+        "note": "La rutina è indicata come componente chiave in modo predittivo (farmacologia di rete); effetti immunomodulanti in topi e macrofagi.",
+        "fonti": [
+          "liu2025b",
+          "guo2022"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Estratto acquoso: polisaccaridi, nucleotidi e polifenoli",
+        "classe": "Misto",
+        "note": "Composizione principale riportata dallo studio di tossicità sul ratto.",
+        "fonti": [
+          "huo2020"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il davallialactone inibisce in modo misto la xantina ossidasi. Bersagli molecolari: xantina ossidasi (IC50 90,07 ± 2,12 µM). Modello: provetta (composto isolato).",
+        "fonti": [
+          "song2023"
+        ]
+      },
+      {
+        "testo": "L'inoscavin A ha attività antitumorale in cellule di colon HT-29 e in topi nudi attraverso la via hedgehog. Bersagli molecolari: via hedgehog. Modello: provetta e topo (composto isolato).",
+        "fonti": [
+          "qiu2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride SVP-1 potenzia l'effetto di sorafenib in topi con cancro al fegato. Nessun bersaglio molecolare identificato; marcatori misurati: crescita tumorale. Modello: animale (polisaccaride purificato).",
+        "fonti": [
+          "li2025-41203176"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride SVP2 in topi con asma o rinite allergica riduce gli starnuti del 76,38%, lo strofinamento del naso del 56,92%, le IgE del 31,71% e gli eosinofili del 59,81%. Nessun bersaglio molecolare identificato; marcatori misurati: sintomi, IgE, eosinofili. Modello: animale (polisaccaride purificato).",
+        "fonti": [
+          "wang2025-40992470"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con dieta ricca di grassi: l'estratto totale a 200, 400 e 800 mg/kg al giorno per 4 settimane riduce i lipidi nel siero e la steatosi epatica.",
+        "fonti": [
+          "gao2024-38726415"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi diabetici di tipo 2: un polisaccaride del corpo fruttifero (resa 1,91%) migliora glicemia, resistenza insulinica e lipidi e modifica il microbiota intestinale; dose e numero di animali non chiari nel riassunto.",
+        "fonti": [
+          "huang2022a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con iperuricemia: l'estratto etanolico a 125, 250 e 500 mg/kg riduce il danno renale e l'acido urico.",
+        "fonti": [
+          "hua2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con asma o rinite allergica e con dermatite atopica: il polisaccaride SVP2 riduce sintomi, IgE ed eosinofili; un idrogel di SVP3 riduce grattamento, lesioni e infiltrato di mastociti.",
+        "fonti": [
+          "wang2025-40992470",
+          "li2026-42969038"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con fegato grasso o fibrosi: l'estratto totale riduce fibrosi e danno ferroptotico; un polisaccaride riduce il danno epatico da clorpirifos.",
+        "fonti": [
+          "gao2025-40023344",
+          "liu2025a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite e cancro del colon, topi nudi con cellule HT-29, topi con cancro al fegato e sorafenib: effetti antitumorali di polisaccaridi e inoscavin A; dosi e numero di animali non chiari nei riassunti.",
+        "fonti": [
+          "wang2026-41974235",
+          "qu2023",
+          "qiu2022",
+          "li2025-41203176"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linee tumorali: polisaccaridi e frazioni contro MCF-7, HepG2, A549 e SGC-7901, contro A549, 95-D e NCI-H460, contro SW480, contro il melanoma A375 e contro PC-3 (IC50 1,98 ± 0,36 mg/mL); attività definita «modesta» in uno studio su HeLa, SHG-44, SMMC-7721 e MCF-7.",
+        "fonti": [
+          "guo2026-42883581",
+          "wan2022-34823804",
+          "wan2020",
+          "guo2022",
+          "yu2021-34267820",
+          "huang2024-39593990"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Il davallialactone inibisce la xantina ossidasi (IC50 90,07 ± 2,12 µM); estratti e polisaccaridi hanno attività antiossidante in provetta.",
+        "fonti": [
+          "song2023",
+          "liu2023-37630334",
+          "huang2024-39593990"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sui polisaccaridi del genere Sanghuangporus, con i meccanismi antitumorali: riferita al genere, non alla sola specie.",
+        "fonti": [
+          "liang2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Estratto e polisaccaridi riducono lipidi, glicemia e resistenza insulinica in ratti e topi; nessun dato sull'uomo.",
+        "fonti": [
+          "gao2024-38726415",
+          "huang2022a"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi e inoscavin A hanno effetti antitumorali in provetta e nel topo; nessun dato su pazienti. Non è un'indicazione d'uso.",
+        "fonti": [
+          "qu2023",
+          "qiu2022",
+          "li2025-41203176"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Il polisaccaride SVP2 riduce i segni di asma e rinite allergica nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "wang2025-40992470"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "L'estratto etanolico riduce acido urico e danno renale in topi con iperuricemia; nessun dato sull'uomo.",
+        "fonti": [
+          "hua2023"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico con esiti sulla specie da sola.",
+      "Tassonomia non uniforme tra Sanghuangporus e Phellinus linteus.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun effetto avverso sull'uomo documentato; dati di tossicità solo sul ratto e sul topo. Il prodotto va identificato con cura per il rischio di confusione e di adulterazione tra specie di Sanghuang.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di confusione con altre specie di Sanghuang (S. sanghuang, S. baumii) e di adulterazione commerciale: il prodotto va identificato con cura.",
+        "fonti": [
+          "jiang2025"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nel topo il polisaccaride SVP-1 potenzia l'effetto di sorafenib; dato preclinico, senza dati di sicurezza sull'uomo, che non autorizza l'uso in pazienti in terapia.",
+        "fonti": [
+          "li2025-41203176"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Ratto, estratto acquoso: dose massima tollerata 21 g/kg; livello senza effetti avversi osservabili 1,0 g/kg in 17 settimane di dosi ripetute; a 6 g/kg feci scure dal 16° giorno, con recupero.",
+        "fonti": [
+          "huo2020"
+        ]
+      },
+      {
+        "testo": "Topo, polisaccaride grezzo per 28 giorni (2500-10000 mg/kg): calo di peso e minor assunzione di cibo a 5000-10000 mg/kg, variazioni di fegato, polmone, rene ed ematologia (linfociti più bassi); il riassunto mescola mg/mL e mg/kg.",
+        "fonti": [
+          "liu2024-37844741"
+        ]
+      },
+      {
+        "testo": "Topo, polisaccaride a 2000 mg/kg: nessuna tossicità acuta.",
+        "fonti": [
+          "liu2025a"
+        ]
+      }
+    ],
+    "note": "Nessuna segnalazione di effetti avversi sull'uomo con S. vaninii e nessun dato sull'allergia umana nelle fonti lette. Scheda senza dosi consigliate: i dati di tossicità sono di modelli animali."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "sanghuangporus-vaninii"
+}
