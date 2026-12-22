@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Leccinum aurantiacum",
   "autoreTassonomico": "(Bull.) Gray",
-  "famiglia": "Boletaceae (da confermare)",
+  "famiglia": "Boletaceae",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
@@ -12,7 +12,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Leccinum rufum compare in alcuni studi come nome di un taxon distinto, senza chiarire il rapporto con L. aurantiacum: non è registrato come sinonimo. In un altro studio l'autorità è citata come (Fr.) Sing. I casi di intossicazione con funghi del genere Leccinum, senza indicazione della specie, non sono attribuiti a L. aurantiacum.",
+  "notaTassonomica": "Leccinum rufum compare in alcuni studi come nome di un'entità tassonomica distinta, senza chiarire il rapporto con L. aurantiacum: non è registrato come sinonimo. In un altro studio l'autorità è citata come (Fr.) Sing. I casi di intossicazione con funghi del genere Leccinum, senza indicazione della specie, non sono attribuiti a L. aurantiacum.",
   "fontiNota": [
     "struminska2016",
     "falandysz2012-22702831",
@@ -98,8 +98,7 @@
         "sintesi": "Rassegna del genere Leccinum su 293 pubblicazioni: proteine, polisaccaridi, polifenoli e peptidi con attività antiossidante, immunomodulante e antitumorale dimostrata in studi sperimentali; dati non separati per L. aurantiacum.",
         "fonti": [
           "budau2026"
-        ],
-        "onco": true
+        ]
       },
       {
         "tipo": "in-vitro",
@@ -126,7 +125,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Contaminazione (non effetti avversi): mercurio nei cappelli 0,27-1,3 µg/g di peso secco, fattore di bioconcentrazione 130 ± 66 e 110 ± 13 in due siti; un pasto di 300 g di cappelli freschi darebbe 8,1 µg di mercurio (39% della dose giornaliera di riferimento) in un sito e 39 µg (186%) nell'altro (falandysz2012-22702831). Polonio-210 e piombo-210 sono stati misurati nel genere (szymanska2018, szymanska2020). Un caso di rabdomiolisi in un uomo di 57 anni dopo consumo ripetuto di grandi quantità di Leccinum e Boletus stufati (chwaluk2013) e due persone malate dopo funghi presunti Leccinum del complesso Boletus edulis (bakaitis2025) riguardano il genere o specie non identificate: non sono attribuiti a L. aurantiacum. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+    "note": "Contaminazione (non effetti avversi): mercurio nei cappelli 0,27-1,3 µg/g di peso secco, fattore di bioconcentrazione 130 ± 66 e 110 ± 13 in due siti; un pasto di 300 g di cappelli freschi darebbe 8,1 µg di mercurio (39% della dose giornaliera di riferimento) in un sito e 39 µg (186%) nell'altro (falandysz2012-22702831). Polonio-210 e piombo-210 sono stati misurati in L. aurantiacum (struminska2016) e in altre specie del genere (szymanska2018); uranio e torio nei generi Leccinum e Leccinellum, con dose efficace annua massima di circa 0,9 µSv (szymanska2020). Un caso di rabdomiolisi in un uomo di 57 anni dopo consumo ripetuto di grandi quantità di Leccinum e Boletus stufati (chwaluk2013) e due persone gravemente malate dopo funghi presunti del gruppo Leccinum e del complesso Boletus edulis, con identificazione a distanza incerta (bakaitis2025) riguardano il genere o specie non identificate: non sono attribuiti a L. aurantiacum. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
   },
   "termini": [
     "metaboliti-fungini",

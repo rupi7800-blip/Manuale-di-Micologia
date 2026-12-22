@@ -46,9 +46,9 @@
     "muszynska2012",
     "schneider2005"
   ],
-  "sintesi": "Boleto commestibile ectomicorrizico, molto raccolto in Europa centrale. Non risultano usi tradizionali medicinali, studi sull'uomo, sull'animale o oncologici. In provetta gli estratti riducono l'espressione di COX-2 in macrofagi attivati e contengono acido ascorbico e acido citrico in quantità alte tra tre boleti confrontati. Il profilo di rischio è la contaminazione: mercurio, cadmio, arsenico nei siti inquinati e radiocesio. Un caso raro di allergia alimentare è descritto.",
+  "sintesi": "Boleto commestibile ectomicorrizico, molto raccolto in Europa centrale. Non risultano usi tradizionali medicinali, studi sull'uomo, sull'animale o oncologici. In provetta gli estratti di micelio coltivato riducono l'espressione di COX-2 in macrofagi attivati e contengono acido ascorbico e acido citrico in quantità alte tra tre boleti confrontati. Il profilo di rischio è la contaminazione: mercurio, cadmio, arsenico nei siti inquinati e radiocesio. Un caso raro di allergia alimentare è descritto.",
   "ecologia": {
-    "habitat": "Bosco di latifoglie e di conifere; raccolto in aree forestali in Polonia, Boemia e Baviera.",
+    "habitat": "Aree forestali; raccolto in Polonia, Repubblica Ceca e Baviera.",
     "substrato": "Ectomicorriza con alberi (confermata con sequenze ambientali).",
     "distribuzione": "Soprattutto Nord America nord-orientale ed Europa.",
     "coltivazione": "Non coltivato; negli studi il micelio è usato in coltura di laboratorio."
@@ -60,7 +60,7 @@
     },
     {
       "parte": "Micelio in coltura",
-      "nota": "Solo studi di assorbimento di zinco."
+      "nota": "Studi di assorbimento di zinco e di attività antinfiammatoria in provetta."
     }
   ],
   "forme": [
@@ -116,7 +116,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Gli estratti di I. badia riducono l'espressione di COX-2 e della PGE2 sintasi nei macrofagi RAW 264.7 attivati da LPS. Nessun bersaglio molecolare identificato; marcatori misurati: espressione di COX-2 e della PGE2 sintasi. Modello: provetta, estratti.",
+        "testo": "Gli estratti di biomassa di micelio coltivato di I. badia riducono l'espressione di COX-2 e della PGE2 sintasi nei macrofagi RAW 264.7 attivati da LPS e le proteine p50 e p65 di NF-κB. Bersagli molecolari: via di NF-κB (attività ridotta) e PPAR-gamma (attività aumentata), misurate come attività dei fattori di trascrizione. Marcatori misurati: COX-2, PGE2 sintasi, glutatione S-transferasi Mu (aumentata). Modello: provetta, estratti di micelio in coltura.",
         "fonti": [
           "grzywacz2016"
         ]
@@ -125,7 +125,7 @@
     "studi": [
       {
         "tipo": "in-vitro",
-        "sintesi": "Macrofagi RAW 264.7 attivati: gli estratti riducono l'espressione di COX-2 e della PGE2 sintasi rispetto al controllo con LPS.",
+        "sintesi": "Macrofagi RAW 264.7 attivati: gli estratti di micelio coltivato riducono l'espressione di COX-2 e della PGE2 sintasi rispetto al controllo con LPS.",
         "fonti": [
           "grzywacz2016"
         ]
@@ -169,7 +169,7 @@
         ]
       }
     ],
-    "note": "Contaminazione (non effetti avversi): arsenico in B. badius fino a 49-450 mg/kg di sostanza secca in siti inquinati contro 0,03-0,37 in siti puliti (mleczek2016-27070346); cadmio 1,44 mg/kg nei cappelli e 2,01 nei gambi (proskura2017); mercurio medio 0,102 mg/kg in funghi di vendita (orywal2021) e più alto nei cappelli che nei gambi (skibniewski2025); radiocesio con media geometrica di 930 Bq/kg di sostanza secca in Repubblica Ceca (skrkal2013) e 11,8 kBq/kg nei cappelli nell'area di Opava, con dose efficace annua massima di 0,102 mSv nel 2011 (harkut2021); residui di DDT e di gamma-HCH presenti ma giudicati bassi (galgowska2012). Una stima di assunzione di mercurio per 300 g a settimana riguarda un'altra specie (X. spadiceus) e non I. badia (kojta2015). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+    "note": "Contaminazione (non effetti avversi): arsenico in B. badius da 49 a 450 mg/kg di sostanza secca in siti inquinati contro 0,03-0,37 in siti puliti (mleczek2016-27070346); cadmio 1,44 mg/kg nei cappelli e 2,01 nei gambi (proskura2017); mercurio medio 0,102 mg/kg in funghi di vendita (orywal2021) e più alto nei cappelli che nei gambi (skibniewski2025); radiocesio con media geometrica di 930 Bq/kg di sostanza secca in Repubblica Ceca (skrkal2013) e 11,8 kBq/kg nei cappelli nell'area di Opava, con dose efficace annua massima di 0,102 mSv nel 2011 (harkut2021); residui di DDT e di gamma-HCH presenti ma giudicati bassi (galgowska2012). Una stima di assunzione di mercurio per 300 g a settimana riguarda un'altra specie (X. spadiceus) e non I. badia (kojta2015). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
   },
   "termini": [
     "fenoli",

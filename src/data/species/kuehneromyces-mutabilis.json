@@ -11,22 +11,18 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Kuehneromicine A e B provengono da un Kuehneromyces non identificato come K. mutabilis e non sono attribuite alla specie. Nello studio sull'animale con estratti antinfluenzali la specie è parte di un gruppo.",
+  "notaTassonomica": "Nello studio sull'animale con estratti antinfluenzali la specie è parte di un gruppo.",
   "fontiNota": [
     "alanne2019",
     "tian2021-33175650",
     "vanyolos2015",
-    "bisht2024",
-    "orban2023",
-    "belmondo2026",
     "jafari2018",
     "zhang2026-42393514",
     "cao2026",
     "wang2011",
-    "argiroff2019",
     "gramss2013"
   ],
-  "sintesi": "Fungo del legno, coltivabile e descritto come commestibile. Non risultano usi tradizionali, studi sull'uomo né dati di tossicità. In provetta un estratto è tra i tre più antiproliferativi su quattro linee tumorali umane tra 16 basidiomiceti (valori non letti); sono caratterizzati una laccasi e la conversione del beta-carotene in diidroattinidiolide. Nessuna psilocibina è stata rilevata nel genere.",
+  "sintesi": "Fungo del legno, coltivabile e descritto come commestibile. Non risultano usi tradizionali, studi sull'uomo né dati di tossicità. In provetta un estratto è tra i tre più antiproliferativi su quattro linee tumorali umane tra 16 basidiomiceti (valori non letti); sono caratterizzati una laccasi e la conversione del beta-carotene in diidroattinidiolide. In uno studio su campioni cinesi del genere non è stata rilevata psilocibina.",
   "ecologia": {
     "habitat": "Fungo che cresce su legno; habitat selvatico non descritto nei riassunti letti.",
     "substrato": "Legno: coltivato su tronchi di faggio (Fagus sylvatica); fungo lignicolo.",
@@ -45,7 +41,6 @@
   ],
   "forme": [
     "corpo-fruttifero",
-    "estratto-acquoso",
     "micelio"
   ],
   "tradizioni": [],
