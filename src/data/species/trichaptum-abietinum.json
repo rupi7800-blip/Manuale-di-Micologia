@@ -23,7 +23,7 @@
     "jia2010",
     "smith2017"
   ],
-  "sintesi": "Fungo del legno morto di conifere, comune e pioniere nella decomposizione. Non risultano usi tradizionali, commestibilità documentata, studi sull'uomo o sull'animale. In provetta un estratto di una raccolta turca inibisce la crescita di cellule di tumore polmonare A549, gli enzimi alfa-amilasi e alfa-glucosidasi e le colinesterasi; il ceppo 1302BG degrada la microcistina. È un accumulatore di piombo e cadmio, usato come bioindicatore.",
+  "sintesi": "Fungo del legno morto di conifere, comune e pioniere nella decomposizione. Non risultano usi tradizionali, commestibilità documentata, studi sull'uomo o sull'animale. In provetta un estratto di una raccolta turca inibisce la crescita di cellule di tumore polmonare A549, gli enzimi alfa-amilasi e alfa-glucosidasi e le colinesterasi; il ceppo 1302BG degrada la microcistina. Accumula piombo e cadmio e gli autori di uno studio lo propongono come bioindicatore.",
   "ecologia": {
     "habitat": "Saprotrofo su legno di conifere; pioniere nella decomposizione del legno; diffuso nelle regioni temperate.",
     "substrato": "Legno morto di conifere (abete e pini), tronchi e ceppi; anche su pini attaccati dal coleottero Dendroctonus ponderosae in Canada.",
@@ -58,7 +58,7 @@
         "slug": "fenoli",
         "nome": "Fenoli totali",
         "classe": "Polifenoli",
-        "note": "19,773 mg equivalenti di acido gallico/g nell'estratto di corpo fruttifero di una raccolta turca; attività DPPH 75,680 mg TE/g e FRAP 92,880 mg TE/g; composti non identificati.",
+        "note": "19,773 mg equivalenti di acido gallico/g nell'estratto di corpo fruttifero di una raccolta turca; attività DPPH 75,680 mg equivalenti di Trolox/g e FRAP 92,880 mg equivalenti di Trolox/g; composti non identificati.",
         "fonti": [
           "bal2025"
         ]
@@ -75,7 +75,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'estratto di corpo fruttifero di una raccolta turca inibisce enzimi digestivi e nervosi. Bersagli molecolari: alfa-amilasi (0,67 mmol ACE/g), alfa-glucosidasi (0,98 mmol ACE/g), acetilcolinesterasi (94,58 µg/mL) e butirrilcolinesterasi (117,42 µg/mL), inibizione enzimatica. Modello: provetta, estratti.",
+        "testo": "L'estratto di corpo fruttifero di una raccolta turca inibisce enzimi digestivi e colinesterasi; composti responsabili non identificati. Bersagli molecolari: alfa-amilasi (0,67 mmol equivalenti di acarbosio/g), alfa-glucosidasi (0,98 mmol equivalenti di acarbosio/g), acetilcolinesterasi (94,58 µg/mL) e butirrilcolinesterasi (117,42 µg/mL), inibizione enzimatica (il riassunto non precisa se i valori siano IC50). Modello: provetta, estratti.",
         "fonti": [
           "bal2025"
         ]

@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Apioperdon pyriforme",
-      "nota": "Nel riassunto di uno studio tassonomico il genere Apioperdon è distinto da Lycoperdon e include A. pyriforme; la sinonimia non è dichiarata e va confermata. Lo studio sulla melanina usa il nome A. pyriforme."
+      "nota": "Nel riassunto di uno studio tassonomico (krakhmalnyi2023) il genere Apioperdon è distinto da Lycoperdon e include A. pyriforme; la sinonimia non è dichiarata e va confermata. Lo studio sulla melanina usa il nome A. pyriforme."
     }
   ],
   "nomiComuni": {
@@ -16,7 +16,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "«Puffball» è un nome generico delle vesce. Molti casi di lycoperdonosi (malattia respiratoria da inalazione di spore) riguardano il genere o specie non confermate e non sono attribuiti a L. pyriforme.",
+  "notaTassonomica": "«Puffball» (titolo di zhirnov2019) è un nome generico delle vesce. Molti casi di licoperdonosi (malattia respiratoria da inalazione di spore) riguardano il genere o specie non confermate e non sono attribuiti a L. pyriforme.",
   "fontiNota": [
     "zhirnov2019",
     "alenghat2010",
@@ -29,14 +29,17 @@
     "strand1967",
     "lecuyer2024",
     "navarro2026",
-    "buckeridge2011"
+    "buckeridge2011",
+    "prakofjewa2024",
+    "ullah2022",
+    "henriksen1976"
   ],
-  "sintesi": "Vescia che cresce su legno, usata in medicina popolare nell'ex Unione Sovietica e nel Kashmir secondo indagini che citano il genere o la specie senza dettagli. Gli studi sono preclinici: un beta-D-glucano senza tossicità fino a 1000 µg/mL, una melanina protettiva su cellule SH-SY5Y, estratti attivi su virus influenzali in cellule, una miscela di enzimi che nel topo cura infezioni fungine (1979). Nessuno studio sull'uomo né oncologico. Il rischio documentato per il genere è la lycoperdonosi, malattia respiratoria da inalazione delle spore.",
+  "sintesi": "Vescia usata in medicina popolare nell'ex Unione Sovietica e nel Kashmir secondo indagini che citano il genere o la specie senza dettagli. Gli studi sono preclinici: un beta-D-glucano senza tossicità fino a 1000 µg/mL, una melanina protettiva su cellule SH-SY5Y, estratti attivi su virus influenzali in cellule, una miscela di enzimi che nel topo cura infezioni fungine (1979). Nessuno studio sull'uomo né oncologico. Il rischio documentato per il genere è la licoperdonosi, malattia respiratoria da inalazione delle spore.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Non documentato.",
     "distribuzione": "Raccolto in Siberia occidentale, Kashmir occidentale, Tunisia settentrionale e Israele (primo ritrovamento).",
-    "coltivazione": "Non riportata."
+    "coltivazione": "Corpo fruttifero non coltivato nelle fonti lette; il micelio è usato per fermentare bevande e prodotti di soia (nedele2021, nedele2022)."
   },
   "partiUsate": [
     {
@@ -50,19 +53,20 @@
   ],
   "forme": [
     "corpo-fruttifero",
-    "spore"
+    "spore",
+    "micelio"
   ],
   "tradizioni": [
     {
       "tradizione": "russa",
-      "sintesi": "Nell'area dell'ex Unione Sovietica occidentale il genere Lycoperdon è indicato come fungo medicinale popolare sia nelle fonti storiche sia nelle interviste sul campo (certezza media); la specie non è precisata. In Kashmir occidentale L. pyriforme è tra le specie principali dichiarate da 923 informatori, senza usi specifici (certezza bassa). Una fonte clinica scandinava definisce le vesce molto usate in medicina popolare, senza forma né scopo (certezza bassa).",
+      "sintesi": "Nell'area dell'ex Unione Sovietica occidentale il genere Lycoperdon è indicato come fungo medicinale popolare sia nelle fonti storiche sia nelle interviste sul campo (prakofjewa2024; certezza media); la specie non è precisata. In Kashmir occidentale L. pyriforme è tra le specie principali dichiarate da 923 informatori, senza usi specifici (ullah2022; certezza bassa). Una fonte clinica scandinava (henriksen1976) definisce le vesce molto usate in medicina popolare, senza forma né scopo (certezza bassa).",
       "usi": []
     }
   ],
   "lacune": [
     "Uso tradizionale: usi del genere o senza dettagli; nessun testo classico verificato.",
     "Oncologia: nessuno studio su L. pyriforme.",
-    "Studi sull'uomo: nessuno; i casi di lycoperdonosi riguardano il genere.",
+    "Studi sull'uomo: nessuno; i casi di licoperdonosi riguardano il genere.",
     "Meccanismi: nessun bersaglio molecolare identificato.",
     "Nomi comuni in italiano, cinese e giapponese; sinonimia con Apioperdon pyriforme: non confermati."
   ],
@@ -151,7 +155,7 @@
     "sintesi": "Il rischio documentato per il genere è l'inalazione delle spore; nessuna tossicità da ingestione documentata.",
     "controindicazioni": [
       {
-        "testo": "Inalazione delle spore delle vesce: rischio di lycoperdonosi (polmonite interstiziale o da ipersensibilità), documentato per il genere nell'uomo e negli animali; le spore di L. pyriforme inducono IL-1beta in sangue umano in provetta e sono indicate come possibili allergeni. Specie dei casi clinici non confermata.",
+        "testo": "Inalazione delle spore delle vesce: rischio di licoperdonosi (polmonite interstiziale o da ipersensibilità), documentato per il genere nell'uomo e negli animali; le spore di L. pyriforme inducono IL-1beta in sangue umano in provetta e sono indicate come possibili allergeni. Specie dei casi clinici non confermata.",
         "fonti": [
           "rivera2014",
           "henriksen1976"
@@ -164,7 +168,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Casi di lycoperdonosi: bambina con polmonite protratta e guarigione dopo corticosteroidi (henriksen1976); due cani, di cui uno letale, con DNA polmonare più vicino a L. pyriforme ma specie delle spore non confermata (alenghat2010); altri casi canini in lecuyer2024 e navarro2026. Nessuna fonte descrive tossicità da ingestione. Il caso canino di buckeridge2011 ha riassunto non disponibile. Il selenio (circa 5 µg/g di peso secco) è un dato di genere (falandysz2008). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+    "note": "Casi di licoperdonosi: bambina con polmonite protratta e guarigione dopo corticosteroidi (henriksen1976); due cani, di cui uno letale, con DNA polmonare più vicino a L. pyriforme ma specie delle spore non confermata (alenghat2010); altri casi canini in lecuyer2024 e navarro2026. Nessuna fonte descrive tossicità da ingestione. Il caso canino di buckeridge2011 ha riassunto non disponibile. Il selenio (circa 5 µg/g di peso secco) è un dato di genere (falandysz2008). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
   },
   "termini": [
     "beta-glucani",
