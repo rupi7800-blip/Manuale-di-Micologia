@@ -13,12 +13,8 @@
     "en": [
       "Grey oyster mushroom"
     ],
-    "zh": [
-      "Fengweigu (romanizzazione dal titolo di uno studio; ideogrammi non letti)"
-    ],
-    "ja": [
-      "Houbitake (romanizzazione dal titolo di uno studio; ideogrammi non letti)"
-    ]
+    "zh": [],
+    "ja": []
   },
   "notaTassonomica": "Molti studi usano il nome Lentinus sajor-caju; gli studi su P. ostreatus, P. florida, P. djamor, P. columbinus e Agaricus bisporus non sono attribuiti a questa specie. Gli alcaloidi lentinusine A e B vengono da un fungo marino con lo stesso nome e non dal fungo commestibile.",
   "fontiNota": [
@@ -62,7 +58,8 @@
     "Studi sull'uomo: nessuno; nessuna revisione sistematica.",
     "Oncologia: solo dati di provetta e dell'animale su estratti, frazioni e polisaccaridi; nessuno studio su pazienti.",
     "Meccanismi: i dati vengono dai soli riassunti; per la maggior parte degli effetti non sono nominati bersagli molecolari.",
-    "Numero di animali e dosi di molti studi sul topo non riportati nei riassunti."
+    "Numero di animali e dosi di molti studi sul topo non riportati nei riassunti.",
+    "Nomi comuni in cinese e giapponese: Houbitake (ja) e Fengweigu (zh) compaiono come romanizzazioni nel titolo di uno studio, senza ideogrammi, quindi non inseriti."
   ],
   "ricerca": {
     "composti": [

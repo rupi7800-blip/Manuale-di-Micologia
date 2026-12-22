@@ -1,0 +1,130 @@
+{
+  "nomeScientifico": "Gloeophyllum sepiarium",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Gloeophyllaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Molti studi sul genere riguardano G. trabeum, G. striatum e G. odoratum: i loro dati non sono attribuiti a G. sepiarium. La specie ha una scheda separata solo per G. trabeum.",
+  "fontiNota": [
+    "sulkowskaziaja2012",
+    "keskin2022",
+    "sugano2021",
+    "yadav2010",
+    "lee2008-18804059",
+    "edfeldt2014",
+    "ejechi1994",
+    "yu2004"
+  ],
+  "sintesi": "Fungo del legno morto, anche carbonizzato, non commestibile. Non risultano usi tradizionali, studi sull'uomo, sull'animale o oncologici. In provetta l'estratto in esano inibisce la butirrilcolinesterasi (69,70%) e gli estratti hanno attività antiossidante; è studiato soprattutto per la lignina perossidasi e per la degradazione del legno. La scheda è tecnica e senza indicazioni d'uso.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo su legno morto, anche carbonizzato dopo incendi (Daxinganling, Cina), specie pioniera in quello studio.",
+    "substrato": "Legno di conifere e latifoglie (betulla, abete rosso, pino).",
+    "distribuzione": "Cina, Polonia, Turchia; ceppi di laboratorio in Finlandia e India.",
+    "coltivazione": "Coltura liquida e su legno in laboratorio, per produrre enzimi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti metanolici ed esanici per le prove di laboratorio."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Fonte degli enzimi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro, nessun testo classico né fonte etnomicologica.",
+    "Oncologia: nessuno studio su G. sepiarium.",
+    "Studi sull'uomo e sull'animale, tossicità, interazioni: nessuna fonte.",
+    "Nomi comuni in tutte le lingue, autore e conferma della famiglia: non trovati nelle fonti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Acido fumarico e composti fenolici",
+        "classe": "Acidi organici e fenoli",
+        "note": "Acido fumarico 92,61 µg/g, composto principale del profilo fenolico di G. sepiarium; fenoli totali 19,88 mg/g di peso secco nel corpo fruttifero.",
+        "fonti": [
+          "telcayan2019",
+          "sulkowskaziaja2012"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Lignina perossidasi",
+        "classe": "Enzima",
+        "note": "42 kDa, purificata da coltura liquida; pH ottimo 2,5 e 25 °C; depolimerizza l'acido umico, modello del carbone.",
+        "fonti": [
+          "yadav2009",
+          "yadav2010"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti di G. sepiarium inibiscono le colinesterasi in provetta: l'estratto esanico inibisce la butirrilcolinesterasi al 69,70 ± 1,92% e tutti gli estratti inibiscono in modo moderato l'acetilcolinesterasi. Bersagli molecolari: butirrilcolinesterasi, acetilcolinesterasi (inibizione enzimatica). Modello: provetta, estratti metanolico ed esanico; lo studio confronta tre specie di Gloeophyllum, i valori citati sono di G. sepiarium.",
+        "fonti": [
+          "telcayan2019"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici ed esanici di G. sepiarium: massima attività antiossidante nei saggi CUPRAC, DPPH e beta-carotene-acido linoleico (dato del riassunto per G. sepiarium); inibizione di colinesterasi come descritto nei meccanismi.",
+        "fonti": [
+          "telcayan2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Acidi fenolici e potere riducente (FRAP) in cinque poliporoidi polacchi, G. sepiarium incluso; valori per singola specie in parte nel riassunto.",
+        "fonti": [
+          "sulkowskaziaja2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Caratterizzazione della lignina perossidasi e depolimerizzazione dell'acido umico; attività enzimatiche su legno e saccarificazione di biomassa: non sono studi di farmacologia.",
+        "fonti": [
+          "yadav2009",
+          "sugano2021",
+          "lee2008-18804059"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Solo studi di laboratorio.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Classificato come non commestibile; nessun dato tossicologico.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Uno studio sui funghi del Parco Nazionale di Ilgaz (Turchia) lo classifica come non commestibile, senza dati tossicologici per la specie; le concentrazioni di metalli pesanti per la specie non sono nel riassunto (keskin2022). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "gloeophyllum-sepiarium"
+}

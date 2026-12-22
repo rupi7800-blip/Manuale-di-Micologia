@@ -31796,5 +31796,549 @@
     "pmid": "37972786",
     "verifica": "pubmed",
     "id": "senila2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Masalu RJ, Hosea KM, Malendeja S. Indigenous to Tanzania. Tanzan J Health Res. 2012;14(1):29-34.",
+    "anno": "2012",
+    "pmid": "26591744",
+    "verifica": "pubmed",
+    "id": "masalu2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kumari B, Upadhyay RC, Atri N. Evaluation of nutraceutical components and antioxidant potential of north Indian wild culinary-medicinal Termitophilous mushrooms. Int J Med Mushrooms. 2013;15(2):191-7.",
+    "anno": "2013",
+    "doi": "10.1615/intjmedmushr.v15.i2.80",
+    "pmid": "23557371",
+    "verifica": "pubmed",
+    "id": "kumari2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Atri N, Kumari B, Upadhyay RC, Sharma SK. Nutritional and sociobiological aspects of culinary-medicinal Termitophilous mushrooms from North India. Int J Med Mushrooms. 2012;14(5):471-9.",
+    "anno": "2012",
+    "doi": "10.1615/intjmedmushr.v14.i5.50",
+    "pmid": "23510216",
+    "verifica": "pubmed",
+    "id": "atri2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "de Souza RA, Kamat NM. Three dimensional typological studies using scanning electron microscopy for characterization of Termitomyces pellets obtained from submerged growth conditions. Biotech Histochem. 2018;93(1):25-35.",
+    "anno": "2018",
+    "doi": "10.1080/10520295.2017.1379611",
+    "pmid": "29415572",
+    "verifica": "pubmed",
+    "id": "desouza2018-29415572"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Kobayashi Y, Katsuren M, Hojo M, Wada S, Terashima Y, Kawaguchi M, et al. Taxonomic revision of Termitomyces species found in Ryukyu Archipelago, Japan, based on phylogenetic analyses with three loci. Mycoscience. 2022;63(1):33-38.",
+    "anno": "2022",
+    "doi": "10.47371/mycosci.2021.11.001",
+    "pmid": "37091219",
+    "verifica": "pubmed",
+    "id": "kobayashi2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Razaq A, Ishaq A, Ilyas S, Niaz S, Sadia S. Termitomyces pakistanensis, a new mushroom species from Pakistan based on scanning electron microscopy and ITS-rDNA barcoding. Microsc Res Tech. 2023;86(1):115-121.",
+    "anno": "2023",
+    "doi": "10.1002/jemt.24265",
+    "pmid": "36404727",
+    "verifica": "pubmed",
+    "id": "razaq2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Das SK, Mandal A, Datta AK, Gupta S, Paul R, Saha A, et al. Nucleotide sequencing and identification of some wild mushrooms. ScientificWorldJournal. 2013;2013:403191.",
+    "anno": "2013",
+    "doi": "10.1155/2013/403191",
+    "pmid": "24489501",
+    "verifica": "pubmed",
+    "id": "das2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chandra K, Ghosh K, Ojha AK, Islam SS. A protein containing glucan from an edible mushroom, Termitomyces microcarpus (var). Nat Prod Commun. 2009;4(4):553-6.",
+    "anno": "2009",
+    "pmid": "19476004",
+    "verifica": "pubmed",
+    "id": "chandra2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chandra K, Ghosh K, Roy SK, Mondal S, Maiti D, Ojha AK, et al. A water-soluble glucan isolated from an edible mushroom Termitomyces microcarpus. Carbohydr Res. 2007;342(16):2484-9.",
+    "anno": "2007",
+    "doi": "10.1016/j.carres.2007.07.013",
+    "pmid": "17689507",
+    "verifica": "pubmed",
+    "id": "chandra2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sun L, Liu Q, Bao C, Fan J. Comparison of Free Total Amino Acid Compositions and Their Functional Classifications in 13 Wild Edible Mushrooms. Molecules. 2017;22(3):350.",
+    "anno": "2017",
+    "doi": "10.3390/molecules22030350",
+    "pmid": "28245582",
+    "verifica": "pubmed",
+    "id": "sun2017-28245582"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Oyetayo OV. Medicinal uses of mushrooms in Nigeria: towards full and sustainable exploitation. Afr J Tradit Complement Altern Med. 2011;8(3):267-74.",
+    "anno": "2011",
+    "doi": "10.4314/ajtcam.v8i3.65289",
+    "pmid": "22468005",
+    "verifica": "pubmed",
+    "id": "oyetayo2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sugano J, Maina N, Wallenius J, Hildén K. Enhanced Lignocellulolytic Enzyme Activities on Hardwood and Softwood during Interspecific Interactions of White- and Brown-Rot Fungi. J Fungi (Basel). 2021;7(4):265. [pagine non estratte dai metadati]",
+    "anno": "2021",
+    "doi": "10.3390/jof7040265",
+    "pmid": "33807430",
+    "verifica": "pubmed",
+    "id": "sugano2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yadav RSS, Patel VK, Yadav KDS, Sharma JK, Singh NP. Lignin peroxidases of some indigenous ligninolytic fungi: secretion and enzymatic characteristics. Indian J Microbiol. 2010;50(Suppl 1):132-8.",
+    "anno": "2010",
+    "doi": "10.1007/s12088-010-0073-2",
+    "pmid": "22815586",
+    "verifica": "pubmed",
+    "id": "yadav2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lee JW, Kim HY, Koo BW, Choi DH, Kwon M, Choi IG. Enzymatic saccharification of biologically pretreated Pinus densiflora using enzymes from brown rot fungi. J Biosci Bioeng. 2008;106(2):162-7.",
+    "anno": "2008",
+    "doi": "10.1263/jbb.106.162",
+    "pmid": "18804059",
+    "verifica": "pubmed",
+    "id": "lee2008-18804059"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Edfeldt AF, Hedenström E, Edman M, Jonsson BG. Effect of debarking water from Norway spruce (Picea abies) on the growth of five species of wood-decaying fungi. Z Naturforsch C J Biosci. 2014;69(9-10):418-24.",
+    "anno": "2014",
+    "doi": "10.5560/znc.2014-0072",
+    "pmid": "25711043",
+    "verifica": "pubmed",
+    "id": "edfeldt2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ejechi BO. Effect of crude mansonia (Mansonia altisima) timber extracts on biodeterioration of obeche (Triplochiton scleroxylon) timber by three wood-rotting fungi. World J Microbiol Biotechnol. 1994;10(6):631-3.",
+    "anno": "1994",
+    "doi": "10.1007/BF00327947",
+    "pmid": "24421183",
+    "verifica": "pubmed",
+    "id": "ejechi1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yu C, Dai Y, Wang Z. [Preliminary study on wood-inhabiting fungi on charred wood in Daxinganling forest areas] (titolo in cinese, traduzione dai metadati). Ying Yong Sheng Tai Xue Bao. 2004;15(10):1781-4. [lingua: cinese]",
+    "anno": "2004",
+    "pmid": "15624808",
+    "verifica": "pubmed",
+    "id": "yu2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yadav M, Yadav P, Yadav KDS. Purification, characterization, and coal depolymerizing activity of lignin peroxidase from Gloeophyllum sepiarium MTCC-1170. Biochemistry (Mosc). 2009;74(10):1125-31.",
+    "anno": "2009",
+    "doi": "10.1134/s0006297909100083",
+    "pmid": "19916925",
+    "verifica": "pubmed",
+    "id": "yadav2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Witkowska AM, Zujko ME, Mirończuk-Chodakowska I. Comparative study of wild edible mushrooms as sources of antioxidants. Int J Med Mushrooms. 2011;13(4):335-41.",
+    "anno": "2011",
+    "doi": "10.1615/intjmedmushr.v13.i4.30",
+    "pmid": "22164763",
+    "verifica": "pubmed",
+    "id": "witkowska2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gąsecka M, Siwulski M, Magdziak Z, et al. The effect of drying temperature on bioactive compounds and antioxidant activity of Leccinum scabrum (Bull.) Gray and Hericium erinaceus (Bull.) Pers. J Food Sci Technol. 2020;57(2):513-525.",
+    "anno": "2020",
+    "doi": "10.1007/s13197-019-04081-1",
+    "pmid": "32116361",
+    "verifica": "pubmed",
+    "id": "gasecka2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Budau R, Vicas SI, Bei MF, Dejeu DA, Dinca L, Chira D. The Genus Leccinum: Global Advances in Taxonomy, Ecology, Nutritional Value, and Environmental Significance. J Fungi (Basel). 2026;12(1):da-verificare.",
+    "anno": "2026",
+    "doi": "10.3390/jof12010070",
+    "pmid": "41590482",
+    "verifica": "pubmed",
+    "id": "budau2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sotek Z, Malinowska K, Stasińska M, Ochmian I. Bioactive Compounds and Antioxidant Activity of Boletus edulis, Imleria badia, Leccinum scabrum in the Context of Environmental Conditions and Heavy Metals Bioaccumulation. Molecules. 2025;30(15):da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/molecules30153277",
+    "pmid": "40807452",
+    "verifica": "pubmed",
+    "id": "sotek2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Fleming LV. Effects of soil trenching and coring on the formation of ectomycorrhizas on birch seedlings grown around mature trees. New Phytol. 1984;98(1):143-153.",
+    "anno": "1984",
+    "doi": "10.1111/j.1469-8137.1984.tb06104.x",
+    "pmid": "29681110",
+    "verifica": "pubmed",
+    "id": "fleming1984"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jennemann R, Geyer R, Sandhoff R, et al. Glycoinositolphosphosphingolipids (basidiolipids) of higher mushrooms. Eur J Biochem. 2001;268(5):1190-205.",
+    "anno": "2001",
+    "doi": "10.1046/j.1432-1327.2001.01963.x",
+    "pmid": "11231270",
+    "verifica": "pubmed",
+    "id": "jennemann2001a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Laatikainen T, Heinonen-Tanski H. Mycorrhizal growth in pure cultures in the presence of pesticides. Microbiol Res. 2002;157(2):127-37.",
+    "anno": "2002",
+    "doi": "10.1078/0944-5013-00139",
+    "pmid": "12002401",
+    "verifica": "pubmed",
+    "id": "laatikainen2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Grodzinskaya AA, Samchuk AI, Nebesnyi VB, Honchar HY. Radiocesium (137Cs) and Mineral Elements in Culinary-Medicinal Mushrooms from the Southern Outskirts of Kyiv, Ukraine. Int J Med Mushrooms. 2019;21(1):71-77.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2018029583",
+    "pmid": "30806257",
+    "verifica": "pubmed",
+    "id": "grodzinskaya2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mędyk M, Loganathan B, Bielawski L, Falandysz J. Inorganic elemental concentrations in birch bolete mushroom (Leccinum scabrum) and top soil: contamination profiles, bioconcentration and annual variations. J Environ Sci Health B. 2018;53(12):831-839.",
+    "anno": "2018",
+    "doi": "10.1080/03601234.2018.1505087",
+    "pmid": "30388922",
+    "verifica": "pubmed",
+    "id": "medyk2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mędyk M, Treu R, Falandysz J. Accumulation of Minerals by Leccinum scabrum from Two Large Forested Areas in Central Europe: Notecka Wilderness and Tuchola Forest (Pinewoods). Chem Biodivers. 2020;17(8):e2000264.",
+    "anno": "2020",
+    "doi": "10.1002/cbdv.202000264",
+    "pmid": "32531137",
+    "verifica": "pubmed",
+    "id": "medyk2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J. Mineral constituents in Leccinum scabrum from lowland locations in the central Europe and their relation to concentration in forest topsoil. J Environ Sci Health B. 2018;53(8):546-560.",
+    "anno": "2018",
+    "doi": "10.1080/03601234.2018.1462914",
+    "pmid": "29719194",
+    "verifica": "pubmed",
+    "id": "falandysz2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Treu R, Meloni D. Distribution and bioconcentration of some elements in the edible mushroom Leccinum scabrum from locations in Poland. J Environ Sci Health B. 2021;56(4):396-414.",
+    "anno": "2021",
+    "doi": "10.1080/03601234.2021.1892433",
+    "pmid": "33691593",
+    "verifica": "pubmed",
+    "id": "falandysz2021-33691593"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mędyk M, Falandysz J. Occurrence, bio-concentration and distribution of rare earth elements in wild mushrooms. Sci Total Environ. 2022;851(Pt 1):158159.",
+    "anno": "2022",
+    "doi": "10.1016/j.scitotenv.2022.158159",
+    "pmid": "35988594",
+    "verifica": "pubmed",
+    "id": "medyk2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Perevolotskaia TV, Perevolotskiĭ AN. [The assessment of the content of 137Cs of the global and Chernobyl origin in forest soils and some types of edible fungi]. Radiats Biol Radioecol. 2014;54(2):201-8.",
+    "anno": "2014",
+    "pmid": "25764823",
+    "verifica": "pubmed",
+    "id": "perevolotskaia2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Meloni D, Fernandes AR, Saniewski M. Effect of drying, blanching, pickling and maceration on the fate of 40K, total K and 137Cs in bolete mushrooms and dietary intake. Environ Sci Pollut Res Int. 2022;29(1):742-754.",
+    "anno": "2022",
+    "doi": "10.1007/s11356-021-15523-9",
+    "pmid": "34338984",
+    "verifica": "pubmed",
+    "id": "falandysz2022-34338984"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mędyk M, Grembecka M, Brzezicha-Cirocka J, Falandysz J. Bio- and toxic elements in mushrooms from the city of Umeå and outskirts, Sweden. J Environ Sci Health B. 2017;52(8):577-583.",
+    "anno": "2017",
+    "doi": "10.1080/03601234.2017.1318638",
+    "pmid": "28494204",
+    "verifica": "pubmed",
+    "id": "medyk2017-28494204"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Gucia M, Brzostowski A, et al. Content and bioconcentration of mercury in mushrooms from northern Poland. Food Addit Contam. 2003;20(3):247-53.",
+    "anno": "2003",
+    "doi": "10.1080/0265203021000057485",
+    "pmid": "12623649",
+    "verifica": "pubmed",
+    "id": "falandysz2003-12623649"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Krejsa J, Šíma J, Kobera M, Šeda M, Svoboda L. Detrimental and essential elements in fruiting bodies of mushrooms with ecological relationship to birch (Betula sp.) collected in the Bohemian Forest, the Czech Republic. Environ Sci Pollut Res Int. 2021;28(47):67852-67862.",
+    "anno": "2021",
+    "doi": "10.1007/s11356-021-13762-4",
+    "pmid": "34268685",
+    "verifica": "pubmed",
+    "id": "krejsa2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mleczek M, Siwulski M, Mikołajczak P, et al. Bioaccumulation of elements in three selected mushroom species from southwest Poland. J Environ Sci Health B. 2015;50(3):207-16.",
+    "anno": "2015",
+    "doi": "10.1080/03601234.2015.982427",
+    "pmid": "25602154",
+    "verifica": "pubmed",
+    "id": "mleczek2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Malinowski R, Sotek Z, Stasińska M, et al. Bioaccumulation of Macronutrients in Edible Mushrooms in Various Habitat Conditions of NW Poland-Role in the Human Diet. Int J Environ Res Public Health. 2021;18(16):8881.",
+    "anno": "2021",
+    "doi": "10.3390/ijerph18168881",
+    "pmid": "34444630",
+    "verifica": "pubmed",
+    "id": "malinowski2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gargano ML, Balenzano G, Venturella G, et al. Nutritional contents and antimicrobial activity of the culinary-medicinal mushroom Leccinum scabrum. Mycology. 2025;16(1):402-412.",
+    "anno": "2025",
+    "doi": "10.1080/21501203.2024.2342519",
+    "pmid": "40083412",
+    "verifica": "pubmed",
+    "id": "gargano2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ferraro V, Spagnoletta A, Rotondo NP, et al. Hypoglycemic Properties of Leccinum scabrum Extracts-An In Vitro Study on α-Glucosidase and α-Amylase Inhibition and Metabolic Profile Determination. J Fungi (Basel). 2024;10(10):da-verificare.",
+    "anno": "2024",
+    "doi": "10.3390/jof10100718",
+    "pmid": "39452670",
+    "verifica": "pubmed",
+    "id": "ferraro2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jennemann R, Sandhoff R, Gröne HJ, Wiegandt H. Human heterophile antibodies recognizing distinct carbohydrate epitopes on basidiolipids from different mushrooms. Immunol Invest. 2001;30(2):115-29.",
+    "anno": "2001",
+    "doi": "10.1081/imm-100104020",
+    "pmid": "11465669",
+    "verifica": "pubmed",
+    "id": "jennemann2001b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Huang Y, Zhao X, Luan S. Uptake and biodegradation of DDT by 4 ectomycorrhizal fungi. Sci Total Environ. 2007;385(1-3):235-41.",
+    "anno": "2007",
+    "doi": "10.1016/j.scitotenv.2007.04.023",
+    "pmid": "17707073",
+    "verifica": "pubmed",
+    "id": "huang2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bhanja SK, Rout D, Patra P, Nandan CK, Behera B, Maiti TK, Islam SS. Structural studies of an immunoenhancing glucan of an ectomycorrhizal fungus Ramaria botrytis. Carbohydr Res. 2013;374:59-66.",
+    "anno": "2013",
+    "doi": "10.1016/j.carres.2013.03.023",
+    "pmid": "23624346",
+    "verifica": "pubmed",
+    "id": "bhanja2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lee TH, Han YH. Cultural Characteristics for the Enhanced Mycelial Growth of Ramaria botrytis. Mycobiology. 2005;33(1):12-4.",
+    "anno": "2005",
+    "doi": "10.4489/MYCO.2005.33.1.012",
+    "pmid": "24049467",
+    "verifica": "pubmed",
+    "id": "lee2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bisht P, Singh B, Sharma PK, Lotani NS, Negi CS, Bhatt ID. Exploring the Antioxidant Potential of Methanolic Extracts of Wild Medicinal and Edible Mushrooms from Darma Valley, Pithoragaph, Kumaun (Himalaya, India). Int J Med Mushrooms. 2024;26(1):67-78.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2023051350",
+    "pmid": "38305263",
+    "verifica": "pubmed",
+    "id": "bisht2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Scheid HV, Viégas Sallis ES, Riet-Correa F, Schild AL. Ramaria flavo-brunnescens mushroom poisoning in South America: A comprehensive review. Toxicon. 2022;205:91-98.",
+    "anno": "2022",
+    "doi": "10.1016/j.toxicon.2021.12.001",
+    "pmid": "34883101",
+    "verifica": "pubmed",
+    "id": "scheid2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kelman MJ, Renaud JB, Tanney JB, Machado M, Sumarah MW. High-Resolution LC-MS Characterization of Ramaria flavobrunnescens, a Coral Mushroom Toxic to Livestock, Reveals Fungal, Bacterial, and Eucalyptus Tree Metabolites. Toxins. 2026;18(1):53.",
+    "anno": "2026",
+    "doi": "10.3390/toxins18010053",
+    "pmid": "41591199",
+    "verifica": "pubmed",
+    "id": "kelman2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sallis ES, Correa FR, Raffi MB, Méndez MC. Experimental intoxication by the mushroom Ramaria flavo-brunnescens in sheep. Vet Hum Toxicol. 2000;42(6):321-4.",
+    "anno": "2000",
+    "pmid": "11111935",
+    "verifica": "pubmed",
+    "id": "sallis2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kommers GD, Santos MN. Experimental poisoning of cattle by the mushroom Ramaria flavo-brunnescens (Clavariaceae): a study of the morphology and pathogenesis of lesions in hooves, tail, horns and tongue. Vet Hum Toxicol. 1995;37(4):297-302.",
+    "anno": "1995",
+    "pmid": "8540212",
+    "verifica": "pubmed",
+    "id": "kommers1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Pérez-Moreno J, Ferrera-Cerrato R. A review of mushroom poisoning in Mexico. Food Addit Contam. 1995;12(3):355-60.",
+    "anno": "1995",
+    "doi": "10.1080/02652039509374315",
+    "pmid": "7664928",
+    "verifica": "pubmed",
+    "id": "perezmoreno1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Huang L, Liu XL, Cao CS, Ying Q. Outbreak of fatal mushroom poisoning with Amanita franchetii and Ramaria rufescens. BMJ Case Rep. 2009;2009.",
+    "anno": "2009",
+    "doi": "10.1136/bcr.06.2008.0327",
+    "pmid": "21686856",
+    "verifica": "pubmed",
+    "id": "huang2009-21686856"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Vaibhav V, Meshram R, S Y, Jha N, Khorwal G. Mushroom Poisoning: A Case Series With a Literature Review of Cases in the Indian Subcontinent. Cureus. 2023;15(5):e39550.",
+    "anno": "2023",
+    "doi": "10.7759/cureus.39550",
+    "pmid": "37378168",
+    "verifica": "pubmed",
+    "id": "vaibhav2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sakemi Y, Nakanishi H, Araki Y, Shindo K. Antioxidant Activities of Pistillarin in the Clustered Coral Mushroom, Ramaria botrytis (Agaricomycetes), and Discovery of Pistillarin B. Int J Med Mushrooms. 2022;24(7):67-75.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022044322",
+    "pmid": "35993962",
+    "verifica": "pubmed",
+    "id": "sakemi2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H. Extraction, purification, characterization and antioxidant activities of polysaccharides from Ramaria botrytis (Pers.) Ricken. Chem Cent J. 2017;11:24.",
+    "anno": "2017",
+    "doi": "10.1186/s13065-017-0252-x",
+    "pmid": "28360933",
+    "verifica": "pubmed",
+    "id": "li2017-28360933"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou R, Han YJ, Zhang MH, Zhang KR, Ng TB, Liu F. Purification and characterization of a novel ubiquitin-like antitumour protein with hemagglutinating and deoxyribonuclease activities from the edible mushroom Ramaria botrytis. AMB Express. 2017;7(1):47.",
+    "anno": "2017",
+    "doi": "10.1186/s13568-017-0346-9",
+    "pmid": "28229436",
+    "verifica": "pubmed",
+    "id": "zhou2017"
   }
 ]

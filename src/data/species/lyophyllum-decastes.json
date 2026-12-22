@@ -6,12 +6,8 @@
   "nomiComuni": {
     "it": [],
     "en": [],
-    "zh": [
-      "Luronggu (romanizzazione dal riassunto di uno studio; ideogrammi non confermati)"
-    ],
-    "ja": [
-      "Hatakeshimeji (romanizzazione; ideogrammi non confermati)"
-    ]
+    "zh": [],
+    "ja": []
   },
   "notaTassonomica": "Fa parte di un complesso di specie: L. shimeji e L. fumosum sono specie distinte e i loro dati non sono attribuiti a L. decastes. L'hon-shimeji è Hypsizygus marmoreus, un altro genere, e non è la stessa specie.",
   "fontiNota": [
@@ -50,7 +46,8 @@
     "Studi sull'uomo di efficacia: nessuno; il solo dato umano è un caso clinico di epatotossicità senza riassunto.",
     "Meccanismi: per molti effetti il riassunto nomina vie o enzimi solo per polisaccaridi purificati o estratti; per un altro gruppo di studi non nomina bersagli.",
     "Dosi e numero di animali di molti studi sull'animale non riportati nei riassunti; alcuni riassunti sono troncati.",
-    "Allergia e interazioni con farmaci: ricerca non esaurita."
+    "Allergia e interazioni con farmaci: ricerca non esaurita.",
+    "Nomi comuni in cinese e giapponese: Hatakeshimeji (ja) e Luronggu (zh) compaiono come romanizzazioni, senza ideogrammi confermati, quindi non inseriti."
   ],
   "ricerca": {
     "composti": [

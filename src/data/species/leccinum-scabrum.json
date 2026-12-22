@@ -1,0 +1,172 @@
+{
+  "nomeScientifico": "Leccinum scabrum",
+  "autoreTassonomico": "(Bull.) Gray",
+  "famiglia": "Boletaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "common scaber stalk",
+      "birch bolete",
+      "red birch boletus"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "In uno studio l'autorità è citata come (Bull. ex Fr.) S. F. Gray: è lo stesso taxon. Casi di intossicazione con funghi del genere Leccinum, senza indicazione della specie, non sono attribuiti a L. scabrum.",
+  "fontiNota": [
+    "witkowska2011",
+    "gasecka2020",
+    "budau2026",
+    "sotek2025",
+    "fleming1984",
+    "jennemann2001a",
+    "laatikainen2002",
+    "grodzinskaya2019",
+    "mleczek2021",
+    "medyk2018",
+    "medyk2020",
+    "falandysz2018",
+    "falandysz2021-33691593",
+    "siwulski2020",
+    "medyk2022",
+    "perevolotskaia2014",
+    "falandysz2022-34338984",
+    "medyk2017-28494204",
+    "falandysz2003-12623649",
+    "krejsa2021",
+    "mleczek2015",
+    "malinowski2021",
+    "gargano2025",
+    "falandysz2002b",
+    "grodzinskaya2022"
+  ],
+  "sintesi": "Boleto commestibile micorrizico con la betulla, molto studiato per l'accumulo di mercurio, metalli e cesio radioattivo. Gli studi di attività sono pochi e di laboratorio: un estratto in acetato di etile inibisce alfa-glucosidasi e alfa-amilasi in provetta. Non risultano usi tradizionali, studi sull'uomo né oncologici. Per sicurezza conta la contaminazione, soprattutto mercurio e cesio-137.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico con la betulla (Betula pendula): le micorrize si sviluppano su piantine di campo non disturbate.",
+    "substrato": "Suoli acidi (podsol, Polonia nord-occidentale).",
+    "distribuzione": "Polonia, Repubblica Ceca, Svezia, Bielorussia, Ucraina; il genere è boreale, temperato e mediterraneo.",
+    "coltivazione": "Nessun dato letto."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento e materiale degli estratti studiati."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette.",
+    "Oncologia: nessuno studio su L. scabrum; gli studi antitumorali del genere non indicano la specie.",
+    "Studi sull'uomo: nessuno. Studi su animali: solo un test preliminare su Drosophila.",
+    "Meccanismi: solo l'inibizione enzimatica in provetta; nessun altro bersaglio.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Polifenoli totali e acidi fenolici",
+        "classe": "Polifenoli",
+        "note": "In uno studio polacco è tra cinque specie con polifenoli totali superiori a 100 mg/100 g di massa fresca (dato di gruppo); l'essiccazione a 70 °C riduce i composti più dell'essiccazione a 20 e 40 °C.",
+        "fonti": [
+          "witkowska2011",
+          "gasecka2020"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo",
+        "classe": "Steroli",
+        "note": "Misurato nei corpi fruttiferi freschi ed essiccati; valori non letti per intero.",
+        "fonti": [
+          "gasecka2020"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratto in acetato di etile",
+        "classe": "Estratto",
+        "note": "Il più attivo sull'alfa-glucosidasi: IC50 0,42 ± 0,02 µg/mL contro 25,4 ± 0,6 µg/mL del riferimento.",
+        "fonti": [
+          "ferraro2024"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Basidiolipidi (glicoinositolfosfosfingolipidi)",
+        "classe": "Lipidi",
+        "note": "Isolati insieme ad altre cinque specie; reagiscono con anticorpi eterofili del siero umano.",
+        "fonti": [
+          "jennemann2001a",
+          "jennemann2001b"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti di L. scabrum (estrazione assistita da microonde) inibiscono gli enzimi digestivi dei carboidrati. Bersagli molecolari: alfa-glucosidasi e alfa-amilasi (inibizione; più forte per l'estratto in acetato di etile). Modello: provetta, con un test preliminare su Drosophila melanogaster di cui l'esito non è stato letto per intero.",
+        "fonti": [
+          "ferraro2024"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti da microonde: inibizione di alfa-glucosidasi e alfa-amilasi, massima per l'estratto in acetato di etile (IC50 0,42 µg/mL sull'alfa-glucosidasi); test preliminare su Drosophila.",
+        "fonti": [
+          "ferraro2024"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Gli anticorpi eterofili umani riconoscono i basidiolipidi con epitopi di carboidrati; studio immunologico senza dati clinici.",
+        "fonti": [
+          "jennemann2001b"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Il micelio in coltura pura degrada il DDT (5 mg/L): dopo 15 giorni è quasi scomparso dal terreno, con 40-50% accumulato nel micelio. Studio di bonifica ambientale.",
+        "fonti": [
+          "huang2007"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Tra 64 funghi ectomicorrizici testati con 11 pesticidi, L. scabrum è tra i più sensibili (clorotalonil e propiconazolo i più inibitori).",
+        "fonti": [
+          "laatikainen2002"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Gran parte della letteratura è ambientale (metalli, radionuclidi).",
+      "Fonti lette come riassunto, alcuni parziali."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun caso clinico di intossicazione attribuito alla specie; il rischio documentato è la contaminazione.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): mercurio nei cappelli e nei gambi circa 1200 ± 740 e 1100 ± 380 ng/g di peso secco (foresta di Borecka, falandysz2002b); in cinque specie, tra cui L. scabrum, cappelli con mercurio elevato (valori di gruppo 1600-6800 ng/g, falandysz2003-12623649); fattore di bioconcentrazione maggiore di 1 per Ag, Cd, Cu, Hg, Zn e altri elementi (falandysz2021-33691593, mleczek2021). Cesio-137 fino a 117 kBq/kg di peso secco nella zona di Chernobyl (grodzinskaya2022). In tre specie, L. scabrum incluso (dati non separati), sbollentare con aceto riduce il cesio-137 di 55 ± 8% e il potassio-40 di 40 ± 20%; gli autori stimano esposizioni basse (0,001-0,010 µSv per porzione di 100 g, falandysz2022-34338984). Nessun caso clinico con L. scabrum; i casi di rabdomiolisi e di gruppo Leccinum letti non indicano la specie e non sono attribuiti. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "ergosterolo",
+    "metaboliti-fungini"
+  ],
+  "slug": "leccinum-scabrum"
+}

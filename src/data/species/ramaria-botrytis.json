@@ -1,0 +1,210 @@
+{
+  "nomeScientifico": "Ramaria botrytis",
+  "autoreTassonomico": "(Pers.) Ricken",
+  "famiglia": "Clavariaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "clustered coral mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "R. botrytoides compare come specie distinta in altri studi: non è chiarito se sia un sinonimo e i suoi dati non sono attribuiti a R. botrytis. Le fonti sulla tossicità di altre Ramaria (R. flavobrunnescens, R. rufescens, R. sanguinea, R. flava) non riguardano questa specie.",
+  "fontiNota": [
+    "bhanja2013",
+    "lee2005",
+    "barros2008",
+    "barros2009",
+    "alves2012",
+    "bisht2024",
+    "scheid2022",
+    "kelman2026",
+    "sallis2000",
+    "kommers1995",
+    "perezmoreno1995",
+    "huang2009-21686856",
+    "vaibhav2023",
+    "delucio2025",
+    "li2017-28360933"
+  ],
+  "sintesi": "Fungo coralloide ectomicorrizico, popolare come alimento nei Paesi asiatici. Una rassegna ricorda che è «ampiamente prescritto» per antinvecchiamento e immunità, senza testo, area né preparazione. Gli studi sono di laboratorio: pistillarina antiossidante, polisaccaridi, un glucano immunostimolante su cellule di topo e una proteina simile all'ubiquitina che induce apoptosi in cellule di carcinoma polmonare. Nessuno studio sull'uomo. Altre specie di Ramaria sono tossiche: occorre il riconoscimento certo.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Simbionte ectomicorrizico con le radici degli alberi; specie arborea non indicata.",
+    "distribuzione": "Raccolto in Portogallo e nel Kumaun (Himalaya indiano); citato come fungo popolare nei Paesi asiatici.",
+    "coltivazione": "Micelio coltivato in laboratorio (ottimo a 24 °C e pH 5,0; amido come migliore fonte di carbonio; 19,23 g/L di micelio secco con FeCl3 dopo 30 giorni); coltivazione del corpo fruttifero non descritta."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di pistillarina, polisaccaridi, glucano e proteina studiati."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Solo prove di coltura."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Una rassegna lo definisce «ampiamente prescritto» per antinvecchiamento e per migliorare l'immunità, senza indicare testo, area geografica né preparazione (certezza bassa); alimento apprezzato nei Paesi asiatici per la consistenza croccante. Nessun testo classico verificato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: un solo riferimento generico, senza tradizione, testo o preparazione; nessun testo classico verificato.",
+    "Oncologia: un solo studio in provetta su una proteina isolata; nessuno su animali o uomo.",
+    "Meccanismi: nessun bersaglio molecolare identificato per i composti studiati.",
+    "Studi sull'uomo e sull'animale: nessuno; il glucano è valutato solo su cellule di topo normali.",
+    "Nomi comuni in italiano, cinese e giapponese; sinonimia con R. botrytoides: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Pistillarina e pistillarina B",
+        "classe": "Metaboliti",
+        "note": "Pistillarina descritta per la prima volta in R. botrytis (riassunto); classe chimica non indicata.",
+        "fonti": [
+          "sakemi2022"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi RBP (frazioni 1-4)",
+        "classe": "Polisaccaridi",
+        "note": "Pesi molecolari 6,48, 36,12, 96,72 e 8,34 kDa; RBP-3 con 41,36% di mannosio e 28,96% di glucosio; condizioni di estrazione ottimali 88,47 °C per 1,42 ore.",
+        "fonti": [
+          "li2017-28360933"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "RBUP (proteina simile all'ubiquitina)",
+        "classe": "Proteina",
+        "note": "18,5 kDa, monomerica; somiglianza del 69% con l'ubiquitina di Coprinellus congregatus; emoagglutinazione e attività DNasica.",
+        "fonti": [
+          "zhou2017"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Glucano immunostimolante",
+        "classe": "Polisaccaridi",
+        "note": "Struttura dell'unità ripetitiva determinata con la risonanza magnetica nucleare.",
+        "fonti": [
+          "bhanja2013"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acidi fenolici (acido protocatechico)",
+        "classe": "Polifenoli",
+        "note": "Acidi fenolici totali 356,7 mg/kg di sostanza secca, di cui acido protocatechico 342,7 mg/kg: il più alto tra le specie portoghesi analizzate.",
+        "fonti": [
+          "barros2009"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La proteina RBUP riduce la vitalità delle cellule di carcinoma polmonare A549 inducendo apoptosi. Nessun bersaglio molecolare identificato; marcatore misurato: apoptosi. Modello: provetta, proteina isolata; nessun dato sull'animale nel riassunto.",
+        "fonti": [
+          "zhou2017"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il glucano induce la produzione di ossido nitrico nei macrofagi RAW 264.7 e la proliferazione di splenociti e timociti di topo normali. Nessun bersaglio molecolare identificato; marcatori misurati: ossido nitrico, proliferazione cellulare. Modello: provetta ed ex vivo, cellule di topo, glucano isolato.",
+        "fonti": [
+          "bhanja2013"
+        ]
+      },
+      {
+        "testo": "La pistillarina inibisce la perossidazione lipidica (IC50 0,66 µM) e il radicale superossido (IC50 10,2 µM), senza effetto su ossigeno singoletto e radicale idrossilico (IC50 maggiore di 100 µM). Nessun bersaglio molecolare identificato; saggi di attività antiossidante. Modello: provetta, composto isolato.",
+        "fonti": [
+          "sakemi2022"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "RBUP attiva l'apoptosi nelle cellule A549; studio preclinico, nessun dato sull'animale nel riassunto.",
+        "fonti": [
+          "zhou2017"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi RBP con attività antiossidante (potere riducente, DPPH, radicale idrossilico).",
+        "fonti": [
+          "li2017-28360933"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquoso-metanolici attivi su batteri resistenti di isolati clinici: azione su Enterococcus faecalis e Listeria monocytogenes (non specificata come battericida), battericida su Pasteurella multocida e Streptococcus agalactiae; dati di più funghi portoghesi nello stesso studio.",
+        "fonti": [
+          "alves2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Tra i funghi portoghesi, attività antiossidante più marcata (EC50 minore di 1 mg/mL) e azione antimicrobica selettiva sui batteri Gram-positivi.",
+        "fonti": [
+          "barros2008"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antiossidante di estratti metanolici di funghi selvatici del Kumaun, tra cui R. botrytis; valori della specie non estratti dal riassunto.",
+        "fonti": [
+          "bisht2024"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Una proteina isolata induce apoptosi in cellule di carcinoma polmonare in provetta; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "zhou2017"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Dati su composti isolati, non sull'intero fungo.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità specifico per la specie; rischio di scambio con altre Ramaria tossiche.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Altre specie di Ramaria, non R. botrytis: intossicazione gastrointestinale da Ramaria di specie non indicata (perezmoreno1995); R. rufescens in un gruppo di 10 pazienti con anche Amanita franchetii, con morte improvvisa (huang2009-21686856); R. sanguinea in un caso con autopsia in India (vaibhav2023); R. flavobrunnescens tossica per bovini e ovini in Sud America, con quattro pecore morte su undici e dose minima tossica di 150 g/kg di peso (sallis2000, kommers1995, scheid2022), e composti con arsenico nei campioni (kelman2026); R. flava, valutazione del rischio da cromo in campioni messicani (delucio2025). Nessun dato di mutagenicità o dosaggio per R. botrytis. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "polisaccaridi",
+    "beta-glucani",
+    "fenoli"
+  ],
+  "slug": "ramaria-botrytis"
+}
