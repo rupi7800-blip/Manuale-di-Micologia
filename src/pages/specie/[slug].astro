@@ -35,6 +35,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
   <div class="testa-specie">
     <h1><i class="nome-sci">{s.nomeScientifico}</i> <span class="autore">{s.autoreTassonomico}</span></h1>
     <p class="sottotitolo">{s.nomiComuni.it.join(' · ')} — {s.nomiComuni.zh.map((z) => `${z.hanzi} (${z.pinyin})`).join(', ')} — {s.nomiComuni.ja.map((j) => `${j.scrittura}`).join(', ')}</p>
+    <p class="azioni-pdf"><button type="button" id="scarica-pdf" class="bottone-pdf">⬇ Scarica scheda in PDF</button> <span class="nota-pdf">Si apre la stampa: scegli «Salva come PDF».</span></p>
     <div class="avviso" role="note"><strong>Uso informativo.</strong> Le informazioni non sostituiscono il parere medico. Consulta la sezione <a href="#sicurezza">Sicurezza</a> prima di qualsiasi uso.</div>
   </div>
 
@@ -200,5 +201,19 @@ const biblio = (f: (typeof fonti)[number]) => f;
     }
     window.addEventListener('hashchange', daHash);
     daHash();
+    // PDF: prima della stampa si mostrano tutte le sezioni, poi si ripristina la vista.
+    let titoloOriginale = document.title;
+    let attivo = 'panoramica';
+    window.addEventListener('beforeprint', () => {
+      attivo = pannelli.find((p) => !p.hidden)?.id ?? 'panoramica';
+      titoloOriginale = document.title;
+      document.title = (document.querySelector('h1 .nome-sci')?.textContent ?? 'scheda').trim().replace(/\s+/g, '-').toLowerCase() + '-manuale-di-micologia';
+      pannelli.forEach((p) => (p.hidden = false));
+    });
+    window.addEventListener('afterprint', () => {
+      document.title = titoloOriginale;
+      mostra(attivo, false);
+    });
+    document.getElementById('scarica-pdf')?.addEventListener('click', () => window.print());
   </script>
 </Base>

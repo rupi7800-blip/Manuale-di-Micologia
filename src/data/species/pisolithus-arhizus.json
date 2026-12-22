@@ -1,0 +1,249 @@
+{
+  "nomeScientifico": "Pisolithus arhizus",
+  "autoreTassonomico": "(Scop.) Rauschert (un altro studio riporta «(Pers.) Rausch.»: autore da confermare)",
+  "famiglia": "da confermare",
+  "sinonimi": [
+    {
+      "nome": "Pisolithus tinctorius",
+      "nota": "Sinonimia confermata solo dal riassunto di uno studio del 1991; molti studi sono citati con questo nome. La tassonomia del genere è in revisione (19 specie in uno studio genomico)."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il genere Pisolithus comprende molte specie. P. albus e P. microcarpus non sono P. arhizus e i loro dati (attività antitumorale, uso alimentare in Pakistan) non sono attribuiti a questa scheda. Gli studi su «P. tinctorius» sono indicati come tali.",
+  "fontiNota": [
+    "oliveira2024",
+    "singla2004",
+    "plett2023",
+    "marx1977",
+    "dennis1980",
+    "cullings2020",
+    "lopez2026",
+    "naesholm1991"
+  ],
+  "sintesi": "Gasteromicete ectomicorrizico cosmopolita, usato soprattutto come inoculo di vivaio e per il rimboschimento di terreni poveri. Non ha usi tradizionali documentati né è descritto come alimentare. Gli studi biologici sono di provetta: triterpenoidi citotossici su cellule tumorali, composti antinfiammatori che riducono IL-6 e p-STAT3, estratti antibatterici. L'unico dato umano è l'allergia respiratoria da spore, in lavoratori esposti.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico: segnalato in vivai, aree urbane, frutteti, foreste e terreni minerari a cielo aperto; un isolato in suoli geotermici estremi.",
+    "substrato": "Simbionte di radici di molti alberi: Abies, Betula, Carya, Eucalyptus, Pinus, Pseudotsuga, Quercus, Tsuga, Salix, Populus e altri (dati riferiti a P. tinctorius).",
+    "distribuzione": "Presenza naturale confermata in 33 paesi e 38 stati degli USA (studio del 1977, come P. tinctorius).",
+    "coltivazione": "Non coltivato per uso alimentare o medicinale; molto usato come inoculo ectomicorrizico in vivaio e per il rimboschimento, con tolleranza al mercurio documentata in suoli di miniera."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (basidioma)",
+      "nota": "Fonte di triterpenoidi e composti polari."
+    },
+    {
+      "parte": "Estratto metanolico o etanolico",
+      "nota": "Usato negli studi antibatterici e antiparassitari; la parte del fungo non è sempre specificata."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale o alimentare trovato in testi classici o in studi di etnomicologia; nomi comuni non confermati da fonti.",
+    "Famiglia e autore completo non confermati in modo univoco da fonti.",
+    "Studi sull'uomo: nessuno clinico; solo uno studio sull'allergia da spore.",
+    "Studi sull'animale vivo: nessuno trovato.",
+    "Meccanismi: i bersagli sono noti solo per composti isolati; molti dati sono su estratti.",
+    "Dosi: nessun dato su dosi nell'uomo."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici (24(31)-epossilanost-8-ene-3β,22S-diolo e 24-metillanosta-8,24(31)-diene-3β,22ε-diolo)",
+        "classe": "Triterpenoidi",
+        "note": "Tredici triterpenoidi nuovi e due noti dal corpo fruttifero; i due indicati riducono in modo moderato e dose-dipendente la vitalità di cellule U87MG e Jurkat (tumorali) e HaCaT (non tumorali).",
+        "fonti": [
+          "parisi2023"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Derivato naftalenoide dell'acido pulvinico e norbadione A",
+        "classe": "Pigmenti",
+        "note": "Con sei triterpenoidi nuovi dall'estratto polare; i due composti riducono IL-6 e p-STAT3 in provetta.",
+        "fonti": [
+          "parisi2024"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Pisosterolo (da «P. tinctorius»)",
+        "classe": "Triterpeni",
+        "note": "Inibisce sette linee tumorali (IC50 1,55 µg/mL su CEM, 1,84 su HL-60, 1,65 su B16); nessuna attività su eritrociti di topo né su embrioni di riccio di mare.",
+        "fonti": [
+          "montenegro2004"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Componenti immunosoppressivi (pisolattone, steroli e perossidi di ergosterolo; da «P. tinctorius»)",
+        "classe": "Steroidi e triterpeni",
+        "note": "Attività sulla proliferazione di linfociti di milza di topo stimolati; IC50 non riportati nel riassunto.",
+        "fonti": [
+          "fujimoto1994"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Pisolitine A e B (acido p-idrossibenzoilformico e acido (R)-p-idrossimandelico)",
+        "classe": "Acidi aromatici",
+        "note": "Da coltura liquida; antifungini: GI50 di 67 e 71 µg/mL sulla germinazione dei conidi di Truncatella hartigii.",
+        "fonti": [
+          "kope1991"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Due composti dell'estratto polare riducono in provetta la secrezione di IL-6. Bersagli molecolari: via di segnale STAT3 (riduzione di p-STAT3). Modello: provetta, composti isolati.",
+        "fonti": [
+          "parisi2024"
+        ]
+      },
+      {
+        "testo": "I triterpenoidi inducono apoptosi e blocco del ciclo cellulare in cellule U87MG. Nessun bersaglio molecolare identificato; esiti misurati: vitalità, apoptosi, ciclo cellulare. Modello: provetta, composti isolati.",
+        "fonti": [
+          "parisi2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Metaboliti dell'estratto metanolico agirebbero sulle pompe di efflusso di Staphylococcus aureus: bersagli molecolari: pompe di efflusso batteriche (predetto al calcolatore, con simulazione di attacco molecolare; il saggio sperimentale misura solo l'inibizione della crescita).",
+        "fonti": [
+          "gul2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio osservazionale su 374 persone (lavoratori rurali, di piantagioni di eucalipto e studenti): prick test positivo nel 3,78%, 28,20% e 6,40%; l'82,75% dei positivi aveva sintomi respiratori (asma e rinite); IgE specifiche nei positivi. Specie citata come P. tinctorius; estratti di spore e micelio.",
+        "fonti": [
+          "chavasco1997"
+        ]
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Le spore inducono IL-1β in sangue intero umano criopreservato di volontari sani, confrontate con altri 10 basidiomiceti allergenici; valori non letti (riassunto troncato). È un saggio in provetta su sangue umano.",
+        "fonti": [
+          "rivera2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Triterpenoidi su U87MG, Jurkat e HaCaT: riduzione moderata e dose-dipendente della vitalità.",
+        "fonti": [
+          "parisi2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Pisosterolo (da P. tinctorius) su sette linee tumorali, con IC50 intorno a 1,5-1,8 µg/mL.",
+        "fonti": [
+          "montenegro2004"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico e tre metaboliti su S. aureus: zona di inibizione di 20 mm (MIC 30 µg/mL) per l'estratto, di 19 mm (MIC 30 e 40 µg/mL) per i metaboliti; identificazione per GC-MS incompleta.",
+        "fonti": [
+          "gul2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico: inibizione della sporulazione di oocisti di Eimeria acervulina, E. maxima ed E. tenella (74-100%; almeno 80% a 25 mg/mL), il più attivo di cinque funghi nigeriani. Nessun dato su animali vivi.",
+        "fonti": [
+          "buba2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fra sette funghi della Turchia, attività citotossica, antiossidante, antibiofilm e antimicrobica; il riassunto non riporta valori per questa specie.",
+        "fonti": [
+          "dincer2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sul genere Pisolithus (attività antimicrobiche, antitumorali, antiossidanti); riassunto incompleto e non riferito alla sola P. arhizus.",
+        "fonti": [
+          "oliveira2024"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Triterpenoidi e pisosterolo riducono la vitalità di linee tumorali in provetta (con effetto anche su cellule non tumorali HaCaT); nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "parisi2023",
+          "montenegro2004"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Fonti lette solo come riassunto; alcuni troncati.",
+      "Nessuno studio clinico sull'uomo; nessuno studio sull'animale vivo.",
+      "Molti dati sono di «P. tinctorius»: la sinonimia è confermata da una sola fonte.",
+      "Gli studi di provetta non indicano sempre concentrazioni e numeri."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è l'allergia respiratoria da spore in chi è esposto per lavoro. Nessun caso di tossicità da ingestione trovato.",
+    "controindicazioni": [
+      {
+        "testo": "Esposizione professionale (lavoratori agricoli e di piantagioni di eucalipto): rischio di sensibilizzazione respiratoria, con asma o rinite nell'82,75% dei positivi al test cutaneo; le spore inducono IL-1β in sangue umano in provetta.",
+        "fonti": [
+          "chavasco1997",
+          "rivera2014"
+        ]
+      },
+      {
+        "testo": "Rischio di scambio con altre specie del genere (P. albus, P. microcarpus), i cui dati non valgono per questa scheda.",
+        "fonti": [
+          "plett2023"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Allergia respiratoria (asma, rinite) da spore in lavoratori esposti; nessun altro effetto avverso umano trovato.",
+        "fonti": [
+          "chavasco1997"
+        ]
+      }
+    ],
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "triterpenoidi",
+    "pigmenti-fungini",
+    "ergosterolo",
+    "metaboliti-fungini"
+  ],
+  "slug": "pisolithus-arhizus"
+}

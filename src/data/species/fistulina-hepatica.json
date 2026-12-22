@@ -1,0 +1,177 @@
+{
+  "nomeScientifico": "Fistulina hepatica",
+  "autoreTassonomico": "(Schaeff.) With.",
+  "famiglia": "da confermare (ordine Agaricales)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Beefsteak fungus"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Fistulina americana (su Quercus, Nord America) e F. orientalis (su Castanopsis, Asia orientale) sono state descritte come specie nuove ed erano prima chiamate F. hepatica: le vecchie citazioni possono riferirsi a specie diverse. F. endoxantha (Patagonia) è un'altra specie. Questi dati non sono attribuiti a questa scheda.",
+  "fontiNota": [
+    "zhou2022-36569068",
+    "floudas2015",
+    "marciulynas2024",
+    "kaffenberger2015",
+    "palazzolo2012",
+    "karun2017",
+    "alves2012",
+    "depinho2008",
+    "ribeiro2008"
+  ],
+  "sintesi": "Fungo di marciume bruno del legno di querce e castagni, commestibile in uso locale (Sicilia, India). Non ha usi medicinali tradizionali documentati. Gli studi sono di provetta: poliacetileni antibatterici, feldin antifungino, estratti con effetto antibatterico e sinergia con antibiotici. Un caso di avvelenamento del 2013 riguarda funghi identificati come F. hepatica ma attribuiti dagli autori a Hapalopilus rutilans: il rischio documentato è lo scambio di specie.",
+  "ecologia": {
+    "habitat": "Fungo del legno (marciume bruno); in Lituania a bassa abbondanza su ceppaie di Quercus robur.",
+    "substrato": "Legno di latifoglie: querce e castagni (le due specie nuove su Quercus e Castanopsis).",
+    "distribuzione": "Raccolta in Lituania, Sicilia, Portogallo, Spagna, Ucraina, Turchia (Mar Nero) e India (Ghati occidentali); non è una mappa completa.",
+    "coltivazione": "Non documentata nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei poliacetileni e del feldin; estratti acquosi o metanolici per saggi antibatterici."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Solo uso alimentare: fungo selvatico commestibile consumato in Sicilia e fra le comunità tribali dei Ghati occidentali (India: Are-Gowda, Kodava, Tulu), dove è tra i più apprezzati. Certezza media. Nessun uso medicinale in testi classici.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale in testi classici cinesi, giapponesi, ayurvedici o europei antichi; solo uso alimentare locale.",
+    "Nomi in italiano, cinese e giapponese non confermati da fonti; famiglia da confermare.",
+    "Oncologia: nessuno studio trovato su F. hepatica.",
+    "Studi sull'uomo: nessuno controllato; un solo caso clinico con identificazione dubbia.",
+    "Meccanismi: nessun bersaglio molecolare noto; i dati sono antimicrobici su estratti e composti isolati.",
+    "Polisaccaridi: nessuna fonte trovata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Cinnatriacetine A e B e altri derivati poliacetilenici",
+        "classe": "Poliacetileni",
+        "note": "Antibatterici dai corpi fruttiferi; quattro derivati nuovi attivi in provetta su ceppi di batteri resistenti; per le cinnatriacetine il riassunto non è disponibile (dati dal titolo).",
+        "fonti": [
+          "tsuge1999",
+          "whaley2023"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Feldin",
+        "classe": "Poliino",
+        "note": "Antifungino identificato con frazionamento guidato dall'attività; più attivo su Saccharomyces cerevisiae che su Ustilago maydis.",
+        "fonti": [
+          "lee2020-33142735"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acidi fenolici, acido elagico e flavonoidi",
+        "classe": "Fenoli",
+        "note": "Profilo con acidi caffeico, p-cumarico, elagico, iperoside e quercetina; attività antiossidante su DPPH e specie reattive dell'ossigeno in provetta.",
+        "fonti": [
+          "ribeiro2007"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I poliacetileni inibiscono la crescita di batteri resistenti agli antibiotici e il feldin quella di lieviti. Nessun bersaglio molecolare identificato; esiti misurati: crescita microbica (MIC). Modello: provetta, composti isolati.",
+        "fonti": [
+          "whaley2023",
+          "lee2020-33142735"
+        ]
+      },
+      {
+        "testo": "Gli estratti inibiscono batteri clinici multiresistenti, con effetto battericida su Pasteurella multocida, Streptococcus agalactiae e S. pyogenes (MBC 20, 10 e 5 mg/mL), sinergia con antibiotici standard e riduzione del biofilm. Nessun bersaglio molecolare identificato. Modello: provetta, estratti di più specie di funghi.",
+        "fonti": [
+          "alves2012",
+          "alves2014",
+          "alves2014b"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Due casi clinici (padre e figlia di 13 anni): funghi raccolti e identificati come F. hepatica, poi mangiati; dopo circa 12 ore dolore addominale, vomito, diplopia, allucinazioni visive nel padre; poi nistagmo, urine viola, aumento di creatinina e urea. Gli autori attribuiscono l'avvelenamento a Hapalopilus rutilans: è un caso di probabile scambio di specie, non un dato di tossicità di F. hepatica.",
+        "fonti": [
+          "villa2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di funghi selvatici (F. hepatica compresa) su batteri multiresistenti e sul biofilm di quattro batteri gram-negativi; i dati sono spesso riferiti a un insieme di specie.",
+        "fonti": [
+          "alves2012",
+          "alves2014",
+          "alves2014b"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Su 34 basidiomiceti, F. hepatica è fra i più attivi contro tre batteri (articolo del 1981 in italiano, senza dati quantitativi).",
+        "fonti": [
+          "bianco1981"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Poliacetileni e feldin: attività antibatterica e antifungina.",
+        "fonti": [
+          "tsuge1999",
+          "whaley2023",
+          "lee2020-33142735"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Fonti lette solo come riassunto; per una fonte non c'è riassunto.",
+      "Nessuno studio controllato sull'uomo; nessuno studio sull'animale.",
+      "Dati antibatterici spesso da estratti di più specie.",
+      "La specie è stata divisa in tre: le vecchie citazioni possono riferirsi a specie diverse."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessuna tossicità propria documentata. Il rischio descritto è lo scambio con altre specie (Hapalopilus rutilans), a cui un caso di avvelenamento è stato attribuito. Il piombo è fra i più bassi di 28 specie.",
+    "controindicazioni": [
+      {
+        "testo": "Scambio di specie: un avvelenamento con sintomi neurologici, digestivi e renali dopo funghi identificati come F. hepatica è attribuito dagli autori a Hapalopilus rutilans.",
+        "fonti": [
+          "villa2013"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso di F. hepatica documentato.",
+        "fonti": []
+      }
+    ],
+    "note": "Contaminazione (non effetti avversi): piombo 0,41 mg/kg di sostanza secca nell'imenoforo e 0,50 nel resto del corpo fruttifero, fra i più bassi di 28 specie (garcia2009); la dose giornaliera stimata di metalli è sotto la dose di riferimento (sarikurkcu2020). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "fistulina-hepatica"
+}

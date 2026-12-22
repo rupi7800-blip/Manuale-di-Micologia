@@ -1,0 +1,169 @@
+{
+  "nomeScientifico": "Termitomyces heimii",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Lyophyllaceae (riportata per il genere, da confermare per la specie)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il nome «cone mushroom» compare per T. fuliginosus e non va attribuito a T. heimii. Un lavoro segnala un uso confuso dei nomi nel genere e la necessità di identificazione molecolare. I dati di altre specie (T. striatus, T. robustus, T. schimperi, T. eurrhizus) non sono attribuiti.",
+  "fontiNota": [
+    "ao2020",
+    "ao2019",
+    "singh2025",
+    "sharma2022-35331275",
+    "rahmad2014",
+    "paloi2023",
+    "tang2026",
+    "bentharavithana2025"
+  ],
+  "sintesi": "Fungo simbionte delle termiti, raccolto e consumato in India (Jammu, Nagaland, Jharkhand), difficile da coltivare. Non ha usi medicinali documentati. I soli dati biologici sono due studi di provetta: un β-glucano che riduce ROS e ossido nitrico in linfociti stimolati con nicotina e un estratto con indice antiossidante chimico elevato. Nessuno studio sull'uomo o sull'animale.",
+  "ecologia": {
+    "habitat": "Simbionte delle termiti della sottofamiglia Macrotermitinae; habitat selvatico non descritto.",
+    "substrato": "Non documentato per la specie.",
+    "distribuzione": "Dati di campo solo dall'India: Jammu, Nagaland e Jharkhand.",
+    "coltivazione": "Descritta come una delle specie più difficili da coltivare; micelio coltivato in laboratorio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei polisaccaridi."
+    },
+    {
+      "parte": "Estratto acquoso o metanolico",
+      "nota": "Usato per misurare fenoli e attività antiossidante."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Solo uso alimentare: specie culturalmente importante e frequentemente consumata dalle comunità del distretto di Jammu (India). Certezza media. Nessun uso medicinale tradizionale specifico confermato.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale confermato; testi classici non letti.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese non confermati da fonti; autore da confermare.",
+    "Oncologia: la specie è citata solo come candidata in una revisione, senza dati.",
+    "Studi sull'uomo e sull'animale: nessuno.",
+    "Meccanismi: nessun bersaglio molecolare identificato.",
+    "Sicurezza: nessun dato di tossicità, mutagenicità o caso clinico per la specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteroglicano idrosolubile (THPS)",
+        "classe": "Polisaccaridi",
+        "note": "Circa 1,98×10^5 Da; glucosio, mannosio, galattosio e fucosio in rapporto molare circa 6:2:2:1; solo caratterizzazione strutturale.",
+        "fonti": [
+          "maity2020"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-glucano idrosolubile PS-I",
+        "classe": "Polisaccaridi",
+        "note": "Circa 1,48×10^5 Da; catena di (1→6)-β-D-glucopiranosio con ramificazioni (1→3).",
+        "fonti": [
+          "manna2015"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli (fino a 37 mg/g nell'estratto acquoso)",
+        "classe": "Fenoli",
+        "note": "Acidi tannico, gallico, protocatechuico e gentisico; il dato riguarda T. heimii e T. mummiformis insieme.",
+        "fonti": [
+          "puttaraju2006"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Composti volatili del micelio (37 identificati; ergosta-5,8,22-trien-3-olo 30,4%)",
+        "classe": "Volatili e steroli",
+        "note": "Dati dal micelio in coltura.",
+        "fonti": [
+          "yang2020-32720080"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il β-glucano PS-I riduce ROS e ossido nitrico in linfociti umani stimolati con nicotina, fino a 200 µg/mL. Nessun bersaglio molecolare identificato; marcatori misurati: ROS, NO. Modello: provetta, polisaccaride purificato; mostra anche effetto citotossico sui linfociti a concentrazioni non riportate.",
+        "fonti": [
+          "manna2015"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "β-glucano PS-I su linfociti umani del sangue: effetto citotossico a concentrazioni variabili (valori non riportati) e minore stress ossidativo da nicotina fino a 200 µg/mL.",
+        "fonti": [
+          "manna2015"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Su 23 funghi indiani T. heimii ha il primo indice antiossidante (100%), con 37 mg di fenoli/g nell'estratto acquoso; saggi chimici, non su cellule.",
+        "fonti": [
+          "puttaraju2006"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione cita T. heimii fra i funghi promettenti per il tumore del colon senza dati sulla specie.",
+        "fonti": [
+          "bentharavithana2025"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Solo due studi biologici sulla specie, entrambi in provetta.",
+      "Concentrazioni e dimensione dei campioni spesso non riportate."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità, mutagenicità o caso clinico per T. heimii. Dati di altre specie del genere non sono attribuiti.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con altre specie di Termitomyces: la letteratura segnala un uso confuso dei nomi e l'utilità di marcatori ITS per distinguerle.",
+        "fonti": [
+          "tang2026",
+          "ao2020"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso documentato per T. heimii.",
+        "fonti": []
+      }
+    ],
+    "note": "Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "fenoli",
+    "steroli"
+  ],
+  "slug": "termitomyces-heimii"
+}

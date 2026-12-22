@@ -26695,5 +26695,454 @@
     "pmid": "17324258",
     "verifica": "pubmed",
     "id": "lans2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Oliveira RS, Preto M, Santos G, Silva AM, Vasconcelos V, Martins R. Exploring the Bioactive Potential of Pisolithus (Basidiomycota): Comprehensive Insights into Antimicrobial, Anticancer, and Antioxidant Properties for Innovative Applications. Microorganisms. 2024;12(3):450. [revisione sul genere Pisolithus, non solo su P. arhizus]",
+    "anno": "2024",
+    "doi": "10.3390/microorganisms12030450",
+    "pmid": "38543501",
+    "verifica": "pubmed",
+    "id": "oliveira2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Singla S, Reddy MS, Marmeisse R, Gay G. Genetic variability and taxonomic position of ectomycorrhizal fungus Pisolithus from India. Microbiol Res. 2004;159(3):203-10. [specie del genere, non solo P. arhizus]",
+    "anno": "2004",
+    "doi": "10.1016/j.micres.2004.03.003",
+    "pmid": "15462520",
+    "verifica": "pubmed",
+    "id": "singla2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Plett JM, Miyauchi S, Morin E, Plett K, Wong-Bajracharya J, de Freitas Pereira M, et al. Speciation Underpinned by Unexpected Molecular Diversity in the Mycorrhizal Fungal Genus Pisolithus. Mol Biol Evol. 2023;40(3):msad045.",
+    "anno": "2023",
+    "doi": "10.1093/molbev/msad045",
+    "pmid": "36811946",
+    "verifica": "pubmed",
+    "id": "plett2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Marx DH. Tree host range and world distribution of the ectomycorrhizal fungus Pisolithus tinctorius. Can J Microbiol. 1977;23(3):217-23. [specie citata come P. tinctorius]",
+    "anno": "1977",
+    "doi": "10.1139/m77-033",
+    "pmid": "856419",
+    "verifica": "pubmed",
+    "id": "marx1977"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dennis JJ. Sclerotia of the gasteromycete Pisolithus tinctorius. Can J Microbiol. 1980;26(12):1505-7. [specie citata come P. tinctorius]",
+    "anno": "1980",
+    "doi": "10.1139/m80-250",
+    "pmid": "7237274",
+    "verifica": "pubmed",
+    "id": "dennis1980"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cullings K, Stott MB, Marinkovich N, DeSimone J, Bhardwaj S. Phylum-level diversity of the microbiome of the extremophilic basidiomycete fungus Pisolithus arhizus (Scop.) Rauschert: An island of biodiversity in a thermal soil desert. Microbiologyopen. 2020;9(8):e1062.",
+    "anno": "2020",
+    "doi": "10.1002/mbo3.1062",
+    "pmid": "32478485",
+    "verifica": "pubmed",
+    "id": "cullings2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "López Velarde Santos M, García-Morales AF, Rodríguez Morales JA, Rodríguez Fierros FL, Mendoza-Burguete Y, Campos-Guillén J, et al. Pisolithus arhizus Inoculation Enhances Mercury Tolerance and Growth of Trifolium repens in Mining Soils. Toxics. 2026;14(8):716.",
+    "anno": "2026",
+    "doi": "10.3390/toxics14080716",
+    "pmid": "42646998",
+    "verifica": "pubmed",
+    "id": "lopez2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Näsholm T, Högberg P, Edfast AB. Uptake of NOx by mycorrhizal and non-mycorrhizal Scots pine seedlings: quantities and effects on amino acid and protein concentrations. New Phytol. 1991;119(1):83-92. [riporta Pisolithus arhizus (Pers.) Rausch come sinonimo di P. tinctorius]",
+    "anno": "1991",
+    "doi": "10.1111/j.1469-8137.1991.tb01010.x",
+    "pmid": "33874321",
+    "verifica": "pubmed",
+    "id": "naesholm1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Parisi V, Nocera R, Franceschelli S, Tedesco C, De Riccardis F, Braca A, et al. Cytotoxic triterpenoids from the ectomycorrhizal fungus Pisolithus arhizus. Phytochemistry. 2023;209:113635.",
+    "anno": "2023",
+    "doi": "10.1016/j.phytochem.2023.113635",
+    "pmid": "36893824",
+    "verifica": "pubmed",
+    "id": "parisi2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Parisi V, Nocera R, Rosa E, Iobbi V, Ebrahimi SN, Braca A, et al. Constituents from the Polar Extract of Pisolithus arhizus and Their Anti-inflammatory Activity. J Nat Prod. 2024;87(3):520-529.",
+    "anno": "2024",
+    "doi": "10.1021/acs.jnatprod.3c01055",
+    "pmid": "38410947",
+    "verifica": "pubmed",
+    "id": "parisi2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Montenegro RC, Jimenez PC, Feio Farias RA, Andrade-Neto M, Silva Bezerra F, Moraes ME, et al. Cytotoxic activity of pisosterol, a triterpene isolated from Pisolithus tinctorius (Mich.: Pers.) Coker & Couch, 1928. Z Naturforsch C J Biosci. 2004;59(7-8):519-22. [specie citata come P. tinctorius]",
+    "anno": "2004",
+    "doi": "10.1515/znc-2004-7-812",
+    "pmid": "15813372",
+    "verifica": "pubmed",
+    "id": "montenegro2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kope HH, Tsantrizos YS, Fortin JA, Ogilvie KK. p-Hydroxybenzoylformic acid and (R)-(-)-p-hydroxymandelic acid, two antifungal compounds isolated from the liquid culture of the ectomycorrhizal fungus Pisolithus arhizus. Can J Microbiol. 1991;37(4):258-64.",
+    "anno": "1991",
+    "doi": "10.1139/m91-040",
+    "pmid": "1913337",
+    "verifica": "pubmed",
+    "id": "kope1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gul H, Zahra I, Nasreen Z, Khan HA, Naeem-Ul-Hassan M, Ahmad N, et al. Computational and experimental evaluation of Pisolithus arhizus metabolites targeting major efflux pumps of mastitis-associated Staphylococcus aureus. PLoS One. 2026;21(7):e0354013.",
+    "anno": "2026",
+    "doi": "10.1371/journal.pone.0354013",
+    "pmid": "42461922",
+    "verifica": "pubmed",
+    "id": "gul2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Chavasco JK, Gambale W, de Siqueira AM, Fiorini JE, Portocarrero MC, Mendes Júnior LG, et al. Evaluation of the allergenicity of spore and mycelia extracts of Pisolithus tinctorius. Rev Inst Med Trop Sao Paulo. 1997;39(5):245-52. [specie citata come P. tinctorius, sinonimo da confermare]",
+    "anno": "1997",
+    "doi": "10.1590/s0036-46651997000500001",
+    "pmid": "9661301",
+    "verifica": "pubmed",
+    "id": "chavasco1997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rivera-Mariani FE, Vysyaraju K, Negherbon J, Levetin E, Horner WE, Hartung T, et al. Comparison of the interleukin-1β-inducing potency of allergenic spores from higher fungi (basidiomycetes) in a cryopreserved human whole blood system. Int Arch Allergy Immunol. 2014;163(2):154-62.",
+    "anno": "2014",
+    "doi": "10.1159/000357036",
+    "pmid": "24356469",
+    "verifica": "pubmed",
+    "id": "rivera2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zhou M, Liu ZB, Lim YW, Cho Y, Yang RH, Bao DP. Two new species of Fistulina (Agaricales, Basidiomycota) from the Northern Hemisphere. Front Microbiol. 2022;13:1063038.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.1063038",
+    "pmid": "36569068",
+    "verifica": "pubmed",
+    "id": "zhou2022-36569068"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Floudas D, Held BW, Riley R, Nagy LG, Koehler G, Ransdell AS. Evolution of novel wood decay mechanisms in Agaricales revealed by the genome sequences of Fistulina hepatica and Cylindrobasidium torrendii. Fungal Genet Biol. 2015;76:78-92.",
+    "anno": "2015",
+    "doi": "10.1016/j.fgb.2015.02.002",
+    "pmid": "25683379",
+    "verifica": "pubmed",
+    "id": "floudas2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Marčiulynas A, Menkis A. Long-term Dynamics of Fungal Communities Inhabiting Decaying Stumps of Quercus robur. Microb Ecol. 2024;87(1):27.",
+    "anno": "2024",
+    "doi": "10.1007/s00248-023-02334-3",
+    "pmid": "38175304",
+    "verifica": "pubmed",
+    "id": "marciulynas2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kaffenberger JT, Schilling JS. Comparing lignocellulose physiochemistry after decomposition by brown rot fungi with distinct evolutionary origins. Environ Microbiol. 2015;17(12):4885-97.",
+    "anno": "2015",
+    "doi": "10.1111/1462-2920.12615",
+    "pmid": "25181619",
+    "verifica": "pubmed",
+    "id": "kaffenberger2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Palazzolo E, Gargano ML, Venturella G. The nutritional composition of selected wild edible mushrooms from Sicily (southern Italy). Int J Food Sci Nutr. 2012;63(1):79-83.",
+    "anno": "2012",
+    "doi": "10.3109/09637486.2011.598850",
+    "pmid": "21749273",
+    "verifica": "pubmed",
+    "id": "palazzolo2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "de Pinho PG, Ribeiro B, Gonçalves RF, Baptista P, Valentão P, Seabra RM. Correlation between the pattern volatiles and the overall aroma of wild edible mushrooms. J Agric Food Chem. 2008;56(5):1704-12.",
+    "anno": "2008",
+    "doi": "10.1021/jf073181y",
+    "pmid": "18266318",
+    "verifica": "pubmed",
+    "id": "depinho2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ribeiro B, Andrade PB, Silva BM, Baptista P, Seabra RM, Valentão P. Comparative study on free amino acid composition of wild edible mushroom species. J Agric Food Chem. 2008;56(22):10973-9.",
+    "anno": "2008",
+    "doi": "10.1021/jf802076p",
+    "pmid": "18942845",
+    "verifica": "pubmed",
+    "id": "ribeiro2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tsuge N, Mori T, Hamano T, Tanaka H, Shin-ya K, Seto H. Cinnatriacetins A and B, new antibacterial triacetylene derivatives from the fruiting bodies of Fistulina hepatica. J Antibiot (Tokyo). 1999;52(6):578-81.",
+    "anno": "1999",
+    "doi": "10.7164/antibiotics.52.578",
+    "pmid": "10470684",
+    "verifica": "pubmed",
+    "id": "tsuge1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Whaley AO, Whaley AK, Orlova AA, Volobuev SV, Shakhova NV, Smirnov SN, et al. Polyacetylene Derivatives from the Polypore Fungus (Fistulina hepatica, Agaricomycetes) and Their Antimicrobial Activity. Int J Med Mushrooms. 2023;25(12):43-53.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023050525",
+    "pmid": "37947063",
+    "verifica": "pubmed",
+    "id": "whaley2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee J, Shi YM, Grün P, Gube M, Feldbrügge M, Bode H. Identification of Feldin, an Antifungal Polyyne from the Beefsteak Fungus Fistulina hepatica. Biomolecules. 2020;10(11):1502.",
+    "anno": "2020",
+    "doi": "10.3390/biom10111502",
+    "pmid": "33142735",
+    "verifica": "pubmed",
+    "id": "lee2020-33142735"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ribeiro B, Valentão P, Baptista P, Seabra RM, Andrade PB. Phenolic compounds, organic acids profiles and antioxidative properties of beefsteak fungus (Fistulina hepatica). Food Chem Toxicol. 2007;45(10):1805-13.",
+    "anno": "2007",
+    "doi": "10.1016/j.fct.2007.03.015",
+    "pmid": "17493733",
+    "verifica": "pubmed",
+    "id": "ribeiro2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alves MJ, Ferreira IC, Lourenço I, Castro A, Pereira L, Martins A. Wild mushroom extracts potentiate the action of standard antibiotics against multiresistant bacteria. J Appl Microbiol. 2014;116(1):32-8.",
+    "anno": "2014",
+    "doi": "10.1111/jam.12348",
+    "pmid": "24107088",
+    "verifica": "pubmed",
+    "id": "alves2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alves MJ, Ferreira IC, Lourenço I, Costa E, Martins A, Pintado M. Wild mushroom extracts as inhibitors of bacterial biofilm formation. Pathogens. 2014;3(3):667-79.",
+    "anno": "2014",
+    "doi": "10.3390/pathogens3030667",
+    "pmid": "25438017",
+    "verifica": "pubmed",
+    "id": "alves2014b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Villa AF, Saviuc P, Langrand J, Favre G, Chataignerl D, Garnier R. Tender Nesting Polypore (Hapalopilus rutilans) poisoning: report of two cases. Clin Toxicol (Phila). 2013;51(8):798-800.",
+    "anno": "2013",
+    "doi": "10.3109/15563650.2013.827708",
+    "pmid": "23937526",
+    "verifica": "pubmed",
+    "id": "villa2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bianco Coletto MA. [Basidiomycetes in relation to antibiosis. II. Antibiotic activity of mycelia and culture liquids]. Giorn Batteriol Virol Immunol. 1981;74(7-12):267-74.",
+    "anno": "1981",
+    "pmid": "6813176",
+    "verifica": "pubmed",
+    "id": "bianco1981"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Spirin V, Runnel K, Vlasák J, Viner I, Barrett MD, Ryvarden L, et al. The genus Fomitopsis (Polyporales, Basidiomycota) reconsidered. Stud Mycol. 2024;107:149-249.",
+    "anno": "2024",
+    "doi": "10.3114/sim.2024.107.03",
+    "pmid": "38600960",
+    "verifica": "pubmed",
+    "id": "spirin2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jensen B, Coolen BF, Smit TH. Hymenophore configuration of the oak mazegill (Daedalea quercina). Mycologia. 2020;112(5):895-907.",
+    "anno": "2020",
+    "doi": "10.1080/00275514.2020.1785197",
+    "pmid": "32716720",
+    "verifica": "pubmed",
+    "id": "jensen2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jensen B. Patterns of basidiocarp growth in oak mazegill (Daedalea quercina, Polyporales) revealed by experimental and natural perturbations. Mycologia. 2023;115(5):648-660.",
+    "anno": "2023",
+    "doi": "10.1080/00275514.2023.2227553",
+    "pmid": "37478014",
+    "verifica": "pubmed",
+    "id": "jensen2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Baldrian P. Purification and characterization of laccase from the white-rot fungus Daedalea quercina and decolorization of synthetic dyes by the enzyme. Appl Microbiol Biotechnol. 2004;63(5):560-563.",
+    "anno": "2004",
+    "doi": "10.1007/s00253-003-1434-0",
+    "pmid": "14504838",
+    "verifica": "pubmed",
+    "id": "baldrian2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gebhardt P, Dornberger K, Gollmick FA, Gräfe U, Härtl A, Görls H, et al. Quercinol, an anti-inflammatory chromene from the wood-rotting fungus Daedalea quercina (Oak Mazegill). Bioorg Med Chem Lett. 2007;17(9):2558-2560.",
+    "anno": "2007",
+    "doi": "10.1016/j.bmcl.2007.02.008",
+    "pmid": "17346963",
+    "verifica": "pubmed",
+    "id": "gebhardt2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Barrientos RC, Clerigo MM, Paano AMC. Extraction, isolation and MALDI-QTOF MS/MS analysis of β-d-Glucan from the fruiting bodies of Daedalea quercina. Int J Biol Macromol. 2016;93(Pt A):226-234.",
+    "anno": "2016",
+    "doi": "10.1016/j.ijbiomac.2016.08.044",
+    "pmid": "27543344",
+    "verifica": "pubmed",
+    "id": "barrientos2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ao T, Deb CR, Rao SR. Molecular strategies for identification and characterization of some wild edible mushrooms of Nagaland, India. Mol Biol Rep. 2020;47(1):621-630.",
+    "anno": "2020",
+    "doi": "10.1007/s11033-019-05170-2",
+    "pmid": "31754929",
+    "verifica": "pubmed",
+    "id": "ao2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ao T, Deb CR. Nutritional and antioxidant potential of some wild edible mushrooms of Nagaland, India. J Food Sci Technol. 2019;56(2):1084-1089.",
+    "anno": "2019",
+    "doi": "10.1007/s13197-018-03557-w",
+    "pmid": "30906067",
+    "verifica": "pubmed",
+    "id": "ao2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Singh A, Singh G, Kapoor R, Dhasmana A, Ghosh-Jerath S. Wild Edible Mushrooms of Jharkhand: Nutrient-Dense Seasonal Foods to Improve Dietary Diversity among Indigenous Communities. Curr Res Nutr Food Sci. 2025;13(1):61-76.",
+    "anno": "2025",
+    "doi": "10.12944/CRNFSJ.13.1.4",
+    "pmid": "40265175",
+    "verifica": "pubmed",
+    "id": "singh2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rahmad N, Al-Obaidi JR, Nor Rashid NM, Zean NB, Mohd Yusoff MHY, et al. Comparative proteomic analysis of different developmental stages of the edible mushroom Termitomyces heimii. Biol Res. 2014;47(1):30.",
+    "anno": "2014",
+    "doi": "10.1186/0717-6287-47-30",
+    "pmid": "25053143",
+    "verifica": "pubmed",
+    "id": "rahmad2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Tang SM, Chen J, Vadthanarat S, He J. Species diversity of edible mushrooms V: Species diversity of Termitomyces (Agaricales, Basidiomycota). IMA Fungus. 2026;17:e193013.",
+    "anno": "2026",
+    "doi": "10.3897/imafungus.17.193013",
+    "pmid": "43163537",
+    "verifica": "pubmed",
+    "id": "tang2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Maity P, Nandi AK, Pattanayak M, Manna DK, Sen IK, et al. Structural characterization of a heteroglycan from an edible mushroom Termitomyces heimii. Int J Biol Macromol. 2020;151:305-311.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2020.02.120",
+    "pmid": "32084474",
+    "verifica": "pubmed",
+    "id": "maity2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Manna DK, Nandi AK, Pattanayak M, Maity P, Tripathy S, et al. A water soluble beta-glucan of an edible mushroom Termitomyces heimii: Structural and biological investigation. Carbohydr Polym. 2015;134:375-384.",
+    "anno": "2015",
+    "doi": "10.1016/j.carbpol.2015.07.099",
+    "pmid": "26428137",
+    "verifica": "pubmed",
+    "id": "manna2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Puttaraju NG, Venkateshaiah SU, Dharmesh SM, Urs SMN, Somasundaram R. Antioxidant activity of indigenous edible mushrooms. J Agric Food Chem. 2006;54(26):9764-9772.",
+    "anno": "2006",
+    "doi": "10.1021/jf0615707",
+    "pmid": "17177499",
+    "verifica": "pubmed",
+    "id": "puttaraju2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang G, Ahmad F, Liang S, Fouad H, Guo M, et al. Termitomyces heimii Associated with Fungus-Growing Termite Produces Volatile Organic Compounds (VOCs) and Lignocellulose-Degrading Enzymes. Appl Biochem Biotechnol. 2020;192(4):1270-1283.",
+    "anno": "2020",
+    "doi": "10.1007/s12010-020-03376-w",
+    "pmid": "32720080",
+    "verifica": "pubmed",
+    "id": "yang2020-32720080"
   }
 ]

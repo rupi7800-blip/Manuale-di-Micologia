@@ -1,0 +1,159 @@
+{
+  "nomeScientifico": "Daedalea quercina",
+  "autoreTassonomico": "(L.) Pers.",
+  "famiglia": "Fomitopsidaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Fomitopsis quercina",
+      "nota": "Nome corrente secondo una revisione tassonomica (combinazione di Spirin e Miettinen), che sinonimizza il genere Daedalea con Fomitopsis."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Oak mazegill"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "La ricerca con il nome corrente (Fomitopsis quercina) non è stata completata: potrebbero esistere altri studi sotto quel nome.",
+  "fontiNota": [
+    "spirin2024",
+    "jensen2020",
+    "jensen2023",
+    "baldrian2004",
+    "rosecke2000-11014261"
+  ],
+  "sintesi": "Poliporo di tronchi di quercia, noto in inglese come «oak mazegill». Non ha usi tradizionali né studi sull'uomo o sull'animale. I pochi dati sono di provetta: un cromene (quercinolo) che inibisce enzimi dell'infiammazione, un β-glucano, triterpeni e un estratto che inibisce l'α-glucosidasi. Raccolto in Turchia accumula cadmio, cobalto e piombo.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo di tronchi di querce; corpi fruttiferi osservati in habitat naturali in Danimarca.",
+    "substrato": "Legno di Quercus; descritto come fungo della carie bianca in uno studio sulle laccasi.",
+    "distribuzione": "Dati puntuali: Danimarca e Turchia (noccioleti del Mar Nero); distribuzione complessiva non documentata.",
+    "coltivazione": "Solo micelio in coltura per isolare quercinolo e polisaccaridi; nessuna coltivazione commerciale documentata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di un β-D-glucano e di triterpeni."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Fonte del quercinolo."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessuna letteratura tradizionale trovata in PubMed; fonti classiche non lette.",
+    "Nomi in italiano, cinese e giapponese non confermati da fonti.",
+    "Oncologia: nessuno studio trovato.",
+    "Studi sull'uomo e sull'animale: nessuno.",
+    "Meccanismi: i bersagli sono saggi enzimatici in provetta con composti isolati.",
+    "Ricerca con il nome Fomitopsis quercina non completata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Quercinolo ((-)-(2S)-2-idrossimetil-2-metil-6-idrossicromene)",
+        "classe": "Cromene",
+        "note": "Isolato da coltura del micelio; attività antinfiammatoria in provetta su enzimi a concentrazioni micromolari.",
+        "fonti": [
+          "gebhardt2007"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-D-glucano dai corpi fruttiferi",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare medio 1,6×10^4 Da; catena lineare 1→3 con ramificazioni 1→6; solo caratterizzazione strutturale.",
+        "fonti": [
+          "barrientos2016"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Derivati triterpenici (fra cui acido 16-O-acetilpolyporenic C)",
+        "classe": "Triterpeni",
+        "note": "Cinque derivati nuovi isolati; attività non valutata nel riassunto.",
+        "fonti": [
+          "rosecke2000-11014261"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli (16 composti analizzati, acido gallico compreso)",
+        "classe": "Fenoli",
+        "note": "Profilo per HPLC-DAD; acido gallico presente in tutti i funghi studiati, a valori molto bassi.",
+        "fonti": [
+          "cayan2021"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il quercinolo inibisce in provetta enzimi dell'infiammazione. Bersagli molecolari: ciclossigenasi-2 (COX-2), xantina ossidasi. Modello: provetta, saggio enzimatico con composto isolato.",
+        "fonti": [
+          "gebhardt2007"
+        ]
+      },
+      {
+        "testo": "L'estratto metanolico inibisce l'α-glucosidasi del 70,79 ± 0,34% (acarbosio 67,01 ± 2,28% nello stesso saggio). Bersagli molecolari: α-glucosidasi. Modello: provetta, estratto.",
+        "fonti": [
+          "cayan2021"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico fra cinque funghi turchi: inibizione dell'α-glucosidasi del 70,79%, maggiore dell'acarbosio nello stesso saggio; attività antiossidante e anticolinesterasica riferite ai cinque funghi insieme.",
+        "fonti": [
+          "cayan2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Quercinolo su COX-2, xantina ossidasi e perossidasi di rafano: inibizione a concentrazioni micromolari.",
+        "fonti": [
+          "gebhardt2007"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Fonti lette solo come riassunto.",
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Dati solo di provetta con enzimi ed estratti.",
+      "Molti studi trovati riguardano biologia e chimica, non farmacologia."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessuna tossicità propria né caso di avvelenamento trovato. Il rischio documentato è l'accumulo di metalli in funghi raccolti in ambiente naturale.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso documentato.",
+        "fonti": []
+      }
+    ],
+    "note": "Contaminazione (non effetti avversi): in campioni raccolti in Turchia (Mar Nero) l'indice di rischio da metalli risulta elevato soprattutto per cadmio, cobalto e piombo; il riassunto non riporta le concentrazioni per specie (da verificare nel testo completo) (sarikurkcu2020). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "beta-glucani",
+    "triterpenoidi",
+    "fenoli"
+  ],
+  "slug": "daedalea-quercina"
+}

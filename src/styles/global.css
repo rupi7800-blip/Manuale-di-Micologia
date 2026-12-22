@@ -128,3 +128,20 @@ ol.bibliografia li:target { background: color-mix(in srgb, var(--ocra) 18%, tran
 .voce-glossario h3 { margin: 0 0 .2rem; font-size: 1.05rem; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 [hidden] { display: none !important; }
+
+.azioni-pdf { margin: .5rem 0 0; }
+.bottone-pdf { font: inherit; cursor: pointer; padding: .45rem .9rem; border: 1px solid var(--foresta); border-radius: .4rem; background: var(--foresta); color: #fff; }
+.bottone-pdf:hover { filter: brightness(1.1); }
+.nota-pdf { font-size: .85rem; opacity: .75; margin-left: .5rem; }
+html:not(.js-tabs) .azioni-pdf { display: none; }
+@media print {
+  header.testata, footer.piede, .tab-lista, .azioni-pdf, .vai-contenuto, nav[aria-label='Percorso'] { display: none !important; }
+  [role='tabpanel'] { display: block !important; break-inside: auto; }
+  body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
+  a { color: inherit; text-decoration: none; }
+  h2 { break-after: avoid; margin-top: 1.2rem; }
+  h3 { break-after: avoid; }
+  li, dt, dd { break-inside: avoid; }
+  .contenitore { max-width: none; padding: 0; }
+}
+@page { margin: 16mm 14mm; }
