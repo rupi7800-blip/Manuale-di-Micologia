@@ -62,7 +62,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Proteine immunomodulanti Fip-lti1 e Fip-lti2",
         "classe": "Proteine",
-        "note": "Proteine nuove isolate dal fungo; nel topo riducono necrosi epatica e marcatori infiammatori nel danno da concanavalina A.",
+        "note": "Proteine nuove codificate dal fungo (se native o ricombinanti va verificato nel testo completo); nel topo riducono necrosi epatica e marcatori infiammatori nel danno da concanavalina A.",
         "fonti": [
           "gao2019"
         ]
@@ -74,7 +74,8 @@
         "note": "Composti soprattutto da glucosio e mannosio (22,1, 137 e 12 kDa); EPS-A è il più attivo come antiossidante e antiproliferativo in provetta.",
         "fonti": [
           "he2016-27956860"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "fenoli",
@@ -99,7 +100,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Laccasi",
         "classe": "Enzimi",
-        "note": "Laccasi gialle e blu per degradazione di coloranti; la laccasi del micelio inibisce la trascrittasi inversa di HIV-1 in provetta (IC50 2,4 µM); non è un composto terapeutico dimostrato.",
+        "note": "Laccasi gialle e blu per degradazione di coloranti; una laccasi purificata dal brodo di coltura inibisce la trascrittasi inversa di HIV-1 in provetta (IC50 2,4 µM); non è un composto terapeutico dimostrato.",
         "fonti": [
           "xu2012-22536022",
           "bhoyar2024"
@@ -108,7 +109,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Fip-lti1 e Fip-lti2 riducono nel topo il danno epatico da concanavalina A e le citochine infiammatorie. Bersagli molecolari: via Nrf2/HO-1 (attivata) e inflammasoma NLRP3. Modello: topo BALB/c; proteine isolate, non l'estratto del fungo.",
+        "testo": "Fip-lti1 e Fip-lti2 riducono nel topo il danno epatico da concanavalina A e le citochine infiammatorie. Bersagli molecolari: via Nrf2/HO-1 (il coinvolgimento di Nrf2 è confermato con RNA interferente); marcatori misurati: NLRP3/ASC/NF-κB p65, GATA3/T-bet, citochine. Modello: topo BALB/c; proteine espresse (probabilmente ricombinanti), non l'estratto del fungo.",
         "fonti": [
           "gao2019"
         ]
@@ -130,7 +131,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con estratto per via orale o intraperitoneale: nessun effetto; per via endovenosa mortalità con DL50 di 47,19 mg/mL (unità e modello da verificare).",
+        "sintesi": "Topi con estratto per via orale o intraperitoneale: nessun effetto tossico osservato; per via endovenosa mortalità con DL50 di 47,19 mg/mL (unità e modello da verificare).",
         "fonti": [
           "pourianfar2020"
         ]
@@ -190,8 +191,7 @@
         "fonti": [
           "pourianfar2020",
           "he2016-27956860"
-        ],
-        "onco": true
+        ]
       },
       {
         "area": "epatico",
@@ -206,7 +206,7 @@
       "Nessuno studio sull'uomo.",
       "Numero di animali e dosi spesso non riportati nei riassunti.",
       "Fonti lette come riassunto; alcune pagine o date da verificare (41710242, 41183482).",
-      "Il lavoro su HepG2 (sadi2015) attribuisce la citotossicità più forte ad altra specie: non attribuita a L. tigrinus."
+      "Un lavoro su HepG2 attribuisce la citotossicità più forte ad altra specie: non attribuita a L. tigrinus."
     ]
   },
   "sicurezza": {
@@ -227,7 +227,7 @@
       }
     ],
     "effettiAvversi": [],
-    "note": "Nel topo nessun effetto per via orale e intraperitoneale; per via endovenosa mortalità con DL50 di 47,19 mg/mL, dato da verificare nel testo completo. Nel campione di pourianfar2020 né substrato né fungo superano i limiti FAO/OMS per i metalli. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Nel topo nessun effetto tossico per via orale e intraperitoneale; per via endovenosa mortalità con DL50 di 47,19 mg/mL, dato da verificare nel testo completo. Nel campione di pourianfar2020 né substrato né fungo superano i limiti FAO/OMS per i metalli. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "metaboliti-fungini",

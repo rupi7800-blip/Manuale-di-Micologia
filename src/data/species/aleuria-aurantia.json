@@ -5,9 +5,7 @@
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "orange peel fungus"
-    ],
+    "en": [],
     "zh": [],
     "ja": []
   },
@@ -42,15 +40,15 @@
     "Tassonomia, ecologia e distribuzione: nessuna fonte letta le descrive; autore, famiglia e sinonimi non confermati.",
     "Oncologia: solo studi in provetta, diagnostici e sperimentali sulla lectina isolata; nessun dato sul fungo né uso terapeutico sull'uomo.",
     "Sicurezza del consumo: nessun dato sul fungo come alimento; rischio di confusione con altre specie non valutato.",
-    "Nomi comuni in italiano, cinese e giapponese: non confermati da fonti."
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti."
   ],
   "ricerca": {
     "composti": [
       {
         "slug": "lectine",
         "nome": "Lectina AAL",
-        "classe": "Lectina (glicoproteina che lega il fucosio)",
-        "note": "Cinque siti di legame per il fucosio, legato in α-1,2, α-1,3, α-1,4 e α-1,6; usata come strumento di laboratorio e come proposta sperimentale; peso molecolare e sequenza non riportati nei riassunti.",
+        "classe": "Lectina (proteina che lega il fucosio)",
+        "note": "Cinque siti di legame per il fucosio, legato in α-1,2, α-1,3, α-1,4 e α-1,6; usata come strumento di laboratorio e come proposta sperimentale; uno studio usa una AAL ricombinante modificata, non la lectina nativa; peso molecolare e sequenza non riportati nei riassunti.",
         "fonti": [
           "norton2016",
           "chandrasekaran2003"
@@ -59,7 +57,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "La lectina AAL riconosce il fucosio legato in α-1,2, α-1,3, α-1,4 e α-1,6 a N-acetilglucosamina e galattosio. Bersagli molecolari: glicani fucosilati di superficie e delle glicoproteine. Modello: proteina purificata e cellule in provetta; non dimostra un effetto del fungo.",
+        "testo": "La lectina AAL riconosce il fucosio legato in α-1,2, α-1,3, α-1,4 e α-1,6 a N-acetilglucosamina e galattosio. Bersagli molecolari: glicani fucosilati di superficie e delle glicoproteine. Uno studio usa una AAL ricombinante modificata, non la lectina nativa. Modello: proteina purificata e cellule in provetta; non dimostra un effetto del fungo.",
         "fonti": [
           "norton2016",
           "chandrasekaran2003"
@@ -75,7 +73,7 @@
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studi diagnostici su campioni umani, non terapeutici: colinesterasi reattiva ad AAL nel siero di pazienti con carcinoma epatocellulare e cirrosi; glicoproteine nel siero; test per PSA con AAL su campioni di carcinoma prostatico e iperplasia benigna. Numeri dei pazienti non riportati nei riassunti.",
+        "sintesi": "Studi diagnostici su campioni umani, non terapeutici: colinesterasi reattiva ad AAL nel siero per distinguere cirrosi ed epatite cronica; glicoproteine del carcinoma epatocellulare individuate con una AAL ricombinante modificata; test per PSA con AAL su campioni di carcinoma prostatico e iperplasia benigna. Numeri dei pazienti non riportati nei riassunti.",
         "fonti": [
           "kondo1995",
           "norton2016",
@@ -85,14 +83,14 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Nanocarrier con AAL per via intranasale in topi transgenici con Alzheimer: migliora la cognizione; lo studio valuta il sistema insieme, non AAL da sola. Numero di topi e dosi non riportati.",
+        "sintesi": "Nanovettore con AAL per via intranasale in topi transgenici con Alzheimer: AAL serve solo da ligando di indirizzamento; il miglioramento cognitivo è attribuito all'insieme di siRNA contro BACE1 e rapamicina, non ad AAL. Numero di topi e dosi non riportati.",
         "fonti": [
           "yang2022-35771092"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "AAL su cellule PANC-1 (carcinoma pancreatico): apoptosi; AAL incapsulata in coacervati che rilasciano a pH 6,5. Su carcinoma tiroideo (8505C, K1, FTC-133) effetti variabili e non quantificati.",
+        "sintesi": "AAL su cellule PANC-1 (carcinoma pancreatico): apoptosi; AAL incapsulata in coacervati che rilasciano a pH 6,5. Su cellule di carcinoma tiroideo AAL ha ridotto l'affinità per l'endotelio delle linee 8505C e K1, non di FTC-133.",
         "fonti": [
           "kim2022",
           "kaptan2018"
@@ -101,7 +99,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "AAL inibisce oltre il 95% dello sviluppo larvale di Haemonchus contortus a 5 µg/mL; effetto insetticida sulle larve del coleottero Leptinotarsa decemlineata (AAL insieme ad altre lectine).",
+        "sintesi": "AAL inibisce oltre il 95% dello sviluppo larvale di Haemonchus contortus a 5 µg/mL; AAL ricombinante, saggiata con altre cinque lectine, ha bloccato l'aumento di peso di larve del coleottero Leptinotarsa decemlineata.",
         "fonti": [
           "heim2015",
           "zigon2026"
@@ -112,12 +110,10 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "La lectina AAL induce apoptosi in cellule di carcinoma pancreatico in provetta e serve in test diagnostici su siero e tessuti; non è una terapia né riguarda il fungo come alimento. Nessuna indicazione d'uso.",
+        "sintesi": "La lectina AAL induce apoptosi in cellule di carcinoma pancreatico in provetta; il suo uso diagnostico su campioni umani è descritto negli studi, non come terapia né riguarda il fungo come alimento. Nessuna indicazione d'uso.",
         "fonti": [
-          "kim2022",
-          "kekki2017"
-        ],
-        "onco": true
+          "kim2022"
+        ]
       }
     ],
     "limiti": [
@@ -136,15 +132,7 @@
       }
     ],
     "interazioni": [],
-    "effettiAvversi": [
-      {
-        "testo": "La lectina isolata blocca lo sviluppo larvale di nematodi e insetti in laboratorio; nessun dato sui mammiferi.",
-        "fonti": [
-          "heim2015",
-          "zigon2026"
-        ]
-      }
-    ],
+    "effettiAvversi": [],
     "note": "I dati di sicurezza riguardano la lectina in laboratorio, non il fungo come alimento. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [

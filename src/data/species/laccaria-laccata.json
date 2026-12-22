@@ -6,10 +6,6 @@
     {
       "nome": "Agaricus laccatus",
       "nota": "basionimo, tipificato in uno studio recente"
-    },
-    {
-      "nome": "Laccaria proxima",
-      "nota": "citata come specie distinta in alcune fonti; in uno studio la clade «proxima 1» rientra nel concetto di L. laccata: relazione da verificare"
     }
   ],
   "nomiComuni": {
@@ -18,22 +14,26 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "L'identità di L. laccata era ambigua: nel 2025 è stato designato un lectotipo e un epitipo. Studi su L. bicolor, L. amethystina e altre Laccaria non sono attribuiti. Per il chitosano, uno studio lo ricava da due specie senza separare i dati.",
+  "notaTassonomica": "L'identità di L. laccata era ambigua: nel 2025 è stato designato un lectotipo e un epitipo. Studi su L. bicolor, L. amethystina e altre Laccaria non sono attribuiti. Laccaria proxima è citata come specie distinta; in uno studio la clade «proxima 1» rientra nel concetto di L. laccata: relazione da verificare. Per il chitosano, uno studio lo ricava da due specie senza separare i dati.",
   "fontiNota": [
-    "dovana2025",
+    "brun1992",
+    "canbolat2026",
     "dovana2024",
+    "dovana2025",
+    "dulmer2014",
+    "gilmartinez2020",
+    "kula2011",
+    "marx2025",
+    "pellissier1993",
+    "renteriachavez2017",
+    "ruckert1990",
+    "schneider2005",
+    "stenholm2021",
     "stojek2024",
     "wadud2014",
-    "dulmer2014",
-    "schneider2005",
-    "kula2011",
-    "pellissier1993",
-    "zeng2006",
-    "marx2025",
-    "stenholm2021",
     "yang2021-34410111",
-    "brun1992",
-    "renteriachavez2017"
+    "zeng2006",
+    "zhang2015-25534292"
   ],
   "sintesi": "Fungo ectomicorrizico, comune nei boschi, descritto come commestibile in alcune zone della Cina e del Messico (fonti moderne), senza usi tradizionali documentati. Il dato di sicurezza più rilevante è l'accumulo di arsenico, cadmio, rame e radiocesio nel corpo fruttifero: in un confronto fra sei funghi è risultata la più rischiosa per la salute pubblica. In provetta l'estratto ha alta attività antiossidante e citotossicità su linee tumorali; nessuno studio sull'uomo.",
   "ecologia": {
@@ -66,10 +66,11 @@
         "slug": "polisaccaridi",
         "nome": "Chitosano dai corpi fruttiferi",
         "classe": "Polisaccaridi",
-        "note": "Citotossico in provetta su cellule di ipatoma MH-22A e su cellule CHO non tumorali; lo studio usa due specie e non separa i dati.",
+        "note": "Citotossico in provetta su cellule di epatoma MH-22A e su cellule CHO non tumorali; lo studio usa due specie e non separa i dati.",
         "fonti": [
           "oberemko2019"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "metaboliti-fungini",
@@ -101,7 +102,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto metanolico del corpo fruttifero: alta attività antiossidante (ABTS) e citotossicità su linee HCT-15 e PC3; dati per specie non separati nel riassunto.",
+        "sintesi": "Estratto metanolico del corpo fruttifero: alta attività antiossidante (ABTS); citotossicità su linee HCT-15 e PC3 riportata per il gruppo di sei funghi, non attribuibile con certezza a L. laccata nel riassunto.",
         "fonti": [
           "malacara2026"
         ],
@@ -109,7 +110,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Chitosano da corpi fruttiferi (con altra specie): citotossico su ipatoma MH-22A e su cellule CHO non tumorali.",
+        "sintesi": "Chitosano da corpi fruttiferi (con altra specie): citotossico su epatoma MH-22A e su cellule CHO non tumorali.",
         "fonti": [
           "oberemko2019"
         ],
@@ -124,8 +125,7 @@
         "fonti": [
           "malacara2026",
           "oberemko2019"
-        ],
-        "onco": true
+        ]
       }
     ],
     "limiti": [
@@ -136,7 +136,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessun caso di intossicazione attribuito alla specie, ma accumula metalli e radiocesio. Il consumo ripetuto va limitato: una quantità sicura non è stabilita.",
+    "sintesi": "Nessun caso di intossicazione attribuito alla specie, ma accumula metalli e radiocesio. Non è possibile indicare una quantità di consumo sicura.",
     "controindicazioni": [
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
@@ -145,7 +145,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Contaminazione (non effetti avversi): arsenico nei cappelli di L. laccata 14,1-143 mg/kg di sostanza secca, con esposizione stimata sopra il limite FAO/OMS per l'arsenico inorganico (zhang2015); alta bioaccumulazione di cadmio e rame in un sito minerario (gilmartinez2020); in un confronto fra sei funghi selvatici è la specie più rischiosa per cadmio, piombo, arsenico e mercurio (canbolat2026); accumulo di radiocesio dopo Chernobyl, valori riferiti al gruppo di specie (ruckert1990). Rischio di confusione con altre Laccaria. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Contaminazione (non effetti avversi): arsenico nei cappelli di L. laccata 14,1-143 mg/kg di sostanza secca, con esposizione stimata sopra il limite FAO/OMS per l'arsenico inorganico (zhang2015-25534292); alta bioaccumulazione di cadmio e rame in un sito minerario (gilmartinez2020); in un confronto fra sei funghi selvatici è la specie più rischiosa per cadmio, piombo, arsenico e mercurio (canbolat2026); accumulo di radiocesio dopo Chernobyl, valori riferiti al gruppo di specie (ruckert1990). Rischio di confusione con altre Laccaria. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "metaboliti-fungini",

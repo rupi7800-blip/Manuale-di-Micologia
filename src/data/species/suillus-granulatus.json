@@ -11,26 +11,30 @@
   },
   "notaTassonomica": "Il basionimo è citato come (L.) Roussel in due fonti e come (L.) Snell in una: la forma corretta non è confermata. Gli studi su più specie di Suillus senza dati separati non sono attribuiti. La flazinamide è un derivato sintetico, non un composto del fungo.",
   "fontiNota": [
-    "parise2025",
-    "miroczuk2017",
-    "keskin2022",
-    "hou2022",
-    "reis2014",
-    "palazzolo2012",
-    "ribeiro2008a",
-    "ribeiro2006",
+    "arce2008",
+    "dementyev2020",
     "depinho2008",
-    "ribeiro2008",
-    "manian2001",
-    "ruizdiez2006",
-    "kitagami2022",
-    "kipfer2012",
+    "hou2022",
     "huang2012-22421813",
+    "keskin2022",
+    "kipfer2012",
+    "kitagami2022",
+    "manian2001",
+    "miroczuk2017",
+    "palazzolo2012",
+    "parise2025",
     "park2020",
-    "yun2001",
+    "reis2014",
+    "ribeiro2006",
+    "ribeiro2008",
+    "ribeiro2008a",
+    "ruizdiez2006",
+    "saba2016-27166831",
+    "tang2008",
     "tringali1989b",
     "wang2007",
-    "tang2008"
+    "yun2001",
+    "zsigmond2023"
   ],
   "sintesi": "Fungo ectomicorrizico dei pini, commestibile, descritto come «edibile e medicinale in Cina» in una frase introduttiva senza testo classico. Gli studi sono preclinici: poliprenilfenoli e polifenoli citotossici su cellule di epatoma HepG2 (con un composto che si lega a HSP90AA1), un polisaccaride che attiva i macrofagi tramite TLR2, e la suillina con attività antitumorale riportata già nel 1989. Nessuno studio sull'uomo.",
   "ecologia": {
@@ -50,15 +54,9 @@
     "estratto-acquoso",
     "estratto-alcolico"
   ],
-  "tradizioni": [
-    {
-      "tradizione": "mtc",
-      "sintesi": "Una sola frase introduttiva di una fonte moderna lo descrive «edibile e medicinale in Cina», senza testo classico, preparazione, dose, natura o sapore. Certezza bassa; testo originale non letto.",
-      "usi": []
-    }
-  ],
+  "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: nessun testo classico cinese, giapponese, coreano o europeo trovato; la sola frase moderna è riportata come tradizione cinese a certezza bassa.",
+    "Uso tradizionale: nessun testo classico cinese, giapponese, coreano o europeo trovato; una fonte moderna lo definisce «edibile e medicinale in Cina» in una frase introduttiva, senza testo classico.",
     "Oncologia: solo dati in provetta e un dato animale del 1989 senza valori; nessuno studio sull'uomo.",
     "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
     "Studi sull'uomo e sull'animale: nessuno studio clinico; l'unico dato animale è la suillina su leucemia P-388 (1989)."
@@ -82,18 +80,20 @@
         "note": "Composti nuovi; citotossicità su HepG2 in provetta.",
         "fonti": [
           "zhao2024a"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "fenoli",
-        "nome": "Suillina e poliprenilfenoli (suillin F-L)",
+        "nome": "Suillina e poliprenilfenoli",
         "classe": "Poliprenilfenoli",
         "note": "La suillina è il principio antitumorale descritto nel 1989; i poliprenilfenoli 1 e 3-6 sono citotossici su HepG2.",
         "fonti": [
           "zhao2024b",
           "tringali1989a",
           "geraci1992"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "fenoli",
@@ -103,7 +103,8 @@
         "fonti": [
           "tringali1989b",
           "geraci1992"
-        ]
+        ],
+        "onco": true
       },
       {
         "slug": "metaboliti-fungini",
@@ -139,10 +140,11 @@
         "testo": "Il poliprenilfenolo 5 inibisce cellule HepG2 e si lega a HSP90AA1. Bersagli molecolari: proteina HSP90AA1 (identificata con DARTS e simulazione di attacco molecolare, quindi in parte predetta al calcolatore). Modello: provetta, composto isolato.",
         "fonti": [
           "zhao2024b"
-        ]
+        ],
+        "onco": true
       },
       {
-        "testo": "Il polisaccaride SGP2-1 aumenta fagocitosi, specie reattive dell'ossigeno e citochine nei macrofagi RAW 264.7. Bersagli molecolari: recettore TLR2 e vie MAPK, PI3K/Akt e NF-κB. Modello: provetta, frazione purificata.",
+        "testo": "Il polisaccaride SGP2-1 aumenta fagocitosi, specie reattive dell'ossigeno e citochine nei macrofagi RAW 264.7. Bersaglio proposto: recettore TLR2, con attivazione delle vie MAPK, PI3K/Akt e NF-κB. Modello: provetta, frazione purificata.",
         "fonti": [
           "gao2022-35498979"
         ]
@@ -206,8 +208,7 @@
           "zhao2024a",
           "zhao2024b",
           "tringali1989a"
-        ],
-        "onco": true
+        ]
       },
       {
         "area": "immunita",
@@ -236,7 +237,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Contaminazione (non effetti avversi): nell'inquinamento urbano di Cluj-Napoca è la specie più sensibile (alluminio mediano 130 mg/kg e nichel 4,40 mg/kg di sostanza secca); mercurio 0,30-0,41 mg/kg nei cappelli, senza preoccupazione per 300 g a settimana; cadmio 0,26 mg/kg in un campione argentino, senza rischio secondo gli autori; 137Cs fino a 7100 Bq/kg in S. granulatus e S. luteus nell'area mineraria russa. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Contaminazione (non effetti avversi): nell'inquinamento urbano di Cluj-Napoca è la specie più sensibile (alluminio mediano 130 mg/kg e nichel 4,40 mg/kg di sostanza secca) (zsigmond2023); mercurio 0,30-0,41 mg/kg nei cappelli, senza preoccupazione per 300 g a settimana (saba2016-27166831); cadmio 0,26 mg/kg in un campione argentino, senza rischio secondo gli autori (arce2008); 137Cs fino a 7100 Bq/kg in S. granulatus e S. luteus nell'area mineraria russa (dementyev2020). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "polisaccaridi",

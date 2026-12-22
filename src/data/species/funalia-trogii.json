@@ -33,11 +33,11 @@
     "wang2026-42499662",
     "unyayar2001"
   ],
-  "sintesi": "Fungo lignicolo del marciume bianco, studiato soprattutto per gli enzimi che degradano la lignina (laccasi) e per usi industriali e ambientali. Non ci sono studi sull'uomo, sugli animali o in oncologia, né usi tradizionali documentati. Dagli estratti di coltura si ottengono polisaccaridi extracellulari e un alcaloide nuovo (trametramide A), ma l'attività biologica non è stata misurata. La scheda ha valore di documentazione; non indica usi.",
+  "sintesi": "Fungo lignicolo del marciume bianco, studiato soprattutto per gli enzimi che degradano la lignina (laccasi) e per usi industriali e ambientali. Non ci sono studi sull'uomo, sugli animali o in oncologia, né usi tradizionali documentati. Dagli estratti di coltura si ottengono polisaccaridi extracellulari e un alcaloide nuovo (trametramide A), ma l'attività biologica non è riportata nei riassunti letti. La scheda ha valore di documentazione; non indica usi.",
   "ecologia": {
     "habitat": "Fungo del marciume bianco del legno; l'habitat naturale non è descritto nei riassunti letti.",
     "substrato": "Legno (degrada la lignina); in laboratorio anche lignina industriale.",
-    "distribuzione": "Non descritta nei riassunti; i ceppi di laboratorio studiati provengono da Cina, Tunisia, Argentina e Messico.",
+    "distribuzione": "Non descritta nei riassunti; i ceppi di laboratorio studiati provengono da Cina, Argentina e da una collezione italiana; altre provenienze da verificare.",
     "coltivazione": "Coltura sommersa in fermentatore per polisaccaridi extracellulari; coltura su terreni a base di residui agricoli."
   },
   "partiUsate": [
@@ -105,7 +105,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "β-glucosidasi ricombinante TtBgl3 trasforma in provetta glicosidi fenolici (gastrodina, esculina, daidzina) con resa fino al 100%.",
+        "sintesi": "β-glucosidasi ricombinante TtBgl3 (enzima ricombinante, non il fungo intero) trasforma in provetta glicosidi fenolici (gastrodina, esculina, daidzina) con resa fino al 100%.",
         "fonti": [
           "qu2022"
         ]

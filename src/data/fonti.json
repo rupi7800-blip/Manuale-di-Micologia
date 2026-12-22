@@ -29002,5 +29002,84 @@
     "pmid": "29663501",
     "verifica": "pubmed",
     "id": "kaptan2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Zhang J, Li T, Yang YL, Liu HG, Wang YZ. Arsenic concentrations and associated health risks in Laccaria mushrooms from Yunnan (SW China). Biol Trace Elem Res. 2015;164(2):261-6.",
+    "anno": "2015",
+    "doi": "10.1007/s12011-014-0213-3",
+    "pmid": "25534292",
+    "verifica": "pubmed",
+    "id": "zhang2015-25534292"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Gil-Martínez M, Navarro-Fernández CM, Murillo JM, Domínguez MT, Marañón T. Trace elements and C and N isotope composition in two mushroom species from a mine-spill contaminated site. Sci Rep. 2020;10(1):6434.",
+    "anno": "2020",
+    "doi": "10.1038/s41598-020-63194-2",
+    "pmid": "32296130",
+    "verifica": "pubmed",
+    "id": "gilmartinez2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Canbolat F, Acar İ, Okumuş E, Ayata F. Carcinogenic and non-carcinogenic risk assessment of elemental impurities and bioactive compounds in six wild mushrooms using Monte Carlo simulation. Sci Rep. 2026;16(1):pagine da-verificare.",
+    "anno": "2026",
+    "doi": "10.1038/s41598-026-38659-5",
+    "pmid": "41807450",
+    "verifica": "pubmed",
+    "id": "canbolat2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Rückert G, Diehl JF, Heilgeist M. [Radioactivity levels in mushrooms collected in the area of Karlsruhe during 1987 and 1988]. Z Lebensm Unters Forsch. 1990;190(6):496-500.",
+    "anno": "1990",
+    "doi": "10.1007/BF01214069",
+    "pmid": "2382512",
+    "verifica": "pubmed",
+    "id": "ruckert1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zsigmond AR, Fejér IR, Kántor I, May Z, Urák I. Influence of the urban environment on four mushroom species in the light of their elemental composition. Chemosphere. 2023;335:139052.",
+    "anno": "2023",
+    "doi": "10.1016/j.chemosphere.2023.139052",
+    "pmid": "37245597",
+    "verifica": "pubmed",
+    "id": "zsigmond2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Saba M, Falandysz J, Nnorom IC. Evaluation of vulnerability of Suillus variegatus and Suillus granulatus mushrooms to sequester mercury in fruiting bodies. J Environ Sci Health B. 2016;51(8):540-5.",
+    "anno": "2016",
+    "doi": "10.1080/03601234.2016.1170552",
+    "pmid": "27166831",
+    "verifica": "pubmed",
+    "id": "saba2016-27166831"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Arce S, Cerutti S, Olsina R, Gomez MR, Martínez LD. Trace element profile of a wild edible mushroom (Suillus granulatus). J AOAC Int. 2008;91(4):853-7.",
+    "anno": "2008",
+    "pmid": "18727545",
+    "verifica": "pubmed",
+    "id": "arce2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dementyev D, Bolsunovsky A. A long-term study of radionuclide concentrations in mushrooms in the 30-km zone around the Mining-and-Chemical Combine (Russia). Isotopes Environ Health Stud. 2020;56(1):83-92.",
+    "anno": "2020",
+    "doi": "10.1080/10256016.2020.1718124",
+    "pmid": "31973593",
+    "verifica": "pubmed",
+    "id": "dementyev2020"
   }
 ]
