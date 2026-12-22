@@ -20,9 +20,9 @@
     "castillo2017",
     "quintero2021"
   ],
-  "sintesi": "Fungo del legno a carie bruna, consumato come commestibile in Corea, in Messico (zapotechi di Oaxaca) e, secondo un'analisi chimica, in comunità rurali dell'America centrale e dell'Asia; in Corea è anche coltivato. Gli studi sono preclinici: in ratti con colesterolo alto la dieta con il 5% di corpi fruttiferi ha ridotto colesterolo totale, trigliceridi e LDL; un estratto acquoso ha ridotto l'accumulo di grasso epatico da etanolo nel topo; un estratto idrosolubile del micelio (PG101) ha stimolato citochine e la ripresa del midollo in topi irradiati. Da colture sono stati isolati composti inibitori della ialuronidasi, della tirosinasi e dell'ossido nitrico. Non esistono studi sull'uomo.",
+  "sintesi": "Fungo del legno a carie bruna, consumato come commestibile in Corea, in Messico (zapotechi di Oaxaca) e, secondo uno studio di analisi chimica, in comunità rurali dell'America centrale e dell'Asia; in Corea è anche coltivato. Gli studi sono preclinici: in ratti con colesterolo alto la dieta con il 5% di corpi fruttiferi ha ridotto colesterolo totale, trigliceridi e LDL; un estratto acquoso ha ridotto l'accumulo di grasso epatico da etanolo nel topo; un estratto idrosolubile del micelio (PG101) ha stimolato citochine e la ripresa del midollo in topi irradiati. Sono stati isolati composti che inibiscono la ialuronidasi e, da colture, la tirosinasi e la produzione di ossido nitrico. Non esistono studi sull'uomo.",
   "ecologia": {
-    "habitat": "Fungo del legno, parassita o saprofita di legno di latifoglie o conifere in decomposizione; l'habitat specifico della specie non è stato letto.",
+    "habitat": "Secondo la descrizione del genere, parassita o saprofita di legno di latifoglie o conifere in decomposizione; l'habitat specifico della specie non è stato letto.",
     "substrato": "Legno morto o in decomposizione; provoca carie bruna.",
     "distribuzione": "Specie descritta anche su raccolte cinesi; consumata in Messico (Oaxaca), Corea, America centrale e Asia rurale; ceppi di collezione in Brasile. Distribuzione dettagliata non letta.",
     "coltivazione": "Coltivato in Corea come fungo commerciale; parametri di coltivazione non letti. In coltura sommersa il micelio è usato in studi su polisaccaridi e composti bioattivi."
@@ -34,7 +34,7 @@
     },
     {
       "parte": "Micelio in coltura",
-      "nota": "Fonte dell'estratto PG101, degli esopolisaccaridi e dei composti isolati da colture liquide."
+      "nota": "Fonte dell'estratto PG101, degli esopolisaccaridi e dei composti isolati da colture liquide e solide."
     }
   ],
   "forme": [
@@ -56,7 +56,7 @@
   ],
   "lacune": [
     "Uso tradizionale: nessun riscontro in testi classici cinesi, giapponesi, coreani, ayurvedici, tibetani, europei o russi nelle fonti lette; solo uso alimentare locale moderno.",
-    "Oncologia: nessuno studio su tumori; la citotossicità su cellule di colon e il dato sul midollo di topi irradiati non permettono di indicare un effetto antitumorale.",
+    "Oncologia: nessuno studio su animali con tumore o su pazienti. In provetta c'è citotossicità su linee di colon (Caco-2, HT-29), non attribuibile con certezza a questa specie, e le frazioni LL-EX non sono direttamente tossiche per le cellule AGS; il dato sul midollo di topi irradiati non indica un effetto antitumorale.",
     "Studi sull'uomo: nessuno. Dosi e numero di animali non sono riportati nei riassunti di diversi studi sull'animale.",
     "Nomi comuni in tutte le lingue: non confermati. Contaminanti, micotossine e allergie: nessuna fonte letta."
   ],
@@ -66,7 +66,7 @@
         "slug": "ergosterolo",
         "nome": "Alfa-tocoferolo ed ergosterolo",
         "classe": "Lipidi e vitamine",
-        "note": "Alfa-tocoferolo 3370,35 mg/100 g e ergosterolo 11,70 mg/100 g di peso secco in un solo campione analizzato.",
+        "note": "Alfa-tocoferolo 3370,35 mg/100 g e ergosterolo 11,70 mg/100 g di peso secco secondo il riassunto (valore del tocoferolo insolitamente alto, da verificare nel testo completo); dati di un solo studio.",
         "fonti": [
           "quintero2021"
         ]
@@ -84,7 +84,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Lepidepirone",
         "classe": "Gamma-pironi",
-        "note": "Nuovo composto da colture, inibitore della ialuronidasi (IC50 3,3 mM, in provetta).",
+        "note": "Nuovo gamma-pirone, inibitore della ialuronidasi (IC50 3,3 mM, in provetta); il materiale di partenza non è indicato nel riassunto.",
         "fonti": [
           "hosoe2007"
         ]
@@ -102,7 +102,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Benzochinone e benzofurano nuovi, con sei derivati dell'acido cinnamico",
         "classe": "Benzochinoni, benzofurani, cinnamati",
-        "note": "Inibiscono l'ossido nitrico in macrofagi stimolati con LPS (IC50 6,2 e 88,8 µM); il secondo ha attività antiossidante DPPH con IC50 68,6 µM.",
+        "note": "Inibiscono la produzione di ossido nitrico in macrofagi stimolati con LPS (IC50 6,2 e 88,8 µM); il secondo ha attività antiossidante DPPH con IC50 68,6 µM.",
         "fonti": [
           "li2013"
         ]
@@ -139,26 +139,26 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'estratto idrosolubile del micelio (PG101) induce citochine in cellule mononucleate umane. Bersagli molecolari: attivazione del fattore di trascrizione NF-kB; marcatori misurati: TNF-alfa, IL-1beta, IL-10, IL-12, MIP-1alfa, IL-8. Modello: provetta (cellule umane e linea U937).",
+        "testo": "L'estratto idrosolubile del micelio (PG101) induce citochine in cellule mononucleate umane. Via di segnale: attivazione del fattore di trascrizione NF-kB (misurata; recettore a monte non identificato); marcatori misurati: TNF-alfa, IL-1beta, IL-10, IL-12, MIP-1alfa, IL-8. Modello: provetta (cellule umane e linea U937).",
         "fonti": [
           "jin2003a-12773708",
           "choi2006"
         ]
       },
       {
-        "testo": "Un glicano idrosolubile di circa 47 kDa stimola la proliferazione delle cellule B della milza. Bersagli molecolari: attivazione di NF-kB. Modello: provetta, cellule di topo.",
+        "testo": "Un glicano idrosolubile di circa 47 kDa stimola la proliferazione delle cellule B della milza. Via di segnale: attivazione di NF-kB (misurata; recettore a monte non identificato). Modello: provetta, cellule di topo.",
         "fonti": [
           "jin1996"
         ]
       },
       {
-        "testo": "Un estratto acquoso riduce l'accumulo di grasso epatico indotto da etanolo; in cellule AML-12 con etanolo riduce MAP chinasi, NF-kB, CYP2E1 e SREBP-1 (segnalazione e enzimi, misurati come livelli). Modello: provetta e topo.",
+        "testo": "Un estratto acquoso riduce l'accumulo di grasso epatico indotto da etanolo; in cellule AML-12 con etanolo riduce i livelli o l'attivazione di MAP chinasi, NF-kB, CYP2E1 e SREBP-1 (marcatori misurati, non bersagli diretti). Modello: provetta (cellule AML-12) per i marcatori, topo per il grasso epatico; parte del fungo usata non specificata.",
         "fonti": [
           "park2019"
         ]
       },
       {
-        "testo": "Composti isolati da colture inibiscono enzimi. Bersagli molecolari: ialuronidasi (lepidepirone), tirosinasi (benzofurani); inibizione della produzione di ossido nitrico in macrofagi (marcatore misurato, bersaglio non identificato). Modello: provetta.",
+        "testo": "Composti isolati dal fungo (benzofurani e benzochinone da colture) inibiscono enzimi. Bersagli molecolari: ialuronidasi (lepidepirone), tirosinasi (benzofurani); inibizione della produzione di ossido nitrico in macrofagi (marcatore misurato, bersaglio non identificato). Modello: provetta.",
         "fonti": [
           "hosoe2007",
           "ishihara2018",
@@ -234,7 +234,7 @@
       {
         "area": "immunita",
         "livello": "preclinica",
-        "sintesi": "L'estratto PG101 stimola citochine e NF-kB in cellule umane in provetta e favorisce la ripresa del midollo in topi irradiati; nessuno studio sull'uomo.",
+        "sintesi": "L'estratto idrosolubile del micelio PG101 stimola citochine e NF-kB in cellule umane in provetta e favorisce la ripresa del midollo in topi irradiati; nessuno studio sull'uomo.",
         "fonti": [
           "jin2003a-12773708",
           "jin2003b",

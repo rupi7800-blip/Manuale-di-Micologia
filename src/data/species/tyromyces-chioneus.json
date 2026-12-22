@@ -1,6 +1,6 @@
 {
   "nomeScientifico": "Tyromyces chioneus",
-  "autoreTassonomico": "(Fr.) P. Karst.",
+  "autoreTassonomico": "da verificare (un riassunto riporta «Karst.»)",
   "famiglia": "da confermare",
   "sinonimi": [],
   "nomiComuni": {
@@ -10,14 +10,11 @@
     "ja": []
   },
   "notaTassonomica": "La sinonimia con il genere Cyanosporus non è confermata: le ricerche su Cyanosporus riguardano altre specie e non sono attribuite a T. chioneus.",
-  "fontiNota": [
-    "guo2014",
-    "islam2019"
-  ],
-  "sintesi": "Fungo del legno, studiato soprattutto per enzimi ligninolitici e trattamento di percolato di discarica. Non risultano usi tradizionali, studi sull'uomo o sull'animale. Da colture sono stati isolati sesquiterpenoidi, tra cui un cadinano con attività anti-HIV-1 in provetta (EC50 3,0 µg/mL, indice di selettività 25,4); in uno studio su estratti di nove funghi della Columbia Britannica per T. chioneus sono descritte attività antiproliferative, immunostimolanti o antinfiammatorie, senza valori nel riassunto.",
+  "fontiNota": [],
+  "sintesi": "Basidiomicete studiato soprattutto per enzimi ligninolitici e trattamento di percolato di discarica. Non risultano usi tradizionali, studi sull'uomo o sull'animale. Da colture sono stati isolati sesquiterpenoidi, tra cui un cadinano con attività anti-HIV-1 in provetta (EC50 3,0 µg/mL, indice di selettività 25,4); in uno studio su estratti di nove funghi della Columbia Britannica per T. chioneus sono descritte attività antiproliferative, immunostimolanti o antinfiammatorie, senza valori nel riassunto.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti letti.",
-    "substrato": "Non documentato in natura; in laboratorio cresce su polpa di mela e su trucioli di legno e paglia come cosubstrati.",
+    "substrato": "Non documentato in natura; in laboratorio cresce su sansa di mela e su trucioli di legno e paglia come cosubstrati.",
     "distribuzione": "Non documentata nei riassunti letti; una raccolta a Haida Gwaii (Columbia Britannica).",
     "coltivazione": "Colture sommerse di laboratorio con sottoprodotti alimentari come fonte di carbonio; coltura sommersa anche per la produzione di sesquiterpenoidi."
   },
@@ -66,7 +63,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Composti aromatici da biotrasformazione",
         "classe": "Aromi",
-        "note": "3-fenilpropanale, 3-fenil-1-propanolo, alcol benzilico e altri da polpa di mela; l'acido cinnamico è il precursore dimostrato dei primi due; nessuna attività biologica.",
+        "note": "3-fenilpropanale, 3-fenil-1-propanolo, alcol benzilico e altri da sansa di mela; l'acido cinnamico è il precursore dimostrato dei primi due; nessuna attività biologica.",
         "fonti": [
           "bosse2013"
         ]
@@ -101,7 +98,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Trattamento biologico di percolato di discarica: T. chioneus è la specie più efficace tra tre, con rimozione del 59% della richiesta chimica di ossigeno solubile; studio ambientale, non sulla salute.",
+        "sintesi": "Trattamento biologico di percolato di discarica: in un primo studio T. chioneus è la specie più efficace tra tre (rimozione del 59% della richiesta chimica di ossigeno solubile); in un secondo è la seconda dopo Penicillium sp. (rimozione del 59% della richiesta chimica di ossigeno totale e del 57% di quella solubile, contro 66% e 64%). Studi ambientali, non sulla salute.",
         "fonti": [
           "islam2020",
           "islam2019"
@@ -116,7 +113,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessun dato di tossicità, interazioni o effetti avversi.",
+    "sintesi": "Nessun dato di tossicità, interazioni o effetti avversi nelle fonti lette.",
     "controindicazioni": [
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
