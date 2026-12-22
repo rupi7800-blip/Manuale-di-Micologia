@@ -34727,5 +34727,382 @@
     "pmid": "24942338",
     "verifica": "pubmed",
     "id": "levasseur2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Trappe MJ. Habitat and host associations of Craterellus tubaeformis in northwestern Oregon. Mycologia. 2004;96(3):498-509.",
+    "anno": "2004",
+    "pmid": "21148873",
+    "verifica": "pubmed",
+    "id": "trappe2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Guo-ying Z, Liang G, Lin L, He L. rDNA internal transcribed spacer sequence analysis of Craterellus tubaeformis from North America and Europe. Can J Microbiol. 2011;57(1):29-32.",
+    "anno": "2011",
+    "doi": "10.1139/w10-098",
+    "pmid": "21217794",
+    "verifica": "pubmed",
+    "id": "zhou2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zhang YZ, Zhang P, Buyck B, Tang LP, Liang ZQ, Su MS, et al. A Contribution to Knowledge of Craterellus (Hydnaceae, Cantharellales) in China: Three New Taxa and Amended Descriptions of Two Previous Species. Front Microbiol. 2022;13:906296.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.906296",
+    "pmid": "35903463",
+    "verifica": "pubmed",
+    "id": "zhang2022-35903463"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Svanberg I, Løvaas M, Ståhlberg S. How funnel chanterelle (Craterellus tubaeformis) became an urban forager favorite in Scandinavia. J Ethnobiol Ethnomed. 2025;21(1):37.",
+    "anno": "2025",
+    "doi": "10.1186/s13002-025-00789-x",
+    "pmid": "40426182",
+    "verifica": "pubmed",
+    "id": "svanberg2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Beltrame G, Trygg J, Rahkila J, Leino R, Yang B. Structural investigation of cell wall polysaccharides extracted from wild Finnish mushroom Craterellus tubaeformis (Funnel Chanterelle). Food Chem. 2019;301:125255.",
+    "anno": "2019",
+    "doi": "10.1016/j.foodchem.2019.125255",
+    "pmid": "31377617",
+    "verifica": "pubmed",
+    "id": "beltrame2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rodríguez-Seoane P, González-Muñoz MJ, Falqué E, Domínguez H. Pressurized hot water extraction of β-glucans from Cantharellus tubaeformis. Electrophoresis. 2018;da-verificare:da-verificare. Volume e pagine non presenti nei metadati ricevuti.",
+    "anno": "2018",
+    "doi": "10.1002/elps.201700399",
+    "pmid": "29460953",
+    "verifica": "pubmed",
+    "id": "rodriguezseoane2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "rct",
+    "citazione": "Outila TA, Mattila PH, Piironen VI, Lamberg-Allardt CJ. Bioavailability of vitamin D from wild edible mushrooms (Cantharellus tubaeformis) as measured with a human bioassay. Am J Clin Nutr. 1999;69(1):95-8.",
+    "anno": "1999",
+    "doi": "10.1093/ajcn/69.1.95",
+    "pmid": "9925129",
+    "verifica": "pubmed",
+    "id": "outila1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Anke H, Morales P, Sterner O. Assays of the biological activities of two fatty acid derivatives formed in the edible mushrooms cantharellus cibarius and C. tubaeformis as a response to injury. Planta Med. 1996;62(2):181-3.",
+    "anno": "1996",
+    "doi": "10.1055/s-2006-957850",
+    "pmid": "8657757",
+    "verifica": "pubmed",
+    "id": "anke1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Aisala H, Sola J, Hopia A, Linderborg KM, Sandell M. Odor-contributing volatile compounds of wild edible Nordic mushrooms analyzed with HS-SPME-GC-MS and HS-SPME-GC-O/FID. Food Chem. 2019;283:566-78.",
+    "anno": "2019",
+    "doi": "10.1016/j.foodchem.2019.01.053",
+    "pmid": "30722913",
+    "verifica": "pubmed",
+    "id": "aisala2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Manninen H, Rotola-Pukkila M, Aisala H, Hopia A, Laaksonen T. Free amino acids and 5'-nucleotides in Finnish forest mushrooms. Food Chem. 2018;247:23-28.",
+    "anno": "2018",
+    "doi": "10.1016/j.foodchem.2017.12.014",
+    "pmid": "29277224",
+    "verifica": "pubmed",
+    "id": "manninen2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rotola-Pukkila M, Yang B, Hopia A. The effect of cooking on umami compounds in wild and cultivated mushrooms. Food Chem. 2019;278:56-66.",
+    "anno": "2019",
+    "doi": "10.1016/j.foodchem.2018.11.044",
+    "pmid": "30583411",
+    "verifica": "pubmed",
+    "id": "rotolapukkila2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "O'Callaghan YC, O'Brien NM, Kenny O, Harrington T, Brunton N, Smyth TJ. Anti-inflammatory effects of wild Irish mushroom extracts in RAW264.7 mouse macrophage cells. J Med Food. 2015;18(2):202-7.",
+    "anno": "2015",
+    "doi": "10.1089/jmf.2014.0012",
+    "pmid": "25136763",
+    "verifica": "pubmed",
+    "id": "ocallaghan2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Deveci E, Tel-Çayan G, Çayan F, Yılmaz Altınok B, Aktaş S. Characterization of Polysaccharide Extracts of Four Edible Mushrooms and Determination of In Vitro Antioxidant, Enzyme Inhibition and Anticancer Activities. ACS Omega. 2024;9(24):25887-25901.",
+    "anno": "2024",
+    "doi": "10.1021/acsomega.4c00322",
+    "pmid": "38911755",
+    "verifica": "pubmed",
+    "id": "deveci2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Herrmann A, Hedman H, Rosén J, Jansson D, Haraldsson B, Hellenäs KE. Analysis of the mushroom nephrotoxin orellanine and its glucosides. J Nat Prod. 2012;75(10):1690-6.",
+    "anno": "2012",
+    "doi": "10.1021/np300135k",
+    "pmid": "23046414",
+    "verifica": "pubmed",
+    "id": "herrmann2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zan B, Zou X, Li L, Zhou B, Yan L, Tong G, et al. Characterization and phylogenetic analysis of the complete mitochondrial genome of Gomphus clavatus (pers.) Gray, 1821. Mitochondrial DNA B Resour. 2026;11(11):1294-1299.",
+    "anno": "2026",
+    "doi": "10.1080/23802359.2026.2742635",
+    "pmid": "42889526",
+    "verifica": "pubmed",
+    "id": "zan2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang F, Ren T, Gao P, Li N, Wu Z, Xia J, et al. Characterization and anti-aging effects of polysaccharide from Gomphus clavatus Gray. Int J Biol Macromol. 2023;246:125706.",
+    "anno": "2023",
+    "doi": "10.1016/j.ijbiomac.2023.125706",
+    "pmid": "37414316",
+    "verifica": "pubmed",
+    "id": "zhang2023-37414316"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ding X, Hou Y, Zhu Y, Wang P, Fu L, Zhu H, et al. Structure elucidation, anticancer and antioxidant activities of a novel polysaccharide from Gomphus clavatus Gray. Oncol Rep. 2015;33(6):3162-3170.",
+    "anno": "2015",
+    "doi": "10.3892/or.2015.3921",
+    "pmid": "25901792",
+    "verifica": "pubmed",
+    "id": "ding2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Makropoulou M, Aligiannis N, Gonou-Zagou Z, Pratsinis H, Skaltsounis AL, Fokialakis N. Antioxidant and cytotoxic activity of the wild edible mushroom Gomphus clavatus. J Med Food. 2012;15(2):216-221.",
+    "anno": "2012",
+    "doi": "10.1089/jmf.2011.0107",
+    "pmid": "21877948",
+    "verifica": "pubmed",
+    "id": "makropoulou2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou R, Wang Y, Li C, Jia S, Shi Y, Tang Y, et al. A preliminary study on preparation, characterization, and prebiotic activity of a polysaccharide from the edible mushroom Ramaria flava. J Food Biochem. 2022;46(9):e14371.",
+    "anno": "2022",
+    "doi": "10.1111/jfbc.14371",
+    "pmid": "35933693",
+    "verifica": "pubmed",
+    "id": "zhou2022-35933693"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu K, Wang J, Zhao L, Wang Q. Anticancer, antioxidant and antibiotic activities of mushroom Ramaria flava. Food Chem Toxicol. 2013;58:375-80.",
+    "anno": "2013",
+    "doi": "10.1016/j.fct.2013.05.001",
+    "pmid": "23684998",
+    "verifica": "pubmed",
+    "id": "liu2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sadi G, Kaya A, Yalcin HA, Emsen B, Kocabas A, Kartal DI, et al. Wild Edible Mushrooms from Turkey as Possible Anticancer Agents on HepG2 Cells Together with Their Antioxidant and Antimicrobial Properties. Int J Med Mushrooms. 2016;18(1):83-95.",
+    "anno": "2016",
+    "doi": "10.1615/IntJMedMushrooms.v18.i1.100",
+    "pmid": "27279448",
+    "verifica": "pubmed",
+    "id": "sadi2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Peintner U, Ladurner H, Simonini G. Xerocomus cisalpinus sp. nov., and the delimitation of species in the X. chrysenteron complex based on morphology and rDNA-LSU sequences. Mycol Res. 2003;107(Pt 6):659-79.",
+    "anno": "2003",
+    "doi": "10.1017/s0953756203007901",
+    "pmid": "12951793",
+    "verifica": "pubmed",
+    "id": "peintner2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Orihara T, Sawada F, Ikeda S, Yamato M, Tanaka C, Shimomura N, et al. Taxonomic reconsideration of a sequestrate fungus, Octaviania columellifera, with the proposal of a new genus, Heliogaster, and its phylogenetic relationships in the Boletales. Mycologia. 2010;102(1):108-21.",
+    "anno": "2010",
+    "doi": "10.3852/08-168",
+    "pmid": "20120234",
+    "verifica": "pubmed",
+    "id": "orihara2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Rusin M, Domagalska J, Czendlik A, Wróbel N, Kidoń A. Spatial Variation in Cd, Pb, Hg, and Zn Accumulation in Edible Wild-Growing Mushroom Species from Different Environmentally Loaded Areas in Southern Poland: Risk Assessment and Implications for Consumer Safety. Toxics. 2025;14(1):36 (volume e numero ricavati dal DOI: da-verificare).",
+    "anno": "2025",
+    "doi": "10.3390/toxics14010036",
+    "pmid": "41600585",
+    "verifica": "pubmed",
+    "id": "rusin2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ramírez-Terrazo A, Adriana Montoya E, Garibay-Orijel R, Caballero-Nieto J, Kong-Luz A, Méndez-Espinoza C. Breaking the paradigms of residual categories and neglectable importance of non-used resources: the vital traditional knowledge of non-edible mushrooms and their substantive cultural significance. J Ethnobiol Ethnomed. 2021;17(1):28.",
+    "anno": "2021",
+    "doi": "10.1186/s13002-021-00450-3",
+    "pmid": "33882997",
+    "verifica": "pubmed",
+    "id": "ramirez2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Trigueros V, Lougarre A, Ali-Ahmed D, Rahbé Y, Guillot J, Chavant L, et al. Xerocomus chrysenteron lectin: identification of a new pesticidal protein. Biochim Biophys Acta. 2003;1621(3):292-8.",
+    "anno": "2003",
+    "doi": "10.1016/s0304-4165(03)00098-9",
+    "pmid": "12787928",
+    "verifica": "pubmed",
+    "id": "trigueros2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Birck C, Damian L, Marty-Detraves C, Lougarre A, Schulze-Briese C, Koehl P, et al. A new lectin family with structure similarity to actinoporins revealed by the crystal structure of Xerocomus chrysenteron lectin XCL. J Mol Biol. 2004;344(5):1409-20.",
+    "anno": "2004",
+    "doi": "10.1016/j.jmb.2004.10.007",
+    "pmid": "15561152",
+    "verifica": "pubmed",
+    "id": "birck2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Damian L, Fournier D, Winterhalter M, Paquereau L. Determination of thermodynamic parameters of Xerocomus chrysenteron lectin interactions with N-acetylgalactosamine and Thomsen-Friedenreich antigen by isothermal titration calorimetry. BMC Biochem. 2005;6:11.",
+    "anno": "2005",
+    "doi": "10.1186/1471-2091-6-11",
+    "pmid": "15929788",
+    "verifica": "pubmed",
+    "id": "damian2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Francis F, Marty-Detraves C, Poincloux R, Baricault L, Fournier D, Paquereau L. Fungal lectin, XCL, is internalized via clathrin-dependent endocytosis and facilitates uptake of other molecules. Eur J Cell Biol. 2003;82(10):515-22.",
+    "anno": "2003",
+    "doi": "10.1078/0171-9335-00338",
+    "pmid": "14629119",
+    "verifica": "pubmed",
+    "id": "francis2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Heleno SA, Barros L, Martins A, Queiroz MJRP, Santos-Buelga C, Ferreira ICFR. Phenolic, polysaccharidic, and lipidic fractions of mushrooms from northeastern Portugal: chemical compounds with antioxidant properties. J Agric Food Chem. 2012;60(18):4634-40.",
+    "anno": "2012",
+    "doi": "10.1021/jf300739m",
+    "pmid": "22515547",
+    "verifica": "pubmed",
+    "id": "heleno2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Steglich W, Furtner W, Prox A. [New pulvinic acid derivatives from Xerocomus chrysenteron (Bull. ex St. Amans) Quel. and studies on the question of the occurrence of anthraquinone pigments in boletaceae]. Z Naturforsch B. 1968;23(8):1044-50 (titolo in tedesco; abstract non disponibile).",
+    "anno": "1968",
+    "pmid": "4388126",
+    "verifica": "pubmed",
+    "id": "steglich1968"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Marty-Detraves C, Francis F, Baricault L, Fournier D, Paquereau L. Inhibitory action of a new lectin from Xerocomus chrysenteron on cell-substrate adhesion. Mol Cell Biochem. 2004;258(1-2):49-55.",
+    "anno": "2004",
+    "doi": "10.1023/b:mcbi.0000012835.08001.8f",
+    "pmid": "15030169",
+    "verifica": "pubmed",
+    "id": "marty2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jaber K, Francis F, Paquereau L, Fournier D, Haubruge E. Effect of a fungal lectin from Xerocomus chrysenteron (XCL) on the biological parameters of aphids. Commun Agric Appl Biol Sci. 2007;72(3):629-38.",
+    "anno": "2007",
+    "pmid": "18399496",
+    "verifica": "pubmed",
+    "id": "jaber2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sarikurkcu C, Tepe B, Yamac M. Evaluation of the antioxidant activity of four edible mushrooms from the Central Anatolia, Eskisehir - Turkey: Lactarius deterrimus, Suillus collitinus, Boletus edulis, Xerocomus chrysenteron. Bioresour Technol. 2008;99(14):6651-5.",
+    "anno": "2008",
+    "doi": "10.1016/j.biortech.2007.11.062",
+    "pmid": "18178083",
+    "verifica": "pubmed",
+    "id": "sarikurkcu2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sychrová H, Tichá M, Kocourek J. Studies on lectins. LIX. Isolation and properties of lectins from fruiting bodies of Xerocomus chrysenteron and Lactarius lignyotus. Can J Biochem Cell Biol. 1985;63(7):700-4.",
+    "anno": "1985",
+    "doi": "10.1139/o85-087",
+    "pmid": "4041966",
+    "verifica": "pubmed",
+    "id": "sychrova1985"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Komárek M, Chrastný V, Stíchová J. Metal/metalloid contamination and isotopic composition of lead in edible mushrooms and forest soils originating from a smelting area. Environ Int. 2007;33(5):677-84.",
+    "anno": "2007",
+    "doi": "10.1016/j.envint.2007.02.001",
+    "pmid": "17346793",
+    "verifica": "pubmed",
+    "id": "komarek2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Demková L, Árvay J, Hauptvogl M, Michalková J, Šnirc M, Harangozo Ľ, et al. Mercury Content in Three Edible Wild-Growing Mushroom Species from Different Environmentally Loaded Areas in Slovakia: An Ecological and Human Health Risk Assessment. J Fungi (Basel). 2021;7(6):434.",
+    "anno": "2021",
+    "doi": "10.3390/jof7060434",
+    "pmid": "34072596",
+    "verifica": "pubmed",
+    "id": "demkova2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Šíma J, Křížek M, Šišková I, Rokos L, Krejsa J, Šeda M. Accumulation Patterns of Nitrates, Chlorides, and Fluorides in Fruiting Bodies of Selected Macroscopic Fungi. Chem Biodivers. 2026 (volume e pagine da-verificare).",
+    "anno": "2026",
+    "doi": "10.1002/cbdv.71529",
+    "pmid": "42531185",
+    "verifica": "pubmed",
+    "id": "sima2026"
   }
 ]

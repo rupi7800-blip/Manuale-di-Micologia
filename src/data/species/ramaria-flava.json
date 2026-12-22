@@ -1,0 +1,174 @@
+{
+  "nomeScientifico": "Ramaria flava",
+  "autoreTassonomico": "da verificare",
+  "famiglia": "da verificare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Attenzione al nome quasi omonimo Ramaria flavo-brunnescens: è una specie diversa, tossica per bovini, ovini ed equini in Sud America, e i suoi dati non sono attribuiti a R. flava. Anche i casi di intossicazione di R. rufescens e del genere Ramaria in generale non riguardano questa specie. Autore e famiglia di R. flava non sono riportati nei riassunti letti.",
+  "fontiNota": [
+    "scheid2022",
+    "sallis2000",
+    "kommers1995"
+  ],
+  "sintesi": "Fungo corallo giallo descritto come commestibile negli studi turchi e cinesi; manca ogni uso tradizionale. Dati preclinici in provetta: l'estratto etanolico frena la proliferazione di cellule di tumore al seno MDA-MB-231 (IC50 66,54 µg/mL), estratti acquosi sono tra i più citotossici su cellule HepG2 tra sei funghi, e un polisaccaride decolorato ha effetto prebiotico in provetta. Nessuno studio sull'uomo né sull'animale. La tossicità intrinseca di R. flava non è documentata: i casi riguardano altre specie. Un lavoro sul Messico stima un rischio cancerogeno da cromo per l'ingestione.",
+  "ecologia": {
+    "habitat": "Non documentato per R. flava nei riassunti letti.",
+    "substrato": "Non documentato per R. flava.",
+    "distribuzione": "Fungo raccolto in Turchia secondo gli studi letti; area geografica non indicata nei riassunti degli studi chimici; ingestione valutata in Messico (Hidalgo).",
+    "coltivazione": "Non riportata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi e di estratti fenolici."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; R. flava è descritta solo come commestibile e come materia di studi di valore nutrizionale.",
+    "Oncologia: solo citotossicità di estratti in provetta; nessuno studio sull'animale né sull'uomo.",
+    "Studi sull'uomo e sull'animale: nessuno. Nomi comuni, autore, famiglia e habitat: non confermati.",
+    "Sicurezza: nessuna tossicità documentata per R. flava; non è stata eseguita una ricerca dedicata sulle interazioni."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride decolorato (DRFP)",
+        "classe": "Polisaccaridi",
+        "note": "101,68 kDa; glucosio, galattosio, mannosio, fucosio, xilosio, ramnosio, arabinosio e acido glucuronico in rapporto molare 40,61:26,97:17,72:7,78:6,31:0,11:0,06:0,44. In un tratto gastrointestinale simulato il 98,76% non è digerito e stimola la crescita di Lactobacillus rhamnosus.",
+        "fonti": [
+          "zhou2022-35933693"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Estratto etanolico e frazioni",
+        "classe": "Estratti fenolici",
+        "note": "Fenoli totali da 6,66 a 61,01 mg equivalenti di acido gallico per g di peso secco nelle quattro frazioni; tre composti fenolici identificati nella frazione acquosa (non nominati nel riassunto).",
+        "fonti": [
+          "liu2013"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Un estratto etanolico frena la proliferazione di cellule MDA-MB-231 e ha attività antiossidante. Nessun bersaglio molecolare identificato; marcatori misurati: vitalità cellulare (MTT) e cattura di radicali. Modello: provetta (estratto).",
+        "fonti": [
+          "liu2013"
+        ]
+      },
+      {
+        "testo": "Estratti esanici, in acetato di etile e metanolici riducono la migrazione di cellule tumorali; il riassunto descrive anche un effetto come induttore negativo dell'apoptosi, formulazione da chiarire. Nessun bersaglio molecolare identificato. Modello: provetta (estratti).",
+        "fonti": [
+          "sebin2023"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride decolorato non è digerito nel tratto gastrointestinale simulato e stimola la crescita di Lactobacillus rhamnosus (effetto prebiotico). Nessun bersaglio molecolare identificato. Modello: provetta (fermentazione simulata).",
+        "fonti": [
+          "zhou2022-35933693"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico su linee tumorali: IC50 di 66,54 µg/mL su MDA-MB-231 e inibizione del 71,66% a 200 µg/mL; attività antiossidante con IC50 5,86 µg/mL (DPPH) e 18,08 µg/mL (radicale OH) per la frazione acquosa; attività antibiotica moderata.",
+        "fonti": [
+          "liu2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Sei funghi commestibili su cellule HepG2: gli estratti acquosi di R. flava sono tra i più citotossici; estratti acquosi e metanolici hanno i migliori risultati DPPH (potere riducente più alto negli estratti metanolici, EC50 1,65 mg/mL).",
+        "fonti": [
+          "sadi2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti esanici, in acetato di etile e metanolici efficaci su cellule tumorali a dosi basse (sotto 45,0-99,6 µg/mL) con riduzione della migrazione cellulare. Linee cellulari e numeri non riportati nel riassunto.",
+        "fonti": [
+          "sebin2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici a 500 µg/mL: attività antiossidante DPPH 80,38%, superiore a BHT e alfa-tocoferolo, e buona cattura del superossido. In dieci funghi del Mar Nero turco, miglior cattura del superossido (EC50 0,18 µg/mL).",
+        "fonti": [
+          "ozen2011",
+          "ozen2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaride decolorato: fermentazione prebiotica in provetta; nessun dato sull'animale o sull'uomo.",
+        "fonti": [
+          "zhou2022-35933693"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti citotossici su linee tumorali (MDA-MB-231, HepG2) in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "liu2013",
+          "sadi2016",
+          "sebin2023"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo né sull'animale.",
+      "Dati su estratti e su un polisaccaride in provetta.",
+      "Molti riassunti citano R. flava solo in un elenco, senza valori propri.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Descritta come commestibile; nessuna tossicità documentata per la specie. Non confondere con R. flavo-brunnescens, tossica per il bestiame.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con Ramaria flavo-brunnescens, specie diversa tossica per bovini, ovini ed equini in Sud America: lesioni ulcerative e gangrenose di pelle, lingua ed esofago, perdita di peli sulla coda; in pecore la dose minima tossica riportata è 150 g/kg di peso corporeo. Non sono dati su R. flava.",
+        "fonti": [
+          "scheid2022",
+          "sallis2000",
+          "kommers1995"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Un lavoro sul Messico (Hidalgo) valuta un'alta probabilità di danno cancerogeno per l'ingestione di R. flava e di altre quattro specie contaminate da cromo; i valori numerici non sono stati letti.",
+        "fonti": [
+          "delucio2025"
+        ]
+      }
+    ],
+    "note": "Casi di intossicazione umana sono riportati per altre specie (R. rufescens in Cina, con Amanita franchetii) e per il genere Ramaria in Messico senza specie: non sono attribuiti a R. flava. Non sono stati trovati casi umani per R. flava."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli"
+  ],
+  "slug": "ramaria-flava"
+}

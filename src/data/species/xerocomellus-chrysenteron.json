@@ -1,0 +1,232 @@
+{
+  "nomeScientifico": "Xerocomellus chrysenteron",
+  "autoreTassonomico": "(Bull.) Šutara",
+  "famiglia": "Boletaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Xerocomus chrysenteron",
+      "nota": "Forma storica molto usata negli studi sulla lectina e in molti studi moderni."
+    },
+    {
+      "nome": "Boletus chrysenteron",
+      "nota": "Nome usato in uno studio del 2011 per la stessa specie; la sinonimia è coerente con il basionimo Bull. citato in un altro lavoro."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "red cracking bolete"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il complesso X. chrysenteron è monofiletico ma contiene più specie indipendenti (tra cui X. cisalpinus, X. pruinatus, X. dryophilus), distinte per spore e ife dell'epidermide del cappello: i dati degli studi possono riguardare entità diverse. Nel gruppo della California sono state trovate specie affini, non certamente la stessa. Alcuni dati sul cadmio riguardano X. chrysenteron e X. subtomentosus insieme.",
+  "fontiNota": [
+    "peintner2003",
+    "orihara2010",
+    "rusin2025"
+  ],
+  "sintesi": "Boleto ectomicorrizico dell'Europa centrale, commestibile in Europa ma ritenuto non commestibile dai locali in Messico. È noto per la lectina XCL, studiata in provetta e su insetti: tossica per afidi e moscerini, ha attività antiproliferativa debole su linee tumorali. Estratti hanno attività antiossidante. Accumula cadmio, piombo, mercurio, arsenico, rame, nitrati e cloruri, in particolare in aree industriali. Nello studio di Berna 7 intossicazioni su 51 erano da questo fungo, con sintomi gastrointestinali e nessun decesso. Nessuno studio clinico.",
+  "ecologia": {
+    "habitat": "Ectomicorrizico con alberi forestali (faggio, Pinus tabulaeformis); cresce in foreste miste.",
+    "substrato": "Suolo forestale; nei riassunti non è descritta una preferenza precisa.",
+    "distribuzione": "Europa centrale e orientale (Repubblica Ceca, Slovacchia, Polonia, Ucraina, Svizzera), Turchia, Portogallo; in Messico citato come fungo non commestibile locale.",
+    "coltivazione": "Non riportata: raccolta selvatica."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Cappello e gambo analizzati separatamente per i metalli; fonte della lectina XCL."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "A La Malintzi (Tlaxcala, Messico) gli informatori locali lo citano come insetticida e lo classificano non commestibile; il secondo uso più citato è medicinale, ma forma, preparazione e disturbo trattato non sono nel riassunto (certezza bassa). In Europa è un fungo commestibile; uno studio ucraino lo classifica come culinario-medicinale, classificazione moderna senza uso documentato (certezza bassa).",
+      "usi": [],
+      "fonti": [
+        "ramirez2021",
+        "grodzinskaya2019"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico cinese, giapponese, coreano, ayurvedico, europeo storico o russo; solo l'indagine etnomicologica messicana.",
+    "Oncologia: solo l'effetto antiproliferativo della lectina in provetta; nessuno studio sull'animale con tumore né sull'uomo.",
+    "Studi sull'uomo: nessuno studio clinico; solo una serie retrospettiva di intossicazioni.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati. Famiglia: da confermare.",
+    "Derivati dell'acido pulvinico isolati nel 1968: riassunto non disponibile, nessun dato su struttura o attività."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "lectine",
+        "nome": "Lectina XCL",
+        "classe": "Lectine",
+        "note": "Circa 15 kDa, tetramerica, con struttura simile alle actinoporine (tossine che formano pori). Lega la N-acetilgalattosammina (Kd 5,2 µM) e, con affinità maggiore, l'antigene di Thomsen-Friedenreich Galbeta1-3GalNAc (Kd 0,94 µM). Tossica per insetti; entra nelle cellule per endocitosi dipendente da clatrina e aumenta l'assorbimento di altre molecole. Dati in provetta e su insetti.",
+        "fonti": [
+          "trigueros2003",
+          "birck2004",
+          "damian2005",
+          "francis2003"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Polifenoli totali",
+        "classe": "Polifenoli",
+        "note": "Tra i cinque funghi con più di 100 mg/100 g di peso fresco in uno studio (come Boletus chrysenteron); la frazione fenolica ha tra i valori più alti di cattura dei radicali in provetta.",
+        "fonti": [
+          "witkowska2011",
+          "heleno2012"
+        ]
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Derivati dell'acido pulvinico",
+        "classe": "Pigmenti",
+        "note": "Isolati nel 1968; riassunto non disponibile, nessun dato su struttura o attività.",
+        "fonti": [
+          "steglich1968"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La lectina XCL inibisce la proliferazione di fibroblasti NIH-3T3 e di cellule HeLa alterando adesione cellulare e citoscheletro di actina; non interferisce con il ciclo cellulare e non induce apoptosi. Bersagli molecolari: glicani di superficie (N-acetilgalattosammina e antigene di Thomsen-Friedenreich Galbeta1-3GalNAc). Su nove linee tumorali l'attività antiproliferativa è debole. Modello: provetta (lectina purificata, non il fungo intero).",
+        "fonti": [
+          "marty2004",
+          "sabotic2025",
+          "damian2005"
+        ]
+      },
+      {
+        "testo": "Negli afidi Myzus persicae la lectina XCL aumenta la mortalità (LC50 0,46 mg/mL a 24 ore) e la tossicità è ridotta da galattosio e N-acetilgalattosammina; è tossica anche per Drosophila. Bersagli molecolari: glicani riconosciuti dalla lectina. Modello: insetti (lectina purificata).",
+        "fonti": [
+          "jaber2007",
+          "trigueros2003"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio retrospettivo di Berna su 51 intossicazioni da funghi in 17 anni: 7 erano per X. chrysenteron (4 in un unico gruppo); sintomi gastrointestinali nell'86% dei casi totali, nessun decesso. Non è uno studio clinico di efficacia.",
+        "fonti": [
+          "keller2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Lectina XCL: inibisce la proliferazione di NIH-3T3 e HeLa alterando adesione e citoscheletro, senza apoptosi; su nove linee tumorali ha attività antiproliferativa debole, inferiore a quella di altre lectine di confronto.",
+        "fonti": [
+          "marty2004",
+          "sabotic2025"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici con attività antiossidante in più saggi, ma non tra le più forti nel confronto con Lactarius deterrimus e Boletus edulis; la frazione fenolica ha tra i valori più alti di cattura dei radicali.",
+        "fonti": [
+          "sarikurkcu2008",
+          "heleno2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "La lectina agglutina eritrociti umani in modo non specifico (concentrazione limite 15 µg/mL) e l'attività non è inibita dagli zuccheri semplici.",
+        "fonti": [
+          "sychrova1985"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Afidi Myzus persicae in dieta artificiale: la lectina XCL aumenta la mortalità (LC50 0,46 mg/mL e LC90 6,02 mg/mL a 24 ore). Dato su insetti, non su mammiferi.",
+        "fonti": [
+          "jaber2007"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "La lectina XCL ha attività antiproliferativa debole su linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "marty2004",
+          "sabotic2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico.",
+      "I dati sulla lectina riguardano una proteina purificata, non il fungo.",
+      "I dati possono riguardare entità diverse del complesso X. chrysenteron.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Commestibile in Europa ma ritenuto non commestibile in Messico; accumula metalli, nitrati e cloruri e ha causato intossicazioni gastrointestinali.",
+    "controindicazioni": [
+      {
+        "testo": "Raccolta in aree industriali o inquinate: accumula cadmio, piombo, mercurio, arsenico e rame più di altri funghi; in uno studio polacco gli autori raccomandano di evitare le specie che accumulano molti elementi e di scegliere le aree di raccolta.",
+        "fonti": [
+          "svoboda2000",
+          "komarek2007",
+          "rusin2025"
+        ]
+      },
+      {
+        "testo": "Uno studio slovacco valuta che il consumo di queste specie, per il mercurio e per il gruppo di tre specie, rappresenti una minaccia per adulti e bambini; non ci sono dati specifici sui bambini per questa specie.",
+        "fonti": [
+          "demkova2021"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Intossicazione con sintomi gastrointestinali: 7 casi su 51 a Berna, nessun decesso.",
+        "fonti": [
+          "keller2018"
+        ]
+      },
+      {
+        "testo": "Cadmio: in Polonia, X. chrysenteron e X. subtomentosus (valori combinati) hanno concentrazioni mediane fino a 3,53 mg/kg di peso fresco in aree industriali, con quoziente di rischio fino a 9,01 con 96 g al giorno; in un'area di fonderia fino a 20 mg/kg di sostanza secca; fino a 55 mg/kg di cadmio e 165 mg/kg di piombo in tre specie, X. chrysenteron compresa, oltre i limiti di legge.",
+        "fonti": [
+          "rusin2025",
+          "svoboda2000",
+          "komarek2007"
+        ]
+      },
+      {
+        "testo": "Nitrati fino a 3200 mg/kg e cloruri fino a 8200 mg/kg di sostanza secca, con fattore di bioconcentrazione 130 per i cloruri.",
+        "fonti": [
+          "sima2026"
+        ]
+      },
+      {
+        "testo": "La lectina XCL è tossica per gli insetti e antiproliferativa su cellule di mammifero in provetta; la tossicità per l'uomo non è stata studiata.",
+        "fonti": [
+          "jaber2007",
+          "marty2004"
+        ]
+      }
+    ],
+    "note": "Mercurio: 300 g al giorno per una settimana danno 0,0168-0,1323 mg di mercurio, ben sotto il limite settimanale provvisorio per il mercurio inorganico (stima di esposizione, non dato clinico). Radiocesio: in uno studio di Kiev i livelli sono ritenuti sicuri, senza valore numerico per questa specie."
+  },
+  "termini": [
+    "lectine",
+    "fenoli",
+    "pigmenti-fungini"
+  ],
+  "slug": "xerocomellus-chrysenteron"
+}

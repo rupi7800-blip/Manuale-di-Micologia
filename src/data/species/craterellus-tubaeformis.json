@@ -1,0 +1,209 @@
+{
+  "nomeScientifico": "Craterellus tubaeformis",
+  "autoreTassonomico": "(Fr.) Quél.",
+  "famiglia": "Hydnaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Cantharellus tubaeformis",
+      "nota": "Combinazione nel genere Cantharellus usata in molti titoli; l'equivalenza è dedotta dal confronto dei titoli, non da una fonte tassonomica dedicata."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "funnel chanterelle",
+      "winter chanterelle"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Due studi suggeriscono che sotto il nome C. tubaeformis ci siano più specie in Nord America e in Europa; C. lutescens è trattato come specie distinta e non è incluso. La famiglia è dedotta da un lavoro sul genere Craterellus che non cita questa specie: va confermata.",
+  "fontiNota": [
+    "trappe2004",
+    "zhou2011",
+    "zhang2022-35903463"
+  ],
+  "sintesi": "Cantarello invernale, fungo ectomicorrizico molto raccolto in Svezia e Norvegia, dove è diffuso dalla fine degli anni Settanta; non è un fungo medicinale. Esiste un solo studio sull'uomo, piccolo: 27 adulti con vitamina D bassa, per 3 settimane, hanno ricevuto 14 µg al giorno di vitamina D2 da funghi liofilizzati e la 25(OH)D nel sangue è salita quanto con l'integratore. Un estratto etanolico riduce monossido di azoto e IL-6 in cellule in provetta. Il rischio documentato è la confusione con Cortinarius rubellus (orellanina) e la contaminazione da metalli e radionuclidi, che dipende dal luogo di raccolta.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico; in Oregon associato a Tsuga heterophylla e con micorrize anche su Pseudotsuga menziesii e Picea sitchensis; in una piantagione di abete rosso delle Alpi bavaresi è più abbondante negli orizzonti minerali del suolo.",
+    "substrato": "Legno morto grosso e ben decomposto: substrato dell'88% dei corpi fruttiferi nello studio in Oregon.",
+    "distribuzione": "Emisfero Nord: Nord America ed Europa; tra i funghi selvatici più abbondanti in Finlandia; molto raccolto in Svezia e Norvegia.",
+    "coltivazione": "Non riportata nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Consumato come alimento; fonte di polisaccaridi della parete cellulare e di beta-glucani."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "europea",
+      "sintesi": "Fungo commestibile oggi molto popolare in Svezia e Norvegia, diffuso dai raccoglitori urbani dalla fine degli anni Settanta e considerato facile da riconoscere, raccogliere e preparare (studio etnomicologico qualitativo su giornali d'archivio e questionario del 2017 a 100 rispondenti; certezza media). Nelle società agricole preindustriali di Norvegia e Svezia non veniva raccolto né mangiato, nemmeno durante le carestie, nonostante le autorità ne incoraggiassero la raccolta dal XVIII secolo: nessun uso alimentare tradizionale documentato prima dell'era moderna.",
+      "usi": [],
+      "fonti": [
+        "svanberg2025"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale né testo classico nei riassunti letti; solo uso alimentare moderno scandinavo.",
+    "Oncologia: nessuno studio clinico; le attività antitumorali in provetta dei riassunti letti sono attribuite ad altre specie.",
+    "Studi sull'uomo: uno solo, piccolo (27 persone, 3 settimane), con esito di laboratorio e non clinico.",
+    "Studi sull'animale: nessuno trovato. Nomi comuni in italiano, cinese e giapponese: non confermati.",
+    "Famiglia: dedotta, da confermare. Alcune ricerche (antitumorale, avvelenamento, tradizione) hanno dato risultati generici non letti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi della parete cellulare",
+        "classe": "Polisaccaridi",
+        "note": "In carpofori selvatici finlandesi: con estrazione in acqua calda alfa-mannani e galattani legati a proteine; con estrazione alcalina beta-glucani acidi ramificati; l'estrazione con KOH al 25% dà polisaccaridi di peso molecolare minore e minore stabilità termica. Dati chimici, non attività biologiche.",
+        "fonti": [
+          "beltrame2019"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucani estratti con acqua pressurizzata (80-240 °C)",
+        "classe": "Beta-glucani",
+        "note": "Resa di estrazione superiore al 62% a 210 °C o più; massimo di beta-glucani alle temperature più alte; capacità antiossidante in provetta massima a 170 °C.",
+        "fonti": [
+          "rodriguezseoane2018"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ergocalciferolo (vitamina D2) dai funghi liofilizzati",
+        "classe": "Vitamina",
+        "note": "I funghi liofilizzati forniscono 14 µg al giorno di ergocalciferolo, assorbito dall'uomo.",
+        "fonti": [
+          "outila1999"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido cibarico e acido 10-idrossi-8-decenoico",
+        "classe": "Acidi grassi derivati",
+        "note": "Formati nei corpi fruttiferi in risposta a ferite (anche in C. cibarius); attività antimicrobica e citotossica molto deboli; il secondo è un debole mutageno diretto nel test di Ames, il primo è inattivo.",
+        "fonti": [
+          "anke1996"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Aromi volatili, amminoacidi liberi e 5'-nucleotidi",
+        "classe": "Composti di aroma e gusto",
+        "note": "Aldeidi e chetoni contribuiscono all'odore; il 5'-GMP compare solo dopo cottura sous vide. Nessun dato su attività biologica.",
+        "fonti": [
+          "aisala2019",
+          "manninen2018",
+          "rotolapukkila2019"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Un estratto etanolico riduce monossido di azoto e IL-6, ma non TNF-alfa, in cellule RAW264.7 stimolate con LPS. Nessun bersaglio molecolare identificato; marcatori misurati: NO e IL-6. Modello: provetta (estratto, composti attivi non identificati).",
+        "fonti": [
+          "ocallaghan2015"
+        ]
+      },
+      {
+        "testo": "La vitamina D2 contenuta nei funghi liofilizzati è assorbita e aumenta la 25-idrossivitamina D nel sangue in modo simile all'integratore. Modello: uomo (studio piccolo; effetto della vitamina D2 contenuta, non di altri componenti).",
+        "fonti": [
+          "outila1999"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato su 27 adulti con 25(OH)D nel sangue inferiore a 60 nmol/L (media 38,5), tre gruppi da 9, per 3 settimane: funghi con 14 µg al giorno di vitamina D2 a pranzo, integratore da 14 µg al giorno, o nessuna integrazione. Rispetto al gruppo senza integrazione, aumento significativo con i funghi (P=0,032) e con l'integratore (P=0,004); nessuna differenza significativa tra funghi e integratore (P=0,317). Campione piccolo, controllo breve, esito di laboratorio e non clinico.",
+        "fonti": [
+          "outila1999"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti etanolici e in acqua calda di 27 funghi selvatici irlandesi su cellule RAW264.7 con LPS: gli estratti etanolici di C. tubaeformis (tra i cinque selezionati) riducono NO e IL-6 senza ridurre TNF-alfa.",
+        "fonti": [
+          "ocallaghan2015"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estrazione con acqua pressurizzata: attività antiossidante massima a 170 °C, massima resa di beta-glucani a 210 °C o più; valori di attività non riportati nel riassunto.",
+        "fonti": [
+          "rodriguezseoane2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Quattro funghi commestibili (incluso C. tubaeformis): le attività antiossidanti e antitumorali (HT-29, HepG2, HeLa) sono attribuite a due altre specie; per C. tubaeformis il riassunto non riporta valori di attività antitumorale.",
+        "fonti": [
+          "deveci2024"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un solo studio randomizzato piccolo (27 persone, 3 settimane) mostra che la vitamina D2 contenuta nei funghi liofilizzati aumenta la 25(OH)D come l'integratore; esito di laboratorio, non clinico.",
+        "fonti": [
+          "outila1999"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio sull'uomo, piccolo e breve.",
+      "Il risultato riguarda la vitamina D2 contenuta, non altri componenti del fungo.",
+      "Nessuno studio sull'animale; dati in provetta su estratti.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Commestibile e molto consumato; il rischio documentato è la confusione con un fungo mortale e la contaminazione da metalli e radionuclidi, variabile con il luogo di raccolta.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con Cortinarius rubellus: un riassunto riporta che il consumo involontario dopo la confusione con funghi commestibili come Cantharellus tubaeformis ha causato diversi decessi; l'orellanina è una nefrotossina. Numero dei casi e sintomi non sono nel riassunto.",
+        "fonti": [
+          "herrmann2012"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "L'acido 10-idrossi-8-decenoico, presente nei corpi fruttiferi, è un debole mutageno diretto nel test di Ames: dato in provetta, di rilevanza clinica incerta.",
+        "fonti": [
+          "anke1996"
+        ]
+      },
+      {
+        "testo": "Radioattività: tra le specie con livelli relativamente alti di cesio-137 e cesio-134 dopo Chernobyl; per il potassio-40 gli autori concludono che la dose da consumo non è un rischio tossicologico.",
+        "fonti": [
+          "ruckert1987",
+          "melgar2021"
+        ]
+      }
+    ],
+    "note": "Non sono documentati effetti avversi clinici dell'assunzione. Metalli: in un'indagine turca alcuni funghi commestibili superano i limiti di piombo, ma il riassunto non dice se tra questi c'è C. tubaeformis. Nella cucina polacca i Cantharellus sono sbollentati o messi in salamoia, trattamenti che riducono alcalini e radiocesio (il riassunto non dice che si tratti di questa specie)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "metaboliti-fungini"
+  ],
+  "slug": "craterellus-tubaeformis"
+}

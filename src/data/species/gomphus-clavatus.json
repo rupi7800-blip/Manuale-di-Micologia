@@ -1,0 +1,184 @@
+{
+  "nomeScientifico": "Gomphus clavatus",
+  "autoreTassonomico": "(Pers.) Gray",
+  "famiglia": "Gomphaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Gli studi su altre specie del genere (G. floccosus, G. purpuraceus, G. matijun, G. luteolus) non sono attribuiti a questa specie. La famiglia deriva dalle parole chiave di un solo riassunto e va confermata.",
+  "fontiNota": [
+    "zan2026"
+  ],
+  "sintesi": "Fungo selvatico commestibile, raccolto in Turchia, Corea, India e Messico, dove nella comunità zapoteca di Oaxaca è risultato il più gradito. Dati preclinici su polisaccaridi: in topi invecchiati con D-galattosio un polisaccaride aumenta gli enzimi antiossidanti e migliora apprendimento e memoria con attivazione di AMPK, SIRT1 e PGC-1alfa; un altro ha attività antiossidante e induce apoptosi in cellule HepG2. Un estratto diclorometanico è citotossico su linee tumorali. Nessuno studio sull'uomo. Il rischio documentato è il cadmio.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Non riportato nei riassunti letti.",
+    "distribuzione": "Raccolte in Turchia (provincia di Muğla), Corea (primo ritrovamento nei Parchi nazionali di Seoraksan e Odaesan, 2006), India (Darma Valley, Himalaya del Kumaun) e Messico (Oaxaca).",
+    "coltivazione": "Non riportata: raccolta selvatica."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi, steroli e acidi grassi; alimento."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo selvatico commestibile: nell'indagine con 95 questionari tra gli zapotechi di Oaxaca (Messico) è risultato il più gradito e il più alto nell'indice di uso alimentare multifunzionale; preparazione e dose non riportate (certezza media). Nessun uso medicinale tradizionale specifico nei riassunti letti.",
+      "usi": [],
+      "fonti": [
+        "garibay2007"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale né testo classico nei riassunti letti.",
+    "Oncologia: solo citotossicità in provetta di estratti e composti; nessuno studio sull'animale con tumore né sull'uomo.",
+    "Studi sull'uomo: nessuno. Dosi e numero di animali dello studio sul topo non riportati nel riassunto.",
+    "Nomi comuni in tutte le lingue e sinonimi: non confermati. Habitat e substrato non documentati.",
+    "Letteratura scarsa: solo 8 articoli trovati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride GPF (112,0 kDa)",
+        "classe": "Polisaccaridi",
+        "note": "Molto ramificato (grado di ramificazione 48,85%); mannosio, galattosio, arabinosio, xilosio e glucosio in rapporto molare 3,2:1,9:1,6:1,2:1,0.",
+        "fonti": [
+          "zhang2023-37414316"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride GCG-1 (circa 50 kDa)",
+        "classe": "Polisaccaridi",
+        "note": "Eteropolisaccaride di beta-D-glucopiranosio e alfa-D-galattopiranosio in rapporto 3:2, con catena principale (1→4)-beta-D-glucopiranosio e rami in O-6.",
+        "fonti": [
+          "ding2015"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo perossido e altri derivati dell'ergosterolo",
+        "classe": "Steroli",
+        "note": "Isolati dall'estratto metanolico; l'ergosterolo perossido ha IC50 di 35,8 µM su MCF-7 e 30,6 µM su PC-3.",
+        "fonti": [
+          "makropoulou2012"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acidi grassi e loro esteri metilici",
+        "classe": "Lipidi",
+        "note": "Identificati nell'estratto diclorometanico, che è il più citotossico.",
+        "fonti": [
+          "makropoulou2012"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride GPF, in topi invecchiati con D-galattosio, aumenta SOD, catalasi, GSH-Px e capacità antiossidante totale, riduce la malondialdeide e migliora apprendimento e memoria. Bersagli molecolari: via AMPK, con aumento di SIRT1 e PGC-1alfa. Marcatori misurati: SOD, catalasi, GSH-Px, malondialdeide. Modello: topo (polisaccaride, dose e numero di animali non riportati).",
+        "fonti": [
+          "zhang2023-37414316"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride GCG-1 ha forte attività di cattura dei radicali liberi e induce apoptosi in cellule HepG2 variando l'espressione di geni di riferimento. Nessun bersaglio molecolare identificato. Modello: provetta (polisaccaride).",
+        "fonti": [
+          "ding2015"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi invecchiati con D-galattosio trattati con il polisaccaride GPF: aumento di SOD, catalasi, GSH-Px e capacità antiossidante totale, riduzione della malondialdeide nel siero e nel cervello, migliori apprendimento e memoria. Dose e numero di animali non riportati.",
+        "fonti": [
+          "zhang2023-37414316"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Eteropolisaccaride GCG-1: cattura dei radicali liberi paragonabile, secondo gli autori, a vitamina C e BHT; apoptosi in cellule HepG2. Dati quantitativi non riportati.",
+        "fonti": [
+          "ding2015"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti a polarità crescente di funghi selvatici: il metanolico ha il massimo potere antiossidante (45,5% di inibizione DPPH a 3 mg/mL); il diclorometanico la massima citotossicità (IC50 55,3 µg/mL su MCF-7 e 49,0 µg/mL su PC-3). Nove composti isolati, tra cui quattro derivati dell'ergosterolo.",
+        "fonti": [
+          "makropoulou2012"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Tra i funghi turchi analizzati è tra quelli con attività antiossidante molto alta, misurata con quattro saggi; nello stesso studio sono misurati i metalli.",
+        "fonti": [
+          "sarikurkcu2015"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride migliora apprendimento e memoria in topi invecchiati con D-galattosio; nessun dato sull'uomo né sul fungo intero.",
+        "fonti": [
+          "zhang2023-37414316"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un estratto e alcuni composti sono citotossici su linee tumorali in provetta; nessun dato sull'animale con tumore né sull'uomo. Non è un'indicazione d'uso.",
+        "fonti": [
+          "makropoulou2012",
+          "ding2015"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dati su polisaccaridi isolati ed estratti, non sul fungo intero.",
+      "Dose e numero di animali non riportati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Commestibile secondo l'uso locale; il rischio documentato è il cadmio.",
+    "controindicazioni": [
+      {
+        "testo": "Cadmio: in campioni turchi (provincia di Muğla) il contenuto di cadmio supera, secondo gli autori, i limiti di assunzione giornaliera (0,071 mg al giorno per un adulto di 60 kg) e il fungo non dovrebbe essere consumato ogni giorno.",
+        "fonti": [
+          "sarikurkcu2015"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Il rischio da metalli dipende dal sito di raccolta e non è generalizzabile. La citotossicità degli estratti è misurata su linee tumorali in provetta e non dice nulla sulla tossicità per l'uomo. Nessun effetto avverso umano documentato. In uno studio sul riconoscimento morfologico di funghi venduti in Meghalaya, riferito a G. floccosus, l'identità era confermata solo in 4 gruppi su 10."
+  },
+  "termini": [
+    "polisaccaridi",
+    "ergosterolo",
+    "metaboliti-fungini"
+  ],
+  "slug": "gomphus-clavatus"
+}
