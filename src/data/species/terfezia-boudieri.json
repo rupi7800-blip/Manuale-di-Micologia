@@ -1,0 +1,259 @@
+{
+  "nomeScientifico": "Terfezia boudieri",
+  "autoreTassonomico": "Chatin",
+  "famiglia": "Pezizaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "desert truffle",
+      "black desert truffle"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "T. boudieri è descritta come un complesso di specie crittiche. T. claveryi, T. pfeilii e Tirmania nivea sono trattate come taxa distinti; molti studi analizzano più tartufi del deserto insieme e quei dati non sono attribuiti a T. boudieri. La scheda di T. claveryi è separata.",
+  "fontiNota": [
+    "alobaydi2020",
+    "sawaya2023",
+    "yaghoubi2021",
+    "fidan2022",
+    "dawood2023",
+    "hammami2023",
+    "dundar2012",
+    "dogan2013a",
+    "dogan2013b",
+    "dogan2018",
+    "ozyurek2014",
+    "bokhary1990",
+    "abdulla2026",
+    "ferdman2009",
+    "satish2022",
+    "kamle2017"
+  ],
+  "sintesi": "Tartufo del deserto commestibile, in simbiosi con piante di Helianthemum, raccolto in Medio Oriente, Turchia e Nord Africa. In Turchia un uso medicinale locale è riferito senza testi storici. Gli studi sono preclinici: estratti inibiscono in provetta la crescita di linee tumorali con induzione di apoptosi, hanno attività antiossidante e antimicrobica e sul ratto proteggono fegato e rene dal paracetamolo; sul topo un estratto migliora la memoria dopo scopolamina. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Cresce spontaneo nel Mediterraneo e in Asia occidentale, a 5-10 cm sotto il suolo; raccolto in gennaio-marzo in Iran.",
+    "substrato": "Micorriza con Cistaceae, soprattutto Helianthemum sessiliflorum; anche ectendomicorriza con Cistus e pino d'Aleppo.",
+    "distribuzione": "Tunisia, Turchia, Iran, Iraq, Arabia Saudita, Algeria e Marocco (luoghi di raccolta degli studi).",
+    "coltivazione": "Inoculazione in laboratorio e in serra con ascospore e micelio; nessuna coltivazione commerciale descritta."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento e materiale per estratti acquosi, metanolici e acetonici."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Solo per studi genetici e di inoculo."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Gli abitanti della Turchia lo usano come alimento e, secondo la credenza popolare, per scopi medicinali; i riassunti non danno forma, dose né preparazione e non citano testi storici. Certezza bassa.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo storico verificato; riferimenti moderni generici all'uso medicinale in Turchia e Medio Oriente.",
+    "Oncologia: solo studi in provetta, anche su più tartufi insieme; nessuno studio sull'animale oncologico né clinico; interazioni con chemioterapici non studiate.",
+    "Studi sull'uomo, allergie, intossicazioni e interazioni: nessuna fonte trovata.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati; «Al-Kamah» indica i tartufi del deserto in generale."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli totali, flavonoidi, tannini",
+        "classe": "Polifenoli",
+        "note": "Fenoli totali 8,45 mg/g in uno studio turco; tannini, alcaloidi e flavonoidi negli estratti acquosi e metanolici.",
+        "fonti": [
+          "dundar2012",
+          "alobaydi2020"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido gallico e miricetina",
+        "classe": "Polifenoli",
+        "note": "Fenoli prevalenti negli estratti acquosi di T. boudieri e Tirmania nivea (acido gallico 33,25%, miricetina 52,91%); dati non separati per specie.",
+        "fonti": [
+          "hammami2023"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "1-octen-3-olo ed esanale",
+        "classe": "Composti volatili",
+        "note": "Principali volatili del corpo fruttifero di T. boudieri e Tirmania nivea.",
+        "fonti": [
+          "kamle2017"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Terpenoidi, fitosteroli e carboidrati",
+        "classe": "Varie",
+        "note": "Presenti in tutti gli estratti testati.",
+        "fonti": [
+          "alobaydi2020"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto acquoso riduce formazione di colonie e migrazione di cellule HCT-116 e Caco-2 (cancro del colon). Nessun bersaglio molecolare identificato; marcatori misurati: aumento di Bax/Bcl-2 e p53, riduzione di ciclina D1 e c-Myc. Modello: provetta, estratto acquoso.",
+        "fonti": [
+          "sawaya2023"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli estratti inibiscono la crescita di linee tumorali (T47D, MCF-7, MDA-MB231, HCT-116, HeLa); l'esano è il più attivo. Nessun bersaglio molecolare identificato; marcatori misurati: apoptosi, riduzione dell'angiogenesi; in splenociti più IFN-γ e IL-2 e meno IL-4. Modello: provetta, estratti.",
+        "fonti": [
+          "alobaydi2020"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Estratti di T. boudieri e T. claveryi riducono l'infiammazione in macrofagi RAW 264.7 stimolati. Nessun bersaglio molecolare identificato; marcatori misurati: ossido nitrico, iNOS, COX-2, TNF-α, IL-6; i microRNA miR-21, miR-146a e miR-155 sono modulati senza dipendere da Nrf2. Modello: provetta; i dati sono delle due specie insieme.",
+        "fonti": [
+          "dawood2023"
+        ]
+      },
+      {
+        "testo": "L'estratto migliora la memoria nel topo con amnesia da scopolamina (400 mg/kg per 21 giorni). Nessun bersaglio molecolare verificato sperimentalmente: l'effetto è attribuito a modulazione colinergica e antiossidante; l'acetilcolinesterasi come bersaglio dell'acido gallico e della miricetina è solo predetta al calcolatore. Modello: topo, estratto.",
+        "fonti": [
+          "smach2025",
+          "hammami2023"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto: estratto acquoso prima e dopo il paracetamolo riduce il danno istologico epatico e renale; gli esami del plasma non variano in modo significativo.",
+        "fonti": [
+          "nouiri2021"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con amnesia da scopolamina: estratto 400 mg/kg per via orale per 21 giorni, migliore memoria nel labirinto di Morris e minore stress ossidativo.",
+        "fonti": [
+          "smach2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti su linee T47D, MCF-7, MDA-MB231, HCT-116 e HeLa: inibizione dose-dipendente della crescita; l'esano è il più attivo.",
+        "fonti": [
+          "alobaydi2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto acquoso su cellule HCT-116 e Caco-2: meno colonie e minore migrazione.",
+        "fonti": [
+          "sawaya2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Nanoparticelle d'argento (20-30 nm) sintetizzate con l'estratto acquoso: citotossicità e azione battericida dipendenti da concentrazione e tempo; linee cellulari non indicate nel passo letto. Dato del prodotto di sintesi, non del fungo.",
+        "fonti": [
+          "yaghoubi2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di più specie di Terfezia: T. boudieri ha la massima attività antiossidante e, con T. claveryi, il massimo effetto protettivo dal danno al DNA da H2O2 nel lievito; MCF-7 e HepG2 sensibili agli estratti metanolici.",
+        "fonti": [
+          "fidan2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antimicrobica: estratto acetonico con MIC 4,8 µg/mL su Candida albicans (e 2,4 µg/mL in un altro studio); estratto cloroformico con MIC 2,4 µg/mL su Streptococcus pyogenes.",
+        "fonti": [
+          "dogan2013a",
+          "dogan2013b"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto acquoso con la massima capacità DPPH (IC50 0,18 mg/mL) e chelazione del ferro (IC50 0,22 mg/mL); dati non separati dalla specie Tirmania nivea.",
+        "fonti": [
+          "hammami2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Saggio antivirale su HSV-1 di estratti di dieci specie, tra cui T. boudieri; il risultato per la specie non è nel riassunto letto.",
+        "fonti": [
+          "dogan2018"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti inibiscono la crescita di linee tumorali umane e inducono apoptosi in provetta; nessuno studio sull'animale oncologico o clinico; nessun dato su chemioterapici. Nessuna indicazione d'uso.",
+        "fonti": [
+          "alobaydi2020",
+          "sawaya2023"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Estratto acquoso protettivo su fegato e rene nel ratto con paracetamolo, senza cambiamenti significativi degli esami del plasma. Nessuno studio sull'uomo.",
+        "fonti": [
+          "nouiri2021"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Memoria migliore nel topo con amnesia da scopolamina; nessuno studio sull'uomo.",
+        "fonti": [
+          "smach2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti studi su più tartufi insieme; specie crittiche non distinte.",
+      "Fonti lette come riassunto; due riassunti troncati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità sull'uomo; l'unico studio di sicurezza è sul ratto e misura un effetto protettivo. Contaminazione microbica e metalli da considerare.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): in tartufi del deserto analizzati in Arabia Saudita, tra cui T. boudieri, predominano muffe Aspergillus e Mucor e sono isolati Bacillus ed E. coli (bokhary1990); in un campione iracheno As 0,02, Cd e Hg sotto il limite di rilevabilità, Pb 0,05, Cu 12,9 mg/kg; le conclusioni sul rischio non sono leggibili nel riassunto troncato (abdulla2026). Rischio di scambio con altri tartufi del deserto e con specie crittiche del complesso (ferdman2009). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "fenoli",
+    "terpenoidi",
+    "metaboliti-fungini"
+  ],
+  "slug": "terfezia-boudieri"
+}

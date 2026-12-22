@@ -1,0 +1,170 @@
+{
+  "nomeScientifico": "Termitomyces eurrhizus",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Lyophyllaceae (dato riferito al genere)",
+  "sinonimi": [
+    {
+      "nome": "Termitomyces eurhizus",
+      "nota": "grafia alternativa nei titoli di più studi; probabile variante ortografica, non una sinonimia tassonomica confermata"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "La tassonomia del genere è confusa. Dati di altre specie di Termitomyces (T. clypeatus, T. fuliginosus, T. schimperi, T. albuminosus, T. robustus) e di ceppi non identificati non sono attribuiti a T. eurrhizus.",
+  "fontiNota": [
+    "ye2019",
+    "tang2026",
+    "paloi2023",
+    "zhangq2026",
+    "sitotaw2020",
+    "mondal2004",
+    "chakraborty2006",
+    "zhang2015-26670230",
+    "falandysz2026"
+  ],
+  "sintesi": "Fungo commestibile selvatico simbionte delle termiti, raccolto in India, Cina, Etiopia e altri Paesi; non coltivato. Gli studi sono preclinici: una frazione di polisaccaridi accelera la guarigione di ulcere gastriche nel topo e inibisce in provetta Leishmania donovani; sono state caratterizzate glucani e un enzima. Non risultano studi sull'uomo né oncologici. Il rischio documentato è l'esposizione al tallio: con una porzione di 100 g fritti il quoziente di rischio è 3,3.",
+  "ecologia": {
+    "habitat": "Simbionte di termiti della sottofamiglia Macrotermitinae, che lo coltivano nei nidi; l'habitat specifico non è descritto.",
+    "substrato": "Per il genere, crescita sul substrato dei nidi di termiti; per la specie da confermare.",
+    "distribuzione": "Riportato in India, Cina, Indonesia, Etiopia; la distribuzione del genere è Africa e Asia.",
+    "coltivazione": "Non trattata nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei polisaccaridi e dell'enzima studiati."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo selvatico commestibile, quarto per preferenza in un'indagine etnomicologica in Etiopia (popolo Menge); nel folklore del popolo Santal (India) i funghi selvatici sono usati come cibo e medicina, ma il riassunto non attribuisce a T. eurrhizus un uso medicinale specifico. Certezza media per l'uso alimentare, bassa per quello medicinale.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale medicinale: nessun riscontro specifico per la specie; testi classici cinesi, kampo, ayurvedici e altri non verificati.",
+    "Oncologia: nessuno studio su T. eurrhizus; i dati antitumorali di T. clypeatus e di ceppi non identificati non sono attribuiti.",
+    "Studi sull'uomo: nessuno specifico per la specie; lo studio controllato su T. fuliginosus non è attribuibile.",
+    "Meccanismi: per i polisaccaridi nessun bersaglio molecolare verificato oltre a quelli riportati.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese; autore tassonomico: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Frazione polisaccaridica idrosolubile (TEps)",
+        "classe": "Polisaccaridi",
+        "note": "Frazione ricca di polisaccaridi con effetto curativo sull'ulcera da indometacina nel topo (20 mg/kg).",
+        "fonti": [
+          "chatterjee2013"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Glucano (1→3)-β-D-glucano insolubile in acqua (TEINS)",
+        "classe": "Polisaccaridi",
+        "note": "Solo glucosio come monosaccaride, con unità ripetitiva (1→3)-β-D-glucosio.",
+        "fonti": [
+          "chakraborty2006"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi PS-I e PS-II",
+        "classe": "Polisaccaridi",
+        "note": "PS-I con legami (1→3) e (1→6) del glucosio; PS-II solo (1→6); estratti in acqua calda.",
+        "fonti": [
+          "mondal2004"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Alfa-galattosidasi termostabile",
+        "classe": "Enzima",
+        "note": "Proteina monomerica di 72 kDa, pH ottimale 5,0 e 60 °C; idrolizza raffinosio e stachiosio.",
+        "fonti": [
+          "zhang2015-26670230"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La frazione polisaccaridica accelera la guarigione dell'ulcera gastrica da indometacina nel topo. Bersagli molecolari: COX-1 e COX-2 (modulazione riportata nel riassunto). Marcatori misurati: mieloperossidasi, citochine con passaggio da pro- ad antinfiammatorie (IL-10). Modello: topo, frazione polisaccaridica (20 mg/kg).",
+        "fonti": [
+          "chatterjee2013"
+        ]
+      },
+      {
+        "testo": "La frazione polisaccaridica idrosolubile riduce la replicazione degli amastigoti intracellulari di Leishmania donovani nei macrofagi. Nessun bersaglio molecolare identificato; marcatori misurati: ossido nitrico e IL-12 indotti; tossicità bassa su splenociti murini. Modello: provetta, concentrazioni non riportate nel riassunto.",
+        "fonti": [
+          "mallick2014"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con ulcera gastrica da indometacina: la frazione polisaccaridica (20 mg/kg) accelera la guarigione istologica, riduce la mieloperossidasi e sposta le citochine verso quelle antinfiammatorie. Numero di animali non riportato nel riassunto.",
+        "fonti": [
+          "chatterjee2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Frazione polisaccaridica su Leishmania donovani in macrofagi: inibizione dose-dipendente degli amastigoti con poca tossicità sulle cellule murine.",
+        "fonti": [
+          "mallick2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Confronto con T. intermedius e T. microcarpus: l'estratto metanolico di T. eurrhizus ha la migliore attività antiossidante e l'estratto in n-esano la migliore inibizione dell'alfa-glucosidasi; attività antibatterica limitata.",
+        "fonti": [
+          "zahida2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Una frazione polisaccaridica accelera la guarigione dell'ulcera gastrica da indometacina nel topo. Nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "chatterjee2013"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Numero di animali e concentrazioni non riportati nei riassunti.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità specifico per la specie. Il rischio documentato è la contaminazione da tallio.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): tallio fino a 20,0 µg/kg di peso fresco in T. eurrhizus; il quoziente di rischio è 3,3 per una porzione di 100 g fritti (falandysz2026), studio di esposizione dietetica e non clinico. Dati di tossicità di altre specie di Termitomyces non sono attribuiti. Rischio di scambio con altre specie del genere rilevante per la tassonomia confusa. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "metaboliti-fungini"
+  ],
+  "slug": "termitomyces-eurrhizus"
+}

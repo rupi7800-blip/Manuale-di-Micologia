@@ -31348,5 +31348,453 @@
     "pmid": "8201314",
     "verifica": "pubmed",
     "id": "dagne1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Ye L, Karunarathna SC, Li H, Xu J, Hyde KD, Mortimer PE. A Survey of Termitomyces (Lyophyllaceae, Agaricales), Including a New Species, from a Subtropical Forest in Xishuangbanna, China. Mycobiology. 2019;47(4):391-400.",
+    "anno": "2019",
+    "doi": "10.1080/12298093.2019.1682449",
+    "pmid": "32010460",
+    "verifica": "pubmed",
+    "id": "ye2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang Q, Lu Y, Chen Y, Li F, Yang J, Han L, et al. Volatile and non-volatile organic compounds synergistically determine quality in Termitomyces eurhizus from different regions. Food Chem X. 2026;38:104320.",
+    "anno": "2026",
+    "doi": "10.1016/j.fochx.2026.104320",
+    "pmid": "42662379",
+    "verifica": "pubmed",
+    "id": "zhangq2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sitotaw R, Lulekal E, Abate D. Ethnomycological study of edible and medicinal mushrooms in Menge District, Asossa Zone, Benshangul Gumuz Region, Ethiopia. J Ethnobiol Ethnomed. 2020;16(1):11.",
+    "anno": "2020",
+    "doi": "10.1186/s13002-020-00361-9",
+    "pmid": "32131860",
+    "verifica": "pubmed",
+    "id": "sitotaw2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Mondal S, Chakraborty I, Pramanik M, Rout D, Islam SS. Structural studies of water-soluble polysaccharides of an edible mushroom, Termitomyces eurhizus. A reinvestigation. Carbohydr Res. 2004;339(6):1135-40.",
+    "anno": "2004",
+    "doi": "10.1016/j.carres.2004.02.019",
+    "pmid": "15063202",
+    "verifica": "pubmed",
+    "id": "mondal2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chakraborty I, Mondal S, Rout D, Islam SS. A water-insoluble (1-->3)-beta-D-glucan from the alkaline extract of an edible mushroom Termitomyces eurhizus. Carbohydr Res. 2006;341(18):2990-3.",
+    "anno": "2006",
+    "doi": "10.1016/j.carres.2006.09.009",
+    "pmid": "17064674",
+    "verifica": "pubmed",
+    "id": "chakraborty2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang W, Du F, Wang L, Zhao L, Wang H, Ng TB. Hydrolysis of Oligosaccharides by a Thermostable α-Galactosidase from Termitomyces eurrhizus. Int J Mol Sci. 2015;16(12):29226-35.",
+    "anno": "2015",
+    "doi": "10.3390/ijms161226159",
+    "pmid": "26670230",
+    "verifica": "pubmed",
+    "id": "zhang2015-26670230"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Wang Y, Hanć A, Fernandes AR. Dietary exposure to thallium from various species of Asian wild edible mushrooms. Food Res Int. 2026;238:119478.",
+    "anno": "2026",
+    "doi": "10.1016/j.foodres.2026.119478",
+    "pmid": "42215137",
+    "verifica": "pubmed",
+    "id": "falandysz2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chatterjee A, Khatua S, Chatterjee S, Mukherjee S, Mukherjee A, Paloi S, et al. Polysaccharide-rich fraction of Termitomyces eurhizus accelerate healing of indomethacin induced gastric ulcer in mice. Glycoconj J. 2013;30(8):759-68.",
+    "anno": "2013",
+    "doi": "10.1007/s10719-013-9479-5",
+    "pmid": "23715800",
+    "verifica": "pubmed",
+    "id": "chatterjee2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mallick S, Dutta A, Dey S, Ghosh J, Mukherjee D, Sultana SS, et al. Selective inhibition of Leishmania donovani by active extracts of wild mushrooms used by the tribal population of India: An in vitro exploration for new leads against parasitic protozoans. Exp Parasitol. 2014;138:9-17.",
+    "anno": "2014",
+    "doi": "10.1016/j.exppara.2014.01.002",
+    "pmid": "24440295",
+    "verifica": "pubmed",
+    "id": "mallick2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zahida NS, Putra IP, Prastya ME, Nurhayat OD. Integrative taxonomy and metabolite profiling reveal functional divergence among wild edible Termitomyces from Indonesia. Fungal Biol. 2026;130(7):101836.",
+    "anno": "2026",
+    "doi": "10.1016/j.funbio.2026.101836",
+    "pmid": "42875111",
+    "verifica": "pubmed",
+    "id": "zahida2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Autori da-verificare. Trametes villosa Lignin Peroxidase (TvLiP): Genetic and Molecular Characterization. J Microbiol Biotechnol. 2017; volume e pagine da-verificare.",
+    "anno": "2017",
+    "doi": "10.4014/jmb.1606.06055",
+    "pmid": "27713214",
+    "verifica": "pubmed",
+    "id": "tvlip2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Sánchez-Quitian ZA, Quitian-Romero JC, et al. Isolation and characterization of wood-decomposing basidiomycetes from the Andean Forest in Boyacá, Colombia. Braz J Microbiol. 2022; volume e pagine da-verificare.",
+    "anno": "2022",
+    "doi": "10.1007/s42770-022-00760-y",
+    "pmid": "35446011",
+    "verifica": "pubmed",
+    "id": "sanchezquitian2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Coniglio RO, Díaz GV, Fonseca MI, Castrillo ML, Piccinni FE, Villalba LL, Campos E, Zapata PD. Enzymatic hydrolysis of barley straw for biofuel industry using a novel strain of Trametes villosa from Paranaense rainforest. Prep Biochem Biotechnol. 2020;50(8):753-762.",
+    "anno": "2020",
+    "doi": "10.1080/10826068.2020.1734941",
+    "pmid": "32153244",
+    "verifica": "pubmed",
+    "id": "coniglio2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Gioia L, Rodríguez-Couto S, Menéndez MP, Manta C, Ovsejevi K. Reversible covalent immobilization of Trametes villosa laccase onto thiolsulfinate-agarose: An insoluble biocatalyst with potential for decoloring recalcitrant dyes. Biotechnol Appl Biochem. 2015;62(4):502-13.",
+    "anno": "2015",
+    "doi": "10.1002/bab.1287",
+    "pmid": "25196324",
+    "verifica": "pubmed",
+    "id": "gioia2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang H, Xun E, Wang J, Chen G, Cheng T, Wang Z, Ji T, Wang L. Immobilization of laccase for oxidative coupling of trans-resveratrol and its derivatives. Int J Mol Sci. 2012;13(5):5998-6008.",
+    "anno": "2012",
+    "doi": "10.3390/ijms13055998",
+    "pmid": "22754345",
+    "verifica": "pubmed",
+    "id": "zhang2012-22754345"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bento TS, Torres LMB, Fialho MB, Bononi VLR. Growth inhibition and antioxidative response of wood decay fungi exposed to plant extracts of Casearia species. Lett Appl Microbiol. 2014;58(1):79-86.",
+    "anno": "2014",
+    "doi": "10.1111/lam.12159",
+    "pmid": "24102260",
+    "verifica": "pubmed",
+    "id": "bento2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ardila-Leal LD, Garzón-Jirón G, Godoy-Enciso S, Pachón-Urrea M, Garzón-González MA, De Mares MC, Pedroza-Rodríguez AM, Rivera-Hoyos CM. Differential Removal of Tartrazine and Ponceau 4R by the Ligninolytic Fungus Trametes villosa: Roles of Biosorption, Laccase Activity and Residual Phytotoxicity. Environ Microbiol Rep. 2026;18(6); pagine da-verificare.",
+    "anno": "2026",
+    "doi": "10.1111/1758-2229.70474",
+    "pmid": "43104689",
+    "verifica": "pubmed",
+    "id": "ardilaleal2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Al Obaydi MF, Hamed WM, Al Kury LT, Talib WH. Terfezia boudieri: A Desert Truffle With Anticancer and Immunomodulatory Activities. Front Nutr. 2020;7:38.",
+    "anno": "2020",
+    "doi": "10.3389/fnut.2020.00038",
+    "pmid": "32322585",
+    "verifica": "pubmed",
+    "id": "alobaydi2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sawaya K, Abou Najem S, Khawaja G, Khalil M. Proapoptotic and Antiproliferative Effects of the Desert Truffle Terfezia boudieri on Colon Cancer Cell Lines. Evid Based Complement Altern Med. 2023;2023:1693332.",
+    "anno": "2023",
+    "doi": "10.1155/2023/1693332",
+    "pmid": "37064948",
+    "verifica": "pubmed",
+    "id": "sawaya2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yaghoubi H, Izadpanah A, Nedaei S, Akbari H, Mikaeiliagah E, Mostany R, et al. Anti-Cancer and Anti-Bacterial Effects of Terfezia boudieri-Derived Silver Nanoparticles. Comb Chem High Throughput Screen. 2021;24(10):1714-1726.",
+    "anno": "2021",
+    "doi": "10.2174/1386207323999201117113401",
+    "pmid": "33208063",
+    "verifica": "pubmed",
+    "id": "yaghoubi2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fidan M, Ali MM, Erez ME, Cigerci IH, Ozdemir S, Sen F. Antioxidant, antimicrobial, cytotoxic and protective effects of truffles. Anal Biochem. 2022;641:114566.",
+    "anno": "2022",
+    "doi": "10.1016/j.ab.2022.114566",
+    "pmid": "35085547",
+    "verifica": "pubmed",
+    "id": "fidan2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hammami R, Alsaloom AN, Aouadhi C, Alrokban A, Mendili M, Khadhri A. HPLC analysis, mycochemical contents and biological activities of two edible hypogeous ascomycetes: Tirmania nivea and Terfezia boudieri. Heliyon. 2023;9(3):e14331.",
+    "anno": "2023",
+    "doi": "10.1016/j.heliyon.2023.e14331",
+    "pmid": "36938390",
+    "verifica": "pubmed",
+    "id": "hammami2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dundar A, Faruk Yesil O, Acay H, Okumus V, Ozdemir S, Yildiz A. Antioxidant properties, chemical composition and nutritional value of Terfezia boudieri (Chatin) from Turkey. Food Sci Technol Int. 2012;18(4):317-328.",
+    "anno": "2012",
+    "doi": "10.1177/1082013211427954",
+    "pmid": "22773542",
+    "verifica": "pubmed",
+    "id": "dundar2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Doğan HH, Aydın S. Determination of antimicrobial effect, antioxidant activity and phenolic contents of desert truffle in Turkey. Afr J Tradit Complement Altern Med. 2013;10(4):52-58.",
+    "anno": "2013",
+    "pmid": "24146501",
+    "verifica": "pubmed",
+    "id": "dogan2013a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Doğan HH, Duman R, Özkalp B, Aydin S. Antimicrobial activities of some mushrooms in Turkey. Pharm Biol. 2013;51(6):707-711.",
+    "anno": "2013",
+    "doi": "10.3109/13880209.2013.764327",
+    "pmid": "23675836",
+    "verifica": "pubmed",
+    "id": "dogan2013b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Özyürek M, Bener M, Güçlü K, Apak R. Antioxidant/antiradical properties of microwave-assisted extracts of three wild edible mushrooms. Food Chem. 2014;157:323-331.",
+    "anno": "2014",
+    "doi": "10.1016/j.foodchem.2014.02.053",
+    "pmid": "24679787",
+    "verifica": "pubmed",
+    "id": "ozyurek2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bokhary HA, Parvez S, Shibl AM. Some Spoilage Microflora of Desert Truffles 'Al-Kamah' of The Kingdom of Saudi Arabia. J Food Prot. 1990;53(9):779-781.",
+    "anno": "1990",
+    "doi": "10.4315/0362-028X-53.9.779",
+    "pmid": "31018315",
+    "verifica": "pubmed",
+    "id": "bokhary1990"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Muhammad Abdulla S. Metals in spring plants in the Kurdistan region of Iraq and health risks. Food Addit Contam Part B Surveill. 2026;19(3):272-279.",
+    "anno": "2026",
+    "doi": "10.1080/19393210.2026.2681901",
+    "pmid": "42246479",
+    "verifica": "pubmed",
+    "id": "abdulla2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Ferdman Y, Sitrit Y, Li YF, Roth-Bejerano N, Kagan-Zur V. Cryptic species in the Terfezia boudieri complex. Antonie Van Leeuwenhoek. 2009;95(4):351-362.",
+    "anno": "2009",
+    "doi": "10.1007/s10482-009-9321-z",
+    "pmid": "19280362",
+    "verifica": "pubmed",
+    "id": "ferdman2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Satish L, Barak H, Keren G, Yehezkel G, Kushmaro A, Ben-Dov E, et al. The Microbiome Structure of the Symbiosis between the Desert Truffle Terfezia boudieri and Its Host Plant Helianthemum sessiliflorum. J Fungi (Basel). 2022;8(10):da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/jof8101062",
+    "pmid": "36294627",
+    "verifica": "pubmed",
+    "id": "satish2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Kamle M, Bar E, Lewinsohn D, Shavit E, Roth-Bejerano N, Kagan-Zur V, et al. Characterization of Morphology, Volatile Profiles, and Molecular Markers in Edible Desert Truffles from the Negev Desert. J Agric Food Chem. 2017;65(14):2977-2983.",
+    "anno": "2017",
+    "doi": "10.1021/acs.jafc.6b04063",
+    "pmid": "27989114",
+    "verifica": "pubmed",
+    "id": "kamle2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Smach MA, Hammami R, Zarrouk A, Hafsa J, Charfeddine B, Limem K, et al. In Silico and In Vivo Biological Evaluation of Extracts from Tunisian Desert Truffles (Tirmania nivea and Terfezia boudieri) on Scopolamine-Induced Memory Impairment in Mice. J Med Food. 2025;28(7):673-681.",
+    "anno": "2025",
+    "doi": "10.1089/jmf.2023.0178",
+    "pmid": "40335447",
+    "verifica": "pubmed",
+    "id": "smach2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nouiri E, Ben Ali R, Ghali R, Araoud M, Véronique El May M, Hedhili A. Protective and Curative Effects of Aqueous Extract of Terfezia Boudieri (Edible Desert Truffle Specie) against Paracetamol Acute Toxicity in the Rat. Nutr Cancer. 2021;73(1):113-123.",
+    "anno": "2021",
+    "doi": "10.1080/01635581.2020.1742359",
+    "pmid": "32192374",
+    "verifica": "pubmed",
+    "id": "nouiri2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang L, Zhang R, Ma Z, Wang H, Ng TB. A feruloyl esterase (FAE) characterized by relatively high thermostability from the edible mushroom Russula virescens. Appl Biochem Biotechnol. 2014;172(2):993-1003.",
+    "anno": "2014",
+    "doi": "10.1007/s12010-013-0536-0",
+    "pmid": "24142352",
+    "verifica": "pubmed",
+    "id": "wang2014-24142352"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Busuioc G, Elekes CC, Stihi C, Iordache S, Ciulei SC. The bioaccumulation and translocation of Fe, Zn, and Cu in species of mushrooms from Russula genus. Environ Sci Pollut Res Int. 2011;18(6):890-896.",
+    "anno": "2011",
+    "doi": "10.1007/s11356-011-0446-z",
+    "pmid": "21274641",
+    "verifica": "pubmed",
+    "id": "busuioc2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Puia A, Pandrea SL, Cruceru J, Puia IC, Chedea VS, Ciont C, et al. Phenolic Compounds with Antimicrobial Properties in Mushrooms Frequently Encountered in Temperate Deciduous Forests. Life (Basel). 2025;15(11):da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/life15111653",
+    "pmid": "41302078",
+    "verifica": "pubmed",
+    "id": "puia2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Krejsa J, Šíma J, Křížek M, Šeda M, Svoboda L. Selected detrimental and essential elements in fruiting bodies of culinary and toxic medicinal macroscopic fungi growing in the Bohemian Forest, the Czech Republic. J Environ Sci Health B. 2024;59(8):483-496.",
+    "anno": "2024",
+    "doi": "10.1080/03601234.2024.2362548",
+    "pmid": "38853697",
+    "verifica": "pubmed",
+    "id": "krejsa2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Liu G, Liu JH, Song DS, Dong Q, Ou JM, Yang AM. [Fourier transform infrared spectroscopic study of different parts of wild growing edible mushrooms]. Guang Pu Xue Yu Guang Pu Fen Xi. 2005;25(7):1053-1056.",
+    "anno": "2005",
+    "pmid": "16241053",
+    "verifica": "pubmed",
+    "id": "liu2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li YM, Zhong RF, Chen J, Luo ZG. Structural characterization, anticancer, hypoglycemia and immune activities of polysaccharides from Russula virescens. Int J Biol Macromol. 2021;184:380-392.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2021.06.026",
+    "pmid": "34126149",
+    "verifica": "pubmed",
+    "id": "li2021-34126149"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li H, Wang X, Xiong Q, Yu Y, Peng L. Sulfated modification, characterization, and potential bioactivities of polysaccharide from the fruiting bodies of Russula virescens. Int J Biol Macromol. 2020;154:1438-1447.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2019.11.025",
+    "pmid": "31733257",
+    "verifica": "pubmed",
+    "id": "li2020-31733257"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu G, Liu Y, Gao Y, Jia X, Ma R, Li T, et al. Structure Characterization and Antioxidant Properties of a Triple Helix Galactoglucomannan from the Fruiting Bodies of Russula virescens (Agaricomycetes). Int J Med Mushrooms. 2025;27(3):45-56.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2024057484",
+    "pmid": "39819522",
+    "verifica": "pubmed",
+    "id": "yu2025-39819522"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang H, Ng TB. A ribonuclease with distinctive features from the wild green-headed mushroom Russula virescens. Biochem Biophys Res Commun. 2003;312(4):965-968.",
+    "anno": "2003",
+    "doi": "10.1016/j.bbrc.2003.10.201",
+    "pmid": "14651965",
+    "verifica": "pubmed",
+    "id": "wang2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Long W, Qu PF, Ma L, Wang R, Xi YM, Li YH, et al. Cytotoxicity of 4 Wild Mushrooms in a Case of Yunnan Sudden Unexplained Death. Fa Yi Xue Za Zhi. 2023;39(2):121-128.",
+    "anno": "2023",
+    "doi": "10.12116/j.issn.1004-5619.2021.310802",
+    "pmid": "37277374",
+    "verifica": "pubmed",
+    "id": "long2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Cao Y, Zhang Y, Yu Z, Mi F, Liu C, Tang X, et al. Structure, gene flow, and recombination among geographic populations of a Russula virescens ally from Southwestern China. PLoS One. 2013;8(9):e73174.",
+    "anno": "2013",
+    "doi": "10.1371/journal.pone.0073174",
+    "pmid": "24069176",
+    "verifica": "pubmed",
+    "id": "cao2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Senila M, Resz MA, Senila L, Torok I. Application of Diffusive Gradients in Thin-films (DGT) for assessing the heavy metals mobility in soil and prediction of their transfer to Russula virescens. Sci Total Environ. 2024;909:168591.",
+    "anno": "2024",
+    "doi": "10.1016/j.scitotenv.2023.168591",
+    "pmid": "37972786",
+    "verifica": "pubmed",
+    "id": "senila2024"
   }
 ]

@@ -1,0 +1,109 @@
+{
+  "nomeScientifico": "Trametes villosa",
+  "autoreTassonomico": "(Sw.) Kreisel",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Specie filogeneticamente vicina a T. versicolor, ma diversa e con una propria letteratura: nessun dato di T. versicolor è attribuito a T. villosa.",
+  "fontiNota": [
+    "tvlip2017",
+    "sanchezquitian2022",
+    "coniglio2020",
+    "gioia2015",
+    "zhang2012-22754345",
+    "ludwig2004",
+    "bento2014"
+  ],
+  "sintesi": "Fungo della carie bianca del legno, noto solo come fonte di enzimi (laccasi, lignina perossidasi, cellobiosio deidrogenasi) per bonifica ambientale, sbiancamento della carta e biosensori. Non risultano usi tradizionali né medicinali, studi sull'uomo, sull'animale, oncologici o di tossicità. La scheda ha valore tecnico e di riconoscimento; non ha indicazioni d'uso.",
+  "ecologia": {
+    "habitat": "Fungo basidiomicete della carie bianca, isolato da bosco di querce andino (2700-3000 m, Colombia), foresta pluviale in Brasile ed eucalipto.",
+    "substrato": "Legno e lignocellulosa; in coltura bagassa di canna, paglia d'orzo e legno di eucalipto.",
+    "distribuzione": "Isolati in Colombia, Brasile e altri studi di laboratorio; areale non descritto.",
+    "coltivazione": "Coltivato in laboratorio per la produzione di enzimi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio e colture liquide",
+      "nota": "Fonte degli enzimi; nessuna parte del corpo fruttifero descritta come usata."
+    }
+  ],
+  "forme": [
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette.",
+    "Oncologia: nessuno studio su T. villosa.",
+    "Meccanismi: nessun meccanismo né bersaglio molecolare per effetti sulla salute.",
+    "Studi sull'animale e sull'uomo, tossicità, interazioni e allergie: nessuna fonte trovata.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese; famiglia: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi (TvL)",
+        "classe": "Enzimi",
+        "note": "Ampiamente studiata per bonifica di coloranti e fenoli e sbiancamento della polpa di carta; dati solo di laboratorio, nessun uso medicinale.",
+        "fonti": [
+          "sanchezquitian2022",
+          "coniglio2020",
+          "gioia2015"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Lignina perossidasi (TvLiP) e cellobiosio deidrogenasi",
+        "classe": "Enzimi",
+        "note": "Primo gene della lignina perossidasi caratterizzato; la cellobiosio deidrogenasi serve per biosensori.",
+        "fonti": [
+          "tvlip2017",
+          "ludwig2004"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Rimozione dei coloranti alimentari tartrazina e Ponceau 4R con T. villosa (decolorazione 82,6% e 96,6%); il Ponceau 4R trattato resta fitotossico. Studio di bonifica, non sulla salute.",
+        "fonti": [
+          "ardilaleal2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Laccasi immobilizzata per la sintesi enzimatica di derivati del resveratrolo; non descrive un'attività biologica del composto.",
+        "fonti": [
+          "zhang2012-22754345"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessun dato sulla salute: solo enzimologia e bonifica.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza: nessun uso alimentare o medicinale documentato.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Rischio di confusione con altre specie di Trametes non verificato in fonti dedicate. Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini"
+  ],
+  "slug": "trametes-villosa"
+}

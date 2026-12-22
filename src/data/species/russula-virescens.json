@@ -1,0 +1,186 @@
+{
+  "nomeScientifico": "Russula virescens",
+  "autoreTassonomico": "(Schaeff.) Fr.",
+  "famiglia": "Russulaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "green-headed mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Nello Yunnan è segnalato un gruppo di specie vicine («ally») con sequenze ITS diverse del 3-6%: i dati di quel gruppo non sono attribuiti a R. virescens. Il titolo di uno studio riporta il refuso «Russulus».",
+  "fontiNota": [
+    "wang2014-24142352",
+    "chen2009-19452115",
+    "busuioc2011",
+    "puia2025",
+    "krejsa2024",
+    "liu2005",
+    "cao2013",
+    "senila2024"
+  ],
+  "sintesi": "Fungo commestibile selvatico, molto popolare nello Yunnan e nel sud della Cina; non risultano usi tradizionali medicinali né studi sull'uomo o sull'animale. Gli studi sono di laboratorio: polisaccaridi che inibiscono α-glucosidasi e α-amilasi e riducono la proliferazione di linee tumorali, derivati solfatati, un galattoglucomannano antiossidante e due enzimi. Accumula rame e altri metalli e va distinto dal gruppo di specie simili dello Yunnan.",
+  "ecologia": {
+    "habitat": "Fungo selvatico di foresta, anche di latifoglie decidue temperate.",
+    "substrato": "Non documentato nei riassunti letti.",
+    "distribuzione": "Sud della Cina (soprattutto Yunnan), Romania, Foresta Boema (Repubblica Ceca); luoghi di raccolta degli studi.",
+    "coltivazione": "Non documentata: raccolto in natura."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi, RNasi e feruloil esterasi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo edule selvatico, tra i più popolari nello Yunnan e consumato nel sud della Cina; uso alimentare, non medicinale. Certezza media.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale medicinale: nessun riscontro nelle fonti lette; l'unica fonte trovata sulla medicina tradizionale è un caso forense.",
+    "Oncologia: solo studi in provetta su polisaccaridi; nessuno studio sull'animale o clinico.",
+    "Studi sull'uomo e sull'animale: nessuno.",
+    "Un dato sull'attività dell'amilasi in cibi nigeriani è ambiguo (crudo/bollito) e non è usato.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi RVP-1 e RVP-2",
+        "classe": "Polisaccaridi",
+        "note": "Idrosolubili, di 14.883 e 13.301 Da, con galattosio, glucosio, mannosio e fruttosio; struttura non a tripla elica.",
+        "fonti": [
+          "li2021-34126149"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Derivati solfatati (SRVP)",
+        "classe": "Polisaccaridi",
+        "note": "Cinque derivati con grado di sostituzione 0,34-0,73; la tripla elica si perde oltre 0,34; attività antiossidante, anticoagulante, antibatterica e antitumorale in provetta.",
+        "fonti": [
+          "li2020-31733257"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Galattoglucomannano a tripla elica",
+        "classe": "Polisaccaridi",
+        "note": "Catena principale di mannosio 1,3,6-legato e glucosio 1,6-legato; il peso molecolare nel riassunto è corrotto e non è riportato.",
+        "fonti": [
+          "yu2025-39819522"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "RNasi",
+        "classe": "Enzima",
+        "note": "28 kDa, pH ottimale 4,5 e 60 °C; attività su poli A e poli C.",
+        "fonti": [
+          "wang2003"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Feruloil esterasi",
+        "classe": "Enzima",
+        "note": "62 kDa, pH ottimale 5,0 e 50 °C; oltre il 70% di attività a 70 °C.",
+        "fonti": [
+          "wang2014-24142352"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "RVP-1 e RVP-2 inibiscono enzimi digestivi e riducono la proliferazione di cellule tumorali. Bersagli molecolari: alfa-glucosidasi e alfa-amilasi (inibizione). Marcatori misurati: citochine in macrofagi RAW 264.7 attivati; proliferazione di HepG-2, A549 e MCF-7 ridotta. Modello: provetta, polisaccaridi isolati.",
+        "fonti": [
+          "li2021-34126149"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il galattoglucomannano protegge le cellule esposte a H2O2. Nessun bersaglio molecolare identificato; marcatori misurati: più vitalità, meno malondialdeide, più SOD, catalasi e GSH-Px. Modello: provetta, polisaccaride isolato.",
+        "fonti": [
+          "yu2025-39819522"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "RVP-1 e RVP-2: inibizione di α-glucosidasi e α-amilasi, minore proliferazione di HepG-2, A549 e MCF-7 e attivazione di macrofagi con produzione di citochine; nessun dato in vivo.",
+        "fonti": [
+          "li2021-34126149"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Derivati solfatati: attività antiossidante, anticoagulante, antibatterica e antitumorale; SRVP 1-20 il più attivo contro batteri e tumori.",
+        "fonti": [
+          "li2020-31733257"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Galattoglucomannano: protezione antiossidante in cellule esposte a H2O2, concentrazione-dipendente.",
+        "fonti": [
+          "yu2025-39819522"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti crudi, bolliti e bolliti con enzimi in un caso di morte improvvisa nello Yunnan: nessuna citotossicità su cellule HEK293; la citotossicità era dell'Amanita manginiana presente nello stesso caso.",
+        "fonti": [
+          "long2023"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi e derivati solfatati riducono la proliferazione di linee tumorali in provetta; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "li2021-34126149",
+          "li2020-31733257"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo o sull'animale.",
+      "Dati solo di provetta su polisaccaridi isolati.",
+      "Fonti lette come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun caso di intossicazione da R. virescens trovato; rischio da metalli accumulati e di scambio con specie simili.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): uno studio sui metalli conclude che le concentrazioni accumulate, soprattutto di rame, possono comportare rischi per l'uomo e in particolare per i bambini (senila2024); in quattro specie di Russula, inclusa R. virescens, ferro 58,8-340 e zinco 19,7-99,6 mg/kg (busuioc2011), mentre in funghi cinesi la specie ha il valore più basso di arsenico e nichel (chen2009-19452115). Nel caso di morte improvvisa nello Yunnan la famiglia aveva mangiato R. virescens con altri funghi e gli estratti della specie non erano citotossici (long2023). Rischio di scambio con il gruppo «ally» dello Yunnan (cao2013). Interazioni con farmaci: nessuna documentata per la specie (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "russula-virescens"
+}
