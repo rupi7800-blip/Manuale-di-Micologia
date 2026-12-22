@@ -9,16 +9,17 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Russula cyanoxantha var. variata compare in una revisione iraniana con la sola indicazione di commestibilità; il rapporto con la specie non è verificato. Le segnalazioni di avvelenamento nel genere Russula riguardano nei titoli R. subnigricans, specie diversa. La famiglia è dedotta dal titolo di una fonte sui metalli e va confermata.",
+  "notaTassonomica": "Russula cyanoxantha var. variata compare in una revisione iraniana con la sola indicazione di commestibilità; il rapporto con la specie non è verificato. La famiglia è dedotta dal titolo di una fonte sui metalli e va confermata.",
   "fontiNota": [
     "zhong2025",
     "badalyan2019",
     "zsigmond2020",
     "sarikurkcu2021-33244695",
     "busuioc2011",
-    "khan2019"
+    "khan2019",
+    "barea2022"
   ],
-  "sintesi": "Fungo di bosco commestibile, riportato in Cina, Romania, Turchia, Spagna meridionale, Marocco, Iran e India; nessun uso tradizionale trovato. Dati solo preclinici: due polisaccaridi (RCP-I e RCP-II) hanno effetto antiproliferativo su cellule HepG-2 e A549 e immunomodulante su macrofagi RAW264.7 in provetta; da corpi fruttiferi è stato isolato un ceramide nuovo. Nessuno studio sull'uomo né sull'animale. Il rischio documentato è l'accumulo di metalli, che varia con l'ambiente; nessun avvelenamento attribuito alla specie.",
+  "sintesi": "Fungo di bosco commestibile, riportato in Cina, Romania, Turchia, Spagna meridionale, Marocco, Iran e India; nessun uso tradizionale trovato. Dati solo preclinici: due polisaccaridi (RCP-I e RCP-II) hanno effetto antiproliferativo su cellule HepG-2 e A549 e immunomodulante su macrofagi RAW264.7 in provetta; da corpi fruttiferi è stata isolata una ceramide nuova. Nessuno studio sull'uomo né sull'animale. Il rischio documentato è l'accumulo di metalli, che varia con l'ambiente; nessun avvelenamento attribuito alla specie.",
   "ecologia": {
     "habitat": "Bosco: raccolte in foreste di Cluj-Napoca (Romania), nel Parco Nazionale di Soğuksu (Turchia), nelle foreste del Marocco e della Spagna meridionale e nel Mazandaran (Iran).",
     "substrato": "Non documentato nei riassunti letti.",
@@ -28,7 +29,7 @@
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
-      "nota": "Da questo è stato isolato il ceramide; per i polisaccaridi RCP-I e RCP-II la parte del fungo non è dichiarata nel riassunto."
+      "nota": "Da questo è stata isolata la ceramide; per i polisaccaridi RCP-I e RCP-II la parte del fungo non è dichiarata nel riassunto."
     }
   ],
   "forme": [
@@ -40,8 +41,8 @@
     "Studi sull'uomo e sull'animale: nessuno trovato. Nessun dato di dose nei riassunti.",
     "Oncologia: solo effetto antiproliferativo di un polisaccaride su due linee cellulari in provetta.",
     "Nomi comuni, sinonimi e famiglia: non confermati. Substrato non documentato.",
-    "Letteratura scarsa: 17 fonti, molte che citano la specie solo in un elenco; citazioni senza volume e pagine nei metadati.",
-    "Ricerche sul genere Russula: i casi di avvelenamento trovati (rabdomiolisi, emolisi) riportano nei titoli R. subnigricans e non sono attribuiti a questa specie."
+    "Letteratura scarsa: 19 risultati in PubMed, molti dei quali citano la specie solo in un elenco; citazioni senza volume e pagine nei metadati.",
+    "Ricerche sul genere Russula: i casi di avvelenamento trovati (rabdomiolisi, emolisi) riportano nei titoli R. subnigricans, specie diversa, e non sono attribuiti a questa specie; non verificato (solo titoli letti, nessuna fonte registrata). Rischio di confusione con altre Russula: non cercato in modo mirato."
   ],
   "ricerca": {
     "composti": [
@@ -170,7 +171,7 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Cadmio a Cluj-Napoca: nei campioni urbani 0,39 ± 0,35 mg/kg contro 3,15-14,1 mg/kg nelle foreste; il riassunto indica che la specie passa da accumulatore a escludente di cadmio in città, mentre Cr, Fe, Mn e Ti sono più alti in città. Il testo completo non è stato letto.",
+        "testo": "Cadmio a Cluj-Napoca: nei campioni urbani 0,39 ± 0,35 mg/kg contro 3,15-14,1 mg/kg nelle foreste; il riassunto indica che la specie passa da accumulatore a escludente di cadmio in città, mentre Cr, Fe, Mn e Ti sono più alti in città; non chiarisce del tutto se i valori siano del fungo o del suolo e il testo completo non è stato letto.",
         "fonti": [
           "zsigmond2020"
         ]
@@ -194,7 +195,7 @@
         ]
       }
     ],
-    "note": "Il rischio documentato dipende dall'ambiente di raccolta e non da tossicità propria della specie. Nessuna allergia riportata nelle fonti lette."
+    "note": "Nelle fonti lette il rischio documentato riguarda i metalli dell'ambiente di raccolta; la tossicità propria della specie non è stata studiata. Nessuna allergia riportata nelle fonti lette."
   },
   "termini": [
     "polisaccaridi",

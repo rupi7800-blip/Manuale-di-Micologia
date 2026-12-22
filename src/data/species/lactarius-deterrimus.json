@@ -16,19 +16,24 @@
     "munzenberger1990",
     "geng2015",
     "siric2025",
-    "kula2011"
+    "kula2011",
+    "falandysz2017"
   ],
-  "sintesi": "Fungo ectomicorrizico dell'abete rosso, descritto come commestibile negli studi sui metalli; nessun uso tradizionale trovato. Dati solo preclinici: un estratto fenolico frena la proliferazione e la motilità di cellule di cancro gastrico AGS in provetta, e un estratto somministrato per via intraperitoneale riduce glicemia e stress ossidativo in ratti resi diabetici con streptozotocina. La lectina LDetL è stata isolata dal micelio. Nessuno studio sull'uomo. Il rischio documentato riguarda i metalli dell'ambiente di raccolta; nessun avvelenamento trovato.",
+  "sintesi": "Fungo ectomicorrizico dell'abete rosso, descritto come commestibile in alcuni studi; nessun uso tradizionale trovato. Dati solo preclinici: un estratto fenolico frena la proliferazione e la motilità di cellule di cancro gastrico AGS in provetta, e un estratto somministrato per via intraperitoneale riduce glicemia e stress ossidativo in ratti resi diabetici con streptozotocina. La lectina LDetL è stata isolata dal micelio. Nessuno studio sull'uomo. Il rischio documentato riguarda i metalli dell'ambiente di raccolta; nessun avvelenamento trovato.",
   "ecologia": {
-    "habitat": "Fungo ectomicorrizico; in una foresta mista al limite alpino forma micorrize con l'abete rosso (Picea abies) e, in un'osservazione, anche con Arctostaphylos uva-ursi, il che smentisce in parte la stretta specificità per l'ospite.",
+    "habitat": "Fungo ectomicorrizico; in una foresta mista al limite superiore del bosco forma micorrize con l'abete rosso (Picea abies) e, in un'osservazione, anche con Arctostaphylos uva-ursi, il che smentisce in parte la stretta specificità per l'ospite.",
     "substrato": "Simbionte delle radici di Picea abies; anche di Picea asperata in Cina.",
-    "distribuzione": "Citato in studi condotti in Croazia, Polonia, Turchia, Serbia, Austria e Cina.",
+    "distribuzione": "Citato in studi condotti in Croazia, Polonia, Turchia e Cina.",
     "coltivazione": "Nessuna coltivazione commerciale descritta nei riassunti letti."
   },
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
       "nota": "Da questo derivano gli estratti acquosi, metanolici e fenolici degli studi; la lectina LDetL è stata isolata dal micelio coltivato."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Solo studi biochimici: lectina LDetL isolata dal micelio coltivato."
     }
   ],
   "forme": [
@@ -83,7 +88,7 @@
         "onco": true
       },
       {
-        "testo": "Un estratto, per via intraperitoneale (60 mg/kg al giorno per 4 settimane), riduce glicemia, trigliceridi, emoglobina glicata e prodotti finali della glicazione, migliora lo stress ossidativo e aumenta le cellule beta insulino-positive in ratti con diabete da streptozotocina. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia, trigliceridi, HbA1c, AGE, stress ossidativo. Modello: animale (numero di animali non riportato; estratto non standardizzato).",
+        "testo": "Un estratto, per via intraperitoneale (60 mg/kg al giorno per 4 settimane), riduce glicemia, trigliceridi, emoglobina glicata e prodotti finali della glicazione, migliora lo stress ossidativo e aumenta le cellule beta insulino-positive in ratti con diabete da streptozotocina. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia, trigliceridi, emoglobina glicata, prodotti finali della glicazione, stress ossidativo. Modello: animale (numero di animali non riportato; estratto non standardizzato).",
         "fonti": [
           "mihailovic2015"
         ]
@@ -121,9 +126,10 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratto metanolico: forte attività antiossidante nei saggi beta-carotene/acido linoleico e DPPH; il risultato contrasta con l'effetto debole o moderato descritto in un altro studio, probabilmente per il diverso metodo di estrazione.",
+        "sintesi": "Estratto metanolico: forte attività antiossidante nei saggi beta-carotene/acido linoleico e DPPH. Un altro studio descrive un effetto debole o moderato.",
         "fonti": [
-          "sarikurkcu2008"
+          "sarikurkcu2008",
+          "grdovic2012"
         ]
       },
       {
@@ -193,7 +199,7 @@
         ]
       }
     ],
-    "note": "Il rischio documentato dipende dall'ambiente di raccolta e non da tossicità propria della specie. L'estratto è stato studiato in provetta insieme a cisplatino e 5-fluorouracile: nessun dato su pazienti, e non è un'indicazione d'uso. Nessun dato sulla tossicità acuta o cronica nell'uomo."
+    "note": "Nelle fonti lette il rischio documentato riguarda i metalli dell'ambiente di raccolta; la tossicità propria della specie non è stata studiata. L'estratto è stato studiato in provetta insieme a cisplatino e 5-fluorouracile: nessun dato su pazienti, e non è un'indicazione d'uso. Nessun dato sulla tossicità acuta o cronica nell'uomo."
   },
   "termini": [
     "polisaccaridi",
