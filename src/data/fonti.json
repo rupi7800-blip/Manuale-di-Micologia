@@ -35681,5 +35681,15 @@
     "pmid": "42874790",
     "verifica": "pubmed",
     "id": "zhangR2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sevindik M, Bal C, Unal O, Eraslan EC. Bioactivity of the Gray Knight Mushroom Tricholoma terreum (Agaricomycetes): Antioxidant, Antiproliferative, and Enzyme Inhibition Potential. Int J Med Mushrooms. 2025;27(9):75-84.",
+    "anno": "2025",
+    "doi": "10.1615/IntJMedMushrooms.2025058982",
+    "pmid": "40743719",
+    "verifica": "pubmed",
+    "id": "sevindik2025"
   }
 ]

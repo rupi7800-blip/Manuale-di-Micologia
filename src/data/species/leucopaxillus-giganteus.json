@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Leucopaxillus giganteus",
-  "autoreTassonomico": "da verificare",
-  "famiglia": "Tricholomataceae (da confermare)",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "da-verificare (Tricholomataceae è riportata in una fonte solo per il genere vicino Catathelasma)",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
@@ -15,11 +15,11 @@
     "li2026-42795610",
     "chen2024-39065098"
   ],
-  "sintesi": "Fungo selvatico dello Yunnan e dello Shanxi (Cina), da cui è stata isolata la clitocina, un nucleoside studiato in provetta e in modelli animali come composto purificato. Dati preclinici sul fungo: un polisaccaride (LGP) inibisce in modo dose-dipendente la crescita di un tumore H22 nel topo, con apoptosi per arresto in fase S e via mitocondriale; piccole molecole inibiscono Axl, PD-L1 e PD-L2 in cellule A549; estratti hanno attività antibatterica in provetta. Nessuno studio sull'uomo, nessun uso tradizionale. La sicurezza è non documentata, non dimostrata.",
+  "sintesi": "Fungo selvatico dello Yunnan e dello Shanxi (Cina), da cui è stata isolata la clitocina, un nucleoside studiato in provetta e in modelli animali come composto purificato. Dati preclinici su componenti isolati ed estratti, non sul fungo intero: un polisaccaride purificato (LGP) inibisce in modo dose-dipendente la crescita di un tumore H22 nel topo, con apoptosi per arresto in fase S e via mitocondriale; un composto isolato riduce l'RNA messaggero di Axl, PD-L1 e PD-L2 in cellule A549; estratti hanno attività antibatterica in provetta. Nessuno studio sull'uomo, nessun uso tradizionale. La sicurezza è non documentata, non dimostrata.",
   "ecologia": {
     "habitat": "Conflitto tra le fonti: una lo descrive come saprotrofo selvatico, un'altra lo include tra cinque funghi ectomicorrizici.",
     "substrato": "Terreno della micosfera; substrato di crescita non descritto.",
-    "distribuzione": "Cina: Shanxi, con variazione geografica tra sei regioni, e Yunnan come fungo selvatico commestibile.",
+    "distribuzione": "Cina: Shanxi, con variazione geografica tra sei regioni, e Yunnan (incluso in uno studio sui funghi selvatici commestibili; commestibilità non valutata in questa scheda).",
     "coltivazione": "Nessuna coltivazione artificiale su larga scala secondo uno studio dello Shanxi."
   },
   "partiUsate": [
@@ -42,7 +42,8 @@
     "Oncologia: solo studi preclinici, con clitocina purificata o con polisaccaride; nessun dato su pazienti.",
     "Clitocina: studi su linee resistenti del colon, del seno e xenotrapianti (PMID 24563182, 27421828, 42260538) non nominano L. giganteus nel riassunto e non sono inclusi; uno studio sul topo con clitocina da un altro fungo (Lepista inversa) non è attribuito a questa specie.",
     "Nomi comuni, autore e famiglia: non confermati. Ecologia in conflitto tra le fonti.",
-    "Dosi e concentrazioni minime inibenti spesso non riportate nei riassunti."
+    "Dosi e concentrazioni minime inibenti spesso non riportate nei riassunti.",
+    "Interazioni con farmaci: non studiate. La clitocina purificata aumenta l'accumulo di doxorubicina in cellule resistenti; non ci sono dati sul fungo."
   ],
   "ricerca": {
     "composti": [
@@ -59,7 +60,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Clitocina",
         "classe": "Nucleosidi",
-        "note": "Nucleoside analogo con gruppo nitro sull'anello pirimidinico, isolato da L. giganteus secondo le fonti; le attività descritte sono del composto purificato e non del fungo.",
+        "note": "Nucleoside analogo con gruppo nitro sull'anello pirimidinico, isolato da L. giganteus secondo le fonti; le attività descritte sono del composto purificato e non del fungo. La clitocina è nota anche da altri funghi (Clitocybe e Lepista inversa); i dati di quelle fonti non sono attribuiti a questa specie.",
         "fonti": [
           "ren2008",
           "sun2012"
@@ -102,7 +103,7 @@
         "onco": true
       },
       {
-        "testo": "La clitocina induce apoptosi in cellule HeLa tramite caspasi 3, 8 e 9, rilascio del citocromo c e aumento del rapporto Bax:Bcl-2; in cellule resistenti alla doxorubicina riduce P-glicoproteina e NF-kB p65 e aumenta l'accumulo di doxorubicina. Bersagli molecolari: caspasi 3, 8 e 9, rapporto Bax:Bcl-2, P-glicoproteina, NF-kB p65. Modello: provetta e tumori di topo (composto purificato isolato dal fungo, non il fungo intero).",
+        "testo": "La clitocina induce apoptosi in cellule HeLa tramite caspasi 3, 8 e 9, rilascio del citocromo c e aumento del rapporto Bax:Bcl-2; in cellule resistenti alla doxorubicina riduce P-glicoproteina e NF-kB p65 e aumenta l'accumulo di doxorubicina. Via indicata dagli autori: riduzione di NF-kB. Marcatori misurati: attivazione delle caspasi 3, 8 e 9, citocromo c, rapporto Bax:Bcl-2, P-glicoproteina, accumulo di doxorubicina; nessun bersaglio diretto dimostrato nei riassunti. Modello: HeLa solo in provetta; cellule resistenti in provetta e tumori di topo (composto purificato isolato dal fungo, non il fungo intero).",
         "fonti": [
           "ren2008",
           "sun2012"
@@ -110,7 +111,7 @@
         "onco": true
       },
       {
-        "testo": "Il composto 1 inibisce l'espressione di Axl, PD-L1 e PD-L2 a livello di RNA messaggero in cellule A549. Bersagli molecolari: espressione di Axl, PD-L1 e PD-L2. Modello: provetta (composto purificato).",
+        "testo": "Il composto 1 inibisce l'espressione di Axl, PD-L1 e PD-L2 a livello di RNA messaggero in cellule A549. Nessun bersaglio diretto dimostrato; marcatori misurati: RNA messaggero di Axl, PD-L1 e PD-L2. Modello: provetta (composto purificato).",
         "fonti": [
           "malya2020"
         ],
@@ -178,7 +179,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Un polisaccaride inibisce un tumore H22 nel topo; la clitocina purificata ha effetti in provetta; nessun dato sull'uomo. Non è un'indicazione d'uso.",
+        "sintesi": "Un polisaccaride inibisce un tumore H22 nel topo; la clitocina purificata ha effetti in provetta e in tumori di topo; nessun dato sull'uomo. Non è un'indicazione d'uso.",
         "fonti": [
           "niu2021",
           "ren2008",
@@ -197,7 +198,7 @@
     "sintesi": "Sicurezza non documentata, non dimostrata: nessun dato di tossicità dei corpi fruttiferi né caso clinico trovato. La clitocina purificata è tossica per cheratinociti normali a concentrazioni più alte in provetta.",
     "controindicazioni": [
       {
-        "testo": "Nessuna controindicazione specifica trovata nelle fonti lette; altre specie del genere hanno dati di tossicità diversi, non attribuibili a questa.",
+        "testo": "Nessuna controindicazione specifica trovata nelle fonti lette; le fonti su altre specie del genere (escluse dalla scheda) non sono attribuibili a questa.",
         "fonti": []
       },
       {
@@ -208,7 +209,7 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Clitocina purificata: tossicità a concentrazioni più alte in cheratinociti normali in provetta; non è un dato sul fungo intero.",
+        "testo": "Clitocina purificata: tossicità a concentrazioni più alte in cheratinociti normali in provetta; non è un dato sul fungo intero e l'origine del composto non è indicata nel riassunto.",
         "fonti": [
           "zhangR2026"
         ]
