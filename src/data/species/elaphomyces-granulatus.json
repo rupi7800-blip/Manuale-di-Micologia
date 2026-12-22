@@ -21,7 +21,7 @@
     "braeuer2018",
     "stanikunaite2009"
   ],
-  "sintesi": "Ascomicete ipogeo ectomicorrizico delle foreste europee, che non si coltiva. Non risultano usi tradizionali né studi sull'animale o sull'uomo. Dall'estratto etanolico del corpo fruttifero sono stati isolati l'acido siringico e la siringaldeide, inibitori della ciclossigenasi-2 in provetta. Accumula arsenico (120-660 mg/kg di sostanza secca nei campioni cechi), anche in forma trivalente tossica, senza dati di sicurezza per l'uomo.",
+  "sintesi": "Ascomicete ipogeo ectomicorrizico delle foreste europee, che non si coltiva. Non risultano usi tradizionali né studi sull'animale o sull'uomo. Dall'estratto etanolico del corpo fruttifero sono stati isolati l'acido siringico e la siringaldeide, inibitori della ciclossigenasi-2 in provetta. Accumula arsenico (120-660 mg/kg di sostanza secca nei campioni cechi di E. granulatus ed E. muricatus, dati non separati), anche in forma trivalente tossica, senza dati di sicurezza per l'uomo.",
   "ecologia": {
     "habitat": "Ectomicorriza con alberi di foreste temperate e subartiche; in un querceto nativo è tra i taxa più frequenti.",
     "substrato": "Suolo, in simbiosi con le radici; il substrato specifico non è descritto.",
@@ -68,7 +68,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Acido siringico e siringaldeide, isolati dall'estratto etanolico, inibiscono la ciclossigenasi-2. Bersaglio molecolare: enzima COX-2 (l'estratto inibisce il 68% a 50 µg/mL). Modello: provetta, macrofagi RAW 264.7 e cellule HL-60; composti isolati.",
+        "testo": "Acido siringico e siringaldeide, isolati dall'estratto etanolico, inibiscono la ciclossigenasi-2. Bersaglio molecolare: enzima COX-2 (l'estratto inibisce il 68% a 50 µg/mL). Modello: provetta, macrofagi RAW 264.7; composti isolati.",
         "fonti": [
           "stanikunaite2009"
         ]

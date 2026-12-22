@@ -98,8 +98,7 @@
         "note": "Presenti in quantità elevata nell'estratto etanolico con effetto antiproliferativo su MCF-7 e HT-29 (provetta).",
         "fonti": [
           "dizeci2021"
-        ],
-        "onco": true
+        ]
       },
       {
         "slug": "fenoli",
@@ -202,7 +201,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Repandiolo: citotossico in provetta; quantità negli alimenti ed effetto della cottura non noti, quindi un rischio non si può escludere (takahashi1992, millard2004). Contaminazione (non effetti avversi): grande accumulo di cesio-137, fino a 30,5 kBq/kg di sostanza secca in Galles (barnett1999) e 1016 Bq/kg in Galizia, senza campioni sopra il limite europeo di 600 Bq/kg di peso fresco (garcia2015); accumulo molto più alto che nei porcini in Croazia (tucakovic2018); i metalli stimati rientrano nei limiti (sarikurkcu2020, keskin2022). Rischio di confusione con H. pallideflavum (Costa Rica). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Repandiolo: citotossico in provetta; quantità negli alimenti ed effetto della cottura non noti, quindi un rischio non si può escludere (takahashi1992, millard2004). Contaminazione (non effetti avversi): grande accumulo di cesio-137, fino a 30,5 kBq/kg di sostanza secca in Galles (barnett1999) e 1016 Bq/kg in Galizia, senza campioni sopra il limite europeo di 600 Bq/kg di peso fresco (garcia2015-25700093); accumulo molto più alto che nei porcini in Croazia (tucakovic2018); i metalli stimati rientrano nei limiti (sarikurkcu2020-32363460, keskin2022). Rischio di confusione con H. pallideflavum (Costa Rica). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "metaboliti-fungini",

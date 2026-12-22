@@ -40,7 +40,7 @@
     "Uso tradizionale: nessun riscontro nelle fonti lette.",
     "Oncologia: nessuno studio su G. trabeum.",
     "Studi sull'animale e sull'uomo: nessuno trovato.",
-    "Meccanismi: nessun bersaglio verificato sperimentalmente; l'unico è predetto al calcolatore.",
+    "Meccanismi: gli unici bersagli sperimentali (acetilcolinesterasi e butirilcolinesterasi) vengono da estratti di tre specie di Gloeophyllum con dati non separati; il bersaglio dell'oosponolo (UspA1) è solo predetto al calcolatore.",
     "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
     "Famiglia: non confermata nelle fonti lette."
   ],
@@ -48,8 +48,8 @@
     "composti": [
       {
         "slug": "metaboliti-fungini",
-        "nome": "Oospoglicolo, oosponolo e naftazarin-6,7-diidrodiolo",
-        "classe": "Poliketidi (isocumarine e naftochinoni)",
+        "nome": "Oospoglicolo, oosponolo, naftazarin-6,7-diidrodiolo e un derivato naftochinonico ipotizzato",
+        "classe": "Polichetidi (isocumarine e naftochinoni)",
         "note": "Isolati dalle colture filtrate; oosponolo e oospoglicolo hanno attività antimicrobica su Bacillus subtilis in provetta.",
         "fonti": [
           "alsalihi2026"
@@ -112,7 +112,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Gli studi tossicologici trovati riguardano conservanti per il legno, oli essenziali e composti sintetici testati contro il fungo, non la sicurezza per l'uomo. Rischio di confusione con altre specie di Gloeophyllum (G. striatum). Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Gli studi tossicologici trovati riguardano conservanti per il legno, oli essenziali e composti sintetici testati contro il fungo, non la sicurezza per l'uomo. Rischio di confusione con altre specie di Gloeophyllum non documentato nelle fonti lette. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "fenoli",

@@ -14,8 +14,6 @@
   "notaTassonomica": "Dati su altre specie di Hypogymnia o su licheni con acidi simili non sono attribuiti a H. physodes.",
   "fontiNota": [
     "latkowska2015",
-    "hauck2007",
-    "hauck2008",
     "kovacik2020",
     "ramic2019",
     "merdan2025",
@@ -25,10 +23,10 @@
     "kosanic2011",
     "turkez2012"
   ],
-  "sintesi": "Lichene epifita molto diffuso su corteccia, usato nel biomonitoraggio dell'inquinamento. Non risultano usi tradizionali né studi sull'uomo. Gli studi sono di laboratorio: gli acidi fisodico e fisodalico (depsidoni) e gli estratti acetonico e metanolico hanno attività antiossidante e antimicrobica e frenano in provetta la crescita di linee di glioblastoma, cancro del seno, colon, cervice e leucemia, con effetto minore su cellule non tumorali. Accumula metalli pesanti e radionuclidi dall'aria.",
+  "sintesi": "Lichene epifita molto diffuso su corteccia, usato nel biomonitoraggio dell'inquinamento. Non risultano usi tradizionali né studi sull'uomo. Gli studi sono di laboratorio: gli acidi fisodico e fisodalico (depsidoni) e gli estratti acetonico e metanolico hanno attività antiossidante e antimicrobica e frenano in provetta la crescita di linee di glioblastoma, cancro del seno, colon, cervice e leucemia, con l'acido fisodico inattivo su una linea mammaria non tumorale (MCF-10A). Accumula metalli pesanti e radionuclidi dall'aria.",
   "ecologia": {
     "habitat": "Lichene epifita, cresce spesso sui rami e sulla corteccia degli alberi, anche dell'abete rosso.",
-    "substrato": "Corteccia di alberi; usato in trapianto come biomonitor.",
+    "substrato": "Corteccia di alberi; usato in trapianto come bioindicatore.",
     "distribuzione": "Campionamenti in Polonia, Bosnia ed Erzegovina, Turchia, Romania, Russia, Serbia, Croazia, Canada e Germania; non è l'areale complessivo.",
     "coltivazione": "Non documentata; nessuna fonte sulla coltivazione."
   },
@@ -54,7 +52,7 @@
         "slug": "acidi-lichenici",
         "nome": "Acido fisodico",
         "classe": "Depsidone",
-        "note": "Componente maggiore; citotossico su linee di cancro del seno (IC50 46,0-93,9 µM) e inattivo su MCF-10A non tumorale (IC50 >100 µM); attraversa la barriera emato-encefalica nel modello PAMPA-BBB. In provetta.",
+        "note": "Componente maggiore; citotossico su linee di cancro del seno (IC50 46,0-93,9 µM) e inattivo su MCF-10A non tumorale (IC50 >100 µM); attraversa la barriera emato-encefalica nel modello PAMPA-BBB. In provetta. Su cellule HeLa IC50 a 72 h di 66 µg/mL.",
         "fonti": [
           "studzinska2016",
           "studzinska2021"
@@ -63,20 +61,19 @@
       },
       {
         "slug": "acidi-lichenici",
-        "nome": "Acido fisodalico e depsidoni P1-P3",
+        "nome": "Acido fisodalico (P1)",
         "classe": "Depsidoni",
-        "note": "I depsidoni P1-P3 sono fino al 70% dell'estratto metanolico; riducono l'assorbimento di Cu(2+) e Mn(2+) nel lichene.",
+        "note": "Componente dell'estratto metanolico (con acidi fisodico e 3-idrossifisodico fino al 70%); su cellule HeLa IC50 a 24 e 72 h di 964 e 283 µg/mL, meno attivo di P2 e P3. In provetta.",
         "fonti": [
-          "stojanovic2014",
-          "hauck2007",
-          "hauck2008"
-        ]
+          "stojanovic2014"
+        ],
+        "onco": true
       },
       {
         "slug": "acidi-lichenici",
         "nome": "Acido 3-idrossifisodico",
         "classe": "Depsidone",
-        "note": "IC50 su cellule HeLa a 72 h di 63 µg/mL; a 1 µg/mL riduce i micronuclei in linfociti umani in provetta.",
+        "note": "P3: su cellule HeLa IC50 a 72 h di 63 µg/mL; a 1 µg/mL riduce i micronuclei in linfociti umani in provetta.",
         "fonti": [
           "stojanovic2014",
           "stojanovic2013"
@@ -104,7 +101,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'estratto acetonico e l'acido fisodico frenano la crescita di linee di glioblastoma (A-172, T98G, U-138 MG). Bersagli molecolari: enzimi ciclossigenasi-2 e ialuronidasi (attività inibitoria riportata nel riassunto, senza dosi complete). Modello: provetta, estratto e composto isolato.",
+        "testo": "L'estratto acetonico e l'acido fisodico frenano la crescita di linee di glioblastoma (A-172, T98G, U-138 MG). Nessun bersaglio collegato all'effetto antiproliferativo; in saggi enzimatici separati è riportata attività su ciclossigenasi-2 e ialuronidasi (dosi complete non nel riassunto). Modello: provetta, estratto e composto isolato.",
         "fonti": [
           "studzinska2021"
         ],
@@ -118,7 +115,7 @@
         "onco": true
       },
       {
-        "testo": "Gli acidi F1 e F2 aumentano la citotossicità. Nessun bersaglio molecolare identificato; marcatori misurati: specie reattive dell'ossigeno e potenziale di membrana mitocondriale. Modello: provetta, timociti di ratto, composti isolati.",
+        "testo": "Gli acidi fisodalico e fisodico (F1 e F2) aumentano la citotossicità sui timociti, mentre l'acido 3-idrossifisodico (F3) è citotossico senza alterare il potenziale mitocondriale e l'acido isofisodico (F4) non ha effetti significativi. Nessun bersaglio molecolare identificato; marcatori misurati: specie reattive dell'ossigeno e potenziale di membrana mitocondriale. Modello: provetta, timociti di ratto, composti isolati.",
         "fonti": [
           "pavlovic2013"
         ]
@@ -195,8 +192,8 @@
         ]
       },
       {
-        "tipo": "in-vitro",
-        "sintesi": "Estratto con attività nematocida su Caenorhabditis elegans (invertebrato); acido fisodico con LC50 >200 µM.",
+        "tipo": "animale",
+        "sintesi": "Estratto di H. physodes con attività nematocida sul verme Caenorhabditis elegans (invertebrato); l'acido fisodico ha LC50 >200 µM; i composti più attivi dello studio vengono da un altro lichene.",
         "fonti": [
           "frenak2026"
         ]
@@ -206,7 +203,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Estratti e acido fisodico frenano in provetta la crescita di linee tumorali (glioblastoma, seno, colon, cervice, leucemia) con effetto minore su cellule non tumorali. Nessuno studio sull'animale o sull'uomo; dosi non traducibili.",
+        "sintesi": "Estratti e acido fisodico frenano in provetta la crescita di linee tumorali (glioblastoma, seno, colon, cervice, leucemia) con l'acido fisodico inattivo su una linea mammaria non tumorale (MCF-10A). Nessuno studio sull'animale o sull'uomo; dosi non traducibili.",
         "fonti": [
           "studzinska2021",
           "studzinska2016",
@@ -232,7 +229,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Contaminazione (non effetti avversi): come biomonitor il lichene accumula cadmio, piombo, zinco, rame, mercurio e cesio-137 dall'aria (klimek2015, ramic2019, merdan2025, koscielniak2025); se usato come alimento o rimedio, il rischio andrebbe valutato caso per caso. In provetta gli acidi F1 e F2 aumentano citotossicità e stress ossidativo in timociti di ratto (pavlovic2013). Rischio di confusione con altri licheni non studiato. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Contaminazione (non effetti avversi): come bioindicatore il lichene accumula cadmio, piombo, zinco, rame, mercurio e cesio-137 dall'aria (klimek2015, ramic2019, merdan2025, koscielniak2025); se usato come alimento o rimedio, il rischio andrebbe valutato caso per caso. In provetta gli acidi fisodalico e fisodico aumentano citotossicità e stress ossidativo in timociti di ratto (pavlovic2013). Rischio di confusione con altri licheni non studiato. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
   },
   "termini": [
     "acidi-lichenici",

@@ -33,16 +33,12 @@
     "habitat": "Foreste di conifere (Ucraina, Polonia).",
     "substrato": "Non documentato per la specie; il genere Sarcodon è ectomicorrizico.",
     "distribuzione": "Luoghi di raccolta degli studi: Cina sud-occidentale, Polonia, Ucraina, Turchia, Portogallo, Pakistan. Non è l'areale complessivo.",
-    "coltivazione": "Non documentata nei riassunti letti; il micelio è stato coltivato in laboratorio per estrarre polisaccaridi."
+    "coltivazione": "Non documentata nei riassunti letti."
   },
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
       "nota": "Estratti etanolici e acquosi, polisaccaridi."
-    },
-    {
-      "parte": "Micelio in coltura",
-      "nota": "Polisaccaridi studiati in provetta."
     }
   ],
   "forme": [
@@ -97,7 +93,7 @@
         "slug": "metaboliti-fungini",
         "nome": "Composti azotati (sei)",
         "classe": "Composti azotati",
-        "note": "Attività antivirale contro l'influenza A in cellule A549 in provetta; valori non letti nel riassunto.",
+        "note": "Sei composti; il composto 2 riduce l'espressione di proteine virali e la replicazione dell'influenza A in cellule A549 (IC50 14,9 µM) e ha effetti antinfiammatori, in provetta.",
         "fonti": [
           "yang2025-39671721"
         ]
@@ -105,7 +101,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "I polisaccaridi riducono l'immunosoppressione da ciclofosfamide nel topo. Bersagli molecolari: via G-CSF/JAK2/STAT3. Marcatori misurati: indici di milza e timo, attività delle cellule NK, immunoglobuline, IL-2, IL-6, IL-10, IFN-γ, SOD, GSH-Px, catalasi. Modello: topo con ciclofosfamide e cellule in coltura (CHRF, K562, midollo); polisaccaridi e estratti.",
+        "testo": "I polisaccaridi riducono l'immunosoppressione da ciclofosfamide nel topo. Bersagli molecolari: via G-CSF/JAK2/STAT3 (wang2018b) e via Nrf2 dello stress ossidativo (wang2018a). Marcatori misurati: indici di milza e timo, attività delle cellule NK, immunoglobuline, IL-2, IL-6, IL-10, IFN-γ, SOD, GSH-Px, catalasi. Modello: topo con ciclofosfamide e cellule in coltura (CHRF, K562, midollo); polisaccaridi e estratti.",
         "fonti": [
           "wang2018a",
           "wang2018b",
@@ -126,7 +122,7 @@
         ]
       },
       {
-        "testo": "I composti azotati agiscono contro l'influenza A. Bersaglio molecolare: regolazione di ZBP-1 (valori non letti nel riassunto). Modello: provetta, cellule A549, composti isolati.",
+        "testo": "I composti azotati agiscono contro l'influenza A. Bersaglio molecolare: necroptosi mediata da ZBP-1 (inibita dal composto 2, estere etilico dell'acido (S)-2-(idrossiimino)-3-metilpentanoico). Marcatori misurati: TNF-α, IL-6, IL-1β, stress ossidativo. Modello: provetta, cellule A549 con virus dell'influenza A; composti isolati.",
         "fonti": [
           "yang2025-39671721"
         ]
@@ -137,6 +133,12 @@
           "debnath2022"
         ],
         "onco": true
+      },
+      {
+        "testo": "L'estratto migliora la resistenza alla fatica nel topo. Bersaglio molecolare: via Nrf2 dello stress ossidativo (aumento di espressione di Nrf2, SOD1, SOD2, HO-1 e catalasi nel fegato). Marcatori misurati: glicogeno epatico, ATP, acido lattico, enzimi antiossidanti. Modello: topo con fatica acuta e cronica (32 giorni); estratto.",
+        "fonti": [
+          "wang2018c"
+        ]
       }
     ],
     "studi": [
@@ -242,18 +244,9 @@
         "fonti": []
       }
     ],
-    "interazioni": [
-      {
-        "tipo": "teorica",
-        "testo": "I polisaccaridi hanno protetto topi dall'immunosoppressione da ciclofosfamide; ciò non dice nulla sulla sicurezza in pazienti in chemioterapia, per cui non è stato studiato.",
-        "fonti": [
-          "wang2018a",
-          "meng2017"
-        ]
-      }
-    ],
+    "interazioni": [],
     "effettiAvversi": [],
-    "note": "Contaminazione (non effetti avversi): cadmio 4,5-6,3 mg/kg di sostanza secca nei cappelli (medyk2017), cadmio e mercurio più concentrati nei cappelli che nei gambi (saba2020); in uno studio turco dose giornaliera e indice di rischio per i metalli risultano entro i limiti (sarikurkcu2021); cesio-137 fino a 464 kBq/kg di sostanza secca in aree contaminate dell'Ucraina (grodzinskaya2022), dato non generalizzabile. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+    "note": "Contaminazione (non effetti avversi): cadmio 4,5-6,3 mg/kg di sostanza secca nei cappelli (medyk2017), cadmio e mercurio più concentrati nei cappelli che nei gambi (saba2020); in uno studio turco dose giornaliera e indice di rischio per i metalli risultano entro i limiti (sarikurkcu2021); cesio-137 fino a 464 kBq/kg di sostanza secca in aree contaminate dell'Ucraina (grodzinskaya2022), dato non generalizzabile. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio). I polisaccaridi hanno protetto topi dall'immunosoppressione da ciclofosfamide (wang2018a, meng2017); ciò non dice nulla sulla sicurezza in pazienti in chemioterapia, per cui non è stato studiato."
   },
   "termini": [
     "polisaccaridi",
