@@ -1,0 +1,156 @@
+{
+  "nomeScientifico": "Laccaria laccata",
+  "autoreTassonomico": "(Scop.) Cooke",
+  "famiglia": "Hydnangiaceae",
+  "sinonimi": [
+    {
+      "nome": "Agaricus laccatus",
+      "nota": "basionimo, tipificato in uno studio recente"
+    },
+    {
+      "nome": "Laccaria proxima",
+      "nota": "citata come specie distinta in alcune fonti; in uno studio la clade «proxima 1» rientra nel concetto di L. laccata: relazione da verificare"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "L'identità di L. laccata era ambigua: nel 2025 è stato designato un lectotipo e un epitipo. Studi su L. bicolor, L. amethystina e altre Laccaria non sono attribuiti. Per il chitosano, uno studio lo ricava da due specie senza separare i dati.",
+  "fontiNota": [
+    "dovana2025",
+    "dovana2024",
+    "stojek2024",
+    "wadud2014",
+    "dulmer2014",
+    "schneider2005",
+    "kula2011",
+    "pellissier1993",
+    "zeng2006",
+    "marx2025",
+    "stenholm2021",
+    "yang2021-34410111",
+    "brun1992",
+    "renteriachavez2017"
+  ],
+  "sintesi": "Fungo ectomicorrizico, comune nei boschi, descritto come commestibile in alcune zone della Cina e del Messico (fonti moderne), senza usi tradizionali documentati. Il dato di sicurezza più rilevante è l'accumulo di arsenico, cadmio, rame e radiocesio nel corpo fruttifero: in un confronto fra sei funghi è risultata la più rischiosa per la salute pubblica. In provetta l'estratto ha alta attività antiossidante e citotossicità su linee tumorali; nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico, pioniere su suolo vulcanico del monte Fuji (con Salix reinii) e presente in foreste di querce e abeti.",
+    "substrato": "Suolo forestale, in simbiosi con le radici.",
+    "distribuzione": "Fonti da Svezia (epitipo), Giappone, nord-est degli Stati Uniti, Cina sud-occidentale, Turchia e Messico.",
+    "coltivazione": "Inoculata in vivaio su Pinus greggii per micorrizazione controllata; nessuna coltivazione commerciale documentata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Base dei dati su metalli, chitosano ed estratti."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette in alcuna tradizione; il consumo alimentare è citato solo da studi moderni (Yunnan, Messico).",
+    "Oncologia: solo dati in provetta; nessun dato sull'animale o sull'uomo.",
+    "Meccanismi: nessun bersaglio molecolare identificato nelle fonti lette; i composti noti (acidi laccantrilici) hanno solo effetto nematicida.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
+    "Studi sull'uomo: solo stime di esposizione ai contaminanti, nessuno studio clinico."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Chitosano dai corpi fruttiferi",
+        "classe": "Polisaccaridi",
+        "note": "Citotossico in provetta su cellule di ipatoma MH-22A e su cellule CHO non tumorali; lo studio usa due specie e non separa i dati.",
+        "fonti": [
+          "oberemko2019"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acidi laccantrilici A, B, C",
+        "classe": "Derivati dell'acido antranilico",
+        "note": "Isolati da L. laccata (comuni nel genere); l'acido B ha effetto nematicida moderato su Caenorhabditis elegans.",
+        "fonti": [
+          "schrey2019"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti antiossidanti dell'estratto metanolico",
+        "classe": "Fenoli e altri",
+        "note": "Attività ABTS più alta fra sei funghi (402,6 µM Trolox/mg); contenuto fenolico non separato per specie.",
+        "fonti": [
+          "malacara2026"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Acido laccantrilico B su Caenorhabditis elegans (invertebrato): effetto nematicida moderato. Nessuno studio su mammiferi.",
+        "fonti": [
+          "schrey2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico del corpo fruttifero: alta attività antiossidante (ABTS) e citotossicità su linee HCT-15 e PC3; dati per specie non separati nel riassunto.",
+        "fonti": [
+          "malacara2026"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Chitosano da corpi fruttiferi (con altra specie): citotossico su ipatoma MH-22A e su cellule CHO non tumorali.",
+        "fonti": [
+          "oberemko2019"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratto e chitosano riducono la vitalità di cellule tumorali in provetta, anche di cellule non tumorali; nessuno studio sull'animale o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "malacara2026",
+          "oberemko2019"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico o osservazionale su pazienti.",
+      "I dati sui metalli vengono da campioni di aree diverse, spesso come intervalli o per gruppo di specie.",
+      "Fonti lette come riassunto; per uno studio del 1964 il riassunto non è disponibile.",
+      "Studi su altre Laccaria non attribuiti."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun caso di intossicazione attribuito alla specie, ma accumula metalli e radiocesio. Il consumo ripetuto va limitato: una quantità sicura non è stabilita.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): arsenico nei cappelli di L. laccata 14,1-143 mg/kg di sostanza secca, con esposizione stimata sopra il limite FAO/OMS per l'arsenico inorganico (zhang2015); alta bioaccumulazione di cadmio e rame in un sito minerario (gilmartinez2020); in un confronto fra sei funghi selvatici è la specie più rischiosa per cadmio, piombo, arsenico e mercurio (canbolat2026); accumulo di radiocesio dopo Chernobyl, valori riferiti al gruppo di specie (ruckert1990). Rischio di confusione con altre Laccaria. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "polisaccaridi",
+    "fenoli"
+  ],
+  "slug": "laccaria-laccata"
+}

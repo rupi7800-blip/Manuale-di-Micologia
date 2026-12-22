@@ -1,0 +1,238 @@
+{
+  "nomeScientifico": "Lentinus tigrinus",
+  "autoreTassonomico": "(Bull.) Fr.",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Panus tigrinus",
+      "nota": "usato come nome alternativo nei titoli; non confermato da una fonte tassonomica"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "tiger sawgill"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Lentinus strigosus compare in un titolo accanto a Panus tigrinus ed è citato come specie diversa: i suoi dati non sono attribuiti. Gli studi su enzimi, proteine isolate e polisaccaridi di coltura sono segnalati come tali.",
+  "fontiNota": [
+    "wu2018",
+    "seelan2015",
+    "nagy2023",
+    "cicero2025",
+    "lechner2007",
+    "bhoyar2024",
+    "cabutaje2025"
+  ],
+  "sintesi": "Fungo lignicolo agaricoide del marciume bianco, descritto da autori moderni come commestibile e medicinale, senza testi storici a sostegno. Gli studi sono preclinici: estratto acquoso che abbassa la glicemia nei topi diabetici, proteine immunomodulanti (Fip-lti1 e Fip-lti2) che riducono il danno epatico nel topo, estratti con attività antibatterica su Bacillus cereus e citotossicità in provetta su cellule tumorali. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo; l'habitat naturale non è descritto nei riassunti letti.",
+    "substrato": "Legno; coltivato su segatura di salice con supplementi o su paglia di frumento.",
+    "distribuzione": "Ceppi studiati in Iran, Filippine, India occidentale e Argentina; distribuzione naturale non descritta.",
+    "coltivazione": "Su segatura di salice a 25 °C con efficienza biologica del 62%; con sacchetti da 100 g la colonizzazione scende a 10-14 giorni."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti acquosi, acetonici e metanolici negli studi."
+    },
+    {
+      "parte": "Micelio e brodo di coltura",
+      "nota": "Fonte di esopolisaccaridi e laccasi."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette in alcuna tradizione; «commestibile e medicinale» è una descrizione moderna senza fonte storica.",
+    "Oncologia: solo dati in provetta; nessuno studio sull'animale con tumore né sull'uomo.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati da fonti.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Sinonimia con Panus tigrinus: da verificare con una fonte tassonomica."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteine immunomodulanti Fip-lti1 e Fip-lti2",
+        "classe": "Proteine",
+        "note": "Proteine nuove isolate dal fungo; nel topo riducono necrosi epatica e marcatori infiammatori nel danno da concanavalina A.",
+        "fonti": [
+          "gao2019"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Esopolisaccaridi (EPS-T, EPS-A, EPS-C)",
+        "classe": "Polisaccaridi",
+        "note": "Composti soprattutto da glucosio e mannosio (22,1, 137 e 12 kDa); EPS-A è il più attivo come antiossidante e antiproliferativo in provetta.",
+        "fonti": [
+          "he2016-27956860"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici totali",
+        "classe": "Fenoli",
+        "note": "4,16 mg di equivalenti di acido gallico per grammo (estratto di corpo fruttifero) e 5,83 (estratto acetonico); estratti diversi, non confrontabili.",
+        "fonti": [
+          "pourianfar2020",
+          "yazdi2023"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Mellein e derivati",
+        "classe": "Metaboliti fungini",
+        "note": "Isolati dal brodo di coltura; attivi su un fitopatogeno del riso in provetta e su pianta; nessun dato sull'uomo.",
+        "fonti": [
+          "cabutaje2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi",
+        "classe": "Enzimi",
+        "note": "Laccasi gialle e blu per degradazione di coloranti; la laccasi del micelio inibisce la trascrittasi inversa di HIV-1 in provetta (IC50 2,4 µM); non è un composto terapeutico dimostrato.",
+        "fonti": [
+          "xu2012-22536022",
+          "bhoyar2024"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Fip-lti1 e Fip-lti2 riducono nel topo il danno epatico da concanavalina A e le citochine infiammatorie. Bersagli molecolari: via Nrf2/HO-1 (attivata) e inflammasoma NLRP3. Modello: topo BALB/c; proteine isolate, non l'estratto del fungo.",
+        "fonti": [
+          "gao2019"
+        ]
+      },
+      {
+        "testo": "Una laccasi purificata dal brodo di coltura inibisce in provetta la trascrittasi inversa di HIV-1 (IC50 2,4 µM). Bersagli molecolari: trascrittasi inversa di HIV-1 (enzima). Modello: provetta, enzima purificato; non indica un uso del fungo.",
+        "fonti": [
+          "xu2012-22536022"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi ICR: tossicità acuta orale descritta come sicura; topi diabetici con estratto acquoso liofilizzato del corpo fruttifero a 100 e 250 mg/kg: glicemia ridotta del 26,9% alla terza settimana, simile al glibenclamide usato come controllo. Numero di animali non riportato.",
+        "fonti": [
+          "dulay2014"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con estratto per via orale o intraperitoneale: nessun effetto; per via endovenosa mortalità con DL50 di 47,19 mg/mL (unità e modello da verificare).",
+        "fonti": [
+          "pourianfar2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi BALB/c con danno epatico da concanavalina A: le proteine Fip-lti1 e Fip-lti2 riducono necrosi, AST, ALT e citochine proinfiammatorie. Dosi e numero non riportati.",
+        "fonti": [
+          "gao2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti su cellule normali umane e murine non alterate fino a 250 µg/mL; circa il 70% delle cellule tumorali PC3 e MCF-7 uccise; selettività solo verso MCF-7.",
+        "fonti": [
+          "pourianfar2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Esopolisaccaridi con attività antiproliferativa (EPS-A il più attivo); linee cellulari non specificate nel riassunto.",
+        "fonti": [
+          "he2016-27956860"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto acetonico: inibizione di Bacillus cereus già a 31,25 µg/mL; nessun effetto su Escherichia coli e Staphylococcus aureus fino a 10.000 µg/mL. Con nanoparticelle d'argento l'effetto è sinergico.",
+        "fonti": [
+          "yazdi2023",
+          "yazdi2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antiossidante e antimicrobica su 9 ceppi, maggiore su Candida albicans, C. krusei e C. glabrata.",
+        "fonti": [
+          "sevindik2018"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "L'estratto acquoso riduce la glicemia nei topi diabetici; nessuno studio sull'uomo.",
+        "fonti": [
+          "dulay2014"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti ed esopolisaccaridi riducono la vitalità di cellule tumorali in provetta; nessuno studio sull'animale con tumore o sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "pourianfar2020",
+          "he2016-27956860"
+        ],
+        "onco": true
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Due proteine isolate riducono il danno epatico da concanavalina A nel topo; nessuno studio sull'uomo.",
+        "fonti": [
+          "gao2019"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Numero di animali e dosi spesso non riportati nei riassunti.",
+      "Fonti lette come riassunto; alcune pagine o date da verificare (41710242, 41183482).",
+      "Il lavoro su HepG2 (sadi2015) attribuisce la citotossicità più forte ad altra specie: non attribuita a L. tigrinus."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato sull'uomo. Nel topo la tossicità acuta orale è descritta come bassa. Non sono documentati usi alimentari o medicinali verificati.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "L'effetto ipoglicemizzante osservato nei topi diabetici può sommarsi a quello di farmaci antidiabetici; non esistono dati sull'uomo.",
+        "fonti": [
+          "dulay2014"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Nel topo nessun effetto per via orale e intraperitoneale; per via endovenosa mortalità con DL50 di 47,19 mg/mL, dato da verificare nel testo completo. Nel campione di pourianfar2020 né substrato né fungo superano i limiti FAO/OMS per i metalli. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "polisaccaridi",
+    "fenoli"
+  ],
+  "slug": "lentinus-tigrinus"
+}

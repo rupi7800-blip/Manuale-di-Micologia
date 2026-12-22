@@ -1,0 +1,139 @@
+{
+  "nomeScientifico": "Funalia trogii",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "da confermare (fungo poliporoide)",
+  "sinonimi": [
+    {
+      "nome": "Trametes trogii",
+      "nota": "nome usato in molte fonti; il nome accettato non è confermato da una fonte tassonomica"
+    },
+    {
+      "nome": "Coriolopsis trogii",
+      "nota": "forma usata nei titoli recenti"
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "In PubMed la specie compare come Trametes trogii, Funalia trogii e Coriolopsis trogii; il nome accettato e l'autore non sono confermati da una fonte tassonomica letta. Gli studi su laccasi ricombinanti e su enzimi isolati non sono attribuiti al fungo intero.",
+  "fontiNota": [
+    "liu2019-31687044",
+    "kobashigawa2019",
+    "xu2013",
+    "bian2016",
+    "qu2022",
+    "herkommerova2018",
+    "sarikurkcu2020",
+    "mellere2025",
+    "wang2024-39028428",
+    "wang2021-34406871",
+    "wang2026-42499662",
+    "unyayar2001"
+  ],
+  "sintesi": "Fungo lignicolo del marciume bianco, studiato soprattutto per gli enzimi che degradano la lignina (laccasi) e per usi industriali e ambientali. Non ci sono studi sull'uomo, sugli animali o in oncologia, né usi tradizionali documentati. Dagli estratti di coltura si ottengono polisaccaridi extracellulari e un alcaloide nuovo (trametramide A), ma l'attività biologica non è stata misurata. La scheda ha valore di documentazione; non indica usi.",
+  "ecologia": {
+    "habitat": "Fungo del marciume bianco del legno; l'habitat naturale non è descritto nei riassunti letti.",
+    "substrato": "Legno (degrada la lignina); in laboratorio anche lignina industriale.",
+    "distribuzione": "Non descritta nei riassunti; i ceppi di laboratorio studiati provengono da Cina, Tunisia, Argentina e Messico.",
+    "coltivazione": "Coltura sommersa in fermentatore per polisaccaridi extracellulari; coltura su terreni a base di residui agricoli."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio e brodo di coltura sommersa",
+      "nota": "Fonte dei polisaccaridi extracellulari e degli enzimi; il corpo fruttifero non è descritto come parte usata."
+    }
+  ],
+  "forme": [
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; tradizioni locali, cinese, giapponese ed europea non trovate.",
+    "Oncologia: la ricerca PubMed su T. trogii e cancro non ha dato risultati; l'attività antitumorale è citata solo come premessa di uno studio sulla produzione di polisaccaridi.",
+    "Meccanismi: nessun meccanismo d'azione o bersaglio molecolare di interesse sanitario trovato nelle fonti lette.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese, famiglia e autore: non confermati da fonti.",
+    "Studi sull'uomo e sugli animali: nessuno trovato."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi extracellulari",
+        "classe": "Polisaccaridi",
+        "note": "In fermentatore da 5 litri: 1,86 g/L di polisaccaridi e 10,81 g/L di biomassa; lo studio non ne misura l'attività biologica.",
+        "fonti": [
+          "xu2013"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Trametramide A",
+        "classe": "Alcaloide piridonico",
+        "note": "Composto nuovo identificato da un ceppo di coltura; attività biologica non letta nel riassunto.",
+        "fonti": [
+          "bian2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi ed enzimi ligninolitici",
+        "classe": "Enzimi",
+        "note": "Il genoma del ceppo S0301 codifica 9 laccasi e 117 geni di degradazione della lignina; non sono composti con uso sull'uomo.",
+        "fonti": [
+          "liu2019-31687044"
+        ]
+      }
+    ],
+    "meccanismi": [],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Produzione di polisaccaridi extracellulari in fermentatore: rese di 1,86 g/L; nessun saggio biologico nel riassunto.",
+        "fonti": [
+          "xu2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Laccasi ricombinanti (non il fungo intero) decolorano coloranti tessili; i prodotti della laccasi di T. trogii risultano più tossici per cellule mononucleate del sangue umano di quelli di un'altra laccasi ricombinante.",
+        "fonti": [
+          "herkommerova2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "β-glucosidasi ricombinante TtBgl3 trasforma in provetta glicosidi fenolici (gastrodina, esculina, daidzina) con resa fino al 100%.",
+        "fonti": [
+          "qu2022"
+        ]
+      }
+    ],
+    "evidenzePerArea": [],
+    "limiti": [
+      "Nessuno studio sull'uomo o sugli animali.",
+      "La letteratura è dominata da usi industriali (laccasi, decolorazione, degradazione della lignina): non sono prove di effetto sull'uomo.",
+      "Il nome accettato della specie non è confermato.",
+      "Fonti lette solo come riassunto o metadati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato tossicologico sul fungo; non è documentato un uso alimentare o medicinale. Non ci sono dati utili per indicare un consumo.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): T. trogii è fra 15 funghi selvatici raccolti nel campus universitario di Ankara con misure di metalli pesanti (Fe, Mn, Cu, Zn, Co, Cd, Pb, Ni); i valori per specie non sono riportati nel riassunto. Dati di tossicità su laccasi ricombinanti non sono attribuibili al fungo. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "polisaccaridi"
+  ],
+  "slug": "funalia-trogii"
+}

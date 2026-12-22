@@ -28222,5 +28222,785 @@
     "pmid": "17049427",
     "verifica": "pubmed",
     "id": "mandeel2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Liu Y, Wu Y, Zhang Y, Yang X, Yang E, Xu H, et al. Lignin degradation potential and draft genome sequence of Trametes trogii S0301. Biotechnol Biofuels. 2019;12:256.",
+    "anno": "2019",
+    "doi": "10.1186/s13068-019-1596-3",
+    "pmid": "31687044",
+    "verifica": "pubmed",
+    "id": "liu2019-31687044"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kobashigawa JM, Robles CA, Martínez Ricci ML, Carmarán CC. Influence of strong bases on the synthesis of silver nanoparticles (AgNPs) using the ligninolytic fungi Trametes trogii. Saudi J Biol Sci. 2019;26(7):1331-1337.",
+    "anno": "2019",
+    "doi": "10.1016/j.sjbs.2018.09.006",
+    "pmid": "31762592",
+    "verifica": "pubmed",
+    "id": "kobashigawa2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Xu C, Geng L, Zhang W. Production of extracellular polysaccharides by the medicinal mushroom Trametes trogii (higher Basidiomycetes) in stirred-tank and airlift reactors. Int J Med Mushrooms. 2013;15(2):183-9.",
+    "anno": "2013",
+    "doi": "10.1615/intjmedmushr.v15.i2.70",
+    "pmid": "23557370",
+    "verifica": "pubmed",
+    "id": "xu2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bian X, Bai J, Sun K, Huang S, Wang K, Tang S, et al. Trametramide A, a new pyridone alkaloid from the fungus Trametes trogii TGC-P-3. Magn Reson Chem. 2016;54(9):773-776.",
+    "anno": "2016",
+    "doi": "10.1002/mrc.4451",
+    "pmid": "27212200",
+    "verifica": "pubmed",
+    "id": "bian2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qu Y, Luo Y, Yang X, Zhang Y, Yang E, Xu H, et al. Highly Efficient Biotransformation of Phenolic Glycosides Using a Recombinant β-Glucosidase From White Rot Fungus Trametes trogii. Front Microbiol. 2022;13:762502.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.762502",
+    "pmid": "35663869",
+    "verifica": "pubmed",
+    "id": "qu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Herkommerová K, Dostál J, Pichová I. Decolorization and detoxification of textile wastewaters by recombinant Myceliophthora thermophila and Trametes trogii laccases. 3 Biotech. 2018;8(12):505.",
+    "anno": "2018",
+    "doi": "10.1007/s13205-018-1525-3",
+    "pmid": "30555766",
+    "verifica": "pubmed",
+    "id": "herkommerova2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Mellere L, Bava A, Armengaud J, Berini F, Marinelli F, Varese GC, et al. Unravelling the Potential of Fungal Division of Labour in the Laccase Producer Coriolopsis trogii MUT3379 Through Protoplast Formation and Regeneration. J Fungi (Basel). 2025;11(12):pagine-da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/jof11120890",
+    "pmid": "41440715",
+    "verifica": "pubmed",
+    "id": "mellere2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang L, Pan H, Ping Z, Ma N, Wang Q, Huang Z. Genome-wide identification and expression analysis revealed key transcription factors as potential regulators of high-temperature adaptation of Coriolopsis trogii. Arch Microbiol. 2024;206(8):357.",
+    "anno": "2024",
+    "doi": "10.1007/s00203-024-04081-6",
+    "pmid": "39028428",
+    "verifica": "pubmed",
+    "id": "wang2024-39028428"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang L, Liao B, Gong L, Xiao S, Huang Z. Haploid Genome Analysis Reveals a Tandem Cluster of Four HSP20 Genes Involved in the High-Temperature Adaptation of Coriolopsis trogii. Microbiol Spectr. 2021;9(1):e00287-21.",
+    "anno": "2021",
+    "doi": "10.1128/Spectrum.00287-21",
+    "pmid": "34406871",
+    "verifica": "pubmed",
+    "id": "wang2021-34406871"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang L, Ma C, Zhao S, Li J, Zhou L, Dai L, et al. From phenotype to mechanism: background-dependent function of CtDnaJ.16 in thermotolerance-divergent Coriolopsis trogii haploids. Front Microbiol. 2026;17:1852348.",
+    "anno": "2026",
+    "doi": "10.3389/fmicb.2026.1852348",
+    "pmid": "42499662",
+    "verifica": "pubmed",
+    "id": "wang2026-42499662"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Unyayar S, Unal E, Unyayar A. Relationship between production of 3-indoleacetic acid and peroxidase-laccase activities depending on the culture periods in Funalia trogii (Trametes trogii). Folia Microbiol (Praha). 2001;46(2):123-6.",
+    "anno": "2001",
+    "doi": "10.1007/BF02873589",
+    "pmid": "11501398",
+    "verifica": "pubmed",
+    "id": "unyayar2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wu B, Xu Z, Knudson A, Carlson A, Chen N, Kovaka S, et al. Genomics and Development of Lentinus tigrinus: A White-Rot Wood-Decaying Mushroom with Dimorphic Fruiting Bodies. Genome Biol Evol. 2018;10(12):3250-3261.",
+    "anno": "2018",
+    "doi": "10.1093/gbe/evy246",
+    "pmid": "30398645",
+    "verifica": "pubmed",
+    "id": "wu2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Seelan JSS, Justo A, Nagy LG, Grand EA, Redhead SA, Hibbett D. Phylogenetic relationships and morphological evolution in Lentinus, Polyporellus and Neofavolus, emphasizing southeastern Asian taxa. Mycologia. 2015;107(3):460-474.",
+    "anno": "2015",
+    "doi": "10.3852/14-084",
+    "pmid": "25661717",
+    "verifica": "pubmed",
+    "id": "seelan2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Nagy LG, Vonk PJ, Kunzler M, Foldi C, Virágh M, Ohm RA, et al. Lessons on fruiting body morphogenesis from genomes and transcriptomes of Agaricomycetes. Stud Mycol. 2023;104:1-85.",
+    "anno": "2023",
+    "doi": "10.3114/sim.2022.104.01",
+    "pmid": "37351542",
+    "verifica": "pubmed",
+    "id": "nagy2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lechner BE, Albertó E. Optimal conditions for the fruit body production of natural occurring strains of Lentinus tigrinus. Bioresour Technol. 2007;98(9):1866-1869.",
+    "anno": "2007",
+    "doi": "10.1016/j.biortech.2005.07.036",
+    "pmid": "17239586",
+    "verifica": "pubmed",
+    "id": "lechner2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bhoyar SS, Chaudhari AU, Desai MA, Latpate RV, Sartale SD, Kodam KM. Wheat bran as an efficient agro-process waste for enhanced yellow laccase production by Lentinus tigrinus SSB_W2 and its application in anthraquinone dye degradation. 3 Biotech. 2024;14(1):33.",
+    "anno": "2024",
+    "doi": "10.1007/s13205-023-03881-9",
+    "pmid": "38188311",
+    "verifica": "pubmed",
+    "id": "bhoyar2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cabutaje EM, Bungihan ME, De Leon AM, Pecundo MH, Osaki-Oka K, Kido K, et al. Mellein and its derivatives isolated from the basidiomycete mushroom Lentinus tigrinus exhibit inhibitory activity against plant pathogenic microorganisms. J Appl Microbiol. 2025;136(11). Pagine: da-verificare (non presenti nei metadati).",
+    "anno": "2025",
+    "doi": "10.1093/jambio/lxaf270",
+    "pmid": "41183482",
+    "verifica": "pubmed",
+    "id": "cabutaje2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao Y, Wang Y, Wang Y, Wu Y, Chen H, Yang R, Bao D. Protective Function of Novel Fungal Immunomodulatory Proteins Fip-lti1 and Fip-lti2 from Lentinus tigrinus in Concanavalin A-Induced Liver Oxidative Injury. Oxid Med Cell Longev. 2019;2019:3139689.",
+    "anno": "2019",
+    "doi": "10.1155/2019/3139689",
+    "pmid": "31198490",
+    "verifica": "pubmed",
+    "id": "gao2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "He P, Wu S, Pan L, Sun S, Mao D, Xu C. Effect of Tween 80 and Acetone on the Secretion, Structure and Antioxidant Activities of Exopolysaccharides from Lentinus tigrinus. Food Technol Biotechnol. 2016;54(3):290-295.",
+    "anno": "2016",
+    "doi": "10.17113/ftb.54.03.16.4211",
+    "pmid": "27956860",
+    "verifica": "pubmed",
+    "id": "he2016-27956860"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Pourianfar HR, Mohammadnejad S, Shahtahmasebi S, Ansari AM, Zibaei S, Ghadirian R, et al. Toxicity and Nutritional Assessment of Extracts of Medicinal Tiger Sawgill Mushroom, Lentinus tigrinus (Agaricomycetes), a Newly Domesticated in Iran. Int J Med Mushrooms. 2020;22(11):1079-1088.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020036681",
+    "pmid": "33426839",
+    "verifica": "pubmed",
+    "id": "pourianfar2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yazdi Y, Rezaei MR, Pourianfar HR. Antibacterial Activity of Culinary-Medicinal Polypore Mushroom Lentinus tigrinus (Agaricomycetes). Int J Med Mushrooms. 2023;25(6):21-30.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023048172",
+    "pmid": "37522530",
+    "verifica": "pubmed",
+    "id": "yazdi2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu L, Wang H, Ng TB. A laccase with HIV-1 reverse transcriptase inhibitory activity from the broth of mycelial culture of the mushroom Lentinus tigrinus. J Biomed Biotechnol. 2012;2012:536725.",
+    "anno": "2012",
+    "doi": "10.1155/2012/536725",
+    "pmid": "22536022",
+    "verifica": "pubmed",
+    "id": "xu2012-22536022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dulay RMR, Arenas MC, Kalaw SP, Reyes RG, Cabrera EC. Proximate composition and functionality of the culinary-medicinal tiger sawgill mushroom, Lentinus tigrinus (higher Basidiomycetes), from the Philippines. Int J Med Mushrooms. 2014;16(1):85-94.",
+    "anno": "2014",
+    "doi": "10.1615/intjmedmushr.v16.i1.80",
+    "pmid": "24940907",
+    "verifica": "pubmed",
+    "id": "dulay2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yazdi Y, Rezaei MR, Pourianfar HR. Strong Synergistic Antibacterial Effects of Biosynthesized Silver Nanoparticles and Extracts of the Mushroom Lentinus tigrinus. Indian J Microbiol. 2026;66(1):175-184. Pubblicazione elettronica: 28 aprile 2025.",
+    "anno": "2026",
+    "doi": "10.1007/s12088-025-01481-0",
+    "pmid": "41710242",
+    "verifica": "pubmed",
+    "id": "yazdi2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sevindik M. Investigation of Antioxidant/Oxidant Status and Antimicrobial Activities of Lentinus tigrinus. Adv Pharmacol Sci. 2018;2018:1718025.",
+    "anno": "2018",
+    "doi": "10.1155/2018/1718025",
+    "pmid": "30515206",
+    "verifica": "pubmed",
+    "id": "sevindik2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Dovana F, Scali E, Lopez Del Visco C, Moreno G, Para R, Lechner BE. Solving the Enigma of the Identity of Laccaria laccata. J Fungi (Basel). 2025;11(8):pagine da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/jof11080575",
+    "pmid": "40863527",
+    "verifica": "pubmed",
+    "id": "dovana2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Dovana F, Para R, Moreno G, Scali E, Garbelotto M, Lechner BE, et al. Description of the New Species Laccaria albifolia (Hydnangiaceae, Basidiomycota) and a Reassessment of Laccaria affinis Based on Morphological and Phylogenetic Analyses. J Fungi (Basel). 2024;11(1):pagine da-verificare.",
+    "anno": "2024",
+    "doi": "10.3390/jof11010011",
+    "pmid": "39852430",
+    "verifica": "pubmed",
+    "id": "dovana2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Stojek K, Krośniak M, Bobrowska-Korczak B, Czortek P, Decock L, Scherer-Lorenzen M, et al. The concentrations of microelements in forest mushrooms are influenced by soil pH and C/N ratio and less by stand characteristics. J Trace Elem Med Biol. 2024;86:127534.",
+    "anno": "2024",
+    "doi": "10.1016/j.jtemb.2024.127534",
+    "pmid": "39303548",
+    "verifica": "pubmed",
+    "id": "stojek2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wadud MA, Nara K, Lian C, Ishida TA, Hogetsu T. Genet dynamics and ecological functions of the pioneer ectomycorrhizal fungi Laccaria amethystina and Laccaria laccata in a volcanic desert on Mount Fuji. Mycorrhiza. 2014;24(7):551-63.",
+    "anno": "2014",
+    "doi": "10.1007/s00572-014-0571-x",
+    "pmid": "24718965",
+    "verifica": "pubmed",
+    "id": "wadud2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Dulmer KM, Leduc SD, Horton TR. Ectomycorrhizal inoculum potential of northeastern US forest soils for American chestnut restoration: results from field and laboratory bioassays. Mycorrhiza. 2014;24(1):65-74.",
+    "anno": "2014",
+    "doi": "10.1007/s00572-013-0514-y",
+    "pmid": "23857395",
+    "verifica": "pubmed",
+    "id": "dulmer2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Schneider K, Renker C, Maraun M. Oribatid mite (Acari, Oribatida) feeding on ectomycorrhizal fungi. Mycorrhiza. 2005;16(1):67-72.",
+    "anno": "2005",
+    "doi": "10.1007/s00572-005-0015-8",
+    "pmid": "16133254",
+    "verifica": "pubmed",
+    "id": "schneider2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Kula I, Solak MH, Uğurlu M, Işıloğlu M, Arslan Y. Determination of mercury, cadmium, lead, zinc, selenium and iron by ICP-OES in mushroom samples from around thermal power plant in Muğla, Turkey. Bull Environ Contam Toxicol. 2011;87(3):276-81.",
+    "anno": "2011",
+    "doi": "10.1007/s00128-011-0357-1",
+    "pmid": "21735274",
+    "verifica": "pubmed",
+    "id": "kula2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pellissier F. Allelopathic effect of phenolic acids from humic solutions on two spruce mycorrhizal fungi: Cenococcum graniforme and Laccaria laccata. J Chem Ecol. 1993;19(10):2105-14.",
+    "anno": "1993",
+    "doi": "10.1007/BF00979650",
+    "pmid": "24248562",
+    "verifica": "pubmed",
+    "id": "pellissier1993"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zeng RS, Mallik AU. Selected ectomycorrhizal fungi of black spruce (Picea mariana) can detoxify phenolic compounds of Kalmia angustifolia. J Chem Ecol. 2006;32(7):1473-89.",
+    "anno": "2006",
+    "doi": "10.1007/s10886-006-9063-6",
+    "pmid": "16718563",
+    "verifica": "pubmed",
+    "id": "zeng2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Marx DH. The Influence of Ectotrophic Mycorrhizal Fungi on the Resistance of Pine Roots to Pathogenic Infections. I. Antagonism of Mycorrhizal Fungi to Root Pathogenic Fungi and Soil Bacteria. Phytopathology. 2025;115(8V):153-163.",
+    "anno": "2025",
+    "doi": "10.1094/Phyto-59-153",
+    "pmid": "40934401",
+    "verifica": "pubmed",
+    "id": "marx2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Stenholm Å, Backlund A, Holmström S, Backlund M, Hedeland M, Fransson P. Survival and growth of saprotrophic and mycorrhizal fungi in recalcitrant amine, amide and ammonium containing media. PLoS One. 2021;16(9):e0244910.",
+    "anno": "2021",
+    "doi": "10.1371/journal.pone.0244910",
+    "pmid": "34469447",
+    "verifica": "pubmed",
+    "id": "stenholm2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang F, Zhao M, Zhou L, Zhang M, Liu J, Marchioni E. Identification and Differentiation of Wide Edible Mushrooms Based on Lipidomics Profiling Combined with Principal Component Analysis. J Agric Food Chem. 2021;69(34):9991-10001.",
+    "anno": "2021",
+    "doi": "10.1021/acs.jafc.1c02269",
+    "pmid": "34410111",
+    "verifica": "pubmed",
+    "id": "yang2021-34410111"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Brun A, Chalot M, Botton B, Martin F. Purification and Characterization of Glutamine Synthetase and NADP-Glutamate Dehydrogenase from the Ectomycorrhizal Fungus Laccaria laccata. Plant Physiol. 1992;99(3):938-44.",
+    "anno": "1992",
+    "doi": "10.1104/pp.99.3.938",
+    "pmid": "16669022",
+    "verifica": "pubmed",
+    "id": "brun1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rentería-Chávez MC, Pérez-Moreno J, Cetina-Alcalá VM, Ferrera-Cerrato R, Xoconostle-Cázares B. Nutrient transfer and growth of Pinus greggii Engelm. inoculated with edible ectomycorrhizal mushrooms in two substrates. Rev Argent Microbiol. 2017;49(1):93-104.",
+    "anno": "2017",
+    "doi": "10.1016/j.ram.2016.06.004",
+    "pmid": "28298253",
+    "verifica": "pubmed",
+    "id": "renteriachavez2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Oberemko A, Salaberria AM, Saule R, Saulis G, Kaya M, Labidi J. Physicochemical and in vitro cytotoxic properties of chitosan from mushroom species (Boletus bovinus and Laccaria laccata). Carbohydr Polym. 2019;221:1-9.",
+    "anno": "2019",
+    "doi": "10.1016/j.carbpol.2019.05.073",
+    "pmid": "31227147",
+    "verifica": "pubmed",
+    "id": "oberemko2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Schrey H, Müller FJ, Harz P, Rupcic Z, Stadler M, Spiteller P. Nematicidal anthranilic acid derivatives from Laccaria species. Phytochemistry. 2019;160:85-91.",
+    "anno": "2019",
+    "doi": "10.1016/j.phytochem.2019.01.008",
+    "pmid": "30802801",
+    "verifica": "pubmed",
+    "id": "schrey2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Malacara-Marquez C, Marcial-Quino J, Martínez-Ortiz Y, Gómez-Chávez F, Mendoza-Espinoza JA, Sierra-Palacios E. Bioactive metabolites from edible fungi: evaluation of antioxidant potential and cytotoxicity on human cell lines. Prep Biochem Biotechnol. 2026;56(10):1915-1925.",
+    "anno": "2026",
+    "doi": "10.1080/10826068.2026.2640061",
+    "pmid": "41823546",
+    "verifica": "pubmed",
+    "id": "malacara2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Parise AG, De Oliveira VH, Tibbett M, Pickles BJ. The pitfalls of ectomycorrhizal microcosms: lessons learnt for future success. Plant Signal Behav. 2025;20(1):2527378.",
+    "anno": "2025",
+    "doi": "10.1080/15592324.2025.2527378",
+    "pmid": "40621791",
+    "verifica": "pubmed",
+    "id": "parise2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Keskin F, Sarikurkcu C, Demirak A, Akata I, Sihoglu Tepe A. Wild mushrooms from Ilgaz Mountain National Park (Western Black Sea, Turkey): element concentrations and their health risk assessment. Environ Sci Pollut Res Int. 2022;29(21):31923-31942.",
+    "anno": "2022",
+    "doi": "10.1007/s11356-021-18011-2",
+    "pmid": "35013958",
+    "verifica": "pubmed",
+    "id": "keskin2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Hou Z, Wei Y, Sun L, Xia R, Xu H, Li Y, et al. Effects of drying temperature on umami taste and aroma profiles of mushrooms (Suillus granulatus). J Food Sci. 2022;87(5):1983-1998.",
+    "anno": "2022",
+    "doi": "10.1111/1750-3841.16127",
+    "pmid": "35340024",
+    "verifica": "pubmed",
+    "id": "hou2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Reis FS, Stojković D, Barros L, Glamočlija J, Ćirić A, Soković M, et al. Can Suillus granulatus (L.) Roussel be classified as a functional food? Food Funct. 2014;5(11):2861-9.",
+    "anno": "2014",
+    "doi": "10.1039/c4fo00619d",
+    "pmid": "25231126",
+    "verifica": "pubmed",
+    "id": "reis2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ribeiro B, Lopes R, Andrade PB, Seabra RM, Gonçalves RF, et al. Comparative study of phytochemicals and antioxidant potential of wild edible mushroom caps and stipes. Food Chem. 2008;110(1):47-56.",
+    "anno": "2008",
+    "doi": "10.1016/j.foodchem.2008.01.054",
+    "pmid": "26050164",
+    "verifica": "pubmed",
+    "id": "ribeiro2008a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ribeiro B, Rangel J, Valentão P, Baptista P, Seabra RM, Andrade PB. Contents of carboxylic acids and two phenolics and antioxidant activity of dried Portuguese wild edible mushrooms. J Agric Food Chem. 2006;54(22):8530-7.",
+    "anno": "2006",
+    "doi": "10.1021/jf061890q",
+    "pmid": "17061830",
+    "verifica": "pubmed",
+    "id": "ribeiro2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Manian S, Sreenivasaprasad S, Bending GD, Mills PR. Genetic diversity and interrelationships among common European Suillus species based on ribosomal DNA sequences. FEMS Microbiol Lett. 2001;204(1):117-21.",
+    "anno": "2001",
+    "doi": "10.1111/j.1574-6968.2001.tb10873.x",
+    "pmid": "11682189",
+    "verifica": "pubmed",
+    "id": "manian2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Ruiz-Díez B, Rincón AM, de Felipe MR, Fernández-Pascual M. Molecular characterization and evaluation of mycorrhizal capacity of Suillus isolates from central Spain for the selection of fungal inoculants. Mycorrhiza. 2006;16(7):465-474.",
+    "anno": "2006",
+    "doi": "10.1007/s00572-006-0063-8",
+    "pmid": "16896798",
+    "verifica": "pubmed",
+    "id": "ruizdiez2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kitagami Y, Matsuda Y. Effect of ectomycorrhizal fungal species on population growth and food preference of a fungivorous nematode. Mycorrhiza. 2022;32(1):95-104.",
+    "anno": "2022",
+    "doi": "10.1007/s00572-021-01063-0",
+    "pmid": "34982216",
+    "verifica": "pubmed",
+    "id": "kitagami2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kipfer T, Wohlgemuth T, van der Heijden MGA, Ghazoul J, Egli S. Growth response of drought-stressed Pinus sylvestris seedlings to single- and multi-species inoculation with ectomycorrhizal fungi. PLoS One. 2012;7(4):e35275.",
+    "anno": "2012",
+    "doi": "10.1371/journal.pone.0035275",
+    "pmid": "22496914",
+    "verifica": "pubmed",
+    "id": "kipfer2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Huang J, Nara K, Lian C, Zong K, Peng K, et al. Ectomycorrhizal fungal communities associated with Masson pine (Pinus massoniana Lamb.) in Pb-Zn mine sites of central south China. Mycorrhiza. 2012;22(8):589-602.",
+    "anno": "2012",
+    "doi": "10.1007/s00572-012-0436-0",
+    "pmid": "22421813",
+    "verifica": "pubmed",
+    "id": "huang2012-22421813"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Park KH, Oh SY, Yoo S, Park MS, Fong JJ, et al. Successional Change of the Fungal Microbiome Pine Seedling Roots Inoculated With Tricholoma matsutake. Front Microbiol. 2020;11:574146.",
+    "anno": "2020",
+    "doi": "10.3389/fmicb.2020.574146",
+    "pmid": "33101248",
+    "verifica": "pubmed",
+    "id": "park2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yun BS, Kang HC, Koshino H, Yu SH, Yoo ID. Suillusin, a unique benzofuran from the mushroom Suillus granulatus. J Nat Prod. 2001;64(9):1230-1.",
+    "anno": "2001",
+    "doi": "10.1021/np010138a",
+    "pmid": "11575963",
+    "verifica": "pubmed",
+    "id": "yun2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tringali C, Piattelli M, Geraci C, Nicolosi G. Antimicrobial tetraprenylphenols from Suillus granulatus. J Nat Prod. 1989;52(5):941-7.",
+    "anno": "1989",
+    "doi": "10.1021/np50065a005",
+    "pmid": "2607355",
+    "verifica": "pubmed",
+    "id": "tringali1989b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang YH, Tang JG, Wang RR, Yang LM, Dong ZJ, et al. Flazinamide, a novel beta-carboline compound with anti-HIV actions. Biochem Biophys Res Commun. 2007;355(4):1091-5.",
+    "anno": "2007",
+    "doi": "10.1016/j.bbrc.2007.02.081",
+    "pmid": "17336271",
+    "verifica": "pubmed",
+    "id": "wang2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tang JG, Wang YH, Wang RR, Dong ZJ, Yang LM, et al. Synthesis of analogues of flazin, in particular, flazinamide, as promising anti-HIV agents. Chem Biodivers. 2008;5(3):447-60.",
+    "anno": "2008",
+    "doi": "10.1002/cbdv.200890044",
+    "pmid": "18357553",
+    "verifica": "pubmed",
+    "id": "tang2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou F, Yan S, Chen S, Gong L, Su T, Wang Z. Optimization Extraction Process of Polysaccharides from Suillus granulatus and Their Antioxidant and Immunological Activities In vitro. Pharmacogn Mag. 2016;12(Suppl 2):S277-84.",
+    "anno": "2016",
+    "doi": "10.4103/0973-1296.182161",
+    "pmid": "27279720",
+    "verifica": "pubmed",
+    "id": "zhou2016-27279720"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gao X, Zeng R, Ho CT, Li B, Chen S, Xiao C, et al. Preparation, chemical structure, and immunostimulatory activity of a water-soluble heteropolysaccharide from Suillus granulatus fruiting bodies. Food Chem X. 2022;13:100211.",
+    "anno": "2022",
+    "doi": "10.1016/j.fochx.2022.100211",
+    "pmid": "35498979",
+    "verifica": "pubmed",
+    "id": "gao2022-35498979"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao H, Xiong M, Yang X, Yao L, Wang Z, Wang LA, et al. Six new polyphenolic metabolites isolated from the Suillus granulatus and their cytotoxicity against HepG2 cells. Front Nutr. 2024;11:1390256.",
+    "anno": "2024",
+    "doi": "10.3389/fnut.2024.1390256",
+    "pmid": "38721034",
+    "verifica": "pubmed",
+    "id": "zhao2024a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao H, Xiong M, Yang X, Yao L, Li Z, Zhang J, Lv J. Isolation and target identification of antihepatoma polyprenylphenols from the edible mushroom Suillus granulatus. Food Funct. 2024;15(14):7430-7440.",
+    "anno": "2024",
+    "doi": "10.1039/d4fo01500b",
+    "pmid": "38904163",
+    "verifica": "pubmed",
+    "id": "zhao2024b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tringali C, Geraci C, Nicolosi G, Verbist JF, Roussakis C. An antitumor principle from Suillus granulatus. J Nat Prod. 1989;52(4):844-5.",
+    "anno": "1989",
+    "doi": "10.1021/np50064a030",
+    "pmid": "2809609",
+    "verifica": "pubmed",
+    "id": "tringali1989a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Geraci C, Piattelli M, Tringali C, Verbist JF, Roussakis C. Cytotoxic activity of tetraprenylphenols related to suillin, an antitumor principle from Suillus granulatus. J Nat Prod. 1992;55(12):1772-5.",
+    "anno": "1992",
+    "doi": "10.1021/np50090a010",
+    "pmid": "1294697",
+    "verifica": "pubmed",
+    "id": "geraci1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang X, Yang W, Xia X, Lei T, Yang Z, Jia W, et al. Intranasal Delivery of BACE1 siRNA and Rapamycin by Dual Targets Modified Nanoparticles for Alzheimer's Disease Therapy. Small. 2022;18(30):e2203182.",
+    "anno": "2022",
+    "doi": "10.1002/smll.202203182",
+    "pmid": "35771092",
+    "verifica": "pubmed",
+    "id": "yang2022-35771092"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Žigon P, Bogataj U, Praček S, Peternel T, Mrak P, Smodiš Škerl MI, et al. The Entomotoxic Fungal Lectin Marasmius oreades Agglutinin Disrupts the Midgut Epithelium of Colorado Potato Beetle Larvae. J Agric Food Chem. 2026;74(8):6890-6904.",
+    "anno": "2026",
+    "doi": "10.1021/acs.jafc.5c16986",
+    "pmid": "41701075",
+    "verifica": "pubmed",
+    "id": "zigon2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Kondo M, Hada T, Fukui K, Iwasaki A, Higashino K, Yasukawa K. Enzyme-linked immunosorbent assay (ELISA) for Aleuria aurantia lectin-reactive serum cholinesterase to differentiate liver cirrhosis and chronic hepatitis. Clin Chim Acta. 1995;243(1):1-9.",
+    "anno": "1995",
+    "doi": "10.1016/0009-8981(95)06146-0",
+    "pmid": "8747509",
+    "verifica": "pubmed",
+    "id": "kondo1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bhat R, García I, Aznar E, Arnaiz B, Martínez-Bisbal MC, Liz-Marzán LM, et al. Lectin-gated and glycan functionalized mesoporous silica nanocontainers for targeting cancer cells overexpressing Lewis X antigen. Nanoscale. 2017;10(1):239-249.",
+    "anno": "2017",
+    "doi": "10.1039/c7nr06415b",
+    "pmid": "29210428",
+    "verifica": "pubmed",
+    "id": "bhat2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Chang SC, Lin WL, Chang YF, Lee CT, Wu JS, Hsu PH, et al. Glycoproteomic identification of novel plasma biomarkers for oral cancer. J Food Drug Anal. 2019;27(2):483-493.",
+    "anno": "2019",
+    "doi": "10.1016/j.jfda.2018.12.008",
+    "pmid": "30987719",
+    "verifica": "pubmed",
+    "id": "chang2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nuck R, Orthen B, Reutter W. Occurrence of alpha 1-2-fucosylation in membrane glycoproteins of Morris hepatoma 7777 but not in liver. Eur J Biochem. 1992;208(3):669-676.",
+    "anno": "1992",
+    "doi": "10.1111/j.1432-1033.1992.tb17233.x",
+    "pmid": "1396674",
+    "verifica": "pubmed",
+    "id": "nuck1992"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "López-Cortés R, Muinelo-Romay L, Fernández-Briera A, Gil Martín E. Glycan array analysis of Pholiota squarrosa lectin and other fucose-oriented lectins. Glycobiology. 2021;31(4):459-476.",
+    "anno": "2021",
+    "doi": "10.1093/glycob/cwaa093",
+    "pmid": "33021632",
+    "verifica": "pubmed",
+    "id": "lopezcortes2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ghanimi Fard M, Khabir Z, Reineck P, Cordina NM, Abe H, Ohshima T, et al. Targeting cell surface glycans with lectin-coated fluorescent nanodiamonds. Nanoscale Adv. 2022;4(6):1551-1564.",
+    "anno": "2022",
+    "doi": "10.1039/d2na00036a",
+    "pmid": "36134370",
+    "verifica": "pubmed",
+    "id": "ghanimifard2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Norton P, Comunale MA, Herrera H, Wang M, Houser J, Wimmerova M, et al. Development and application of a novel recombinant Aleuria aurantia lectin with enhanced core fucose binding for identification of glycoprotein biomarkers of hepatocellular carcinoma. Proteomics. 2016;16(24):3126-3136.",
+    "anno": "2016",
+    "doi": "10.1002/pmic.201600064",
+    "pmid": "27650323",
+    "verifica": "pubmed",
+    "id": "norton2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chandrasekaran EV, Chawda R, Rhodes JM, Locke RD, Piskorz CF, Matta KL. The binding characteristics and utilization of Aleuria aurantia, Lens culinaris and few other lectins in the elucidation of fucosyltransferase activities resembling cloned FT VI and apparently unique to colon cancer cells. Carbohydr Res. 2003;338(9):887-901.",
+    "anno": "2003",
+    "doi": "10.1016/s0008-6215(03)00021-1",
+    "pmid": "12681913",
+    "verifica": "pubmed",
+    "id": "chandrasekaran2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Heim C, Hertzberg H, Butschi A, Bleuler-Martinez S, Aebi M, Deplazes P, et al. Inhibition of Haemonchus contortus larval development by fungal lectins. Parasit Vectors. 2015;8:425.",
+    "anno": "2015",
+    "doi": "10.1186/s13071-015-1032-x",
+    "pmid": "26283415",
+    "verifica": "pubmed",
+    "id": "heim2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Kekki H, Peltola M, van Vliet S, Bangma C, van Kooyk Y, Pettersson K. Improved cancer specificity in PSA assay using Aleuria aurantia lectin coated Eu-nanoparticles for detection. Clin Biochem. 2017;50(1-2):54-61.",
+    "anno": "2017",
+    "doi": "10.1016/j.clinbiochem.2016.06.015",
+    "pmid": "27818346",
+    "verifica": "pubmed",
+    "id": "kekki2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim S, Choi Y, Kim K. Coacervate-mediated novel pancreatic cancer drug Aleuria Aurantia lectin delivery for augmented anticancer therapy. Biomater Res. 2022;26(1):35.",
+    "anno": "2022",
+    "doi": "10.1186/s40824-022-00282-6",
+    "pmid": "35869562",
+    "verifica": "pubmed",
+    "id": "kim2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kaptan E, Sancar-Bas S, Sancakli A, Bektas S, Bolkent S. The effect of plant lectins on the survival and malignant behaviors of thyroid cancer cells. J Cell Biochem. 2018;119(7):6274-6287.",
+    "anno": "2018",
+    "doi": "10.1002/jcb.26875",
+    "pmid": "29663501",
+    "verifica": "pubmed",
+    "id": "kaptan2018"
   }
 ]

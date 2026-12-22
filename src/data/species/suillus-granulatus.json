@@ -1,0 +1,247 @@
+{
+  "nomeScientifico": "Suillus granulatus",
+  "autoreTassonomico": "(L.) Roussel",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il basionimo è citato come (L.) Roussel in due fonti e come (L.) Snell in una: la forma corretta non è confermata. Gli studi su più specie di Suillus senza dati separati non sono attribuiti. La flazinamide è un derivato sintetico, non un composto del fungo.",
+  "fontiNota": [
+    "parise2025",
+    "miroczuk2017",
+    "keskin2022",
+    "hou2022",
+    "reis2014",
+    "palazzolo2012",
+    "ribeiro2008a",
+    "ribeiro2006",
+    "depinho2008",
+    "ribeiro2008",
+    "manian2001",
+    "ruizdiez2006",
+    "kitagami2022",
+    "kipfer2012",
+    "huang2012-22421813",
+    "park2020",
+    "yun2001",
+    "tringali1989b",
+    "wang2007",
+    "tang2008"
+  ],
+  "sintesi": "Fungo ectomicorrizico dei pini, commestibile, descritto come «edibile e medicinale in Cina» in una frase introduttiva senza testo classico. Gli studi sono preclinici: poliprenilfenoli e polifenoli citotossici su cellule di epatoma HepG2 (con un composto che si lega a HSP90AA1), un polisaccaride che attiva i macrofagi tramite TLR2, e la suillina con attività antitumorale riportata già nel 1989. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico di Pinus (P. sylvestris, P. massoniana).",
+    "substrato": "Suolo, in simbiosi con le radici; non legnoso.",
+    "distribuzione": "Segnalato in Cina, Portogallo, Serbia, Polonia, Romania, Turchia, Sicilia, Argentina e Russia (area del complesso minerario-chimico).",
+    "coltivazione": "Non risulta coltivato; usato negli studi di micorrizazione."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi e composti isolati."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una sola frase introduttiva di una fonte moderna lo descrive «edibile e medicinale in Cina», senza testo classico, preparazione, dose, natura o sapore. Certezza bassa; testo originale non letto.",
+      "usi": []
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico cinese, giapponese, coreano o europeo trovato; la sola frase moderna è riportata come tradizione cinese a certezza bassa.",
+    "Oncologia: solo dati in provetta e un dato animale del 1989 senza valori; nessuno studio sull'uomo.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati da fonti.",
+    "Studi sull'uomo e sull'animale: nessuno studio clinico; l'unico dato animale è la suillina su leucemia P-388 (1989)."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride SGP e eteropolisaccaride SGP2-1",
+        "classe": "Polisaccaridi",
+        "note": "SGP: resa 5,38% in acqua, antiossidante e stimola splenociti in provetta; SGP2-1 (150,75 kDa; mannosio, glucosio, xilosio) attiva i macrofagi RAW 264.7.",
+        "fonti": [
+          "zhou2016-27279720",
+          "gao2022-35498979"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Suillusoli A-D, acido suillusinoico e suillusinoato di etile",
+        "classe": "Polifenoli",
+        "note": "Composti nuovi; citotossicità su HepG2 in provetta.",
+        "fonti": [
+          "zhao2024a"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Suillina e poliprenilfenoli (suillin F-L)",
+        "classe": "Poliprenilfenoli",
+        "note": "La suillina è il principio antitumorale descritto nel 1989; i poliprenilfenoli 1 e 3-6 sono citotossici su HepG2.",
+        "fonti": [
+          "zhao2024b",
+          "tringali1989a",
+          "geraci1992"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Tetraprenilfenoli",
+        "classe": "Fenoli",
+        "note": "Attività antimicrobica (1989) e citotossica su linee KB, P-388 e NSCLC-N6 (1992); valori non nel riassunto.",
+        "fonti": [
+          "tringali1989b",
+          "geraci1992"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Flazin",
+        "classe": "Alcaloide (beta-carbolina)",
+        "note": "Isolata dal fungo con debole attività anti-HIV-1 (EC50 2,36 µM); la flazinamide, derivato sintetico, è più attiva e non è del fungo.",
+        "fonti": [
+          "tang2008",
+          "wang2007"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Suillusina",
+        "classe": "Benzofurano",
+        "note": "Struttura nuova; attività biologica non riportata nel riassunto.",
+        "fonti": [
+          "yun2001"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido glutammico, 5'-GMP e composti volatili",
+        "classe": "Gusto e aroma",
+        "note": "Responsabili di umami e aroma; variano con l'essiccazione (60 °C ottimale per l'aroma); senza effetti sanitari.",
+        "fonti": [
+          "hou2022"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il poliprenilfenolo 5 inibisce cellule HepG2 e si lega a HSP90AA1. Bersagli molecolari: proteina HSP90AA1 (identificata con DARTS e simulazione di attacco molecolare, quindi in parte predetta al calcolatore). Modello: provetta, composto isolato.",
+        "fonti": [
+          "zhao2024b"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride SGP2-1 aumenta fagocitosi, specie reattive dell'ossigeno e citochine nei macrofagi RAW 264.7. Bersagli molecolari: recettore TLR2 e vie MAPK, PI3K/Akt e NF-κB. Modello: provetta, frazione purificata.",
+        "fonti": [
+          "gao2022-35498979"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Sei composti nuovi: il composto 2 ha IC50 10,85 µM su HepG2, più attivo del cisplatino usato come controllo; i composti 1 e 3 hanno 35,60 e 32,62 µM.",
+        "fonti": [
+          "zhao2024a"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Otto poliprenilfenoli: i composti 1 e 3-6 hanno IC50 fra 8,19 e 13,97 µM su HepG2, più attivi del cisplatino.",
+        "fonti": [
+          "zhao2024b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Suillina: attività antitumorale riportata in vitro e in vivo su leucemia P-388 (riassunto del 1989, senza valori numerici).",
+        "fonti": [
+          "tringali1989a"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico: IC50 pari o inferiore a 20 µg/mL su una delle linee murine L1210 e 3LL; è uno dei 4 funghi attivi su 58 testati.",
+        "fonti": [
+          "tomasi2004"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi con effetto antiossidante e aumento della proliferazione di splenociti; SGP2-1 attiva i macrofagi tramite TLR2.",
+        "fonti": [
+          "zhou2016-27279720",
+          "gao2022-35498979"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici di campioni portoghesi e serbi con attività antiossidante e antimicrobica; i campioni serbi sono più attivi.",
+        "fonti": [
+          "reis2014"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Poliprenilfenoli e polifenoli citotossici su HepG2; suillina attiva su leucemia murina P-388; nessuno studio sull'uomo. Nessuna indicazione d'uso.",
+        "fonti": [
+          "zhao2024a",
+          "zhao2024b",
+          "tringali1989a"
+        ],
+        "onco": true
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi che attivano macrofagi e splenociti in provetta; nessuno studio sull'animale o sull'uomo.",
+        "fonti": [
+          "gao2022-35498979",
+          "zhou2016-27279720"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Gli studi del 1989 e del 1992 non riportano valori numerici.",
+      "Molti studi su più specie non separano i dati.",
+      "Fonti lette solo come riassunto; alcuni risultati non letti."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Descritto come commestibile in più fonti; nessun caso di avvelenamento, intolleranza o allergia trovato. Il rischio documentato riguarda i contaminanti ambientali.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Contaminazione (non effetti avversi): nell'inquinamento urbano di Cluj-Napoca è la specie più sensibile (alluminio mediano 130 mg/kg e nichel 4,40 mg/kg di sostanza secca); mercurio 0,30-0,41 mg/kg nei cappelli, senza preoccupazione per 300 g a settimana; cadmio 0,26 mg/kg in un campione argentino, senza rischio secondo gli autori; 137Cs fino a 7100 Bq/kg in S. granulatus e S. luteus nell'area mineraria russa. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "suillus-granulatus"
+}

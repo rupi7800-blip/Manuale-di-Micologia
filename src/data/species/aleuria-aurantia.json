@@ -1,0 +1,154 @@
+{
+  "nomeScientifico": "Aleuria aurantia",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "orange peel fungus"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Tutte le fonti riguardano la lectina AAL isolata dal fungo, usata come strumento di laboratorio: i dati non sono attribuiti al fungo come alimento o rimedio. Studi su altre lectine fungine, citati negli stessi lavori, non sono attribuiti.",
+  "fontiNota": [
+    "yang2022-35771092",
+    "zigon2026",
+    "kondo1995",
+    "bhat2017",
+    "chang2019",
+    "nuck1992",
+    "lopezcortes2021",
+    "ghanimifard2022"
+  ],
+  "sintesi": "Fungo ascomicete di cui è nota la lectina AAL, una proteina che lega il fucosio. È usata in laboratorio e nella diagnosi (marcatori del cancro del fegato e della prostata in campioni umani) e in studi sperimentali, come la distruzione di cellule di carcinoma pancreatico in provetta e l'inibizione di larve di un nematode parassita. Non esiste alcuno studio sul fungo come alimento o rimedio, né uso tradizionale documentato: la scheda non indica usi.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Non descritto nei riassunti letti.",
+    "distribuzione": "Non descritta nei riassunti letti.",
+    "coltivazione": "Nessun dato nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Lectina AAL isolata",
+      "nota": "Uso di laboratorio; la parte del fungo da cui si ricava non è specificata."
+    }
+  ],
+  "forme": [],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; nessun testo classico cinese, giapponese, coreano, europeo o russo per questa specie.",
+    "Tassonomia, ecologia e distribuzione: nessuna fonte letta le descrive; autore, famiglia e sinonimi non confermati.",
+    "Oncologia: solo studi in provetta, diagnostici e sperimentali sulla lectina isolata; nessun dato sul fungo né uso terapeutico sull'uomo.",
+    "Sicurezza del consumo: nessun dato sul fungo come alimento; rischio di confusione con altre specie non valutato.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati da fonti."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "lectine",
+        "nome": "Lectina AAL",
+        "classe": "Lectina (glicoproteina che lega il fucosio)",
+        "note": "Cinque siti di legame per il fucosio, legato in α-1,2, α-1,3, α-1,4 e α-1,6; usata come strumento di laboratorio e come proposta sperimentale; peso molecolare e sequenza non riportati nei riassunti.",
+        "fonti": [
+          "norton2016",
+          "chandrasekaran2003"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La lectina AAL riconosce il fucosio legato in α-1,2, α-1,3, α-1,4 e α-1,6 a N-acetilglucosamina e galattosio. Bersagli molecolari: glicani fucosilati di superficie e delle glicoproteine. Modello: proteina purificata e cellule in provetta; non dimostra un effetto del fungo.",
+        "fonti": [
+          "norton2016",
+          "chandrasekaran2003"
+        ]
+      },
+      {
+        "testo": "AAL inibisce oltre il 95% dello sviluppo larvale del nematode Haemonchus contortus a 5 µg/mL, con effetto legato al legame con l'intestino dei vermi. Bersagli molecolari: glicani fucosilati dell'intestino del nematode. Modello: provetta, lectina isolata.",
+        "fonti": [
+          "heim2015"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studi diagnostici su campioni umani, non terapeutici: colinesterasi reattiva ad AAL nel siero di pazienti con carcinoma epatocellulare e cirrosi; glicoproteine nel siero; test per PSA con AAL su campioni di carcinoma prostatico e iperplasia benigna. Numeri dei pazienti non riportati nei riassunti.",
+        "fonti": [
+          "kondo1995",
+          "norton2016",
+          "kekki2017"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Nanocarrier con AAL per via intranasale in topi transgenici con Alzheimer: migliora la cognizione; lo studio valuta il sistema insieme, non AAL da sola. Numero di topi e dosi non riportati.",
+        "fonti": [
+          "yang2022-35771092"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "AAL su cellule PANC-1 (carcinoma pancreatico): apoptosi; AAL incapsulata in coacervati che rilasciano a pH 6,5. Su carcinoma tiroideo (8505C, K1, FTC-133) effetti variabili e non quantificati.",
+        "fonti": [
+          "kim2022",
+          "kaptan2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "AAL inibisce oltre il 95% dello sviluppo larvale di Haemonchus contortus a 5 µg/mL; effetto insetticida sulle larve del coleottero Leptinotarsa decemlineata (AAL insieme ad altre lectine).",
+        "fonti": [
+          "heim2015",
+          "zigon2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "La lectina AAL induce apoptosi in cellule di carcinoma pancreatico in provetta e serve in test diagnostici su siero e tessuti; non è una terapia né riguarda il fungo come alimento. Nessuna indicazione d'uso.",
+        "fonti": [
+          "kim2022",
+          "kekki2017"
+        ],
+        "onco": true
+      }
+    ],
+    "limiti": [
+      "Tutte le fonti riguardano la lectina AAL o il suo uso come strumento, non il fungo.",
+      "Nessuno studio terapeutico sull'uomo.",
+      "Molti riassunti non riportano campioni, dosi o valori.",
+      "Fonti lette come riassunto o metadati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato sul consumo del fungo. La lectina isolata è tossica per nematodi e insetti in laboratorio; la tossicità sui mammiferi non è documentata nelle fonti lette. Il fungo non va usato come alimento o rimedio sulla base di queste fonti.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "La lectina isolata blocca lo sviluppo larvale di nematodi e insetti in laboratorio; nessun dato sui mammiferi.",
+        "fonti": [
+          "heim2015",
+          "zigon2026"
+        ]
+      }
+    ],
+    "note": "I dati di sicurezza riguardano la lectina in laboratorio, non il fungo come alimento. Interazioni con farmaci: nessuna documentata (assenza di dati, non di rischio)."
+  },
+  "termini": [
+    "lectine"
+  ],
+  "slug": "aleuria-aurantia"
+}
