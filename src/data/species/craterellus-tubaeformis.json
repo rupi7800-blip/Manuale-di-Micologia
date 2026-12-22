@@ -17,13 +17,16 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Due studi suggeriscono che sotto il nome C. tubaeformis ci siano più specie in Nord America e in Europa; C. lutescens è trattato come specie distinta e non è incluso. La famiglia è dedotta da un lavoro sul genere Craterellus che non cita questa specie: va confermata.",
+  "notaTassonomica": "Due studi suggeriscono che sotto il nome C. tubaeformis ci siano più specie in Nord America e in Europa; I dati su C. lutescens non sono inclusi; il suo rapporto con C. tubaeformis non è chiarito nelle fonti citate. La famiglia è dedotta da un lavoro sul genere Craterellus che non cita questa specie: va confermata.",
   "fontiNota": [
     "trappe2004",
     "zhou2011",
-    "zhang2022-35903463"
+    "zhang2022-35903463",
+    "baier2006",
+    "sesli2008",
+    "falandysz2016"
   ],
-  "sintesi": "Cantarello invernale, fungo ectomicorrizico molto raccolto in Svezia e Norvegia, dove è diffuso dalla fine degli anni Settanta; non è un fungo medicinale. Esiste un solo studio sull'uomo, piccolo: 27 adulti con vitamina D bassa, per 3 settimane, hanno ricevuto 14 µg al giorno di vitamina D2 da funghi liofilizzati e la 25(OH)D nel sangue è salita quanto con l'integratore. Un estratto etanolico riduce monossido di azoto e IL-6 in cellule in provetta. Il rischio documentato è la confusione con Cortinarius rubellus (orellanina) e la contaminazione da metalli e radionuclidi, che dipende dal luogo di raccolta.",
+  "sintesi": "Cantarello invernale, fungo ectomicorrizico molto raccolto in Svezia e Norvegia, dove è diffuso dalla fine degli anni Settanta; nessun uso medicinale trovato nelle fonti lette. È stato trovato un solo studio sull'uomo, piccolo: 27 adulti con vitamina D bassa, per 3 settimane, hanno ricevuto 14 µg al giorno di vitamina D2 da funghi liofilizzati e la 25(OH)D nel sangue è aumentata rispetto al gruppo senza integrazione, senza differenza significativa rispetto all'integratore (9 persone per gruppo: non dimostra equivalenza). Un estratto etanolico riduce monossido di azoto e IL-6 in cellule in provetta. I rischi documentati sono la confusione con Cortinarius rubellus (orellanina), che ha causato decessi, e l'accumulo di radiocesio; per i metalli i riassunti letti non danno valori specifici per questa specie.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico; in Oregon associato a Tsuga heterophylla e con micorrize anche su Pseudotsuga menziesii e Picea sitchensis; in una piantagione di abete rosso delle Alpi bavaresi è più abbondante negli orizzonti minerali del suolo.",
     "substrato": "Legno morto grosso e ben decomposto: substrato dell'88% dei corpi fruttiferi nello studio in Oregon.",
@@ -42,7 +45,7 @@
   "tradizioni": [
     {
       "tradizione": "europea",
-      "sintesi": "Fungo commestibile oggi molto popolare in Svezia e Norvegia, diffuso dai raccoglitori urbani dalla fine degli anni Settanta e considerato facile da riconoscere, raccogliere e preparare (studio etnomicologico qualitativo su giornali d'archivio e questionario del 2017 a 100 rispondenti; certezza media). Nelle società agricole preindustriali di Norvegia e Svezia non veniva raccolto né mangiato, nemmeno durante le carestie, nonostante le autorità ne incoraggiassero la raccolta dal XVIII secolo: nessun uso alimentare tradizionale documentato prima dell'era moderna.",
+      "sintesi": "Fungo commestibile oggi molto popolare in Svezia e Norvegia, diffuso dai raccoglitori urbani dalla fine degli anni Settanta e considerato dai raccoglitori facile da riconoscere, raccogliere e preparare (giudizio dei raccoglitori, non un criterio di sicurezza: è documentata la confusione mortale con Cortinarius rubellus, vedi Sicurezza) (studio etnomicologico qualitativo su giornali d'archivio e questionario del 2017 a 100 rispondenti; certezza media). Nelle società agricole preindustriali di Norvegia e Svezia non veniva raccolto né mangiato, nemmeno durante le carestie, nonostante le autorità ne incoraggiassero la raccolta dal XVIII secolo: nessun uso alimentare tradizionale documentato prima dell'era moderna.",
       "usi": [],
       "fonti": [
         "svanberg2025"
@@ -114,7 +117,7 @@
         ]
       },
       {
-        "testo": "La vitamina D2 contenuta nei funghi liofilizzati è assorbita e aumenta la 25-idrossivitamina D nel sangue in modo simile all'integratore. Modello: uomo (studio piccolo; effetto della vitamina D2 contenuta, non di altri componenti).",
+        "testo": "La vitamina D2 contenuta nei funghi liofilizzati è assorbita e aumenta la 25-idrossivitamina D nel sangue rispetto a nessuna integrazione, senza differenza significativa rispetto all'integratore. Modello: uomo (studio piccolo; effetto della vitamina D2 contenuta, non di altri componenti).",
         "fonti": [
           "outila1999"
         ]
@@ -155,7 +158,7 @@
       {
         "area": "metabolico",
         "livello": "clinica-preliminare",
-        "sintesi": "Un solo studio randomizzato piccolo (27 persone, 3 settimane) mostra che la vitamina D2 contenuta nei funghi liofilizzati aumenta la 25(OH)D come l'integratore; esito di laboratorio, non clinico.",
+        "sintesi": "Un solo studio randomizzato piccolo (27 persone, 3 settimane) mostra che la vitamina D2 contenuta nei funghi liofilizzati aumenta la 25(OH)D rispetto a nessuna integrazione, senza differenza significativa rispetto all'integratore; esito di laboratorio, non clinico.",
         "fonti": [
           "outila1999"
         ]
@@ -169,7 +172,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Commestibile e molto consumato; il rischio documentato è la confusione con un fungo mortale e la contaminazione da metalli e radionuclidi, variabile con il luogo di raccolta.",
+    "sintesi": "Commestibile e molto consumato; i rischi documentati sono la confusione con un fungo mortale (Cortinarius rubellus) e l'accumulo di radiocesio, variabile con il luogo di raccolta; per i metalli non ci sono valori specifici per la specie.",
     "controindicazioni": [
       {
         "testo": "Rischio di scambio con Cortinarius rubellus: un riassunto riporta che il consumo involontario dopo la confusione con funghi commestibili come Cantharellus tubaeformis ha causato diversi decessi; l'orellanina è una nefrotossina. Numero dei casi e sintomi non sono nel riassunto.",
@@ -185,7 +188,7 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "L'acido 10-idrossi-8-decenoico, presente nei corpi fruttiferi, è un debole mutageno diretto nel test di Ames: dato in provetta, di rilevanza clinica incerta.",
+        "testo": "L'acido 10-idrossi-8-decenoico, formato nei corpi fruttiferi in risposta a ferite, è un debole mutageno diretto nel test di Ames: dato in provetta, di rilevanza clinica incerta.",
         "fonti": [
           "anke1996"
         ]
@@ -196,9 +199,15 @@
           "ruckert1987",
           "melgar2021"
         ]
+      },
+      {
+        "testo": "Nella cucina polacca i Cantharellus sono sbollentati o messi in salamoia, trattamenti che riducono gli elementi alcalini e il radiocesio; il riassunto non dice che si tratti di questa specie.",
+        "fonti": [
+          "falandysz2016"
+        ]
       }
     ],
-    "note": "Non sono documentati effetti avversi clinici dell'assunzione. Metalli: in un'indagine turca alcuni funghi commestibili superano i limiti di piombo, ma il riassunto non dice se tra questi c'è C. tubaeformis. Nella cucina polacca i Cantharellus sono sbollentati o messi in salamoia, trattamenti che riducono alcalini e radiocesio (il riassunto non dice che si tratti di questa specie)."
+    "note": "Non sono documentati effetti avversi clinici dell'assunzione. Metalli: in un'indagine turca alcuni funghi commestibili superano i limiti di piombo, ma il riassunto non dice se tra questi c'è C. tubaeformis."
   },
   "termini": [
     "polisaccaridi",

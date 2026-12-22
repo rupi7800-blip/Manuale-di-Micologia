@@ -35104,5 +35104,65 @@
     "pmid": "42531185",
     "verifica": "pubmed",
     "id": "sima2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Baier R, Ingenhaag J, Blaschke H, Göttlein A, Agerer R. Vertical distribution of an ectomycorrhizal community in upper soil horizons of a young Norway spruce (Picea abies [L.] Karst.) stand of the Bavarian Limestone Alps. Mycorrhiza. 2006;16(3):197-206.",
+    "anno": "2006",
+    "doi": "10.1007/s00572-006-0035-z",
+    "pmid": "16518613",
+    "verifica": "pubmed",
+    "id": "baier2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sesli E, Tuzen M, Soylak M. Evaluation of trace metal contents of some wild edible mushrooms from Black sea region, Turkey. J Hazard Mater. 2008;160(2-3):462-7.",
+    "anno": "2008",
+    "doi": "10.1016/j.jhazmat.2008.03.020",
+    "pmid": "18433997",
+    "verifica": "pubmed",
+    "id": "sesli2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Han SK, Park YJ, Choi SK, Lee JO, Choi JH, Sung JM. Some unrecorded higher fungi of the seoraksan and odaesan national parks. Mycobiology. 2006;34(2):56-60.",
+    "anno": "2006",
+    "doi": "10.4489/MYCO.2006.34.2.056",
+    "pmid": "24039471",
+    "verifica": "pubmed",
+    "id": "han2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shi L, Guttenberger M, Kottke I, Hampp R. The effect of drought on mycorrhizas of beech (Fagus sylvatica L.): changes in community structure, and the content of carbohydrates and nitrogen storage bodies of the fungi. Mycorrhiza. 2002;12(6):303-11.",
+    "anno": "2002",
+    "doi": "10.1007/s00572-002-0197-2",
+    "pmid": "12466918",
+    "verifica": "pubmed",
+    "id": "shi2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Fiore-Donno AM, Martin F. Populations of ectomycorrhizal Laccaria amethystina and Xerocomus spp. show contrasting colonization patterns in a mixed forest. New Phytol. 2001;152(3):533-42.",
+    "anno": "2001",
+    "doi": "10.1046/j.0028-646X.2001.00271.x",
+    "pmid": "33862995",
+    "verifica": "pubmed",
+    "id": "fiore2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "osservazionale",
+    "citazione": "Dryżałowska A, Falandysz J. Bioconcentration of mercury by mushroom Xerocomus chrysenteron from the spatially distinct locations: levels, possible intake and safety. Ecotoxicol Environ Saf. 2014;107:97-102.",
+    "anno": "2014",
+    "doi": "10.1016/j.ecoenv.2014.05.020",
+    "pmid": "24927386",
+    "verifica": "pubmed",
+    "id": "dryzalowska2014"
   }
 ]

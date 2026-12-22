@@ -11,9 +11,11 @@
   },
   "notaTassonomica": "Gli studi su altre specie del genere (G. floccosus, G. purpuraceus, G. matijun, G. luteolus) non sono attribuiti a questa specie. La famiglia deriva dalle parole chiave di un solo riassunto e va confermata.",
   "fontiNota": [
-    "zan2026"
+    "zan2026",
+    "han2006",
+    "bisht2024"
   ],
-  "sintesi": "Fungo selvatico commestibile, raccolto in Turchia, Corea, India e Messico, dove nella comunità zapoteca di Oaxaca è risultato il più gradito. Dati preclinici su polisaccaridi: in topi invecchiati con D-galattosio un polisaccaride aumenta gli enzimi antiossidanti e migliora apprendimento e memoria con attivazione di AMPK, SIRT1 e PGC-1alfa; un altro ha attività antiossidante e induce apoptosi in cellule HepG2. Un estratto diclorometanico è citotossico su linee tumorali. Nessuno studio sull'uomo. Il rischio documentato è il cadmio.",
+  "sintesi": "Fungo selvatico commestibile, raccolto in Turchia, Corea, India e Messico, dove nella comunità zapoteca di Oaxaca è risultato il più gradito. Dati preclinici su polisaccaridi: in topi invecchiati con D-galattosio un polisaccaride aumenta gli enzimi antiossidanti e migliora apprendimento e memoria con attivazione di AMPK, SIRT1 e PGC-1alfa; un altro ha attività antiossidante e induce apoptosi in cellule HepG2 in provetta. Un estratto diclorometanico è citotossico su linee tumorali. Nessuno studio sull'uomo. Il rischio documentato è il cadmio in campioni turchi.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Non riportato nei riassunti letti.",
@@ -96,7 +98,8 @@
         "testo": "Il polisaccaride GCG-1 ha forte attività di cattura dei radicali liberi e induce apoptosi in cellule HepG2 variando l'espressione di geni di riferimento. Nessun bersaglio molecolare identificato. Modello: provetta (polisaccaride).",
         "fonti": [
           "ding2015"
-        ]
+        ],
+        "onco": true
       }
     ],
     "studi": [
@@ -117,7 +120,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti a polarità crescente di funghi selvatici: il metanolico ha il massimo potere antiossidante (45,5% di inibizione DPPH a 3 mg/mL); il diclorometanico la massima citotossicità (IC50 55,3 µg/mL su MCF-7 e 49,0 µg/mL su PC-3). Nove composti isolati, tra cui quattro derivati dell'ergosterolo.",
+        "sintesi": "Estratti a polarità crescente di G. clavatus selvatico: il metanolico ha il massimo potere antiossidante (45,5% di inibizione DPPH a 3 mg/mL); il diclorometanico la massima citotossicità (IC50 55,3 µg/mL su MCF-7 e 49,0 µg/mL su PC-3). Nove composti isolati, tra cui quattro derivati dell'ergosterolo.",
         "fonti": [
           "makropoulou2012"
         ],
@@ -161,7 +164,7 @@
     "sintesi": "Commestibile secondo l'uso locale; il rischio documentato è il cadmio.",
     "controindicazioni": [
       {
-        "testo": "Cadmio: in campioni turchi (provincia di Muğla) il contenuto di cadmio supera, secondo gli autori, i limiti di assunzione giornaliera (0,071 mg al giorno per un adulto di 60 kg) e il fungo non dovrebbe essere consumato ogni giorno.",
+        "testo": "Cadmio: in campioni turchi (provincia di Muğla) l'assunzione stimata di cadmio (0,071 mg al giorno per un adulto di 60 kg) supera, secondo gli autori, i limiti giornalieri; gli autori sconsigliano il consumo quotidiano.",
         "fonti": [
           "sarikurkcu2015"
         ]
@@ -173,7 +176,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Il rischio da metalli dipende dal sito di raccolta e non è generalizzabile. La citotossicità degli estratti è misurata su linee tumorali in provetta e non dice nulla sulla tossicità per l'uomo. Nessun effetto avverso umano documentato. In uno studio sul riconoscimento morfologico di funghi venduti in Meghalaya, riferito a G. floccosus, l'identità era confermata solo in 4 gruppi su 10."
+    "note": "Il rischio da metalli dipende dal sito di raccolta e non è generalizzabile. La citotossicità degli estratti è misurata su linee tumorali in provetta e non dice nulla sulla tossicità per l'uomo. Nessun effetto avverso umano documentato."
   },
   "termini": [
     "polisaccaridi",

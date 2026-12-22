@@ -9,13 +9,15 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Attenzione al nome quasi omonimo Ramaria flavo-brunnescens: è una specie diversa, tossica per bovini, ovini ed equini in Sud America, e i suoi dati non sono attribuiti a R. flava. Anche i casi di intossicazione di R. rufescens e del genere Ramaria in generale non riguardano questa specie. Autore e famiglia di R. flava non sono riportati nei riassunti letti.",
+  "notaTassonomica": "Attenzione al nome quasi omonimo Ramaria flavo-brunnescens: è una specie diversa, tossica per bovini, ovini ed equini in Sud America, e i suoi dati non sono attribuiti a R. flava. I casi di R. rufescens riguardano un'altra specie; per i casi messicani attribuiti al genere Ramaria la specie non è indicata, quindi non si possono né attribuire a R. flava né escludere. Autore e famiglia di R. flava non sono riportati nei riassunti letti.",
   "fontiNota": [
     "scheid2022",
     "sallis2000",
-    "kommers1995"
+    "kommers1995",
+    "huang2009-21686856",
+    "perezmoreno1995"
   ],
-  "sintesi": "Fungo corallo giallo descritto come commestibile negli studi turchi e cinesi; manca ogni uso tradizionale. Dati preclinici in provetta: l'estratto etanolico frena la proliferazione di cellule di tumore al seno MDA-MB-231 (IC50 66,54 µg/mL), estratti acquosi sono tra i più citotossici su cellule HepG2 tra sei funghi, e un polisaccaride decolorato ha effetto prebiotico in provetta. Nessuno studio sull'uomo né sull'animale. La tossicità intrinseca di R. flava non è documentata: i casi riguardano altre specie. Un lavoro sul Messico stima un rischio cancerogeno da cromo per l'ingestione.",
+  "sintesi": "Fungo descritto come commestibile negli studi letti; nessun uso tradizionale trovato. Dati preclinici in provetta: l'estratto etanolico frena la proliferazione di cellule di tumore al seno MDA-MB-231 (IC50 66,54 µg/mL), estratti acquosi sono tra i più citotossici su cellule HepG2 tra sei funghi, e un polisaccaride decolorato ha effetto prebiotico in provetta. Nessuno studio sull'uomo né sull'animale. La tossicità intrinseca di R. flava non è documentata: i casi trovati riguardano altre specie o il genere Ramaria senza specie indicata. Un lavoro sul Messico stima un rischio cancerogeno da cromo per l'ingestione.",
   "ecologia": {
     "habitat": "Non documentato per R. flava nei riassunti letti.",
     "substrato": "Non documentato per R. flava.",
@@ -25,7 +27,7 @@
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
-      "nota": "Fonte di polisaccaridi e di estratti fenolici."
+      "nota": "Fungo descritto come commestibile; i riassunti non precisano la parte usata per il polisaccaride e gli estratti."
     }
   ],
   "forme": [
@@ -33,7 +35,7 @@
   ],
   "tradizioni": [],
   "lacune": [
-    "Uso tradizionale: nessun riscontro nelle fonti lette; R. flava è descritta solo come commestibile e come materia di studi di valore nutrizionale.",
+    "Uso tradizionale: nessun riscontro nelle fonti lette; R. flava è descritta solo come commestibile e come materia di studi di valore nutrizionale. I testi classici non sono stati cercati con ricerche dedicate.",
     "Oncologia: solo citotossicità di estratti in provetta; nessuno studio sull'animale né sull'uomo.",
     "Studi sull'uomo e sull'animale: nessuno. Nomi comuni, autore, famiglia e habitat: non confermati.",
     "Sicurezza: nessuna tossicità documentata per R. flava; non è stata eseguita una ricerca dedicata sulle interazioni."
@@ -64,13 +66,15 @@
         "testo": "Un estratto etanolico frena la proliferazione di cellule MDA-MB-231 e ha attività antiossidante. Nessun bersaglio molecolare identificato; marcatori misurati: vitalità cellulare (MTT) e cattura di radicali. Modello: provetta (estratto).",
         "fonti": [
           "liu2013"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Estratti esanici, in acetato di etile e metanolici riducono la migrazione di cellule tumorali; il riassunto descrive anche un effetto come induttore negativo dell'apoptosi, formulazione da chiarire. Nessun bersaglio molecolare identificato. Modello: provetta (estratti).",
         "fonti": [
           "sebin2023"
-        ]
+        ],
+        "onco": true
       },
       {
         "testo": "Il polisaccaride decolorato non è digerito nel tratto gastrointestinale simulato e stimola la crescita di Lactobacillus rhamnosus (effetto prebiotico). Nessun bersaglio molecolare identificato. Modello: provetta (fermentazione simulata).",
@@ -140,10 +144,10 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Descritta come commestibile; nessuna tossicità documentata per la specie. Non confondere con R. flavo-brunnescens, tossica per il bestiame.",
+    "sintesi": "Descritta come commestibile; nessuna tossicità documentata per la specie. Il nome è simile a quello di R. flavo-brunnescens, specie diversa tossica per il bestiame.",
     "controindicazioni": [
       {
-        "testo": "Rischio di scambio con Ramaria flavo-brunnescens, specie diversa tossica per bovini, ovini ed equini in Sud America: lesioni ulcerative e gangrenose di pelle, lingua ed esofago, perdita di peli sulla coda; in pecore la dose minima tossica riportata è 150 g/kg di peso corporeo. Non sono dati su R. flava.",
+        "testo": "Nome molto simile a Ramaria flavo-brunnescens, specie diversa tossica per bovini, ovini ed equini in Sud America: lesioni ulcerative e gangrenose di pelle, lingua ed esofago, perdita di peli sulla coda; in pecore la dose minima tossica riportata è 150 g/kg di peso corporeo. Non sono dati su R. flava; nelle fonti lette non è documentato uno scambio sul campo.",
         "fonti": [
           "scheid2022",
           "sallis2000",
@@ -164,7 +168,7 @@
         ]
       }
     ],
-    "note": "Casi di intossicazione umana sono riportati per altre specie (R. rufescens in Cina, con Amanita franchetii) e per il genere Ramaria in Messico senza specie: non sono attribuiti a R. flava. Non sono stati trovati casi umani per R. flava."
+    "note": "Casi di intossicazione umana sono riportati per altre specie (R. rufescens in Cina, con Amanita franchetii) e per il genere Ramaria in Messico senza specie: non sono attribuiti a R. flava. Non sono stati trovati casi umani per R. flava, né si possono escludere."
   },
   "termini": [
     "polisaccaridi",

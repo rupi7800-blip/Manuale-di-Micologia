@@ -20,15 +20,19 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il complesso X. chrysenteron è monofiletico ma contiene più specie indipendenti (tra cui X. cisalpinus, X. pruinatus, X. dryophilus), distinte per spore e ife dell'epidermide del cappello: i dati degli studi possono riguardare entità diverse. Nel gruppo della California sono state trovate specie affini, non certamente la stessa. Alcuni dati sul cadmio riguardano X. chrysenteron e X. subtomentosus insieme.",
+  "notaTassonomica": "Il complesso X. chrysenteron è monofiletico ma contiene più specie indipendenti (tra cui X. cisalpinus, X. pruinatus, X. dryophilus), distinte per spore e ife dell'epidermide del cappello: i dati degli studi possono riguardare entità diverse. Alcuni dati sul cadmio riguardano X. chrysenteron e X. subtomentosus insieme.",
   "fontiNota": [
     "peintner2003",
     "orihara2010",
-    "rusin2025"
+    "rusin2025",
+    "shi2002",
+    "fiore2001",
+    "dryzalowska2014",
+    "grodzinskaya2019"
   ],
-  "sintesi": "Boleto ectomicorrizico dell'Europa centrale, commestibile in Europa ma ritenuto non commestibile dai locali in Messico. È noto per la lectina XCL, studiata in provetta e su insetti: tossica per afidi e moscerini, ha attività antiproliferativa debole su linee tumorali. Estratti hanno attività antiossidante. Accumula cadmio, piombo, mercurio, arsenico, rame, nitrati e cloruri, in particolare in aree industriali. Nello studio di Berna 7 intossicazioni su 51 erano da questo fungo, con sintomi gastrointestinali e nessun decesso. Nessuno studio clinico.",
+  "sintesi": "Boleto ectomicorrizico dell'Europa centrale, commestibile in Europa ma ritenuto non commestibile dai locali in Messico. È noto per la lectina XCL, studiata in provetta e su insetti: tossica per afidi e moscerini, ha attività antiproliferativa debole su linee tumorali. Estratti hanno attività antiossidante. Accumula cadmio, piombo, mercurio, arsenico, rame, nitrati e cloruri, in particolare in aree industriali. Nello studio di Berna 7 intossicazioni su 51 erano da questo fungo, con sintomi gastrointestinali nell'86% di tutti i casi e nessun decesso. Nessuno studio clinico.",
   "ecologia": {
-    "habitat": "Ectomicorrizico con alberi forestali (faggio, Pinus tabulaeformis); cresce in foreste miste.",
+    "habitat": "Ectomicorrizico con alberi forestali (faggio); cresce in foreste miste.",
     "substrato": "Suolo forestale; nei riassunti non è descritta una preferenza precisa.",
     "distribuzione": "Europa centrale e orientale (Repubblica Ceca, Slovacchia, Polonia, Ucraina, Svizzera), Turchia, Portogallo; in Messico citato come fungo non commestibile locale.",
     "coltivazione": "Non riportata: raccolta selvatica."
@@ -45,7 +49,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "A La Malintzi (Tlaxcala, Messico) gli informatori locali lo citano come insetticida e lo classificano non commestibile; il secondo uso più citato è medicinale, ma forma, preparazione e disturbo trattato non sono nel riassunto (certezza bassa). In Europa è un fungo commestibile; uno studio ucraino lo classifica come culinario-medicinale, classificazione moderna senza uso documentato (certezza bassa).",
+      "sintesi": "A La Malintzi (Tlaxcala, Messico) tra gli informatori locali è tra le specie non commestibili più importanti; tra gli usi dei funghi non commestibili della zona i due più citati sono insetticida e medicinale, ma il riassunto non li attribuisce a questa specie e non dà forma, preparazione né disturbo trattato (certezza bassa). In Europa è un fungo commestibile; uno studio ucraino lo classifica come culinario-medicinale, classificazione moderna senza uso documentato (certezza bassa).",
       "usi": [],
       "fonti": [
         "ramirez2021",
@@ -101,10 +105,11 @@
           "marty2004",
           "sabotic2025",
           "damian2005"
-        ]
+        ],
+        "onco": true
       },
       {
-        "testo": "Negli afidi Myzus persicae la lectina XCL aumenta la mortalità (LC50 0,46 mg/mL a 24 ore) e la tossicità è ridotta da galattosio e N-acetilgalattosammina; è tossica anche per Drosophila. Bersagli molecolari: glicani riconosciuti dalla lectina. Modello: insetti (lectina purificata).",
+        "testo": "Negli afidi Myzus persicae la lectina XCL aumenta la mortalità (LC50 0,46 mg/mL a 24 ore); è tossica anche per Drosophila. Bersagli molecolari: glicani riconosciuti dalla lectina. Modello: insetti (lectina purificata).",
         "fonti": [
           "jaber2007",
           "trigueros2003"
@@ -138,7 +143,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "La lectina agglutina eritrociti umani in modo non specifico (concentrazione limite 15 µg/mL) e l'attività non è inibita dagli zuccheri semplici.",
+        "sintesi": "Una lectina isolata nel 1985 agglutina eritrociti umani in modo non specifico (concentrazione limite 15 µg/mL) e l'attività non è inibita dagli zuccheri semplici.",
         "fonti": [
           "sychrova1985"
         ]
@@ -170,10 +175,10 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Commestibile in Europa ma ritenuto non commestibile in Messico; accumula metalli, nitrati e cloruri e ha causato intossicazioni gastrointestinali.",
+    "sintesi": "Commestibile in Europa ma ritenuto non commestibile dagli informatori di La Malintzi (Messico); accumula metalli, nitrati e cloruri e ha causato intossicazioni gastrointestinali.",
     "controindicazioni": [
       {
-        "testo": "Raccolta in aree industriali o inquinate: accumula cadmio, piombo, mercurio, arsenico e rame più di altri funghi; in uno studio polacco gli autori raccomandano di evitare le specie che accumulano molti elementi e di scegliere le aree di raccolta.",
+        "testo": "Raccolta in aree industriali o inquinate: accumula cadmio, piombo, mercurio, arsenico e rame più di altri funghi (nello studio polacco i valori sono combinati con X. subtomentosus); in uno studio polacco gli autori raccomandano di evitare le specie che accumulano molti elementi e di scegliere le aree di raccolta.",
         "fonti": [
           "svoboda2000",
           "komarek2007",
@@ -181,7 +186,7 @@
         ]
       },
       {
-        "testo": "Uno studio slovacco valuta che il consumo di queste specie, per il mercurio e per il gruppo di tre specie, rappresenti una minaccia per adulti e bambini; non ci sono dati specifici sui bambini per questa specie.",
+        "testo": "Uno studio slovacco valuta che il consumo delle tre specie studiate, considerate insieme, rappresenti una minaccia per adulti e bambini a causa del mercurio; nessun dato separato sui bambini per questa specie.",
         "fonti": [
           "demkova2021"
         ]
@@ -194,7 +199,7 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Intossicazione con sintomi gastrointestinali: 7 casi su 51 a Berna, nessun decesso.",
+        "testo": "7 delle 51 intossicazioni di Berna erano attribuite a questa specie; sintomi gastrointestinali nell'86% di tutti i casi (il riassunto non li distingue per specie); nessun decesso.",
         "fonti": [
           "keller2018"
         ]
@@ -219,9 +224,21 @@
           "jaber2007",
           "marty2004"
         ]
+      },
+      {
+        "testo": "Mercurio: 300 g al giorno per una settimana danno 0,0168-0,1323 mg di mercurio, ben sotto il limite settimanale provvisorio per il mercurio inorganico (stima di esposizione, non dato clinico).",
+        "fonti": [
+          "dryzalowska2014"
+        ]
+      },
+      {
+        "testo": "Radiocesio: in uno studio di Kiev i livelli sono ritenuti sicuri, senza valore numerico per questa specie nel riassunto.",
+        "fonti": [
+          "grodzinskaya2019"
+        ]
       }
     ],
-    "note": "Mercurio: 300 g al giorno per una settimana danno 0,0168-0,1323 mg di mercurio, ben sotto il limite settimanale provvisorio per il mercurio inorganico (stima di esposizione, non dato clinico). Radiocesio: in uno studio di Kiev i livelli sono ritenuti sicuri, senza valore numerico per questa specie."
+    "note": "Dati sul mercurio e sul radiocesio: vedi gli effetti avversi. La lectina isolata nel 1985 non è inibita da zuccheri semplici, mentre la lectina XCL lega la N-acetilgalattosammina: non è chiaro se siano la stessa proteina."
   },
   "termini": [
     "lectine",

@@ -83,7 +83,7 @@ const biblio = (f: (typeof fonti)[number]) => f;
     {s.tradizioni.map((t) => (
       <>
         <h3>{trad[t.tradizione]}</h3>
-        <p>{t.sintesi}</p>
+        <p>{t.sintesi} {t.fonti && t.fonti.length > 0 && <Citazioni ids={t.fonti} numeri={numeri} />}</p>
         {t.concettiMtc && (
           <dl class="dati riquadro">
             <dt>Natura</dt><dd>{t.concettiMtc.natura}</dd>

@@ -30,6 +30,7 @@ export interface UsoTradizionale {
 export interface Tradizione {
   tradizione: string;
   sintesi: string;
+  fonti?: string[];
   usi: UsoTradizionale[];
   concettiMtc?: {
     natura: string;
