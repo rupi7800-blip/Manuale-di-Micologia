@@ -1,6 +1,6 @@
 {
   "nomeScientifico": "Trametes suaveolens",
-  "autoreTassonomico": "da-verificare",
+  "autoreTassonomico": "(Linn.) Fr.",
   "famiglia": "Polyporaceae",
   "sinonimi": [],
   "nomiComuni": {
@@ -11,7 +11,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "La famiglia Polyporaceae è indicata nel titolo di uno studio genomico coreano; l'autore non compare nei riassunti letti. Il nome «Baizhi» riportato in uno studio per questo fungo è anche quello di una droga vegetale: il carattere cinese non è confermato. Il sinonimo Polyporus suaveolens non è confermato. Esiste la scheda Trametes versicolor e altre Trametes: i loro dati non sono attribuiti a questa specie. Gli studi sul genere citano spesso altre specie insieme a questa: i valori sono tenuti separati.",
+  "notaTassonomica": "La famiglia Polyporaceae è indicata nel titolo di uno studio genomico coreano; l'autore «(Linn.) Fr.» è ricavato dal titolo di uno studio del 1944 e non è confermato da una fonte tassonomica. Il nome «Baizhi» è riportato in uno studio per questo fungo; il carattere cinese non è confermato. Il sinonimo Polyporus suaveolens non è confermato. Esiste la scheda Trametes versicolor e altre Trametes: i loro dati non sono attribuiti a questa specie. Gli studi sul genere citano spesso altre specie insieme a questa: i valori sono tenuti separati.",
   "fontiNota": [
     "jayasinghe2008",
     "vrsanska2016",
@@ -19,11 +19,12 @@
     "zorn2003",
     "lomascolo2001",
     "rosecke2000-11014259",
-    "birkinshaw1944"
+    "birkinshaw1944",
+    "you2026-41567839"
   ],
-  "sintesi": "Fungo lignicolo profumato della famiglia Polyporaceae, indicato in una fonte moderna come «Baizhi» nella medicina tradizionale cinese. Dati solo di provetta: estratti metanolici antinfiammatori sui neutrofili umani, olio volatile citotossico su cellule tumorali di polmone e seno ma non su cellule normali, estratto acquoso con inibizione della trascrittasi inversa dell'HIV-1 in un controllo di 16 specie, biopolimeri del micelio con attività anticomplemento. Nessuno studio su animale o uomo nei riassunti letti.",
+  "sintesi": "Fungo lignicolo profumato della famiglia Polyporaceae, indicato in una fonte moderna come «Baizhi» nella medicina tradizionale cinese. Dati solo di provetta: estratti metanolici di T. suaveolens e T. cubensis (studiati insieme: il riassunto non separa le specie) antinfiammatori sui neutrofili umani, olio volatile citotossico su cellule tumorali di polmone e seno ma non su cellule normali, estratto acquoso con inibizione della trascrittasi inversa dell'HIV-1 in uno screening di 16 specie, biopolimeri del micelio con attività anticomplemento. Nessuno studio su animale o uomo nei riassunti letti.",
   "ecologia": {
-    "habitat": "Fungo lignicolo di foreste; esemplari selvatici studiati in Cina, Vietnam e Corea del Sud.",
+    "habitat": "Fungo lignicolo; esemplari selvatici studiati in Cina, Vietnam e Corea del Sud.",
     "substrato": "Legno (decompositore a carie bianca, secondo lo studio genomico); ospiti precisi non indicati nei riassunti letti.",
     "distribuzione": "Esemplari studiati in Cina, Vietnam e Corea del Sud; distribuzione naturale non descritta.",
     "coltivazione": "Il micelio si coltiva in coltura sommersa (studi di laboratorio); coltivazione dei corpi fruttiferi non documentata nei riassunti letti."
@@ -59,7 +60,7 @@
     "Oncologia: solo olio volatile su due linee tumorali in provetta, senza dati su animali o pazienti.",
     "Sicurezza: nessun dato di tossicità, gravidanza, interazioni.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati.",
-    "I dati sull'inibizione dell'HIV-1 sono di un controllo su 16 specie; il peptide purificato in quello studio proviene da Russula paludosa, non da questa specie.",
+    "I dati sull'inibizione dell'HIV-1 sono di uno screening su 16 specie; il peptide purificato in quello studio proviene da Russula paludosa, non da questa specie.",
     "Gli studi sul metabolismo del micelio, sugli enzimi ligninolitici e sulla produzione di etanolo e aromi riguardano biotecnologia e non uso medicinale."
   ],
   "ricerca": {
@@ -95,7 +96,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'estratto metanolico dei corpi fruttiferi (T. cubensis e T. suaveolens) inibisce la produzione di anione superossido e il rilascio di elastasi da neutrofili umani; tre composti isolati hanno attività antinfiammatoria. Bersagli molecolari: elastasi (rilascio misurato). Modello: provetta (estratto metanolico e composti; il riassunto non separa le due specie).",
+        "testo": "L'estratto metanolico dei corpi fruttiferi (T. cubensis e T. suaveolens) inibisce la produzione di anione superossido e il rilascio di elastasi da neutrofili umani; tre composti isolati hanno attività antinfiammatoria. Nessun bersaglio molecolare identificato; marcatori misurati: produzione di anione superossido e rilascio di elastasi. Modello: provetta (estratto metanolico e composti; il riassunto non separa le due specie).",
         "fonti": [
           "li2021-34885893"
         ]
@@ -108,7 +109,7 @@
         "onco": true
       },
       {
-        "testo": "L'estratto in acqua calda ha inibito per oltre il 50% la trascrittasi inversa dell'HIV-1 a 1 mg/mL in un controllo di 16 specie. Bersagli molecolari: trascrittasi inversa dell'HIV-1. Modello: provetta (saggio enzimatico con estratto acquoso; il peptide purificato dello studio non è di questa specie).",
+        "testo": "L'estratto in acqua calda ha inibito per oltre il 50% la trascrittasi inversa dell'HIV-1 a 1 mg/mL in uno screening di 16 specie. Bersagli molecolari: trascrittasi inversa dell'HIV-1. Modello: provetta (saggio enzimatico con estratto acquoso; il peptide purificato dello studio non è di questa specie).",
         "fonti": [
           "wang2007-17113195"
         ]
@@ -138,14 +139,14 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Controllo di 16 specie: l'estratto in acqua calda di T. suaveolens ha inibito la trascrittasi inversa dell'HIV-1 per oltre il 50% a 1 mg/mL; il valore più alto (97,6%) era di Russula paludosa.",
+        "sintesi": "Screening di 16 specie: l'estratto in acqua calda di T. suaveolens ha inibito la trascrittasi inversa dell'HIV-1 per oltre il 50% a 1 mg/mL; il valore più alto (97,6%) era di Russula paludosa.",
         "fonti": [
           "wang2007-17113195"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Biopolimeri del micelio con attività anticomplemento: endocellulare 37,0%, esocellulare 30,8%.",
+        "sintesi": "Studio su otto specie di funghi: biopolimeri del micelio di T. suaveolens con attività anticomplemento endocellulare 37,0% ed esocellulare 30,8%.",
         "fonti": [
           "yang2007"
         ]
@@ -155,7 +156,7 @@
       {
         "area": "immunita",
         "livello": "preclinica",
-        "sintesi": "Attività antinfiammatoria su neutrofili umani, anticomplemento del micelio e inibizione della trascrittasi inversa dell'HIV-1 da parte di un estratto acquoso, tutte in provetta; nessun dato su animale o uomo.",
+        "sintesi": "Attività antinfiammatoria su neutrofili umani (estratti di T. suaveolens e T. cubensis studiati insieme), anticomplemento del micelio e inibizione della trascrittasi inversa dell'HIV-1 da parte di un estratto acquoso, tutte in provetta; nessun dato su animale o uomo.",
         "fonti": [
           "li2021-34885893",
           "yang2007",
@@ -187,7 +188,7 @@
     ],
     "interazioni": [],
     "effettiAvversi": [],
-    "note": "Nessun effetto avverso riportato nei riassunti letti, ma la tossicità non è stata studiata. Rischio di confusione con altre Trametes; l'identificazione va fatta da un micologo (uno studio ha confermato i campioni con la sequenza ITS). Scheda senza dosi consigliate."
+    "note": "Nessun effetto avverso riportato nei riassunti letti, ma la tossicità non è stata studiata. Rischio di confusione con altre Trametes; l'identificazione va fatta da un micologo (in uno studio i campioni selvatici sono stati confermati con la sequenza ITS, Ma 2020). Scheda senza dosi consigliate."
   },
   "termini": [
     "metaboliti-fungini",

@@ -9,7 +9,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "L'autore «Bres.» compare nel titolo di studi del 2016 e del 2020; la famiglia Ganodermataceae è ricavata dalle parole chiave di una revisione. Una revisione lo definisce «parente europeo» di Ganoderma lucidum: i dati di G. lucidum non vanno attribuiti a questa specie. Nei lavori serbi e turchi G. pfeifferi è studiato accanto a G. resinaceum, G. applanatum, G. lucidum e G. carnosum: i valori di ogni specie sono tenuti separati. La sistematica rispetto a G. resinaceum e G. carnosum non è risolta.",
+  "notaTassonomica": "L'autore «Bres.» compare nel titolo di studi del 2016 e del 2024; la famiglia Ganodermataceae è ricavata dalle parole chiave di una revisione. Una revisione lo definisce «parente europeo» di Ganoderma lucidum: i dati di G. lucidum non vanno attribuiti a questa specie. Nei lavori serbi e turchi G. pfeifferi è studiato accanto a G. resinaceum, G. applanatum, G. lucidum e G. carnosum: i valori di ogni specie sono tenuti separati. La sistematica rispetto a G. resinaceum e G. carnosum non è risolta.",
   "fontiNota": [
     "baby2015",
     "gong2019",
@@ -17,14 +17,19 @@
     "pristas2023",
     "hong2004",
     "sokol1999",
-    "michalikova2021"
+    "michalikova2021",
+    "lindequist2015",
+    "alfatimi2016",
+    "raseta2024",
+    "raseta2026",
+    "yalcin2020"
   ],
-  "sintesi": "Ganoderma europeo a mensola, parente di G. lucidum, studiato soprattutto da gruppi di Greifswald (Germania) e Novi Sad (Serbia). Dati solo di provetta e di animale: composti dei corpi fruttiferi (triterpeni, steroli, sesquiterpenoidi, ganomicine) attivi in provetta contro batteri Gram-positivi (compreso lo stafilococco aureo resistente alla meticillina, MRSA), contro il virus dell'herpes simplex e dell'influenza A; estratti con attività antiossidante e inibizione dell'acetilcolinesterasi; effetto protettivo sul pancreas nel ratto con diabete da alloxan. Nessuno studio sull'uomo.",
+  "sintesi": "Ganoderma europeo a mensola, parente di G. lucidum, studiato soprattutto da gruppi di Greifswald (Germania) e Novi Sad (Serbia). Dati solo di provetta e di animale: composti dei corpi fruttiferi (triterpeni, steroli, sesquiterpenoidi, ganomicine) attivi in provetta contro batteri Gram-positivi e Gram-negativi e contro il virus dell'herpes simplex e dell'influenza A (una revisione riferisce attività anche contro lo stafilococco aureo resistente alla meticillina, MRSA); un estratto metanolico citotossico su cellule HeLa; estratti con attività antiossidante e inibizione dell'acetilcolinesterasi; effetto protettivo sul pancreas nel ratto con diabete da alloxan (studio insieme a G. resinaceum). Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo lignicolo europeo; l'habitat dettagliato non è descritto nei riassunti letti.",
     "substrato": "Legno (specie lignicola); ospiti precisi non indicati nei riassunti letti.",
     "distribuzione": "Europa; esemplari studiati provengono da Germania, Serbia e Turchia.",
-    "coltivazione": "Non documentata nei riassunti letti; esistono studi su colture di micelio in liquido."
+    "coltivazione": "Non documentata nei riassunti letti."
   },
   "partiUsate": [
     {
@@ -32,8 +37,8 @@
       "nota": "Estratti etanolici, acquosi e in cloroformio; olio volatile; composti isolati."
     },
     {
-      "parte": "Micelio",
-      "nota": "Colture liquide di micelio studiate in provetta: dati non attribuibili al corpo fruttifero."
+      "parte": "Corpo fruttifero (olio volatile)",
+      "nota": "Idrodistillazione dei corpi fruttiferi freschi."
     }
   ],
   "forme": [
@@ -45,7 +50,7 @@
   "lacune": [
     "Uso tradizionale: nessun riscontro nelle fonti lette; una revisione lo definisce «parente europeo» di G. lucidum, senza riferire un uso tradizionale proprio. Testi classici non cercati.",
     "Studi sull'uomo: nessuno trovato; le fonti sono di provetta e di animale.",
-    "Oncologia: nessun dato specifico della specie. L'effetto antiproliferativo su cellule MCF-7 nel riassunto dello studio comparativo riguarda G. resinaceum, non G. pfeifferi.",
+    "Oncologia: un solo studio in provetta con un estratto metanolico di G. pfeifferi citotossico su cellule HeLa (Šťastný 2025); nessun dato su animali o pazienti. L'effetto antiproliferativo su cellule MCF-7 nello studio comparativo (Rašeta 2024) riguarda G. resinaceum, non G. pfeifferi.",
     "Sicurezza: nessun dato di tossicità, gravidanza, interazioni né controindicazioni.",
     "Dosi e numero di animali non riportati nei riassunti degli studi sul ratto.",
     "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati.",
@@ -86,7 +91,7 @@
         "slug": "fenoli",
         "nome": "Fenoli e flavonoidi",
         "classe": "Fenoli",
-        "note": "Acido 2,5-diidrossibenzoico, acido vanillico e flavonoidi (isorhamnetina) negli estratti; gli studi li correlano all'attività antiossidante, enzimatica e antimicrobica.",
+        "note": "Negli studi su più specie (G. carnosum e G. pfeifferi in Turchia; quattro specie in Serbia) compaiono nei loro estratti acido 2,5-diidrossibenzoico, acido vanillico e flavonoidi (isorhamnetina); i riassunti non separano sempre i composti per specie. Gli autori li correlano ad attività antiossidante, enzimatica e antimicrobica.",
         "fonti": [
           "yalcin2020",
           "raseta2023-37050027"
@@ -100,6 +105,16 @@
         "fonti": [
           "alfatimi2016"
         ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Acidi applanossidici A e G, ganoderone A e B (estratto metanolico)",
+        "classe": "Triterpenoidi",
+        "note": "Quattro composti identificati nell'estratto metanolico, che è il più citotossico su cellule HeLa tra le specie provate (CI50 16,6 µg/mL per l'estratto in nanoparticelle di silice mesoporosa MCM-41 e 20,5 µg/mL per l'estratto libero).",
+        "fonti": [
+          "stastny2025"
+        ],
+        "onco": true
       }
     ],
     "meccanismi": [
@@ -138,7 +153,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Ratti Wistar con diabete da alloxan: gli estratti di G. pfeifferi mostrano effetti protettivi sul tessuto pancreatico all'esame istologico; gli autori indicano che l'azione antidiabetica è riferita per la prima volta per questa specie; dal riassunto l'unico risultato descritto è la protezione istologica del pancreas. Dosi e numero di animali non riportati nel riassunto.",
+        "sintesi": "Studio su due specie (G. pfeifferi e G. resinaceum) in ratti con diabete da alloxan: gli estratti di G. pfeifferi mostrano effetti protettivi sul tessuto pancreatico all'esame istologico (test di tolleranza al glucosio e istologia di pancreas e fegato); gli autori indicano che l'azione antidiabetica è riferita per la prima volta per questa specie; dal riassunto l'unico risultato descritto è la protezione istologica del pancreas. Dosi e numero di animali non riportati nel riassunto.",
         "fonti": [
           "raseta2020"
         ]
@@ -160,7 +175,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti acquosi attivi contro E. coli e S. aureus (aloni di 21 e 19 mm) ed estratti etanolici contro Aspergillus niger (23,8 mm); in questo studio l'attività antivirale più alta era di G. lucidum, non di G. pfeifferi.",
+        "sintesi": "Studio su quattro specie serbe di Ganoderma: tra gli estratti acquosi quello di G. pfeifferi è il più attivo contro E. coli e S. aureus (aloni di 21 e 19 mm); gli estratti etanolici di G. pfeifferi e G. resinaceum sono i più efficaci contro Aspergillus niger (23,8 e 20,15 mm); nel saggio su un virus modello a DNA (LK3) l'attività più alta era di G. lucidum, non di G. pfeifferi.",
         "fonti": [
           "raseta2023-37050027"
         ]
@@ -174,7 +189,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Composizione minerale e fenolica di G. pfeifferi (Ca 4,55 mg/g, Mg 1,33 mg/g) e attività antiossidante: l'estratto acquoso 86,85 mg di equivalenti di Trolox/g in ABTS e l'estratto etanolico CI50 0,18 µg/mL nel test anti-OH.",
+        "sintesi": "Studio comparativo con G. resinaceum: composizione minerale di G. pfeifferi (Ca 4,55 mg/g, Mg 1,33 mg/g) e attività antiossidante di G. pfeifferi: l'estratto acquoso 86,85 mg di equivalenti di Trolox/g in ABTS e l'estratto etanolico CI50 0,18 µg/mL nel test anti-OH. Nello stesso studio, nel ratto diabetico, entrambi gli estratti hanno attenuato le alterazioni dei lipidi; la protezione di rene e fegato (urea, creatinina, ALT) è descritta per il pretrattamento con l'estratto acquoso di G. resinaceum; l'effetto antiproliferativo su MCF-7 è di G. resinaceum.",
         "fonti": [
           "raseta2024"
         ]
@@ -185,6 +200,14 @@
         "fonti": [
           "lindequist2015"
         ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici di specie di Ganoderma su cellule HeLa: quello di G. pfeifferi è il più attivo; incapsulato in nanoparticelle di silice mesoporosa MCM-41 ha CI50 16,6 µg/mL contro 20,5 µg/mL dell'estratto libero. Dato di provetta, non indica efficacia nell'uomo.",
+        "fonti": [
+          "stastny2025"
+        ],
+        "onco": true
       }
     ],
     "evidenzePerArea": [
@@ -213,6 +236,14 @@
         "fonti": [
           "raseta2026"
         ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un estratto metanolico è citotossico su cellule HeLa in provetta; nessun dato su animali o pazienti. Non è un'indicazione d'uso.",
+        "fonti": [
+          "stastny2025"
+        ]
       }
     ],
     "limiti": [
@@ -233,14 +264,14 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Ipotesi non verificata: l'inibizione dell'acetilcolinesterasi osservata in provetta potrebbe sommarsi a quella di farmaci anticolinesterasici; nessuno studio lo ha verificato.",
+        "testo": "Ipotesi non verificata: l'inibizione dell'acetilcolinesterasi osservata in provetta potrebbe sommarsi a quella di farmaci anticolinesterasici; nessuno studio lo ha verificato e non ci sono dati che le concentrazioni attive in provetta si raggiungano nell'uomo.",
         "fonti": [
           "raseta2026"
         ]
       }
     ],
     "effettiAvversi": [],
-    "note": "Una revisione indica che la conversione dei risultati in applicazioni pratiche pone problemi (non dettagliati nel riassunto). Rischio di confusione con altri Ganoderma laccati, perché il complesso è tassonomicamente instabile; l'identificazione va fatta da un micologo. Scheda senza dosi consigliate."
+    "note": "Una revisione (Lindequist 2015) indica che la conversione dei risultati in applicazioni pratiche pone problemi (non dettagliati nel riassunto). Rischio di confusione con altri Ganoderma laccati, perché il complesso è tassonomicamente instabile; l'identificazione va fatta da un micologo. Scheda senza dosi consigliate."
   },
   "termini": [
     "triterpenoidi",
