@@ -1,0 +1,323 @@
+{
+  "nomeScientifico": "Sarcodon aspratus",
+  "autoreTassonomico": "(Berk.) S. Ito",
+  "famiglia": "da-verificare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "L'autore «(Berk.) S. Ito» compare nel titolo di uno studio del 1989; la famiglia non è riportata nei riassunti letti e i sinonimi (Hydnum aspratum, Sarcodon aspratum) non sono confermati. In Corea il fungo è detto «Neungee» nei titoli di alcuni studi. Esiste la scheda Sarcodon imbricatus: i suoi dati non sono attribuiti a questa specie. Le sigle SATP e SAFP indicano polisaccaridi di gruppi di ricerca e preparati diversi.",
+  "fontiNota": [
+    "chen2024-39160370",
+    "lee2007",
+    "im2010",
+    "park2008",
+    "park2016",
+    "lee2017-27928928",
+    "chen2013-22982812",
+    "han2010-20621666",
+    "takei2005",
+    "kobori2006",
+    "xu2014-24940901",
+    "takahashi2024"
+  ],
+  "sintesi": "Fungo commestibile selvatico dell'Asia orientale (Giappone, Cina, Corea), molto apprezzato come alimento e di coltivazione difficile. Dati solo preclinici, in gran parte su polisaccaridi purificati dello stesso gruppo cinese: nel topo con dieta ricca di grassi i polisaccaridi riducono peso, steatosi e infiammazione; nel topo con diabete di tipo 2 attivano la via AMPK; nel topo con fibrosi polmonare da bleomicina e nel ratto con ulcera gastrica da stress riducono il danno; un estratto etanolico attenua la colite da DSS. Nel topo con tumore di Lewis i polisaccaridi riducono la tossicità del 5-fluorouracile. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico (parola chiave di uno studio); habitat selvatico non descritto nei riassunti letti.",
+    "substrato": "Non documentato: l'ospite con cui forma micorrize non è identificato nei riassunti letti.",
+    "distribuzione": "Raccolto in Giappone e coltivato o consumato in Cina e Corea; distribuzione naturale non descritta.",
+    "coltivazione": "Difficile secondo uno studio, che associa il corpo fruttifero a batteri coesistenti; il fungo è soggetto a marciume batterico in conservazione."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Polisaccaridi purificati (SATP, SAFP, HBP), estratto etanolico e acquoso."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi del micelio studiati in provetta: dati da non attribuire al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette. Una revisione lo descrive come fungo selvatico commestibile molto apprezzato nelle tradizioni dell'Asia orientale, ma i testi classici non sono stati letti né cercati con ricerche dedicate.",
+    "Studi sull'uomo: nessuno trovato; la revisione del 2026 indica l'assenza di studi clinici.",
+    "Oncologia: solo polisaccaridi e frazioni in provetta e nel topo; nessun dato su pazienti. Non è chiaro dai riassunti se l'effetto antitumorale del 5-fluorouracile sia conservato con i polisaccaridi.",
+    "Sicurezza: nessuno studio di tossicità acuta o cronica; rischio di confusione con altre specie di Sarcodon non ricercato; rischio microbiologico da conservazione non valutato per il consumatore.",
+    "Dosi e numero di animali non riportati nei riassunti di diversi studi sul topo e sul ratto.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati.",
+    "Gli studi sull'ergosterolo perossido e sui metaboliti del micelio sono citati solo come fonti di appoggio: i valori non sono attribuiti al corpo fruttifero."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "SATP (polisaccaridi del corpo fruttifero)",
+        "classe": "Polisaccaridi",
+        "note": "Studiati a 100-400 mg/kg per 14 settimane nel topo con dieta ricca di grassi.",
+        "fonti": [
+          "chen2020-32154540"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "SAFP (polisaccaride del corpo fruttifero)",
+        "classe": "Polisaccaridi",
+        "note": "Struttura e peso molecolare variano tra gli studi: i polisaccaridi idrosolubili riportati vanno da circa 4,3 × 10^5 a 6,7 × 10^5 Da secondo una revisione.",
+        "fonti": [
+          "zhang2025-41300029",
+          "dong2020",
+          "zhang2022-35681318"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "SAP",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare 9,01 × 10^5 Da; inibisce la crescita di cellule HeLa e ne induce l'apoptosi (provetta).",
+        "fonti": [
+          "wang2018a-29545735"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Fucogalattano (frazione idrosolubile a caldo)",
+        "classe": "Polisaccaridi",
+        "note": "Stimola il rilascio di TNF-alfa e ossido nitrico da macrofagi murini in provetta; il TNF-alfa è circa 4,3 volte quello indotto dal lentinano (a 500 µg/mL contro 50 µg/mL).",
+        "fonti": [
+          "mizuno2000"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-glucani",
+        "classe": "Polisaccaridi",
+        "note": "Un estratto etanolico contiene quantità significative di fibra totale e β-glucano; una revisione cita β-glucani complessi come componenti principali (dato di revisione).",
+        "fonti": [
+          "chung2016",
+          "dhanushika2026"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride SAFP in cellule A549 esposte a perossido di idrogeno aumenta la traslocazione nucleare di Nrf2 e il livello di HO-1; nel topo con fibrosi polmonare da bleomicina riduce il danno ossidativo e l'infiammazione. Bersagli molecolari: Nrf2/HO-1, vie NF-κB/TGF-β1/MAPK (indicate dagli autori; interazione diretta non dimostrata). Modello: provetta e topo (polisaccaride purificato; dose e numero di animali non riportati).",
+        "fonti": [
+          "dong2020"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride SAFP in topi con diabete di tipo 2 (dieta ricca di grassi e streptozotocina) migliora il metabolismo di glucosio e lipidi e l'insulinoresistenza attivando la via AMPK e rafforza la barriera intestinale. Bersagli molecolari: via AMPK (indicata dagli autori). Modello: animale (polisaccaride purificato; dose e numero di animali non riportati).",
+        "fonti": [
+          "zhang2025-41300029"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride SAFP nel ratto con ulcera gastrica da immersione in acqua e contenzione riduce mieloperossidasi e corticosterone e aumenta prostaglandina E2 e nitrati/nitriti. Bersagli molecolari: vie TLR4 e Nrf2 (indicate dagli autori). Modello: animale (polisaccaride purificato; dose e numero di animali non riportati).",
+        "fonti": [
+          "zhang2022-35681318"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi SATP nel topo con dieta ricca di grassi riducono aumento di peso, steatosi epatica e infiammazione e modulano il microbiota intestinale. Nessun bersaglio molecolare identificato; marcatori misurati: lipidi, stress ossidativo, citochine, espressione di geni della lipogenesi, microbiota. Modello: animale (polisaccaride purificato).",
+        "fonti": [
+          "chen2020-32154540"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride SAP inibisce la crescita, la migrazione e la formazione di sferoidi di cellule HeLa e ne induce l'apoptosi con perdita del potenziale di membrana mitocondriale. Nessun bersaglio molecolare diretto dimostrato; marcatori misurati: potenziale mitocondriale, citocromo c, Bax, Bcl-2, caspasi-3. Modello: provetta (polisaccaride purificato).",
+        "fonti": [
+          "wang2018a-29545735"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I polisaccaridi SATP in topi con tumore di Lewis trattati con 5-fluorouracile riducono la tossicità epatica, renale e intestinale del farmaco, con riduzione di IL-1β, p-p38, p-JNK e Bax e aumento di Bcl-2. Bersagli molecolari: via MAPK/p38/JNK (indicata dagli autori). Modello: animale (polisaccaride purificato; il riassunto non dice se l'effetto antitumorale del farmaco è conservato).",
+        "fonti": [
+          "liu2020-32561283"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un estratto etanolico a 200 mg/kg nel topo con colite da DSS attenua IL-6 e aumenta IL-10 nei linfonodi mesenterici e riduce IL-6, IL-1β e COX-2 nel colon. Nessun bersaglio molecolare identificato; marcatori misurati: citochine ed espressione di COX-2. Modello: animale (estratto etanolico; n = 8-9 per gruppo).",
+        "fonti": [
+          "chung2016"
+        ]
+      },
+      {
+        "testo": "Il fucogalattano induce in macrofagi murini il rilascio di TNF-alfa e ossido nitrico. Nessun bersaglio molecolare identificato; marcatori misurati: TNF-alfa e ossido nitrico. Modello: provetta (polisaccaride isolato).",
+        "fonti": [
+          "mizuno2000"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi C57BL/6J con dieta ricca di grassi e SATP a 100-400 mg/kg per 14 settimane: riduzione dose-dipendente di peso e grasso, steatosi epatica meno marcata e microbiota modificato (minore rapporto Firmicutes/Bacteroidetes). Numero di animali non riportato.",
+        "fonti": [
+          "chen2020-32154540"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con diabete di tipo 2 da dieta ricca di grassi e streptozotocina: SAFP migliora metabolismo di glucosio e lipidi, barriera intestinale e microbiota. Dose e numero di animali non riportati.",
+        "fonti": [
+          "zhang2025-41300029"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con fibrosi polmonare da bleomicina: SAFP riduce alterazioni patologiche e deposito di collagene. Dose e numero di animali non riportati.",
+        "fonti": [
+          "dong2020"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con ulcera gastrica da immersione e contenzione: SAFP protegge la mucosa gastrica e modifica il microbiota. Dose e numero di animali non riportati.",
+        "fonti": [
+          "zhang2022-35681318"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS: estratto etanolico a 50 e 200 mg/kg (n = 8-9 per gruppo); a 200 mg/kg meno perdita di peso, diarrea e sanguinamento rettale; la lunghezza del colon non cambia.",
+        "fonti": [
+          "chung2016"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore di Lewis: SATP con 5-fluorouracile riduce la tossicità del farmaco; il riassunto non riporta se l'effetto antitumorale è conservato. Studio preclinico, non dimostra sicurezza né efficacia nell'uomo.",
+        "fonti": [
+          "liu2020-32561283"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Sarcoma 180 solido nel topo (studio del 1989): l'estratto acquoso, e in particolare la frazione con peso molecolare superiore a 10 000, inibisce la crescita del tumore; l'estratto metanolico no.",
+        "fonti": [
+          "maruyama1989"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "SAP su cellule HeLa: inibizione della crescita e della migrazione e apoptosi.",
+        "fonti": [
+          "wang2018a-29545735"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Fucogalattano: rilascio di TNF-alfa e ossido nitrico da macrofagi murini.",
+        "fonti": [
+          "mizuno2000"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione del 2026 sul profilo chimico e sugli effetti sulla salute: evidenze limitate a provetta e animale; mancano studi clinici, profili chimici specifici, biodisponibilità e valutazioni di sicurezza.",
+        "fonti": [
+          "dhanushika2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "I polisaccaridi riducono peso e steatosi e migliorano glucosio e lipidi in topi con dieta ricca di grassi e diabete di tipo 2; nessun dato sull'uomo.",
+        "fonti": [
+          "chen2020-32154540",
+          "zhang2025-41300029"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Un estratto etanolico attenua la colite da DSS nel topo e un polisaccaride protegge dall'ulcera gastrica da stress nel ratto; nessun dato sull'uomo.",
+        "fonti": [
+          "chung2016",
+          "zhang2022-35681318"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride riduce la fibrosi polmonare da bleomicina nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "dong2020"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi e frazioni inibiscono tumori e cellule HeLa in provetta e nel topo (sarcoma 180); un polisaccaride riduce la tossicità del 5-fluorouracile nel topo. Nessun dato su pazienti. Non è un'indicazione d'uso.",
+        "fonti": [
+          "wang2018a-29545735",
+          "maruyama1989",
+          "liu2020-32561283"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati riguardano polisaccaridi purificati dello stesso gruppo di ricerca, non il fungo intero.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata: nessuno studio clinico né di tossicità acuta o cronica. Un solo dato animale riguarda la riduzione della tossicità del 5-fluorouracile, che non è tossicità intrinseca del fungo.",
+    "controindicazioni": [
+      {
+        "testo": "Conservazione: il fungo è soggetto a marciume batterico in conservazione; il rischio per il consumatore non è stato valutato nelle fonti lette.",
+        "fonti": [
+          "lee2007",
+          "im2010"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nel topo con tumore di Lewis i polisaccaridi SATP riducono la tossicità del 5-fluorouracile; il riassunto non dice se l'effetto antitumorale del farmaco sia conservato. Un effetto su un chemioterapico può essere anche un'interazione indesiderata: chi è in chemioterapia non lo assuma senza il parere dell'oncologo.",
+        "fonti": [
+          "liu2020-32561283"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: gli effetti ipoglicemizzante e ipolipemizzante osservati nel topo potrebbero sommarsi a quelli di farmaci antidiabetici o ipolipemizzanti; nessuno studio lo ha verificato.",
+        "fonti": [
+          "zhang2025-41300029",
+          "chen2020-32154540"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Nei riassunti animali, cellulari e della revisione letti non sono riportati effetti avversi, ma la tossicità non è stata studiata in modo sistematico: l'assenza di segnalazioni non è un dato di sicurezza. Rischio di confusione con altre specie di Sarcodon non ricercato. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani"
+  ],
+  "slug": "sarcodon-aspratus"
+}

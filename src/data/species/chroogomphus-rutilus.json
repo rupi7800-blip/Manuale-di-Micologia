@@ -1,0 +1,305 @@
+{
+  "nomeScientifico": "Chroogomphus rutilus",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Gomphidiaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Gomphidius rutilus",
+      "nota": "Nome storico usato in alcuni studi più vecchi; la sinonimia non è confermata dai riassunti letti e i dati di quei studi non sono attribuiti con certezza a C. rutilus."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "brown slime cap mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "L'autore non compare nei riassunti letti. Una revisione sulle Gomphidiaceae descrive cladi europei e nordamericani morfologicamente identici nel complesso C. rutilus: alcuni dati possono riferirsi a entità affini. I nomi del genere Chroogomphus per altre specie (C. fulmineus, C. tomentosus) non sono attribuiti a questa specie.",
+  "fontiNota": [
+    "miller2003",
+    "scambler2018",
+    "fu2021-34350345",
+    "kula2011",
+    "falandysz1996",
+    "zhang2017-29256844",
+    "zhang2020-31667925",
+    "luo2015-25421438",
+    "zhao2021-34371040",
+    "zhang2026-42096897",
+    "zhang2013-23598878"
+  ],
+  "sintesi": "Fungo commestibile selvatico simbionte dei pini, noto in Cina anche per uso medicinale. Dati solo preclinici: un polisaccaride aumenta la densità ossea e i marcatori osteoblastici nel topo con osteoporosi, e il fungo riduce la perdita ossea periodontale nel ratto osteoporotico (via Wnt/β-catenina); un polisaccaride allevia la cinetosi nel topo; un polisaccaride grezzo riduce glicemia e lipidi nel topo diabetico; l'esculetina isolata riduce il tumore epatico H22 nel topo; polifenilfenoli isolati sono citotossici su cellule HCT116 in provetta. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico che cresce sotto i pini; descritto come specie rara in uno studio.",
+    "substrato": "Simbionte ectomicorrizico delle Pinaceae, soprattutto del genere Pinus; non saprotrofo.",
+    "distribuzione": "Europa e Nord America, con cladi morfologicamente identici ma distinti.",
+    "coltivazione": "L'isolamento del micelio in natura è difficile e la coltivazione artificiale è definita inefficiente per la produzione commerciale."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi, flavonoidi, polifenoli, polifenilfenoli ed esculetina isolati; negli studi sulle ossa si usa il fungo e il polisaccaride CRP2."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una fonte moderna riferisce che il fungo è registrato nel libro «Illustrations of Medicinal Fungi in China» (titolo come riportato in inglese) con una lunga storia d'uso per varie malattie, compreso il cancro; il testo originale non è stato letto, e autore, capitolo, preparazione e dose non sono noti (certezza bassa). Una revisione lo definisce fonte alimentare importante dall'antichità, senza testo citato. Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "jiang2025-40254108",
+        "han2023"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: testo originale non letto; le affermazioni storiche vengono da fonti moderne. Nessun riscontro per altri testi classici.",
+    "Studi sull'uomo: nessuno trovato; una revisione conferma che la ricerca è limitata a cellule e animali.",
+    "Oncologia: solo esculetina nel topo H22 e composti in provetta; nessun dato su pazienti. Per l'articolo sull'esculetina (J Ethnopharmacol 2025) è stata pubblicata una correzione (PMID 40440987), non letta.",
+    "Dosi e numero di animali non riportati nei riassunti di molti studi sul topo e sul ratto.",
+    "Sicurezza: nessun dato su tossicità, gravidanza, bambini o interazioni; i dati sui metalli riguardano gruppi di specie.",
+    "Nomi comuni in italiano e cinese: non confermati; autore da confermare.",
+    "Gli studi sul nome Gomphidius rutilus e sul micelio non sono attribuiti con certezza a questa specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "cumarine",
+        "nome": "Esculetina",
+        "classe": "Cumarine",
+        "note": "Isolata dal fungo e descritta dagli autori come principale principio farmacologicamente attivo; riduce il tumore epatico H22 nel topo (dose non riportata nel riassunto).",
+        "fonti": [
+          "jiang2025-40254108"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "CRP2 (polisaccaride neutro)",
+        "classe": "Polisaccaridi",
+        "note": "20,41 kDa, composto da galattosio, glucosio, fucosio e mannosio con scheletro di residui →6)-α-D-Galp; aumenta la densità ossea nel topo osteoporotico.",
+        "fonti": [
+          "zhou2024"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "CRP e CRCP (polisaccaridi)",
+        "classe": "Polisaccaridi",
+        "note": "Il CRP allevia la cinetosi nel topo; il polisaccaride grezzo CRCP riduce glicemia e lipidi nel topo diabetico.",
+        "fonti": [
+          "zhang2023-37947060",
+          "guo2024"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Polifenilfenoli: bischroogomphin A-E e chroogolactone A-I",
+        "classe": "Meroterpenoidi",
+        "note": "14 composti nuovi e 6 noti isolati dal fungo; i composti 1-14 hanno IC50 da 5,5 ± 1,3 a 25,2 ± 3,1 µM su cellule HCT116 (provetta).",
+        "fonti": [
+          "li2026-42584124"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Flavonoidi (frazione CRF)",
+        "classe": "Flavonoidi",
+        "note": "Studiati nel modello di colite da DSS nel topo.",
+        "fonti": [
+          "wangd2026"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Composizione generale del fungo",
+        "classe": "Analisi chimica",
+        "note": "Zuccheri totali 35,00%, proteine grezze 14,40%, ceneri 7,30%, grassi grezzi 6,10%, triterpenoidi totali 1,94%, steroli totali 0,32%, saponine 1,30%, alcaloidi 1,69%, fenoli totali 1,02% (dato di un solo studio, materiale e metodo non letti per intero).",
+        "fonti": [
+          "zhou2023-38068764"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il fungo in ratti osteoporotici con movimento ortodontico dei denti riduce la perdita ossea periodontale, riduce TNF-α, IL-1β e IL-6 attivando il segnale Wnt/β-catenina e favorisce la formazione di osso. Bersagli molecolari: via Wnt/β-catenina (indicata dagli autori); marcatori misurati: citochine, microbiota intestinale, metaboliti. Modello: animale (materiale somministrato non specificato nel riassunto; dose e numero di animali non riportati).",
+        "fonti": [
+          "zhou2023-38068764"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride CRP2 nel topo osteoporotico aumenta la densità ossea trabecolare e l'espressione dei marcatori osteoblastici Runx2, osterix, osteocalcina e osteopontina e riduce TNF-α e IL-1β nel femore. Bersagli molecolari: via TGF-β1/Smad (indicata dagli autori). Modello: animale (polisaccaride purificato; dose e numero di animali non riportati).",
+        "fonti": [
+          "zhou2024"
+        ]
+      },
+      {
+        "testo": "L'esculetina nel topo con tumore epatico H22 riduce la crescita tumorale, aumenta Bax, caspasi-3 e caspasi-9 e riduce Bcl-2, VEGF e p-AKT; aumentano TNF-α, IFN-γ, IL-2 e IL-6. Bersagli molecolari: via PI3K/AKT (indicata da farmacologia di rete e da simulazione di attacco molecolare, con riduzione di p-AKT misurata). Modello: animale (composto isolato; dose non riportata nel riassunto).",
+        "fonti": [
+          "jiang2025-40254108"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride CRP allevia la cinetosi nel topo con effetto pari a quello della scopolamina; gli autori ipotizzano che agisca sulle cellule cromaffini gastrointestinali inibendo la sintesi e il rilascio di serotonina. Nessun bersaglio molecolare dimostrato; ipotesi: sistema serotoninergico. Modello: animale (polisaccaride; dose e numero di animali non riportati).",
+        "fonti": [
+          "zhang2023-37947060"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride grezzo CRCP aumenta il consumo di glucosio in cellule HepG2 insulino-resistenti e nel topo diabetico riduce glicemia, insulina, trigliceridi, colesterolo e transaminasi. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia, insulina, lipidi, ALT/AST. Modello: provetta e animale (polisaccaride grezzo; dose non riportata).",
+        "fonti": [
+          "guo2024"
+        ]
+      },
+      {
+        "testo": "Il bischroogomphin D induce in cellule HCT116 arresto in G2/M e apoptosi con attivazione di caspasi, in associazione con la via MAPK. Nessun bersaglio molecolare diretto dimostrato; marcatori misurati: ciclo cellulare, caspasi. Modello: provetta (composto isolato).",
+        "fonti": [
+          "li2026-42584124"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La frazione flavonoidica CRF a 100 e 400 mg/kg nel topo con colite da DSS riduce le citochine pro-infiammatorie nel colon e modifica il microbiota (meno Bacteroides, più Bifidobacterium). Nessun bersaglio molecolare identificato; marcatori misurati: citochine, difese antiossidanti, microbiota; la farmacologia di rete indica bersagli infiammatori non verificati. Modello: animale (frazione flavonoidica).",
+        "fonti": [
+          "wangd2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti osteoporotici con movimento ortodontico: il fungo riduce la perdita ossea periodontale e normalizza il movimento dei denti. Dose e numero di animali non riportati.",
+        "fonti": [
+          "zhou2023-38068764"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con osteoporosi: CRP2 aumenta la densità ossea trabecolare e i marcatori osteoblastici nel femore. Dose e numero di animali non riportati.",
+        "fonti": [
+          "zhou2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi Kunming con cinetosi: il polisaccaride CRP allevia i sintomi con effetto equivalente alla scopolamina. Dose e numero di animali non riportati.",
+        "fonti": [
+          "zhang2023-37947060"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con diabete da dieta ricca di grassi e streptozotocina, 4 settimane di CRCP: riduzione di glicemia, insulina, trigliceridi, colesterolo, LDL e transaminasi, aumento di HDL; minore danno di fegato e pancreas. Dose non riportata.",
+        "fonti": [
+          "guo2024"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumore epatico H22: l'esculetina riduce la crescita tumorale e induce apoptosi. Dose non riportata. Dato preclinico, non dimostra efficacia né sicurezza nell'uomo.",
+        "fonti": [
+          "jiang2025-40254108"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con colite da DSS al 3%: la frazione flavonoidica CRF a 100 e 400 mg/kg per via orale riduce le citochine, preserva le difese antiossidanti e modifica il microbiota.",
+        "fonti": [
+          "wangd2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polifenilfenoli isolati su cellule HCT116: citotossicità moderata o forte con IC50 da 5,5 a 25,2 µM; il bischroogomphin D induce arresto in G2/M e apoptosi.",
+        "fonti": [
+          "li2026-42584124"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione del 2023 sul fungo: attività antiossidante, antitumorale, immunomodulante, ipoglicemizzante e gastroprotettiva descritte in cellule e animali; mancano studi clinici.",
+        "fonti": [
+          "han2023"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "osteoarticolare",
+        "livello": "preclinica",
+        "sintesi": "Il fungo riduce la perdita ossea periodontale nel ratto osteoporotico e il polisaccaride CRP2 aumenta la densità ossea nel topo osteoporotico; nessun dato sull'uomo.",
+        "fonti": [
+          "zhou2023-38068764",
+          "zhou2024"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride grezzo riduce glicemia e lipidi nel topo diabetico; nessun dato sull'uomo.",
+        "fonti": [
+          "guo2024"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Un polisaccaride allevia la cinetosi nel topo e una frazione flavonoidica attenua la colite da DSS; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2023-37947060",
+          "wangd2026"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "L'esculetina riduce il tumore epatico H22 nel topo e polifenilfenoli isolati sono citotossici su cellule HCT116 in provetta; nessun dato su pazienti. Non è un'indicazione d'uso.",
+        "fonti": [
+          "jiang2025-40254108",
+          "li2026-42584124"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati riguardano polisaccaridi o composti purificati, non il fungo intero.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata: nessuno studio clinico e nessun dato di tossicità specifico per la specie. Nessuna segnalazione di tossicità intrinseca nelle fonti lette; l'assenza di segnalazioni non è un dato di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di confusione con altre specie: il genere Chroogomphus include specie affini e il nome storico Gomphidius rutilus può creare confusione; l'identificazione va fatta da un micologo.",
+        "fonti": [
+          "miller2003"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Nei riassunti degli studi sull'animale non sono riportati effetti avversi, ma la sicurezza non è stata misurata con criteri specifici. Nessuna interazione documentata; nessun dato su anticoagulanti o chemioterapici. I dati sui metalli riguardano gruppi di specie e non la sola specie. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "cumarine",
+    "terpenoidi",
+    "fenoli",
+    "steroli"
+  ],
+  "slug": "chroogomphus-rutilus"
+}

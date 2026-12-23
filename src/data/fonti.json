@@ -36710,5 +36710,392 @@
     "pmid": "30412830",
     "verifica": "pubmed",
     "id": "samuelsen2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chen FC, Chen FC, Motoda T. A finding of potential coexisting bacteria and characterization of the bacterial communities in the fruiting body of Sarcodon aspratus. Folia Microbiol (Praha). 2024;69(5):1137-1144.",
+    "anno": "2024",
+    "doi": "10.1007/s12223-024-01189-6",
+    "pmid": "39160370",
+    "verifica": "pubmed",
+    "id": "chen2024-39160370"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lee YN, Koo CD. Identification of bacteria isolated from diseased Neungee mushroom, Sarcodon aspratus. J Basic Microbiol. 2007;47(1):31-9.",
+    "anno": "2007",
+    "doi": "10.1002/jobm.200610151",
+    "pmid": "17304616",
+    "verifica": "pubmed",
+    "id": "lee2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Im SA, Wang W, Lee CK, Lee YN. Activation of Macrophages by Exopolysaccharide Produced by MK1 Bacterial Strain Isolated from Neungee Mushroom, Sarcodon aspratus. Immune Netw. 2010;10(6):230-8.",
+    "anno": "2010",
+    "doi": "10.4110/in.2010.10.6.230",
+    "pmid": "21286384",
+    "verifica": "pubmed",
+    "id": "im2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Park BS, Koo CD, Ka KH, Lee YN. Effect of Chitosan Acetate on Bacteria Occurring on Neungee Mushrooms, Sarcodon aspratus. Mycobiology. 2008;36(4):249-54.",
+    "anno": "2008",
+    "doi": "10.4489/MYCO.2008.36.4.249",
+    "pmid": "23997635",
+    "verifica": "pubmed",
+    "id": "park2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Park JY, Kim BS, Lee J. Evaluation of the angiogenic potency of a novel exopolysaccharide produced by the MK1 bacterial strain. Arch Pharm Res. 2016;39(9):1223-31.",
+    "anno": "2016",
+    "doi": "10.1007/s12272-016-0776-y",
+    "pmid": "27357535",
+    "verifica": "pubmed",
+    "id": "park2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lee KH, Kim HK, Kim SH, Kim KH, Choi YM, Jin HH, et al. Effects of mushroom extract on textural properties and muscle protein degradation of bovine longissimus dorsi muscle. Biosci Biotechnol Biochem. 2017;81(3):558-564.",
+    "anno": "2017",
+    "doi": "10.1080/09168451.2016.1263144",
+    "pmid": "27928928",
+    "verifica": "pubmed",
+    "id": "lee2017-27928928"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen Y, Hu M, Wang C, Yang Y, Chen J, Ding J, et al. Characterization and in vitro antitumor activity of polysaccharides from the mycelium of Sarcodon aspratus. Int J Biol Macromol. 2013;52:52-8.",
+    "anno": "2013",
+    "doi": "10.1016/j.ijbiomac.2012.09.005",
+    "pmid": "22982812",
+    "verifica": "pubmed",
+    "id": "chen2013-22982812"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Han XQ, Chai XY, Jia YM, Han CX, Tu PF. Structure elucidation and immunological activity of a novel polysaccharide from the fruit bodies of an edible mushroom, Sarcodon aspratus (Berk.) S. Ito. Int J Biol Macromol. 2010;47(3):420-4.",
+    "anno": "2010",
+    "doi": "10.1016/j.ijbiomac.2010.05.021",
+    "pmid": "20621666",
+    "verifica": "pubmed",
+    "id": "han2010-20621666"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Takei T, Yoshida M, Ohnishi-Kameyama M, Kobori M. Ergosterol peroxide, an apoptosis-inducing component isolated from Sarcodon aspratus (Berk.) S. Ito. Biosci Biotechnol Biochem. 2005;69(1):212-5.",
+    "anno": "2005",
+    "doi": "10.1271/bbb.69.212",
+    "pmid": "15665489",
+    "verifica": "pubmed",
+    "id": "takei2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kobori M, Yoshida M, Ohnishi-Kameyama M, Takei T, Shinmoto H. 5alpha,8alpha-Epidioxy-22E-ergosta-6,9(11),22-trien-3beta-ol from an edible mushroom suppresses growth of HL60 leukemia and HT29 colon adenocarcinoma cells. Biol Pharm Bull. 2006;29(4):755-9.",
+    "anno": "2006",
+    "doi": "10.1248/bpb.29.755",
+    "pmid": "16595913",
+    "verifica": "pubmed",
+    "id": "kobori2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Takahashi H, Morikawa M, Ozaki E, Numasaki M, Morimoto H, Tanaka M, et al. A modified system using macrophage-conditioned medium revealed that the indirect effects of anti-inflammatory food-derived compounds improve inflammation-induced suppression of UCP-1 mRNA expression in 10T1/2 adipocytes. Biosci Biotechnol Biochem. 2024;88(6):679-688.",
+    "anno": "2024",
+    "doi": "10.1093/bbb/zbae033",
+    "pmid": "38499443",
+    "verifica": "pubmed",
+    "id": "takahashi2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen J, Liu J, Yan C, Zhang C, Pan W, Zhang W, et al. Sarcodon aspratus polysaccharides ameliorated obesity-induced metabolic disorders and modulated gut microbiota dysbiosis in mice fed a high-fat diet. Food Funct. 2020;11(3):2588-2602.",
+    "anno": "2020",
+    "doi": "10.1039/c9fo00963a",
+    "pmid": "32154540",
+    "verifica": "pubmed",
+    "id": "chen2020-32154540"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang D, Sun X, Wang H, Chen L. Sarcodon aspratus Polysaccharide Ameliorates Type 2 Diabetes Mellitus Symptoms by Regulating Intestinal Barrier and Intestinal Microbiota. Foods. 2025;14(22):pagine da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/foods14223871",
+    "pmid": "41300029",
+    "verifica": "pubmed",
+    "id": "zhang2025-41300029"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong H, Yang J, Wang Y, Jiang Y, Chen J, Zhang W, et al. Polysaccharide SAFP from Sarcodon aspratus attenuates oxidative stress-induced cell damage and bleomycin-induced pulmonary fibrosis. Int J Biol Macromol. 2020;164:1215-1236.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2020.07.120",
+    "pmid": "32693133",
+    "verifica": "pubmed",
+    "id": "dong2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang D, Xiang M, Jiang Y, Wu F, Chen H, Sun M, et al. The Protective Effect of Polysaccharide SAFP from Sarcodon aspratus on Water Immersion and Restraint Stress-Induced Gastric Ulcer and Modulatory Effects on Gut Microbiota Dysbiosis. Foods. 2022;11(11):pagine da-verificare.",
+    "anno": "2022",
+    "doi": "10.3390/foods11111567",
+    "pmid": "35681318",
+    "verifica": "pubmed",
+    "id": "zhang2022-35681318"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang DD, Wu QX, Pan WJ, Hussain S, Mehmood S, Chen Y. A novel polysaccharide from the Sarcodon aspratus triggers apoptosis in Hela cells via induction of mitochondrial dysfunction. Food Nutr Res. 2018;62.",
+    "anno": "2018",
+    "doi": "10.29219/fnr.v62.1285",
+    "pmid": "29545735",
+    "verifica": "pubmed",
+    "id": "wang2018a-29545735"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mizuno M, Shiomi Y, Minato K, Kawakami S, Ashida H, Tsuchida H. Fucogalactan isolated from Sarcodon aspratus elicits release of tumor necrosis factor-alpha and nitric oxide from murine macrophages. Immunopharmacology. 2000;46(2):113-21.",
+    "anno": "2000",
+    "doi": "10.1016/s0162-3109(99)00163-0",
+    "pmid": "10647870",
+    "verifica": "pubmed",
+    "id": "mizuno2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chung MY, Hwang JT, Kim JH, Shon DH, Kim HK. Sarcodon aspratus Extract Ameliorates Dextran Sulfate Sodium-Induced Colitis in Mouse Colon and Mesenteric Lymph Nodes. J Food Sci. 2016;81(5):H1301-8.",
+    "anno": "2016",
+    "doi": "10.1111/1750-3841.13297",
+    "pmid": "27074537",
+    "verifica": "pubmed",
+    "id": "chung2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Dhanushika N, Xu B. New Insights into the Chemical Profile and Health-Promoting Effects of Mushroom Sarcodon aspratus. Foods. 2026;15(21):pagine da-verificare.",
+    "anno": "2026",
+    "doi": "10.3390/foods15213861",
+    "pmid": "43027492",
+    "verifica": "pubmed",
+    "id": "dhanushika2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu JJ, Chen J, Wang Y, Yan CC, Zhang C, Mehmood S, et al. Reduction of 5-fluorouracil-induced toxicity by Sarcodon aspratus polysaccharides in Lewis tumor-bearing mice. Int J Biol Macromol. 2020;163:232-239.",
+    "anno": "2020",
+    "doi": "10.1016/j.ijbiomac.2020.05.004",
+    "pmid": "32561283",
+    "verifica": "pubmed",
+    "id": "liu2020-32561283"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Maruyama H, Yamazaki K, Murofushi S, Konda C, Ikekawa T. Antitumor activity of Sarcodon aspratus (Berk.) S. Ito and Ganoderma lucidum (Fr.) Karst. J Pharmacobiodyn. 1989;12(2):118-23.",
+    "anno": "1989",
+    "doi": "10.1248/bpb1978.12.118",
+    "pmid": "2746451",
+    "verifica": "pubmed",
+    "id": "maruyama1989"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Miller OK. The Gomphidiaceae revisited: a worldwide perspective. Mycologia. 2003;95(1):176-83.",
+    "anno": "2003",
+    "pmid": "21156604",
+    "verifica": "pubmed",
+    "id": "miller2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Scambler R, Niskanen T, Assyov B, Ainsworth AM, Bellanger JM, Loizides M, et al. Diversity of Chroogomphus (Gomphidiaceae, Boletales) in Europe, and typification of C. rutilus. IMA Fungus. 2018;9:271-290.",
+    "anno": "2018",
+    "doi": "10.5598/imafungus.2018.09.02.04",
+    "pmid": "30622883",
+    "verifica": "pubmed",
+    "id": "scambler2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Fu J, Tu W, Bao Z, Li L, Li Q. The first complete mitochondrial genome of edible and medicinal fungus Chroogomphus rutilus (Gomphidiaceae, Boletales) and insights into its phylogeny. Mitochondrial DNA B Resour. 2021;6(8):2355-2357.",
+    "anno": "2021",
+    "doi": "10.1080/23802359.2021.1950066",
+    "pmid": "34350345",
+    "verifica": "pubmed",
+    "id": "fu2021-34350345"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Falandysz J, Marcinowicz A, Chwir A. [Mercury in edible mushrooms from the area of Kościersk forests and from the Vistula peninsula] (titolo in inglese da metadati, articolo in polacco). Rocz Panstw Zakl Hig. 1996;47(2):205-10.",
+    "anno": "1996",
+    "pmid": "9064742",
+    "verifica": "pubmed",
+    "id": "falandysz1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Zhao X, Zhao LQ, Zhao J, Qi Z, Wang LA. A Primary Study of the Antioxidant, Hypoglycemic, Hypolipidemic, and Antitumor Activities of Ethanol Extract of Brown Slimecap Mushroom, Chroogomphus rutilus (Agaricomycetes). Int J Med Mushrooms. 2017;19(10):905-913.",
+    "anno": "2017",
+    "doi": "10.1615/IntJMedMushrooms.2017024564",
+    "pmid": "29256844",
+    "verifica": "pubmed",
+    "id": "zhang2017-29256844"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang Y, Lan M, Lü JP, Li JF, Zhang KY, Zhi H, et al. Antioxidant, Anti-inflammatory and Cytotoxic Activities of Polyphenols Extracted from Chroogomphus rutilus. Chem Biodivers. 2020;17(1):e1900479.",
+    "anno": "2020",
+    "doi": "10.1002/cbdv.201900479",
+    "pmid": "31667925",
+    "verifica": "pubmed",
+    "id": "zhang2020-31667925"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Luo J, Zhang C, Zhu H, Jin X, Cao S, Jin M, et al. A new chromene from the fruiting bodies of Chroogomphus rutilus. Nat Prod Res. 2015;29(8):698-702.",
+    "anno": "2015",
+    "doi": "10.1080/14786419.2014.981813",
+    "pmid": "25421438",
+    "verifica": "pubmed",
+    "id": "luo2015-25421438"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao B, Zhao J, Lv M, Li X, Wang J, Yue Z, et al. Comparative study of structural properties and biological activities of polysaccharides extracted from Chroogomphus rutilus by four different approaches. Int J Biol Macromol. 2021;188:215-225.",
+    "anno": "2021",
+    "doi": "10.1016/j.ijbiomac.2021.08.025",
+    "pmid": "34371040",
+    "verifica": "pubmed",
+    "id": "zhao2021-34371040"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang X, Zeng Y, Zhang J, Duan W, Ao X, Wang H, et al. Support vector Regression-Optimized Ultrasonic-Assisted alkaline extraction of Chroogomphus rutilus Polysaccharides: Enhanced yield and preservation of helical conformations. Ultrason Sonochem. 2026;129:107879.",
+    "anno": "2026",
+    "doi": "10.1016/j.ultsonch.2026.107879",
+    "pmid": "42096897",
+    "verifica": "pubmed",
+    "id": "zhang2026-42096897"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang XQ, Wang YQ, Wang LA, Guan ZL. [Protective effects of crude polysaccharides from Chroogomphus rutilus on SH-SY5Y cells impaired by MPP(+)] (titolo in inglese da metadati, articolo in cinese). Sheng Li Xue Bao. 2013;65(2):210-6.",
+    "anno": "2013",
+    "pmid": "23598878",
+    "verifica": "pubmed",
+    "id": "zhang2013-23598878"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang S, Bao H. Exploring the mechanism of esculetin extracted from Chroogomphus rutilus in treating liver cancer based on network pharmacology, molecular docking, and in vivo experimental validation. J Ethnopharmacol. 2025;348:119837.",
+    "anno": "2025",
+    "doi": "10.1016/j.jep.2025.119837",
+    "pmid": "40254108",
+    "verifica": "pubmed",
+    "id": "jiang2025-40254108"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Han B, Luo J, Xu B. Insights into the Chemical Compositions and Health Promoting Effects of Wild Edible Mushroom Chroogomphus rutilus. Nutrients. 2023;15(18):4030.",
+    "anno": "2023",
+    "doi": "10.3390/nu15184030",
+    "pmid": "37764813",
+    "verifica": "pubmed",
+    "id": "han2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou Y, Li L, Sun Z, Liu R, Zhu Y, Yi J, et al. Structural characterization and osteogenic differentiation-promoting activity of polysaccharide purified from Chroogomphus rutilus. Carbohydr Polym. 2024;328:121709.",
+    "anno": "2024",
+    "doi": "10.1016/j.carbpol.2023.121709",
+    "pmid": "38220343",
+    "verifica": "pubmed",
+    "id": "zhou2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang T, Guan T, Yao H, Wang LA, Wang Y, Guan Z. Brown Slime Cap Mushroom (Chroogomphus rutilus, Agaricomycetes) Polysaccharide Resists Motion Sickness by Inhibiting the Activity of the Serotonin System in Mice. Int J Med Mushrooms. 2023;25(12):1-13.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023050471",
+    "pmid": "37947060",
+    "verifica": "pubmed",
+    "id": "zhang2023-37947060"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guo L, Yao Q, Lv J, Li Z, Wang LA, Zhang J. Anti-Hyperglycemic Effect of the Brown Slime Cap Mushroom Chroogomphus rutilus (Agaricomycetes) Crude Polysaccharide In Vitro and In Vivo. Int J Med Mushrooms. 2024;26(6):1-12.",
+    "anno": "2024",
+    "doi": "10.1615/IntJMedMushrooms.2024053173",
+    "pmid": "38801084",
+    "verifica": "pubmed",
+    "id": "guo2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li SY, Wang CD, Yao L, Li Z, Zhang JX, Lv JH. Novel Polyprenylphenols from Chroogomphus rutilus with Cytotoxic Activities against HCT116 Cells by Inducing Apoptosis. J Agric Food Chem. 2026;74(31):24477-24489.",
+    "anno": "2026",
+    "doi": "10.1021/acs.jafc.6c09458",
+    "pmid": "42584124",
+    "verifica": "pubmed",
+    "id": "li2026-42584124"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang D, Luo F, Zhou M, Shang H, Wang X. Flavonoids from Chroogomphus rutilus attenuate DSS-induced colitis, exhibiting anti-inflammatory, antioxidant, and gut microbiota-modulating effects. Front Microbiol. 2026;17:1886708.",
+    "anno": "2026",
+    "doi": "10.3389/fmicb.2026.1886708",
+    "pmid": "42638985",
+    "verifica": "pubmed",
+    "id": "wangd2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhou Y, Zhu Y, Jin X, Zhang Y, Song J, Wu Z, et al. Chroogomphus rutilus Regulates Bone Metabolism to Prevent Periodontal Bone Loss during Orthodontic Tooth Movement in Osteoporotic Rats. Nutrients. 2023;15(23):4906.",
+    "anno": "2023",
+    "doi": "10.3390/nu15234906",
+    "pmid": "38068764",
+    "verifica": "pubmed",
+    "id": "zhou2023-38068764"
   }
 ]
