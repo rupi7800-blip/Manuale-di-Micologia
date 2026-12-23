@@ -9,17 +9,19 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Negli studi compaiono i nomi Phellinus pini e Porodaedalea pini (Brot.) Murrill; i riassunti letti non chiariscono se siano sinonimi. I dati di studi con il nome Porodaedalea pini (Polonia, Turchia) sono indicati come tali. Phellinus tremulae e Phellinus igniarius sono specie distinte e i loro dati non sono attribuiti a questa specie. Autore del basionimo e famiglia non confermati da fonte tassonomica.",
+  "notaTassonomica": "Negli studi compaiono i nomi Phellinus pini e Porodaedalea pini; i riassunti letti non chiariscono se siano sinonimi. I dati di studi con il nome Porodaedalea pini (tra cui studi in Polonia e Turchia) sono indicati come tali. Phellinus tremulae e Phellinus igniarius sono specie distinte e i loro dati non sono attribuiti a questa specie. Autore e famiglia non confermati da fonte tassonomica.",
   "fontiNota": [
     "swiderski2025b",
     "kaur2019",
     "deveci2019",
-    "sulkowska2021"
+    "sulkowska2021",
+    "swiderski2025",
+    "dogan2018"
   ],
-  "sintesi": "Fungo lignicolo a mensola delle conifere (Phellinus), usato come medicina popolare in Asia secondo fonti moderne. Dati solo di provetta e di animale: nel ratto con dieta ricca di grassi e colesterolo la polvere del corpo fruttifero abbassa colesterolo e trigliceridi; polisaccaridi riducono il danno polmonare da influenza A nel topo; estratti inibiscono enzimi digestivi (lipasi, α-glucosidasi), colinesterasi e produzione di ossido nitrico; sesquiterpenoidi isolati bloccano in provetta l'interazione tra la proteina spike di SARS-CoV-2 e ACE2; un estratto metanolico è citotossico su cellule tumorali di mammella murina. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo lignicolo del genere Phellinus, usato come medicina popolare in Asia secondo fonti moderne. Dati solo di provetta e di animale: nel ratto con dieta ricca di grassi e colesterolo la polvere del corpo fruttifero abbassa colesterolo e trigliceridi; polisaccaridi riducono il danno polmonare da influenza A nel topo; estratti inibiscono enzimi digestivi (lipasi, α-glucosidasi), colinesterasi e produzione di ossido nitrico; sesquiterpenoidi isolati bloccano in provetta l'interazione tra la proteina spike di SARS-CoV-2 e ACE2; un estratto metanolico è citotossico su cellule tumorali di mammella murina. Nessuno studio sull'uomo.",
   "ecologia": {
-    "habitat": "Fungo lignicolo di foreste di conifere (esemplari studiati nella foresta di Białowieża, Polonia, con il nome Porodaedalea pini).",
-    "substrato": "Legno vivo o morto di conifere; l'ospite non è indicato nei riassunti letti.",
+    "habitat": "Fungo lignicolo; esemplari studiati nella foresta di Białowieża (Polonia), con il nome Porodaedalea pini.",
+    "substrato": "Fungo lignicolo; ospite e stato del legno non indicati nei riassunti letti.",
     "distribuzione": "Esemplari studiati da Asia orientale, Turchia e Polonia; distribuzione naturale non descritta nei riassunti.",
     "coltivazione": "Il micelio si coltiva in terreni di coltura (studi di laboratorio); coltivazione dei corpi fruttiferi non documentata nei riassunti letti."
   },
@@ -57,7 +59,7 @@
     "Sicurezza: nessun dato sull'uomo; la tolleranza nel ratto è descritta solo nello studio sul colesterolo.",
     "Dosi e numero di animali non riportati nei riassunti di diversi studi sul topo e sul ratto.",
     "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati.",
-    "Un riassunto cita le specie del genere come non commestibili: non verificato in una fonte primaria."
+    "Una revisione sul genere (Sułkowska-Ziaja 2021) cita le specie come non commestibili: non verificato in una fonte primaria."
   ],
   "ricerca": {
     "composti": [
@@ -90,9 +92,9 @@
       },
       {
         "slug": "terpenoidi",
-        "nome": "Piniterpenoidi A-D (sesquiterpenoidi cadinanici aromatici)",
+        "nome": "Piniterpenoidi A-D e un sesquiterpenoide cadinanico noto",
         "classe": "Sesquiterpenoidi",
-        "note": "Cinque sesquiterpenoidi aromatici e tre lignani noti isolati dal corpo fruttifero; CI50 da 64,5 a 99,1 µM sull'interazione spike-ACE2.",
+        "note": "Cinque sesquiterpenoidi aromatici cadinanici (quattro nuovi, A-D) e tre lignani noti isolati dal corpo fruttifero; tutti i cinque sesquiterpenoidi inibiscono l'interazione spike-ACE2 con CI50 da 64,5 a 99,1 µM.",
         "fonti": [
           "li2021-34351742"
         ]
@@ -101,7 +103,7 @@
         "slug": "terpenoidi",
         "nome": "8,14-labdadien-13-olo e acido deidroabietico (diterpenoidi)",
         "classe": "Diterpenoidi",
-        "note": "Inibiscono la produzione di ossido nitrico nei macrofagi RAW 264.7 attivati (30 µM e 50 µM).",
+        "note": "Inibiscono la produzione di ossido nitrico nei macrofagi RAW 264.7 attivati, alle concentrazioni di 30 µM e 50 µM rispettivamente.",
         "fonti": [
           "jang2011"
         ]
@@ -119,7 +121,7 @@
         "slug": "fenoli",
         "nome": "Fenoli dell'estratto metanolico",
         "classe": "Fenoli",
-        "note": "Undici composti fenolici rilevati per cromatografia liquida (studio coreano); negli estratti metanolici di Porodaedalea pini e Phellinus tremulae acidi fenolici (caffeico, p-cumarico, ferulico, 3-idrossibenzoico), più abbondanti in P. pini.",
+        "note": "Undici composti fenolici rilevati per cromatografia liquida in uno studio coreano. Studio polacco con il nome Porodaedalea pini (sinonimia non confermata): negli estratti metanolici di Porodaedalea pini e Phellinus tremulae acidi fenolici (caffeico, p-cumarico, ferulico, 3-idrossibenzoico), più abbondanti in Porodaedalea pini.",
         "fonti": [
           "im2016-28008813",
           "swiderski2025"
@@ -174,6 +176,12 @@
         "testo": "L'esopolisaccaride PPE attiva macrofagi peritoneali murini, con aumento di fagocitosi, ossido nitrico, TNF-α e specie reattive dell'ossigeno. Nessun bersaglio molecolare identificato; marcatori misurati: fagocitosi, NO, TNF-α, ROS. Modello: provetta (esopolisaccaride di coltura, non del corpo fruttifero).",
         "fonti": [
           "jiang2016"
+        ]
+      },
+      {
+        "testo": "I diterpenoidi 8,14-labdadien-13-olo (30 µM) e acido deidroabietico (50 µM) inibiscono la produzione di ossido nitrico in macrofagi RAW 264.7 attivati con LPS. Nessun bersaglio molecolare identificato; marcatore misurato: ossido nitrico. Modello: provetta (composti isolati).",
+        "fonti": [
+          "jang2011"
         ]
       }
     ],
