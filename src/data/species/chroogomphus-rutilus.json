@@ -28,14 +28,15 @@
     "luo2015-25421438",
     "zhao2021-34371040",
     "zhang2026-42096897",
-    "zhang2013-23598878"
+    "zhang2013-23598878",
+    "wang2011-21448282"
   ],
   "sintesi": "Fungo commestibile selvatico simbionte dei pini, noto in Cina anche per uso medicinale. Dati solo preclinici: un polisaccaride aumenta la densità ossea e i marcatori osteoblastici nel topo con osteoporosi, e il fungo riduce la perdita ossea periodontale nel ratto osteoporotico (via Wnt/β-catenina); un polisaccaride allevia la cinetosi nel topo; un polisaccaride grezzo riduce glicemia e lipidi nel topo diabetico; l'esculetina isolata riduce il tumore epatico H22 nel topo; polifenilfenoli isolati sono citotossici su cellule HCT116 in provetta. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico che cresce sotto i pini; descritto come specie rara in uno studio.",
     "substrato": "Simbionte ectomicorrizico delle Pinaceae, soprattutto del genere Pinus; non saprotrofo.",
-    "distribuzione": "Europa e Nord America, con cladi morfologicamente identici ma distinti.",
-    "coltivazione": "L'isolamento del micelio in natura è difficile e la coltivazione artificiale è definita inefficiente per la produzione commerciale."
+    "distribuzione": "Europa e Nord America, con cladi morfologicamente identici ma distinti. Il materiale degli studi farmacologici è di origine cinese: la corrispondenza con C. rutilus in senso stretto non è verificata.",
+    "coltivazione": "La coltivazione artificiale è definita troppo inefficiente per essere commercialmente praticabile e l'isolamento del micelio in natura è difficile (studio sul suolo attorno a una colonia a Pechino)."
   },
   "partiUsate": [
     {
@@ -280,7 +281,7 @@
     "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata: nessuno studio clinico e nessun dato di tossicità specifico per la specie. Nessuna segnalazione di tossicità intrinseca nelle fonti lette; l'assenza di segnalazioni non è un dato di sicurezza.",
     "controindicazioni": [
       {
-        "testo": "Rischio di confusione con altre specie: il genere Chroogomphus include specie affini e il nome storico Gomphidius rutilus può creare confusione; l'identificazione va fatta da un micologo.",
+        "testo": "Rischio di confusione non studiato nelle fonti lette; i cladi europeo e nordamericano sono morfologicamente identici e il nome storico Gomphidius rutilus può creare confusione: l'identificazione va fatta da un micologo.",
         "fonti": [
           "miller2003"
         ]
@@ -290,7 +291,15 @@
         "fonti": []
       }
     ],
-    "interazioni": [],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: gli effetti su glicemia e lipidi osservati nel topo con un polisaccaride grezzo potrebbero sommarsi a quelli di farmaci antidiabetici o ipolipemizzanti; nessuno studio lo ha verificato.",
+        "fonti": [
+          "guo2024"
+        ]
+      }
+    ],
     "effettiAvversi": [],
     "note": "Nei riassunti degli studi sull'animale non sono riportati effetti avversi, ma la sicurezza non è stata misurata con criteri specifici. Nessuna interazione documentata; nessun dato su anticoagulanti o chemioterapici. I dati sui metalli riguardano gruppi di specie e non la sola specie. Scheda senza dosi consigliate."
   },

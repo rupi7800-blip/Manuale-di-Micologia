@@ -9,7 +9,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "L'autore «(Berk.) S. Ito» compare nel titolo di uno studio del 1989; la famiglia non è riportata nei riassunti letti e i sinonimi (Hydnum aspratum, Sarcodon aspratum) non sono confermati. In Corea il fungo è detto «Neungee» nei titoli di alcuni studi. Esiste la scheda Sarcodon imbricatus: i suoi dati non sono attribuiti a questa specie. Le sigle SATP e SAFP indicano polisaccaridi di gruppi di ricerca e preparati diversi.",
+  "notaTassonomica": "L'autore «(Berk.) S. Ito» compare nel titolo di uno studio del 1989; la famiglia non è riportata nei riassunti letti e i sinonimi (Hydnum aspratum, Sarcodon aspratum) non sono confermati. In Corea il fungo è detto «Neungee» nei titoli di alcuni studi. Esiste la scheda Sarcodon imbricatus: i suoi dati non sono attribuiti a questa specie. Le sigle SATP e SAFP indicano preparati diversi.",
   "fontiNota": [
     "chen2024-39160370",
     "lee2007",
@@ -24,11 +24,11 @@
     "xu2014-24940901",
     "takahashi2024"
   ],
-  "sintesi": "Fungo commestibile selvatico dell'Asia orientale (Giappone, Cina, Corea), molto apprezzato come alimento e di coltivazione difficile. Dati solo preclinici, in gran parte su polisaccaridi purificati dello stesso gruppo cinese: nel topo con dieta ricca di grassi i polisaccaridi riducono peso, steatosi e infiammazione; nel topo con diabete di tipo 2 attivano la via AMPK; nel topo con fibrosi polmonare da bleomicina e nel ratto con ulcera gastrica da stress riducono il danno; un estratto etanolico attenua la colite da DSS. Nel topo con tumore di Lewis i polisaccaridi riducono la tossicità del 5-fluorouracile. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo commestibile selvatico dell'Asia orientale (Giappone, Cina, Corea), molto apprezzato come alimento e di coltivazione difficile. Dati solo preclinici, in gran parte su polisaccaridi purificati di gruppi di ricerca cinesi con autori in comune: nel topo con dieta ricca di grassi i polisaccaridi riducono peso, steatosi e infiammazione; nel topo con diabete di tipo 2 attivano la via AMPK; nel topo con fibrosi polmonare da bleomicina e nel ratto con ulcera gastrica da stress riducono il danno; un estratto etanolico attenua la colite da DSS. Nel topo con tumore di Lewis i polisaccaridi riducono la tossicità del 5-fluorouracile (il riassunto non dice se l'effetto antitumorale del farmaco è conservato). Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico (parola chiave di uno studio); habitat selvatico non descritto nei riassunti letti.",
     "substrato": "Non documentato: l'ospite con cui forma micorrize non è identificato nei riassunti letti.",
-    "distribuzione": "Raccolto in Giappone e coltivato o consumato in Cina e Corea; distribuzione naturale non descritta.",
+    "distribuzione": "Raccolto in Giappone e consumato in Cina e Corea; distribuzione naturale non descritta.",
     "coltivazione": "Difficile secondo uno studio, che associa il corpo fruttifero a batteri coesistenti; il fungo è soggetto a marciume batterico in conservazione."
   },
   "partiUsate": [
@@ -71,7 +71,7 @@
         "slug": "polisaccaridi",
         "nome": "SAFP (polisaccaride del corpo fruttifero)",
         "classe": "Polisaccaridi",
-        "note": "Struttura e peso molecolare variano tra gli studi: i polisaccaridi idrosolubili riportati vanno da circa 4,3 × 10^5 a 6,7 × 10^5 Da secondo una revisione.",
+        "note": "Struttura e peso molecolare non riportati nei riassunti letti per SAFP.",
         "fonti": [
           "zhang2025-41300029",
           "dong2020",
@@ -265,7 +265,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Polisaccaridi e frazioni inibiscono tumori e cellule HeLa in provetta e nel topo (sarcoma 180); un polisaccaride riduce la tossicità del 5-fluorouracile nel topo. Nessun dato su pazienti. Non è un'indicazione d'uso.",
+        "sintesi": "Un polisaccaride inibisce cellule HeLa in provetta; un estratto acquoso e una sua frazione ad alto peso molecolare inibiscono il sarcoma 180 nel topo; un polisaccaride riduce la tossicità del 5-fluorouracile nel topo. Nessun dato su pazienti. Non è un'indicazione d'uso.",
         "fonti": [
           "wang2018a-29545735",
           "maruyama1989",
@@ -275,7 +275,7 @@
     ],
     "limiti": [
       "Nessuno studio sull'uomo.",
-      "Quasi tutti i dati riguardano polisaccaridi purificati dello stesso gruppo di ricerca, non il fungo intero.",
+      "Quasi tutti i dati riguardano polisaccaridi purificati di gruppi di ricerca cinesi con autori in comune, non il fungo intero.",
       "Dosi e numero di animali spesso non riportati.",
       "Fonti lette solo come riassunto."
     ]
