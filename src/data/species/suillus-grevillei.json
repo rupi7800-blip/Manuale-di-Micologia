@@ -20,23 +20,24 @@
     "churchland2014",
     "falandysz2002b",
     "falandysz2002",
-    "medyk2022"
+    "tan2024-38664655",
+    "cheng2024-38784799"
   ],
-  "sintesi": "Boleto simbionte del larice, raccolto e consumato come commestibile in Europa e Asia orientale. La letteratura trovata riguarda quasi solo ecologia e contaminazione: accumulo di mercurio, cadmio, piombo, cesio e altri elementi dipendente dal sito di raccolta. Dal fungo sono stati isolati due composti nuovi, bolegrevilolo B e C, con attività antiossidante e neuroprotettiva in provetta. Nessuno studio sull'uomo o sull'animale, nessun dato oncologico, nessun uso tradizionale trovato.",
+  "sintesi": "Boleto simbionte del larice, raccolto e consumato come commestibile in Europa e Asia orientale. La letteratura trovata riguarda quasi solo ecologia e contaminazione: accumulo di mercurio, cadmio, piombo, cesio e altri elementi dipendente dal sito di raccolta. Dal fungo sono stati isolati due composti, il bolegrevilolo B (segnalato in natura per la prima volta) e il C, con attività antiossidante e neuroprotettiva in provetta. Nessuno studio sull'uomo o sull'animale, nessun dato oncologico, nessun uso tradizionale trovato.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico del larice (Larix); specificità verso l'ospite citata come caso tipico in una revisione.",
     "substrato": "Suolo, in rapporto con le radici di larice; la comunità di micorrize sotto i carpofori cambia nell'anno successivo alla fruttificazione.",
     "distribuzione": "Europa e Asia orientale; in Nord America la specie affine è S. clintonianus. Esemplari analizzati in Polonia, Repubblica Ceca e Slovacchia.",
-    "coltivazione": "Non documentata come fungo coltivato; usato in esperimenti di micorrizazione su piante (pino, quercia)."
+    "coltivazione": "Non documentata come fungo coltivato; usato in esperimenti di micorrizazione su piante (pino e quercia)."
   },
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
-      "nota": "Cappello e gambo analizzati separatamente negli studi sui metalli; fonte dei bolegrevilolo."
+      "nota": "Cappello e gambo analizzati separatamente negli studi sui metalli; fonte dei due composti bolegrevilolo B e C."
     },
     {
       "parte": "Micelio",
-      "nota": "Usato negli esperimenti di micorrizazione e biorisanamento del piombo, non come alimento né come farmaco."
+      "nota": "Usato in esperimenti di micorrizazione e di tolleranza al piombo di una pianta, non come alimento né come farmaco."
     }
   ],
   "forme": [
@@ -50,7 +51,7 @@
     "Oncologia: nessun dato su tumori, né in provetta né nell'animale.",
     "Sicurezza: nessun dato su gravidanza, bambini, allergie o interazioni; nessun caso di intossicazione trovato. Valori di nitrati, cloruri e fluoruri e di mercurio (52,2 mg/kg) da riassunto, da verificare nel testo.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati; autore e famiglia da confermare con una fonte tassonomica.",
-    "Studi di ecologia, micorrize e biorisanamento: non attribuiti ad alcun effetto sulla salute umana."
+    "Studi di ecologia e micorrize (anche sulla tolleranza al piombo di una pianta): non attribuiti ad alcun effetto sulla salute umana."
   ],
   "ricerca": {
     "composti": [
@@ -76,7 +77,7 @@
         "slug": "beta-glucani",
         "nome": "Beta-glucani",
         "classe": "Polisaccaridi",
-        "note": "16,97 g/100 g di sostanza secca con il metodo del rosso Congo; il valore dipende dal metodo e non è confrontabile direttamente con altri studi.",
+        "note": "16,97 g/100 g di sostanza secca con il metodo del rosso Congo; il valore dipende dal metodo di dosaggio e non è confrontabile direttamente con altri studi.",
         "fonti": [
           "mironczuk2020"
         ]
@@ -84,13 +85,13 @@
     ],
     "meccanismi": [
       {
-        "testo": "I bolegrevilolo B e C inibiscono la lipoperossidazione e proteggono cellule neuronali dal glutammato. Nessun bersaglio molecolare identificato; marcatori misurati: lipoperossidazione, vitalità cellulare. Modello: provetta (composti isolati, non attribuibili al fungo intero).",
+        "testo": "Il bolegrevilolo B e il C inibiscono la lipoperossidazione e proteggono cellule neuronali dal glutammato. Nessun bersaglio molecolare identificato; marcatori misurati: lipoperossidazione, vitalità cellulare. Modello: provetta (composti isolati, non attribuibili al fungo intero).",
         "fonti": [
           "shimagami2023"
         ]
       },
       {
-        "testo": "Estratti cloroformici e metanolici inibiscono la xantina ossidasi (IC50 13,28 µg/mL per S. grevillei) in uno screening di 47 funghi ungheresi. Bersagli molecolari: xantina ossidasi. Modello: provetta (estratti).",
+        "testo": "Estratti cloroformici e metanolici inibiscono la xantina ossidasi (IC50 13,28 ± 1,58 µg/mL per S. grevillei; il riassunto non specifica a quale estratto si riferisca) in uno screening di 47 funghi ungheresi. Bersagli molecolari: xantina ossidasi. Modello: provetta (estratti).",
         "fonti": [
           "vanyolos2014"
         ]
@@ -99,7 +100,7 @@
     "studi": [
       {
         "tipo": "in-vitro",
-        "sintesi": "Bolegrevilolo B e C isolati dal fungo: attività antiossidante e neuroprotettiva su cellule N18-RE-105 esposte a glutammato, a concentrazioni nanomolari.",
+        "sintesi": "Bolegrevilolo B e C isolati dal fungo (composti purificati, non il fungo intero): attività antiossidante e neuroprotettiva su cellule N18-RE-105 esposte a glutammato, a concentrazioni nanomolari.",
         "fonti": [
           "shimagami2023"
         ]
@@ -176,11 +177,14 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Mercurio: fattore di bioconcentrazione 130-160 nei corpi fruttiferi, rapporto cappello/gambo 2,7-4,4; in una ex area mineraria slovacca la media più alta per la specie è 52,2 mg/kg di peso secco (valore del riassunto).",
+        "testo": "Mercurio: in un parco naturale polacco S. grevillei è tra le tre specie con i fattori di bioconcentrazione più alti (130-160, valore riferito al gruppo) e rapporto cappello/gambo 2,7 ± 1,7; in un'area dichiarata priva di fonti locali di mercurio.",
         "fonti": [
-          "falandysz2002",
-          "falandysz2002-12369635",
-          "falandysz2002b",
+          "falandysz2002"
+        ]
+      },
+      {
+        "testo": "Mercurio in una ex area mineraria slovacca (Rudňany): la media più alta tra i siti per S. grevillei è 52,2 mg/kg di peso secco (valore del riassunto, da verificare nel testo).",
+        "fonti": [
           "arvay2014"
         ]
       },
@@ -192,14 +196,14 @@
         ]
       },
       {
-        "testo": "Altri elementi: accumulo di cadmio, rubidio, argento, selenio e cesio; per il consumo occasionale gli autori non prevedono un effetto rilevante sulla salute. Cesio-137: nessun campione supera il limite UE di 1250 Bq/kg di peso fresco.",
+        "testo": "Altri elementi: accumulo di cadmio, rubidio, argento, selenio e cesio; in uno studio su quattro specie gli autori non prevedono un effetto rilevante sulla salute perché i funghi si consumano di rado; non ci sono studi sull'uomo. Cesio-137: S. grevillei è tra le specie con le concentrazioni più alte dopo Imleria badia; nello studio su 25 specie nessun campione supera il limite di 1250 Bq/kg di peso fresco (Euratom 2016/52).",
         "fonti": [
           "sima2019",
           "slemar2026"
         ]
       }
     ],
-    "note": "Il rischio dipende dal sito di raccolta più che dalla specie. Nessuna tossicità intrinseca né caso di intossicazione o allergia trovati nelle fonti lette; la ricerca dedicata a intossicazioni e allergie non ha dato casi umani. Scheda senza dosi consigliate."
+    "note": "Nelle fonti lette il rischio documentato dipende dal sito di raccolta; la tossicità intrinseca non è stata studiata. Nessun caso di intossicazione o allergia trovato; la ricerca dedicata a intossicazioni e allergie non ha dato casi umani. Scheda senza dosi consigliate."
   },
   "termini": [
     "fenoli",

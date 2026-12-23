@@ -24,11 +24,11 @@
     "lee2011",
     "keskin2021-33687630"
   ],
-  "sintesi": "Fungo selvatico commestibile dei prati, noto in inglese come «horse mushroom». Le fonti sono poche e prive di studi sull'uomo: un estratto liofilizzato ha attenuato alterazioni del sangue e dello stress ossidativo in ratti intossicati con tetracloruro di carbonio; una lectina purificata inibisce in provetta la proliferazione di due linee tumorali; sono stati isolati tre sesquiterpeni dalle colture. Il dato di sicurezza più documentato è l'accumulo di mercurio, cadmio e argento radioattivo nei funghi raccolti in zone inquinate. Nessun uso tradizionale trovato.",
+  "sintesi": "Fungo selvatico commestibile dei prati, noto in inglese come «horse mushroom». Le fonti sono poche e prive di studi sull'uomo: un estratto liofilizzato ha attenuato alterazioni del sangue e dello stress ossidativo in ratti intossicati con tetracloruro di carbonio; una lectina purificata inibisce in provetta la proliferazione di due linee tumorali; sono stati isolati tre sesquiterpeni dalle colture. Il dato di sicurezza più documentato è l'accumulo di mercurio e cadmio (molto alto in alcune zone inquinate) e la presenza di argento radioattivo. Nessun uso tradizionale trovato.",
   "ecologia": {
     "habitat": "Prati: forma anelli delle fate in prati mediterranei e nella steppa della Mongolia Interna.",
-    "substrato": "Suolo; nelle prove su substrato il micelio muore a contatto con suoli non sterili.",
-    "distribuzione": "Fungo selvatico raccolto in Polonia, Turchia e Germania secondo gli studi di contaminazione; distribuzione complessiva non descritta nei riassunti letti.",
+    "substrato": "Suolo; in uno studio su più specie di funghi il micelio di A. arvensis muore a contatto con suoli non sterili.",
+    "distribuzione": "Fungo selvatico raccolto in Polonia, Slovenia, Turchia e Germania secondo gli studi di contaminazione; distribuzione complessiva non descritta nei riassunti letti.",
     "coltivazione": "Non riportata nelle fonti lette."
   },
   "partiUsate": [
@@ -48,12 +48,12 @@
   "tradizioni": [],
   "lacune": [
     "Uso tradizionale: nessun riscontro nelle fonti lette; nessun testo classico o fonte etnomicologica dedicata è stato trovato.",
-    "Studi sull'uomo: nessuno. Dosi e numero di animali non riportati nei riassunti dei due studi sul ratto.",
+    "Studi sull'uomo: nessuno. Numero di animali non riportato nei riassunti dei due studi sul ratto.",
     "Oncologia: solo una lectina purificata in provetta; nessun dato su animali né su pazienti. Il riassunto dei sesquiterpeni non riporta risultati di attività.",
     "Sicurezza: il rischio di confusione con specie tossiche di Agaricus non è stato ricercato; nessun dato su allergie, gravidanza o interazioni.",
-    "Dati sui metalli molto datati (1977-2003) e riferiti a singole aree: la validità attuale è da verificare.",
+    "Dati sui metalli in gran parte datati (1977-2003, più uno studio del 2013) e riferiti a singole aree: la validità attuale è da verificare.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati.",
-    "Lo studio sui fenoli e sull'attività antimicrobica (Ildız 2026) riguarda quattro specie insieme: i dati non sono attribuiti con certezza ad A. arvensis. Uno studio su nanoparticelle d'argento rivestite con l'estratto non è attribuito alla specie."
+    "Nello studio Ildız 2026 l'attività antimicrobica e antiossidante è descritta per un gruppo di quattro specie; solo il contenuto fenolico è riportato per specie. Uno studio su nanoparticelle d'argento rivestite con l'estratto di A. arvensis riguarda la biotecnologia e non la salute."
   ],
   "ricerca": {
     "composti": [
@@ -61,7 +61,7 @@
         "slug": "fenoli",
         "nome": "Acido protocatecuico e acido p-idrossibenzoico",
         "classe": "Fenoli",
-        "note": "Componenti dell'estratto usato negli studi sul ratto.",
+        "note": "Componenti dell'estratto usato nello studio sul ratto di Dogan 2018 (Mol Biol Rep).",
         "fonti": [
           "dogan2018b"
         ]
@@ -80,7 +80,7 @@
         "slug": "terpenoidi",
         "nome": "Sesquiterpeni drimani",
         "classe": "Terpenoidi",
-        "note": "Tre sesquiterpeni isolati dalle colture, due nuovi; il riassunto non riporta attività biologiche.",
+        "note": "Tre sesquiterpeni drimani isolati dalle colture: due nuovi e uno già noto; il riassunto non riporta attività biologiche.",
         "fonti": [
           "zhao2013-23421620"
         ]
@@ -114,7 +114,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Ratti Wistar intossicati con tetracloruro di carbonio e trattati con estratto liofilizzato a 100 e 500 mg/kg: l'emolisi dei globuli rossi in soluzione salina allo 0,6% è inferiore al gruppo intossicato (22% e 34% contro il valore del gruppo di confronto), il glutatione e la glutatione perossidasi aumentano e alcuni parametri del sangue si correggono. Numero di animali non riportato.",
+        "sintesi": "Ratti Wistar intossicati con tetracloruro di carbonio e trattati con estratto liofilizzato a 100 e 500 mg/kg: l'emolisi dei globuli rossi in soluzione salina allo 0,6% è 22% (100 mg/kg) e 34% (500 mg/kg), contro 38% nei controlli sani, e inferiore a quella del gruppo intossicato (valore non riportato nel riassunto); il glutatione e la glutatione perossidasi aumentano e alcuni parametri del sangue si correggono. Numero di animali non riportato.",
         "fonti": [
           "dogan2018a"
         ]
@@ -169,7 +169,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Il rischio documentato è l'accumulo di metalli e radionuclidi dal suolo: in zone inquinate il cadmio può essere molto alto. Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun caso di intossicazione trovato; l'assenza di segnalazioni non è un dato di sicurezza.",
+    "sintesi": "Il rischio documentato è l'accumulo di metalli e radionuclidi dal suolo: in alcune zone inquinate il cadmio è molto alto. Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun caso di intossicazione trovato; l'assenza di segnalazioni non è un dato di sicurezza.",
     "controindicazioni": [
       {
         "testo": "Funghi raccolti in zone inquinate: nella valle di Šalek (Slovenia, vicino a una centrale termica) il cadmio ha raggiunto 117 mg/kg di peso secco e gli autori indicano di non consumare gli esemplari di quella zona.",
@@ -178,7 +178,7 @@
         ]
       },
       {
-        "testo": "Mercurio: nei cappelli 4400 ± 2400 ng/g di peso secco in Polonia (1995-96) e fattori di bioconcentrazione elevati; cappelli più contaminati dei gambi.",
+        "testo": "Mercurio nei cappelli: 4400 ± 2400 ng/g di peso secco in un'area della Polonia centro-meridionale (1995-96; gambi 2800-3000 ng/g), con bioconcentrazione elevata; in un'area della Polonia settentrionale i cappelli di A. arvensis, tra altre specie, hanno 1600-6800 ng/g. I cappelli sono più contaminati dei gambi.",
         "fonti": [
           "falandysz2002-12369635",
           "falandysz2003-12623649",
@@ -192,7 +192,13 @@
         ]
       },
       {
-        "testo": "Rischio di confusione con specie tossiche di Agaricus: non ricercato nelle fonti lette; non raccogliere né consumare senza identificazione da parte di un esperto.",
+        "testo": "Radioattività: argento-110m fino a 11 Bq/kg in A. arvensis e Macrolepiota rhacodes raccolti nell'area di Karlsruhe nel 1987-88; il riassunto non riporta i valori del cesio per la specie.",
+        "fonti": [
+          "ruckert1990"
+        ]
+      },
+      {
+        "testo": "Rischio di confusione con specie tossiche: non ricercato nelle fonti lette; non raccogliere né consumare senza identificazione da parte di un esperto.",
         "fonti": []
       },
       {
@@ -201,14 +207,7 @@
       }
     ],
     "interazioni": [],
-    "effettiAvversi": [
-      {
-        "testo": "Argento-110m radioattivo fino a 11 Bq/kg in A. arvensis e Macrolepiota rhacodes raccolti nell'area di Karlsruhe nel 1987-88.",
-        "fonti": [
-          "ruckert1990"
-        ]
-      }
-    ],
+    "effettiAvversi": [],
     "note": "Nessun caso di intossicazione o effetto avverso sull'uomo trovato nelle fonti lette; nei due studi sul ratto il riassunto non descrive la tossicità acuta né cronica. L'assenza di segnalazioni non è un dato di sicurezza. Scheda senza dosi consigliate."
   },
   "termini": [

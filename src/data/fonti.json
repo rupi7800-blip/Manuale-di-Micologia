@@ -36491,5 +36491,15 @@
     "pmid": "42573753",
     "verifica": "pubmed",
     "id": "slemar2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cheng K, Liu Y, Tang M, Zhang H. Suillus grevillei and Suillus luteus promote lead tolerance of Pinus tabulaeformis and biomineralize lead to pyromorphite. Front Microbiol. 2024;15:1296512.",
+    "anno": "2024",
+    "doi": "10.3389/fmicb.2024.1296512",
+    "pmid": "38784799",
+    "verifica": "pubmed",
+    "id": "cheng2024-38784799"
   }
 ]
