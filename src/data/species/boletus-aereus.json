@@ -16,11 +16,14 @@
     "zheng2021b",
     "zhang2025-41140609",
     "ma2016",
-    "alaimo2018"
+    "alaimo2018",
+    "melgar2009",
+    "barea2022",
+    "falandysz2015"
   ],
   "sintesi": "Boleto selvatico commestibile, raccolto in Europa meridionale e in Asia. Dati solo preclinici, quasi tutti su polisaccaridi purificati: nel topo con danno epatico da alcol la polvere del fungo riduce ALT e AST; un polisaccaride riduce la crescita del tumore S180 e agisce in sinergia con la ciclofosfamide; un altro attenua la colite da DSS e un terzo i segni di tipo Alzheimer nel topo APP/PS1; in provetta un glucano inibisce la proliferazione di linee di linfoma non-Hodgkin. Nessuno studio sull'uomo e nessun uso tradizionale trovato. In Sardegna è la specie commestibile più coinvolta nelle intossicazioni; il mercurio nei cappelli può essere alto.",
   "ecologia": {
-    "habitat": "Boschi; fungo ectomicorrizico, descritto come simbionte e non come saprotrofo del legno secondo due studi di ecologia letti solo come riassunto.",
+    "habitat": "Boschi; fungo ectomicorrizico, descritto come simbionte e non come saprotrofo del legno in studi sul complesso Boletus edulis sensu lato letti solo come riassunto.",
     "substrato": "Terreno: in Sicilia raccolto su suoli vulcanici e sedimentari.",
     "distribuzione": "Raccolto in Sicilia, Galizia (Spagna), Spagna meridionale, Marocco settentrionale e Yunnan (Cina); distribuzione complessiva non descritta nei riassunti letti.",
     "coltivazione": "Non riportata: nei riassunti letti il fungo è raccolto allo stato selvatico."
@@ -33,7 +36,6 @@
   ],
   "forme": [
     "corpo-fruttifero",
-    "estratto-acquoso",
     "polvere"
   ],
   "tradizioni": [],
@@ -41,7 +43,7 @@
     "Uso tradizionale: nessun riscontro nelle fonti lette; i testi classici non sono stati cercati con ricerche dedicate. Le fonti descrivono solo un uso alimentare moderno.",
     "Studi sull'uomo: nessuno sull'efficacia o sulla sicurezza; l'unico dato umano è un'analisi di intossicazioni alimentari in Sardegna, senza dettaglio sulle cause per singola specie.",
     "Oncologia: solo un polisaccaride nel topo con tumore S180 e in provetta su linfoma non-Hodgkin; nessun dato su pazienti.",
-    "Dosi e numero di animali mancano nei riassunti di alcuni studi sul topo (colite, Alzheimer, tumore).",
+    "Dosi e numero di animali mancano nei riassunti degli studi sul topo su colite, Alzheimer e tumore S180.",
     "Quasi tutte le fonti biologiche riguardano polisaccaridi purificati di pochi gruppi di ricerca cinesi: non sono dati del fungo intero.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati."
   ],
@@ -49,9 +51,9 @@
     "composti": [
       {
         "slug": "polisaccaridi",
-        "nome": "BAP e BAPF (polisaccaridi dell'estratto acquoso)",
+        "nome": "BAP (Zheng 2021) e BAPF (polisaccaridi dell'estratto acquoso; il BAP di Wei 2024 è un preparato distinto)",
         "classe": "Polisaccaridi",
-        "note": "BAPF purificato da BAP: mannosio, acido glucuronico, glucosio, galattosio, arabinosio e fucosio; peso molecolare medio 1,79 × 10^6 Da; effetto antitumorale nel topo con tumore S180 e sinergia con la ciclofosfamide.",
+        "note": "BAPF, purificato da BAP: mannosio, acido glucuronico, glucosio, galattosio, arabinosio e fucosio; peso molecolare medio 1,79 × 10^6 Da; il riassunto riporta l'effetto antitumorale nel topo (S180, con sinergia con la ciclofosfamide) per il BAP grezzo e non per il BAPF purificato.",
         "fonti": [
           "zheng2021-34358595"
         ],
@@ -80,7 +82,7 @@
         "slug": "polisaccaridi",
         "nome": "BLPs (eteropolisaccaridi ramificati)",
         "classe": "Polisaccaridi",
-        "note": "16,689 kDa, glucosio, galattosio, mannosio e fucosio; usati come stabilizzanti di nanoparticelle di selenio (provetta).",
+        "note": "16,689 kDa, glucosio, galattosio, mannosio e fucosio; usati come stabilizzanti di nanoparticelle di selenio, i cui effetti in provetta non sono attribuibili al solo polisaccaride né al fungo.",
         "fonti": [
           "liu2026-42314885"
         ]
@@ -97,20 +99,20 @@
     ],
     "meccanismi": [
       {
-        "testo": "La polvere del fungo (200 e 800 mg/kg per 2 settimane) in topi con danno epatico acuto da alcol riduce ALT (oltre 18,3%) e AST (oltre 27,6%), aumenta l'attività di alcol deidrogenasi, di SOD e di glutatione perossidasi e inverte l'aumento dell'espressione di IKK, IκBα e NF-κB nel fegato. Bersagli molecolari: via di segnalazione NF-κB (indicata dagli autori; interazione diretta non dimostrata). Modello: animale (polvere del fungo).",
+        "testo": "La polvere del fungo (200 e 800 mg/kg per 2 settimane) in topi con danno epatico acuto da alcol riduce ALT (>18,3%) e AST (>27,6%, valori del riassunto), aumenta l'attività di alcol deidrogenasi, di SOD e di glutatione perossidasi e inverte l'aumento dell'espressione di IKK, IκBα e NF-κB nel fegato. Bersagli molecolari: via di segnalazione NF-κB (indicata dagli autori; interazione diretta non dimostrata). Modello: animale (polvere del fungo).",
         "fonti": [
           "zhang2020-32915675"
         ]
       },
       {
-        "testo": "Il glucano BAPN-1 blocca il ciclo cellulare in G2/M e induce apoptosi in linee di linfoma non-Hodgkin; sequenziamento dell'RNA e Western blot indicano aumento di ciclina B1 e di caspasi-9 scissa tramite inibizione di FGFR3 e della via RAF-MEK-ERK. Bersagli molecolari: FGFR3, via RAF-MEK-ERK. Modello: provetta (polisaccaride purificato, non il fungo intero).",
+        "testo": "Il glucano BAPN-1 blocca il ciclo cellulare in G2/M e induce apoptosi in linee di linfoma non-Hodgkin; sequenziamento dell'RNA e Western blot indicano aumento di ciclina B1 e di caspasi-9 scissa tramite inibizione di FGFR3 e della via RAF-MEK-ERK. Bersagli molecolari: FGFR3, via RAF-MEK-ERK (indicati da sequenziamento dell'RNA e Western blot; legame diretto non dimostrato). Modello: provetta (polisaccaride purificato, non il fungo intero).",
         "fonti": [
           "wang2024-38994810"
         ],
         "onco": true
       },
       {
-        "testo": "Il polisaccaride BAP in topi con colite da DSS ripristina la barriera del muco e riduce le citochine infiammatorie attraverso la via MANF-BATF2; la deplezione del microbiota con antibiotico riduce in parte l'attivazione di MANF e Muc2. Bersagli molecolari: via MANF-BATF2 e MUC2. Modello: animale (polisaccaride; dose e numero di animali non riportati).",
+        "testo": "Il polisaccaride BAP in topi con colite da DSS ripristina la barriera del muco e riduce le citochine infiammatorie attraverso la via MANF-BATF2; la deplezione del microbiota con antibiotico riduce in parte l'attivazione di MANF e Muc2. Bersagli molecolari: via MANF-BATF2 (indicata dagli autori; interazione diretta non dimostrata); marcatori misurati: MUC2, citochine, microbiota. Modello: animale (polisaccaride; dose e numero di animali non riportati).",
         "fonti": [
           "wei2024"
         ]
@@ -127,12 +129,6 @@
           "zheng2021-34358595"
         ],
         "onco": true
-      },
-      {
-        "testo": "Le nanoparticelle di selenio stabilizzate con il polisaccaride BLPs, in cellule HepG2 esposte a perossido di idrogeno, regolano la via Nrf2/HO-1; in macrofagi RAW 264.7 riducono ossido nitrico e citochine. Bersagli molecolari: via Nrf2/HO-1. Modello: provetta (nanoparticelle con selenio: l'effetto non è attribuibile al solo polisaccaride).",
-        "fonti": [
-          "liu2026-42314885"
-        ]
       }
     ],
     "studi": [
@@ -145,7 +141,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topi con tumore S180: il polisaccaride BAP riduce il tumore solido e agisce in sinergia con la ciclofosfamide. Dato preclinico: non dimostra efficacia né sicurezza nell'uomo.",
+        "sintesi": "Topi con tumore S180: il polisaccaride BAP riduce il tumore solido e agisce in sinergia con la ciclofosfamide. Dato preclinico: non dimostra efficacia né sicurezza nell'uomo. Dose e numero di animali non riportati nel riassunto.",
         "fonti": [
           "zheng2021-34358595"
         ],
@@ -182,11 +178,10 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Nanoparticelle di selenio stabilizzate con BLPs: attività antiossidante, antinfiammatoria e antiproliferativa in provetta, più forte che con il solo polisaccaride. Effetto del selenio non separabile.",
+        "sintesi": "Nanoparticelle di selenio stabilizzate con il polisaccaride BLPs (non il fungo da solo): attività antiossidante, antinfiammatoria e antiproliferativa in provetta, più forte che con il solo polisaccaride; in cellule HepG2 è regolata la via Nrf2/HO-1. Effetto del selenio non separabile.",
         "fonti": [
           "liu2026-42314885"
-        ],
-        "onco": true
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -232,7 +227,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata: nessuno studio clinico. Nel topo la DL50 della polvere è nettamente superiore a 4 g/kg per os. In Sardegna B. aereus è la specie commestibile più coinvolta nelle intossicazioni e il mercurio nei cappelli può essere alto.",
+    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata: nessuno studio clinico. Nel topo la DL50 della polvere è nettamente superiore a 4 g/kg per os (dato animale, non trasferibile all'uomo). In Sardegna B. aereus è la specie commestibile più coinvolta nelle intossicazioni e il mercurio nei cappelli può essere alto.",
     "controindicazioni": [
       {
         "testo": "Mercurio: nei cappelli fino a 13 mg/kg di peso secco nello Yunnan (origine geologica); nella Galizia 4,6 mg/kg nell'imenoforo e 3,3 mg/kg nel resto del corpo, e gli autori consigliano di consumarlo in piccole quantità. Il consumo frequente in zone ricche di mercurio può dare dosi elevate.",
@@ -242,9 +237,15 @@
         ]
       },
       {
-        "testo": "Un'analisi del rischio su cinque specie del sud della Spagna e del nord del Marocco indica il mercurio come motivo di preoccupazione per il consumo frequente di circa 300 g di funghi freschi al giorno.",
+        "testo": "In uno studio su cinque specie del sud della Spagna e del nord del Marocco (tra cui B. aereus) il mercurio è motivo di preoccupazione per il consumo frequente di circa 300 g di funghi freschi al giorno; il riassunto non separa il dato per B. aereus.",
         "fonti": [
           "barea2022"
+        ]
+      },
+      {
+        "testo": "Metalli in Sicilia: nei campioni raccolti su suoli vulcanici e sedimentari cadmio e piombo risultano sotto le soglie UE per i funghi selvatici; elementi come il rame, il selenio e il tallio sono più alti che in Clitopilus prunulus.",
+        "fonti": [
+          "alaimo2018"
         ]
       },
       {
@@ -275,7 +276,7 @@
         ]
       }
     ],
-    "note": "Il rischio documentato è di contaminazione da metalli e di intossicazioni alimentari; in Sicilia cadmio e piombo risultano sotto le soglie UE per i funghi selvatici. L'assenza di segnalazioni non è un dato di sicurezza. Scheda senza dosi consigliate."
+    "note": "Il rischio documentato è di contaminazione da metalli e di intossicazioni alimentari. L'assenza di segnalazioni non è un dato di sicurezza. Scheda senza dosi consigliate."
   },
   "termini": [
     "polisaccaridi",

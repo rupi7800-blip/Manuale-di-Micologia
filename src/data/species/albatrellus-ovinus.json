@@ -14,10 +14,9 @@
   "notaTassonomica": "L'autore non compare nei metadati letti. La famiglia Albatrellaceae è indicata solo a livello di genere; un riassunto del 2002 usa il nome non aggiornato Scutigeraceae. Esiste la scheda Albatrellus confluens: i dati di quella specie e di altre specie del genere (A. dispansus, A. yasudae, A. caeruleoporus) non sono attribuiti ad A. ovinus.",
   "fontiNota": [
     "ryman2003",
-    "zhou2025-40415914",
-    "medyk2017-28494204"
+    "zhou2025-40415914"
   ],
-  "sintesi": "Fungo selvatico commestibile del nord Europa e del Giappone. Dal fungo sono stati isolati derivati della grifolina e meroterpenoidi: i derivati della grifolina bloccano il recettore TRPV1 e uno studio randomizzato con crema cosmetica al 3% di estratto riporta meno bruciore e arrossamento della pelle sensibile dopo irritazione con capsaicina o calore; lo scutigerale si lega ai recettori vanilloidi in provetta senza essere pungente. Nessun uso tradizionale trovato e nessun dato oncologico clinico (la confluentina è debolmente citotossica in provetta). Sicurezza non studiata nell'uomo; nel topo dosi di 9 g/kg al giorno alzano la creatina chinasi.",
+  "sintesi": "Fungo selvatico commestibile del nord Europa e del Giappone. Dal fungo sono stati isolati derivati della grifolina e meroterpenoidi: i derivati della grifolina bloccano il recettore TRPV1 e uno studio randomizzato con crema cosmetica al 3% di estratto riporta meno bruciore e arrossamento della pelle sensibile dopo irritazione con capsaicina o calore; lo scutigerale si lega ai recettori vanilloidi in provetta senza essere pungente. Nessun uso tradizionale trovato e nessun dato oncologico clinico (la confluentina è debolmente citotossica in provetta). Sicurezza non studiata nell'uomo; in uno studio sul topo con più specie di funghi, compresa questa, la dose di 9 g/kg al giorno alza la creatina chinasi.",
   "ecologia": {
     "habitat": "Non documentato nei riassunti letti per la specie; il genere Albatrellus forma ectomicorrize soprattutto con le Pinaceae (dato di genere).",
     "substrato": "Non documentato nei riassunti letti.",
@@ -39,16 +38,15 @@
     "Studi sull'uomo: un solo studio, cosmetico e topico (crema con estratto al 3%); il riassunto non riporta numero di partecipanti né durata, e il fungo intero non è stato somministrato per via orale.",
     "Oncologia: solo la confluentina con debole citotossicità in provetta su quattro linee; nessun dato su animali né su pazienti.",
     "Sicurezza: nessuno studio sull'uomo con assunzione orale; nessun dato su gravidanza, bambini o interazioni.",
-    "Autore, nomi italiano, cinese e giapponese: non confermati.",
-    "Un riassunto sulla struttura dei polisaccaridi (Samuelsen 2019) non riporta attività biologiche."
+    "Autore e nomi italiano, cinese e giapponese: non confermati."
   ],
   "ricerca": {
     "composti": [
       {
         "slug": "terpenoidi",
-        "nome": "Grifolina e derivati (neogrifolina, 3-idrossineogrifolina, 1-formilneogrifolina)",
+        "nome": "Grifolina e derivati della neogrifolina",
         "classe": "Terpenoidi fenolici",
-        "note": "Isolati dal fungo giapponese; 3-idrossineogrifolina e 1-formil-3-idrossineogrifolina hanno attività antiossidante più forte di α-tocoferolo e BHA (provetta).",
+        "note": "Isolati dal fungo giapponese: tre derivati della neogrifolina (3-idrossineogrifolina, 1-formilneogrifolina, 1-formil-3-idrossineogrifolina) con grifolina e neogrifolina; 3-idrossineogrifolina e 1-formil-3-idrossineogrifolina hanno attività antiossidante più forte di α-tocoferolo e BHA (provetta).",
         "fonti": [
           "nukata2002"
         ]
@@ -89,11 +87,20 @@
         "fonti": [
           "ellefsen2023-37075203"
         ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Fucogalattano, α-glucano e β-glucani ramificati",
+        "classe": "Polisaccaridi",
+        "note": "Struttura determinata con metilazione, GC-MS e NMR da estratti in acqua calda e alcalini; il riassunto non riporta attività biologiche.",
+        "fonti": [
+          "samuelsen2019"
+        ]
       }
     ],
     "meccanismi": [
       {
-        "testo": "I derivati della grifolina inibiscono il recettore TRPV1: in saggi di legame e funzionali in provetta e, con crema al 3% di estratto, riducono bruciore, arrossamento e microcircolazione nella pelle umana dopo irritazione con capsaicina o calore. Bersagli molecolari: TRPV1. Modello: provetta e uomo (estratto cosmetico; numero di partecipanti non riportato).",
+        "testo": "I derivati della grifolina inibiscono il recettore TRPV1: in saggi di legame e funzionali in provetta e, con crema al 3% di estratto, riducono bruciore, arrossamento e microcircolazione nella pelle umana dopo irritazione con capsaicina o calore. Bersagli molecolari: TRPV1. Modello: il bersaglio TRPV1 è dimostrato in provetta; nell'uomo è misurato solo l'esito clinico con l'estratto cosmetico (numero di partecipanti non riportato).",
         "fonti": [
           "hettwer2017"
         ]
@@ -128,7 +135,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "86 topi in totale esposti per 5 giorni a 3, 6 o 9 g/kg al giorno di funghi di specie diverse (Russula, Cantharellus cibarius, A. ovinus, Leccinum versipelle) mescolati alla dieta: a 9 g/kg al giorno la creatina chinasi plasmatica aumenta con tutte le specie, senza alterazioni istologiche di muscolo e fegato. I dati non sono separati per specie.",
+        "sintesi": "86 topi in totale esposti per 5 giorni a 3, 6 o 9 g/kg al giorno di funghi di generi diversi (Russula, Cantharellus cibarius, A. ovinus, Leccinum versipelle) mescolati alla dieta: a 9 g/kg al giorno la creatina chinasi plasmatica aumenta con tutte le specie studiate, compresa A. ovinus, senza alterazioni istologiche di muscolo e fegato. Il riassunto non riporta valori né numero di animali per singola specie.",
         "fonti": [
           "nieminen2006"
         ]
@@ -150,7 +157,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Derivati della neogrifolina: attività antiossidante superiore ad α-tocoferolo e BHA.",
+        "sintesi": "Due derivati della neogrifolina (3-idrossineogrifolina e 1-formil-3-idrossineogrifolina): attività antiossidante superiore ad α-tocoferolo e BHA, in provetta.",
         "fonti": [
           "nukata2002"
         ]
@@ -181,12 +188,18 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata per l'assunzione orale: nessuno studio. Nel topo dosi molto alte (9 g/kg al giorno per 5 giorni) alzano la creatina chinasi, segno possibile di danno muscolare, senza alterazioni istologiche.",
+    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata per l'assunzione orale: nessuno studio; la tollerabilità cutanea della crema non è descritta nel riassunto. In uno studio sul topo con più specie di funghi, compresa questa, 9 g/kg al giorno per 5 giorni alzano la creatina chinasi (segno possibile di danno muscolare) senza alterazioni istologiche.",
     "controindicazioni": [
       {
         "testo": "Un riassunto riporta nichel medio di 0,72 mg/kg nel fungo (peso fresco), più alto delle altre specie testate (0,1 mg/kg o meno); dato del 1995.",
         "fonti": [
           "jorhem1995"
+        ]
+      },
+      {
+        "testo": "Metalli (argento, cadmio, piombo) misurati in funghi raccolti a Umeå (Svezia): il riassunto non riporta valori per singola specie.",
+        "fonti": [
+          "medyk2017-28494204"
         ]
       },
       {
@@ -197,13 +210,13 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Topo: a 9 g/kg al giorno per 5 giorni aumento della creatina chinasi plasmatica con tutte le specie testate (dato multi-specie, non separato per A. ovinus), senza alterazioni istologiche. Nessun caso umano di rabdomiolisi trovato; il dato non indica una dose sicura.",
+        "testo": "Topo: a 9 g/kg al giorno per 5 giorni aumento della creatina chinasi plasmatica con tutte le specie studiate, A. ovinus compresa; il riassunto non riporta i valori per singola specie. Senza alterazioni istologiche; nessun caso umano di rabdomiolisi trovato; il dato non indica una dose sicura.",
         "fonti": [
           "nieminen2006"
         ]
       }
     ],
-    "note": "Nessun caso umano di intossicazione trovato nelle fonti lette; l'assenza di segnalazioni non è un dato di sicurezza. I valori di argento, cadmio e piombo per Umeå (Svezia) sono dati di gruppo e non riguardano la sola specie. Scheda senza dosi consigliate."
+    "note": "Nessun caso umano di intossicazione trovato nelle fonti lette; l'assenza di segnalazioni non è un dato di sicurezza. Scheda senza dosi consigliate."
   },
   "termini": [
     "terpenoidi",
