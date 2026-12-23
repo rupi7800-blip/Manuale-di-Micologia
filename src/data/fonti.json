@@ -37357,5 +37357,145 @@
     "pmid": "41567839",
     "verifica": "pubmed",
     "id": "you2026-41567839"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Świderski G, Kalinowska M, Zapora E, Wołkowycki M, Stocki M, Ciszkowicz E, et al. Bioactive Properties of Selected European Phellinus Species: A Comprehensive Study. Int J Mol Sci. 2025;26(16):da-verificare.",
+    "anno": "2025",
+    "doi": "10.3390/ijms26168013",
+    "pmid": "40869334",
+    "verifica": "pubmed",
+    "id": "swiderski2025b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kaur N, Kaushal N, Singh M, Singh AP, Dhingra GS. Investigations on Antioxidative Potential of Poroid Medicinal Mushroom Porodaedalea pini (Agaricomycetes). Int J Med Mushrooms. 2019;21(6):549-559.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2019030883",
+    "pmid": "31679227",
+    "verifica": "pubmed",
+    "id": "kaur2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Deveci E, Çayan F, Tel-Çayan G, Duru ME. Structural characterization and determination of biological activities for different polysaccharides extracted from tree mushroom species. J Food Biochem. 2019;43(9):e12965.",
+    "anno": "2019",
+    "doi": "10.1111/jfbc.12965",
+    "pmid": "31489667",
+    "verifica": "pubmed",
+    "id": "deveci2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Sułkowska-Ziaja K, Balik M, Muszyńska B. Selected Species of the Genus Phellinus - Chemical Composition, Biological Activity, and Medicinal Applications. Chem Biodivers. 2021;18(11):e2100609.",
+    "anno": "2021",
+    "doi": "10.1002/cbdv.202100609",
+    "pmid": "34705323",
+    "verifica": "pubmed",
+    "id": "sulkowska2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Im KH, Nguyen TK, Kim JK, Choi JH, Lee TS. Evaluation of Anticholinesterase and Inflammation Inhibitory Activity of Medicinal Mushroom Phellinus pini (Basidiomycetes) Fruiting Bodies. Int J Med Mushrooms. 2016;18(11):1011-1022.",
+    "anno": "2016",
+    "doi": "10.1615/IntJMedMushrooms.v18.i11.60",
+    "pmid": "28008813",
+    "verifica": "pubmed",
+    "id": "im2016-28008813"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu J, Cao J, Cheng H, Liu X, Zhang G, Ling J. Anti-breast cancer effect of Phellinus pini and its chemical composition characterization. Fitoterapia. 2025;182:106480.",
+    "anno": "2025",
+    "doi": "10.1016/j.fitote.2025.106480",
+    "pmid": "40081427",
+    "verifica": "pubmed",
+    "id": "hu2025-40081427"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yu J, Zhang Y, Cao J, Zhang G, Ling J. Phellinus pini Polysaccharides Regulate Gut Microbiota-Host Metabolism to Attenuate Influenza-Driven Lung Injury. Curr Microbiol. 2026;83(6):da-verificare.",
+    "anno": "2026",
+    "doi": "10.1007/s00284-026-04886-2",
+    "pmid": "41957294",
+    "verifica": "pubmed",
+    "id": "yu2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang K, Jin Y, Cai M, He P, Tian B, Guan R, et al. Separation, characterization and hypoglycemic activity in vitro evaluation of a low molecular weight heteropolysaccharide from the fruiting body of Phellinus pini. Food Funct. 2021;12(8):3493-3503.",
+    "anno": "2021",
+    "doi": "10.1039/d1fo00297j",
+    "pmid": "33900340",
+    "verifica": "pubmed",
+    "id": "yang2021-33900340"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang P, Yuan L, Huang G, Wang X, Li X, Jiao L, et al. Structural properities and immunoenhancement of an exopolysaccharide produced by Phellinus pini. Int J Biol Macromol. 2016;93(Pt A):566-571.",
+    "anno": "2016",
+    "doi": "10.1016/j.ijbiomac.2016.09.020",
+    "pmid": "27612645",
+    "verifica": "pubmed",
+    "id": "jiang2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Gao J, Li M, Cui H, Jiang W, Tu ZC, et al. Aromatic Cadinane Sesquiterpenoids from the Fruiting Bodies of Phellinus pini Block SARS-CoV-2 Spike-ACE2 Interaction. J Nat Prod. 2021;84(8):2385-2389.",
+    "anno": "2021",
+    "doi": "10.1021/acs.jnatprod.1c00426",
+    "pmid": "34351742",
+    "verifica": "pubmed",
+    "id": "li2021-34351742"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jang HJ, Yang KS. Inhibition of nitric oxide production in RAW 264.7 macrophages by diterpenoids from Phellinus pini. Arch Pharm Res. 2011;34(6):913-917.",
+    "anno": "2011",
+    "doi": "10.1007/s12272-011-0608-z",
+    "pmid": "21725812",
+    "verifica": "pubmed",
+    "id": "jang2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ryang J, Liu F, Ng TB. Purified antioxidant from the medicinal mushroom Phellinus pini protects rat H9c2 cell against H2O2-induced oxidative stress. J Food Biochem. 2021;45(7):e13818.",
+    "anno": "2021",
+    "doi": "10.1111/jfbc.13818",
+    "pmid": "34121192",
+    "verifica": "pubmed",
+    "id": "ryang2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Świderski G, Kalinowska M, Zapora E, Wołkowycki M, Stocki M, Ciszkowicz E, et al. Comprehensive chemical profiling and bioactivity assessment of Porodaedalea pini and Phellinus tremulae. Sci Rep. 2025;15(1):43136.",
+    "anno": "2025",
+    "doi": "10.1038/s41598-025-27307-z",
+    "pmid": "41345148",
+    "verifica": "pubmed",
+    "id": "swiderski2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Im KH, Choi J, Baek SA, Lee TS. Hyperlipidemic Inhibitory Effects of Phellinus pini in Rats Fed with a High Fat and Cholesterol Diet. Mycobiology. 2018;46(2):159-167.",
+    "anno": "2018",
+    "doi": "10.1080/12298093.2018.1461316",
+    "pmid": "29963318",
+    "verifica": "pubmed",
+    "id": "im2018"
   }
 ]

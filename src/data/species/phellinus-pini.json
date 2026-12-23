@@ -1,0 +1,333 @@
+{
+  "nomeScientifico": "Phellinus pini",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Hymenochaetaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Negli studi compaiono i nomi Phellinus pini e Porodaedalea pini (Brot.) Murrill; i riassunti letti non chiariscono se siano sinonimi. I dati di studi con il nome Porodaedalea pini (Polonia, Turchia) sono indicati come tali. Phellinus tremulae e Phellinus igniarius sono specie distinte e i loro dati non sono attribuiti a questa specie. Autore del basionimo e famiglia non confermati da fonte tassonomica.",
+  "fontiNota": [
+    "swiderski2025b",
+    "kaur2019",
+    "deveci2019",
+    "sulkowska2021"
+  ],
+  "sintesi": "Fungo lignicolo a mensola delle conifere (Phellinus), usato come medicina popolare in Asia secondo fonti moderne. Dati solo di provetta e di animale: nel ratto con dieta ricca di grassi e colesterolo la polvere del corpo fruttifero abbassa colesterolo e trigliceridi; polisaccaridi riducono il danno polmonare da influenza A nel topo; estratti inibiscono enzimi digestivi (lipasi, α-glucosidasi), colinesterasi e produzione di ossido nitrico; sesquiterpenoidi isolati bloccano in provetta l'interazione tra la proteina spike di SARS-CoV-2 e ACE2; un estratto metanolico è citotossico su cellule tumorali di mammella murina. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo di foreste di conifere (esemplari studiati nella foresta di Białowieża, Polonia, con il nome Porodaedalea pini).",
+    "substrato": "Legno vivo o morto di conifere; l'ospite non è indicato nei riassunti letti.",
+    "distribuzione": "Esemplari studiati da Asia orientale, Turchia e Polonia; distribuzione naturale non descritta nei riassunti.",
+    "coltivazione": "Il micelio si coltiva in terreni di coltura (studi di laboratorio); coltivazione dei corpi fruttiferi non documentata nei riassunti letti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Polvere (5% della dieta nel ratto), estratti metanolici e acquosi, polisaccaridi, composti isolati."
+    },
+    {
+      "parte": "Micelio (esopolisaccaride di coltura)",
+      "nota": "Un mannano prodotto in coltura su agar di patate e destrosio attiva i macrofagi in provetta: dato non attribuibile al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "polvere",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Fonti moderne riferiscono che il fungo è usato come medicina popolare nei paesi asiatici per malattie come cancro e disturbi gastrointestinali (studio coreano) e che è un fungo medicinale tradizionale in Cina e Asia orientale (studio cinese); testo classico, preparazione e dose non sono citati (certezza bassa). Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "im2016-28008813",
+        "hu2025-40081427"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico cinese, giapponese o coreano letto o citato; le affermazioni storiche vengono da fonti moderne.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Oncologia: solo estratto metanolico su cellule 4T1 in provetta; nessun dato su pazienti; il riassunto cita un'alterazione della flora intestinale da tumore ma non descrive il modello animale.",
+    "Sicurezza: nessun dato sull'uomo; la tolleranza nel ratto è descritta solo nello studio sul colesterolo.",
+    "Dosi e numero di animali non riportati nei riassunti di diversi studi sul topo e sul ratto.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati.",
+    "Un riassunto cita le specie del genere come non commestibili: non verificato in una fonte primaria."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "PPP (polisaccaridi di Phellinus pini)",
+        "classe": "Polisaccaridi",
+        "note": "Studiati nel topo con influenza A H1N1/PR8.",
+        "fonti": [
+          "yu2026"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "PPW-1 (eteropolisaccaride a basso peso molecolare)",
+        "classe": "Polisaccaridi",
+        "note": "3,2 kDa, composto da glucosio, mannosio, galattosio e ramnosio; scheletro di glucopiranosio legato 1,6.",
+        "fonti": [
+          "yang2021-33900340"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Esopolisaccaride PPE (mannano di coltura)",
+        "classe": "Polisaccaridi",
+        "note": "Prodotto in coltura; scheletro di mannosio legato 1,2. Attiva i macrofagi in provetta.",
+        "fonti": [
+          "jiang2016"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Piniterpenoidi A-D (sesquiterpenoidi cadinanici aromatici)",
+        "classe": "Sesquiterpenoidi",
+        "note": "Cinque sesquiterpenoidi aromatici e tre lignani noti isolati dal corpo fruttifero; CI50 da 64,5 a 99,1 µM sull'interazione spike-ACE2.",
+        "fonti": [
+          "li2021-34351742"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "8,14-labdadien-13-olo e acido deidroabietico (diterpenoidi)",
+        "classe": "Diterpenoidi",
+        "note": "Inibiscono la produzione di ossido nitrico nei macrofagi RAW 264.7 attivati (30 µM e 50 µM).",
+        "fonti": [
+          "jang2011"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Catechina (frazione PP-S4-1)",
+        "classe": "Fenoli",
+        "note": "Componente antiossidante purificata dall'estratto grezzo.",
+        "fonti": [
+          "ryang2021"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli dell'estratto metanolico",
+        "classe": "Fenoli",
+        "note": "Undici composti fenolici rilevati per cromatografia liquida (studio coreano); negli estratti metanolici di Porodaedalea pini e Phellinus tremulae acidi fenolici (caffeico, p-cumarico, ferulico, 3-idrossibenzoico), più abbondanti in P. pini.",
+        "fonti": [
+          "im2016-28008813",
+          "swiderski2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto metanolico inibisce in provetta la lipasi pancreatica (99,14% a 1,0 mg/mL), la colesterolo esterasi (67,23%), l'α-glucosidasi (81,81% a 2,0 mg/mL) e l'α-amilasi (55,33%); nel ratto la polvere al 5% riduce colesterolo totale, LDL e trigliceridi ed aumenta l'escrezione fecale di lipidi. Bersagli molecolari: lipasi pancreatica, colesterolo esterasi, α-glucosidasi, α-amilasi. Modello: provetta (estratto metanolico) e animale (polvere del corpo fruttifero; numero di animali non riportato).",
+        "fonti": [
+          "im2018"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride PPW-1 inibisce l'α-glucosidasi in modo non competitivo (CI50 2,2 ± 0,1 mg/mL, contro 4,3 ± 0,2 mg/mL dell'acarbosio) e favorisce il consumo di glucosio in cellule HepG2 insulino-resistenti. Bersagli molecolari: α-glucosidasi. Modello: provetta (polisaccaride purificato).",
+        "fonti": [
+          "yang2021-33900340"
+        ]
+      },
+      {
+        "testo": "I sesquiterpenoidi aromatici cadinanici inibiscono l'interazione tra il dominio di legame al recettore della proteina spike di SARS-CoV-2 e ACE2 (CI50 da 64,5 a 99,1 µM); una simulazione di attacco molecolare suggerisce legami a idrogeno con Arg403, Asp405 e Arg408 della spike e con Arg393 e His34 di ACE2. Bersagli molecolari: interazione spike-ACE2 (simulazione, non dimostrazione strutturale). Modello: provetta (composti isolati).",
+        "fonti": [
+          "li2021-34351742"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi PPP nel topo con influenza A riducono carica virale, indice polmonare, IL-6, TNF-α e IFN-γ e aumentano batteri come Alistipes; la correlazione con metaboliti fecali è indicata dagli autori come prova correlativa. Nessun bersaglio molecolare identificato; marcatori misurati: citochine, carica virale, metaboliti fecali, microbiota. Modello: animale (polisaccaridi; dose e numero di animali non riportati).",
+        "fonti": [
+          "yu2026"
+        ]
+      },
+      {
+        "testo": "L'estratto metanolico inibisce la vitalità di cellule 4T1 (mammella murina), induce apoptosi, riduce il potenziale di membrana mitocondriale e arresta le cellule in fase S. Nessun bersaglio molecolare identificato; marcatori misurati: apoptosi, potenziale mitocondriale, ciclo cellulare. Modello: provetta (estratto metanolico); il riassunto cita anche flora intestinale e metaboliti endogeni, ma non descrive il modello animale.",
+        "fonti": [
+          "hu2025-40081427"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli estratti metanolico e in acqua calda inibiscono acetilcolinesterasi e butirrilcolinesterasi con effetto moderato e comparabile a quello della galantamina, e riducono la produzione di ossido nitrico e l'espressione di iNOS nei macrofagi RAW 264.7; l'estratto riduce l'edema da carragenina nella zampa del ratto. Bersagli molecolari: acetilcolinesterasi, butirrilcolinesterasi. Modello: provetta e animale (estratti; dose non riportata nel riassunto).",
+        "fonti": [
+          "im2016-28008813"
+        ]
+      },
+      {
+        "testo": "La catechina purificata aumenta la vitalità di cellule H9c2 esposte a perossido di idrogeno, riduce le specie reattive dell'ossigeno e preserva SOD, catalasi e glutatione perossidasi. Nessun bersaglio molecolare identificato; marcatori misurati: ROS, potenziale mitocondriale, enzimi antiossidanti, MDA. Modello: provetta (composto purificato).",
+        "fonti": [
+          "ryang2021"
+        ]
+      },
+      {
+        "testo": "L'esopolisaccaride PPE attiva macrofagi peritoneali murini, con aumento di fagocitosi, ossido nitrico, TNF-α e specie reattive dell'ossigeno. Nessun bersaglio molecolare identificato; marcatori misurati: fagocitosi, NO, TNF-α, ROS. Modello: provetta (esopolisaccaride di coltura, non del corpo fruttifero).",
+        "fonti": [
+          "jiang2016"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con dieta ricca di grassi e colesterolo: polvere del corpo fruttifero al 5% riduce colesterolo totale, LDL e trigliceridi (valori paragonabili al gruppo di controllo normale), riduce l'indice aterogenico e il deposito di lipidi nel fegato, senza effetti avversi sui parametri plasmatici e sugli enzimi epatici. Numero di animali non riportato.",
+        "fonti": [
+          "im2018"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con influenza A H1N1/PR8: i polisaccaridi PPP riducono le lesioni polmonari, la carica virale e le citochine IL-6, TNF-α e IFN-γ. Dose e numero di animali non riportati.",
+        "fonti": [
+          "yu2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratti metanolico e acquoso: riduzione dell'edema da carragenina nella zampa del ratto; in provetta inibizione delle colinesterasi, protezione di cellule PC-12 dal glutammato (20-40 µg/mL) e riduzione di ossido nitrico e iNOS.",
+        "fonti": [
+          "im2016-28008813"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto metanolico su cellule 4T1: apoptosi, perdita del potenziale mitocondriale, arresto in fase S. Dato di provetta, non indica efficacia nell'uomo.",
+        "fonti": [
+          "hu2025-40081427"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Sesquiterpenoidi isolati: inibizione dell'interazione spike-ACE2 (CI50 64,5-99,1 µM). Non dimostrano attività antivirale né protezione dal COVID-19.",
+        "fonti": [
+          "li2021-34351742"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi di Porodaedalea pini su cellule Vero infettate da HSV-1: EC50 7,16 mg/mL con indice di selettività > 6,98 (nome del riassunto: Porodaedalea pini); come confronto l'aciclovir ha EC50 0,20 µg/mL.",
+        "fonti": [
+          "dogan2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici di Porodaedalea pini e Phellinus tremulae (Polonia): entrambi inibiscono S. aureus resistente all'eritromicina (MIC 6,25 mg/mL); solo l'estratto di P. tremulae riduce la vitalità di cellule HaCaT (37% e 42% a 400 e 800 µg/mL).",
+        "fonti": [
+          "swiderski2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaride PPW-1: inibizione dell'α-glucosidasi e miglioramento del consumo di glucosio in cellule HepG2 insulino-resistenti.",
+        "fonti": [
+          "yang2021-33900340"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Catechina purificata: protezione di cellule H9c2 dallo stress ossidativo.",
+        "fonti": [
+          "ryang2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Nel ratto con dieta ricca di grassi la polvere abbassa colesterolo e trigliceridi; in provetta inibizione di lipasi, α-glucosidasi e α-amilasi e di PPW-1 sull'α-glucosidasi; nessun dato sull'uomo.",
+        "fonti": [
+          "im2018",
+          "yang2021-33900340"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi riducono il danno polmonare da influenza A nel topo; estratto acquoso attivo su HSV-1 in cellule Vero (nome Porodaedalea pini); effetto antinfiammatorio nel ratto. Nessun dato sull'uomo.",
+        "fonti": [
+          "yu2026",
+          "dogan2018",
+          "im2016-28008813"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Inibizione di acetilcolinesterasi e butirrilcolinesterasi e protezione di cellule PC-12 dal glutammato in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "im2016-28008813"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di colesterolo LDL e trigliceridi nel ratto (dieta ricca di grassi) e protezione di cardiomiociti H9c2 dallo stress ossidativo in provetta con la catechina; nessun dato sull'uomo.",
+        "fonti": [
+          "im2018",
+          "ryang2021"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Un estratto metanolico è citotossico su cellule 4T1 in provetta; nessun dato su pazienti. Non è un'indicazione d'uso.",
+        "fonti": [
+          "hu2025-40081427"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Studi con nome diverso (Porodaedalea pini) tenuti separati perché la sinonimia non è confermata.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata: nessuno studio clinico. Nel ratto la polvere al 5% non ha alterato i parametri plasmatici e gli enzimi epatici misurati, ma è un dato animale di una sola dose. L'assenza di segnalazioni non è un dato di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: gli effetti su glucosio e lipidi osservati in provetta e nel ratto potrebbero sommarsi a quelli di farmaci antidiabetici o ipolipemizzanti; nessuno studio sull'uomo lo ha verificato.",
+        "fonti": [
+          "im2018",
+          "yang2021-33900340"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: l'inibizione di acetilcolinesterasi e butirrilcolinesterasi dell'estratto in provetta potrebbe sommarsi a quella di farmaci anticolinesterasici; nessuno studio lo ha verificato e non ci sono dati che le concentrazioni attive in provetta si raggiungano nell'uomo.",
+        "fonti": [
+          "im2016-28008813"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Nessun effetto avverso riportato nei riassunti letti, ma la tossicità non è stata studiata in modo sistematico. Rischio di confusione con Phellinus tremulae, P. igniarius e altri Phellinus; l'identificazione va fatta da un micologo. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "terpenoidi",
+    "fenoli"
+  ],
+  "slug": "phellinus-pini"
+}
