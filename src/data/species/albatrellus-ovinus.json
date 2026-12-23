@@ -1,0 +1,215 @@
+{
+  "nomeScientifico": "Albatrellus ovinus",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Albatrellaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "sheep polypore"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "L'autore non compare nei metadati letti. La famiglia Albatrellaceae è indicata solo a livello di genere; un riassunto del 2002 usa il nome non aggiornato Scutigeraceae. Esiste la scheda Albatrellus confluens: i dati di quella specie e di altre specie del genere (A. dispansus, A. yasudae, A. caeruleoporus) non sono attribuiti ad A. ovinus.",
+  "fontiNota": [
+    "ryman2003",
+    "zhou2025-40415914",
+    "medyk2017-28494204"
+  ],
+  "sintesi": "Fungo selvatico commestibile del nord Europa e del Giappone. Dal fungo sono stati isolati derivati della grifolina e meroterpenoidi: i derivati della grifolina bloccano il recettore TRPV1 e uno studio randomizzato con crema cosmetica al 3% di estratto riporta meno bruciore e arrossamento della pelle sensibile dopo irritazione con capsaicina o calore; lo scutigerale si lega ai recettori vanilloidi in provetta senza essere pungente. Nessun uso tradizionale trovato e nessun dato oncologico clinico (la confluentina è debolmente citotossica in provetta). Sicurezza non studiata nell'uomo; nel topo dosi di 9 g/kg al giorno alzano la creatina chinasi.",
+  "ecologia": {
+    "habitat": "Non documentato nei riassunti letti per la specie; il genere Albatrellus forma ectomicorrize soprattutto con le Pinaceae (dato di genere).",
+    "substrato": "Non documentato nei riassunti letti.",
+    "distribuzione": "Raccolto in Giappone e nel nord della Svezia (Umeå); distribuzione complessiva non descritta nei riassunti letti.",
+    "coltivazione": "Non riportata: il fungo è raccolto allo stato selvatico."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da questo si estraggono derivati della grifolina, polisaccaridi e β-glucani; negli studi cosmetici sull'uomo si usa un estratto al 3% in crema."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; i testi classici non sono stati cercati con ricerche dedicate.",
+    "Studi sull'uomo: un solo studio, cosmetico e topico (crema con estratto al 3%); il riassunto non riporta numero di partecipanti né durata, e il fungo intero non è stato somministrato per via orale.",
+    "Oncologia: solo la confluentina con debole citotossicità in provetta su quattro linee; nessun dato su animali né su pazienti.",
+    "Sicurezza: nessuno studio sull'uomo con assunzione orale; nessun dato su gravidanza, bambini o interazioni.",
+    "Autore, nomi italiano, cinese e giapponese: non confermati.",
+    "Un riassunto sulla struttura dei polisaccaridi (Samuelsen 2019) non riporta attività biologiche."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "terpenoidi",
+        "nome": "Grifolina e derivati (neogrifolina, 3-idrossineogrifolina, 1-formilneogrifolina)",
+        "classe": "Terpenoidi fenolici",
+        "note": "Isolati dal fungo giapponese; 3-idrossineogrifolina e 1-formil-3-idrossineogrifolina hanno attività antiossidante più forte di α-tocoferolo e BHA (provetta).",
+        "fonti": [
+          "nukata2002"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Derivati della grifolina come bloccanti di TRPV1",
+        "classe": "Terpenoidi fenolici",
+        "note": "Inibiscono il recettore TRPV1 in saggi di legame e funzionali e, in un estratto al 3% in crema, sulla pelle umana dopo capsaicina o calore; le concentrazioni dei singoli composti non sono nel riassunto.",
+        "fonti": [
+          "hettwer2017"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Scutigerale (e ovinale, neogrifolina, metil-neogrifolina)",
+        "classe": "Fenoli triprenilici",
+        "note": "Lo scutigerale si lega ai recettori vanilloidi del midollo spinale di ratto (Ki 19 µM) e stimola neuroni dei gangli spinali (EC50 1,6 µM per l'ingresso di calcio); non è pungente sulla lingua umana fino a 100 nmol.",
+        "fonti": [
+          "szallasi1999"
+        ]
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Albatrelline A-F e confluentina",
+        "classe": "Meroterpenoidi",
+        "note": "Otto derivati della grifolina: tre monomeri nuovi, tre dimeri nuovi (pigmenti) e due noti; la confluentina ha debole citotossicità su HL-60, SMMC-7712, A-549 e MCF-7 in provetta.",
+        "fonti": [
+          "liu2013-23305465"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "β-glucani solubili in alcali",
+        "classe": "Polisaccaridi",
+        "note": "Precipitati in microparticelle di 0,5-2 µm che si legano a dectin-1a in cellule reporter HEK-Blue come il β-glucano di lievito (provetta).",
+        "fonti": [
+          "ellefsen2023-37075203"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I derivati della grifolina inibiscono il recettore TRPV1: in saggi di legame e funzionali in provetta e, con crema al 3% di estratto, riducono bruciore, arrossamento e microcircolazione nella pelle umana dopo irritazione con capsaicina o calore. Bersagli molecolari: TRPV1. Modello: provetta e uomo (estratto cosmetico; numero di partecipanti non riportato).",
+        "fonti": [
+          "hettwer2017"
+        ]
+      },
+      {
+        "testo": "Lo scutigerale si lega ai recettori vanilloidi (competitivo con la resiniferatossina, Ki 19 µM), stimola l'ingresso di calcio nei neuroni dei gangli spinali di ratto e, in sperimentazione elettrofisiologica, riduce la risposta successiva alla capsaicina senza provocare una corrente misurabile. Bersagli molecolari: recettori vanilloidi (TRPV1). Modello: provetta e tessuto isolato di ratto (composto isolato, non il fungo intero).",
+        "fonti": [
+          "szallasi1999"
+        ]
+      },
+      {
+        "testo": "I β-glucani microparticellari si legano a dectin-1a in cellule reporter. Bersagli molecolari: dectin-1a. Modello: provetta (β-glucano purificato).",
+        "fonti": [
+          "ellefsen2023-37075203"
+        ]
+      },
+      {
+        "testo": "La confluentina ha debole citotossicità su quattro linee tumorali umane. Nessun bersaglio molecolare identificato; marcatori misurati: citotossicità. Modello: provetta (composto isolato).",
+        "fonti": [
+          "liu2013-23305465"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato, controllato con placebo, in doppio cieco e a gruppi incrociati (disegno ricavato dai termini indicizzati) su pelle sensibile: crema cosmetica con estratto di A. ovinus al 3% riduce bruciore, arrossamento e microcircolazione dopo irritazione con capsaicina o calore. Numero di partecipanti e durata non riportati nel riassunto. Effetto cosmetico topico, non terapeutico, e non dimostra nulla per l'assunzione orale.",
+        "fonti": [
+          "hettwer2017"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "86 topi in totale esposti per 5 giorni a 3, 6 o 9 g/kg al giorno di funghi di specie diverse (Russula, Cantharellus cibarius, A. ovinus, Leccinum versipelle) mescolati alla dieta: a 9 g/kg al giorno la creatina chinasi plasmatica aumenta con tutte le specie, senza alterazioni istologiche di muscolo e fegato. I dati non sono separati per specie.",
+        "fonti": [
+          "nieminen2006"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Confluentina isolata: debole citotossicità su HL-60, SMMC-7712, A-549 e MCF-7; gli altri composti non mostrano attività antitumorale nel riassunto.",
+        "fonti": [
+          "liu2013-23305465"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Scutigerale su neuroni dei gangli spinali e recettori vanilloidi di ratto: studio meccanicistico.",
+        "fonti": [
+          "szallasi1999"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Derivati della neogrifolina: attività antiossidante superiore ad α-tocoferolo e BHA.",
+        "fonti": [
+          "nukata2002"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Microparticelle di β-glucano: legame a dectin-1a pari a quello del β-glucano di lievito; studio di metodo.",
+        "fonti": [
+          "ellefsen2023-37075203"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cutaneo",
+        "livello": "clinica-preliminare",
+        "sintesi": "Uno studio randomizzato con crema al 3% di estratto riporta meno bruciore e arrossamento della pelle sensibile dopo irritazione; numero di partecipanti non riportato e uso solo topico cosmetico.",
+        "fonti": [
+          "hettwer2017"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio sull'uomo, cosmetico e topico, senza numero di partecipanti nel riassunto.",
+      "Nessun dato oncologico oltre la debole citotossicità in provetta.",
+      "Molti dati riguardano composti isolati, non il fungo intero.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata per l'assunzione orale: nessuno studio. Nel topo dosi molto alte (9 g/kg al giorno per 5 giorni) alzano la creatina chinasi, segno possibile di danno muscolare, senza alterazioni istologiche.",
+    "controindicazioni": [
+      {
+        "testo": "Un riassunto riporta nichel medio di 0,72 mg/kg nel fungo (peso fresco), più alto delle altre specie testate (0,1 mg/kg o meno); dato del 1995.",
+        "fonti": [
+          "jorhem1995"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Topo: a 9 g/kg al giorno per 5 giorni aumento della creatina chinasi plasmatica con tutte le specie testate (dato multi-specie, non separato per A. ovinus), senza alterazioni istologiche. Nessun caso umano di rabdomiolisi trovato; il dato non indica una dose sicura.",
+        "fonti": [
+          "nieminen2006"
+        ]
+      }
+    ],
+    "note": "Nessun caso umano di intossicazione trovato nelle fonti lette; l'assenza di segnalazioni non è un dato di sicurezza. I valori di argento, cadmio e piombo per Umeå (Svezia) sono dati di gruppo e non riguardano la sola specie. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "terpenoidi",
+    "metaboliti-fungini",
+    "pigmenti-fungini",
+    "beta-glucani"
+  ],
+  "slug": "albatrellus-ovinus"
+}
