@@ -1,0 +1,253 @@
+{
+  "nomeScientifico": "Ganoderma pfeifferi",
+  "autoreTassonomico": "Bres.",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "L'autore «Bres.» compare nel titolo di studi del 2016 e del 2020; la famiglia Ganodermataceae è ricavata dalle parole chiave di una revisione. Una revisione lo definisce «parente europeo» di Ganoderma lucidum: i dati di G. lucidum non vanno attribuiti a questa specie. Nei lavori serbi e turchi G. pfeifferi è studiato accanto a G. resinaceum, G. applanatum, G. lucidum e G. carnosum: i valori di ogni specie sono tenuti separati. La sistematica rispetto a G. resinaceum e G. carnosum non è risolta.",
+  "fontiNota": [
+    "baby2015",
+    "gong2019",
+    "stastny2025",
+    "pristas2023",
+    "hong2004",
+    "sokol1999",
+    "michalikova2021"
+  ],
+  "sintesi": "Ganoderma europeo a mensola, parente di G. lucidum, studiato soprattutto da gruppi di Greifswald (Germania) e Novi Sad (Serbia). Dati solo di provetta e di animale: composti dei corpi fruttiferi (triterpeni, steroli, sesquiterpenoidi, ganomicine) attivi in provetta contro batteri Gram-positivi (compreso lo stafilococco aureo resistente alla meticillina, MRSA), contro il virus dell'herpes simplex e dell'influenza A; estratti con attività antiossidante e inibizione dell'acetilcolinesterasi; effetto protettivo sul pancreas nel ratto con diabete da alloxan. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo lignicolo europeo; l'habitat dettagliato non è descritto nei riassunti letti.",
+    "substrato": "Legno (specie lignicola); ospiti precisi non indicati nei riassunti letti.",
+    "distribuzione": "Europa; esemplari studiati provengono da Germania, Serbia e Turchia.",
+    "coltivazione": "Non documentata nei riassunti letti; esistono studi su colture di micelio in liquido."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti etanolici, acquosi e in cloroformio; olio volatile; composti isolati."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Colture liquide di micelio studiate in provetta: dati non attribuibili al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; una revisione lo definisce «parente europeo» di G. lucidum, senza riferire un uso tradizionale proprio. Testi classici non cercati.",
+    "Studi sull'uomo: nessuno trovato; le fonti sono di provetta e di animale.",
+    "Oncologia: nessun dato specifico della specie. L'effetto antiproliferativo su cellule MCF-7 nel riassunto dello studio comparativo riguarda G. resinaceum, non G. pfeifferi.",
+    "Sicurezza: nessun dato di tossicità, gravidanza, interazioni né controindicazioni.",
+    "Dosi e numero di animali non riportati nei riassunti degli studi sul ratto.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati.",
+    "Gli studi sulle ganomicine e sui triterpeni sono di composti isolati: non descrivono l'attività del fungo intero."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpeni lanostanoidi (ganoderone A, lucialdeide B, ganodermadiolo, lucidadiolo, acido applanossidico G)",
+        "classe": "Triterpenoidi",
+        "note": "Isolati dai corpi fruttiferi; ganoderone A e lucialdeide B inibiscono il virus herpes simplex; ganodermadiolo, lucidadiolo e acido applanossidico G sono attivi contro virus influenzale A e HSV-1 (provetta).",
+        "fonti": [
+          "niedermeyer2005",
+          "mothana2003"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Steroli (ergosta-7,22-dien-3β-olo)",
+        "classe": "Steroli",
+        "note": "Uno sterolo isolato mostra attività contro il virus herpes simplex in provetta.",
+        "fonti": [
+          "niedermeyer2005"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Ganomicine A e B (farnesil-idrochinoni)",
+        "classe": "Meroterpenoidi",
+        "note": "Acidi carbossilici con attività antimicrobica contro batteri Gram-positivi e Gram-negativi in provetta; la revisione riferisce attività contro MRSA anche in vivo (dato di revisione).",
+        "fonti": [
+          "mothana2000",
+          "lindequist2015"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli e flavonoidi",
+        "classe": "Fenoli",
+        "note": "Acido 2,5-diidrossibenzoico, acido vanillico e flavonoidi (isorhamnetina) negli estratti; gli studi li correlano all'attività antiossidante, enzimatica e antimicrobica.",
+        "fonti": [
+          "yalcin2020",
+          "raseta2023-37050027"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Olio volatile",
+        "classe": "Composti volatili",
+        "note": "Quattro composti rappresentano il 90,5% dell'olio: 1-otten-3-olo 73,6%, acetato di 1-otten-3-olo 12,4%, fenilacetaldeide 3,0%, 6-canfenolo 1,5%.",
+        "fonti": [
+          "alfatimi2016"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli estratti polari inibiscono l'acetilcolinesterasi, con l'effetto maggiore tra le quattro specie serbe studiate. Bersagli molecolari: acetilcolinesterasi. Modello: provetta (estratti etanolico, acquoso e in cloroformio; valori numerici non riportati nel riassunto).",
+        "fonti": [
+          "raseta2026"
+        ]
+      },
+      {
+        "testo": "I triterpeni ganoderone A, lucialdeide B e lo sterolo ergosta-7,22-dien-3β-olo inibiscono il virus herpes simplex; ganodermadiolo, lucidadiolo e acido applanossidico G inibiscono virus influenzale A e HSV-1. Nessun bersaglio molecolare identificato. Modello: provetta (composti isolati).",
+        "fonti": [
+          "niedermeyer2005",
+          "mothana2003"
+        ]
+      },
+      {
+        "testo": "Le ganomicine A e B inibiscono batteri Gram-positivi e Gram-negativi. Nessun bersaglio molecolare identificato. Modello: provetta (composti isolati).",
+        "fonti": [
+          "mothana2000"
+        ]
+      },
+      {
+        "testo": "L'olio volatile ha forte attività antimicrobica contro Staphylococcus aureus e Candida albicans e forte capacità di neutralizzare radicali nel saggio DPPH. Nessun bersaglio molecolare identificato; marcatori misurati: zone di inibizione, MIC, DPPH. Modello: provetta (olio volatile).",
+        "fonti": [
+          "alfatimi2016"
+        ]
+      },
+      {
+        "testo": "Gli estratti di G. pfeifferi e G. resinaceum nel ratto con diabete da alloxan hanno mostrato effetti protettivi sul tessuto pancreatico all'esame istologico. Nessun bersaglio molecolare identificato; marcatori misurati: test di tolleranza al glucosio e istologia di pancreas e fegato. Modello: animale (estratti; dose e numero di animali non riportati nel riassunto).",
+        "fonti": [
+          "raseta2020"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar con diabete da alloxan: gli estratti di G. pfeifferi mostrano effetti protettivi sul tessuto pancreatico all'esame istologico; gli autori indicano che l'azione antidiabetica è riferita per la prima volta per questa specie; dal riassunto l'unico risultato descritto è la protezione istologica del pancreas. Dosi e numero di animali non riportati nel riassunto.",
+        "fonti": [
+          "raseta2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti isolati (triterpeni e sterolo) attivi contro virus herpes simplex e virus influenzale A.",
+        "fonti": [
+          "niedermeyer2005",
+          "mothana2003"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Ganomicine A e B attive contro batteri Gram-positivi e Gram-negativi.",
+        "fonti": [
+          "mothana2000"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti acquosi attivi contro E. coli e S. aureus (aloni di 21 e 19 mm) ed estratti etanolici contro Aspergillus niger (23,8 mm); in questo studio l'attività antivirale più alta era di G. lucidum, non di G. pfeifferi.",
+        "fonti": [
+          "raseta2023-37050027"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti polari con inibizione dell'acetilcolinesterasi, la più efficace tra le quattro specie serbe.",
+        "fonti": [
+          "raseta2026"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composizione minerale e fenolica di G. pfeifferi (Ca 4,55 mg/g, Mg 1,33 mg/g) e attività antiossidante: l'estratto acquoso 86,85 mg di equivalenti di Trolox/g in ABTS e l'estratto etanolico CI50 0,18 µg/mL nel test anti-OH.",
+        "fonti": [
+          "raseta2024"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione del 2015: triterpenoidi, polisaccaridi e sesquiterpenoidi propri; attività antimicrobica in provetta e in vivo contro batteri multiresistenti come MRSA, attività antivirale, protezione dai raggi UV.",
+        "fonti": [
+          "lindequist2015"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Attività antimicrobica e antivirale di estratti e composti isolati in provetta; la revisione riferisce anche attività in vivo contro MRSA (dato di revisione). Nessun dato sull'uomo.",
+        "fonti": [
+          "lindequist2015",
+          "niedermeyer2005",
+          "mothana2000"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Effetto protettivo sul pancreas nel ratto con diabete da alloxan; nessun dato sull'uomo.",
+        "fonti": [
+          "raseta2020"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Inibizione dell'acetilcolinesterasi da parte di estratti polari in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "raseta2026"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti studi trattano insieme più specie di Ganoderma: i valori di G. pfeifferi sono riportati solo dove il riassunto li separa.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata, non dimostrata: nessuno studio clinico né di tossicità. L'assenza di segnalazioni non è un dato di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: l'inibizione dell'acetilcolinesterasi osservata in provetta potrebbe sommarsi a quella di farmaci anticolinesterasici; nessuno studio lo ha verificato.",
+        "fonti": [
+          "raseta2026"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Una revisione indica che la conversione dei risultati in applicazioni pratiche pone problemi (non dettagliati nel riassunto). Rischio di confusione con altri Ganoderma laccati, perché il complesso è tassonomicamente instabile; l'identificazione va fatta da un micologo. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "triterpenoidi",
+    "steroli",
+    "terpenoidi",
+    "fenoli",
+    "metaboliti-fungini"
+  ],
+  "slug": "ganoderma-pfeifferi"
+}

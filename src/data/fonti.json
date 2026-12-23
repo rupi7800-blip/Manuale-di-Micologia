@@ -37107,5 +37107,245 @@
     "pmid": "21448282",
     "verifica": "pubmed",
     "id": "wang2011-21448282"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Šťastný J, Morellá-Aucejo Á, Skala T, Bernardos A, Maršík P, Lérida-Viso A, et al. Chemical characterization and encapsulation of Ganoderma pfeifferi extract with cytotoxic properties. Front Pharmacol. 2025;16:1526502.",
+    "anno": "2025",
+    "doi": "10.3389/fphar.2025.1526502",
+    "pmid": "39917618",
+    "verifica": "pubmed",
+    "id": "stastny2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Pristas P, Beck T, Nosalova L, Gaperova S, Gaper J. How Different Molecular Markers Estimate the Diversity of European Species of the Ganoderma Genus. J Fungi (Basel). 2023;9(10):1023.",
+    "anno": "2023",
+    "doi": "10.3390/jof9101023",
+    "pmid": "37888279",
+    "verifica": "pubmed",
+    "id": "pristas2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Hong SG, Jung HS. Phylogenetic analysis of Ganoderma based on nearly complete mitochondrial small-subunit ribosomal DNA sequences. Mycologia. 2004;96(4):742-55.",
+    "anno": "2004",
+    "doi": "10.1080/15572536.2005.11832922",
+    "pmid": "21148895",
+    "verifica": "pubmed",
+    "id": "hong2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Sokoł S, Kaldorf M, Bothe H. Molecular characterization and taxonomic affinities of species of the white rot fungus Ganoderma. Z Naturforsch C J Biosci. 1999;54(5-6):314-8.",
+    "anno": "1999",
+    "doi": "10.1515/znc-1999-5-604",
+    "pmid": "10431384",
+    "verifica": "pubmed",
+    "id": "sokol1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Michalíková A, Beck T, Gáper J, Pristaš P, Gáperová S. Can wood-decaying urban macrofungi be identified by using fuzzy interference system? An example in Central European Ganoderma species. Sci Rep. 2021;11(1):13222.",
+    "anno": "2021",
+    "doi": "10.1038/s41598-021-92237-5",
+    "pmid": "34168175",
+    "verifica": "pubmed",
+    "id": "michalikova2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Niedermeyer TH, Lindequist U, Mentel R, Gördes D, Schmidt E, Thurow K, et al. Antiviral Terpenoid Constituents of Ganoderma pfeifferi. J Nat Prod. 2005;68(12):1728-31.",
+    "anno": "2005",
+    "doi": "10.1021/np0501886",
+    "pmid": "16378363",
+    "verifica": "pubmed",
+    "id": "niedermeyer2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mothana RA, Awadh Ali NA, Jansen R, Wegner U, Mentel R, Lindequist U. Antiviral lanostanoid triterpenes from the fungus Ganoderma pfeifferi. Fitoterapia. 2003;74(1-2):177-80.",
+    "anno": "2003",
+    "doi": "10.1016/s0367-326x(02)00305-2",
+    "pmid": "12628419",
+    "verifica": "pubmed",
+    "id": "mothana2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mothana RA, Jansen R, Jülich WD, Lindequist U. Ganomycins A and B, new antimicrobial farnesyl hydroquinones from the basidiomycete Ganoderma pfeifferi. J Nat Prod. 2000;63(3):416-8.",
+    "anno": "2000",
+    "doi": "10.1021/np990381y",
+    "pmid": "10757736",
+    "verifica": "pubmed",
+    "id": "mothana2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Lindequist U, Jülich WD, Witt S. Ganoderma pfeifferi--A European relative of Ganoderma lucidum. Phytochemistry. 2015;114:102-8.",
+    "anno": "2015",
+    "doi": "10.1016/j.phytochem.2015.02.018",
+    "pmid": "25817834",
+    "verifica": "pubmed",
+    "id": "lindequist2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yalcin OU, Sarikurkcu C, Cengiz M, Gungor H, Ćavar Zeljković S. Ganoderma carnosum and Ganoderma pfeifferi: Metal concentration, phenolic content, and biological activity. Mycologia. 2020;112(1):1-8.",
+    "anno": "2020",
+    "doi": "10.1080/00275514.2019.1689748",
+    "pmid": "31900077",
+    "verifica": "pubmed",
+    "id": "yalcin2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rašeta M, Mišković J, Čapelja E, Zapora E, Petrović Fabijan A, Knežević P, et al. Do Ganoderma Species Represent Novel Sources of Phenolic Based Antimicrobial Agents? Molecules. 2023;28(7):3264.",
+    "anno": "2023",
+    "doi": "10.3390/molecules28073264",
+    "pmid": "37050027",
+    "verifica": "pubmed",
+    "id": "raseta2023-37050027"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Al-Fatimi M, Wurster M, Lindequist U. Chemical Composition, Antimicrobial and Antioxidant Activities of the Volatile Oil of Ganoderma pfeifferi Bres. Medicines (Basel). 2016;3(2):10.",
+    "anno": "2016",
+    "doi": "10.3390/medicines3020010",
+    "pmid": "28930120",
+    "verifica": "pubmed",
+    "id": "alfatimi2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rašeta M, Mišković J, Krsmanović N, Čapelja E, Berežni S, Pintać Šarac D, et al. Exploring the bioactivity potential of indigenous Ganoderma species from Northern Serbia: insights into antioxidant and anti-acetylcholinesterase properties. Nat Prod Res. 2026;40(5):1149-1160.",
+    "anno": "2026",
+    "doi": "10.1080/14786419.2024.2415437",
+    "pmid": "39404345",
+    "verifica": "pubmed",
+    "id": "raseta2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rašeta M, Popović M, Čapo I, Stilinović N, Vukmirović S, Milošević B, et al. Antidiabetic effect of two different Ganoderma species tested in alloxan diabetic rats. RSC Adv. 2020;10(17):10382-93.",
+    "anno": "2020",
+    "doi": "10.1039/c9ra10158f",
+    "pmid": "35498606",
+    "verifica": "pubmed",
+    "id": "raseta2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jayasinghe C, Imtiaj A, Lee GW, Im KH, Hur H, Lee MW, Yang HS, Lee TS. Degradation of three aromatic dyes by white rot fungi and the production of ligninolytic enzymes. Mycobiology. 2008;36(2):114-20.",
+    "anno": "2008",
+    "doi": "10.4489/MYCO.2008.36.2.114",
+    "pmid": "23990745",
+    "verifica": "pubmed",
+    "id": "jayasinghe2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Vrsanska M, Voberkova S, Langer V, Palovcikova D, Moulick A, Adam V, Kopel P. Induction of Laccase, Lignin Peroxidase and Manganese Peroxidase Activities in White-Rot Fungi Using Copper Complexes. Molecules. 2016;21(11):1553.",
+    "anno": "2016",
+    "doi": "10.3390/molecules21111553",
+    "pmid": "27869681",
+    "verifica": "pubmed",
+    "id": "vrsanska2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Okamoto K, Imashiro K, Akizawa Y, Onimura A, Yoneda M, Nitta Y, Maekawa N, Yanase H. Production of ethanol by the white-rot basidiomycetes Peniophora cinerea and Trametes suaveolens. Biotechnol Lett. 2010;32(7):909-13.",
+    "anno": "2010",
+    "doi": "10.1007/s10529-010-0243-7",
+    "pmid": "20238143",
+    "verifica": "pubmed",
+    "id": "okamoto2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lomascolo A, Asther M, Navarro D, Antona C, Delattre M, Lesage-Meessen L. Shifting the biotransformation pathways of L-phenylalanine into benzaldehyde by Trametes suaveolens CBS 334.85 using HP20 resin. Lett Appl Microbiol. 2001;32(4):262-7.",
+    "anno": "2001",
+    "doi": "10.1046/j.1472-765x.2001.0873a.x",
+    "pmid": "11298938",
+    "verifica": "pubmed",
+    "id": "lomascolo2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rösecke J, Pietsch M, König WA. Volatile constituents of wood-rotting basidiomycetes. Phytochemistry. 2000;54(8):747-50.",
+    "anno": "2000",
+    "doi": "10.1016/s0031-9422(00)00138-2",
+    "pmid": "11014259",
+    "verifica": "pubmed",
+    "id": "rosecke2000-11014259"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Birkinshaw JH, Bracken A, Findlay WP. Biochemistry of the wood-rotting fungi: 4. Metabolic products of Trametes suaveolens (Linn.) Fr. Biochem J. 1944;38(2):131-2.",
+    "anno": "1944",
+    "doi": "10.1042/bj0380131",
+    "pmid": "16747759",
+    "verifica": "pubmed",
+    "id": "birkinshaw1944"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma L, Han Y, Bao H, Bau T, Li Y. GC-MS Analysis and Cytotoxicity Detection of Volatile Oil from the Fragrant Bracket Mushroom, Trametes suaveolens (Agaricomycetes). Int J Med Mushrooms. 2020;22(4):397-406.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020034218",
+    "pmid": "32558504",
+    "verifica": "pubmed",
+    "id": "ma2020-32558504"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li YC, Ngan NT, Cheng KC, Hwang TL, Thang TD, Tuan NN, Yang ML, Kuo PC, Wu TS. Constituents from the Fruiting Bodies of Trametes cubensis and Trametes suaveolens in Vietnam and Their Anti-Inflammatory Bioactivity. Molecules. 2021;26(23):7311.",
+    "anno": "2021",
+    "doi": "10.3390/molecules26237311",
+    "pmid": "34885893",
+    "verifica": "pubmed",
+    "id": "li2021-34885893"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang BK, Gu YA, Jeong YT, Song CH. Anti-complementary Activities of Exo- and Endo-biopolymer Produced by Submerged Mycelial Culture of Eight Different Mushrooms. Mycobiology. 2007;35(3):145-9.",
+    "anno": "2007",
+    "doi": "10.4489/MYCO.2007.35.3.145",
+    "pmid": "24015085",
+    "verifica": "pubmed",
+    "id": "yang2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Wang HX, Ng TB. A peptide with HIV-1 reverse transcriptase inhibitory activity from the medicinal mushroom Russula paludosa. Peptides. 2007;28(3):560-5.",
+    "anno": "2007",
+    "doi": "10.1016/j.peptides.2006.10.004",
+    "pmid": "17113195",
+    "verifica": "pubmed",
+    "id": "wang2007-17113195"
   }
 ]
