@@ -1,0 +1,210 @@
+{
+  "nomeScientifico": "Suillus grevillei",
+  "autoreTassonomico": "(Klotzsch) Sing. (da confermare)",
+  "famiglia": "Suillaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "larch bolete"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "S. grevillei fa parte di un complesso di specie: uno studio filogenetico del 2025 descrive S. orientalis nell'Eurasia orientale e distingue S. clintonianus nordamericano. Gli studi più vecchi o asiatici possono riferirsi a entità affini e i dati non sono attribuibili con certezza senza il campione di riferimento. Suillus flavus è usato come nome del «larch bolete» in un riassunto, senza conferma tassonomica. La famiglia è Suillaceae in una fonte e Boletaceae in un'altra.",
+  "fontiNota": [
+    "miyamoto2025",
+    "pedneault2006",
+    "zhou2001",
+    "zhou2002",
+    "churchland2014",
+    "falandysz2002b",
+    "falandysz2002",
+    "medyk2022"
+  ],
+  "sintesi": "Boleto simbionte del larice, raccolto e consumato come commestibile in Europa e Asia orientale. La letteratura trovata riguarda quasi solo ecologia e contaminazione: accumulo di mercurio, cadmio, piombo, cesio e altri elementi dipendente dal sito di raccolta. Dal fungo sono stati isolati due composti nuovi, bolegrevilolo B e C, con attività antiossidante e neuroprotettiva in provetta. Nessuno studio sull'uomo o sull'animale, nessun dato oncologico, nessun uso tradizionale trovato.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico del larice (Larix); specificità verso l'ospite citata come caso tipico in una revisione.",
+    "substrato": "Suolo, in rapporto con le radici di larice; la comunità di micorrize sotto i carpofori cambia nell'anno successivo alla fruttificazione.",
+    "distribuzione": "Europa e Asia orientale; in Nord America la specie affine è S. clintonianus. Esemplari analizzati in Polonia, Repubblica Ceca e Slovacchia.",
+    "coltivazione": "Non documentata come fungo coltivato; usato in esperimenti di micorrizazione su piante (pino, quercia)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Cappello e gambo analizzati separatamente negli studi sui metalli; fonte dei bolegrevilolo."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Usato negli esperimenti di micorrizazione e biorisanamento del piombo, non come alimento né come farmaco."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; la ricerca dedicata (tradizione, etnomicologia) non ha dato risultati e non sono stati cercati testi classici dedicati. Le fonti descrivono solo un uso alimentare moderno come fungo selvatico commestibile.",
+    "Studi sull'uomo e sugli animali: nessuno trovato.",
+    "Oncologia: nessun dato su tumori, né in provetta né nell'animale.",
+    "Sicurezza: nessun dato su gravidanza, bambini, allergie o interazioni; nessun caso di intossicazione trovato. Valori di nitrati, cloruri e fluoruri e di mercurio (52,2 mg/kg) da riassunto, da verificare nel testo.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati; autore e famiglia da confermare con una fonte tassonomica.",
+    "Studi di ecologia, micorrize e biorisanamento: non attribuiti ad alcun effetto sulla salute umana."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Bolegrevilolo B e C",
+        "classe": "Fenoli con catena geranilgeranilica",
+        "note": "3-geranilgeranil-1,2,4-triidrossibenzene e 3-geranilgeranil-1,2-diidrossi-4-metossibenzene; il B è segnalato in natura per la prima volta. Inibiscono la lipoperossidazione (IC50 2,0 e 1,0 µM) e proteggono cellule neuronali N18-RE-105 dal glutammato (EC50 1,8 e 7,2 nM), in provetta.",
+        "fonti": [
+          "shimagami2023"
+        ]
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Atromentina (sintasi GreA)",
+        "classe": "Chinoni",
+        "note": "Studio di biosintesi: la chinone sintasi GreA del fungo; nessun dato di attività.",
+        "fonti": [
+          "wackler2012"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucani",
+        "classe": "Polisaccaridi",
+        "note": "16,97 g/100 g di sostanza secca con il metodo del rosso Congo; il valore dipende dal metodo e non è confrontabile direttamente con altri studi.",
+        "fonti": [
+          "mironczuk2020"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I bolegrevilolo B e C inibiscono la lipoperossidazione e proteggono cellule neuronali dal glutammato. Nessun bersaglio molecolare identificato; marcatori misurati: lipoperossidazione, vitalità cellulare. Modello: provetta (composti isolati, non attribuibili al fungo intero).",
+        "fonti": [
+          "shimagami2023"
+        ]
+      },
+      {
+        "testo": "Estratti cloroformici e metanolici inibiscono la xantina ossidasi (IC50 13,28 µg/mL per S. grevillei) in uno screening di 47 funghi ungheresi. Bersagli molecolari: xantina ossidasi. Modello: provetta (estratti).",
+        "fonti": [
+          "vanyolos2014"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Bolegrevilolo B e C isolati dal fungo: attività antiossidante e neuroprotettiva su cellule N18-RE-105 esposte a glutammato, a concentrazioni nanomolari.",
+        "fonti": [
+          "shimagami2023"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Screening della xantina ossidasi su 47 funghi ungheresi: S. grevillei IC50 13,28 µg/mL, tra i più attivi.",
+        "fonti": [
+          "vanyolos2014"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Capacità antiossidante di 16 funghi selvatici commestibili: S. grevillei tra le cinque specie con FRAP superiore a 1 mmol/100 g di peso fresco.",
+        "fonti": [
+          "witkowska2011"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cattura del metilmercaptano da parte di 33 funghi: S. grevillei tra i più attivi (studio chimico, senza rilevanza medica dimostrata).",
+        "fonti": [
+          "negishi2001"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sulla specificità delle micorrize: S. grevillei citato come esempio di specie legata al larice. Non riguarda la salute.",
+        "fonti": [
+          "churchland2014"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Due composti isolati proteggono in provetta cellule neuronali dal glutammato; nessun dato sull'animale né sull'uomo.",
+        "fonti": [
+          "shimagami2023"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo né sull'animale.",
+      "Gran parte dei dati riguarda metalli e radionuclidi, non bioattività.",
+      "Molti studi trattano più specie insieme.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è ambientale: accumulo di mercurio, cadmio, piombo e radionuclidi dal suolo, che dipende dal sito di raccolta. Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun caso di intossicazione trovato; l'assenza di segnalazioni non è un dato di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Funghi raccolti in zone inquinate (miniere, fonderie, centrali): il consumo frequente va evitato per l'accumulo di metalli.",
+        "fonti": [
+          "arvay2014",
+          "chudzynski2008"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "L'inibizione della xantina ossidasi è stata misurata solo in provetta con estratti: non è dimostrato alcun effetto sui farmaci che agiscono su questo enzima.",
+        "fonti": [
+          "vanyolos2014"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Mercurio: fattore di bioconcentrazione 130-160 nei corpi fruttiferi, rapporto cappello/gambo 2,7-4,4; in una ex area mineraria slovacca la media più alta per la specie è 52,2 mg/kg di peso secco (valore del riassunto).",
+        "fonti": [
+          "falandysz2002",
+          "falandysz2002-12369635",
+          "falandysz2002b",
+          "arvay2014"
+        ]
+      },
+      {
+        "testo": "Cadmio: un pasto di 300 g di funghi freschi di alcuni siti della Polonia meridionale supera la dose orale di riferimento per il cadmio; in altri siti resta sotto. Il contenuto di cadmio e piombo varia da un anno all'altro nello stesso sito.",
+        "fonti": [
+          "chudzynski2008",
+          "chudzynski2013"
+        ]
+      },
+      {
+        "testo": "Altri elementi: accumulo di cadmio, rubidio, argento, selenio e cesio; per il consumo occasionale gli autori non prevedono un effetto rilevante sulla salute. Cesio-137: nessun campione supera il limite UE di 1250 Bq/kg di peso fresco.",
+        "fonti": [
+          "sima2019",
+          "slemar2026"
+        ]
+      }
+    ],
+    "note": "Il rischio dipende dal sito di raccolta più che dalla specie. Nessuna tossicità intrinseca né caso di intossicazione o allergia trovati nelle fonti lette; la ricerca dedicata a intossicazioni e allergie non ha dato casi umani. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "fenoli",
+    "pigmenti-fungini",
+    "beta-glucani"
+  ],
+  "slug": "suillus-grevillei"
+}

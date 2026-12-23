@@ -1,0 +1,221 @@
+{
+  "nomeScientifico": "Agaricus arvensis",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Agaricaceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "horse mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Gli autori sono citati in modo diverso nei riassunti letti (Schaeff. oppure Schff. ex Fr.): serve una fonte tassonomica. La sezione Arvenses è descritta come un complesso di specie imparentate (Calvo-Bado 2000), quindi alcuni ceppi degli studi potrebbero non essere A. arvensis in senso stretto. La famiglia Agaricaceae è citata in un solo riassunto.",
+  "fontiNota": [
+    "li2026-41620999",
+    "calvobado2000",
+    "zotti2020",
+    "liu2026-43128859",
+    "gramss2007",
+    "loshchinina2018",
+    "singh2011",
+    "jeya2010",
+    "lee2011",
+    "keskin2021-33687630"
+  ],
+  "sintesi": "Fungo selvatico commestibile dei prati, noto in inglese come «horse mushroom». Le fonti sono poche e prive di studi sull'uomo: un estratto liofilizzato ha attenuato alterazioni del sangue e dello stress ossidativo in ratti intossicati con tetracloruro di carbonio; una lectina purificata inibisce in provetta la proliferazione di due linee tumorali; sono stati isolati tre sesquiterpeni dalle colture. Il dato di sicurezza più documentato è l'accumulo di mercurio, cadmio e argento radioattivo nei funghi raccolti in zone inquinate. Nessun uso tradizionale trovato.",
+  "ecologia": {
+    "habitat": "Prati: forma anelli delle fate in prati mediterranei e nella steppa della Mongolia Interna.",
+    "substrato": "Suolo; nelle prove su substrato il micelio muore a contatto con suoli non sterili.",
+    "distribuzione": "Fungo selvatico raccolto in Polonia, Turchia e Germania secondo gli studi di contaminazione; distribuzione complessiva non descritta nei riassunti letti.",
+    "coltivazione": "Non riportata nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratto liofilizzato (ratti), lectina isolata dal corpo secco e analisi dei metalli."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Sesquiterpeni isolati dalle colture; enzimi e nanoparticelle degli studi di biotecnologia: dati non medicinali e da non attribuire al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro nelle fonti lette; nessun testo classico o fonte etnomicologica dedicata è stato trovato.",
+    "Studi sull'uomo: nessuno. Dosi e numero di animali non riportati nei riassunti dei due studi sul ratto.",
+    "Oncologia: solo una lectina purificata in provetta; nessun dato su animali né su pazienti. Il riassunto dei sesquiterpeni non riporta risultati di attività.",
+    "Sicurezza: il rischio di confusione con specie tossiche di Agaricus non è stato ricercato; nessun dato su allergie, gravidanza o interazioni.",
+    "Dati sui metalli molto datati (1977-2003) e riferiti a singole aree: la validità attuale è da verificare.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati.",
+    "Lo studio sui fenoli e sull'attività antimicrobica (Ildız 2026) riguarda quattro specie insieme: i dati non sono attribuiti con certezza ad A. arvensis. Uno studio su nanoparticelle d'argento rivestite con l'estratto non è attribuito alla specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Acido protocatecuico e acido p-idrossibenzoico",
+        "classe": "Fenoli",
+        "note": "Componenti dell'estratto usato negli studi sul ratto.",
+        "fonti": [
+          "dogan2018b"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina termostabile",
+        "classe": "Proteine",
+        "note": "30,4 kDa, dimero di due subunità da 15,2 kDa, isolata dai corpi fruttiferi secchi; l'attività emoagglutinante resiste fino a 90 °C. Inibisce la proliferazione di HepG2 (IC50 1,64 µM) e MCF7 (IC50 0,82 µM) in provetta; senza attività anti-trascrittasi inversa dell'HIV né antifungina.",
+        "fonti": [
+          "zhao2011"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Sesquiterpeni drimani",
+        "classe": "Terpenoidi",
+        "note": "Tre sesquiterpeni isolati dalle colture, due nuovi; il riassunto non riporta attività biologiche.",
+        "fonti": [
+          "zhao2013-23421620"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteine che legano il cadmio",
+        "classe": "Proteine",
+        "note": "Due frazioni con 2,1 e 1 mg di cadmio per g di proteina, pesi molecolari stimati intorno a 2000 e 15 000-20 000 (dato del 1979).",
+        "fonti": [
+          "kruse1979"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La lectina purificata inibisce in provetta la proliferazione di cellule HepG2 e MCF7. Nessun bersaglio molecolare identificato; marcatori misurati: proliferazione cellulare. Modello: provetta (proteina purificata, non attribuibile al fungo intero).",
+        "fonti": [
+          "zhao2011"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto liofilizzato in ratti intossicati con tetracloruro di carbonio (100 e 500 mg/kg) riduce la fragilità dei globuli rossi e modifica glutatione e glutatione perossidasi; a 100 mg/kg regola AST, ALT, LDH, urea e trigliceridi. Nessun bersaglio molecolare identificato; marcatori misurati: glutatione, enzimi antiossidanti, lipoperossidazione, enzimi epatici. Modello: animale (estratto; numero di animali non riportato).",
+        "fonti": [
+          "dogan2018a",
+          "dogan2018b"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti Wistar intossicati con tetracloruro di carbonio e trattati con estratto liofilizzato a 100 e 500 mg/kg: l'emolisi dei globuli rossi in soluzione salina allo 0,6% è inferiore al gruppo intossicato (22% e 34% contro il valore del gruppo di confronto), il glutatione e la glutatione perossidasi aumentano e alcuni parametri del sangue si correggono. Numero di animali non riportato.",
+        "fonti": [
+          "dogan2018a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con stress ossidativo da tetracloruro di carbonio trattati con estratto a 100 mg/kg: regolazione di AST, ALT, LDH, urea, trigliceridi, lipoperossidazione e glutatione in cervello, rene e fegato. Numero di animali non riportato.",
+        "fonti": [
+          "dogan2018b"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Lectina purificata: inibizione della proliferazione di HepG2 e MCF7; nessuna attività antifungina né anti-HIV trascrittasi inversa. Studio in provetta, non su animali né su pazienti.",
+        "fonti": [
+          "zhao2011"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti metanolici ed esanici di quattro specie di macrofunghi (A. arvensis tra queste): attività antimicrobica e antiossidante; il contenuto fenolico di A. arvensis è 27,14 ± 0,59 mg per g di peso secco in equivalenti di acido gallico, secondo solo a Bovistella utriformis. Dati di gruppo.",
+        "fonti": [
+          "ildiz2026"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "L'estratto regola enzimi epatici e marcatori di stress ossidativo in ratti intossicati con tetracloruro di carbonio; nessun dato sull'uomo.",
+        "fonti": [
+          "dogan2018b",
+          "dogan2018a"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Una lectina purificata inibisce in provetta la proliferazione di cellule HepG2 e MCF7; nessun dato su animali né su pazienti. Non è un'indicazione d'uso.",
+        "fonti": [
+          "zhao2011"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Solo due studi sul ratto, dello stesso tipo di modello.",
+      "Gran parte della letteratura riguarda metalli e biotecnologia.",
+      "Fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Il rischio documentato è l'accumulo di metalli e radionuclidi dal suolo: in zone inquinate il cadmio può essere molto alto. Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun caso di intossicazione trovato; l'assenza di segnalazioni non è un dato di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Funghi raccolti in zone inquinate: nella valle di Šalek (Slovenia, vicino a una centrale termica) il cadmio ha raggiunto 117 mg/kg di peso secco e gli autori indicano di non consumare gli esemplari di quella zona.",
+        "fonti": [
+          "petkovsek2013"
+        ]
+      },
+      {
+        "testo": "Mercurio: nei cappelli 4400 ± 2400 ng/g di peso secco in Polonia (1995-96) e fattori di bioconcentrazione elevati; cappelli più contaminati dei gambi.",
+        "fonti": [
+          "falandysz2002-12369635",
+          "falandysz2003-12623649",
+          "falandysz1999"
+        ]
+      },
+      {
+        "testo": "Cadmio: in uno studio del 1977 le specie del sottogenere Flavescentes (tra cui A. arvensis) accumulano più cadmio di quelle del sottogenere Rubescentes (come A. campestris).",
+        "fonti": [
+          "laub1977"
+        ]
+      },
+      {
+        "testo": "Rischio di confusione con specie tossiche di Agaricus: non ricercato nelle fonti lette; non raccogliere né consumare senza identificazione da parte di un esperto.",
+        "fonti": []
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Argento-110m radioattivo fino a 11 Bq/kg in A. arvensis e Macrolepiota rhacodes raccolti nell'area di Karlsruhe nel 1987-88.",
+        "fonti": [
+          "ruckert1990"
+        ]
+      }
+    ],
+    "note": "Nessun caso di intossicazione o effetto avverso sull'uomo trovato nelle fonti lette; nei due studi sul ratto il riassunto non descrive la tossicità acuta né cronica. L'assenza di segnalazioni non è un dato di sicurezza. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "fenoli",
+    "lectine",
+    "terpenoidi",
+    "metaboliti-fungini"
+  ],
+  "slug": "agaricus-arvensis"
+}
