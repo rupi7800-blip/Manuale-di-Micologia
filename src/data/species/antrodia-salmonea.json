@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Antrodia salmonea",
   "autoreTassonomico": "da-verificare",
-  "famiglia": "Polyporaceae",
+  "famiglia": "Polyporaceae (da confermare; la scheda di Antrodia cinnamomea riporta Fomitopsidaceae per la specie affine)",
   "sinonimi": [
     {
       "nome": "Taiwanofungus salmoneus (T.T. Chang & W.N. Chou) Sheng H. Wu et al.",
@@ -14,7 +14,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Specie distinta da Antrodia cinnamomea (A. camphorata), già presente nel manuale: sono filogeneticamente vicine e alcuni composti si sovrappongono. In questa scheda sono usati solo i dati attribuiti esplicitamente ad A. salmonea / Taiwanofungus salmoneus; due studi su antcine di entrambe le specie e uno sull'antcina M senza specie indicata sono esclusi. Il confronto diretto tra le due specie usa solo i dati separati per specie. Una traslitterazione taiwanese, «shiang-shan-chih», compare in uno studio: grafia da verificare.",
+  "notaTassonomica": "Specie distinta da Antrodia cinnamomea (A. camphorata), già presente nel manuale: sono filogeneticamente vicine e alcuni composti si sovrappongono. In questa scheda sono usati solo i dati attribuiti esplicitamente ad A. salmonea / Taiwanofungus salmoneus; due studi su antcine di entrambe le specie e uno sull'antcina M senza specie indicata sono esclusi. Il confronto diretto tra le due specie usa solo i dati separati per specie. Una traslitterazione taiwanese, «shiang-shan-chih», compare in uno studio: grafia da verificare. Un'analisi dell'ITS colloca A. salmonea nello stesso gruppo filogenetico di A. camphorata.",
   "fontiNota": [
     "chiu2007",
     "senthil2020",
@@ -23,7 +23,7 @@
     "chen2022-36482936",
     "shen2007"
   ],
-  "sintesi": "Fungo endemico di Taiwan, epifita su Cunninghamia konishii, affine ad Antrodia cinnamomea. Gli studi, quasi tutti taiwanesi, sono di provetta e di animale e riguardano soprattutto l'oncologia: brodo di fermentazione e micelio inducono morte cellulare e riducono tumori nel topo nudo (ovaio, colon, prostata, mammella triplo negativo, testa e collo, glioblastoma, leucemia); gli estratti hanno inoltre effetto antiossidante, antinfiammatorio e antiangiogenico. Dai corpi fruttiferi sono stati isolati triterpenoidi (antcina C, acidi zhankuici) e naftochinoni. Nel confronto diretto è risultato più citotossico di A. cinnamomea. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo endemico di Taiwan, epifita su Cunninghamia konishii, affine ad Antrodia cinnamomea. Gli studi, quasi tutti taiwanesi, sono di provetta e di animale e riguardano soprattutto l'oncologia: preparati di fermentazione (brodo, micelio) o estratti (preparato non sempre indicato nei riassunti) inducono morte cellulare e riducono tumori nel topo nudo (ovaio, colon, prostata, mammella triplo negativo, testa e collo, glioblastoma, leucemia); gli estratti hanno inoltre effetto antiossidante, antinfiammatorio e antiangiogenico. Dai corpi fruttiferi sono stati isolati triterpenoidi (antcina C, acidi zhankuici) e naftochinoni. Nel confronto diretto è risultato più citotossico di A. cinnamomea. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo endemico di Taiwan, epifita su Cunninghamia konishii.",
     "substrato": "Epifita su Cunninghamia konishii.",
@@ -89,7 +89,7 @@
         "slug": "triterpenoidi",
         "nome": "Metil antcinato L, antcina M, metil antcinato K, acidi zhankuici A-C",
         "classe": "Triterpenoidi ergostanici",
-        "note": "Isolati dal corpo fruttifero; attività antiossidante con CI50 circa 2,0-8,8 µM in provetta.",
+        "note": "Isolati dal corpo fruttifero (titolo dello studio: ergostani antinfiammatori); attività antiossidante con CI50 circa 2,0-8,8 µM in provetta, da riverificare sul testo completo.",
         "fonti": [
           "shen2007"
         ]
@@ -134,7 +134,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il brodo di fermentazione induce apoptosi in cellule di cancro ovarico (SKOV-3, A2780) con produzione di specie reattive dell'ossigeno; la via HER-2/PI3K-AKT risulta inibita (indicata dagli autori; interazione diretta non dimostrata). Bersagli molecolari: HER-2, PI3K/AKT (via indicata dagli autori). Modello: provetta (brodo di fermentazione).",
+        "testo": "Il brodo di fermentazione induce apoptosi e morte cellulare autofagica in cellule di cancro ovarico (SKOV-3, A2780) con produzione di specie reattive dell'ossigeno; la via HER-2/PI3K-AKT risulta inibita (indicata dagli autori; interazione diretta non dimostrata). Bersagli molecolari: HER-2, PI3K/AKT (via indicata dagli autori). Modello: provetta (brodo di fermentazione).",
         "fonti": [
           "yang2019a",
           "yang2019b"
@@ -149,7 +149,7 @@
         "onco": true
       },
       {
-        "testo": "Nella prostata (DU145, PC3, LNCaP) estratti inducono arresto del ciclo cellulare e apoptosi. Nessun bersaglio molecolare identificato; marcatori misurati: ciclo cellulare e apoptosi. Modello: provetta.",
+        "testo": "Nella prostata (DU145, PC3, LNCaP) gli estratti inducono arresto del ciclo cellulare e apoptosi; un titolo indica la regolazione della via p53-recettore degli androgeni nelle cellule LNCaP (indicata dagli autori; interazione diretta non dimostrata). Bersagli molecolari: p53, recettore degli androgeni (via indicata dagli autori). Modello: provetta (estratti).",
         "fonti": [
           "cheng2022-36073569",
           "chen2022-36482936"
@@ -166,10 +166,16 @@
         "onco": true
       },
       {
-        "testo": "In testa e collo (OECM-1, FaDu-Twist) l'estratto agisce su EMT ed effetto Warburg con riduzione del tumore nel topo nudo; nel glioblastoma (GBM8401, U87MG) apoptosi e autofagia con riduzione del tumore nel topo nudo; nella leucemia HL-60 arresto in G1 e apoptosi con riduzione dei tumori nel topo nudo. Nessun bersaglio molecolare identificato nei riassunti; marcatori misurati: apoptosi, autofagia, ciclo cellulare, EMT. Modello: provetta e animale (topo nudo).",
+        "testo": "Nel carcinoma squamoso di testa e collo con sovraespressione di Twist (OECM-1, FaDu-Twist) l'estratto sopprime la transizione epitelio-mesenchimale (EMT), la formazione di metastasi e l'effetto Warburg, riducendo l'espressione di Twist e HIF-1α, e riduce il tumore nel topo nudo. Bersagli molecolari: Twist, HIF-1α (espressione ridotta). Modello: provetta e animale (topo nudo; preparato, dose e numero non riportati).",
         "fonti": [
           "hseu2024",
-          "yang2023-36563924",
+          "yang2023-36563924"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel glioblastoma (GBM8401, U87MG) l'estratto induce apoptosi e autofagia con riduzione del tumore nel topo nudo; nella leucemia HL-60 arresto in fase G1 e apoptosi con riduzione dei tumori nel topo nudo. Nessun bersaglio molecolare identificato nei riassunti; marcatori misurati: apoptosi, autofagia, ciclo cellulare. Modello: provetta e animale (topo nudo; preparato, dose e numero non riportati).",
+        "fonti": [
           "lin2023-36916401",
           "hseu2014b"
         ],
@@ -183,7 +189,7 @@
         "onco": true
       },
       {
-        "testo": "L'estratto antiossida eritrociti e LDL umane in provetta; riduce l'infiammazione in macrofagi RAW264.7 con attivazione di Nrf2 (via indicata dagli autori) e l'edema da carragenina nel topo; inibisce la formazione di vasi in cellule EA.hy 926. Bersagli molecolari: via Nrf2 (indicata dagli autori). Modello: provetta e animale.",
+        "testo": "L'estratto di coltura sommersa ha attività antiossidante in provetta e protegge eritrociti e LDL umane dall'ossidazione; un estratto riduce l'infiammazione in macrofagi RAW264.7 con attivazione della via Nrf2 (indicata dagli autori) e l'edema da carragenina nel topo; in cellule endoteliali stimolate con TNF-α inibisce l'angiogenesi e l'aterogenesi con riduzione di NF-κB e aumento di Nrf2. Bersagli molecolari: NF-κB (ridotto, solo nelle cellule endoteliali), Nrf2 (via indicata dagli autori). Modello: provetta e animale (topo).",
         "fonti": [
           "hseu2014a",
           "yang2015",
@@ -235,7 +241,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Antibatterico: l'estratto etanolico di micelio ha MIC e MBC di 6,25-12,50 mg/mL su cinque batteri.",
+        "sintesi": "Antibatterico: l'estratto etanolico di micelio ha concentrazione minima inibente e battericida di 6,25-12,50 mg/mL su cinque batteri.",
         "fonti": [
           "chiang2013"
         ]
@@ -245,13 +251,6 @@
         "sintesi": "Confronto diretto con A. cinnamomea: impronte chimiche e attività diverse; A. salmonea più citotossica.",
         "fonti": [
           "chen2016-26550789"
-        ]
-      },
-      {
-        "tipo": "in-vitro",
-        "sintesi": "Analisi dell'ITS: A. salmonea nello stesso gruppo filogenetico di A. camphorata.",
-        "fonti": [
-          "chiu2007"
         ]
       }
     ],
@@ -299,10 +298,8 @@
     "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio di tossicità acuta o cronica e nessuno studio clinico. L'unico dato è la maggiore citotossicità rispetto ad A. cinnamomea, con raccomandazione degli autori di approfondire la tossicologia.",
     "controindicazioni": [
       {
-        "testo": "Nessun dato per chi è in terapia oncologica: gli studi sono di provetta e animali, e l'interferenza con le terapie non è stata studiata.",
-        "fonti": [
-          "chen2016-26550789"
-        ],
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie (studi solo di provetta e animali).",
+        "fonti": [],
         "onco": true
       },
       {
@@ -316,6 +313,14 @@
         "testo": "Ipotesi non verificata: l'inibizione della glicoproteina P in provetta (con reversione della resistenza a paclitaxel e vincristina) potrebbe alterare l'assorbimento o l'eliminazione di farmaci sostrati della P-gp; non dimostrato nell'uomo.",
         "fonti": [
           "cheng2021"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: in provetta un estratto di micelio e il cisplatino insieme hanno effetto sinergico su cellule SK-Hep-1; l'effetto in presenza di cisplatino nell'uomo non è stato studiato.",
+        "fonti": [
+          "chien2015-26349514"
         ],
         "onco": true
       }

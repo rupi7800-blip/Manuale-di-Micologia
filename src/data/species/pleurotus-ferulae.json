@@ -1,6 +1,6 @@
 {
   "nomeScientifico": "Pleurotus ferulae",
-  "autoreTassonomico": "Lanzi",
+  "autoreTassonomico": "Lanzi (da verificare)",
   "famiglia": "Pleurotaceae (da confermare)",
   "sinonimi": [
     {
@@ -68,7 +68,7 @@
     "Uso tradizionale: nessun testo classico letto; nessun riscontro per le tradizioni cinese classica, giapponese, coreana, ayurvedica o tibetana; l'uso uiguro è citato in modo generico.",
     "Studi sull'uomo: nessuno trovato; una fonte dichiara che servono.",
     "Oncologia: solo provetta e topo, anche con vaccini a cellule dendritiche; nessun dato su pazienti.",
-    "Sicurezza: nessun dato di tossicità; la ricerca su tossicità e allergia va ripetuta con query corretta.",
+    "Sicurezza: nessuno studio di tossicità o allergia trovato.",
     "Tassonomia: rapporto tra P. ferulae e P. eryngii var. ferulae non risolto; famiglia non confermata.",
     "Nomi comuni in italiano, inglese e cinese: non confermati.",
     "Copertura: 12 dei 62 record della ricerca principale non sono stati recuperati; fonti lette solo come riassunto.",
@@ -92,10 +92,9 @@
         "slug": "steroli",
         "nome": "Ergosterolo perossido",
         "classe": "Steroli",
-        "note": "Isolato dal fungo; induce apoptosi in cellule tumorali gastrointestinali in provetta. Un derivato sintetico modificato è studiato separatamente.",
+        "note": "Isolato dal fungo; induce apoptosi in cellule tumorali gastrointestinali in provetta.",
         "fonti": [
-          "yang2020-32352095",
-          "liuP2024"
+          "yang2020-32352095"
         ],
         "onco": true
       },
@@ -167,7 +166,7 @@
         "onco": true
       },
       {
-        "testo": "Il polisaccaride legato a nanoparticelle d'oro potenzia la risposta immunitaria; il meccanismo è descritto nello studio. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta e animale (formulazione con nanoparticelle d'oro, non il fungo).",
+        "testo": "Il polisaccaride legato a nanoparticelle d'oro potenzia la risposta immunitaria; il meccanismo non è riportato nel riassunto letto. Nessun bersaglio molecolare identificato. Modello: provetta e animale (formulazione con nanoparticelle d'oro, non il fungo).",
         "fonti": [
           "yuan2023-36460244"
         ]
@@ -209,7 +208,7 @@
         ]
       },
       {
-        "testo": "Estratto e polisaccaridi hanno attività antiossidante e protettiva sulle cellule epatiche in provetta; nel ratto ipercolesterolemico e con dieta ricca di grassi riducono lipidi del sangue e grasso epatico. Nessun bersaglio molecolare identificato; marcatori misurati: lipidi, enzimi antiossidanti, istologia. Modello: provetta e animale (ratto).",
+        "testo": "Estratto e polisaccaridi hanno attività antiossidante e protettiva sulle cellule epatiche in provetta; nel ratto ipercolesterolemico e (nome usato dallo studio: P. eryngii var. ferulae) con dieta ricca di grassi riducono lipidi del sangue e grasso epatico. Nessun bersaglio molecolare identificato; marcatori misurati: lipidi, enzimi antiossidanti, istologia. Modello: provetta e animale (ratto).",
         "fonti": [
           "muhaxi2023",
           "alam2011-22091307",

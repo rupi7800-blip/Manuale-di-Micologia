@@ -5,7 +5,7 @@
   "sinonimi": [
     {
       "nome": "Ganoderma sichuanense",
-      "nota": "Uno studio del 2026 riferisce che il lingzhi coltivato in Cina è ora riconosciuto come G. sichuanense; altri studi ne discutono la tipificazione e l'identità. Il conflitto non è risolto nelle fonti lette."
+      "nota": "Uno studio del 2026 riferisce che il lingzhi coltivato in Cina è ora riconosciuto come G. sichuanense; altri studi ne discutono la tipificazione e l'identità. Il conflitto non è risolto nelle fonti lette. Vedi la scheda separata di Ganoderma sichuanense."
     },
     {
       "nome": "Ganoderma lucidum (in senso lato)",
@@ -34,7 +34,7 @@
       }
     ]
   },
-  "notaTassonomica": "Il manuale ha già la scheda di Ganoderma lucidum. Questa scheda raccoglie solo gli studi che nominano esplicitamente G. lingzhi: i molti studi sul «Lingzhi» o su G. lucidum che non lo nominano non gli sono attribuiti, anche se è probabile che alcuni riguardino lo stesso fungo. Studi di genetica mostrano che i prodotti commerciali venduti come G. lucidum contengono in prevalenza G. lingzhi, e che il lingzhi coltivato in Cina è discusso come G. sichuanense. Autore del nome non confermato.",
+  "notaTassonomica": "Il manuale ha già la scheda di Ganoderma lucidum. Questa scheda raccoglie solo gli studi che nominano esplicitamente G. lingzhi: i molti studi sul «Lingzhi» o su G. lucidum che non lo nominano non gli sono attribuiti, anche se è probabile che alcuni riguardino lo stesso fungo. Studi di genetica mostrano che i prodotti commerciali venduti come G. lucidum contengono in prevalenza G. lingzhi, e che il lingzhi coltivato in Cina è discusso come G. sichuanense. Autore del nome non confermato. Esistono già le schede di Ganoderma lucidum e di Ganoderma sichuanense, che elencano G. lingzhi tra i nomi equivalenti: le tre schede non condividono i dati, e solo gli studi che nominano G. lingzhi sono qui riportati.",
   "fontiNota": [
     "hennicke2016",
     "loyd2018",
@@ -48,18 +48,14 @@
   "sintesi": "Il fungo medicinale cinese detto lingzhi (reishi in giapponese), nativo dell'Asia e coltivato in grande scala; la sua identità rispetto a Ganoderma lucidum e a G. sichuanense è ancora discussa, e gran parte dei prodotti venduti come G. lucidum lo contiene. Fonti moderne lo descrivono come usato in Cina da migliaia di anni per salute e longevità. Gli studi che lo nominano esplicitamente sono quasi tutti di provetta e di animale: triterpenoidi e steroidi isolati sono citotossici su linee tumorali, i triterpenoidi proteggono il fegato nel topo, l'estratto acquoso modifica acidi biliari e microbiota nel ratto, il fungo autodigerito protegge dalla sepsi nel topo. Per l'uomo c'è solo un caso clinico di epatite acuta dopo polvere di reishi e alcol. Nessuno studio clinico sull'efficacia.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti; nativo dell'Asia.",
-    "substrato": "Nella coltivazione tradizionale tronchi o segatura di legno duro; prove su steli di Miscanthus e su terreno di replantagione di tiglio.",
+    "substrato": "Non descritto nei riassunti letti.",
     "distribuzione": "Nativo dell'Asia; coltivato in Cina e in altri Paesi.",
-    "coltivazione": "Coltivazione industriale su substrato e in terreno; i ceppi coltivati variano per regione. La muffa verde Trichoderma è un problema delle colture."
+    "coltivazione": "Coltivato in Cina e in altri Paesi; i ceppi coltivati variano per regione (studio filogenetico sui ceppi coltivati in Cina)."
   },
   "partiUsate": [
     {
       "parte": "Corpo fruttifero",
       "nota": "La parte più studiata: triterpenoidi, steroidi, norsteroidi."
-    },
-    {
-      "parte": "Spore",
-      "nota": "Considerate una risorsa farmaceutica; la resa in spore è legata al peso del corpo fruttifero."
     },
     {
       "parte": "Micelio e colture sommerse",
@@ -69,7 +65,6 @@
   "forme": [
     "corpo-fruttifero",
     "micelio",
-    "spore",
     "polvere",
     "estratto-acquoso",
     "estratto-alcolico"
@@ -77,7 +72,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Fonti moderne riferiscono che il fungo medicinale è usato in Cina da migliaia di anni per la salute e la longevità, e che è un simbolo di buona fortuna con antichi nomi come «Ruizhi», «Shenzhi» e «Xiancao»; una revisione cinese cita la presenza del genere nello Shennong Bencao Jing (testo originale non letto). (certezza media). In Giappone il fungo è noto come «reishi». Natura, sapore, meridiano, preparazione e dose non sono citati.",
+      "sintesi": "Fonti moderne riferiscono che il fungo medicinale è usato in Cina da migliaia di anni per la salute e la longevità, e che è un simbolo di buona fortuna con antichi nomi come «Ruizhi», «Shenzhi» e «Xiancao»; una revisione cinese cita la presenza del genere nello Shennong Bencao Jing (testo originale non letto); certezza media. In Giappone il fungo è noto come «reishi». Natura, sapore, meridiano, preparazione e dose non sono citati.",
       "usi": [
         {
           "uso": "Salute generale e longevità (uso riferito da fonti moderne; non una indicazione verificata).",
@@ -85,7 +80,7 @@
             "vitalita"
           ],
           "fonti": [
-            "loyd2018"
+            "lin2019"
           ]
         }
       ],
@@ -96,7 +91,7 @@
   ],
   "lacune": [
     "Uso tradizionale: il passo dello Shennong Bencao Jing citato da una revisione non è stato letto nel testo originale; nessun riscontro per Kampo, coreana, ayurvedica, unani, tibetana o russa.",
-    "Uso tradizionale: natura, sapore, meridiano, preparazione e dose non citati; ",
+    "Uso tradizionale: natura, sapore, meridiano, preparazione e dose non citati.",
     "Studi sull'uomo: nessuno studio clinico su G. lingzhi con nome esplicito; molti studi umani riguardano il «Lingzhi» o G. lucidum e non gli sono attribuiti; una revisione di studi randomizzati sulla cognizione non include G. lingzhi.",
     "Oncologia: solo provetta e roditori (anche dati di protezione da farmaci antitumorali); nessun dato su pazienti con nome esplicito.",
     "Interazioni: nessun dato su anticoagulanti, antidiabetici, chemioterapici, immunosoppressori; lacuna importante per chi è in terapia.",
@@ -195,8 +190,7 @@
         "testo": "I lingzhilattoni migliorano la nefropatia da adriamicina nel topo. Nessun bersaglio molecolare identificato. Modello: animale (topo).",
         "fonti": [
           "yan2016"
-        ],
-        "onco": true
+        ]
       },
       {
         "testo": "Gli estratti di triterpeni con etanolo all'80% inibiscono l'α-glucosidasi. Bersagli molecolari: α-glucosidasi. Modello: provetta (estratto).",
@@ -215,7 +209,7 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Una revisione sistematica di studi randomizzati sulla cognizione (sette studi) non include studi su G. lingzhi: non esiste uno studio randomizzato con il nome esplicito.",
+        "sintesi": "Una revisione sistematica di studi randomizzati sulla cognizione (sette studi) non include studi su G. lingzhi; nella ricerca svolta non è stato trovato nessuno studio randomizzato con il nome esplicito.",
         "fonti": [
           "marsh2026"
         ]
@@ -239,8 +233,7 @@
         "sintesi": "Topo con nefropatia da adriamicina: i lingzhilattoni la migliorano.",
         "fonti": [
           "yan2016"
-        ],
-        "onco": true
+        ]
       },
       {
         "tipo": "animale",
@@ -329,7 +322,7 @@
       "Nessuno studio clinico sull'efficacia con nome esplicito.",
       "Studi sul «Lingzhi» e su G. lucidum non attribuiti a questa specie.",
       "Dosi e numero di animali spesso non riportati.",
-      "Dati di coltura sommersa e di mangimi per polli non attribuibili all'uomo."
+      "Dati di colture sommerse non attribuibili al corpo fruttifero."
     ]
   },
   "sicurezza": {
@@ -351,13 +344,7 @@
         "fonti": []
       }
     ],
-    "interazioni": [
-      {
-        "tipo": "teorica",
-        "testo": "Nessuna interazione con anticoagulanti, antidiabetici, chemioterapici o immunosoppressori è stata trovata nelle fonti lette: l'assenza di dati non è un dato di sicurezza.",
-        "fonti": []
-      }
-    ],
+    "interazioni": [],
     "effettiAvversi": [
       {
         "testo": "Epatite acuta con transaminasi molto alte in un uomo di 47 anni che aveva assunto polvere di G. lingzhi insieme ad alcol; guarigione completa in due settimane con N-acetilcisteina.",
@@ -366,7 +353,7 @@
         ]
       }
     ],
-    "note": "Rischio di scambio di specie: sette polveri vendute come G. lucidum contenevano tutte DNA di G. lingzhi, e il 93% dei prodotti commerciali analizzati lo conteneva; in alcuni compaiono anche G. applanatum, G. australe, G. gibbosum, G. sessile e G. sinense. Scheda senza dosi consigliate."
+    "note": "Rischio di scambio di specie (due studi sul DNA dei prodotti commerciali): sette polveri vendute come G. lucidum contenevano tutte DNA di G. lingzhi, e il 93% dei prodotti commerciali analizzati lo conteneva; in alcuni compaiono anche G. applanatum, G. australe, G. gibbosum, G. sessile e G. sinense. Scheda senza dosi consigliate."
   },
   "termini": [
     "triterpenoidi",

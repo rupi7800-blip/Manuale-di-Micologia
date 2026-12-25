@@ -21,11 +21,11 @@
     "zhao2018-29667505",
     "lu2014-24713262"
   ],
-  "sintesi": "Fungo lignicolo cinese (Phellinus ribis, anche Phylloporia ribis), studiato soprattutto da un gruppo dell'Università di medicina tradizionale cinese dello Shandong. Dati solo di provetta e di animale: polisaccaridi (PRG) migliorano memoria e apprendimento nel topo SAMP8 e proteggono cellule PC12 dal danno da amiloide; derivati solfatati (PRP-S16, PRP-S1/S2) bloccano l'angiogenesi e rallentano tumori nel topo; benzofurani promuovono la crescita dei neuriti; un composto, la phelliribsina B, è citotossico su cellule tumorali in provetta. Un micelio fermentato è stato approvato in Cina come nuovo alimento dopo prove di tossicità nel topo e nel ratto. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo lignicolo (Phellinus ribis, anche Phylloporia ribis), studiato soprattutto da un gruppo cinese di una università di medicina tradizionale dello Shandong. Dati solo di provetta e di animale: polisaccaridi (PRG) migliorano memoria e apprendimento nel topo SAMP8 e proteggono cellule PC12 dal danno da amiloide; derivati solfatati (PRP-S16, PRP-S1/S2) bloccano l'angiogenesi e rallentano tumori nel topo; benzofurani promuovono la crescita dei neuriti; un composto, la phelliribsina B, è citotossico su cellule tumorali in provetta. Un micelio fermentato è stato approvato in Cina come nuovo alimento dopo prove di tossicità nel topo e nel ratto. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo selvatico lignicolo che causa carie bianca del legno.",
     "substrato": "Le fonti sono in conflitto: uno studio lo descrive come parassita dei rizomi vivi di biancospino e pero, un altro come vivente sulle ceppaie di Lonicera japonica. Da verificare con una fonte micologica.",
-    "distribuzione": "Non descritta nei riassunti letti; gli studi provengono dalla Cina.",
+    "distribuzione": "Non descritta nei riassunti letti; gli studi sono soprattutto cinesi.",
     "coltivazione": "Un micelio fermentato è stato approvato in Cina come materiale alimentare nuovo (dato regolatorio); il riassunto non chiarisce il substrato di fermentazione."
   },
   "partiUsate": [
@@ -138,6 +138,15 @@
         "fonti": [
           "korkmaz2025"
         ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Nucleosidi e nucleobasi (18 identificati, 10 quantificati)",
+        "classe": "Nucleosidi",
+        "note": "Contenuto totale dei dieci quantificati da 0,072 a 1,28 mg/g nei diversi campioni (controllo chimico di qualità).",
+        "fonti": [
+          "chen2021"
+        ]
       }
     ],
     "meccanismi": [
@@ -170,7 +179,7 @@
         "onco": true
       },
       {
-        "testo": "I derivati solfatati PRP-S1 e PRP-S2 bloccano l'angiogenesi in zebrafish e HUVEC e hanno attività antitumorale su cellule SKOV-3 e nel topo con carcinoma epatocellulare H22. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta, zebrafish e animale.",
+        "testo": "I derivati solfatati PRP-S1 e PRP-S2 bloccano l'angiogenesi in pesce zebra e HUVEC e hanno attività antitumorale su cellule SKOV-3 e nel topo con carcinoma epatocellulare H22. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta, pesce zebra e animale.",
         "fonti": [
           "liu2014-24721049"
         ],
@@ -199,7 +208,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Micelio fermentato: nel topo la dose di 10 g/kg due volte al giorno non ha raggiunto la dose massima tollerata (oltre 10 g/kg in entrambi i sessi); nel ratto Sprague-Dawley per 90 giorni (1,25-10% del mangime) nessun effetto su mortalità, istologia, ematologia e chimica del sangue, con effetto sul solo aumento di peso; NOAEL superiore a 8,7 g/kg/die. Dato sul micelio, non sul corpo fruttifero.",
+        "sintesi": "Micelio fermentato: nel topo, dose orale di 10 g/kg due volte al giorno, senza raggiungere la dose massima tollerata (oltre 10 g/kg in entrambi i sessi); nel ratto Sprague-Dawley per 90 giorni, con mangime al 0, 1,25, 2,5, 5 e 10%, nessun effetto su mortalità, istologia, ematologia e chimica del sangue, con effetto sul solo aumento di peso; dose senza effetti avversi osservati (dose senza effetti avversi osservati) superiore a 8,7 g/kg/die in entrambi i sessi. Dato sul micelio, non sul corpo fruttifero.",
         "fonti": [
           "lu2014-24713262"
         ]
@@ -244,14 +253,6 @@
         "fonti": [
           "korkmaz2025"
         ]
-      },
-      {
-        "tipo": "in-vitro",
-        "sintesi": "Controllo chimico di 18 nucleosidi e nucleobasi (10 quantificati, da 0,072 a 1,28 mg/g) e antiossidanti del fungo selvatico (ergotioneina prevalente).",
-        "fonti": [
-          "chen2021",
-          "zhao2018-29667505"
-        ]
       }
     ],
     "evidenzePerArea": [
@@ -292,7 +293,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza per l'uomo non documentata. Un micelio fermentato è stato approvato in Cina come nuovo alimento dopo prove nel topo e nel ratto (dose massima tollerata oltre 10 g/kg; NOAEL oltre 8,7 g/kg/die): è un dato animale su un prodotto diverso dal corpo fruttifero usato negli studi sperimentali.",
+    "sintesi": "Sicurezza per l'uomo non documentata. Un micelio fermentato è stato approvato in Cina come nuovo alimento dopo prove nel topo e nel ratto (dose massima tollerata oltre 10 g/kg; dose senza effetti avversi osservati oltre 8,7 g/kg/die): è un dato animale su un prodotto diverso dal corpo fruttifero usato negli studi sperimentali.",
     "controindicazioni": [
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
@@ -310,7 +311,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Nel topo e nel ratto trattati col micelio fermentato nessun effetto avverso di rilievo, salvo un effetto sull'aumento del peso corporeo nei ratti (dose non indicata nel riassunto).",
+        "testo": "Nel topo e nel ratto trattati col micelio fermentato nessun effetto avverso di rilievo, salvo un effetto sull'aumento del peso corporeo nei ratti (a quale dose non è indicato nel riassunto).",
         "fonti": [
           "lu2014-24713262"
         ]

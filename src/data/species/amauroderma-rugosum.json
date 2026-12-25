@@ -17,7 +17,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Studi recenti usano Sanguinoderma rugosum. La famiglia Ganodermataceae è riportata negli studi di farmacologia, ma un'analisi del genoma collocava il genere vicino alle Polyporaceae: da confermare. Il nome cinese «Jiǎzī» è citato da uno studio malese senza ideogrammi. Un nome malese usato dalla comunità Temuan, «budak cendawan sawan», è riportato dallo studio sulla tossicità acuta.",
+  "notaTassonomica": "Studi recenti usano Sanguinoderma rugosum. La famiglia Ganodermataceae è riportata negli studi di farmacologia, ma un'analisi del genoma collocava il genere vicino alle Polyporaceae: da confermare. Il nome cinese «Jiǎzī» è citato da uno studio malese senza ideogrammi. Un nome malese usato dalla comunità Temuan, «budak cendawan sawan», è riportato dallo studio sulla tossicità acuta. Il nome inglese «Black Lingzhi» non va confuso con Ganoderma lingzhi, che ha una scheda separata.",
   "fontiNota": [
     "zheng2022",
     "nie2024",
@@ -27,7 +27,7 @@
     "chan2015",
     "chan2013"
   ],
-  "sintesi": "Fungo tropicale dei Ganodermataceae, detto «Black Lingzhi» o «Blood Lingzhi». Nella tradizione dei Temuan (Malesia) i gambi freschi si portano come collana contro le crisi epilettiche e il pianto dei neonati, senza ingestione; fonti moderne riferiscono l'uso in Cina per infiammazione, diuresi, mal di stomaco, insonnia e prevenzione del cancro. Dati solo di provetta e di animale: estratti riducono ulcera gastrica nel ratto e colite da DSS nel topo, polisaccaridi attivano macrofagi e modulano l'angiogenesi con effetti opposti secondo la frazione, estratti hanno effetto sedativo nel topo; una dose di 2000 mg/kg di micelio nel ratto non ha dato effetti avversi. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo tropicale attribuito ai Ganodermataceae (da confermare), detto «Black Lingzhi» o «Blood Lingzhi». Nella tradizione dei Temuan (Malesia) i gambi freschi si portano come collana contro le crisi epilettiche e il pianto dei neonati, senza ingestione; fonti moderne riferiscono l'uso in Cina per infiammazione, diuresi, mal di stomaco, insonnia e prevenzione del cancro. Dati solo di provetta e di animale: estratti riducono ulcera gastrica nel ratto e colite da DSS nel topo, polisaccaridi attivano macrofagi e modulano l'angiogenesi con effetti opposti secondo la frazione, in uno studio su cinque Polyporales si è osservato effetto sedativo nel topo (non è chiaro se attribuibile a questa specie); una dose di 2000 mg/kg di micelio nel ratto non ha dato effetti avversi. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Fungo selvatico delle zone tropicali, raccolto in una foresta della Malesia (Belum, Perak).",
     "substrato": "Non documentato nei riassunti letti.",
@@ -101,7 +101,7 @@
     "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, unani, tibetano) letto; gli usi vengono da studi e revisioni moderne.",
     "Uso tradizionale: preparazione e dose tradizionali non indicate; nessun riscontro per tradizioni giapponese, coreana, ayurvedica o africana.",
     "Studi sull'uomo: nessuno trovato (né studi clinici, né osservazionali, né casi clinici).",
-    "Oncologia: solo dati di provetta e di zebrafish su frazioni polisaccaridiche con effetti opposti sull'angiogenesi; nessun dato su pazienti. Uno studio sulla doxorubicina nel topo è stato ritirato dalla rivista (notizia di ritiro) ed è escluso.",
+    "Oncologia: solo dati di provetta e di pesce zebra su frazioni polisaccaridiche con effetti opposti sull'angiogenesi; nessun dato su pazienti. Uno studio sulla doxorubicina nel topo è stato ritirato dalla rivista (notizia di ritiro) ed è escluso.",
     "Sicurezza: solo una dose acuta nel ratto; nessun dato cronico né sull'uomo.",
     "Tassonomia: sinonimia con Sanguinoderma rugosum e famiglia da confermare con fonte tassonomica.",
     "Nomi comuni in italiano e giapponese non confermati; ideogrammi cinesi non riportati.",
@@ -167,9 +167,14 @@
         ]
       },
       {
-        "testo": "L'estratto etanolico del fungo coltivato riduce nel topo la colite da DSS (200 mg/kg), con miglioramento dell'infiammazione del colon e del rapporto tra macrofagi M1 e M2, con effetto simile alla salazosulfapiridina. Nessun bersaglio molecolare identificato; marcatori misurati: citochine e polarizzazione dei macrofagi. Modello: animale (topo).",
+        "testo": "Nel topo con colite da DSS l'estratto etanolico del fungo coltivato ripara la barriera intestinale e riduce la colite; effetto descritto come simile alla salazosulfapiridina. Nessun bersaglio molecolare identificato; marcatori misurati: integrità della barriera intestinale. Modello: animale (topo; dose di 200 mg/kg riferita da uno dei due studi).",
         "fonti": [
-          "kang2024",
+          "kang2024"
+        ]
+      },
+      {
+        "testo": "In un secondo studio sulla colite da DSS l'estratto agisce sulla polarizzazione dei macrofagi e riduce lo stress ossidativo. Nessun bersaglio molecolare identificato; marcatori misurati: polarizzazione dei macrofagi (M1/M2) e stress ossidativo. Modello: animale (topo; preparato e dose non riportati nel riassunto).",
+        "fonti": [
           "li2024a"
         ]
       },
@@ -180,7 +185,7 @@
         ]
       },
       {
-        "testo": "Estratti e frazioni proteggono cellule PC12, SH-SY5Y, HT-22 e BV-2 dallo stress ossidativo e dal danno neuronale; l'acido gallico è neuroprotettivo. Nessun bersaglio molecolare identificato; marcatori misurati: vitalità, specie reattive dell'ossigeno, apoptosi. Modello: provetta.",
+        "testo": "Estratti e frazioni proteggono cellule PC12, SH-SY5Y, HT-22 e ippocampali dallo stress ossidativo e dal danno da glutammato; l'acido gallico è neuroprotettivo. Nessun bersaglio molecolare identificato; marcatori misurati: vitalità, specie reattive dell'ossigeno, apoptosi. Modello: provetta.",
         "fonti": [
           "li2021-33628381",
           "sam2022",
@@ -188,7 +193,7 @@
         ]
       },
       {
-        "testo": "I polisaccaridi attivano macrofagi con aumento di TNF-α e IL-6; la frazione PAR-3 stimola l'angiogenesi in zebrafish e HUVEC, mentre la frazione ARP-5 la inibisce. Nessun bersaglio molecolare identificato; marcatori misurati: citochine e formazione di vasi. Modello: provetta e zebrafish.",
+        "testo": "I polisaccaridi attivano macrofagi con aumento di TNF-α e IL-6; la frazione PAR-3 stimola l'angiogenesi in pesce zebra e HUVEC, mentre la frazione ARP-5 la inibisce. Nessun bersaglio molecolare identificato; marcatori misurati: citochine e formazione di vasi. Modello: provetta e pesce zebra.",
         "fonti": [
           "zhang2024-38868030",
           "nie2024",
@@ -197,16 +202,23 @@
         "onco": true
       },
       {
-        "testo": "Gli estratti di cinque Polyporales, tra cui questo, prolungano il sonno da pentobarbitale nel topo; i triterpenoidi sono indicati come principali composti sedativi. Nessun bersaglio molecolare identificato. Modello: animale (topo; studio su più specie).",
+        "testo": "In uno studio su estratti di cinque Polyporales, tra cui questo, il sonno da pentobarbitale nel topo è prolungato; i triterpenoidi sono indicati come principali composti sedativi. Non è chiaro se l'effetto sia attribuibile a questa specie. Nessun bersaglio molecolare identificato. Modello: animale (topo; studio su più specie).",
         "fonti": [
           "chen2024-38555773"
         ]
       },
       {
-        "testo": "Estratti di corpo fruttifero e di micelio modulano lipidi e marcatori antiossidanti in cellule e inibiscono enzimi legati al metabolismo lipidico. Nessun bersaglio molecolare identificato nei riassunti letti; marcatori misurati: lipidi e capacità antiossidante. Modello: provetta.",
+        "testo": "Il corpo fruttifero inibisce in provetta l'ossidazione delle LDL e l'attività dell'HMG-CoA reduttasi; in cellule epatiche con accumulo di lipidi da oleato l'estratto (parte non indicata nel riassunto) ha effetto di modulazione lipidica. Bersagli molecolari: HMG-CoA reduttasi (inibizione in provetta). Modello: provetta (estratti).",
         "fonti": [
-          "seng2017a",
-          "seng2017b"
+          "seng2017b",
+          "seng2017a"
+        ]
+      },
+      {
+        "testo": "Nelle cellule microgliali BV-2 stimolate con LPS l'estratto attiva l'espressione di geni antineuroinfiammatori; nei macrofagi RAW264.7 stimolati con LPS i corpi fruttiferi selvatici e coltivati riducono TNF-α e ossido nitrico e aumentano IL-10. Nessun bersaglio molecolare identificato; marcatori misurati: espressione genica, TNF-α, NO, IL-10. Modello: provetta.",
+        "fonti": [
+          "chan2025",
+          "chan2015"
         ]
       }
     ],
@@ -243,7 +255,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Polisaccaridi: effetti opposti sull'angiogenesi in zebrafish e HUVEC secondo la frazione (PAR-3 pro-angiogenica, ARP-5 anti-angiogenica). Rilevanza per i tumori da chiarire.",
+        "sintesi": "Polisaccaridi: effetti opposti sull'angiogenesi in pesce zebra e HUVEC secondo la frazione (PAR-3 pro-angiogenica, ARP-5 anti-angiogenica). Rilevanza per i tumori da chiarire.",
         "fonti": [
           "nie2024",
           "li2024b"
@@ -302,7 +314,7 @@
       {
         "area": "sonno-stress",
         "livello": "preclinica",
-        "sintesi": "Effetto sedativo-ipnotico nel topo in uno studio su cinque specie; nessun dato sull'uomo.",
+        "sintesi": "In uno studio su cinque Polyporales effetto sedativo-ipnotico nel topo; non è chiaro se sia attribuibile a questa specie; nessun dato sull'uomo.",
         "fonti": [
           "chen2024-38555773"
         ]
@@ -325,6 +337,14 @@
           "li2024b",
           "chen2021-33822509"
         ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Il corpo fruttifero inibisce in provetta l'ossidazione delle LDL e l'HMG-CoA reduttasi; nessun dato animale o umano nelle fonti lette.",
+        "fonti": [
+          "seng2017b"
+        ]
       }
     ],
     "limiti": [
@@ -338,7 +358,7 @@
     "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico. L'unico dato è una dose singola di 2000 mg/kg di micelio nel ratto senza effetti avversi in 14 giorni; non ci sono dati cronici. Il contatto riportato nei neonati riguarda la collana, non l'ingestione.",
     "controindicazioni": [
       {
-        "testo": "Cautela in chi è in terapia oncologica: frazioni polisaccaridiche con effetto pro-angiogenico (PAR-3) e anti-angiogenico (ARP-5) in provetta e zebrafish; il rischio nei pazienti non è stato studiato.",
+        "testo": "Cautela in chi è in terapia oncologica: frazioni polisaccaridiche con effetto pro-angiogenico (PAR-3) e anti-angiogenico (ARP-5) in provetta e pesce zebra; il rischio nei pazienti non è stato studiato.",
         "fonti": [
           "nie2024",
           "li2024b"
@@ -353,7 +373,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Ipotesi non verificata: l'effetto sedativo-ipnotico osservato nel topo (studio su cinque specie) potrebbe sommarsi a quello di farmaci depressori del sistema nervoso centrale; nessuno studio sull'uomo.",
+        "testo": "Ipotesi non verificata: l'effetto sedativo-ipnotico osservato nel topo in uno studio su cinque specie, non specifico di questa specie potrebbe sommarsi a quello di farmaci depressori del sistema nervoso centrale; nessuno studio sull'uomo.",
         "fonti": [
           "chen2024-38555773"
         ]
