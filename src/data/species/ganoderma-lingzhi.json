@@ -1,0 +1,376 @@
+{
+  "nomeScientifico": "Ganoderma lingzhi",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [
+    {
+      "nome": "Ganoderma sichuanense",
+      "nota": "Uno studio del 2026 riferisce che il lingzhi coltivato in Cina è ora riconosciuto come G. sichuanense; altri studi ne discutono la tipificazione e l'identità. Il conflitto non è risolto nelle fonti lette."
+    },
+    {
+      "nome": "Ganoderma lucidum (in senso lato)",
+      "nota": "Nome applicato per decenni ai lingzhi cinesi e a molti studi sull'uomo e sugli animali; secondo studi di genetica G. lucidum in senso stretto ha distribuzione limitata e molti prodotti venduti come G. lucidum contengono G. lingzhi. La sinonimia non è risolta."
+    }
+  ],
+  "nomiComuni": {
+    "it": [
+      "lingzhi"
+    ],
+    "en": [
+      "lingzhi",
+      "reishi",
+      "Mushroom of Immortality"
+    ],
+    "zh": [
+      {
+        "hanzi": "灵芝",
+        "pinyin": "língzhī"
+      }
+    ],
+    "ja": [
+      {
+        "scrittura": "霊芝",
+        "romaji": "reishi"
+      }
+    ]
+  },
+  "notaTassonomica": "Il manuale ha già la scheda di Ganoderma lucidum. Questa scheda raccoglie solo gli studi che nominano esplicitamente G. lingzhi: i molti studi sul «Lingzhi» o su G. lucidum che non lo nominano non gli sono attribuiti, anche se è probabile che alcuni riguardino lo stesso fungo. Studi di genetica mostrano che i prodotti commerciali venduti come G. lucidum contengono in prevalenza G. lingzhi, e che il lingzhi coltivato in Cina è discusso come G. sichuanense. Autore del nome non confermato.",
+  "fontiNota": [
+    "hennicke2016",
+    "loyd2018",
+    "du2023",
+    "yao2020-32463997",
+    "kwon2016",
+    "liang2026-42912808",
+    "lin2019",
+    "gunnels2020"
+  ],
+  "sintesi": "Il fungo medicinale cinese detto lingzhi (reishi in giapponese), nativo dell'Asia e coltivato in grande scala; la sua identità rispetto a Ganoderma lucidum e a G. sichuanense è ancora discussa, e gran parte dei prodotti venduti come G. lucidum lo contiene. Fonti moderne lo descrivono come usato in Cina da migliaia di anni per salute e longevità. Gli studi che lo nominano esplicitamente sono quasi tutti di provetta e di animale: triterpenoidi e steroidi isolati sono citotossici su linee tumorali, i triterpenoidi proteggono il fegato nel topo, l'estratto acquoso modifica acidi biliari e microbiota nel ratto, il fungo autodigerito protegge dalla sepsi nel topo. Per l'uomo c'è solo un caso clinico di epatite acuta dopo polvere di reishi e alcol. Nessuno studio clinico sull'efficacia.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti; nativo dell'Asia.",
+    "substrato": "Nella coltivazione tradizionale tronchi o segatura di legno duro; prove su steli di Miscanthus e su terreno di replantagione di tiglio.",
+    "distribuzione": "Nativo dell'Asia; coltivato in Cina e in altri Paesi.",
+    "coltivazione": "Coltivazione industriale su substrato e in terreno; i ceppi coltivati variano per regione. La muffa verde Trichoderma è un problema delle colture."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "La parte più studiata: triterpenoidi, steroidi, norsteroidi."
+    },
+    {
+      "parte": "Spore",
+      "nota": "Considerate una risorsa farmaceutica; la resa in spore è legata al peso del corpo fruttifero."
+    },
+    {
+      "parte": "Micelio e colture sommerse",
+      "nota": "Fonte di triterpeni e polisaccaridi; dati non attribuibili al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "spore",
+    "polvere",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Fonti moderne riferiscono che il fungo medicinale è usato in Cina da migliaia di anni per la salute e la longevità, e che è un simbolo di buona fortuna con antichi nomi come «Ruizhi», «Shenzhi» e «Xiancao»; una revisione cinese cita la presenza del genere nello Shennong Bencao Jing (testo originale non letto). (certezza media). In Giappone il fungo è noto come «reishi». Natura, sapore, meridiano, preparazione e dose non sono citati.",
+      "usi": [
+        {
+          "uso": "Salute generale e longevità (uso riferito da fonti moderne; non una indicazione verificata).",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "loyd2018"
+          ]
+        }
+      ],
+      "fonti": [
+        "lin2019"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: il passo dello Shennong Bencao Jing citato da una revisione non è stato letto nel testo originale; nessun riscontro per Kampo, coreana, ayurvedica, unani, tibetana o russa.",
+    "Uso tradizionale: natura, sapore, meridiano, preparazione e dose non citati; ",
+    "Studi sull'uomo: nessuno studio clinico su G. lingzhi con nome esplicito; molti studi umani riguardano il «Lingzhi» o G. lucidum e non gli sono attribuiti; una revisione di studi randomizzati sulla cognizione non include G. lingzhi.",
+    "Oncologia: solo provetta e roditori (anche dati di protezione da farmaci antitumorali); nessun dato su pazienti con nome esplicito.",
+    "Interazioni: nessun dato su anticoagulanti, antidiabetici, chemioterapici, immunosoppressori; lacuna importante per chi è in terapia.",
+    "Tassonomia: conflitto G. lingzhi / G. sichuanense / G. lucidum non risolto; autore del nome non confermato.",
+    "Meccanismi: i dati di G. lucidum e di altre specie non sono attribuiti a questo fungo; i meccanismi sono solo quelli di studi con il nome G. lingzhi.",
+    "Fonti lette solo come riassunto; ricerca PubMed non esaustiva."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Acidi ganoderici e altri triterpeni lanostanici",
+        "classe": "Triterpenoidi",
+        "note": "17 triterpeni quantificati per cromatografia in G. lingzhi e specie affini; acidi triterpenici prodotti anche in coltura sommersa.",
+        "fonti": [
+          "liu2017-29028618",
+          "wang2016-27775633"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Lucidumolo C e D",
+        "classe": "Triterpeni lanostanici",
+        "note": "Il lucidumolo C ha CI50 di 7,86 µM su cellule HCT-116 in provetta; il D è citotossico su più linee. Nessun dato sull'uomo.",
+        "fonti": [
+          "amen2016",
+          "satria2019"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "steroli",
+        "nome": "Steroidi ergostanici citotossici",
+        "classe": "Steroidi",
+        "note": "Due steroidi nuovi con CI50 da 5,15 a 8,57 µg/mL su cellule A549 e MCF-7 in provetta.",
+        "fonti": [
+          "yu2021-33212127"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Lingzhilattoni A-C",
+        "classe": "Lattoni",
+        "note": "Migliorano la nefropatia da adriamicina nel topo; solo dati animali.",
+        "fonti": [
+          "yan2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Sesquiterpenoidi e polichetidi",
+        "classe": "Terpenoidi e polichetidi",
+        "note": "Composti nuovi isolati dal corpo fruttifero; nessuna attività biologica testata nei riassunti letti.",
+        "fonti": [
+          "zhao2019-35539093"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto e i composti isolati inibiscono la Rho-chinasi (ROCK-I e ROCK-II) in provetta, in parte per la struttura dei triterpeni. Bersagli molecolari: ROCK-I, ROCK-II. Modello: provetta (estratto e composti isolati).",
+        "fonti": [
+          "amen2017"
+        ]
+      },
+      {
+        "testo": "I triterpenoidi riducono nel topo transaminasi e danno istologico nel danno acuto da CCl4; le vie Nrf2/Keap1 e NF-κB sono indicate dagli autori; interazione diretta non dimostrata. Bersagli molecolari: via Nrf2/Keap1, NF-κB (indicate dagli autori). Modello: animale (topo; dose e numero non riportati).",
+        "fonti": [
+          "wen2026"
+        ]
+      },
+      {
+        "testo": "Nel ratto con dieta grassa per tre settimane l'estratto acquoso riduce gli acidi biliari secondari nelle feci e aumenta muco e propionato nel cieco. Nessun bersaglio molecolare identificato; marcatori misurati: acidi biliari, muco, acidi grassi a catena corta, microflora. Modello: animale (ratto; numero non riportato).",
+        "fonti": [
+          "yang2017"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il fungo autodigerito protegge il topo dall'infiammazione intestinale e dalla sepsi da indometacina meglio del fungo intero. Nessun bersaglio molecolare identificato; marcatore misurato: sopravvivenza. Modello: animale (topo).",
+        "fonti": [
+          "ishimoto2018"
+        ]
+      },
+      {
+        "testo": "Il lucidumolo C ha citotossicità selettiva su HCT-116, Caco-2, HepG2 e HeLa rispetto a cellule normali; il lucidumolo D è citotossico su MCF-7, HepG2, HeLa, Caco-2 e HCT-116; gli steroidi isolati sono citotossici su A549 e MCF-7. Nessun bersaglio molecolare identificato. Modello: provetta (composti purificati).",
+        "fonti": [
+          "amen2016",
+          "satria2019",
+          "yu2021-33212127"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I lingzhilattoni migliorano la nefropatia da adriamicina nel topo. Nessun bersaglio molecolare identificato. Modello: animale (topo).",
+        "fonti": [
+          "yan2016"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli estratti di triterpeni con etanolo all'80% inibiscono l'α-glucosidasi. Bersagli molecolari: α-glucosidasi. Modello: provetta (estratto).",
+        "fonti": [
+          "hua2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico: uomo di 47 anni con epatite acuta e transaminasi molto alte dopo aver assunto polvere di reishi (G. lingzhi) insieme ad alcol; trattamento con N-acetilcisteina, guarigione completa in due settimane. Dose e durata non riportate; l'effetto non si può attribuire al solo fungo.",
+        "fonti": [
+          "guedikian2023"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione sistematica di studi randomizzati sulla cognizione (sette studi) non include studi su G. lingzhi: non esiste uno studio randomizzato con il nome esplicito.",
+        "fonti": [
+          "marsh2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con infiammazione intestinale e sepsi da indometacina: sopravvivenza mediana di 11 giorni col fungo autodigerito contro 5 nel gruppo di confronto.",
+        "fonti": [
+          "ishimoto2018"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con danno epatico acuto da CCl4: i triterpenoidi riducono transaminasi e danno istologico.",
+        "fonti": [
+          "wen2026"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con nefropatia da adriamicina: i lingzhilattoni la migliorano.",
+        "fonti": [
+          "yan2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto con dieta grassa: l'estratto acquoso riduce gli acidi biliari secondari fecali e modifica muco e microflora; ambito della prevenzione del tumore del colon nei roditori.",
+        "fonti": [
+          "yang2017"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Lucidumolo C (CI50 7,86 µM su HCT-116), lucidumolo D e due steroidi ergostanici (CI50 5,15-8,57 µg/mL): citotossicità su linee tumorali. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "amen2016",
+          "satria2019",
+          "yu2021-33212127"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Triterpeni acidi di coltura sommersa con proprietà antitumorali (nessuna cifra nel riassunto); inibizione di ROCK e dell'α-glucosidasi da parte di estratti e composti.",
+        "fonti": [
+          "wang2016-27775633",
+          "amen2017",
+          "hua2025"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Triterpenoidi proteggono il fegato dal danno da CCl4 nel topo; un caso clinico di epatite acuta con reishi e alcol segnala un possibile rischio; nessuno studio sull'efficacia nell'uomo.",
+        "fonti": [
+          "wen2026",
+          "guedikian2023"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Il fungo autodigerito protegge dalla sepsi nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "ishimoto2018"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "I lingzhilattoni migliorano la nefropatia da adriamicina nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "yan2016"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Estratto di triterpeni inibisce l'α-glucosidasi in provetta; nessun dato animale o umano nelle fonti lette.",
+        "fonti": [
+          "hua2025"
+        ]
+      },
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Nel ratto l'estratto acquoso modifica acidi biliari, muco e microflora; nel topo il fungo autodigerito protegge dall'infiammazione intestinale; nessun dato sull'uomo.",
+        "fonti": [
+          "yang2017",
+          "ishimoto2018"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Triterpeni e steroidi citotossici su linee tumorali in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "amen2016",
+          "satria2019",
+          "yu2021-33212127"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sull'efficacia con nome esplicito.",
+      "Studi sul «Lingzhi» e su G. lucidum non attribuiti a questa specie.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Dati di coltura sommersa e di mangimi per polli non attribuibili all'uomo."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non dimostrata. Un caso clinico segnala epatite acuta dopo polvere di reishi (G. lingzhi) e alcol; il riassunto non permette di attribuire l'effetto al solo fungo. Non ci sono dosi o durate sicure documentate.",
+    "controindicazioni": [
+      {
+        "testo": "Cautela in chi ha malattie del fegato o consuma alcol: un caso clinico di epatite acuta con transaminasi molto alte dopo polvere di G. lingzhi e alcol; il nesso con il solo fungo non è dimostrato.",
+        "fonti": [
+          "guedikian2023"
+        ]
+      },
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato di interazione con chemioterapici o altre terapie.",
+        "fonti": [],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nessuna interazione con anticoagulanti, antidiabetici, chemioterapici o immunosoppressori è stata trovata nelle fonti lette: l'assenza di dati non è un dato di sicurezza.",
+        "fonti": []
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Epatite acuta con transaminasi molto alte in un uomo di 47 anni che aveva assunto polvere di G. lingzhi insieme ad alcol; guarigione completa in due settimane con N-acetilcisteina.",
+        "fonti": [
+          "guedikian2023"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio di specie: sette polveri vendute come G. lucidum contenevano tutte DNA di G. lingzhi, e il 93% dei prodotti commerciali analizzati lo conteneva; in alcuni compaiono anche G. applanatum, G. australe, G. gibbosum, G. sessile e G. sinense. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "triterpenoidi",
+    "steroli"
+  ],
+  "slug": "ganoderma-lingzhi"
+}

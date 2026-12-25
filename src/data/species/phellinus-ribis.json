@@ -1,0 +1,328 @@
+{
+  "nomeScientifico": "Phellinus ribis",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Hymenochaetaceae",
+  "sinonimi": [
+    {
+      "nome": "Phylloporia ribis (Schumach.:Fr.) Ryvarden",
+      "nota": "Nome usato in vari studi cinesi; nessun riassunto letto dichiara la sinonimia con Phellinus ribis, da confermare con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Gli studi usano sia Phellinus ribis (gruppo di Shandong) sia Phylloporia ribis. L'equivalenza dei due nomi non è dichiarata nei riassunti letti. La famiglia Hymenochaetaceae è indicata per Phylloporia ribis da uno studio cinese di controllo chimico.",
+  "fontiNota": [
+    "chen2021",
+    "bian2023",
+    "zhao2018-29667505",
+    "lu2014-24713262"
+  ],
+  "sintesi": "Fungo lignicolo cinese (Phellinus ribis, anche Phylloporia ribis), studiato soprattutto da un gruppo dell'Università di medicina tradizionale cinese dello Shandong. Dati solo di provetta e di animale: polisaccaridi (PRG) migliorano memoria e apprendimento nel topo SAMP8 e proteggono cellule PC12 dal danno da amiloide; derivati solfatati (PRP-S16, PRP-S1/S2) bloccano l'angiogenesi e rallentano tumori nel topo; benzofurani promuovono la crescita dei neuriti; un composto, la phelliribsina B, è citotossico su cellule tumorali in provetta. Un micelio fermentato è stato approvato in Cina come nuovo alimento dopo prove di tossicità nel topo e nel ratto. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo selvatico lignicolo che causa carie bianca del legno.",
+    "substrato": "Le fonti sono in conflitto: uno studio lo descrive come parassita dei rizomi vivi di biancospino e pero, un altro come vivente sulle ceppaie di Lonicera japonica. Da verificare con una fonte micologica.",
+    "distribuzione": "Non descritta nei riassunti letti; gli studi provengono dalla Cina.",
+    "coltivazione": "Un micelio fermentato è stato approvato in Cina come materiale alimentare nuovo (dato regolatorio); il riassunto non chiarisce il substrato di fermentazione."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero essiccato",
+      "nota": "Usato per estratti acquosi e alcolici e per isolare polisaccaridi e composti."
+    },
+    {
+      "parte": "Micelio fermentato",
+      "nota": "Oggetto delle prove di tossicità nel topo e nel ratto; dato non attribuibile al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una fonte moderna cinese riferisce un uso nel folclore cinese per malattie di lunga durata, debolezza e perdita di memoria in età avanzata; il testo classico, la preparazione e la dose non sono citati (certezza bassa). Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "bian2023"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico letto; l'uso nel folclore cinese è riferito da una sola fonte moderna, senza testo di riferimento, preparazione o dose.",
+    "Studi sull'uomo: nessuno trovato (né studi clinici, né osservazionali, né casi clinici, né revisioni).",
+    "Oncologia: solo dati preclinici su polisaccaridi solfatati e su un composto isolato; nessun dato su pazienti.",
+    "Sicurezza: dati solo animali e solo per il micelio fermentato; nessun dato sull'uomo.",
+    "Tassonomia: sinonimia Phellinus ribis / Phylloporia ribis e autore di Phellinus ribis non confermati.",
+    "Ecologia: conflitto tra le fonti sull'ospite.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati.",
+    "Dosi e numero di animali non riportati nei riassunti di diversi studi sul topo.",
+    "Molti lavori hanno lo stesso gruppo di autori: i dati possono sovrapporsi. Il lavoro sulla ribisina A porta la data 2027 nei metadati (pubblicazione elettronica 2026): da controllare.",
+    "Fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "PRG (β-glucano con catena legata 1→3 e ramificazioni 1→6, circa 5,16 kDa)",
+        "classe": "Polisaccaridi",
+        "note": "Attività neurotrofica su cellule PC12; struttura descritta da Liu 2015.",
+        "fonti": [
+          "liu2015-25965467"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "PRP-S16, PRP-S1, PRP-S2 (derivati solfatati del glucano)",
+        "classe": "Polisaccaridi solfatati",
+        "note": "Preparati chimicamente; attività antiangiogenica e antitumorale in provetta e nel topo.",
+        "fonti": [
+          "liu2014-24721049",
+          "liu2018-29074083",
+          "ding2020"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ribisine A-G (benzofurani) e dibenzofurani",
+        "classe": "Benzofurani",
+        "note": "Le ribisine promuovono la crescita dei neuriti in cellule PC12 (1-30 µM); un dibenzofurano riduce l'ossido nitrico nei macrofagi (CI50 12,23 µM).",
+        "fonti": [
+          "liu2012-23215538",
+          "dong2021-32608259",
+          "wang2026-42297077",
+          "du2027"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Phelliribsina A (spiroindene) e B (stirilpirone)",
+        "classe": "Pigmenti e pironi",
+        "note": "La B è citotossica su HepG2 (32,71 µM) e SKOV-3 (57,89 µM) in provetta.",
+        "fonti": [
+          "kubo2014",
+          "ren2022"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Clorofelline A-C (composti policlorurati)",
+        "classe": "Composti clorurati",
+        "note": "Attivano PPAR-γ in provetta; la C è la più attiva.",
+        "fonti": [
+          "lee2008-18667308"
+        ]
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina",
+        "classe": "Antiossidante",
+        "note": "Antiossidante più abbondante nel fungo selvatico (oltre il 65% degli antiossidanti separati).",
+        "fonti": [
+          "zhao2018-29667505"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acidi fenolici e flavonoidi (acido gallico, quercetina, acido vanillico)",
+        "classe": "Fenoli",
+        "note": "Rilevati negli estratti ottimizzati.",
+        "fonti": [
+          "korkmaz2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride PRG riduce l'apoptosi di cellule PC12 trattate con amiloide β25-35 e aumenta ERK fosforilata, CREB fosforilata e BDNF; nel topo SAMP8 migliora apprendimento e memoria spaziale e riduce l'amiloide β1-42. Bersagli molecolari: via BDNF/ERK/CREB (indicata dagli autori; interazione diretta non dimostrata). Modello: provetta (PC12) e animale (topo SAMP8; dose e numero di animali non riportati).",
+        "fonti": [
+          "bian2023",
+          "zhang2024-38763005"
+        ]
+      },
+      {
+        "testo": "La ribisina A protegge cellule PC12 dal danno da amiloide β25-35, con riduzione di LDH, specie reattive dell'ossigeno, TNF-α e IL-6 e aumento della SOD. Bersagli molecolari: via TrkB/ERK/CREB (indicata dagli autori). Modello: provetta (composto purificato).",
+        "fonti": [
+          "du2027"
+        ]
+      },
+      {
+        "testo": "Le ribisine e i benzofurani potenziano la crescita dei neuriti in cellule PC12 in presenza di NGF (1-30 µM). Bersagli molecolari: potenziamento dell'azione del fattore di crescita nervoso (NGF), meccanismo non descritto nei riassunti. Modello: provetta (composti isolati).",
+        "fonti": [
+          "liu2012-23215538",
+          "dong2021-32608259"
+        ]
+      },
+      {
+        "testo": "Il derivato solfatato PRP-S16 blocca la formazione di vasi in cellule EA.hy926 e nella membrana corioallantoidea del pollo, riduce VEGF e inibisce la via ERK1/2 e VEGFR-2; nel topo con carcinoma polmonare di Lewis riduce la densità dei microvasi tumorali e la crescita del tumore. Bersagli molecolari: VEGF, VEGFR-2, via ERK1/2. Modello: provetta, uovo di pollo e animale (topo LLC; dose e numero non riportati).",
+        "fonti": [
+          "liu2018-29074083",
+          "ding2020"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I derivati solfatati PRP-S1 e PRP-S2 bloccano l'angiogenesi in zebrafish e HUVEC e hanno attività antitumorale su cellule SKOV-3 e nel topo con carcinoma epatocellulare H22. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta, zebrafish e animale.",
+        "fonti": [
+          "liu2014-24721049"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La phelliribsina B è citotossica su HepG2 (CI50 32,71 µM) e SKOV-3 (57,89 µM). Nessun bersaglio molecolare identificato. Modello: provetta (composto purificato).",
+        "fonti": [
+          "ren2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un dibenzofurano riduce ossido nitrico (CI50 12,23 µM), IL-6, IL-1β e TNF-α in macrofagi RAW 264.7 stimolati da LPS. Nessun bersaglio molecolare identificato; marcatori misurati: NO e citochine. Modello: provetta (composto purificato).",
+        "fonti": [
+          "wang2026-42297077"
+        ]
+      },
+      {
+        "testo": "Le clorofelline A-C attivano il recettore PPAR-γ; la C è la più attiva, con attività paragonabile al rosiglitazone. Bersagli molecolari: PPAR-γ. Modello: provetta (composti isolati).",
+        "fonti": [
+          "lee2008-18667308"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Micelio fermentato: nel topo la dose di 10 g/kg due volte al giorno non ha raggiunto la dose massima tollerata (oltre 10 g/kg in entrambi i sessi); nel ratto Sprague-Dawley per 90 giorni (1,25-10% del mangime) nessun effetto su mortalità, istologia, ematologia e chimica del sangue, con effetto sul solo aumento di peso; NOAEL superiore a 8,7 g/kg/die. Dato sul micelio, non sul corpo fruttifero.",
+        "fonti": [
+          "lu2014-24713262"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo SAMP8 (modello di Alzheimer): PRG migliora memoria e apprendimento, riduce l'amiloide β1-42 e l'apoptosi, e modula microbiota e metabolismo sierico. Dose e numero non riportati.",
+        "fonti": [
+          "zhang2024-38763005",
+          "zhang2025-40445406"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con carcinoma polmonare di Lewis: PRP-S16 riduce microvasi e crescita del tumore. Topo con carcinoma H22: PRP-S1 e PRP-S2 attività antitumorale senza segni di tossicità generale. Dose e numero non riportati. Dato su derivati chimici, non sul fungo.",
+        "fonti": [
+          "ding2020",
+          "liu2014-24721049"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule PC12: PRG, DPRG (forma degradata, vitalità 83,4%) e ribisina A proteggono dal danno da amiloide.",
+        "fonti": [
+          "bian2023",
+          "yang2019-31434196",
+          "du2027"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Phelliribsina B: citotossicità su HepG2 e SKOV-3. Dato di provetta, non indica efficacia nell'uomo.",
+        "fonti": [
+          "ren2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti ottimizzati con rete neurale e algoritmo genetico: maggiore attività antiossidante, antiproliferativa e di inibizione delle colinesterasi rispetto al metodo di confronto.",
+        "fonti": [
+          "korkmaz2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Controllo chimico di 18 nucleosidi e nucleobasi (10 quantificati, da 0,072 a 1,28 mg/g) e antiossidanti del fungo selvatico (ergotioneina prevalente).",
+        "fonti": [
+          "chen2021",
+          "zhao2018-29667505"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaride PRG e ribisine proteggono cellule PC12 dall'amiloide; PRG migliora la memoria nel topo SAMP8. Nessun dato sull'uomo.",
+        "fonti": [
+          "bian2023",
+          "zhang2024-38763005",
+          "du2027"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Derivati solfatati antiangiogenici e antitumorali nel topo; phelliribsina B citotossica in provetta. Nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "ding2020",
+          "liu2014-24721049",
+          "ren2022"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Clorofelline attivano PPAR-γ in provetta; nessun dato animale o umano.",
+        "fonti": [
+          "lee2008-18667308"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Molti studi dello stesso gruppo: possibile sovrapposizione.",
+      "Dati antitumorali su derivati chimici, non sul fungo intero."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata. Un micelio fermentato è stato approvato in Cina come nuovo alimento dopo prove nel topo e nel ratto (dose massima tollerata oltre 10 g/kg; NOAEL oltre 8,7 g/kg/die): è un dato animale su un prodotto diverso dal corpo fruttifero usato negli studi sperimentali.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: i derivati solfatati inibiscono l'angiogenesi in provetta e nel topo; un effetto sommato a terapie antitumorali o antiangiogeniche non è stato studiato.",
+        "fonti": [
+          "ding2020"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel topo e nel ratto trattati col micelio fermentato nessun effetto avverso di rilievo, salvo un effetto sull'aumento del peso corporeo nei ratti (dose non indicata nel riassunto).",
+        "fonti": [
+          "lu2014-24713262"
+        ]
+      }
+    ],
+    "note": "Nessun caso clinico né dato di farmacovigilanza trovato. Scheda senza dosi consigliate; il dato di sicurezza non vale per estratti o polisaccaridi sperimentali."
+  },
+  "termini": [
+    "polisaccaridi",
+    "ergotioneina",
+    "fenoli",
+    "ngf"
+  ],
+  "slug": "phellinus-ribis"
+}

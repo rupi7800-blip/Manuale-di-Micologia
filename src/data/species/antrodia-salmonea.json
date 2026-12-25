@@ -1,0 +1,339 @@
+{
+  "nomeScientifico": "Antrodia salmonea",
+  "autoreTassonomico": "da-verificare",
+  "famiglia": "Polyporaceae",
+  "sinonimi": [
+    {
+      "nome": "Taiwanofungus salmoneus (T.T. Chang & W.N. Chou) Sheng H. Wu et al.",
+      "nota": "Nome usato negli studi recenti con la dicitura «(=Antrodia salmonea)»; equivalenza confermata solo dai riassunti, da verificare in una banca dati tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Specie distinta da Antrodia cinnamomea (A. camphorata), già presente nel manuale: sono filogeneticamente vicine e alcuni composti si sovrappongono. In questa scheda sono usati solo i dati attribuiti esplicitamente ad A. salmonea / Taiwanofungus salmoneus; due studi su antcine di entrambe le specie e uno sull'antcina M senza specie indicata sono esclusi. Il confronto diretto tra le due specie usa solo i dati separati per specie. Una traslitterazione taiwanese, «shiang-shan-chih», compare in uno studio: grafia da verificare.",
+  "fontiNota": [
+    "chiu2007",
+    "senthil2020",
+    "chiang2013",
+    "chiang2015",
+    "chen2022-36482936",
+    "shen2007"
+  ],
+  "sintesi": "Fungo endemico di Taiwan, epifita su Cunninghamia konishii, affine ad Antrodia cinnamomea. Gli studi, quasi tutti taiwanesi, sono di provetta e di animale e riguardano soprattutto l'oncologia: brodo di fermentazione e micelio inducono morte cellulare e riducono tumori nel topo nudo (ovaio, colon, prostata, mammella triplo negativo, testa e collo, glioblastoma, leucemia); gli estratti hanno inoltre effetto antiossidante, antinfiammatorio e antiangiogenico. Dai corpi fruttiferi sono stati isolati triterpenoidi (antcina C, acidi zhankuici) e naftochinoni. Nel confronto diretto è risultato più citotossico di A. cinnamomea. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo endemico di Taiwan, epifita su Cunninghamia konishii.",
+    "substrato": "Epifita su Cunninghamia konishii.",
+    "distribuzione": "Taiwan.",
+    "coltivazione": "Negli studi si usano brodo di fermentazione sommersa, micelio e cereali fermentati allo stato solido (grano saraceno, avena, riso, frumento)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei triterpenoidi e naftochinoni isolati."
+    },
+    {
+      "parte": "Brodo di fermentazione sommersa e micelio",
+      "nota": "Usati nella maggior parte degli studi oncologici: dati non attribuibili al corpo fruttifero."
+    },
+    {
+      "parte": "Cereali fermentati",
+      "nota": "Estratti di cereali fermentati col micelio, anche in un pane; dati non attribuibili al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "taiwanese",
+      "sintesi": "Studi moderni riferiscono che il fungo è usato nella medicina popolare taiwanese e come fungo medicinale tradizionale cinese, in particolare per malattie legate ai radicali liberi e all'infiammazione; un solo studio cita, senza riferimento, effetti su diarrea, dolore addominale e ipertensione. Nessun testo classico, preparazione o dose è citato (certezza bassa). Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "chang2017a",
+        "yang2019b",
+        "yang2014",
+        "yang2015",
+        "chen2022-36482936"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano) letto; gli usi vengono da studi moderni, senza preparazione o dose.",
+    "Studi sull'uomo: nessuno trovato (né studi clinici, né osservazionali, né casi clinici).",
+    "Oncologia: tutti gli studi sono di provetta o sul topo; nessuno studio su pazienti né sul rischio per chi è in terapia oncologica.",
+    "Sicurezza: nessuno studio di tossicità acuta o cronica; l'unico dato è la maggiore citotossicità rispetto ad A. cinnamomea.",
+    "Tassonomia: equivalenza con Taiwanofungus salmoneus e autore del nome da verificare.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati.",
+    "Dosi e numero di animali non verificati; fonti lette solo come riassunto; ricerca limitata a PubMed.",
+    "Dati con brodo, micelio e cereali fermentati non equivalgono ai dati sul corpo fruttifero."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Antcina C",
+        "classe": "Triterpenoidi ergostanici",
+        "note": "Composto principale nel corpo fruttifero (184,85 ± 0,96 µg/mg); antcina M e metil antcinato K compaiono solo nell'impronta chimica di A. salmonea e non in quella di A. cinnamomea.",
+        "fonti": [
+          "chen2016-26550789"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Metil antcinato L, antcina M, metil antcinato K, acidi zhankuici A-C",
+        "classe": "Triterpenoidi ergostanici",
+        "note": "Isolati dal corpo fruttifero; attività antiossidante con CI50 circa 2,0-8,8 µM in provetta.",
+        "fonti": [
+          "shen2007"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Lanostani e naftochinoni",
+        "classe": "Triterpenoidi e naftochinoni",
+        "note": "Quattro composti nuovi dal corpo fruttifero; attività antiossidante su leucociti (CI50 3,5-25,8 µM).",
+        "fonti": [
+          "shen2006"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Salmononi A-D e salmoneatine A-G",
+        "classe": "Naftochinoni e triterpenoidi",
+        "note": "Composti nuovi isolati da Taiwanofungus salmoneus; inibizione della glicoproteina P in provetta; struttura da confermare nel testo completo.",
+        "fonti": [
+          "cheng2021"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti volatili (α-cedrene, 1-octen-3-olo, D-limonene, germacrene D)",
+        "classe": "Volatili",
+        "note": "Profilo volatile del corpo fruttifero.",
+        "fonti": [
+          "chen2016-26550789"
+        ]
+      },
+      {
+        "slug": "lovastatina",
+        "nome": "Lovastatina, ergosterolo",
+        "classe": "Metaboliti dei cereali fermentati",
+        "note": "Dosati nei cereali fermentati (lovastatina 3,06-5,60 µg/g; ergosterolo 1070-1212 µg/g) e nel pane con micelio (lovastatina 0,43 µg/g); non riferiti al corpo fruttifero.",
+        "fonti": [
+          "chiang2015",
+          "chien2016"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il brodo di fermentazione induce apoptosi in cellule di cancro ovarico (SKOV-3, A2780) con produzione di specie reattive dell'ossigeno; la via HER-2/PI3K-AKT risulta inibita (indicata dagli autori; interazione diretta non dimostrata). Bersagli molecolari: HER-2, PI3K/AKT (via indicata dagli autori). Modello: provetta (brodo di fermentazione).",
+        "fonti": [
+          "yang2019a",
+          "yang2019b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel colon (SW620, HCT116, HT29) il brodo induce apoptosi e autofagia e nel topo AOM-DSS riduce la tumorigenesi. Nessun bersaglio molecolare identificato nel riassunto; marcatori misurati: apoptosi e autofagia. Modello: provetta e animale (topo; dose e numero non riportati).",
+        "fonti": [
+          "yang2021-34031264"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nella prostata (DU145, PC3, LNCaP) estratti inducono arresto del ciclo cellulare e apoptosi. Nessun bersaglio molecolare identificato; marcatori misurati: ciclo cellulare e apoptosi. Modello: provetta.",
+        "fonti": [
+          "cheng2022-36073569",
+          "chen2022-36482936"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel carcinoma mammario triplo negativo (MDA-MB-231) arresto in fase G2 e riduzione del tumore nel topo nudo; blocco di EMT e metastasi con coinvolgimento delle vie NF-κB e Wnt/β-catenina (indicate dagli autori; interazione diretta non dimostrata). Bersagli molecolari: NF-κB, Wnt/β-catenina (vie indicate dagli autori). Modello: provetta e animale (topo nudo).",
+        "fonti": [
+          "chang2017a",
+          "chang2017b",
+          "hseu2019-30529123"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In testa e collo (OECM-1, FaDu-Twist) l'estratto agisce su EMT ed effetto Warburg con riduzione del tumore nel topo nudo; nel glioblastoma (GBM8401, U87MG) apoptosi e autofagia con riduzione del tumore nel topo nudo; nella leucemia HL-60 arresto in G1 e apoptosi con riduzione dei tumori nel topo nudo. Nessun bersaglio molecolare identificato nei riassunti; marcatori misurati: apoptosi, autofagia, ciclo cellulare, EMT. Modello: provetta e animale (topo nudo).",
+        "fonti": [
+          "hseu2024",
+          "yang2023-36563924",
+          "lin2023-36916401",
+          "hseu2014b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto di micelio e il cisplatino insieme hanno effetto sinergico su cellule SK-Hep-1 (fegato) in provetta. Nessun bersaglio molecolare identificato. Modello: provetta (estratto di micelio).",
+        "fonti": [
+          "chien2015-26349514"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto antiossida eritrociti e LDL umane in provetta; riduce l'infiammazione in macrofagi RAW264.7 con attivazione di Nrf2 (via indicata dagli autori) e l'edema da carragenina nel topo; inibisce la formazione di vasi in cellule EA.hy 926. Bersagli molecolari: via Nrf2 (indicata dagli autori). Modello: provetta e animale.",
+        "fonti": [
+          "hseu2014a",
+          "yang2015",
+          "huang2012-22326970",
+          "yang2014"
+        ]
+      },
+      {
+        "testo": "I salmononi e le salmoneatine inibiscono la glicoproteina P in provetta e invertono la resistenza a paclitaxel e vincristina in cellule resistenti. Bersagli molecolari: glicoproteina P (P-gp). Modello: provetta (composti isolati).",
+        "fonti": [
+          "cheng2021"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi nudi con tumori di mammella triplo negativo, testa e collo, glioblastoma e leucemia HL-60, e topi AOM-DSS per il colon: riduzione dei tumori o della tumorigenesi con brodo di fermentazione o estratti. Dosi e numero di animali non riportati; preparati di fermentazione, non corpo fruttifero.",
+        "fonti": [
+          "yang2021-34031264",
+          "chang2017a",
+          "chang2017b",
+          "hseu2024",
+          "yang2023-36563924",
+          "lin2023-36916401",
+          "hseu2014b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Riduzione dell'edema plantare da carragenina nel topo con estratto.",
+        "fonti": [
+          "huang2012-22326970"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Linee di ovaio (SKOV-3, A2780), prostata (DU145, PC3, LNCaP), fegato (SK-Hep-1) e altre: apoptosi, arresto del ciclo e sinergia con il cisplatino. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "yang2019a",
+          "yang2019b",
+          "cheng2022-36073569",
+          "chen2022-36482936",
+          "chien2015-26349514"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Antibatterico: l'estratto etanolico di micelio ha MIC e MBC di 6,25-12,50 mg/mL su cinque batteri.",
+        "fonti": [
+          "chiang2013"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Confronto diretto con A. cinnamomea: impronte chimiche e attività diverse; A. salmonea più citotossica.",
+        "fonti": [
+          "chen2016-26550789"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Analisi dell'ITS: A. salmonea nello stesso gruppo filogenetico di A. camphorata.",
+        "fonti": [
+          "chiu2007"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Molti studi di provetta e nel topo nudo su diversi tumori, con brodo di fermentazione o micelio; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "yang2019a",
+          "yang2021-34031264",
+          "chang2017a",
+          "lin2023-36916401",
+          "hseu2014b"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Effetto antinfiammatorio su macrofagi e nel topo, antiossidante in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "yang2015",
+          "huang2012-22326970",
+          "hseu2014a"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Antiossidante su LDL umane e inibizione dell'angiogenesi in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "hseu2014a",
+          "yang2014"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati vengono da brodo di fermentazione o micelio, non dal corpo fruttifero.",
+      "Dosi e numero di animali non verificati.",
+      "Molti studi dello stesso ambiente di ricerca taiwanese."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio di tossicità acuta o cronica e nessuno studio clinico. L'unico dato è la maggiore citotossicità rispetto ad A. cinnamomea, con raccomandazione degli autori di approfondire la tossicologia.",
+    "controindicazioni": [
+      {
+        "testo": "Nessun dato per chi è in terapia oncologica: gli studi sono di provetta e animali, e l'interferenza con le terapie non è stata studiata.",
+        "fonti": [
+          "chen2016-26550789"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: l'inibizione della glicoproteina P in provetta (con reversione della resistenza a paclitaxel e vincristina) potrebbe alterare l'assorbimento o l'eliminazione di farmaci sostrati della P-gp; non dimostrato nell'uomo.",
+        "fonti": [
+          "cheng2021"
+        ],
+        "onco": true
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel confronto diretto con A. cinnamomea, A. salmonea è risultata più citotossica; gli autori raccomandano una valutazione tossicologica più approfondita.",
+        "fonti": [
+          "chen2016-26550789"
+        ]
+      }
+    ],
+    "note": "Nessun caso clinico né dato di farmacovigilanza trovato. Rischio di confusione con A. cinnamomea e A. camphorata: i prodotti vanno identificati con cura. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "triterpenoidi",
+    "lovastatina",
+    "ergosterolo"
+  ],
+  "slug": "antrodia-salmonea"
+}

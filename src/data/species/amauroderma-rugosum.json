@@ -1,0 +1,386 @@
+{
+  "nomeScientifico": "Amauroderma rugosum",
+  "autoreTassonomico": "(Blume & T. Nees) Torrend",
+  "famiglia": "Ganodermataceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Sanguinoderma rugosum",
+      "nota": "Indicato come sinonimo negli studi più recenti; fonte tassonomica dedicata non letta, da confermare."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Black Lingzhi",
+      "Blood Lingzhi"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Studi recenti usano Sanguinoderma rugosum. La famiglia Ganodermataceae è riportata negli studi di farmacologia, ma un'analisi del genoma collocava il genere vicino alle Polyporaceae: da confermare. Il nome cinese «Jiǎzī» è citato da uno studio malese senza ideogrammi. Un nome malese usato dalla comunità Temuan, «budak cendawan sawan», è riportato dallo studio sulla tossicità acuta.",
+  "fontiNota": [
+    "zheng2022",
+    "nie2024",
+    "lin2021-33555992",
+    "sam2022",
+    "chan2025",
+    "chan2015",
+    "chan2013"
+  ],
+  "sintesi": "Fungo tropicale dei Ganodermataceae, detto «Black Lingzhi» o «Blood Lingzhi». Nella tradizione dei Temuan (Malesia) i gambi freschi si portano come collana contro le crisi epilettiche e il pianto dei neonati, senza ingestione; fonti moderne riferiscono l'uso in Cina per infiammazione, diuresi, mal di stomaco, insonnia e prevenzione del cancro. Dati solo di provetta e di animale: estratti riducono ulcera gastrica nel ratto e colite da DSS nel topo, polisaccaridi attivano macrofagi e modulano l'angiogenesi con effetti opposti secondo la frazione, estratti hanno effetto sedativo nel topo; una dose di 2000 mg/kg di micelio nel ratto non ha dato effetti avversi. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Fungo selvatico delle zone tropicali, raccolto in una foresta della Malesia (Belum, Perak).",
+    "substrato": "Non documentato nei riassunti letti.",
+    "distribuzione": "Zone tropicali; areale preciso non riportato.",
+    "coltivazione": "Corpi fruttiferi coltivati in una casa dei funghi dell'Università di Malaya; micelio ottenuto in coltura sommersa in molti studi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Gambo del corpo fruttifero (fresco)",
+      "nota": "Portato come collana dai Temuan: contatto, non ingestione."
+    },
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti acquosi ed etanolici, frazioni organiche e polisaccaridi degli studi sperimentali."
+    },
+    {
+      "parte": "Micelio di coltura sommersa",
+      "nota": "Estratti etanolici ed esano; dati non attribuibili al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Presso la comunità indigena Temuan (Malesia) i gambi freschi si indossano come collana per prevenire le crisi epilettiche e il pianto incessante dei neonati; la collana non implica ingestione. Uso riferito da studi moderni e da una revisione, senza testo originale (certezza media). Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "fung2017",
+        "chan2025",
+        "zheng2022"
+      ]
+    },
+    {
+      "tradizione": "mtc",
+      "sintesi": "Fonti moderne riferiscono che in Cina è usato per ridurre l'infiammazione, come diuretico, per il mal di stomaco, per l'insonnia e per prevenire il cancro; nessun testo classico è citato (certezza media-bassa). Gli studi più recenti dichiarano l'uso contro il cancro senza fonte storica.",
+      "usi": [
+        {
+          "uso": "Mal di stomaco e disturbi gastrici (uso riferito da fonti moderne).",
+          "aree": [
+            "digestivo"
+          ],
+          "fonti": [
+            "chan2015",
+            "zheng2022",
+            "li2024a"
+          ]
+        },
+        {
+          "uso": "Insonnia (uso riferito da una fonte moderna).",
+          "aree": [
+            "sonno-stress"
+          ],
+          "fonti": [
+            "chen2024-38555773"
+          ]
+        }
+      ],
+      "fonti": [
+        "chan2015",
+        "zheng2022",
+        "li2024a"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, unani, tibetano) letto; gli usi vengono da studi e revisioni moderne.",
+    "Uso tradizionale: preparazione e dose tradizionali non indicate; nessun riscontro per tradizioni giapponese, coreana, ayurvedica o africana.",
+    "Studi sull'uomo: nessuno trovato (né studi clinici, né osservazionali, né casi clinici).",
+    "Oncologia: solo dati di provetta e di zebrafish su frazioni polisaccaridiche con effetti opposti sull'angiogenesi; nessun dato su pazienti. Uno studio sulla doxorubicina nel topo è stato ritirato dalla rivista (notizia di ritiro) ed è escluso.",
+    "Sicurezza: solo una dose acuta nel ratto; nessun dato cronico né sull'uomo.",
+    "Tassonomia: sinonimia con Sanguinoderma rugosum e famiglia da confermare con fonte tassonomica.",
+    "Nomi comuni in italiano e giapponese non confermati; ideogrammi cinesi non riportati.",
+    "Fonti lette solo come riassunto; dosi e numero di animali non sempre riportati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (ARP-1, ARP-2, ARP-5, PAR-3)",
+        "classe": "Polisaccaridi",
+        "note": "ARP-1 e ARP-2 hanno struttura di β-(1→3)-D-glucano con ramificazioni β-(1→6); la frazione PAR-3 è pro-angiogenica, la ARP-5 anti-angiogenica.",
+        "fonti": [
+          "zhang2024-38868030",
+          "nie2024",
+          "li2024b"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo",
+        "classe": "Steroli",
+        "note": "Composto liposolubile principale dell'estratto etanolico; agonista del recettore LXRβ e favorisce il muco gastrico nel ratto (5-20 mg/kg).",
+        "fonti": [
+          "xu2024-38016383"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acido gallico, guanosina, uridina",
+        "classe": "Fenoli e nucleosidi",
+        "note": "La combinazione imita l'effetto antinfiammatorio dell'estratto acquoso su cheratinociti; l'acido gallico è neuroprotettivo in provetta.",
+        "fonti": [
+          "shiu2022",
+          "rangsinth2024"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Acidi ganoderici B, C1, F, H e ganoderenici A, D",
+        "classe": "Triterpenoidi",
+        "note": "Principali composti sedativi, condivisi con altri quattro funghi Polyporales (studio su cinque specie).",
+        "fonti": [
+          "chen2024-38555773"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Steroli e acidi grassi insaturi",
+        "classe": "Lipidi",
+        "note": "14 steroli e 5 acidi grassi isolati: due inibiscono l'ossido nitrico (CI50 27,6 e 15,3 µM); un composto è citotossico su HepG2 e MDA-MB-231 (CI50 inferiore a 25 µM) in provetta.",
+        "fonti": [
+          "chen2021-33822509"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto acquoso protegge la mucosa gastrica nel ratto con ulcera da etanolo e da indometacina (riduzione dell'area ulcerosa), con aumento di muco e di fattori di difesa; l'estratto etanolico e l'ergosterolo (agonista del recettore LXRβ) riducono l'ulcera con effetto di 20 mg/kg paragonabile al lansoprazolo a 30 mg/kg. Bersagli molecolari: recettore LXRβ (ergosterolo). Modello: animale (ratto; numero di animali non riportato).",
+        "fonti": [
+          "mai2022",
+          "xu2024-38016383"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico del fungo coltivato riduce nel topo la colite da DSS (200 mg/kg), con miglioramento dell'infiammazione del colon e del rapporto tra macrofagi M1 e M2, con effetto simile alla salazosulfapiridina. Nessun bersaglio molecolare identificato; marcatori misurati: citochine e polarizzazione dei macrofagi. Modello: animale (topo).",
+        "fonti": [
+          "kang2024",
+          "li2024a"
+        ]
+      },
+      {
+        "testo": "L'estratto acquoso e la combinazione di acido gallico, guanosina e uridina riducono i marcatori infiammatori in cheratinociti HaCaT. Nessun bersaglio molecolare identificato; marcatori misurati: mediatori infiammatori. Modello: provetta.",
+        "fonti": [
+          "shiu2022"
+        ]
+      },
+      {
+        "testo": "Estratti e frazioni proteggono cellule PC12, SH-SY5Y, HT-22 e BV-2 dallo stress ossidativo e dal danno neuronale; l'acido gallico è neuroprotettivo. Nessun bersaglio molecolare identificato; marcatori misurati: vitalità, specie reattive dell'ossigeno, apoptosi. Modello: provetta.",
+        "fonti": [
+          "li2021-33628381",
+          "sam2022",
+          "rangsinth2024"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi attivano macrofagi con aumento di TNF-α e IL-6; la frazione PAR-3 stimola l'angiogenesi in zebrafish e HUVEC, mentre la frazione ARP-5 la inibisce. Nessun bersaglio molecolare identificato; marcatori misurati: citochine e formazione di vasi. Modello: provetta e zebrafish.",
+        "fonti": [
+          "zhang2024-38868030",
+          "nie2024",
+          "li2024b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli estratti di cinque Polyporales, tra cui questo, prolungano il sonno da pentobarbitale nel topo; i triterpenoidi sono indicati come principali composti sedativi. Nessun bersaglio molecolare identificato. Modello: animale (topo; studio su più specie).",
+        "fonti": [
+          "chen2024-38555773"
+        ]
+      },
+      {
+        "testo": "Estratti di corpo fruttifero e di micelio modulano lipidi e marcatori antiossidanti in cellule e inibiscono enzimi legati al metabolismo lipidico. Nessun bersaglio molecolare identificato nei riassunti letti; marcatori misurati: lipidi e capacità antiossidante. Modello: provetta.",
+        "fonti": [
+          "seng2017a",
+          "seng2017b"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ulcera gastrica nel ratto: estratto acquoso 50, 100, 200 mg/kg riduce l'area ulcerosa da etanolo (71, 88, 71%) e da indometacina (77, 65, 86%); estratto etanolico ed ergosterolo (5-20 mg/kg) protettivi, con 20 mg/kg di ergosterolo paragonabile a lansoprazolo 30 mg/kg.",
+        "fonti": [
+          "mai2022",
+          "xu2024-38016383"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Colite da DSS nel topo: estratto etanolico 200 mg/kg migliora colon e infiammazione, effetto simile alla salazosulfapiridina.",
+        "fonti": [
+          "kang2024",
+          "li2024a"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Tossicità acuta: una dose orale di 2000 mg/kg di micelio in polvere nel ratto non ha dato effetti avversi su peso, ematologia, biochimica e istologia in 14 giorni (linea guida OCSE 425). Dato sul micelio, dose singola.",
+        "fonti": [
+          "fung2017"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Effetto sedativo-ipnotico nel topo con pentobarbitale: studio su estratti di cinque Polyporales, non specifico di questa specie.",
+        "fonti": [
+          "chen2024-38555773"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi: effetti opposti sull'angiogenesi in zebrafish e HUVEC secondo la frazione (PAR-3 pro-angiogenica, ARP-5 anti-angiogenica). Rilevanza per i tumori da chiarire.",
+        "fonti": [
+          "nie2024",
+          "li2024b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Citotossicità nulla o lieve degli estratti di micelio su MCF-7 e A-549; un composto sterolico è citotossico su HepG2 e MDA-MB-231 (CI50 inferiore a 25 µM). Dato di provetta, non indica efficacia nell'uomo.",
+        "fonti": [
+          "fung2017",
+          "chen2021-33822509"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Neuroprotezione, antinfiammazione e antiossidazione in cellule PC12, SH-SY5Y, HT-22, BV-2, HaCaT e RAW264.7 con estratti, frazioni e composti.",
+        "fonti": [
+          "shiu2022",
+          "rangsinth2024",
+          "li2021-33628381",
+          "sam2022",
+          "chan2025"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione di composizione e attività: la maggior parte dei dati su antiossidante, antinfiammatorio, neuroprotettivo, anticancro, antiiperlipidemico, antiepilettico e antibatterico è preclinica.",
+        "fonti": [
+          "zheng2022"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "Protezione della mucosa gastrica nel ratto (ulcera da etanolo e indometacina) e riduzione della colite da DSS nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "mai2022",
+          "xu2024-38016383",
+          "kang2024"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Protezione di cellule neuronali in provetta; la revisione cita attività antiepilettica solo come dato preclinico; nessun dato sull'uomo.",
+        "fonti": [
+          "li2021-33628381",
+          "sam2022",
+          "zheng2022"
+        ]
+      },
+      {
+        "area": "sonno-stress",
+        "livello": "preclinica",
+        "sintesi": "Effetto sedativo-ipnotico nel topo in uno studio su cinque specie; nessun dato sull'uomo.",
+        "fonti": [
+          "chen2024-38555773"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi attivano macrofagi in provetta; estratti riducono marcatori infiammatori; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2024-38868030",
+          "shiu2022"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi con effetti opposti sull'angiogenesi e composti citotossici in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "nie2024",
+          "li2024b",
+          "chen2021-33822509"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali non sempre riportati.",
+      "Dati sul micelio non attribuibili al corpo fruttifero e viceversa.",
+      "Revisioni di cancro al seno e di malattia renale cronica citano la specie in elenco, senza dati specifici letti."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico. L'unico dato è una dose singola di 2000 mg/kg di micelio nel ratto senza effetti avversi in 14 giorni; non ci sono dati cronici. Il contatto riportato nei neonati riguarda la collana, non l'ingestione.",
+    "controindicazioni": [
+      {
+        "testo": "Cautela in chi è in terapia oncologica: frazioni polisaccaridiche con effetto pro-angiogenico (PAR-3) e anti-angiogenico (ARP-5) in provetta e zebrafish; il rischio nei pazienti non è stato studiato.",
+        "fonti": [
+          "nie2024",
+          "li2024b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: l'effetto sedativo-ipnotico osservato nel topo (studio su cinque specie) potrebbe sommarsi a quello di farmaci depressori del sistema nervoso centrale; nessuno studio sull'uomo.",
+        "fonti": [
+          "chen2024-38555773"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: la stimolazione di TNF-α e IL-6 nei macrofagi in provetta potrebbe interferire con terapie immunomodulanti o immunosoppressive; nessuno studio lo ha verificato.",
+        "fonti": [
+          "zhang2024-38868030"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel ratto nessun effetto avverso con una dose singola orale di 2000 mg/kg di micelio in polvere (14 giorni); nessun dato di tossicità cronica o subcronica e nessun dato sull'uomo.",
+        "fonti": [
+          "fung2017"
+        ]
+      }
+    ],
+    "note": "Nessun caso clinico né dato di farmacovigilanza trovato. Una revisione presenta il fungo come alternativa al Ganoderma lucidum; il rischio di scambio non è documentato. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "ergosterolo",
+    "triterpenoidi",
+    "steroli"
+  ],
+  "slug": "amauroderma-rugosum"
+}

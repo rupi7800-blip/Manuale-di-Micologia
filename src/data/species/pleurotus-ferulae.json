@@ -1,0 +1,357 @@
+{
+  "nomeScientifico": "Pleurotus ferulae",
+  "autoreTassonomico": "Lanzi",
+  "famiglia": "Pleurotaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Pleurotus eryngii var. ferulae",
+      "nota": "Nome usato in molti studi; due studi lo collocano nel complesso di Pleurotus eryngii. Il rapporto specie/varietà non è risolto dalle fonti lette."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "da-verificare",
+        "romaji": "agitake"
+      }
+    ]
+  },
+  "notaTassonomica": "Il fungo del complesso di Pleurotus eryngii che vive su Ferula. Esiste già la scheda di Pleurotus eryngii: i dati dei suoi studi non sono qui attribuiti a P. ferulae. Diversi studi su campioni misti (italiani e tunisini del complesso) sono esclusi. Pleurotus ferulaginis (su Ferulago) è un'entità distinta; sulle Ferula dello Xinjiang P. nebrodensis è più comune di P. ferulae. Famiglia non riportata nei riassunti letti. Nome giapponese «agitake»: romanizzazione citata da uno studio, origine non indicata.",
+  "fontiNota": [
+    "estrada2010",
+    "zervakis2014",
+    "zhang2006",
+    "polito2024",
+    "usami2014"
+  ],
+  "sintesi": "Fungo commestibile coltivato, legato in natura alla Ferula (in Italia a Ferula communis, nella Sicilia delle isole Egadi raccolto come alimento; nello Xinjiang, Cina, usato nella medicina uigura e popolare). Dati solo di provetta e di animale: polisaccaridi ed estratti rafforzano nel topo l'effetto di vaccini a cellule dendritiche contro tumori da papillomavirus; estratti acquosi e polisaccaridi riducono peso e lipidi nel topo e nel ratto con dieta ricca di grassi e inibiscono la lipasi pancreatica; estratti etanolici e la proteina PFAP sono citotossici su cellule tumorali in provetta. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Associato a piante di Apiaceae del genere Ferula; in Italia a Ferula communis (con comportamento descritto come prevalentemente parassita).",
+    "substrato": "Radici e residui di Ferula communis; nello Xinjiang su Ferula sinkiangensis.",
+    "distribuzione": "Italia (Sicilia), Tunisia, Cina (Xinjiang, zona del deserto del Gobi).",
+    "coltivazione": "Coltivato; una cultivar coreana ('Beesan No. 2') è citata. Studi confrontano forme selvatiche e coltivate."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti acquosi, etanolici e cloroformici, polisaccaridi, proteine, lectine, enzimi e composti volatili degli studi sperimentali."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Uno studio cinese riferisce che il fungo è usato da lungo tempo nella medicina uigura (Xinjiang) e un altro che è usato nella medicina popolare per pazienti oncologici, senza fonti citate (certezza bassa-media); preparazione e indicazioni non sono descritte. Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "li2017-28436508",
+        "wang2014-25029345"
+      ]
+    },
+    {
+      "tradizione": "europea",
+      "sintesi": "Fungo alimentare tradizionale apprezzato in Sicilia (isole Egadi), raccolto in base alla presenza di Ferula communis; uso alimentare, non medicinale.",
+      "usi": [],
+      "fonti": [
+        "larosa2021"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico letto; nessun riscontro per le tradizioni cinese classica, giapponese, coreana, ayurvedica o tibetana; l'uso uiguro è citato in modo generico.",
+    "Studi sull'uomo: nessuno trovato; una fonte dichiara che servono.",
+    "Oncologia: solo provetta e topo, anche con vaccini a cellule dendritiche; nessun dato su pazienti.",
+    "Sicurezza: nessun dato di tossicità; la ricerca su tossicità e allergia va ripetuta con query corretta.",
+    "Tassonomia: rapporto tra P. ferulae e P. eryngii var. ferulae non risolto; famiglia non confermata.",
+    "Nomi comuni in italiano, inglese e cinese: non confermati.",
+    "Copertura: 12 dei 62 record della ricerca principale non sono stati recuperati; fonti lette solo come riassunto.",
+    "Meccanismi: diversi studi non permettono di escludere sovrapposizioni con dati di Pleurotus eryngii."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (PFPS, PFP1-1)",
+        "classe": "Polisaccaridi",
+        "note": "Forma purificata di circa 1600 kDa con 97% di glucosio; la frazione PFP1-1 di 23 kDa contiene mannosio, galattosio, glucosio e fucosio.",
+        "fonti": [
+          "li2017-28436508",
+          "muhaxi2023",
+          "zhou2025-39857425",
+          "jiang2026-41794498"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Ergosterolo perossido",
+        "classe": "Steroli",
+        "note": "Isolato dal fungo; induce apoptosi in cellule tumorali gastrointestinali in provetta. Un derivato sintetico modificato è studiato separatamente.",
+        "fonti": [
+          "yang2020-32352095",
+          "liuP2024"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteina PFAP",
+        "classe": "Proteina",
+        "note": "14,68 kDa, 135 residui, simile alla famiglia delle aegerolisine; attiva su cellule A549.",
+        "fonti": [
+          "liuMH2023",
+          "liuMH2024"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina",
+        "classe": "Proteina",
+        "note": "Emoagglutinante e mitogena su splenociti di topo in provetta.",
+        "fonti": [
+          "xu2014-25016256"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Metalloproteasi fibrinolitica",
+        "classe": "Enzima",
+        "note": "20,0 kDa; attività fibrinolitica in provetta.",
+        "fonti": [
+          "choi2017b"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici",
+        "classe": "Fenoli",
+        "note": "Antiossidanti e inibitori della tirosinasi in provetta.",
+        "fonti": [
+          "alam2012"
+        ]
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina",
+        "classe": "Amminoacido solforato",
+        "note": "Valore di 250,23 mg/kg riportato per P. ferulae in uno studio comparativo; il riassunto non chiarisce la matrice.",
+        "fonti": [
+          "lo2012-23510173"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti volatili",
+        "classe": "Aromi",
+        "note": "Metilsuccinimmide e 2,3,7-trimetil-2-ottene tra i più caratteristici.",
+        "fonti": [
+          "usami2014"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto acquoso favorisce la maturazione e la funzione di cellule dendritiche murine derivate dal midollo osseo attraverso la via del recettore TLR4; l'estratto e i polisaccaridi, associati a CpG-ODN o a vaccini a cellule dendritiche con peptidi HPV, migliorano la risposta immunitaria e l'efficacia antitumorale nel topo. Bersagli molecolari: TLR4. Modello: provetta e animale (topo con tumore TC-1; dose e numero non riportati).",
+        "fonti": [
+          "li2015-25748337",
+          "li2016-27211038",
+          "li2019-30427754"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il polisaccaride legato a nanoparticelle d'oro potenzia la risposta immunitaria; il meccanismo è descritto nello studio. Nessun bersaglio molecolare identificato nel riassunto. Modello: provetta e animale (formulazione con nanoparticelle d'oro, non il fungo).",
+        "fonti": [
+          "yuan2023-36460244"
+        ]
+      },
+      {
+        "testo": "La proteina PFAP induce autofagia mediata da AMPK e arresto in fase G1 in cellule A549 di cancro del polmone; si lega a domini di membrana ricchi di colesterolo e induce paraptosi e stress del reticolo endoplasmatico. Bersagli molecolari: AMPK (via indicata dagli autori), domini di membrana ricchi di colesterolo. Modello: provetta (proteina purificata).",
+        "fonti": [
+          "liuMH2023",
+          "liuMH2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli estratti etanolici (selvatico e coltivato) inibiscono la crescita di cellule di carcinoma epatocellulare con apoptosi mediata da stress del reticolo endoplasmatico e dai mitocondri; l'estratto etanolico riduce la crescita tumorale nel topo con induzione di apoptosi e inibizione di proliferazione e migrazione. Nessun bersaglio molecolare identificato; marcatori misurati: apoptosi, stress del reticolo, migrazione. Modello: provetta e animale (topo; dose e numero non riportati).",
+        "fonti": [
+          "yang2018-30228276",
+          "wang2014-25029345"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'ergosterolo perossido isolato induce apoptosi in cellule tumorali gastrointestinali con specie reattive dell'ossigeno e stress del reticolo endoplasmatico. Nessun bersaglio molecolare identificato. Modello: provetta (composto purificato).",
+        "fonti": [
+          "yang2020-32352095"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto acquoso inibisce la lipasi pancreatica e previene l'obesità da dieta ricca di grassi nel topo (nome usato dallo studio: P. eryngii var. ferulae); un secondo estratto riduce adipociti 3T3-L1 e il peso di topi obesi. Bersagli molecolari: lipasi pancreatica. Modello: provetta e animale (topo; numero non riportato).",
+        "fonti": [
+          "jo2019",
+          "hong2024"
+        ]
+      },
+      {
+        "testo": "La cultivar 'Beesan No. 2' (nome usato: P. eryngii var. ferulae) riduce l'adipogenesi in cellule 3T3-L1 con diminuzione di PPARγ e C/EBPα. Bersagli molecolari: PPARγ, C/EBPα (espressione ridotta). Modello: provetta (estratto di una cultivar).",
+        "fonti": [
+          "kang2016"
+        ]
+      },
+      {
+        "testo": "Estratto e polisaccaridi hanno attività antiossidante e protettiva sulle cellule epatiche in provetta; nel ratto ipercolesterolemico e con dieta ricca di grassi riducono lipidi del sangue e grasso epatico. Nessun bersaglio molecolare identificato; marcatori misurati: lipidi, enzimi antiossidanti, istologia. Modello: provetta e animale (ratto).",
+        "fonti": [
+          "muhaxi2023",
+          "alam2011-22091307",
+          "choi2017"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con tumori TC-1 (papillomavirus) trattati con vaccini a cellule dendritiche: l'estratto acquoso o i polisaccaridi migliorano la risposta immunitaria e l'efficacia antitumorale. Dosi e numero non riportati.",
+        "fonti": [
+          "li2016-27211038",
+          "li2019-30427754"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con dieta ricca di grassi: l'estratto acquoso previene o riduce l'obesità; ratto ipercolesterolemico e con steatosi da dieta ricca di grassi: riduzione di lipidi e grasso epatico.",
+        "fonti": [
+          "jo2019",
+          "hong2024",
+          "alam2011-22091307",
+          "choi2017"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Estratto etanolico: riduzione della crescita tumorale nel topo, con apoptosi e inibizione della migrazione.",
+        "fonti": [
+          "wang2014-25029345"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule A549 (proteina PFAP), cellule epatiche e gastrointestinali (estratti ed ergosterolo perossido): citotossicità e apoptosi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "liuMH2023",
+          "liuMH2024",
+          "yang2018-30228276",
+          "yang2020-32352095"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Antiossidante, epatoprotettivo, antiadipogenico, fibrinolitico e inibizione della tirosinasi; fermentazione dei polisaccaridi con il microbiota umano in provetta.",
+        "fonti": [
+          "muhaxi2023",
+          "zhou2025-39857425",
+          "alam2012",
+          "kang2016",
+          "choi2017b",
+          "jiang2026-41794498"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Estratti e polisaccaridi riducono peso e lipidi nel topo e nel ratto con dieta ricca di grassi e inibiscono la lipasi pancreatica; nessun dato sull'uomo.",
+        "fonti": [
+          "jo2019",
+          "hong2024",
+          "alam2011-22091307",
+          "choi2017"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Maturazione di cellule dendritiche e potenziamento di vaccini nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "li2015-25748337",
+          "li2016-27211038",
+          "li2019-30427754"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità di estratti etanolici, della proteina PFAP e dell'ergosterolo perossido in provetta e riduzione di tumori nel topo; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "wang2014-25029345",
+          "yang2018-30228276",
+          "liuMH2023",
+          "yang2020-32352095"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaride antiossidante con attività epatoprotettiva in provetta; riduzione del grasso epatico nel ratto; nessun dato sull'uomo.",
+        "fonti": [
+          "muhaxi2023",
+          "choi2017"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Rapporto con P. eryngii non risolto: studi con nome di varietà tenuti come tali.",
+      "Dati di formulazioni (nanoparticelle d'oro) e di derivati sintetici non attribuibili al fungo."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun dato di tossicità sul fungo. Il fungo è raccolto e consumato come alimento in Sicilia, ma il consumo tradizionale non è uno studio di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: gli effetti su lipidi e peso osservati nel topo e nel ratto potrebbero sommarsi a quelli di farmaci ipolipemizzanti; nessuno studio sull'uomo.",
+        "fonti": [
+          "alam2011-22091307",
+          "jo2019"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: l'attivazione immunitaria osservata in provetta e nel topo (cellule dendritiche, TLR4) potrebbe interferire con terapie immunosoppressive; nessuno studio lo ha verificato.",
+        "fonti": [
+          "li2015-25748337"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Nessun caso clinico né dato di farmacovigilanza trovato. Rischio di confusione nel complesso di P. eryngii e con P. ferulaginis o P. nebrodensis: l'identificazione va fatta da un micologo. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "steroli",
+    "lectine",
+    "ergotioneina"
+  ],
+  "slug": "pleurotus-ferulae"
+}
