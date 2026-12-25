@@ -41078,5 +41078,596 @@
     "pmid": "20378319",
     "verifica": "pubmed",
     "id": "zhang2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Dai RQ, Shen CY, Li XM, Lan JL, Lin SF, Shao AJ. [Discussion on related problems of model species of fungus： Paecilomyces hepialid]. Zhongguo Zhong Yao Za Zhi. 2017;42(19):3843-3846.",
+    "anno": "2017",
+    "doi": "10.19540/j.cnki.cjcmm.2017.0152",
+    "pmid": "29235305",
+    "verifica": "pubmed",
+    "id": "dai2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Lu Y, Wang Z, Wang Y, Chen Y, Tang D, Yu H. Genomic Comparison of Two Species of Samsoniella with Other Genera in the Family Cordycipitaceae. J Fungi (Basel). 2023;9(12).",
+    "anno": "2023",
+    "doi": "10.3390/jof9121146",
+    "pmid": "38132747",
+    "verifica": "pubmed",
+    "id": "lu2023-38132747"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Yang JL, Xiao W, He HX, Zhu HX, Wang SF, Cheng KD, et al. [Molecular phylogenetic analysis of Paecilomyces hepiali and Cordyceps sinensis]. Yao Xue Xue Bao. 2008;43(4):421-6.",
+    "anno": "2008",
+    "pmid": "18664207",
+    "verifica": "pubmed",
+    "id": "yang2008-18664207"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yao L, Xu Q, Xu Y, Chen Y, Xiao Z, Gao Z, et al. Paecilomyces hepiali Chen (Cs-4) polysaccharides ameliorate chronic liver fibrosis via inhibiting TGF-β1/Smad and NLRP3/Caspase-1-mediated hepatic stellate cells activation in vivo and in vitro. J Ethnopharmacol. 2026;359:121066.",
+    "anno": "2026",
+    "doi": "10.1016/j.jep.2025.121066",
+    "pmid": "41443484",
+    "verifica": "pubmed",
+    "id": "yao2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang N, Qi M, Liang SR. [Protective effects of Paecilomyces hepiali Cs-4 on rats with adriamycin-induced nephropathy]. Zhongguo Zhong Xi Yi Jie He Za Zhi. 2010;30(9):957-60.",
+    "anno": "2010",
+    "pmid": "21179737",
+    "verifica": "pubmed",
+    "id": "wang2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ge M, Guo R, Lou HX, Zhang W. Extract of Paecilomyces hepiali mycelia induces lipolysis through PKA-mediated phosphorylation of hormone-sensitive lipase and ERK-mediated downregulation of perilipin in 3T3-L1 adipocytes. BMC Complement Altern Med. 2018;18(1):326.",
+    "anno": "2018",
+    "doi": "10.1186/s12906-018-2389-0",
+    "pmid": "30526586",
+    "verifica": "pubmed",
+    "id": "ge2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu Z, Zhang M, Xie M, Dai Z, Wang X, Hu B, et al. Extraction, characterization and antioxidant activity of mycelial polysaccharides from Paecilomyces hepiali HN1. Carbohydr Polym. 2016;137:541-548.",
+    "anno": "2016",
+    "doi": "10.1016/j.carbpol.2015.11.010",
+    "pmid": "26686161",
+    "verifica": "pubmed",
+    "id": "wu2016-26686161"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, Xu F, Cheng J, Wu X, Xu J, Li C, et al. Natural Deep Eutectic Solvent-Assisted Extraction, Structural Characterization, and Immunomodulatory Activity of Polysaccharides from Paecilomyces hepiali. Molecules. 2022;27(22).",
+    "anno": "2022",
+    "doi": "10.3390/molecules27228020",
+    "pmid": "36432126",
+    "verifica": "pubmed",
+    "id": "wang2022-36432126"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu Z, Lu J, Wang X, Hu B, Ye H, Fan J, et al. Optimization for production of exopolysaccharides with antitumor activity in vitro from Paecilomyces hepiali. Carbohydr Polym. 2014;99:226-34.",
+    "anno": "2014",
+    "doi": "10.1016/j.carbpol.2013.08.010",
+    "pmid": "24274500",
+    "verifica": "pubmed",
+    "id": "wu2014-24274500"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu Z, Zhang R, Wang J, Li T, Zhang G, Zhang C, et al. Characteristics of exopolysaccharides from Paecilomyces hepiali and their simulated digestion and fermentation in vitro by human intestinal microbiota. Int J Biol Macromol. 2024;266(Pt 1):131198.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.131198",
+    "pmid": "38552700",
+    "verifica": "pubmed",
+    "id": "wu2024-38552700"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cui L, He N, Yu S, Pang H, Zhang Z, Wang J, et al. Polysaccharides from Paecilomyces hepiali Prevent Acute Colitis in Association with Modulating Gut Microbiota and Treg/Th17 Immune Balance in Mice. Molecules. 2023;28(13).",
+    "anno": "2023",
+    "doi": "10.3390/molecules28134984",
+    "pmid": "37446646",
+    "verifica": "pubmed",
+    "id": "cui2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Cai X, Jin JY, Zhang B, Liu ZQ, Zheng YG. Improvement of cordycepin production by an isolated Paecilomyces hepiali mutant from combinatorial mutation breeding and medium screening. Bioprocess Biosyst Eng. 2021;44(11):2387-2398.",
+    "anno": "2021",
+    "doi": "10.1007/s00449-021-02611-w",
+    "pmid": "34268619",
+    "verifica": "pubmed",
+    "id": "cai2021-34268619"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pang F, Wang L, Jin Y, Guo L, Song L, Liu G, et al. Transcriptome analysis of Paecilomyces hepiali at different growth stages and culture additives to reveal putative genes in cordycepin biosynthesis. Genomics. 2018;110(3):162-170.",
+    "anno": "2018",
+    "doi": "10.1016/j.ygeno.2017.09.008",
+    "pmid": "28935392",
+    "verifica": "pubmed",
+    "id": "pang2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qiao J, Shuai Y, Zeng X, Xu D, Rao S, Zeng H, et al. Comparison of Chemical Compositions, Bioactive Ingredients, and In Vitro Antitumor Activity of Four Products of Cordyceps (Ascomycetes) Strains from China. Int J Med Mushrooms. 2019;21(4):331-342.",
+    "anno": "2019",
+    "doi": "10.1615/IntJMedMushrooms.2019030329",
+    "pmid": "31002629",
+    "verifica": "pubmed",
+    "id": "qiao2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Jia B, Tang C, Tang H, Tong Y, Yan J, Li Y, et al. Effects of Different Temperatures on Flavonoid Secondary Metabolites and Antioxidant Activities of Paecilomyces hepiali. Antioxidants (Basel). 2026;15(7).",
+    "anno": "2026",
+    "doi": "10.3390/antiox15070892",
+    "pmid": "42510623",
+    "verifica": "pubmed",
+    "id": "jia2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tian B, Jiang Y, Liu R, Hamed YS, Rayan AM, Xu S, et al. Positive effects of extracellular polysaccharides from Paecilomyces hepiali on immune-enhancing properties by regulating gut microbiota in cyclophosphamide-induced mice. Int J Biol Macromol. 2024;274(Pt 2):133390.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.133390",
+    "pmid": "38917915",
+    "verifica": "pubmed",
+    "id": "tian2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Park SY, Jung SJ, Ha KC, Sin HS, Jang SH, Chae HJ, et al. Anti-inflammatory effects of Cordyceps mycelium (Paecilomyces hepiali, CBG-CS-2) in Raw264.7 murine macrophages. Orient Pharm Exp Med. 2015;15(1):7-12.",
+    "anno": "2015",
+    "doi": "10.1007/s13596-014-0173-3",
+    "pmid": "25814919",
+    "verifica": "pubmed",
+    "id": "park2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Teng L, Liu Y, Hu W, Chen W, Hu X, et al. Studies on the Antidiabetic and Antinephritic Activities of Paecilomyces hepiali Water Extract in Diet-Streptozotocin-Induced Diabetic Sprague Dawley Rats. J Diabetes Res. 2016;2016:4368380.",
+    "anno": "2016",
+    "doi": "10.1155/2016/4368380",
+    "pmid": "27034961",
+    "verifica": "pubmed",
+    "id": "wang2016a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu W, Wang J, Guo W, Liu Y, Guo Z, Miao Y, et al. Studies on characteristics and anti-diabetic and -nephritic effects of polysaccharides isolated from Paecilomyces hepiali fermentation mycelium in db/db mice. Carbohydr Polym. 2020;232:115766.",
+    "anno": "2020",
+    "doi": "10.1016/j.carbpol.2019.115766",
+    "pmid": "31952583",
+    "verifica": "pubmed",
+    "id": "hu2020-31952583"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xiang M, Tang J, Zou XL, Zhao ZY, Wang YY, Xie SN. beta cell protecting and immunomodulatory activities of Paecilomyces Hepiali Chen mycelium in STZ induced T1DM mice. Am J Chin Med. 2009;37(2):361-72.",
+    "anno": "2009",
+    "doi": "10.1142/S0192415X09006825",
+    "pmid": "19507278",
+    "verifica": "pubmed",
+    "id": "xiang2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Liu Y, Li L, Qi Y, Zhang Y, Li L, et al. Dopamine and serotonin contribute to Paecilomyces hepiali against chronic unpredictable mild stress induced depressive behavior in Sprague Dawley rats. Mol Med Rep. 2017;16(4):5675-5682.",
+    "anno": "2017",
+    "doi": "10.3892/mmr.2017.7261",
+    "pmid": "28849191",
+    "verifica": "pubmed",
+    "id": "wang2017-28849191"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Thakur A, Hui R, Hongyan Z, Tian Y, Tianjun C, Mingwei C. Pro-apoptotic effects of Paecilomyces hepiali, a Cordyceps sinensis extract on human lung adenocarcinoma A549 cells in vitro. J Cancer Res Ther. 2011;7(4):421-6.",
+    "anno": "2011",
+    "doi": "10.4103/0973-1482.92007",
+    "pmid": "22269403",
+    "verifica": "pubmed",
+    "id": "thakur2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang C, Wang J, Jia D, Li L, Jia B, Fan S, et al. Anti-nociceptive effects of Paecilomyces hepiali via multiple pathways in mouse models. Genet Mol Res. 2016;15(3).",
+    "anno": "2016",
+    "doi": "10.4238/gmr.15038996",
+    "pmid": "27706666",
+    "verifica": "pubmed",
+    "id": "wang2016c"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Li LZ, Liu YG, Teng LR, Lu JH, Xie J, et al. Investigations on the antifatigue and antihypoxic effects of Paecilomyces hepiali extract. Mol Med Rep. 2016;13(2):1861-8.",
+    "anno": "2016",
+    "doi": "10.3892/mmr.2015.4734",
+    "pmid": "26717979",
+    "verifica": "pubmed",
+    "id": "wang2016b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Guan T, Li S, Guan Q, Shi JS, Lu ZM, Xu ZH, et al. Spore Powder of Paecilomyces hepiali Shapes Gut Microbiota to Relieve Exercise-Induced Fatigue in Mice. Nutrients. 2022;14(14).",
+    "anno": "2022",
+    "doi": "10.3390/nu14142973",
+    "pmid": "35889929",
+    "verifica": "pubmed",
+    "id": "guan2022-35889929"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang C, Zou X, Leluo G, Xu J, Xiang M. Prevention of type 1 diabetes by immature dendritic cells treated with an ethanol extract of Paecilomyces hepiali Chen mycelium. Methods Find Exp Clin Pharmacol. 2008;30(6):421-9.",
+    "anno": "2008",
+    "doi": "10.1358/mf.2008.30.6.1186083",
+    "pmid": "18850043",
+    "verifica": "pubmed",
+    "id": "zhang2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Hattori T, Ota Y, Sotome K. Two new species of Fulvifomes (Basidiomycota, Hymenochaetaceae) on threatened or near threatened tree species in Japan. Mycoscience. 2022;63(3):131-141.",
+    "anno": "2022",
+    "doi": "10.47371/mycosci.2022.04.002",
+    "pmid": "37089631",
+    "verifica": "pubmed",
+    "id": "hattori2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meera CR, Janardhanan KK, Karunagaran D. Antiproliferative and Apoptotic Activities of the Medicinal Mushroom Phellinus rimosus (Agaricomycetes) on HCT116 Human Colorectal Carcinoma Cells. Int J Med Mushrooms. 2018;20(10):935-945.",
+    "anno": "2018",
+    "doi": "10.1615/IntJMedMushrooms.2018028343",
+    "pmid": "30806266",
+    "verifica": "pubmed",
+    "id": "meera2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meera CR, Janardhanan KK. Antitumor activity of a polysaccharide-protein complex isolated from a wood-rotting polypore macro fungus Phellinus rimosus (Berk) Pilat. J Environ Pathol Toxicol Oncol. 2012;31(3):223-32.",
+    "anno": "2012",
+    "doi": "10.1615/jenvironpatholtoxicoloncol.v31.i3.40",
+    "pmid": "23339697",
+    "verifica": "pubmed",
+    "id": "meera2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Joseph J, Smina TP, Janardhanan KK. Polysaccharide protein complex isolated from mushroom Phellinus rimosus (Berk.) Pilat alleviates γ radiation-induced toxicity in mice. Cancer Biother Radiopharm. 2011;26(3):299-308.",
+    "anno": "2011",
+    "doi": "10.1089/cbr.2010.0905",
+    "pmid": "21711114",
+    "verifica": "pubmed",
+    "id": "joseph2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Joseph J, Panicker SN, Janardhanan KK. Protective effect of polysaccharide-protein complex from a polypore mushroom, Phellinus rimosus against radiation-induced oxidative stress. Redox Rep. 2012;17(1):22-7.",
+    "anno": "2012",
+    "doi": "10.1179/1351000211Y.0000000018",
+    "pmid": "22340512",
+    "verifica": "pubmed",
+    "id": "joseph2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ajith TA, Janardhanan KK. Cytotoxic and antitumor activities of a polypore macrofungus, Phellinus rimosus (Berk) Pilat. J Ethnopharmacol. 2003;84(2-3):157-62.",
+    "anno": "2003",
+    "doi": "10.1016/s0378-8741(02)00292-1",
+    "pmid": "12648809",
+    "verifica": "pubmed",
+    "id": "ajith2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rony KA, Ajith TA, Nima N, Janardhanan KK. Hypolipidemic activity of Phellinus rimosus against triton WR-1339 and high cholesterol diet induced hyperlipidemic rats. Environ Toxicol Pharmacol. 2014;37(2):482-92.",
+    "anno": "2014",
+    "doi": "10.1016/j.etap.2014.01.004",
+    "pmid": "24561532",
+    "verifica": "pubmed",
+    "id": "rony2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rony KA, Ajith TA, Janardhanan KK. Hypoglycemic and Hypolipidemic Effects of the Cracked-Cap Medicinal Mushroom Phellinus rimosus (Higher Basidiomycetes) in Streptozotocin-Induced Diabetic Rats. Int J Med Mushrooms. 2015;17(6):521-31.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i6.30",
+    "pmid": "26349510",
+    "verifica": "pubmed",
+    "id": "rony2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rony KA, Ajith TA, Kuttikadan TA, Blaze R, Janardhanan KK. Phellinus rimosus improves mitochondrial energy status and attenuates nephrotoxicity in diabetic rats. J Basic Clin Physiol Pharmacol. 2017;28(5):455-461.",
+    "anno": "2017",
+    "doi": "10.1515/jbcpp-2016-0163",
+    "pmid": "28593900",
+    "verifica": "pubmed",
+    "id": "rony2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Rony KA, Ajith TA, Mathew J, Janardhanan KK. The medicinal cracked-cap polypore mushroom Phellinus rimosus (higher Basidiomycetes) attenuates alloxan-induced hyperglycemia and oxidative stress in rats. Int J Med Mushrooms. 2013;15(3):287-300.",
+    "anno": "2013",
+    "doi": "10.1615/intjmedmushr.v15.i3.60",
+    "pmid": "23662616",
+    "verifica": "pubmed",
+    "id": "rony2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ajith TA, Janardhanan KK. Medicinal Mushroom Cracked-Cap Polypore, Phellinus rimosus (Higher Basidiomycetes) Attenuates Acute Ethanol-Induced Lipid Peroxidation in Mice. Int J Med Mushrooms. 2015;17(11):1061-7.",
+    "anno": "2015",
+    "doi": "10.1615/intjmedmushrooms.v17.i11.60",
+    "pmid": "26853961",
+    "verifica": "pubmed",
+    "id": "ajith2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ajith TA, Janardhanan KK. Antioxidant and anti-inflammatory activities of methanol extract of Phellinus rimosus (Berk) Pilat. Indian J Exp Biol. 2001;39(11):1166-9.",
+    "anno": "2001",
+    "pmid": "11906113",
+    "verifica": "pubmed",
+    "id": "ajith2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ajith TA, Janardhanan KK. Antioxidant and antihepatotoxic activities of Phellinus rimosus (Berk) Pilat. J Ethnopharmacol. 2002;81(3):387-91.",
+    "anno": "2002",
+    "doi": "10.1016/s0378-8741(02)00042-9",
+    "pmid": "12127241",
+    "verifica": "pubmed",
+    "id": "ajith2002b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ajith TA, Janardhanan KK. Chemopreventive activity of a macrofungus Phellinus rimosus against N-nitrosodiethylamine induced hepatocellular carcinoma in rat. J Exp Ther Oncol. 2006;5(4):309-21.",
+    "anno": "2006",
+    "pmid": "17024971",
+    "verifica": "pubmed",
+    "id": "ajith2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ajith TA, Janardhanan KK. Phellinus rimosus (Berk.) Pilat attenuates 7,12-dimethylbenz[a]anthracene induced and croton oil promoted skin papilloma formation in mice. J Exp Ther Oncol. 2011;9(3):207-15.",
+    "anno": "2011",
+    "pmid": "22070052",
+    "verifica": "pubmed",
+    "id": "ajith2011a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ajith TA, Janardhanan KK. Antimutagenic effect of Phellinus rimosus (Berk) Pilat against chemical induced mutations of histidine dependent Salmonella typhimurium strains. Food Chem Toxicol. 2011;49(10):2676-80.",
+    "anno": "2011",
+    "doi": "10.1016/j.fct.2011.07.022",
+    "pmid": "21784121",
+    "verifica": "pubmed",
+    "id": "ajith2011b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ajith TA, Jose N, Janardhanan KK. Amelioration of cisplatin induced nephrotoxicity in mice by ethyl acetate extract of a polypore fungus, Phellinus rimosus. J Exp Clin Cancer Res. 2002;21(2):213-7.",
+    "anno": "2002",
+    "pmid": "12148580",
+    "verifica": "pubmed",
+    "id": "ajith2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ajith TA, Janardhanan KK. Indian medicinal mushrooms as a source of antioxidant and antitumor agents. J Clin Biochem Nutr. 2007;40(3):157-62.",
+    "anno": "2007",
+    "doi": "10.3164/jcbn.40.157",
+    "pmid": "18398492",
+    "verifica": "pubmed",
+    "id": "ajith2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Xu LM, Hinsinger DD, Jiang GF. The complete mitochondrial genome of the Basidiomycete fungus Pleurotus cornucopiae (Paulet) Rolland. Mitochondrial DNA B Resour. 2018;3:73-75.",
+    "anno": "2018",
+    "doi": "10.1080/23802359.2017.1422405",
+    "pmid": "33490488",
+    "verifica": "pubmed",
+    "id": "xu2018-33490488"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hagiwara SY, Takahashi M, Shen Y, et al. A phytochemical in the edible Tamogi-take mushroom (Pleurotus cornucopiae), D-mannitol, inhibits ACE activity and lowers the blood pressure of spontaneously hypertensive rats. Biosci Biotechnol Biochem. 2005;69:1603-5.",
+    "anno": "2005",
+    "doi": "10.1271/bbb.69.1603",
+    "pmid": "16116292",
+    "verifica": "pubmed",
+    "id": "hagiwara2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jang JH, Jeong SC, Kim JH, et al. Characterisation of a new antihypertensive angiotensin I-converting enzyme inhibitory peptide from Pleurotus cornucopiae. Food Chem. 2011;127:412-8.",
+    "anno": "2011",
+    "doi": "10.1016/j.foodchem.2011.01.010",
+    "pmid": "23140680",
+    "verifica": "pubmed",
+    "id": "jang2011-23140680"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang J, Ma Z, Zheng L, et al. Purification and antioxidant activities of intracellular zinc polysaccharides from Pleurotus cornucopiae SS-03. Carbohydr Polym. 2014;111:947-54.",
+    "anno": "2014",
+    "doi": "10.1016/j.carbpol.2014.04.074",
+    "pmid": "25037435",
+    "verifica": "pubmed",
+    "id": "zhang2014-25037435"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jiang C, Li H, Li J, et al. In vitro simulated digestion and fermentation behaviors of polysaccharides from Pleurotus cornucopiae and their impact on the gut microbiota. Food Funct. 2024;15:10051-66.",
+    "anno": "2024",
+    "doi": "10.1039/d4fo02873b",
+    "pmid": "39291472",
+    "verifica": "pubmed",
+    "id": "jiang2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Oguri S, Ando A, Nagata Y. A novel developmental stage-specific lectin of the basidiomycete Pleurotus cornucopiae. J Bacteriol. 1996;178:5692-8.",
+    "anno": "1996",
+    "doi": "10.1128/jb.178.19.5692-5698.1996",
+    "pmid": "8824614",
+    "verifica": "pubmed",
+    "id": "oguri1996"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wong JH, Ng TB, Jiang Y, et al. Purification and characterization of a Laccase with inhibitory activity toward HIV-1 reverse transcriptase and tumor cells from an edible mushroom (Pleurotus cornucopiae). Protein Pept Lett. 2010;17:1040-7.",
+    "anno": "2010",
+    "doi": "10.2174/092986610791498966",
+    "pmid": "19807674",
+    "verifica": "pubmed",
+    "id": "wong2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu X, Huang C, Chen Q, et al. A novel laccase with inhibitory activity towards HIV-I reverse transcriptase and antiproliferative effects on tumor cells from the fermentation broth of mushroom Pleurotus cornucopiae. Biomed Chromatogr. 2014;28:548-53.",
+    "anno": "2014",
+    "doi": "10.1002/bmc.3068",
+    "pmid": "24136666",
+    "verifica": "pubmed",
+    "id": "wu2014-24136666"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang SJ, Bao L, Han JJ, et al. Pleurospiroketals A-E, perhydrobenzannulated 5,5-spiroketal sesquiterpenes from the edible mushroom Pleurotus cornucopiae. J Nat Prod. 2013;76:45-50.",
+    "anno": "2013",
+    "doi": "10.1021/np3006524",
+    "pmid": "23294419",
+    "verifica": "pubmed",
+    "id": "wang2013-23294419"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Uzomba CG, Ezemagu UK, Ofoegbu MS, et al. Edible mushroom (Pleurotus cornucopiae) extract vs. glibenclamide on alloxan induced diabetes: sub-acute in vivo study of Nrf2 expression and renal toxicity. Anat Cell Biol. 2024;57:446-458.",
+    "anno": "2024",
+    "doi": "10.5115/acb.24.054",
+    "pmid": "38972671",
+    "verifica": "pubmed",
+    "id": "uzomba2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sato M, Torigoe D, Kinoshita Y, et al. Long-term intake of Tamogi-take mushroom (Pleurotus cornucopiae) mitigates age-related cardiovascular dysfunction and extends healthy life expectancy. npj Aging. 2025;11:1.",
+    "anno": "2025",
+    "doi": "10.1038/s41514-024-00191-z",
+    "pmid": "39779757",
+    "verifica": "pubmed",
+    "id": "sato2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "El BK, Hashimoto Y, Muzandu K, et al. Protective effect of Pleurotus cornucopiae mushroom extract on carbon tetrachloride-induced hepatotoxicity. Jpn J Vet Res. 2009;57:109-18.",
+    "anno": "2009",
+    "pmid": "19827746",
+    "verifica": "pubmed",
+    "id": "elbohi2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "El Bohi KM, Sabik L, Muzandu K, et al. Antigenotoxic effect of Pleurotus cornucopiae extracts on the mutagenesis of Salmonella typhimurium TA98 elicited by benzo[a]pyrene and oxidative DNA lesions in V79 hamster lung cells. Jpn J Vet Res. 2005;52:163-72.",
+    "anno": "2005",
+    "pmid": "15822858",
+    "verifica": "pubmed",
+    "id": "elbohi2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee SR, Lee D, Lee HJ, et al. Renoprotective chemical constituents from an edible mushroom, Pleurotus cornucopiae in cisplatin-induced nephrotoxicity. Bioorg Chem. 2017;71:67-73.",
+    "anno": "2017",
+    "doi": "10.1016/j.bioorg.2017.01.012",
+    "pmid": "28129885",
+    "verifica": "pubmed",
+    "id": "lee2017-28129885"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Luo Q, Jiang C, Yan Y, et al. Effect of different cooking methods on the nutrients, antioxidant and hypoglycemic activities of Pleurotus cornucopiae in vitro simulated digestion. Food Res Int. 2022;162:112199.",
+    "anno": "2022",
+    "doi": "10.1016/j.foodres.2022.112199",
+    "pmid": "36461375",
+    "verifica": "pubmed",
+    "id": "luo2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "caso-clinico",
+    "citazione": "Michils A, De Vuyst P, Nolard N, et al. Occupational asthma to spores of Pleurotus cornucopiae. Eur Respir J. 1991;4:1143-7.",
+    "anno": "1991",
+    "pmid": "1756849",
+    "verifica": "pubmed",
+    "id": "michils1991"
   }
 ]

@@ -1,0 +1,295 @@
+{
+  "nomeScientifico": "Phellinus rimosus",
+  "autoreTassonomico": "(Berk.) Pilat (dai titoli degli studi; da confermare)",
+  "famiglia": "da confermare (Hymenochaetaceae per il genere Fulvifomes in uno studio; per P. rimosus non confermata)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "cracked-cap polypore"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Identità incerta: uno studio giapponese descrive due specie nuove di Fulvifomes (F. boninensis e F. imazekii) che in passato furono identificate come P. rimosus, ma sono morfologicamente diverse dal P. rimosus autentico; non è chiaro se gli studi indiani (Kerala) e l'isolato brasiliano riguardino la specie autentica, e la scheda non registra alcun trasferimento al genere Fulvifomes. Gli studi che trattano insieme più specie di Phellinus e quelli biotecnologici non sono attribuiti a questa scheda. Il complesso polisaccaride-proteina PPC-Pr e gli estratti sono preparati e non equivalgono al fungo.",
+  "fontiNota": [
+    "hattori2022"
+  ],
+  "sintesi": "Poliporo lignicolo dell'India meridionale (Kerala), studiato soprattutto da un solo gruppo di ricerca indiano. Gli studi sono di provetta, topo e ratto: estratti e un complesso polisaccaride-proteina (PPC-Pr) con effetti antiossidante, antinfiammatorio, ipoglicemizzante e ipolipemizzante, tumori sperimentali, radioprotezione e protezione dal danno renale da cisplatino. Nessuno studio sull'uomo. L'unico riferimento tradizionale è un impiego tribale per gli orecchioni nel Kerala citato da uno studio moderno. L'identità della specie negli studi è da verificare.",
+  "ecologia": {
+    "habitat": "Poliporo lignicolo; descritto come specie ospite-specifica e parassita; la pianta ospite non è indicata nei riassunti letti.",
+    "substrato": "Legno.",
+    "distribuzione": "Raccolte citate in India meridionale (Kerala); studi in altri paesi non attribuiti con certezza alla specie.",
+    "coltivazione": "Non documentata nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti in acetato di etile, metanolo e acqua; nella maggior parte degli studi indiani la parte non è precisata."
+    },
+    {
+      "parte": "Complesso polisaccaride-proteina (PPC-Pr)",
+      "nota": "Estratto in acqua calda; circa 54,8% polisaccaride e 28,6% proteina; non equivale al fungo."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Uno studio moderno riferisce che alcune tribù del Kerala (India) lo usano per curare gli orecchioni; la frase è introduttiva in un articolo sperimentale, la fonte etnobotanica originale non è stata letta e preparazione e dose non sono riportate. Descrizione moderna, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "meera2018"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico letto; un solo uso tribale citato da una fonte moderna e da confermare sulla fonte originale.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Oncologia: solo provetta e roditori; nessun dato su pazienti; l'interazione con il cisplatino è stata valutata solo nel topo.",
+    "Sicurezza: nessuno studio di tossicità acuta o cronica nell'uomo e nessun caso clinico; identità della specie da verificare.",
+    "Nomi comuni in italiano e cinese: non confermati. Autore e famiglia da confermare.",
+    "Quasi tutti gli studi vengono dallo stesso gruppo di ricerca; dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Complesso polisaccaride-proteina PPC-Pr",
+        "classe": "Polisaccaridi-proteine",
+        "note": "54,8% di polisaccaride e 28,6% di proteina, circa 1.200.000 Da, glucosio come unico monosaccaride; attività antitumorale e radioprotettiva nel topo e antiproliferativa su cellule HCT116 in provetta.",
+        "fonti": [
+          "meera2012",
+          "meera2018",
+          "joseph2011",
+          "joseph2012"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti attivi degli estratti in acetato di etile e metanolo",
+        "classe": "Non identificati",
+        "note": "I riassunti non riportano l'identità dei singoli composti attivi.",
+        "fonti": [
+          "ajith2003"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto riduce nel ratto con iperlipidemia (Triton WR-1339 e dieta ricca di colesterolo) trigliceridi, colesterolo totale e LDL, aumenta l'HDL e inibisce l'HMG-CoA reduttasi epatica (confronto con atorvastatina); dose non riportata. Bersagli molecolari: HMG-CoA reduttasi. Modello: animale (ratto; numero non riportato; estratto).",
+        "fonti": [
+          "rony2014"
+        ]
+      },
+      {
+        "testo": "L'estratto a 50 e 250 mg/kg per 30 giorni riduce nel ratto diabetico da streptozotocina glicemia, trigliceridi, colesterolo e LDL e aumenta insulina sierica e glicogeno epatico (glibenclamide 0,65 mg/kg come controllo), migliora l'energia mitocondriale renale e protegge dalla nefrotossicità; nel ratto con diabete da alloxano riduce la glicemia in modo dose-dipendente. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia, insulina, glicogeno, complessi della catena respiratoria, perossidazione lipidica. Modello: animale (ratto; numero non riportato; estratto).",
+        "fonti": [
+          "rony2015",
+          "rony2017",
+          "rony2013"
+        ]
+      },
+      {
+        "testo": "L'estratto a 50 mg/kg riduce nel topo la perossidazione lipidica indotta da etanolo in fegato, rene e cervello e preserva superossido dismutasi e catalasi epatiche; in provetta a 1 mg/mL inibisce del 50,6% l'attività del CYP2E1. Bersagli molecolari: CYP2E1 (in provetta). Modello: provetta e animale (topo).",
+        "fonti": [
+          "ajith2015"
+        ]
+      },
+      {
+        "testo": "Gli estratti riducono nel topo e nel ratto l'infiammazione (carragenina, destrano, formalina; confronto con diclofenac) e il danno epatico da tetracloruro di carbonio, con attività antiossidante in provetta; dosi non sempre riportate. Nessun bersaglio molecolare identificato; marcatori misurati: edema, SGOT, SGPT, fosfatasi alcalina, perossidazione lipidica. Modello: animale (topo e ratto; estratti).",
+        "fonti": [
+          "ajith2001",
+          "ajith2002b",
+          "ajith2006"
+        ]
+      },
+      {
+        "testo": "Estratti (50 mg/kg per via orale) inibiscono nel topo il tumore solido DLA e l'ascite EAC con effetto comparabile al cisplatino 4 mg/kg; il PPC-Pr prolunga la sopravvivenza e riduce tumori solidi nel topo senza citotossicità diretta su DLA ed EAC in provetta; in cellule HCT116 riduce la vitalità con apoptosi (condensazione della cromatina e frammentazione del DNA). Nessun bersaglio molecolare identificato; marcatori misurati: vitalità cellulare, apoptosi, sopravvivenza. Modello: provetta e animale (topo; estratti e PPC-Pr).",
+        "fonti": [
+          "ajith2003",
+          "meera2012",
+          "meera2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto applicato sulla cute riduce nel topo la formazione di papillomi indotti da DMBA e olio di croton e nel ratto riduce il carcinoma epatocellulare indotto da dietilnitrosammina; l'estratto di acetato di etile riduce le mutazioni nel test di Ames. Nessun bersaglio molecolare identificato; marcatori misurati: papillomi, enzimi epatici, mutazioni. Modello: provetta e animale (topo e ratto; estratti).",
+        "fonti": [
+          "ajith2011a",
+          "ajith2006",
+          "ajith2011b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il PPC-Pr (5 e 10 mg/kg per via intraperitoneale) protegge nel topo irradiato con raggi gamma leucociti, cellularità del midollo, antiossidanti e mucosa intestinale, con effetto comparabile all'amifostina; l'estratto di acetato di etile (25 e 50 mg/kg) riduce nel topo trattato con cisplatino creatinina e urea e ripristina gli antiossidanti renali, senza interferire con l'efficacia antitumorale del cisplatino secondo il riassunto. Nessun bersaglio molecolare identificato; marcatori misurati: leucociti, antiossidanti, creatinina, urea. Modello: animale (topo; numero non riportato; PPC-Pr ed estratto).",
+        "fonti": [
+          "joseph2011",
+          "joseph2012",
+          "ajith2002"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto diabetico (streptozotocina, alloxano) e iperlipidemico: estratto a 50 e 250 mg/kg che migliora glicemia, lipidi e danno renale; numero di animali non riportato.",
+        "fonti": [
+          "rony2015",
+          "rony2017",
+          "rony2013",
+          "rony2014"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo e ratto: attività antiossidante, antinfiammatoria ed epatoprotettiva degli estratti (etanolo, tetracloruro di carbonio).",
+        "fonti": [
+          "ajith2015",
+          "ajith2001",
+          "ajith2002b",
+          "ajith2006"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo e ratto con tumori sperimentali (DLA, EAC, papillomi cutanei, carcinoma epatocellulare): riduzione della crescita con estratti e PPC-Pr; nessun dato su pazienti.",
+        "fonti": [
+          "ajith2003",
+          "meera2012",
+          "ajith2011a",
+          "ajith2006"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo irradiato con raggi gamma o trattato con cisplatino: il PPC-Pr protegge i tessuti e l'estratto riduce la nefrotossicità del cisplatino; effetti sul trattamento oncologico non studiati nell'uomo.",
+        "fonti": [
+          "joseph2011",
+          "joseph2012",
+          "ajith2002"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HCT116 di carcinoma colorettale umano (PPC-Pr 100-1000 µg/mL, 24-96 ore): vitalità ridotta e apoptosi, in modo dipendente da dose e tempo. Test di Ames: l'estratto riduce le mutazioni. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "meera2018",
+          "ajith2011b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sui funghi medicinali indiani con attività antiossidante e antitumorale (tra cui P. rimosus); il riassunto non dettaglia i dati sulla specie.",
+        "fonti": [
+          "ajith2007"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Tumori sperimentali nel topo e nel ratto e apoptosi su cellule di colon in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "ajith2003",
+          "meera2012",
+          "meera2018"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di glicemia e lipidi nel ratto con diabete e iperlipidemia sperimentali; inibizione dell'HMG-CoA reduttasi; nessun dato sull'uomo.",
+        "fonti": [
+          "rony2015",
+          "rony2014",
+          "rony2013"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione dal danno epatico da tetracloruro di carbonio e da etanolo nel roditore; nessun dato sull'uomo.",
+        "fonti": [
+          "ajith2002b",
+          "ajith2015"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Protezione dal danno renale da cisplatino nel topo e nel ratto diabetico; nessun dato sull'uomo.",
+        "fonti": [
+          "ajith2002",
+          "rony2017"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Il PPC-Pr protegge cellularità del midollo e leucociti nel topo irradiato; effetto antinfiammatorio negli estratti; nessun dato sull'uomo.",
+        "fonti": [
+          "joseph2011",
+          "ajith2001"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti gli studi vengono da un solo gruppo di ricerca e non sono replicati altrove.",
+      "Identità della specie incerta; composti attivi non identificati.",
+      "Dosi e numero di animali spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico, nessun caso clinico. Dati solo da provetta, topo e ratto con dosi di 1-250 mg/kg; nel test di Ames l'estratto non è tossico per i batteri.",
+    "controindicazioni": [
+      {
+        "testo": "Chi è in terapia oncologica (cisplatino o radioterapia): nessun dato nell'uomo; nel topo l'estratto non interferisce con l'efficacia del cisplatino secondo il riassunto, ma non basta per escludere interazioni.",
+        "fonti": [
+          "ajith2002"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Farmaci per il diabete e per il colesterolo (compresi ipoglicemizzanti e statine): nel ratto l'estratto riduce la glicemia e inibisce l'HMG-CoA reduttasi, quindi è ipotizzabile un effetto additivo; non studiato nell'uomo.",
+        "fonti": [
+          "rony2015",
+          "rony2014"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso riportato nei riassunti letti; il solo dato è la natura non tossica dell'estratto nel test di Ames, in provetta.",
+        "fonti": [
+          "ajith2011b"
+        ]
+      }
+    ],
+    "note": "Rischio di confusione con altri Phellinus e con le specie di Fulvifomes in precedenza identificate come P. rimosus. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "phellinus-rimosus"
+}

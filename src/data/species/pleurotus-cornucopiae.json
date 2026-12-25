@@ -1,0 +1,294 @@
+{
+  "nomeScientifico": "Pleurotus cornucopiae",
+  "autoreTassonomico": "(Paulet) Rolland",
+  "famiglia": "Pleurotaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "oyster mushroom"
+    ],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "da-verificare",
+        "romaji": "Tamogi-take"
+      }
+    ]
+  },
+  "notaTassonomica": "La varietà gialla citata come P. cornucopiae var. citrinopileatus o P. citrinopileatus (oltre 120 articoli) non è registrata come sinonimo: la relazione con la specie nominale va confermata con una fonte tassonomica, e gli studi che riguardano solo la varietà (ergotioneina e memoria nel topo, aminotioneina e BDNF, steroidi della varietà, β-1,6-glucano di un estratto indicato nel riassunto come di P. citrinopileatus, revisione sul fungo giallo) non sono attribuiti a questa scheda. Laccasi, peptidi, mannitolo, polisaccaridi e lectine sono composti o preparati e non equivalgono al fungo.",
+  "fontiNota": [
+    "xu2018-33490488"
+  ],
+  "sintesi": "Fungo commestibile coltivato in Giappone («Tamogi-take»), Corea e Cina. Gli studi sono di provetta e di topo e ratto: il consumo prolungato nel topo mantiene funzione cardiaca e vascolare con l'età, un estratto acquoso riduce nel ratto il danno epatico da tetracloruro di carbonio e il diabete da alloxano, D-mannitolo e peptidi inibiscono in provetta l'enzima convertitore dell'angiotensina con effetto sulla pressione nel ratto iperteso, laccasi inibiscono la trascrittasi inversa di HIV-1 e cellule tumorali in provetta. Nessuno studio sull'uomo e nessun uso tradizionale trovato. Dato di sicurezza: un caso di asma professionale da spore.",
+  "ecologia": {
+    "habitat": "Fungo commestibile coltivato; trovato in campo in Giappone; habitat selvatico e stagione non documentati nelle fonti lette.",
+    "substrato": "Coltivazione su paglia e gusci di cotone con paglia di frumento, su switchgrass e su residui di mais insilato.",
+    "distribuzione": "Diffuso in Corea, Cina e Giappone (indicazione generica in uno studio).",
+    "coltivazione": "Coltivazione commerciale nota; resa massima con inoculo del 3,75-5% e integrazione del substrato al 6% in uno studio; micelio in coltura liquida a 25,4 °C per 7,5 giorni."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti acquosi, lectine, sesquiterpeni, steroli e peptidi."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi e laccasi dal brodo di fermentazione; non equivalgono al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) trovato; l'unico riferimento è il nome giapponese Tamogi-take di un fungo commestibile, senza uso medicinale documentato.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Oncologia: solo provetta (laccasi) e un lavoro in cellule sul danno renale da cisplatino; nessun dato su pazienti né su interazioni con chemioterapici nell'uomo.",
+    "Sicurezza: nessuno studio di tossicità acuta o cronica; nessuna dose letale riportata.",
+    "Nomi comuni in italiano e cinese: non confermati; scrittura giapponese in kana non confermata.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "D-mannitolo",
+        "classe": "Polioli",
+        "note": "Inibisce in provetta l'enzima convertitore dell'angiotensina e riduce la pressione nel ratto spontaneamente iperteso; dose orale non riportata nel riassunto.",
+        "fonti": [
+          "hagiwara2005"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Peptidi inibitori dell'enzima convertitore dell'angiotensina (RLPSEFDLSAFLRA e RLSGQTIEVTSEYLFRH)",
+        "classe": "Peptidi",
+        "note": "CI50 0,46 e 1,14 mg/ml; un estratto acquoso a 600 mg/kg ha effetto antipertensivo nel ratto iperteso.",
+        "fonti": [
+          "jang2011-23140680"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (zinco-polisaccaridi intracellulari del ceppo SS-03 e polisaccaridi digeribili)",
+        "classe": "Polisaccaridi",
+        "note": "Attività antiossidante in provetta e fermentazione fecale con effetto prebiotico in provetta.",
+        "fonti": [
+          "zhang2014-25037435",
+          "jiang2024"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina del micelio",
+        "classe": "Proteine",
+        "note": "Specifica per GalNAc, prodotta dal micelio dicariotico e assente nel corpo fruttifero.",
+        "fonti": [
+          "oguri1996"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi (66-67 kDa)",
+        "classe": "Enzimi",
+        "note": "Inibiscono la trascrittasi inversa di HIV-1 e la proliferazione di cellule tumorali in provetta; una dal brodo di fermentazione; nessun dato in vivo.",
+        "fonti": [
+          "wong2010",
+          "wu2014-24136666"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Sesquiterpeni pleurospiroketali A-E",
+        "classe": "Sesquiterpenoidi",
+        "note": "Inibiscono la produzione di ossido nitrico in macrofagi attivati con LPS (CI50 6,8-20,8 µM).",
+        "fonti": [
+          "wang2013-23294419"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il D-mannitolo inibisce in provetta l'enzima convertitore dell'angiotensina e abbassa la pressione nel ratto spontaneamente iperteso; un peptide purificato lo inibisce con CI50 0,46-1,14 mg/ml e un estratto acquoso a 600 mg/kg ha effetto antipertensivo nel ratto. Bersagli molecolari: enzima convertitore dell'angiotensina (ACE). Modello: provetta e animale (ratto; numero non riportato; mannitolo, peptidi ed estratto).",
+        "fonti": [
+          "hagiwara2005",
+          "jang2011-23140680"
+        ]
+      },
+      {
+        "testo": "Nel ratto con diabete da alloxano, l'estratto acquoso a 250 e 500 mg/kg per 14 giorni (5 animali per gruppo; glibenclamide 5 mg/kg come controllo) riduce la glicemia, migliora il danno renale e aumenta l'espressione di Nrf2, con superossido dismutasi e Nrf2 superiori a 500 mg/kg rispetto alla glibenclamide. Bersagli molecolari: Nrf2 (via indicata dagli autori; interazione diretta non dimostrata). Modello: animale (ratto; estratto acquoso).",
+        "fonti": [
+          "uzomba2024"
+        ]
+      },
+      {
+        "testo": "Il consumo prolungato del fungo nel topo mantiene con l'età funzione cardiaca ed endoteliale vascolare e tolleranza all'esercizio, con più Nrf2 e HO-1 e meno specie reattive dell'ossigeno e infiammazione; dose e numero non riportati. Bersagli molecolari: Nrf2, HO-1 (indicati dagli autori). Modello: animale (topo; fungo con la dieta).",
+        "fonti": [
+          "sato2025"
+        ]
+      },
+      {
+        "testo": "L'estratto acquoso a 100, 200 e 400 mg/kg per 8 giorni nel ratto Wistar prima del tetracloruro di carbonio riduce ALT e AST e l'espressione di CYP2E1 in modo dose-dipendente; in provetta gli estratti riducono la mutagenesi indotta da benzo[a]pirene. Bersagli molecolari: CYP2E1 (espressione). Modello: provetta e animale (ratto; estratto acquoso).",
+        "fonti": [
+          "elbohi2009",
+          "elbohi2005"
+        ]
+      },
+      {
+        "testo": "Quattro dei dodici composti isolati proteggono cellule renali LLC-PK1 dalla tossicità del cisplatino (80% del controllo a 10 µM) inibendo la via JNK-caspasi 3 (indicata dagli autori); non testato in vivo. Bersagli molecolari: JNK, caspasi 3 (vie indicate dagli autori; interazione diretta non dimostrata). Modello: provetta (composti isolati).",
+        "fonti": [
+          "lee2017-28129885"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Le laccasi inibiscono la trascrittasi inversa di HIV-1 e la proliferazione di cellule HepG2, L1210 e MCF-7 (CI50 3,7-7,6 µM per una laccasi); i sesquiterpeni pleurospiroketali inibiscono la produzione di ossido nitrico nei macrofagi. Bersagli molecolari: trascrittasi inversa di HIV-1. Modello: provetta (proteine e composti purificati).",
+        "fonti": [
+          "wong2010",
+          "wu2014-24136666",
+          "wang2013-23294419"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con consumo prolungato del fungo: funzione cardiaca e vascolare mantenute con l'età; ratti: diabete da alloxano (estratto acquoso 250 e 500 mg/kg per 14 giorni, 5 per gruppo), danno epatico da CCl4 (100-400 mg/kg per 8 giorni) e ipertensione (estratto a 600 mg/kg).",
+        "fonti": [
+          "sato2025",
+          "uzomba2024",
+          "elbohi2009",
+          "jang2011-23140680"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti isolati contro la tossicità del cisplatino in cellule renali; laccasi su cellule HepG2, L1210 e MCF-7; sesquiterpeni sull'ossido nitrico; polisaccaridi antiossidanti, prebiotici e digestione simulata dopo diversi metodi di cottura. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "lee2017-28129885",
+          "wong2010",
+          "wu2014-24136666",
+          "wang2013-23294419",
+          "zhang2014-25037435",
+          "jiang2024",
+          "luo2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico: asma professionale in un giovane operaio di uno stabilimento di coltivazione, con IgE e IgG specifiche contro estratti di spore e un antigene di circa 10,5 kDa. Segnale di sicurezza, non studio di efficacia.",
+        "fonti": [
+          "michils1991"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Il consumo prolungato mantiene la funzione cardiovascolare nel topo anziano e mannitolo e peptidi inibiscono l'ACE in provetta con effetto sulla pressione nel ratto; nessun dato sull'uomo.",
+        "fonti": [
+          "sato2025",
+          "hagiwara2005",
+          "jang2011-23140680"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione della glicemia e del danno renale nel ratto con diabete da alloxano; nessun dato sull'uomo.",
+        "fonti": [
+          "uzomba2024"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Protezione dal danno epatico da tetracloruro di carbonio nel ratto; nessun dato sull'uomo.",
+        "fonti": [
+          "elbohi2009"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Laccasi con inibizione di cellule tumorali in provetta; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "wong2010",
+          "wu2014-24136666"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo; un solo caso clinico di allergia professionale.",
+      "Molti dati sono su composti isolati o enzimi, non sul fungo.",
+      "Dati sulla varietà gialla non attribuiti alla specie.",
+      "Dosi e numero di animali spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata da studi clinici. Segnali: asma professionale da spore in un operaio, rischio di scambio con Omphalotus japonicus velenoso e, per i substrati contaminati, esposizione a cadmio; nessuna tossicità intrinseca emersa nei riassunti letti.",
+    "controindicazioni": [
+      {
+        "testo": "Chi lavora nella coltivazione o nella raccolta: rischio di asma professionale da spore.",
+        "fonti": [
+          "michils1991"
+        ]
+      },
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie; il lavoro sul cisplatino è solo in cellule.",
+        "fonti": [
+          "lee2017-28129885"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Farmaci per il diabete: nel ratto l'estratto riduce la glicemia come la glibenclamide, quindi è ipotizzabile un effetto additivo; non studiato nell'uomo.",
+        "fonti": [
+          "uzomba2024"
+        ]
+      },
+      {
+        "tipo": "teorica",
+        "testo": "Farmaci antipertensivi: mannitolo e peptidi inibiscono l'ACE in provetta e riducono la pressione nel ratto, quindi è ipotizzabile un effetto additivo; non studiato nell'uomo.",
+        "fonti": [
+          "hagiwara2005",
+          "jang2011-23140680"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Asma professionale da esposizione alle spore (un caso clinico, 1991).",
+        "fonti": [
+          "michils1991"
+        ]
+      },
+      {
+        "testo": "Nessun effetto avverso dopo somministrazione orale riportato nei riassunti letti di topi e ratti; dosi e durata riportate solo in alcuni studi.",
+        "fonti": []
+      }
+    ],
+    "note": "Rischio di scambio con Omphalotus japonicus velenoso: la lipidomica è stata studiata per distinguere i due funghi, e lo studio segnala il rischio di errore alimentare. In colture su substrati contaminati da cadmio il fungo è esposto al metallo (il contenuto nel fungo dipende dal substrato e non è riportato nei riassunti). Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "metaboliti-fungini",
+    "polisaccaridi",
+    "lectine",
+    "terpenoidi"
+  ],
+  "slug": "pleurotus-cornucopiae"
+}
