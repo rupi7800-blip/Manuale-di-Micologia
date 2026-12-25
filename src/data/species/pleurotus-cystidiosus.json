@@ -15,20 +15,19 @@
   "nomiComuni": {
     "it": [],
     "en": [
-      "abalone oyster mushroom",
-      "summer oyster mushroom"
+      "abalone oyster mushroom"
     ],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Il gruppo P. cystidiosus comprende entità con classificazione discordante: P. abalonus è una specie distinta in uno studio e un'entità affine e interfertile in un altro; la relazione con la sottospecie abalonus è da verificare. I dati su P. abalonus non sono attribuiti a questa specie. Gli unici dati sull'uomo e alcuni dati sul ratto sono ottenuti con miscele di P. ostreatus e P. cystidiosus e non permettono di attribuire l'effetto a una sola specie. Estratti, polveri e composti isolati non equivalgono al fungo cucinato.",
+  "notaTassonomica": "Il gruppo P. cystidiosus comprende entità con classificazione discordante: P. abalonus è una specie distinta in uno studio e un'entità affine e interfertile in un altro; la relazione con la sottospecie abalonus è da verificare. I dati su P. abalonus non sono attribuiti a questa specie. Gli studi sull'uomo e sul ratto testano P. ostreatus e P. cystidiosus insieme e il riassunto riporta i risultati di norma per le due specie: l'effetto non è attribuibile con certezza al solo P. cystidiosus, salvo l'aumento della glucochinasi sierica, riferito specificamente a P. cystidiosus nel ratto. Estratti, polveri e composti isolati non equivalgono al fungo cucinato.",
   "fontiNota": [
-    "zervakis2004",
     "capelari2003",
-    "beatrice1995",
-    "truong2008"
+    "pleurotus1995-33799321",
+    "truong2008",
+    "zervakis2004"
   ],
-  "sintesi": "Fungo commestibile coltivato, detto «abalone oyster mushroom» o «summer oyster mushroom», con distribuzione in Nord e Sud America, Asia e Hawaii. Gli studi riguardano soprattutto l'effetto ipoglicemizzante (un piccolo studio controllato in volontari sani e diabetici di tipo 2 con una miscela con P. ostreatus; ratti diabetici con estratto microincapsulato), peptidi che inibiscono l'enzima convertitore dell'angiotensina in provetta, e sesquiterpenoidi del micelio che inducono apoptosi su cellule di prostata in provetta. Nessun uso medicinale tradizionale riscontrato; nessuno studio di tossicologia dedicato.",
+  "sintesi": "Fungo commestibile coltivato, detto «pleuroto abalone» (nome inglese «abalone oyster mushroom»), con distribuzione in Nord e Sud America, Asia e Hawaii. Gli studi riguardano soprattutto l'effetto ipoglicemizzante (uno studio randomizzato controllato (numero di partecipanti non riportato) in volontari sani e diabetici di tipo 2 su P. ostreatus e P. cystidiosus, con risultati riportati per le due specie insieme; ratti diabetici con estratto microincapsulato), peptidi che inibiscono l'enzima convertitore dell'angiotensina in provetta, e sesquiterpenoidi del micelio che inducono apoptosi su cellule di prostata in provetta. Nessun uso medicinale tradizionale riscontrato; nessuno studio di tossicologia dedicato.",
   "ecologia": {
     "habitat": "Cresce su latifoglie; l'habitat selvatico non è descritto nei riassunti letti.",
     "substrato": "Legno di latifoglie; in coltura segatura, torsoli di mais e bagassa di canna da zucchero.",
@@ -54,7 +53,7 @@
   "tradizioni": [],
   "lacune": [
     "Uso tradizionale: nessun uso medicinale tradizionale né testo classico trovato; il fungo è citato come alimento (Indonesia, Cina) senza fonte storica.",
-    "Studi sull'uomo: uno solo, su una miscela con P. ostreatus, con numero di partecipanti, durata e dose umana non riportati nel riassunto.",
+    "Studi sull'uomo: uno solo, su P. ostreatus e P. cystidiosus con risultati riportati insieme, con numero di partecipanti e durata non riportati nel riassunto (dose indicata: 50 mg/kg).",
     "Oncologia: solo provetta (cellule di prostata DU-145 e C42B); nessun dato animale o su pazienti.",
     "Sicurezza: nessuno studio di tossicologia dedicato; nessun dato su interazioni con farmaci.",
     "Tassonomia: P. abalonus, P. smithii e la sottospecie abalonus da chiarire con una fonte dedicata.",
@@ -67,7 +66,7 @@
         "slug": "terpenoidi",
         "nome": "Sesquiterpenoidi bisabolanici (pleuroton A e B, derivati del clitocybulolo)",
         "classe": "Sesquiterpenoidi",
-        "note": "Dal micelio coltivato; il pleuroton B è citotossico su DU-145 (CI50 28 nM) e C42B (52 nM) con apoptosi; tre composti inibiscono la PTP1B (CI50 36,0-49,5 µM).",
+        "note": "Dal micelio in coltura; il pleuroton B è citotossico su DU-145 (CI50 28 nM) e C42B (52 nM) con apoptosi; tre composti inibiscono la PTP1B (CI50 36,0-49,5 µM).",
         "fonti": [
           "zheng2015-25537793",
           "tao2016"
@@ -94,9 +93,9 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Proteine di 3-10 kDa con attività antipertensiva",
+        "nome": "Frazione proteica di 3-10 kDa con attività antipertensiva (studio su più funghi)",
         "classe": "Proteine",
-        "note": "Inibizione dell'enzima convertitore in provetta; le singole proteine non sono identificate.",
+        "note": "Attività antipertensiva in provetta (metodo non indicato nel riassunto), osservata anche in Agaricus bisporus; le singole proteine non sono identificate.",
         "fonti": [
           "lau2012"
         ]
@@ -122,14 +121,14 @@
     ],
     "meccanismi": [
       {
-        "testo": "I peptidi AHEPVK e GPSMR e frazioni proteiche di 3-10 kDa inibiscono l'enzima convertitore dell'angiotensina in provetta (CI50 62,8 e 277,5 µM per i due peptidi). Bersagli molecolari: enzima convertitore dell'angiotensina (ACE). Modello: provetta (peptidi sintetici e frazioni proteiche).",
+        "testo": "I peptidi AHEPVK e GPSMR inibiscono l'enzima convertitore dell'angiotensina in provetta (CI50 62,8 e 277,5 µM). Una frazione proteica di 3-10 kDa ha attività antipertensiva in provetta (studio su più funghi, tra cui Agaricus bisporus; il meccanismo non è indicato nel riassunto). Bersagli molecolari: enzima convertitore dell'angiotensina (ACE; solo per i peptidi). Modello: provetta (peptidi sintetici e frazione proteica).",
         "fonti": [
           "lau2013",
           "lau2012"
         ]
       },
       {
-        "testo": "Tre sesquiterpenoidi del micelio inibiscono la tirosina fosfatasi PTP1B (CI50 36,0-49,5 µM); il riassunto non riporta valori per l'α-glucosidasi citata nel titolo. Bersagli molecolari: PTP1B. Modello: provetta (composti purificati dal micelio).",
+        "testo": "Tre sesquiterpenoidi di una coltura solida inibiscono la tirosina fosfatasi PTP1B (CI50 36,0-49,5 µM); il riassunto non riporta valori per l'α-glucosidasi citata nel titolo. Bersagli molecolari: PTP1B. Modello: provetta (composti purificati da coltura solida).",
         "fonti": [
           "tao2016"
         ]
@@ -148,23 +147,24 @@
         ]
       },
       {
-        "testo": "Nel ratto normale e diabetico da alloxano la polvere riduce la glicemia postprandiale (dose efficace massima 500 mg/kg; effetto dichiarato simile a metformina e glibenclamide). Nessun bersaglio molecolare identificato; marcatori misurati: glicemia. Modello: animale (ratto; numero non riportato; dati in comune con P. ostreatus).",
+        "testo": "Nel ratto normale e diabetico da alloxano la polvere riduce la glicemia postprandiale (dose efficace massima 500 mg/kg; effetto dichiarato simile a metformina e glibenclamide). Nessun bersaglio molecolare identificato; marcatori misurati: glicemia. Modello: animale (ratto; numero non riportato; studio su P. ostreatus e P. cystidiosus, risultati riportati per le due specie).",
         "fonti": [
-          "jayasuriya2012"
+          "jayasuriya2012",
+          "jayasuriya2015"
         ]
       }
     ],
     "studi": [
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato controllato su volontari sani e pazienti con diabete di tipo 2 in dieta controllata: una sospensione di polvere liofilizzata (50 mg/kg) seguita da carico di glucosio riduce la glicemia a digiuno e postprandiale nei sani e la glicemia postprandiale nei diabetici, con aumento dell'insulina. Dato ottenuto con P. cystidiosus insieme a P. ostreatus; numero di partecipanti non riportato nel riassunto.",
+        "sintesi": "Studio randomizzato controllato su volontari sani e pazienti con diabete di tipo 2 in dieta controllata: una sospensione di polvere liofilizzata (50 mg/kg) seguita da carico di glucosio riduce la glicemia a digiuno e postprandiale nei sani e la glicemia postprandiale nei diabetici, con aumento dell'insulina. Studio su P. ostreatus e P. cystidiosus con risultati riportati per le due specie; numero di partecipanti non riportato nel riassunto; la dose di 50 mg/kg è indicata dal riassunto.",
         "fonti": [
           "jayasuriya2015"
         ]
       },
       {
         "tipo": "animale",
-        "sintesi": "Ratti normali e diabetici da alloxano (250-1250 mg/kg, dose efficace massima 500 mg/kg): riduzione della glicemia postprandiale; dati in comune con P. ostreatus.",
+        "sintesi": "Ratti normali e diabetici da alloxano (250-1250 mg/kg, dose efficace massima 500 mg/kg): riduzione della glicemia postprandiale; studio su P. ostreatus e P. cystidiosus, risultati riportati per le due specie.",
         "fonti": [
           "jayasuriya2012"
         ]
@@ -186,7 +186,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Inibizione dell'enzima convertitore dell'angiotensina da parte di peptidi e proteine, e della PTP1B da parte di sesquiterpenoidi.",
+        "sintesi": "Inibizione dell'enzima convertitore dell'angiotensina da parte di peptidi, attività antipertensiva di una frazione proteica e inibizione della PTP1B da parte di sesquiterpenoidi di coltura solida.",
         "fonti": [
           "lau2013",
           "lau2012",
@@ -206,7 +206,7 @@
       {
         "area": "metabolico",
         "livello": "clinica-preliminare",
-        "sintesi": "Un piccolo studio controllato su volontari sani e diabetici di tipo 2 mostra riduzione della glicemia con una miscela con P. ostreatus; dati animali con estratti; nessuno studio sul solo P. cystidiosus.",
+        "sintesi": "Uno studio randomizzato controllato (numero di partecipanti non riportato) su volontari sani e diabetici di tipo 2 mostra riduzione della glicemia con P. ostreatus e P. cystidiosus; dati animali con estratti; nessuno studio sul solo P. cystidiosus.",
         "fonti": [
           "jayasuriya2015",
           "jayasuriya2012",
@@ -216,7 +216,7 @@
       {
         "area": "cardiovascolare",
         "livello": "preclinica",
-        "sintesi": "Peptidi e proteine inibiscono l'enzima convertitore dell'angiotensina in provetta; nessun dato animale o umano.",
+        "sintesi": "Peptidi inibiscono l'enzima convertitore dell'angiotensina e una frazione proteica ha attività antipertensiva in provetta; nessun dato animale o umano.",
         "fonti": [
           "lau2013",
           "lau2012"
@@ -232,7 +232,7 @@
       }
     ],
     "limiti": [
-      "Un solo studio sull'uomo, su una miscela di due specie, senza numero di partecipanti.",
+      "Un solo studio sull'uomo, su due specie con risultati riportati insieme, senza numero di partecipanti.",
       "Molti dati con estratti, polveri o composti isolati, non sul fungo cucinato.",
       "Dosi e numero di animali spesso non riportati.",
       "Nessuno studio di tossicologia."
@@ -249,7 +249,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Ipotesi non verificata: l'effetto ipoglicemizzante osservato nell'uomo (con una miscela con P. ostreatus) e nel ratto suggerisce cautela in chi assume farmaci per il diabete; non esistono studi sulle interazioni.",
+        "testo": "Ipotesi non verificata: l'effetto ipoglicemizzante osservato nell'uomo (con P. ostreatus e P. cystidiosus) e nel ratto suggerisce cautela in chi assume farmaci per il diabete; non esistono studi sulle interazioni.",
         "fonti": [
           "jayasuriya2015",
           "jayasuriya2012",

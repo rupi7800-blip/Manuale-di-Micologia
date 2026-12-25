@@ -11,9 +11,12 @@
   },
   "notaTassonomica": "Thelephora aurantiotincta e T. terrestris sono specie distinte, non sinonimi: i dati sulla ganbajunina C (T. aurantiotincta) e sulla non commestibilità di T. terrestris non sono attribuiti a T. ganbajun. Uno studio descrive quattro specie nuove, strettamente affini (T. pseudoganbajun, T. aquila, T. glaucoflora, T. nebula). Una revisione sui p-terfenili riguarda il genere Thelephora e non permette di attribuire ogni composto a questa specie. I composti prodotti da un endofita coltivato nel terreno con estratto del fungo non sono del fungo.",
   "fontiNota": [
-    "yang2023-36998395",
+    "bailly2022",
     "sha2008",
-    "bailly2022"
+    "wang2022-35605808",
+    "yang2023-36998395",
+    "zhang2014-23775861",
+    "zhao2009-18829371"
   ],
   "sintesi": "Fungo ectomicorrizico selvatico dello Yunnan (Cina sud-occidentale), apprezzato come alimento pregiato e risorsa economica, raccolto allo stato selvatico. Gli studi sono di provetta e di pesce zebra: p-terfenili antinfiammatori su cellule microgliali, polisaccaridi, una ribonucleasi con attività anti-trascrittasi inversa di HIV in provetta, estratti antiossidanti e antiproliferativi su cellule tumorali. Nessuno studio sull'uomo e nessun uso medicinale tradizionale riscontrato. Il dato di sicurezza principale è l'accumulo di metalli: in uno studio sui funghi selvatici dello Yunnan l'indice di rischio per questa specie supera 1.",
   "ecologia": {
@@ -204,7 +207,7 @@
     "sintesi": "Sicurezza non documentata da studi clinici. Il rischio descritto in letteratura è l'accumulo di metalli nel fungo selvatico.",
     "controindicazioni": [
       {
-        "testo": "Accumulo di metalli: in funghi selvatici commestibili dello Yunnan lo studio sul rischio trova per T. ganbajun un indice di rischio (HI) superiore a 1, quindi rischio per consumo prolungato; arsenico, cadmio, cromo, mercurio e zinco medi sopra gli standard indicati e rischio cancerogeno stimato per l'arsenico sopra 10^-4. È una stima di esposizione, non uno studio clinico.",
+        "testo": "Accumulo di metalli: in funghi selvatici commestibili dello Yunnan lo studio sul rischio trova per T. ganbajun un indice di rischio (HI) superiore a 1, quindi rischio stimato per consumo prolungato; per l'insieme dei funghi studiati riporta arsenico, cadmio, cromo, mercurio e zinco medi sopra gli standard indicati e rischio cancerogeno stimato per l'arsenico sopra 10^-4 (non è chiaro quali valori riguardino la sola T. ganbajun). È una stima di esposizione, non uno studio clinico.",
         "fonti": [
           "fu2020"
         ]
@@ -217,7 +220,7 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Nessun effetto avverso nell'uomo riportato nelle fonti lette; in provetta alcuni polisaccaridi sono citotossici su cellule HeLa e SH-SY5Y (dato di laboratorio).",
+        "testo": "Nessun effetto avverso nell'uomo riportato nelle fonti lette; nessuno studio di tossicità.",
         "fonti": [
           "gong2020"
         ]

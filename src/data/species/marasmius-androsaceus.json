@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Marasmius androsaceus",
   "autoreTassonomico": "(L.) Fr. (da confermare)",
-  "famiglia": "da confermare",
+  "famiglia": "da confermare (il sinonimo Gymnopus può comportare una famiglia diversa)",
   "sinonimi": [
     {
       "nome": "Gymnopus androsaceus",
@@ -16,11 +16,11 @@
   },
   "notaTassonomica": "Gli studi ecologici (decomposizione degli aghi di pino, genoma) usano il nome Gymnopus androsaceus: non sono usati per attribuire effetti farmacologici. I dati di farmacologia riguardano il micelio coltivato in fermentazione sommersa, i suoi esopolisaccaridi e un composto isolato (TMP), non il corpo fruttifero. Un titolo del 1951 su un «fungo dei crini di cavallo» del Bengala non è attribuibile con certezza a questa specie.",
   "fontiNota": [
-    "holmer1991",
+    "barbi2020",
     "baskaran2019",
-    "barbi2020"
+    "holmer1991"
   ],
-  "sintesi": "Piccolo fungo saprotrofo delle lettiere di conifere, noto per le rizomorfe a forma di crine. In Cina è descritto come fungo medicinale per diverse forme di dolore, ma l'unica fonte è un testo moderno. Gli studi sono di topo e ratto, tutti su micelio coltivato, esopolisaccaridi o un composto isolato: effetto analgesico dell'estratto etanolico del micelio, effetto antidepressivo degli esopolisaccaridi, effetto antipertensivo del 3,3,5,5-tetrametil-4-piperidone (TMP). Nessuno studio sull'uomo; gruppo di ricerca in gran parte unico.",
+  "sintesi": "Piccolo fungo saprotrofo delle lettiere di conifere. In Cina è descritto come fungo medicinale per diverse forme di dolore, ma l'unica fonte è un testo moderno. Gli studi sono di topo, ratto, cane e gatto, su micelio coltivato, esopolisaccaridi o un composto isolato (in uno studio il preparato non è specificato): effetto analgesico dell'estratto etanolico del micelio, effetto antidepressivo degli esopolisaccaridi, effetto antipertensivo del 3,3,5,5-tetrametil-4-piperidone (TMP). Nessuno studio sull'uomo; gruppo di ricerca in gran parte unico.",
   "ecologia": {
     "habitat": "Saprotrofo di boschi di conifere (abete rosso, pino silvestre).",
     "substrato": "Lettiera di aghi di pino silvestre e detriti vegetali.",
@@ -45,7 +45,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Uno studio sull'estratto del micelio lo descrive come fungo medicinale usato in Cina soprattutto per diverse forme di dolore; la fonte è moderna e non cita testi classici, formule o dosi tradizionali. Un altro lo descrive come fungo con effetti antipertensivi, analgesici e antiossidanti, senza riferimenti storici. Riferimento storico, non indicazione d'uso.",
+      "sintesi": "Uno studio sull'estratto del micelio lo descrive come fungo medicinale usato in Cina soprattutto per diverse forme di dolore; la fonte è moderna e non cita testi classici, formule o dosi tradizionali. Un altro lo descrive come fungo con effetti antipertensivi, analgesici e antiossidanti, senza riferimenti storici. Descrizione moderna, non indicazione d'uso.",
       "usi": [],
       "fonti": [
         "song2018-29513798",
@@ -66,9 +66,9 @@
     "composti": [
       {
         "slug": "polisaccaridi",
-        "nome": "Esopolisaccaride MEPS2 (da fermentazione sommersa)",
+        "nome": "Esopolisaccaridi (MEPS e MEPS2, da fermentazione sommersa)",
         "classe": "Polisaccaridi",
-        "note": "Massa molecolare 85.944 Da; glucosio e arabinosio (rapporto molare 0,56:0,08) con acido uronico; effetto antidepressivo nel topo. Da brodo di coltura, non dal corpo fruttifero.",
+        "note": "Per MEPS2: massa molecolare 85.944 Da, glucosio e arabinosio con acido uronico; effetto antidepressivo nel topo e nel ratto per gli esopolisaccaridi in generale. Da brodo di coltura, non dal corpo fruttifero.",
         "fonti": [
           "song2020-33039535",
           "song2017",
@@ -125,7 +125,7 @@
         ]
       },
       {
-        "testo": "Nel topo con depressione e irradiazione addominale totale la somministrazione orale del fungo riduce il fenotipo depressivo e la tossicità intestinale da radiazioni, con modifica di miR-139-5p e miR-184-3p nell'ippocampo (dose e numero non riportati). Nessun bersaglio molecolare identificato; marcatori misurati: miR-139-5p, miR-184-3p. Modello: animale (topo).",
+        "testo": "Nel topo con depressione e irradiazione addominale totale la somministrazione orale di M. androsaceus (preparato non specificato nel riassunto) riduce il fenotipo depressivo e la tossicità intestinale da radiazioni, con modifica di miR-139-5p e miR-184-3p nell'ippocampo (dose e numero non riportati). Nessun bersaglio molecolare identificato; marcatori misurati: miR-139-5p, miR-184-3p. Modello: animale (topo).",
         "fonti": [
           "zhao2023-37454593"
         ]
@@ -157,7 +157,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topo con irradiazione addominale e depressione: il fungo riduce il fenotipo depressivo e la tossicità intestinale; dose e numero non riportati.",
+        "sintesi": "Topo con irradiazione addominale e depressione: M. androsaceus (preparato non specificato nel riassunto) riduce il fenotipo depressivo e la tossicità intestinale; dose e numero non riportati.",
         "fonti": [
           "zhao2023-37454593"
         ]
@@ -185,7 +185,7 @@
     ],
     "limiti": [
       "Nessuno studio sull'uomo.",
-      "Tutti i dati su micelio, esopolisaccaridi o un composto isolato, non sul corpo fruttifero.",
+      "Dati su micelio, esopolisaccaridi o un composto isolato (un solo studio con preparato non specificato), non sul corpo fruttifero.",
       "Gran parte degli studi dallo stesso gruppo; dosi e numero di animali spesso non riportati."
     ]
   },

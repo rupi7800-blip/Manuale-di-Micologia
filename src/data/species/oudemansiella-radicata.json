@@ -1,6 +1,6 @@
 {
   "nomeScientifico": "Oudemansiella radicata",
-  "autoreTassonomico": "(Relhan ex Fr.) Singer",
+  "autoreTassonomico": "(Relhan ex Fr.) Singer (da confermare)",
   "famiglia": "da confermare (una fonte datata indica Tricholomataceae)",
   "sinonimi": [
     {
@@ -20,15 +20,16 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "I nomi Oudemansiella, Xerula e Hymenopellis radicata sono usati in modo non uniforme dagli studi: gli estratti citotossici sono descritti come «Hymenopellis radicata». I polisaccaridi «al selenio» sono ottenuti da micelio coltivato con selenio e non equivalgono al fungo; i polisaccaridi da micelio e da residui di estrazione non equivalgono al corpo fruttifero. Le enzimi purificati e l'oudemansina X sono composti o proteine, non il fungo.",
+  "notaTassonomica": "I nomi Oudemansiella, Xerula e Hymenopellis radicata sono usati in modo non uniforme dagli studi: gli estratti citotossici sono descritti come «Hymenopellis radicata». I polisaccaridi «al selenio» sono ottenuti da micelio coltivato con selenio e non equivalgono al fungo; i polisaccaridi da micelio e da residui di estrazione non equivalgono al corpo fruttifero. Gli enzimi purificati e l'oudemansina X sono composti o proteine, non il fungo.",
   "fontiNota": [
-    "liuQ2015",
     "cao2024",
-    "gurgen2026-41486221",
     "dincer2023",
-    "kim2005-24049506"
+    "gurgen2026-41486221",
+    "kim2005-24049506",
+    "liuQ2015",
+    "shim2006"
   ],
-  "sintesi": "Fungo saprofita commestibile, noto come «deep root mushroom» per la radice profonda del gambo, coltivato su segatura di quercia e crusca di riso. Gli studi sono di provetta e di topo e riguardano soprattutto i polisaccaridi del corpo fruttifero e del micelio (anche con selenio): protezione del fegato, del polmone e del rene dal danno da LPS o da tetracloruro di carbonio nel topo. Enzimi purificati e estratti con attività antiproliferativa in provetta. Nessuno studio sull'uomo e nessun uso tradizionale riscontrato. Il fungo accumula cadmio, rame e piombo dal suolo.",
+  "sintesi": "Fungo commestibile, noto come «deep root mushroom» per la radice profonda del gambo, coltivato su segatura di quercia e crusca di riso. Gli studi sono di provetta e di topo e riguardano soprattutto i polisaccaridi del corpo fruttifero e del micelio (anche con selenio): protezione del fegato, del polmone e del rene dal danno da LPS o da tetracloruro di carbonio nel topo. Enzimi purificati e estratti con attività antiproliferativa in provetta. Nessuno studio sull'uomo e nessun uso tradizionale riscontrato. Il fungo accumula cadmio, rame e piombo dal suolo.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti (habitat selvatico non documentato).",
     "substrato": "In coltura: segatura di quercia (Quercus variabilis) mescolata a crusca di riso.",
@@ -62,7 +63,8 @@
     "Sicurezza: nessun dato clinico né di tossicità; un dato su ipertensione e tumori nel topo, citato in un'introduzione, non è verificato alla fonte e non è usato.",
     "Composti: l'oudemansina X, antifungino, compare solo come titolo senza riassunto e non è usata.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati. Famiglia da confermare.",
-    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto.",
+    "Tassonomia: il materiale coltivato in Cina con questo nome potrebbe corrispondere a un'altra entità (per esempio Hymenopellis raphanipes): da verificare con una fonte tassonomica."
   ],
   "ricerca": {
     "composti": [
@@ -167,7 +169,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule tumorali (A549, MCF-7, DU-145, MDA-MB-231): estratti antiproliferativi o citotossici; valori non riportati. Dati di provetta, non indicano efficacia nell'uomo.",
+        "sintesi": "Cellule tumorali (A549, MCF-7, DU-145, MDA-MB-231): estratti, descritti come Hymenopellis radicata, antiproliferativi o citotossici; valori non riportati. Dati di provetta, non indicano efficacia nell'uomo.",
         "fonti": [
           "gurgen2026-41486221",
           "dincer2023"
@@ -193,7 +195,7 @@
       {
         "area": "epatico",
         "livello": "preclinica",
-        "sintesi": "Polisaccaridi riducono nel topo il danno epatico da LPS e da tetracloruro di carbonio; nessun dato sull'uomo.",
+        "sintesi": "Polisaccaridi del corpo fruttifero (ORP, ORWP, ORAP), dei residui e del micelio con selenio riducono nel topo il danno epatico da LPS e da tetracloruro di carbonio; nessun dato sull'uomo.",
         "fonti": [
           "chen2024-39521227",
           "wang2023-37178886",
@@ -221,7 +223,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Estratti antiproliferativi in provetta su linee tumorali; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
+        "sintesi": "Estratti (descritti come Hymenopellis radicata) antiproliferativi in provetta su linee tumorali; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
         "fonti": [
           "gurgen2026-41486221",
           "dincer2023"
@@ -230,7 +232,7 @@
     ],
     "limiti": [
       "Nessuno studio sull'uomo.",
-      "Quasi tutti i dati su polisaccaridi di micelio o di residui, non sul corpo fruttifero consumato.",
+      "Dati su polisaccaridi purificati, in parte del corpo fruttifero e in parte di micelio (anche con selenio) o di residui; nessun dato sul fungo consumato.",
       "Dosi e numero di animali spesso non riportati.",
       "Valori numerici delle attività antitumorali non riportati."
     ]

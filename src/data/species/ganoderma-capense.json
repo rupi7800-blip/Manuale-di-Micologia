@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Ganoderma capense",
   "autoreTassonomico": "(Lloyd) Teng",
-  "famiglia": "Polyporaceae (da confermare; altre fonti indicano Ganodermataceae)",
+  "famiglia": "Ganodermataceae (da confermare; uno studio chimico sul micelio del 1990 indica Polyporaceae)",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
@@ -9,12 +9,14 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Le fonti usano i nomi «Boshuzhi» e «Lingzhi» in riferimento a questo fungo e al genere Ganoderma, ma le forme cinesi non sono confermate e Lingzhi non è un sinonimo confermato. Due studi che includono G. capense tra più specie non permettono di attribuirgli i composti attivi e non sono usati. Molti dati riguardano il micelio coltivato in fermentazione sommersa, non il corpo fruttifero: sono indicati come tali.",
+  "notaTassonomica": "Uno studio sui polisaccaridi usa la parola chiave «Lingzhi» e un altro il nome «Boshuzhi» in riferimento a questo fungo e al genere Ganoderma, ma le forme cinesi non sono confermate e Lingzhi non è un sinonimo confermato. Due studi che includono G. capense tra più specie non permettono di attribuirgli i composti attivi e non sono usati. Molti dati riguardano il micelio coltivato in fermentazione sommersa, non il corpo fruttifero: sono indicati come tali.",
   "fontiNota": [
+    "baby2015",
+    "huang2015-26428182",
     "liu2025-40430421",
-    "baby2015"
+    "yu1990"
   ],
-  "sintesi": "Fungo del genere Ganoderma, con località tipo in Sudafrica e uso in Cina; gli studi sono quasi tutti sul micelio coltivato per fermentazione sommersa e sui suoi composti purificati: polisaccaridi antiossidanti, meroterpenoidi con inibizione dell'acetilcolinesterasi, sesquiterpenoidi e triterpenoidi citotossici su cellule tumorali in provetta, una lectina e una proteina immunomodulante ricombinante. Un glicopeptide è usato come iniezione in Cina per disturbi immunitari. Nessuno studio sull'uomo letto; dati solo di provetta e, in un caso, di animale.",
+  "sintesi": "Fungo del genere Ganoderma, con località tipo in Sudafrica e uso in Cina; molti studi riguardano il micelio coltivato per fermentazione sommersa e composti purificati: polisaccaridi antiossidanti, meroterpenoidi con inibizione dell'acetilcolinesterasi, sesquiterpenoidi e triterpenoidi citotossici su cellule tumorali in provetta, una lectina e una proteina immunomodulante ricombinante. Un glicopeptide è usato come iniezione in Cina per disturbi immunitari. Nessuno studio sull'uomo letto; dati solo di provetta e, in un caso, di animale.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Non descritto nei riassunti letti.",
@@ -38,12 +40,11 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Una revisione del 2025 lo definisce fungo medicinale e alimentare con largo impiego nella medicina tradizionale; uno studio chimico cita l'impiego in Asia per effetti salutistici, e un altro l'iniezione del glicopeptide GCGP usata in Cina per disturbi immunitari (composizione, preparazione e dose non riportate). Non è stato letto alcun testo classico. Riferimento storico, non indicazione d'uso.",
+      "sintesi": "Una revisione del 2025 lo definisce fungo medicinale e alimentare con largo impiego nella medicina tradizionale, e uno studio chimico cita l'impiego in Asia per effetti salutistici. Non è stato letto alcun testo classico. Descrizione moderna, non indicazione d'uso. (L'iniezione del glicopeptide GCGP usata in Cina per disturbi immunitari è un prodotto farmaceutico moderno, non tradizione.)",
       "usi": [],
       "fonti": [
         "liu2025-40430421",
-        "yan2013",
-        "zhou2014-24966469"
+        "yan2013"
       ]
     }
   ],
@@ -61,7 +62,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaridi del micelio (glucano GCP50-1, eteropolisaccaridi GCPB-2 e GCPB-3, glucano GCPB-1b)",
         "classe": "Polisaccaridi",
-        "note": "Struttura caratterizzata; attività antiossidante in provetta (EC50 DPPH 0,379 µM per GCPB-2 e 3,23 µM per GCPB-1b). Da micelio di fermentazione.",
+        "note": "Struttura caratterizzata; attività antiossidante in provetta (EC50 DPPH 0,379 µM per GCPB-2 e 3,23 µM per GCPB-1b, unità come riportata dagli autori). Solo per GCPB-2 il titolo indica il micelio di fermentazione; per gli altri il materiale non è specificato nel titolo.",
         "fonti": [
           "li2013-23511052",
           "yi2015",

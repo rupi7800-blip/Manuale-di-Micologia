@@ -40145,8 +40145,9 @@
     "anno": "1995",
     "doi": "10.1099/13500872-141-6-1479",
     "pmid": "33799321",
-    "verifica": "pubmed",
-    "id": "beatrice1995"
+    "verifica": "da-verificare",
+    "id": "pleurotus1995-33799321",
+    "nota": "Autori non leggibili nei metadati PubMed; da verificare."
   },
   {
     "tipo": "moderna",
@@ -40267,5 +40268,45 @@
     "pmid": "26396326",
     "verifica": "pubmed",
     "id": "babu2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shim JO, Chang KC, Kim TH, Lee YS, Lee UY, Lee TS, et al. The Fruiting Body Formation of Oudemansiella radicata in the Sawdust of Oak (Quercus variabilis) Mixed with Rice Bran. Mycobiology. 2006;34(1):30-33.",
+    "anno": "2006",
+    "doi": "10.4489/MYCO.2006.34.1.030",
+    "pmid": "24039466",
+    "verifica": "pubmed",
+    "id": "shim2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhao Y, Hou B, Tang Z, Li X, Yang Y. Application of ultrasonics to enhance the efficiency of cleaning Thelephora ganbajun. Ultrason Sonochem. 2009;16(2):209-11.",
+    "anno": "2009",
+    "doi": "10.1016/j.ultsonch.2008.08.006",
+    "pmid": "18829371",
+    "verifica": "pubmed",
+    "id": "zhao2009-18829371"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang P, Luo XY, Wu Y, Chen YM, Xu WJ, Yi XX. Optimization of submerged fermentation of Thelephora ganbajun zang. J Basic Microbiol. 2014;54(8):866-72.",
+    "anno": "2014",
+    "doi": "10.1002/jobm.201200757",
+    "pmid": "23775861",
+    "verifica": "pubmed",
+    "id": "zhang2014-23775861"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang CF, Yang XQ, Shi WZ, Long X, Su S, Cen RH, et al. The production of broad-spectrum antibiotics from phytopathogen Epicoccum sorghinum by culturing in host edible mushroom Thelephora ganbajun extract. Phytochemistry. 2022;200:113221.",
+    "anno": "2022",
+    "doi": "10.1016/j.phytochem.2022.113221",
+    "pmid": "35605808",
+    "verifica": "pubmed",
+    "id": "wang2022-35605808"
   }
 ]
