@@ -9,7 +9,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Uno studio descrive P. multiplex come complesso di specie, con quattro (o cinque) specie nuove: gli studi sperimentali non indicano quale entità abbiano usato. Gli studi sono quasi tutti sul composto purificato poliozellina, non sul fungo: sono indicati come tali. La struttura della poliozellina è stata rivista (forma isomera); il kynapcin-12, attribuito in origine al fungo, risulta secondo uno studio un terfenile di un'altra specie (Boletopsis grisea) e non è qui attribuito a P. multiplex. Il nome «termefenilina» non è riconosciuto da PubMed. L'acido telefororico è un pigmento presente anche in altri funghi (Omphalotus japonicus, Suillus granulatus).",
+  "notaTassonomica": "Uno studio descrive P. multiplex come complesso di specie, con quattro (o cinque) specie nuove: gli studi sperimentali non indicano quale entità abbiano usato. Gli studi sono quasi tutti sul composto purificato poliozellina, non sul fungo: sono indicati come tali. La struttura della poliozellina è stata rivista (forma isomera); il kynapcin-12, attribuito in origine al fungo, risulta secondo uno studio un terfenile di un'altra specie (Boletopsis grisea) e non è qui attribuito a P. multiplex. L'acido telefororico è un pigmento presente anche in altri funghi (Omphalotus japonicus, Suillus granulatus). La distribuzione indicata (Corea e Giappone) riflette solo gli studi sperimentali asiatici: il materiale asiatico potrebbe appartenere a un'altra entità del complesso di specie (da verificare).",
   "fontiNota": [
     "voitk2017",
     "liu2022-35801138",
@@ -21,7 +21,7 @@
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Non descritto nei riassunti letti.",
-    "distribuzione": "Corea e Giappone.",
+    "distribuzione": "Corea e Giappone (solo studi sperimentali asiatici; il materiale potrebbe appartenere a un'altra entità del complesso, da verificare).",
     "coltivazione": "Raccolta di fungo selvatico all'inizio dell'autunno; una fermentazione in stato solido su soia germinata è stata studiata in laboratorio."
   },
   "partiUsate": [
@@ -42,10 +42,10 @@
     "Oncologia: solo la frazione acquosa nel ratto con cancerogeno gastrico (esito completo non letto) e poliozellina in provetta; nessun dato su pazienti.",
     "Sicurezza: nessuno studio clinico; nei riassunti degli studi animali non c'è una valutazione esplicita di tossicità.",
     "Composti: struttura della poliozellina rivista; attribuzione del kynapcin-12 a questa specie non confermata; quattro prodotti di fotoreazione senza nome nel riassunto.",
-    "Due studi con simulazione di attacco molecolare indicano composti del fungo come possibili inibitori della proteasi principale di SARS-CoV-2 e dell'EGFR: ipotesi al computer, senza dati sperimentali sul fungo.",
     "Nomi comuni in italiano, inglese, cinese, giapponese e coreano: non confermati.",
     "Ecologia: habitat e substrato non descritti. Autore e anno da confermare.",
-    "Molti studi appartengono allo stesso gruppo coreano; dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+    "Molti studi appartengono allo stesso gruppo coreano; dosi e numero di animali spesso non riportati; fonti lette solo come riassunto.",
+    "Simulazioni di attacco molecolare (al computer) hanno indicato composti del fungo come possibili inibitori di bersagli virali o tumorali: ipotesi senza dati sperimentali sul fungo; le fonti non sono state registrate e il dato non è usato."
   ],
   "ricerca": {
     "composti": [
@@ -207,12 +207,10 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Sintesi chimica di poliozellina e kynapcin-12 con revisione della struttura; composti sintetici testati su cellule tumorali (non l'estratto del fungo).",
+        "sintesi": "Sintesi chimica della poliozellina con revisione della struttura; il composto sintetico, non l'estratto del fungo.",
         "fonti": [
-          "takahashi2018",
-          "takahashi2014"
-        ],
-        "onco": true
+          "takahashi2018"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -271,7 +269,7 @@
       }
     ],
     "effettiAvversi": [],
-    "note": "Rischio di scambio: l'acido telefororico è il pigmento che colora Omphalotus japonicus, fungo responsabile di intossicazioni alimentari; un test colorimetrico basato sul pigmento non identifica P. multiplex e i due funghi non vanno confusi. Scheda senza dosi consigliate."
+    "note": "Rischio di scambio: l'acido telefororico è il pigmento che colora Omphalotus japonicus, fungo responsabile di intossicazioni alimentari, e viene usato come marcatore colorimetrico per riconoscerlo; essendo presente anche in P. multiplex, un test basato sul pigmento non distingue i due funghi, che non vanno confusi. Scheda senza dosi consigliate."
   },
   "termini": [
     "metaboliti-fungini"

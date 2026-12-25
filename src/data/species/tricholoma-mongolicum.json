@@ -125,7 +125,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Nel topo con carcinoma epatico H22 il polisaccaride LMP riduce il tumore e il VEGF, con riduzione di AST e BUN che indica tossicità minima nel modello; l'estratto proteico idrosolubile ha effetto dose-dipendente su BAX, caspasi-3 e Bcl-2 e aumenta IFN-γ, IL-2, IL-6 e TNF-α. Bersagli molecolari: VEGF, BAX, caspasi-3, Bcl-2 (marcatori modulati; interazione diretta non dimostrata). Modello: animale (topo H22; dosi e numero non riportati).",
+        "testo": "Nel topo con carcinoma epatico H22 il polisaccaride LMP riduce il tumore e il VEGF, con AST e BUN più bassi (indicati dagli autori come segno di bassa tossicità nel modello); l'estratto proteico idrosolubile ha effetto dose-dipendente su BAX, caspasi-3 e Bcl-2 e aumenta IFN-γ, IL-2, IL-6 e TNF-α. Bersagli molecolari: VEGF, BAX, caspasi-3, Bcl-2 (marcatori modulati; interazione diretta non dimostrata). Modello: animale (topo H22; dosi e numero non riportati).",
         "fonti": [
           "wang2021-33569819",
           "wang2023-37017663"
@@ -156,7 +156,7 @@
         "onco": true
       },
       {
-        "testo": "La lectina a 10 mg/kg per via endovenosa riduce nel ratto la pressione arteriosa media di 95,3 mmHg, con vasodilatazione mediata dai recettori adenosinici A2 e/o dall'ossido nitrico (indicati dagli autori). Bersagli molecolari: recettori adenosinici A2, ossido nitrico (indicati dagli autori). Modello: animale (ratto; proteina purificata, somministrazione endovenosa, non il fungo come alimento).",
+        "testo": "La lectina a 10 mg/kg per via endovenosa riduce nel ratto la pressione arteriosa media (valore riportato: 95,3 mmHg; da verificare se calo o valore finale), con vasodilatazione mediata dai recettori adenosinici A2 e/o dall'ossido nitrico (indicati dagli autori). Bersagli molecolari: recettori adenosinici A2, ossido nitrico (indicati dagli autori). Modello: animale (ratto; proteina purificata, somministrazione endovenosa, non il fungo come alimento).",
         "fonti": [
           "wang1996c"
         ]
@@ -183,7 +183,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topo con tumore H22: polisaccaride LMP, estratto proteico, steroli ET ed ED riducono il tumore (ET ed ED a 0,025-0,1 mmol/kg/die).",
+        "sintesi": "Topo con tumore H22: polisaccaride LMP, estratto proteico idrosolubile e steroli purificati ET ed ED riducono il tumore (ET ed ED a 0,025-0,1 mmol/kg/die).",
         "fonti": [
           "wang2021-33569819",
           "wang2023-37017663",
@@ -193,7 +193,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topo con sarcoma 180: lectine e complesso polisaccaride-peptide del micelio prolungano la sopravvivenza e inibiscono il tumore.",
+        "sintesi": "Topo con sarcoma 180: lectine e complesso polisaccaride-peptide, ottenuti da micelio, prolungano la sopravvivenza e inibiscono il tumore.",
         "fonti": [
           "wang1997",
           "wang1996a",
@@ -210,7 +210,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Ratto: la lectina per via endovenosa (10 mg/kg) riduce la pressione arteriosa media di 95,3 mmHg.",
+        "sintesi": "Ratto: la lectina per via endovenosa (10 mg/kg) riduce la pressione arteriosa media (valore riportato: 95,3 mmHg; da verificare se calo o valore finale).",
         "fonti": [
           "wang1996c"
         ]
@@ -254,7 +254,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Riduzione di tumori murini (H22, sarcoma 180) con polisaccaridi, steroli, estratto proteico e lectine; citotossicità in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "sintesi": "Riduzione di tumori murini (H22, sarcoma 180) con polisaccaridi, estratto proteico, steroli purificati e lectine del micelio; citotossicità in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
         "fonti": [
           "wang2021-33569819",
           "wang2020-32645329",
@@ -297,7 +297,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun caso clinico. Nel topo H22 la riduzione di AST e BUN indica tossicità minima nel modello. La lectina purificata per via endovenosa provoca forte ipotensione nel ratto: dato su proteina purificata, non sul fungo come alimento.",
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun caso clinico. Nel topo H22 AST e BUN più bassi sono indicati dagli autori come segno di bassa tossicità nel modello. La lectina purificata per via endovenosa provoca forte ipotensione nel ratto: dato su proteina purificata, non sul fungo come alimento.",
     "controindicazioni": [
       {
         "testo": "Chi è in terapia oncologica: nessun dato di interazione con chemioterapici o radioterapia; gli studi antitumorali sono solo preclinici.",
@@ -312,7 +312,7 @@
     "interazioni": [
       {
         "tipo": "teorica",
-        "testo": "Ipotesi non verificata: l'effetto ipotensivo della lectina nel ratto per via endovenosa e gli effetti su glicemia e lipidi nel ratto e nel topo potrebbero sommarsi a quelli di farmaci antipertensivi, antidiabetici o ipolipemizzanti; nessuno studio sull'uomo.",
+        "testo": "Ipotesi non verificata (l'effetto della lectina riguarda una proteina purificata per via endovenosa, non trasferibile al fungo mangiato): l'effetto ipotensivo della lectina nel ratto per via endovenosa e gli effetti su glicemia e lipidi nel ratto e nel topo potrebbero sommarsi a quelli di farmaci antipertensivi, antidiabetici o ipolipemizzanti; nessuno studio sull'uomo.",
         "fonti": [
           "wang1996c",
           "zhang2006-16575562",
@@ -322,7 +322,7 @@
     ],
     "effettiAvversi": [
       {
-        "testo": "Nel ratto la lectina purificata a 10 mg/kg per via endovenosa riduce la pressione arteriosa media di 95,3 mmHg.",
+        "testo": "Nel ratto la lectina purificata a 10 mg/kg per via endovenosa riduce la pressione arteriosa media (valore riportato 95,3 mmHg); dato non trasferibile al fungo mangiato.",
         "fonti": [
           "wang1996c"
         ]

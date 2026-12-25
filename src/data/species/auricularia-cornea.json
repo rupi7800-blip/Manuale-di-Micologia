@@ -19,7 +19,7 @@
       }
     ]
   },
-  "notaTassonomica": "Esistono già le schede di Auricularia auricula-judae, A. polytricha e A. delicata: i loro dati non sono attribuiti a questa specie. Uno studio la descrive simile ad A. auricula-judae nell'aspetto ma geneticamente diversa, e due studi la trattano come specie distinta da A. delicata, A. auricula e A. polytricha. Auricularia heimuer non è trattata qui come specie separata: i rapporti con A. cornea non sono risolti dalle fonti lette. Nomi come «Yumuer», «Taohongyuer» e il ceppo rosa sono cultivar o ceppi commerciali, non sinonimi.",
+  "notaTassonomica": "Esistono già le schede di Auricularia auricula-judae, A. polytricha e A. delicata: i loro dati non sono attribuiti a questa specie. Uno studio la descrive simile ad A. auricula-judae nell'aspetto ma geneticamente diversa, e due studi la trattano come specie distinta da A. delicata, A. auricula e A. polytricha. Auricularia heimuer non è trattata qui come specie separata: i rapporti con A. cornea non sono risolti dalle fonti lette. Nomi come «Yumuer», «Taohongyuer» e il ceppo rosa sono cultivar o ceppi commerciali, non sinonimi. Parte della letteratura tassonomica potrebbe considerare A. polytricha affine o equivalente ad A. cornea (da verificare): i dati delle schede esistenti non sono qui attribuiti.",
   "fontiNota": [
     "onuma2025",
     "milenge2018",
@@ -52,7 +52,8 @@
     "Tassonomia: rapporti con A. heimuer, A. auricula-judae, A. polytricha e A. delicata non risolti; autore e famiglia da confermare.",
     "Nomi comuni in italiano, cinese e coreano: non confermati.",
     "Dosi e numero di animali riportati nel riassunto solo per un lavoro; fonti lette solo come riassunto; un articolo sul pigmento ha una correzione pubblicata.",
-    "Sicurezza: nessun dato di tossicità acuta o cronica; un solo studio sui metalli."
+    "Sicurezza: nessun dato di tossicità acuta o cronica; nessun dato sui metalli verificato per questa specie.",
+    "Sovrapposizioni: rischio di dati comuni con le schede di A. polytricha, A. auricula-judae e A. delicata; le fonti non sono condivise."
   ],
   "ricerca": {
     "composti": [
@@ -117,13 +118,13 @@
         ]
       },
       {
-        "testo": "Il polisaccaride ACP nel topo immunosoppresso da ciclofosfamide aumenta gli indici degli organi immunitari e le immunoglobuline IgA, IgG, IgM e IgA secretoria e ripristina il microbiota. Nessun bersaglio molecolare identificato; marcatori misurati: organi immunitari, immunoglobuline, microbiota. Modello: animale (topo; dose e numero non riportati).",
+        "testo": "Il polisaccaride ACP della var. Li. (studio sull'immunità) nel topo immunosoppresso da ciclofosfamide aumenta gli indici degli organi immunitari e le immunoglobuline IgA, IgG, IgM e IgA secretoria e ripristina il microbiota. Nessun bersaglio molecolare identificato; marcatori misurati: organi immunitari, immunoglobuline, microbiota. Modello: animale (topo; dose e numero non riportati).",
         "fonti": [
           "zhao2022-36406390"
         ]
       },
       {
-        "testo": "Nel topo diabetico di tipo 2 il polisaccaride ACP abbassa colesterolo totale, trigliceridi, colesterolo LDL e glicemia a digiuno, senza effetti avversi su organi e fegato dichiarati nel riassunto. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia e lipidi. Modello: animale (topo).",
+        "testo": "Nel topo diabetico di tipo 2 il polisaccaride ACP della var. Li. (studio sul diabete) abbassa colesterolo totale, trigliceridi, colesterolo LDL e glicemia a digiuno, senza effetti avversi su organi e fegato dichiarati nel riassunto. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia e lipidi. Modello: animale (topo; dose e numero non riportati).",
         "fonti": [
           "fu2022"
         ]
@@ -135,7 +136,7 @@
         ]
       },
       {
-        "testo": "Una simulazione di attacco molecolare (al computer) indica che l'acido ialuronico, componente del fungo, si lega alla saccarasi-isomaltasi come gli inibitori acarbosio e kotalanolo. Bersagli molecolari: saccarasi-isomaltasi (solo simulazione, nessun dato sperimentale su cellule o animali). Modello: simulazione al computer.",
+        "testo": "Una simulazione di attacco molecolare (al computer) indica che l'acido ialuronico si lega alla saccarasi-isomaltasi come gli inibitori acarbosio e kotalanolo; l'attribuzione dell'acido ialuronico ad A. cornea non è dimostrata dal titolo della fonte. Bersagli molecolari: saccarasi-isomaltasi (solo simulazione, nessun dato sperimentale su cellule o animali). Modello: simulazione al computer.",
         "fonti": [
           "li2021-34329325"
         ]
@@ -220,6 +221,14 @@
           "zhao2022-36406390",
           "song2026-41352215"
         ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Il polisaccaride ACP da 'Yumuer' riduce l'infiammazione polmonare nel topo con asma allergica; nessun dato sull'uomo.",
+        "fonti": [
+          "song2026-41352215"
+        ]
       }
     ],
     "limiti": [
@@ -230,10 +239,10 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun dato di tossicità acuta o cronica. L'assenza di effetti avversi è dichiarata esplicitamente solo in uno studio nel topo diabetico. Un solo studio sui metalli indica contenuti bassi nei campioni di mercato.",
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun dato di tossicità acuta o cronica. L'assenza di effetti avversi è dichiarata esplicitamente solo in uno studio nel topo diabetico. Nessun dato sui metalli verificato per questa specie.",
     "controindicazioni": [
       {
-        "testo": "Contaminazione microbiologica: il batterio Burkholderia gladioli pv. cocovenenans, produttore di acido bongkrekico, può contaminare Auricularia; lo studio è di laboratorio su A. cornea var. Li., non su casi clinici. Il rischio nei focolai di avvelenamento riguarda soprattutto altre specie del genere.",
+        "testo": "Contaminazione microbiologica: il batterio Burkholderia gladioli pv. cocovenenans, produttore di acido bongkrekico, può contaminare Auricularia; lo studio è di laboratorio (luce pulsata) su A. cornea var. Li., non su casi clinici.",
         "fonti": [
           "niu2025"
         ]
@@ -253,7 +262,7 @@
       }
     ],
     "effettiAvversi": [],
-    "note": "Nei campioni di mercato (coltivati in Cina e Turchia) il contenuto di metalli tossici è basso e lo stelo ne contiene più del cappello; gli autori concludono che non vi sono rischi sanitari, ma i valori per A. cornea non sono stati letti nel testo completo. Rischio di scambio con altre specie del genere. Scheda senza dosi consigliate."
+    "note": "Rischio di scambio con altre specie del genere Auricularia. Scheda senza dosi consigliate."
   },
   "termini": [
     "polisaccaridi",

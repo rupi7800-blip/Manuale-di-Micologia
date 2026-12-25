@@ -2,12 +2,7 @@
   "nomeScientifico": "Astraeus hygrometricus",
   "autoreTassonomico": "(Pers.) Morgan (da confermare)",
   "famiglia": "Astraeaceae (da confermare; uno studio recente usa Diplocystaceae)",
-  "sinonimi": [
-    {
-      "nome": "Elaphomyces sulphureopallidus",
-      "nota": "Riferito ad A. hygrometricus in una revisione dei tartufi dei cervi; da confermare con la nomenclatura ufficiale."
-    }
-  ],
+  "sinonimi": [],
   "nomiComuni": {
     "it": [],
     "en": [
@@ -17,7 +12,7 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Astraeus odoratus, A. asiaticus, A. pteridis e A. sirindhorniae sono specie distinte: i loro dati non sono attribuiti ad A. hygrometricus. L'autore del binomio e la famiglia (Astraeaceae nel 2002, Diplocystaceae in uno studio del 2025) non sono confermati. L'astrakurkurone è classificato come triterpene da alcuni studi e come sesquiterpenoide da altri; l'astrakurkurolo, dal nome simile, è un triterpenoide e non è chiaro se sia la stessa molecola. Studi sulla pianta ospite e sul cesio in piantine di pino con questo fungo sono ecologici e non riguardano il fungo come alimento.",
+  "notaTassonomica": "Astraeus odoratus, A. asiaticus, A. pteridis e A. sirindhorniae sono specie distinte: i loro dati non sono attribuiti ad A. hygrometricus. L'autore del binomio e la famiglia (Astraeaceae nel 2002, Diplocystaceae in uno studio del 2025) non sono confermati. L'astrakurkurone è classificato come triterpene da alcuni studi e come sesquiterpenoide da altri; l'astrakurkurolo, dal nome simile, è un triterpenoide e non è chiaro se sia la stessa molecola. Studi sulla pianta ospite e sul cesio in piantine di pino con questo fungo sono ecologici e non riguardano il fungo come alimento. L'identità molecolare del materiale indiano chiamato A. hygrometricus negli studi sperimentali non è confermata: altre specie del genere (A. asiaticus, A. odoratus) sono descritte dall'Asia, quindi l'attribuzione alla specie in senso stretto è incerta.",
   "fontiNota": [
     "binder2002",
     "kaewgrajang2025",
@@ -25,10 +20,10 @@
     "paz2017",
     "pavithra2016"
   ],
-  "sintesi": "Fungo ectomicorrizico a forma di stella (stella di terra igrometrica, dal comportamento igroscopico), raccolto selvatico e consumato in India. Gli studi sono quasi tutti indiani, di provetta e di topo: polisaccaridi (eteroglicano AE2) attivano macrofagi e cellule NK e riducono un linfoma murino; l'astrakurkurone riduce la carica di Leishmania donovani nel topo e agisce su MRSA e su cellule di epatocarcinoma, polmone e rene in provetta; frazioni sono antiossidanti e antimicrobiche. Nessuno studio clinico. L'uso tradizionale è alimentare e tribale, senza testi classici.",
+  "sintesi": "Fungo ectomicorrizico a forma di stella (stella di terra igrometrica, dal comportamento igroscopico), raccolto selvatico e consumato in India. Gli studi sono quasi tutti indiani, di provetta e di topo: polisaccaridi (eteroglicano AE2) attivano macrofagi e cellule NK e riducono un linfoma murino; l'astrakurkurone riduce la carica di Leishmania donovani nel topo e agisce su Staphylococcus aureus resistente alla meticillina (MRSA) e su cellule di epatocarcinoma, polmone e rene in provetta; frazioni sono antiossidanti e antimicrobiche. Nessuno studio clinico. L'uso tradizionale è alimentare e tribale, senza testi classici.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico di foreste dell'India (Jharkhand, Ghati occidentali, sud-ovest) e di stagione monsonica; fruttificazione parzialmente ipogea.",
-    "substrato": "Simbionte ectomicorrizico di piante legnose; nelle prove sperimentali con Pinus densiflora.",
+    "substrato": "Simbionte ectomicorrizico di piante legnose; il substrato in natura non è descritto nei riassunti letti.",
     "distribuzione": "India (Jharkhand, Ghati occidentali, sud-ovest); altre specie del genere in Thailandia.",
     "coltivazione": "Nessuna coltivazione documentata: i corpi fruttiferi sono raccolti allo stato selvatico."
   },
@@ -62,9 +57,11 @@
     "Oncologia: solo provetta, topo (un linfoma murino) e nanoparticelle; nessun dato su pazienti o su interazioni con chemioterapici.",
     "Sicurezza: nessun caso clinico; dati di tossicità solo di provetta e animali, senza dosi.",
     "Composti: classificazione dell'astrakurkurone incoerente; composizione di polisaccaridi, dosi e numero di animali spesso non riportati.",
-    "Simulazioni di attacco molecolare indicano analoghi dell'astrakurkurone e un ergostano come possibili inibitori della proteasi principale di SARS-CoV-2 e della via PI3K/AKT/mTOR: ipotesi al computer, senza dati sperimentali sul fungo.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati; tassonomia (autore, famiglia, sinonimi) da confermare.",
-    "Un lavoro ha una correzione editoriale non letta; fonti lette solo come riassunto."
+    "Un lavoro ha una correzione editoriale non letta; fonti lette solo come riassunto.",
+    "Tassonomia: un nome di Elaphomyces è riferito ad A. hygrometricus in una revisione dei tartufi dei cervi europei (Elaphomyces è un ascomicete): non è usato come sinonimo finché non è verificato.",
+    "Simulazioni di attacco molecolare (al computer) hanno indicato analoghi dell'astrakurkurone e un ergostano come possibili inibitori di bersagli virali o tumorali: ipotesi senza dati sperimentali sul fungo; le fonti non sono state registrate e il dato non è usato.",
+    "Ecologia e radiocesio: studi su piantine di pino inoculate indicano un maggiore assorbimento di cesio e potassio nelle piante, ma le fonti non sono registrate nel manuale e il dato non è usato."
   ],
   "ricerca": {
     "composti": [
@@ -145,10 +142,10 @@
         "onco": true
       },
       {
-        "slug": "ergosterolo",
+        "slug": "metaboliti-fungini",
         "nome": "Composizione nutrizionale del corpo fruttifero",
         "classe": "Nutrienti",
-        "note": "Carboidrati 55,76%, proteine 16,02%, fibra 39,78%, potassio 1930 mg/100 g, ergosterolo 1,09 mg/g, 5'-GMP 2,43 mg/g, mannitolo come zucchero principale.",
+        "note": "Carboidrati 55,76%, proteine 16,02%, fibra 39,78% (la fibra è probabilmente compresa nei carboidrati; da verificare), potassio 1930 mg/100 g, ergosterolo 1,09 mg/g, 5'-GMP 2,43 mg/g, mannitolo come zucchero principale.",
         "fonti": [
           "singh2020"
         ]
@@ -197,7 +194,7 @@
         ]
       },
       {
-        "testo": "Su MRSA l'astrakurkurone (MIC 150-300 µg/mL) riduce il biofilm di circa il 94% e l'88% a metà della MIC, con danno di membrana da specie reattive dell'ossigeno e inibizione della β-lattamasi; sinergia con cefoxitina. Bersagli molecolari: β-lattamasi (indicata dagli autori). Modello: provetta (composto purificato).",
+        "testo": "Su Staphylococcus aureus resistente alla meticillina (MRSA) l'astrakurkurone (MIC 150-300 µg/mL) riduce il biofilm di circa il 94% e l'88% a metà della MIC, con danno di membrana da specie reattive dell'ossigeno e inibizione della β-lattamasi; sinergia con cefoxitina. Bersagli molecolari: β-lattamasi (indicata dagli autori). Modello: provetta (composto purificato).",
         "fonti": [
           "bandyopadhyay2026"
         ]
@@ -266,9 +263,8 @@
       },
       {
         "tipo": "revisione",
-        "sintesi": "Due revisioni citano il fungo tra i macrofunghi con attività antimicrobiche e antitumorali, in gran parte da studi di provetta, e tra i metaboliti nutraceutici dei funghi.",
+        "sintesi": "Una revisione dei metaboliti nutraceutici dei funghi cita il fungo (astrakurkurone); una revisione sui funghi di acqua dolce lo cita tra i macrofunghi con attività antimicrobiche e antitumorali, ma il fungo è terrestre ed ectomicorrizico: attribuzione da verificare.",
         "fonti": [
-          "cicero2025",
           "ishara2022"
         ]
       }
@@ -341,7 +337,7 @@
         ]
       }
     ],
-    "note": "Rischio di scambio con altre specie di Astraeus e con altre stelle di terra (Geastrum, Myriostoma): il riconoscimento automatico raggiunge un'accuratezza del 86-96% e non sostituisce l'identificazione da un micologo. Nelle prove con pino, la simbiosi con questo fungo aumenta il cesio nelle piantine: il cesio nel corpo fruttifero non è stato misurato nelle fonti lette. Scheda senza dosi consigliate."
+    "note": "Rischio di scambio con altre specie di Astraeus e con altre stelle di terra (Geastrum, Myriostoma); l'identificazione spetta a un micologo. Nessun dato sul cesio nel corpo fruttifero. Scheda senza dosi consigliate."
   },
   "termini": [
     "polisaccaridi",

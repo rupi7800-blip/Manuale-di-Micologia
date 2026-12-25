@@ -6,26 +6,15 @@
     {
       "nome": "Paecilomyces gunnii",
       "nota": "Indicato come forma asessuata (anamorfo) di C. gunnii da uno studio; altri lo trattano come specie a sé. Relazione da confermare."
-    },
-    {
-      "nome": "Ophiocordyceps gunnii / Hawkesiophion gunnii",
-      "nota": "Nomi più recenti proposti; non compaiono nei riassunti PubMed letti. Da verificare in una fonte tassonomica."
     }
   ],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "Chinese rare caterpillar fungus"
-    ],
-    "zh": [
-      {
-        "hanzi": "da-verificare",
-        "pinyin": "Gunichongcao"
-      }
-    ],
+    "en": [],
+    "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Esistono già le schede di Ophiocordyceps sinensis, Cordyceps militaris e Cordyceps cicadae: i loro dati non sono attribuiti a questa specie. Gli studi con il nome Paecilomyces gunnii riguardano un ceppo coltivato, non necessariamente il fungo selvatico, e sono segnalati come tali. Un solo studio sul polisaccaride «Cordyceps» (ovaio policistico) lo attribuisce a C. gunnii e a Hirsutella sinensis insieme: è indicato come attribuzione incerta. Gli ideogrammi del nome cinese non sono riportati nei riassunti letti.",
+  "notaTassonomica": "Esistono già le schede di Ophiocordyceps sinensis, Cordyceps militaris e Cordyceps cicadae: i loro dati non sono attribuiti a questa specie. Gli studi con il nome Paecilomyces gunnii riguardano un ceppo coltivato, non necessariamente il fungo selvatico, e sono segnalati come tali. Un solo studio sul polisaccaride «Cordyceps» (ovaio policistico) lo attribuisce a C. gunnii e a Hirsutella sinensis insieme: è indicato come attribuzione incerta. Gli ideogrammi del nome cinese non sono riportati nei riassunti letti. Lo studio sugli estratti di funghi australiani riguarda materiale australiano, che potrebbe non essere la stessa entità del materiale cinese (da verificare). Gli ideogrammi e il nome inglese del fungo non sono confermati dalle fonti lette.",
   "fontiNota": [
     "zhu2012",
     "zheng2017",
@@ -33,11 +22,11 @@
     "zhang2022-36443322",
     "kang2021"
   ],
-  "sintesi": "Cordyceps entomopatogeno (stroma su ospite insetto), noto soprattutto come adulterante del Dongchongxiacao (Ophiocordyceps sinensis) in Cina. Gli studi sono quasi tutti di provetta e di animale e riguardano il micelio coltivato in coltura sommersa e i suoi polisaccaridi: aumento di timo, milza, macrofagi e citochine nel topo immunosoppresso, riduzione di un tumore murino (H22), inibizione di linee tumorali in provetta; composti isolati dall'anamorfo (Paecilomyces gunnii) sono citotossici o inibiscono la tirosinasi. Nessuno studio sull'uomo e nessun dato di tossicità; nessun uso tradizionale specifico.",
+  "sintesi": "Cordyceps entomopatogeno (stroma su ospite insetto), noto soprattutto come adulterante del cordiceps cinese (Ophiocordyceps sinensis) in Cina. Gli studi sono quasi tutti di provetta e di animale e riguardano il micelio coltivato in coltura sommersa e i suoi polisaccaridi: aumento di timo, milza, macrofagi e citochine nel topo immunosoppresso, riduzione di un tumore murino (H22), inibizione di linee tumorali in provetta; composti isolati dall'anamorfo (Paecilomyces gunnii) sono citotossici o inibiscono la tirosinasi. Nessuno studio sull'uomo e nessuno studio di tossicità (in provetta gli estratti sono citotossici anche su cellule sane); nessun uso tradizionale specifico.",
   "ecologia": {
     "habitat": "Fungo entomopatogeno; l'habitat naturale non è descritto nei riassunti letti.",
     "substrato": "Stroma su complessi con l'ospite insetto (ospite non specificato).",
-    "distribuzione": "Un modello di distribuzione prevede un'area idonea in aumento, con spostamento verso nord-ovest (dati non dettagliati nel riassunto).",
+    "distribuzione": "Un modello di distribuzione prevede un'area idonea in aumento, con spostamento verso nord-ovest (dati non dettagliati nel riassunto). Uno studio sugli estratti riguarda funghi australiani.",
     "coltivazione": "Il micelio si coltiva in sommersa (fermentazione liquida) in molti studi; coltivazione anche su mezzi solidi."
   },
   "partiUsate": [
@@ -61,9 +50,10 @@
     "Studi sull'uomo: nessuno trovato; la ricerca va ripetuta con formule più semplici.",
     "Oncologia: solo provetta e topo con polisaccaridi del micelio; nessun dato su pazienti.",
     "Sicurezza: nessuno studio di tossicità né dato su metalli pesanti per C. gunnii; le ricerche dedicate vanno ripetute.",
-    "Tassonomia: nomi Ophiocordyceps gunnii e Hawkesiophion gunnii non confermati; autore e famiglia da verificare.",
+    "Tassonomia: nomi alternativi non confermati dalle fonti lette; autore e famiglia da verificare.",
     "Nomi comuni in italiano e giapponese: non confermati; ideogrammi cinesi non riportati.",
-    "Dosi e numero di animali non riportati nella maggior parte dei riassunti; articoli cinesi letti solo come riassunto."
+    "Dosi e numero di animali non riportati nella maggior parte dei riassunti; articoli cinesi letti solo come riassunto.",
+    "Tassonomia: possibili combinazioni più recenti in altri generi (per esempio Ophiocordyceps) da verificare in Index Fungorum o MycoBank; nessun nome alternativo compare nei riassunti letti."
   ],
   "ricerca": {
     "composti": [
@@ -134,7 +124,7 @@
         "slug": "steroli",
         "nome": "Steroli e acidi grassi",
         "classe": "Lipidi",
-        "note": "Ergosterolo, colesterolo, campesterolo, β-sitosterolo e acidi grassi determinati per cromatografia in C. gunnii selvatico e coltivato.",
+        "note": "Ergosterolo, colesterolo, campesterolo, β-sitosterolo e acidi grassi determinati per cromatografia in C. gunnii selvatico e coltivato. Il titolo dello studio parla di Cordyceps naturali e coltivati: il riassunto letto include C. gunnii.",
         "fonti": [
           "yang2009-19339130"
         ]
@@ -222,7 +212,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti etanolici e acquosi di C. gunnii (nel confronto con funghi australiani): citotossici su diverse linee tumorali umane e anche su cellule sane HEK-293; estratti di micelio e stroma con attività inibitoria su cinque linee cellulari.",
+        "sintesi": "Estratti etanolici e acquosi di C. gunnii (tra estratti di funghi australiani): citotossici su diverse linee tumorali umane e anche su cellule sane HEK-293; estratti di micelio e stroma con attività inibitoria su cinque linee cellulari.",
         "fonti": [
           "beattie2011",
           "qu2022-36713217"
