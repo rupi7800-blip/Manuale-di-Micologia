@@ -1,0 +1,234 @@
+{
+  "nomeScientifico": "Thelephora ganbajun",
+  "autoreTassonomico": "Zang",
+  "famiglia": "Thelephoraceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Thelephora aurantiotincta e T. terrestris sono specie distinte, non sinonimi: i dati sulla ganbajunina C (T. aurantiotincta) e sulla non commestibilità di T. terrestris non sono attribuiti a T. ganbajun. Uno studio descrive quattro specie nuove, strettamente affini (T. pseudoganbajun, T. aquila, T. glaucoflora, T. nebula). Una revisione sui p-terfenili riguarda il genere Thelephora e non permette di attribuire ogni composto a questa specie. I composti prodotti da un endofita coltivato nel terreno con estratto del fungo non sono del fungo.",
+  "fontiNota": [
+    "yang2023-36998395",
+    "sha2008",
+    "bailly2022"
+  ],
+  "sintesi": "Fungo ectomicorrizico selvatico dello Yunnan (Cina sud-occidentale), apprezzato come alimento pregiato e risorsa economica, raccolto allo stato selvatico. Gli studi sono di provetta e di pesce zebra: p-terfenili antinfiammatori su cellule microgliali, polisaccaridi, una ribonucleasi con attività anti-trascrittasi inversa di HIV in provetta, estratti antiossidanti e antiproliferativi su cellule tumorali. Nessuno studio sull'uomo e nessun uso medicinale tradizionale riscontrato. Il dato di sicurezza principale è l'accumulo di metalli: in uno studio sui funghi selvatici dello Yunnan l'indice di rischio per questa specie supera 1.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico, su suolo rosso di foresta sotto pini.",
+    "substrato": "Suolo rosso di foresta, in micorriza.",
+    "distribuzione": "Endemico dello Yunnan, Cina sud-occidentale.",
+    "coltivazione": "Non coltivato per i corpi fruttiferi; la coltura sommersa del micelio è stata studiata (biomassa fino a 21,20 g/L)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi, p-terfenili, ribonucleasi e antiossidanti."
+    },
+    {
+      "parte": "Micelio e fermentazione liquida",
+      "nota": "Polisaccaridi legati allo zinco (ceppo TG-01) ed esopolisaccaridi; non equivalgono al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale né testo classico trovato; le fonti lo descrivono come fungo commestibile selvatico pregiato e risorsa economica dello Yunnan.",
+    "Studi sull'uomo: nessuno; l'unico lavoro che coinvolge l'uomo è una stima del rischio da metalli, non uno studio clinico.",
+    "Oncologia: solo provetta (estratto con ultrasuoni su A549, MCF-7, HepG2, HT-29; polisaccaridi su HeLa e SH-SY5Y); nessun dato animale o su pazienti.",
+    "Sicurezza: nessun dato clinico; gravidanza, bambini, insufficienza renale o epatica, allergie e interazioni con farmaci non trovati.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati.",
+    "Dosi e numero di animali non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi TZP1-1 e TZP2-1 (corpo fruttifero)",
+        "classe": "Polisaccaridi",
+        "note": "TZP1-1 con peso molecolare 2,07 × 10^6 Da; TZP2-1 con 4.886 Da e struttura a tripla elica. Citotossici su HeLa e SH-SY5Y in provetta; inibizione moderata di α-amilasi e α-glucosidasi.",
+        "fonti": [
+          "gong2020"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Esopolisaccaride TGEP-2 e polisaccaride con zinco MZPS-2",
+        "classe": "Polisaccaridi",
+        "note": "Da fermentazione liquida e da micelio TG-01, non dal corpo fruttifero. TGEP-2: antiossidante e antinfiammatorio nel pesce zebra, inibizione della melanina; MZPS-2: zinco 25,0 mg/g.",
+        "fonti": [
+          "zheng2024-38081489",
+          "zheng2020-32655762"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "p-Terfenili (theleganbanine A-F, atromentina, vialinina B, ganbajunina B, ganbajunine F e G)",
+        "classe": "p-Terfenili",
+        "note": "Dal corpo fruttifero. Antinfiammatori su cellule microgliali BV-2 (TNF-α, IL-6, IL-1β); un composto inibisce la via JAK2/STAT3. Poli(fenilacetossi)terfenili: antiossidanti in provetta (aumento di SOD).",
+        "fonti": [
+          "zhang2025-40174532",
+          "lin2001",
+          "yang2004"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ribonucleasi (30 kDa)",
+        "classe": "Proteine",
+        "note": "Dal corpo fruttifero; inibisce la trascrittasi inversa di HIV-1 in provetta (CI50 300 nM); specifica per poli(U).",
+        "fonti": [
+          "wang2004"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli e flavonoidi (acido gallico, acido protocatechico, rutina, epicatechina)",
+        "classe": "Fenoli",
+        "note": "Nell'estratto ottimizzato con ultrasuoni; capacità antiossidante tra le più alte di 49 macrofunghi testati.",
+        "fonti": [
+          "xu2016-27706082",
+          "guo2012"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I p-terfenili del corpo fruttifero riducono TNF-α, IL-6 e IL-1β in cellule microgliali BV-2 attivate; un composto inibisce la via JAK2/STAT3 (indicata dagli autori; interazione diretta non dimostrata). Bersagli molecolari: JAK2/STAT3 (via indicata dagli autori). Modello: provetta (composti purificati).",
+        "fonti": [
+          "zhang2025-40174532"
+        ]
+      },
+      {
+        "testo": "La ribonucleasi purificata inibisce la trascrittasi inversa di HIV-1 (CI50 300 nM). Bersagli molecolari: trascrittasi inversa di HIV-1. Modello: provetta (proteina purificata).",
+        "fonti": [
+          "wang2004"
+        ]
+      },
+      {
+        "testo": "L'estratto ottimizzato con ultrasuoni è antiproliferativo su cellule A549, MCF-7, HepG2 e HT-29, più forte su fegato e polmone; i polisaccaridi sono citotossici su HeLa e SH-SY5Y. Nessun bersaglio molecolare identificato; marcatori misurati: proliferazione cellulare. Modello: provetta (estratto e polisaccaridi).",
+        "fonti": [
+          "xu2016-27706082",
+          "gong2020"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'esopolisaccaride TGEP-2 e il polisaccaride con zinco MZPS-2 riducono nel pesce zebra specie reattive dell'ossigeno e reclutamento di neutrofili; TGEP-2 inibisce la melanina. Nessun bersaglio molecolare identificato; marcatori misurati: specie reattive dell'ossigeno, neutrofili, melanina. Modello: animale (pesce zebra; numero non riportato; preparati da fermentazione, non il corpo fruttifero).",
+        "fonti": [
+          "zheng2024-38081489",
+          "zheng2020-32655762"
+        ]
+      },
+      {
+        "testo": "I p-terfenili e gli estratti riducono la perossidazione lipidica e i radicali liberi in provetta. Nessun bersaglio molecolare identificato; marcatori misurati: perossidazione lipidica, SOD, DPPH. Modello: provetta.",
+        "fonti": [
+          "yang2004",
+          "guo2012",
+          "xu2016-27706082"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali (A549, MCF-7, HepG2, HT-29, HeLa, SH-SY5Y): estratto e polisaccaridi riducono la crescita. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "xu2016-27706082",
+          "gong2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule BV-2: p-terfenili antinfiammatori; ribonucleasi con inibizione della trascrittasi inversa di HIV-1; antiossidanti in provetta.",
+        "fonti": [
+          "zhang2025-40174532",
+          "wang2004",
+          "yang2004",
+          "guo2012"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Pesce zebra: esopolisaccaride e polisaccaride con zinco, da fermentazione, hanno esiti antiossidanti e antinfiammatori; numero di animali non riportato.",
+        "fonti": [
+          "zheng2024-38081489",
+          "zheng2020-32655762"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sui p-terfenili del genere Thelephora (ganbajunine, vialinine): attività antinfiammatoria e antitumorale; dati a livello di genere.",
+        "fonti": [
+          "bailly2022"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Antiproliferativo in provetta su linee tumorali; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "xu2016-27706082",
+          "gong2020"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "p-Terfenili antinfiammatori su cellule microgliali e polisaccaridi antinfiammatori nel pesce zebra; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2025-40174532",
+          "zheng2024-38081489",
+          "zheng2020-32655762"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dati solo di provetta e di pesce zebra.",
+      "Polisaccaridi da micelio e fermentazione, non da corpo fruttifero.",
+      "Dosi e numero di animali non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata da studi clinici. Il rischio descritto in letteratura è l'accumulo di metalli nel fungo selvatico.",
+    "controindicazioni": [
+      {
+        "testo": "Accumulo di metalli: in funghi selvatici commestibili dello Yunnan lo studio sul rischio trova per T. ganbajun un indice di rischio (HI) superiore a 1, quindi rischio per consumo prolungato; arsenico, cadmio, cromo, mercurio e zinco medi sopra gli standard indicati e rischio cancerogeno stimato per l'arsenico sopra 10^-4. È una stima di esposizione, non uno studio clinico.",
+        "fonti": [
+          "fu2020"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso nell'uomo riportato nelle fonti lette; in provetta alcuni polisaccaridi sono citotossici su cellule HeLa e SH-SY5Y (dato di laboratorio).",
+        "fonti": [
+          "gong2020"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie di Thelephora: T. terrestris è descritta come non commestibile in Giappone e T. aurantiotincta e le quattro specie affini non vanno attribuite a T. ganbajun. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "fenoli"
+  ],
+  "slug": "thelephora-ganbajun"
+}

@@ -1,0 +1,231 @@
+{
+  "nomeScientifico": "Marasmius androsaceus",
+  "autoreTassonomico": "(L.) Fr. (da confermare)",
+  "famiglia": "da confermare",
+  "sinonimi": [
+    {
+      "nome": "Gymnopus androsaceus",
+      "nota": "Usato negli studi ecologici sul decompositore degli aghi di pino; la relazione tassonomica va confermata con una fonte micologica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Gli studi ecologici (decomposizione degli aghi di pino, genoma) usano il nome Gymnopus androsaceus: non sono usati per attribuire effetti farmacologici. I dati di farmacologia riguardano il micelio coltivato in fermentazione sommersa, i suoi esopolisaccaridi e un composto isolato (TMP), non il corpo fruttifero. Un titolo del 1951 su un «fungo dei crini di cavallo» del Bengala non è attribuibile con certezza a questa specie.",
+  "fontiNota": [
+    "holmer1991",
+    "baskaran2019",
+    "barbi2020"
+  ],
+  "sintesi": "Piccolo fungo saprotrofo delle lettiere di conifere, noto per le rizomorfe a forma di crine. In Cina è descritto come fungo medicinale per diverse forme di dolore, ma l'unica fonte è un testo moderno. Gli studi sono di topo e ratto, tutti su micelio coltivato, esopolisaccaridi o un composto isolato: effetto analgesico dell'estratto etanolico del micelio, effetto antidepressivo degli esopolisaccaridi, effetto antipertensivo del 3,3,5,5-tetrametil-4-piperidone (TMP). Nessuno studio sull'uomo; gruppo di ricerca in gran parte unico.",
+  "ecologia": {
+    "habitat": "Saprotrofo di boschi di conifere (abete rosso, pino silvestre).",
+    "substrato": "Lettiera di aghi di pino silvestre e detriti vegetali.",
+    "distribuzione": "Non indicata nei riassunti letti.",
+    "coltivazione": "Coltivabile in fermentazione sommersa per ottenere micelio ed esopolisaccaridi (ottimizzazione in fermentatore da 5 litri: pH 6,14, 26 °C, circa 6 giorni)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio",
+      "nota": "Estratto etanolico e polisaccaridi estratti con acqua calda; coltivato in fermentazione sommersa."
+    },
+    {
+      "parte": "Esopolisaccaride della fermentazione",
+      "nota": "MEPS e MEPS2, dal brodo di coltura."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "estratto-alcolico",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Uno studio sull'estratto del micelio lo descrive come fungo medicinale usato in Cina soprattutto per diverse forme di dolore; la fonte è moderna e non cita testi classici, formule o dosi tradizionali. Un altro lo descrive come fungo con effetti antipertensivi, analgesici e antiossidanti, senza riferimenti storici. Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "song2018-29513798",
+        "song2016"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) trovato; il solo riferimento è una descrizione moderna dell'uso per il dolore in Cina.",
+    "Studi sull'uomo: nessuno trovato; tutti i dati sono di topo, ratto, cane e gatto.",
+    "Oncologia: nessuno studio su tumori; l'unico studio con un contesto oncologico riguarda la tossicità intestinale da radiazioni in topi con depressione.",
+    "Sicurezza: tossicità acuta valutata in uno studio ma esito non riportato nel riassunto; nessun dato di tossicità cronica o umana.",
+    "Gli studi sugli effetti antidepressivi e analgesici provengono in gran parte dallo stesso gruppo di ricerca e non risultano replicati in modo indipendente.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati. Famiglia e distribuzione da confermare.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Esopolisaccaride MEPS2 (da fermentazione sommersa)",
+        "classe": "Polisaccaridi",
+        "note": "Massa molecolare 85.944 Da; glucosio e arabinosio (rapporto molare 0,56:0,08) con acido uronico; effetto antidepressivo nel topo. Da brodo di coltura, non dal corpo fruttifero.",
+        "fonti": [
+          "song2020-33039535",
+          "song2017",
+          "song2016"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride del micelio (estrazione ad acqua calda)",
+        "classe": "Polisaccaridi",
+        "note": "Condizioni ottimali di estrazione: 78 °C, 1,5 h, rapporto acqua:materiale 36:1, resa massima 11,59%; attività biologiche non riportate nel riassunto.",
+        "fonti": [
+          "wang2007-17571774"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "3,3,5,5-tetrametil-4-piperidone (TMP)",
+        "classe": "Composto azotato",
+        "note": "Composto isolato; effetto antipertensivo nel ratto con parziale azione gangliobloccante. I dati riguardano il composto, non il fungo.",
+        "fonti": [
+          "zhang2009-19429336"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratto etanolico del micelio (MAE)",
+        "classe": "Estratto",
+        "note": "Composizione non riportata nel riassunto; analgesico nel topo.",
+        "fonti": [
+          "song2018-29513798"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto etanolico del micelio ha effetto analgesico nel topo (50, 200 e 1000 mg/kg per via orale) nei test di contorsioni da acido, formalina e piastra calda, con efficacia simile al tramadolo; la nimodipina a 10 mg/kg lo potenzia. Gli autori indicano la modulazione di noradrenalina, serotonina e CaMKII. Bersagli molecolari: CaMKII (indicato dagli autori; interazione diretta non dimostrata). Modello: animale (topo; estratto di micelio).",
+        "fonti": [
+          "song2018-29513798"
+        ]
+      },
+      {
+        "testo": "Gli esopolisaccaridi riducono l'immobilità nel topo (nuoto forzato e sospensione per la coda) e nel ratto con stress cronico (6, 30 e 150 mg/kg per 4 settimane, con aumento di noradrenalina, dopamina e serotonina nel siero e nell'ipotalamo); nel topo, il blocco con AMPT, raclopride e prazosina indica il coinvolgimento delle catecolamine (indicato dagli autori). Bersagli molecolari: catecolamine; recettori D2 e α1-adrenergici (coinvolgimento dedotto dal blocco con raclopride e prazosina). Modello: animale (topo e ratto; esopolisaccaridi di fermentazione).",
+        "fonti": [
+          "song2016",
+          "song2017",
+          "song2020-33039535"
+        ]
+      },
+      {
+        "testo": "Il TMP riduce la pressione nel ratto spontaneamente iperteso e con ipertensione renale (2,5, 5 e 10 mg/kg per via orale) e il lavoro ventricolare sinistro nel cane anestetizzato, con parziale azione gangliobloccante nel test della membrana nittitante del gatto. Bersagli molecolari: gangli autonomi (azione gangliobloccante parziale, indicata dagli autori). Modello: animale (ratto, cane, gatto; numero non riportato; composto isolato).",
+        "fonti": [
+          "zhang2009-19429336"
+        ]
+      },
+      {
+        "testo": "Nel topo con depressione e irradiazione addominale totale la somministrazione orale del fungo riduce il fenotipo depressivo e la tossicità intestinale da radiazioni, con modifica di miR-139-5p e miR-184-3p nell'ippocampo (dose e numero non riportati). Nessun bersaglio molecolare identificato; marcatori misurati: miR-139-5p, miR-184-3p. Modello: animale (topo).",
+        "fonti": [
+          "zhao2023-37454593"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo: l'estratto etanolico del micelio ha effetto analgesico in tre test del dolore; l'effetto è simile al tramadolo come controllo.",
+        "fonti": [
+          "song2018-29513798"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo e ratto: gli esopolisaccaridi riducono i comportamenti di tipo depressivo (nuoto forzato, sospensione per la coda, stress cronico imprevedibile e lieve) con fluoxetina come controllo positivo.",
+        "fonti": [
+          "song2016",
+          "song2017",
+          "song2020-33039535"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto, cane e gatto: il TMP riduce la pressione arteriosa; numero di animali non riportato.",
+        "fonti": [
+          "zhang2009-19429336"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con irradiazione addominale e depressione: il fungo riduce il fenotipo depressivo e la tossicità intestinale; dose e numero non riportati.",
+        "fonti": [
+          "zhao2023-37454593"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "sonno-stress",
+        "livello": "preclinica",
+        "sintesi": "Esopolisaccaridi con effetti di tipo antidepressivo in topo e ratto; nessun dato sull'uomo.",
+        "fonti": [
+          "song2016",
+          "song2017",
+          "song2020-33039535"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Il composto TMP riduce la pressione nel ratto; è un composto isolato, non il fungo; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2009-19429336"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Tutti i dati su micelio, esopolisaccaridi o un composto isolato, non sul corpo fruttifero.",
+      "Gran parte degli studi dallo stesso gruppo; dosi e numero di animali spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun dato di tossicità cronica.",
+    "controindicazioni": [
+      {
+        "testo": "Ipotesi basata su dati animali: il composto TMP riduce la pressione e ha azione gangliobloccante parziale; effetti sull'uomo non noti, e chi ha pressione bassa o assume antipertensivi potrebbe essere a rischio.",
+        "fonti": [
+          "zhang2009-19429336"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Nel topo la nimodipina potenzia l'effetto analgesico dell'estratto del micelio; effetti sull'uomo non noti.",
+        "fonti": [
+          "song2018-29513798"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel topo l'estratto del micelio non ha mostrato effetti dannosi sul sistema nervoso centrale nel test dell'attività autonoma; nel ratto e nel cane il TMP ha ridotto pressione e lavoro ventricolare. Dati animali, non clinici.",
+        "fonti": [
+          "song2018-29513798",
+          "zhang2009-19429336"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie di Marasmius e Gymnopus non valutato. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "marasmius-androsaceus"
+}

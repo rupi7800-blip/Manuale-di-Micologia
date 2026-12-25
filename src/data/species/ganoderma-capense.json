@@ -1,0 +1,278 @@
+{
+  "nomeScientifico": "Ganoderma capense",
+  "autoreTassonomico": "(Lloyd) Teng",
+  "famiglia": "Polyporaceae (da confermare; altre fonti indicano Ganodermataceae)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Le fonti usano i nomi «Boshuzhi» e «Lingzhi» in riferimento a questo fungo e al genere Ganoderma, ma le forme cinesi non sono confermate e Lingzhi non è un sinonimo confermato. Due studi che includono G. capense tra più specie non permettono di attribuirgli i composti attivi e non sono usati. Molti dati riguardano il micelio coltivato in fermentazione sommersa, non il corpo fruttifero: sono indicati come tali.",
+  "fontiNota": [
+    "liu2025-40430421",
+    "baby2015"
+  ],
+  "sintesi": "Fungo del genere Ganoderma, con località tipo in Sudafrica e uso in Cina; gli studi sono quasi tutti sul micelio coltivato per fermentazione sommersa e sui suoi composti purificati: polisaccaridi antiossidanti, meroterpenoidi con inibizione dell'acetilcolinesterasi, sesquiterpenoidi e triterpenoidi citotossici su cellule tumorali in provetta, una lectina e una proteina immunomodulante ricombinante. Un glicopeptide è usato come iniezione in Cina per disturbi immunitari. Nessuno studio sull'uomo letto; dati solo di provetta e, in un caso, di animale.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Non descritto nei riassunti letti.",
+    "distribuzione": "Cina e Sudafrica (località tipo in Sudafrica).",
+    "coltivazione": "Coltivato per fermentazione sommersa del micelio, base di gran parte degli studi su polisaccaridi e composti."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei meroterpenoidi aromatici (ganocapenoidi, idrochinoni farnesilati)."
+    },
+    {
+      "parte": "Micelio coltivato in fermentazione sommersa",
+      "nota": "Fonte di polisaccaridi, sesquiterpenoidi, triterpenoidi e alcaloidi; non equivale al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una revisione del 2025 lo definisce fungo medicinale e alimentare con largo impiego nella medicina tradizionale; uno studio chimico cita l'impiego in Asia per effetti salutistici, e un altro l'iniezione del glicopeptide GCGP usata in Cina per disturbi immunitari (composizione, preparazione e dose non riportate). Non è stato letto alcun testo classico. Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "liu2025-40430421",
+        "yan2013",
+        "zhou2014-24966469"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto; le fonti sono studi moderni.",
+    "Studi sull'uomo: nessuno letto. Un lavoro del 1981 sul trattamento di quattro casi di atassia cerebellare ereditaria è stato trovato solo con il titolo, senza riassunto: non usato come dato, da leggere nel testo originale.",
+    "Oncologia: solo provetta su cellule AGS, HCT116, NCI-H1650, L1210, M1 e HepG2; nessun dato su pazienti.",
+    "Sicurezza: nessun dato clinico né di tossicità.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati. Famiglia e habitat da confermare.",
+    "Dosi e numero di animali non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi del micelio (glucano GCP50-1, eteropolisaccaridi GCPB-2 e GCPB-3, glucano GCPB-1b)",
+        "classe": "Polisaccaridi",
+        "note": "Struttura caratterizzata; attività antiossidante in provetta (EC50 DPPH 0,379 µM per GCPB-2 e 3,23 µM per GCPB-1b). Da micelio di fermentazione.",
+        "fonti": [
+          "li2013-23511052",
+          "yi2015",
+          "huang2015-26428182",
+          "jiang2016-27178942",
+          "yan2013"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Meroterpenoidi aromatici (ganocapenoidi A-D, ganocapensine, idrochinoni farnesilati)",
+        "classe": "Meroterpenoidi",
+        "note": "Dal corpo fruttifero. Ganocapenoidi: blocco dell'accumulo lipidico a 20 µM, crescita dei neuriti a 10 µM, inibizione dell'acetilcolinesterasi (CI50 8,2-28,6 µM); idrochinoni antiossidanti (CI50 DPPH 6,00-8,20 µg/mL).",
+        "fonti": [
+          "liao2019",
+          "peng2016"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Sesquiterpenoidi (ganodermanoli A-K)",
+        "classe": "Sesquiterpenoidi",
+        "note": "Dal micelio coltivato; citotossici su cellule HCT116 (CI50 16,6 µM e 12,2 µM per due composti).",
+        "fonti": [
+          "tan2017"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici e steroidi ergostanici",
+        "classe": "Triterpenoidi e steroidi",
+        "note": "Dal micelio coltivato; citotossici su NCI-H1650 (CI50 22,3 µM) e HCT116 (CI50 17,4 µM); attività anti-HIV debole in provetta (CI50 21,6-46,7 µM).",
+        "fonti": [
+          "tan2018-29119831"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina (18 kDa)",
+        "classe": "Proteine",
+        "note": "Mitogena su splenociti di topo, antiproliferativa su cellule L1210, M1 e HepG2; emoagglutinazione stabile fino a 100 °C per 60 min; nessuna inibizione della trascrittasi inversa di HIV-1. Proteina purificata.",
+        "fonti": [
+          "ngai2004"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fip-fve",
+        "nome": "Proteina immunomodulante FIP-gca (ricombinante)",
+        "classe": "Proteine",
+        "note": "Gene del fungo espresso in Pichia pastoris (166,8 mg/L): i dati riguardano la proteina ricombinante, non il fungo.",
+        "fonti": [
+          "lin2024"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Alcaloidi (ganoina, ganodina, ganoderpurina; alcaloidi A e B)",
+        "classe": "Alcaloidi",
+        "note": "Isolati dal micelio; gli alcaloidi A e B sono stati sintetizzati e hanno attività antinfiammatoria in esperimenti su animali (modello e dose non riportati).",
+        "fonti": [
+          "yu1990",
+          "yang1990"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il glicopeptide GCGP, nei macrofagi, mantiene l'ossido nitrico e l'iNOS a livelli normali, modula NF-κB e inibisce il legame di LPS al suo recettore (meccanismo immunomodulante indicato dagli autori). Bersagli molecolari: NF-κB, recettore di LPS (indicati dagli autori). Modello: provetta (glicopeptide purificato).",
+        "fonti": [
+          "zhou2014-24966469"
+        ]
+      },
+      {
+        "testo": "I ganocapenoidi inibiscono l'acetilcolinesterasi (CI50 8,2-28,6 µM), bloccano l'accumulo lipidico a 20 µM e promuovono la crescita dei neuriti a 10 µM; il riassunto non descrive il modello cellulare. Bersagli molecolari: acetilcolinesterasi. Modello: provetta (composti purificati dal corpo fruttifero).",
+        "fonti": [
+          "liao2019"
+        ]
+      },
+      {
+        "testo": "La proteina ricombinante FIP-gca stimola la proliferazione e IL-2 in linfociti di topo e induce apoptosi in cellule AGS (18,12% e 22,29% a 0,3 e 0,6 µM), con riduzione della migrazione. Nessun bersaglio molecolare identificato; marcatori misurati: proliferazione, IL-2, apoptosi. Modello: provetta (proteina ricombinante in lievito).",
+        "fonti": [
+          "lin2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Sesquiterpenoidi, triterpenoidi, steroidi e la lectina riducono la crescita di cellule tumorali (HCT116, NCI-H1650, L1210, M1, HepG2). Nessun bersaglio molecolare identificato; marcatori misurati: citotossicità (CI50 in µM). Modello: provetta (composti purificati e lectina).",
+        "fonti": [
+          "tan2017",
+          "tan2018-29119831",
+          "ngai2004"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Polisaccaridi e idrochinoni riducono i radicali DPPH e idrossile e la glicazione in sistemi chimici. Nessun bersaglio molecolare identificato; marcatori misurati: attività antiradicalica e anti-AGE. Modello: provetta (frazioni e composti purificati).",
+        "fonti": [
+          "peng2016",
+          "huang2015-26428182",
+          "jiang2016-27178942",
+          "yi2015",
+          "yan2013"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali (AGS, HCT116, NCI-H1650, L1210, M1, HepG2): composti purificati, lectina e proteina ricombinante riducono la crescita o inducono apoptosi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "lin2024",
+          "tan2017",
+          "tan2018-29119831",
+          "ngai2004"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Macrofagi: il glicopeptide GCGP mantiene l'ossido nitrico a livelli normali e modula NF-κB.",
+        "fonti": [
+          "zhou2014-24966469"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Antiossidante e antiglicazione: polisaccaridi e idrochinoni in saggi chimici (DPPH e radicale idrossile).",
+        "fonti": [
+          "peng2016",
+          "huang2015-26428182",
+          "jiang2016-27178942",
+          "yi2015",
+          "yan2013"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Gli alcaloidi A e B sintetici hanno attività antinfiammatoria in esperimenti su animali; modello, numero e dose non riportati.",
+        "fonti": [
+          "yang1990"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione del 2025 riassume attività antiossidante, antinfiammatoria, antitumorale, inibizione dell'acetilcolinesterasi e riduzione dei lipidi, da studi di provetta e animali; una del 2015 include la specie tra i Ganoderma studiati dal punto di vista chimico.",
+        "fonti": [
+          "liu2025-40430421",
+          "baby2015"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità su linee tumorali in provetta con composti purificati, lectina e proteina ricombinante; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "tan2017",
+          "tan2018-29119831",
+          "ngai2004",
+          "lin2024"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Il glicopeptide modula i macrofagi e la proteina ricombinante stimola i linfociti di topo in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "zhou2014-24966469",
+          "lin2024"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Inibizione dell'acetilcolinesterasi e crescita dei neuriti in provetta con composti purificati; nessun dato animale o umano.",
+        "fonti": [
+          "liao2019"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Molti dati sul micelio di fermentazione, non sul corpo fruttifero.",
+      "Quasi tutti i dati su composti purificati o proteine ricombinanti.",
+      "Dosi e numero di animali non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico né di tossicità. Le concentrazioni citotossiche su cellule tumorali non sono dati di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Rischio di confusione con altre specie di Ganoderma: i riassunti non sempre separano le specie. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "terpenoidi",
+    "triterpenoidi",
+    "lectine",
+    "fip-fve",
+    "metaboliti-fungini"
+  ],
+  "slug": "ganoderma-capense"
+}

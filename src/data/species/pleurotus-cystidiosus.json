@@ -1,0 +1,278 @@
+{
+  "nomeScientifico": "Pleurotus cystidiosus",
+  "autoreTassonomico": "O.K. Miller (da confermare)",
+  "famiglia": "Pleurotaceae",
+  "sinonimi": [
+    {
+      "nome": "Antromycopsis macrocarpa",
+      "nota": "Stato anamorfo (asessuato) citato in uno studio sul sottogenere Coremiopleurotus."
+    },
+    {
+      "nome": "Pleurotus smithii",
+      "nota": "Considerato sinonimo in uno studio e specie separata del Messico in un altro: questione non risolta."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "abalone oyster mushroom",
+      "summer oyster mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Il gruppo P. cystidiosus comprende entità con classificazione discordante: P. abalonus è una specie distinta in uno studio e un'entità affine e interfertile in un altro; la relazione con la sottospecie abalonus è da verificare. I dati su P. abalonus non sono attribuiti a questa specie. Gli unici dati sull'uomo e alcuni dati sul ratto sono ottenuti con miscele di P. ostreatus e P. cystidiosus e non permettono di attribuire l'effetto a una sola specie. Estratti, polveri e composti isolati non equivalgono al fungo cucinato.",
+  "fontiNota": [
+    "zervakis2004",
+    "capelari2003",
+    "beatrice1995",
+    "truong2008"
+  ],
+  "sintesi": "Fungo commestibile coltivato, detto «abalone oyster mushroom» o «summer oyster mushroom», con distribuzione in Nord e Sud America, Asia e Hawaii. Gli studi riguardano soprattutto l'effetto ipoglicemizzante (un piccolo studio controllato in volontari sani e diabetici di tipo 2 con una miscela con P. ostreatus; ratti diabetici con estratto microincapsulato), peptidi che inibiscono l'enzima convertitore dell'angiotensina in provetta, e sesquiterpenoidi del micelio che inducono apoptosi su cellule di prostata in provetta. Nessun uso medicinale tradizionale riscontrato; nessuno studio di tossicologia dedicato.",
+  "ecologia": {
+    "habitat": "Cresce su latifoglie; l'habitat selvatico non è descritto nei riassunti letti.",
+    "substrato": "Legno di latifoglie; in coltura segatura, torsoli di mais e bagassa di canna da zucchero.",
+    "distribuzione": "Il gruppo ha distribuzione nel Vecchio e nel Nuovo Mondo: Nord America (P. cystidiosus in senso stretto), Sud America, Asia e Hawaii (come P. abalonus) e raccolte selvatiche nel nord-ovest dell'India.",
+    "coltivazione": "Coltivato come alimento; temperatura ottimale del micelio 28 °C; resa migliore su torsoli di mais o bagassa al 100%."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Alimento e base di estratti, polveri e peptidi."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Fonte dei sesquiterpenoidi; non equivale al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "polvere",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale tradizionale né testo classico trovato; il fungo è citato come alimento (Indonesia, Cina) senza fonte storica.",
+    "Studi sull'uomo: uno solo, su una miscela con P. ostreatus, con numero di partecipanti, durata e dose umana non riportati nel riassunto.",
+    "Oncologia: solo provetta (cellule di prostata DU-145 e C42B); nessun dato animale o su pazienti.",
+    "Sicurezza: nessuno studio di tossicologia dedicato; nessun dato su interazioni con farmaci.",
+    "Tassonomia: P. abalonus, P. smithii e la sottospecie abalonus da chiarire con una fonte dedicata.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati. Autore e famiglia da confermare.",
+    "Un metadato (studio sulla sistematica molecolare del genere) ha autori illeggibili e va verificato; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "terpenoidi",
+        "nome": "Sesquiterpenoidi bisabolanici (pleuroton A e B, derivati del clitocybulolo)",
+        "classe": "Sesquiterpenoidi",
+        "note": "Dal micelio coltivato; il pleuroton B è citotossico su DU-145 (CI50 28 nM) e C42B (52 nM) con apoptosi; tre composti inibiscono la PTP1B (CI50 36,0-49,5 µM).",
+        "fonti": [
+          "zheng2015-25537793",
+          "tao2016"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteroglicano PCPS (glucosio, galattosio, mannosio, rapporto circa 6:2:1)",
+        "classe": "Polisaccaridi",
+        "note": "Attività cellulari a 10-400 µg/mL con mantenimento dell'equilibrio redox e riduzione della perossidazione lipidica; tipo di cellule non specificato.",
+        "fonti": [
+          "panda2017"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Peptidi AHEPVK e GPSMR (inibitori dell'enzima convertitore dell'angiotensina)",
+        "classe": "Peptidi",
+        "note": "CI50 62,8 µM (AHEPVK) e 277,5 µM (GPSMR); AHEPVK stabile dopo digestione gastrointestinale simulata. Peptidi sintetici identificati dal fungo.",
+        "fonti": [
+          "lau2013"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteine di 3-10 kDa con attività antipertensiva",
+        "classe": "Proteine",
+        "note": "Inibizione dell'enzima convertitore in provetta; le singole proteine non sono identificate.",
+        "fonti": [
+          "lau2012"
+        ]
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina, polisaccaridi e fenoli (ceppi ibridi)",
+        "classe": "Varie",
+        "note": "Contenuti maggiori negli estratti acquosi; attività antiossidante più alta nel ceppo PA-132.",
+        "fonti": [
+          "woo2025"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Ergosterolo ossidato (3β,5α,6β-triidrossiergosta-7,22-diene)",
+        "classe": "Steroli",
+        "note": "Attività antifungina contro Colletotrichum gloeosporioides, patogeno delle piante (inibizione del 41%).",
+        "fonti": [
+          "menikpurage2009"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I peptidi AHEPVK e GPSMR e frazioni proteiche di 3-10 kDa inibiscono l'enzima convertitore dell'angiotensina in provetta (CI50 62,8 e 277,5 µM per i due peptidi). Bersagli molecolari: enzima convertitore dell'angiotensina (ACE). Modello: provetta (peptidi sintetici e frazioni proteiche).",
+        "fonti": [
+          "lau2013",
+          "lau2012"
+        ]
+      },
+      {
+        "testo": "Tre sesquiterpenoidi del micelio inibiscono la tirosina fosfatasi PTP1B (CI50 36,0-49,5 µM); il riassunto non riporta valori per l'α-glucosidasi citata nel titolo. Bersagli molecolari: PTP1B. Modello: provetta (composti purificati dal micelio).",
+        "fonti": [
+          "tao2016"
+        ]
+      },
+      {
+        "testo": "Il pleuroton B induce apoptosi in cellule di prostata DU-145 e C42B con modifiche di Bcl-2, Bak e Bax (marcatori misurati; interazione diretta non dimostrata). Nessun bersaglio molecolare identificato; marcatori misurati: Bcl-2, Bak, Bax. Modello: provetta (composto purificato dal micelio).",
+        "fonti": [
+          "zheng2015-25537793"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Nel ratto con diabete da streptozotocina, l'estratto microincapsulato (150, 200 e 250 mg/kg per 15 giorni) riduce la glicemia di oltre il 50%, aumenta insulina (oltre 25%) e GLP-1 (oltre 60%) e riduce DPP-4 (oltre 18%), TNF-α (oltre 22%) e IL-1β (oltre 56%). Nessun bersaglio molecolare identificato; marcatori misurati: glicemia, insulina, GLP-1, DPP-4, citochine. Modello: animale (ratto; estratto microincapsulato, non il fungo).",
+        "fonti": [
+          "ratnaningtyas2025-40228219"
+        ]
+      },
+      {
+        "testo": "Nel ratto normale e diabetico da alloxano la polvere riduce la glicemia postprandiale (dose efficace massima 500 mg/kg; effetto dichiarato simile a metformina e glibenclamide). Nessun bersaglio molecolare identificato; marcatori misurati: glicemia. Modello: animale (ratto; numero non riportato; dati in comune con P. ostreatus).",
+        "fonti": [
+          "jayasuriya2012"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Studio randomizzato controllato su volontari sani e pazienti con diabete di tipo 2 in dieta controllata: una sospensione di polvere liofilizzata (50 mg/kg) seguita da carico di glucosio riduce la glicemia a digiuno e postprandiale nei sani e la glicemia postprandiale nei diabetici, con aumento dell'insulina. Dato ottenuto con P. cystidiosus insieme a P. ostreatus; numero di partecipanti non riportato nel riassunto.",
+        "fonti": [
+          "jayasuriya2015"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti normali e diabetici da alloxano (250-1250 mg/kg, dose efficace massima 500 mg/kg): riduzione della glicemia postprandiale; dati in comune con P. ostreatus.",
+        "fonti": [
+          "jayasuriya2012"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratti con diabete da streptozotocina: l'estratto microincapsulato riduce glicemia e citochine infiammatorie e aumenta insulina e GLP-1; controllo con metformina 45 mg/kg.",
+        "fonti": [
+          "ratnaningtyas2025-40228219"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule DU-145 e C42B: i sesquiterpenoidi del micelio inducono apoptosi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "zheng2015-25537793"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Inibizione dell'enzima convertitore dell'angiotensina da parte di peptidi e proteine, e della PTP1B da parte di sesquiterpenoidi.",
+        "fonti": [
+          "lau2013",
+          "lau2012",
+          "tao2016"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di ceppi ibridi con attività antiossidante e di inibizione dell'α-glucosidasi; estratti metanolici antiossidanti confrontati con altre specie di Pleurotus.",
+        "fonti": [
+          "woo2025",
+          "babu2014"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "clinica-preliminare",
+        "sintesi": "Un piccolo studio controllato su volontari sani e diabetici di tipo 2 mostra riduzione della glicemia con una miscela con P. ostreatus; dati animali con estratti; nessuno studio sul solo P. cystidiosus.",
+        "fonti": [
+          "jayasuriya2015",
+          "jayasuriya2012",
+          "ratnaningtyas2025-40228219"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Peptidi e proteine inibiscono l'enzima convertitore dell'angiotensina in provetta; nessun dato animale o umano.",
+        "fonti": [
+          "lau2013",
+          "lau2012"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Sesquiterpenoidi del micelio inducono apoptosi su cellule di prostata in provetta; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "zheng2015-25537793"
+        ]
+      }
+    ],
+    "limiti": [
+      "Un solo studio sull'uomo, su una miscela di due specie, senza numero di partecipanti.",
+      "Molti dati con estratti, polveri o composti isolati, non sul fungo cucinato.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Nessuno studio di tossicologia."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata da studi dedicati. È un alimento diffuso, ma il consumo non è uno studio di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: l'effetto ipoglicemizzante osservato nell'uomo (con una miscela con P. ostreatus) e nel ratto suggerisce cautela in chi assume farmaci per il diabete; non esistono studi sulle interazioni.",
+        "fonti": [
+          "jayasuriya2015",
+          "jayasuriya2012",
+          "ratnaningtyas2025-40228219"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso riportato nei riassunti letti. Dato indiretto: piombo, argento, arsenico, mercurio e antimonio non rilevabili in cinque Pleurotus selvatici del nord-ovest dell'India, P. cystidiosus incluso.",
+        "fonti": [
+          "atri2013"
+        ]
+      }
+    ],
+    "note": "Il rischio di scambio con altre specie non è valutato nei riassunti letti. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "terpenoidi",
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "ergotioneina",
+    "steroli"
+  ],
+  "slug": "pleurotus-cystidiosus"
+}

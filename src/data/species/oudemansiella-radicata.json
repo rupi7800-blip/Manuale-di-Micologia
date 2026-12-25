@@ -1,0 +1,270 @@
+{
+  "nomeScientifico": "Oudemansiella radicata",
+  "autoreTassonomico": "(Relhan ex Fr.) Singer",
+  "famiglia": "da confermare (una fonte datata indica Tricholomataceae)",
+  "sinonimi": [
+    {
+      "nome": "Xerula radicata",
+      "nota": "Indicato come sinonimo in uno studio sulla ribonucleasi; da confermare con una fonte tassonomica."
+    },
+    {
+      "nome": "Hymenopellis radicata",
+      "nota": "Usato come nome della stessa specie in tre studi, senza dichiarare la sinonimia; da confermare."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "deep root mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "I nomi Oudemansiella, Xerula e Hymenopellis radicata sono usati in modo non uniforme dagli studi: gli estratti citotossici sono descritti come «Hymenopellis radicata». I polisaccaridi «al selenio» sono ottenuti da micelio coltivato con selenio e non equivalgono al fungo; i polisaccaridi da micelio e da residui di estrazione non equivalgono al corpo fruttifero. Le enzimi purificati e l'oudemansina X sono composti o proteine, non il fungo.",
+  "fontiNota": [
+    "liuQ2015",
+    "cao2024",
+    "gurgen2026-41486221",
+    "dincer2023",
+    "kim2005-24049506"
+  ],
+  "sintesi": "Fungo saprofita commestibile, noto come «deep root mushroom» per la radice profonda del gambo, coltivato su segatura di quercia e crusca di riso. Gli studi sono di provetta e di topo e riguardano soprattutto i polisaccaridi del corpo fruttifero e del micelio (anche con selenio): protezione del fegato, del polmone e del rene dal danno da LPS o da tetracloruro di carbonio nel topo. Enzimi purificati e estratti con attività antiproliferativa in provetta. Nessuno studio sull'uomo e nessun uso tradizionale riscontrato. Il fungo accumula cadmio, rame e piombo dal suolo.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti (habitat selvatico non documentato).",
+    "substrato": "In coltura: segatura di quercia (Quercus variabilis) mescolata a crusca di riso.",
+    "distribuzione": "Non documentata nei riassunti letti.",
+    "coltivazione": "Micelio con temperatura ottimale di 25 °C, pH 6; corpi fruttiferi su segatura di quercia con crusca di riso al 5-30% (più abbondanti al 10%), primordi dopo circa 30 giorni a 22 ± 1 °C e umidità 90 ± 5%."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Essiccato o usato per estrazioni di polisaccaridi, enzimi e composti."
+    },
+    {
+      "parte": "Micelio",
+      "nota": "Polisaccaridi (anche con selenio); non equivale al corpo fruttifero."
+    },
+    {
+      "parte": "Residui di estrazione",
+      "nota": "Fonte di un polisaccaride β-piranosico."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, europeo) né uso medicinale tradizionale trovato; le fonti lo definiscono genericamente fungo commestibile pregiato.",
+    "Studi sull'uomo: nessuno trovato. Nessuna revisione dedicata.",
+    "Oncologia: solo provetta (estratti su A549, MCF-7, DU-145, MDA-MB-231) senza valori numerici nei riassunti.",
+    "Sicurezza: nessun dato clinico né di tossicità; un dato su ipertensione e tumori nel topo, citato in un'introduzione, non è verificato alla fonte e non è usato.",
+    "Composti: l'oudemansina X, antifungino, compare solo come titolo senza riassunto e non è usata.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati. Famiglia da confermare.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi del corpo fruttifero (ORP, ORWP, ORAP)",
+        "classe": "Polisaccaridi",
+        "note": "Mannosio, ribosio, glucosio, galattosio, xilosio, massa molecolare circa 10.000-15.000 Da; ORP è un polisaccaride piranosico con legame α non digerito nel tratto digerente simulato.",
+        "fonti": [
+          "chen2024-39521227",
+          "wang2018-30287363",
+          "liuQ2017",
+          "liuY2021a"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi di micelio, anche con selenio (MSPS, SPS, SMPS)",
+        "classe": "Polisaccaridi",
+        "note": "Da micelio coltivato, non dal corpo fruttifero; le forme al selenio sono ottenute con selenio nel mezzo di coltura.",
+        "fonti": [
+          "gao2018a",
+          "gao2018b",
+          "gao2017-28688943",
+          "gao2019-30366525",
+          "liuH2019"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride β-piranosico dai residui di estrazione (RPS)",
+        "classe": "Polisaccaridi",
+        "note": "Ottenuto dai residui dopo l'estrazione dei corpi fruttiferi.",
+        "fonti": [
+          "wang2023-37178886"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Enzimi purificati (ribonucleasi 13,5 kDa, metalloproteasi 39 kDa, α-galattosidasi 74 kDa)",
+        "classe": "Enzimi",
+        "note": "Dal corpo fruttifero; la ribonucleasi ha ottimo a 70 °C e pH 4,6 ed è inibita da Al3+, Hg2+ e Cd2+; la metalloproteasi è inibita da Cd2+, Hg2+, Cu2+, Pb2+ e Fe3+; l'α-galattosidasi degrada oligosaccaridi del gruppo del raffinosio nel latte di soia.",
+        "fonti": [
+          "liuQ2015",
+          "geng2017",
+          "geng2022"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride ORP protegge nel topo dal danno epatico da LPS con effetto antiossidante, antinfiammatorio e antiapoptotico, attraverso le vie TLR4/NF-κB e Bax/Bcl-2 (indicate dagli autori; interazione diretta non dimostrata). Bersagli molecolari: TLR4/NF-κB, Bax/Bcl-2 (vie indicate dagli autori). Modello: animale (topo; dose e numero non riportati; polisaccaride purificato).",
+        "fonti": [
+          "chen2024-39521227"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride RPS dai residui riduce nel topo il danno epatico da tetracloruro di carbonio con effetti antiossidanti (via Nrf2), antinfiammatori (NF-κB), antiapoptotici e antifibrotici (indicati dagli autori). Bersagli molecolari: Nrf2, NF-κB (vie indicate dagli autori). Modello: animale (topo; dose non riportata; polisaccaride dai residui).",
+        "fonti": [
+          "wang2023-37178886"
+        ]
+      },
+      {
+        "testo": "Polisaccaridi del corpo fruttifero (ORWP e ORAP) riducono nel topo ALT, AST e MDA e aumentano SOD e GPx nel danno epatico acuto da tetracloruro di carbonio. Nessun bersaglio molecolare identificato; marcatori misurati: ALT, AST, MDA, SOD, GPx. Modello: animale (topo; dose non riportata).",
+        "fonti": [
+          "liuQ2017"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi di micelio, anche con selenio, riducono nel topo il danno da LPS a polmone, rene, fegato e in endotossiemia: calo di TNF-α, IL-1β e IL-6 (400 mg/kg/die in due studi), di creatinina, BUN e acido urico, e di transaminasi, con aumento di enzimi antiossidanti. Nessun bersaglio molecolare identificato; marcatori misurati: citochine, indici di funzione renale ed epatica. Modello: animale (topo; numero non sempre riportato; polisaccaridi di micelio).",
+        "fonti": [
+          "gao2017-28688943",
+          "gao2019-30366525",
+          "gao2018a",
+          "gao2018b",
+          "liuH2019"
+        ]
+      },
+      {
+        "testo": "Estratti di Hymenopellis radicata sono antiossidanti, anticolinesterasici e antiproliferativi su cellule A549, MCF-7 e DU-145, e un altro estratto è più citotossico su MDA-MB-231 che su una linea normale. Nessun bersaglio molecolare identificato; marcatori misurati: attività antiossidante, anticolinesterasica, citotossicità. Modello: provetta (estratti; valori non riportati nei riassunti).",
+        "fonti": [
+          "gurgen2026-41486221",
+          "dincer2023"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo: i polisaccaridi (corpo fruttifero, residui, micelio, anche con selenio) proteggono fegato, polmone e rene dal danno da LPS o da tetracloruro di carbonio; dosi e numero spesso non riportati.",
+        "fonti": [
+          "chen2024-39521227",
+          "wang2023-37178886",
+          "liuQ2017",
+          "gao2018a",
+          "gao2018b",
+          "gao2017-28688943",
+          "gao2019-30366525",
+          "liuH2019"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule tumorali (A549, MCF-7, DU-145, MDA-MB-231): estratti antiproliferativi o citotossici; valori non riportati. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "gurgen2026-41486221",
+          "dincer2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Digestione e fermentazione fecale simulate: il polisaccaride ORP non viene digerito, produce acidi grassi a catena corta e aumenta Bacteroides e Parabacteroides.",
+        "fonti": [
+          "liuY2021a"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estrazione ottimizzata dei polisaccaridi e attività antiossidante in provetta (radicali DPPH, ABTS e idrossilico).",
+        "fonti": [
+          "wang2018-30287363"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi riducono nel topo il danno epatico da LPS e da tetracloruro di carbonio; nessun dato sull'uomo.",
+        "fonti": [
+          "chen2024-39521227",
+          "wang2023-37178886",
+          "liuQ2017",
+          "liuH2019"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi di micelio al selenio riducono creatinina, BUN e acido urico nel danno renale da LPS nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "gao2018b"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi di micelio riducono le citochine nel lavaggio broncoalveolare nel danno polmonare da LPS nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "gao2017-28688943",
+          "gao2019-30366525"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Estratti antiproliferativi in provetta su linee tumorali; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "gurgen2026-41486221",
+          "dincer2023"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati su polisaccaridi di micelio o di residui, non sul corpo fruttifero consumato.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Valori numerici delle attività antitumorali non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico né di tossicità. È descritto come commestibile, ma il consumo non è uno studio di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Accumulo di metalli: il fungo accumula cadmio dal suolo e tollera rame e piombo (studi sperimentali su suolo arricchito e su corpo fruttifero), quindi il materiale raccolto in suoli contaminati può contenere metalli; dati non sul consumo umano.",
+        "fonti": [
+          "li2019-30613894",
+          "jiang2015",
+          "zhang2012-22455951"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Spore di basidiomiceti, tra cui questa specie (una di 11), inducono IL-1β in modo dose-dipendente in sangue umano intero crioconservato (specie con lamelle più potenti): dato di provetta sulle spore aerodisperse, non sul consumo del fungo.",
+        "fonti": [
+          "rivera2014"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altri funghi con gambo radicante: l'identificazione spetta a un micologo. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini"
+  ],
+  "slug": "oudemansiella-radicata"
+}
