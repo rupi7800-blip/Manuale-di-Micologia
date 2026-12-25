@@ -14,20 +14,20 @@
     "zh": [],
     "ja": [
       {
-        "scrittura": "ヤブレベニタケ",
+        "scrittura": "da-verificare",
         "romaji": "yaburebenitake"
       }
     ]
   },
-  "notaTassonomica": "Il nome giapponese è riportato in un unico studio enzimatico del 1988 e non è confermato altrove. Russula amarissima è una specie distinta studiata insieme a R. lepida. La lectina, i triterpenoidi e i sesquiterpenoidi sono composti purificati e non equivalgono al fungo. Il caso di intossicazione mista in Cina e i dati su mercurio e attività antiossidante riguardano R. rosea e non sono attribuiti a questa specie.",
+  "notaTassonomica": "Il nome giapponese è non confermato da una fonte registrata. Russula amarissima è una specie distinta studiata insieme a R. lepida. La lectina, i triterpenoidi e i sesquiterpenoidi sono composti purificati e non equivalgono al fungo. Il caso di intossicazione mista in Cina e i dati su mercurio e attività antiossidante riguardano R. rosea e non sono attribuiti a questa specie.",
   "fontiNota": [
     "lee2016-27066716",
     "yu2022-35756434",
     "clericuzio2012"
   ],
-  "sintesi": "Russula ectomicorrizica di Europa, Cina e Giappone, con letteratura molto scarsa (nove articoli specifici). Gli studi riguardano composti purificati dai corpi fruttiferi: acidi seco-cucurbitanici che inibiscono la tirosina fosfatasi PTP1B in provetta, sesquiterpeni aristolanici e una lectina (RLL) antiproliferativa in provetta che riduce il sarcoma 180 nel topo. Nessuno studio sull'uomo, nessun uso tradizionale, nessun dato di tossicità della specie.",
+  "sintesi": "Russula ectomicorrizica di Europa, Cina e Giappone, con letteratura molto scarsa (sette fonti registrate). Gli studi riguardano composti purificati dai corpi fruttiferi: acidi seco-cucurbitanici che inibiscono la tirosina fosfatasi PTP1B in provetta, sesquiterpeni aristolanici e una lectina (RLL) antiproliferativa in provetta che riduce il sarcoma 180 nel topo. Nessuno studio sull'uomo, nessun uso tradizionale, nessun dato di tossicità della specie.",
   "ecologia": {
-    "habitat": "Fungo ectomicorrizico; in un castagneto di Castanea sativa in Italia centrale compare sia in un sito sano sia in uno infetto da Phytophthora cambivora.",
+    "habitat": "Fungo ectomicorrizico; ospite e habitat specifici non documentati nelle fonti registrate.",
     "substrato": "Ectomicorrizico, legato alle radici di alberi ospiti; l'ospite specifico non è documentato.",
     "distribuzione": "Europa, Cina e Giappone.",
     "coltivazione": "Nessun dato nelle fonti lette."
@@ -48,7 +48,7 @@
     "Oncologia: solo provetta e un tumore murino con la lectina purificata; nessun dato su pazienti.",
     "Sicurezza: tossicità della specie non documentata; nessuna interazione con farmaci trovata.",
     "Nomi comuni in italiano, inglese e cinese: non confermati; autore e famiglia da confermare.",
-    "Numero di fonti molto basso (12); dosi e numero di animali non riportati; fonti lette solo come riassunto."
+    "Numero di fonti molto basso (sette registrate); dosi e numero di animali non riportati; fonti lette solo come riassunto."
   ],
   "ricerca": {
     "composti": [
@@ -66,7 +66,7 @@
         "slug": "terpenoidi",
         "nome": "Lepidolide e sesquiterpeni aristolanici (rulepidolo e altri)",
         "classe": "Triterpenoidi e sesquiterpenoidi",
-        "note": "Isolati dai corpi fruttiferi; uno dei composti seco-cucurbitanici mostra attività moderata di inibizione della crescita cellulare, senza valori nel riassunto; per la lepidolide nessun dato biologico nel riassunto.",
+        "note": "Isolati dai corpi fruttiferi; nello studio sui terpenoidi di R. lepida e R. amarissima un composto seco-cucurbitanico e composti aristolanici mostrano attività moderata di inibizione della crescita cellulare, senza valori nel riassunto; per la lepidolide nessun dato biologico nel riassunto.",
         "fonti": [
           "tan2002",
           "clericuzio2012"
@@ -74,7 +74,7 @@
       },
       {
         "slug": "lectine",
-        "nome": "Lectina RLL (32 kDa)",
+        "nome": "Lectina RLL (32 kDa; specie indicata nel riassunto)",
         "classe": "Proteine",
         "note": "Prima lectina isolata da Russula; stabile fino a 70 °C, inibita da inulina; antiproliferativa su HepG2 (CI50 1,6 µM) e MCF-7 (0,9 µM); senza attività antifungina, ribonucleasica o anti-HIV-1 RT.",
         "fonti": [
@@ -110,7 +110,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "PTP1B e TC-PTP inibite da acidi seco-cucurbitanici; nessuna citotossicità a 50 µM su cinque linee tumorali; composti aristolanici e seco-cucurbitanici con attività moderata su linee cellulari.",
+        "sintesi": "PTP1B e TC-PTP inibite da acidi seco-cucurbitanici; nessuna citotossicità a 50 µM su cellule Huh-7 e EJ-1 per gli acidi seco-cucurbitanici (studio del 2016); in un altro studio (2012) composti aristolanici e un seco-cucurbitanico con attività moderata su linee cellulari.",
         "fonti": [
           "lee2016-27066716",
           "maarisit2017",

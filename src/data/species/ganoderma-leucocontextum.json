@@ -17,10 +17,10 @@
     "weiye2024",
     "peng2024-38397591"
   ],
-  "sintesi": "Fungo dell'altopiano tibetano (Tibet, Qinghai, Yunnan), detto «white Ganoderma», incluso nella farmacopea tibetana secondo studi moderni. Gli studi sono di provetta e di topo: triterpenoidi lanostanici che inibiscono HMG-CoA reduttasi e α-glucosidasi e hanno citotossicità su linee tumorali, ganoderiolo F che blocca CDK4/CDK6 e riduce un tumore di mammella nel topo, estratti che riducono lesioni polmonari da silice e renali da cadmio, triterpenoidi che migliorano un modello murino di Alzheimer, polisaccaridi immunomodulanti. Unico dato di sicurezza: tossicità acuta e subacuta dell'estratto alcolico in roditori senza effetti significativi. Nessuno studio sull'uomo.",
+  "sintesi": "Fungo dell'altopiano tibetano (Tibet, Qinghai, Yunnan), detto «white Ganoderma», incluso nella farmacopea tibetana secondo studi moderni. Gli studi sono di provetta e di topo: triterpenoidi lanostanici che inibiscono HMG-CoA reduttasi e α-glucosidasi e hanno citotossicità su linee tumorali, ganoderiolo F che blocca CDK4/CDK6 in cellule di mammella (nel topo con tumore 4T1 agiscono l'estratto etanolico e una frazione), estratti che riducono lesioni polmonari da silice e renali da cadmio, triterpenoidi che migliorano un modello murino di Alzheimer, polisaccaridi immunomodulanti. Unico dato di sicurezza: tossicità acuta e subacuta dell'estratto alcolico in roditori senza effetti significativi. Nessuno studio sull'uomo.",
   "ecologia": {
     "habitat": "Altopiano tibetano e zone ad alta quota; le popolazioni selvatiche sono prevalentemente in alta quota.",
-    "substrato": "In coltura: miscele di legno di alberi da frutto, bagassa, legno di quercia e gusci di semi di cotone; coltivazione con terra di copertura.",
+    "substrato": "Substrato in natura: non documentato nelle fonti lette; i dati sulla coltura non sono stati verificati.",
     "distribuzione": "Tibet e altopiano Qinghai-Tibet; Yunnan e Kangding (origine dei ceppi studiati).",
     "coltivazione": "Coltivata in sacchetti con substrato di legno; la composizione dei corpi fruttiferi varia con il substrato."
   },
@@ -54,7 +54,7 @@
   "lacune": [
     "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto; il riferimento tibetano è citato da fonti moderne e va confermato sulla fonte primaria.",
     "Studi sull'uomo: nessuno trovato.",
-    "Oncologia: solo provetta e topo (tumori 4T1 e xenotrapianto di fegato con composti purificati); nessun dato su pazienti; nessun dato su interazioni con chemioterapici.",
+    "Oncologia: solo provetta e topo (tumore 4T1 con estratto e frazione; xenotrapianto di fegato con un composto isolato); nessun dato su pazienti; nessun dato su interazioni con chemioterapici.",
     "Sicurezza: unico dato la tossicità acuta e subacuta dell'estratto alcolico nei roditori; nessun dato sull'uomo o su interazioni con farmaci.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati. Autore e anno di descrizione da confermare.",
     "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
@@ -80,7 +80,7 @@
         "slug": "triterpenoidi",
         "nome": "Ganoderiolo F",
         "classe": "Triterpenoide",
-        "note": "Purificato dal fungo; blocca il ciclo cellulare tramite CDK4/CDK6 in cellule di mammella MDA-MB-231 e riduce la crescita del tumore 4T1 nel topo.",
+        "note": "Purificato dal fungo; in provetta blocca il ciclo cellulare tramite CDK4/CDK6 in cellule di mammella MDA-MB-231; nel topo con tumore 4T1 non è stato dato il composto purificato ma l'estratto etanolico e la frazione in acetato di etile, che ne riducono la crescita.",
         "fonti": [
           "li2019-31544588"
         ],
@@ -131,7 +131,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il ganoderiolo F blocca la progressione del ciclo cellulare inibendo CDK4 e CDK6 in cellule di mammella MDA-MB-231 e l'estratto etanolico e la frazione in acetato di etile inibiscono la crescita del tumore 4T1 nel topo (dose e numero non riportati). Bersagli molecolari: CDK4, CDK6. Modello: provetta e animale (topo; composto purificato).",
+        "testo": "Il ganoderiolo F blocca in provetta la progressione del ciclo cellulare in cellule di mammella MDA-MB-231 (riduce ciclina D, CDK4, CDK6, ciclina E e CDK2); l'estratto etanolico e la frazione in acetato di etile inibiscono la crescita del tumore 4T1 nel topo (dose e numero non riportati). Bersagli molecolari: CDK4, CDK6 (in provetta, composto purificato). Modello: provetta (ganoderiolo F) e animale (topo; estratto etanolico e frazione in acetato di etile).",
         "fonti": [
           "li2019-31544588"
         ],
@@ -146,14 +146,14 @@
         ]
       },
       {
-        "testo": "L'estratto etanolico riduce nel modello sperimentale di silicosi infiammazione e fibrosi attraverso la via TGF-β1/RUNX3/SMADs (indicata dagli autori), e nel topo con danno renale da cadmio riduce creatinina, BUN e stress ossidativo tramite la via AMPK/SIRT1/PGC-1α/PPARα (indicata dagli autori); dosi e numero non riportati. Bersagli molecolari: vie TGF-β1/RUNX3/SMAD e AMPK/SIRT1/PGC-1α/PPARα (vie indicate dagli autori; interazione diretta non dimostrata). Modello: provetta e animale (estratto etanolico).",
+        "testo": "L'estratto etanolico riduce nel modello sperimentale di silicosi infiammazione e fibrosi attraverso la via TGF-β1/RUNX3/SMADs (indicata dagli autori), e nel topo con danno renale da cadmio riduce creatinina, azoto ureico nel sangue e stress ossidativo tramite la via AMPK/SIRT1/PGC-1α/PPARα (indicata dagli autori); dosi e numero non riportati. Bersagli molecolari: vie TGF-β1/RUNX3/SMAD e AMPK/SIRT1/PGC-1α/PPARα (vie indicate dagli autori; interazione diretta non dimostrata). Modello: provetta e animale (estratto etanolico).",
         "fonti": [
           "qian2026-41109535",
           "zhang2026-41453550"
         ]
       },
       {
-        "testo": "I triterpenoidi (0,4, 0,8 e 1,6 g/kg per 35 giorni) migliorano nel topo con pseudo-Alzheimer da D-galattosio e cloruro di alluminio la memoria e riducono Aβ1-42 e la neuroinfiammazione (donepezil 5 mg/kg come controllo). Nessun bersaglio molecolare identificato; marcatori misurati: Aβ1-42, neuroinfiammazione, memoria. Modello: animale (topo; numero non riportato; triterpenoidi).",
+        "testo": "I triterpenoidi (0,4, 0,8 e 1,6 g/kg per 35 giorni; dose riferita nel riassunto, da verificare se è dell'estratto) migliorano nel topo con pseudo-Alzheimer da D-galattosio e cloruro di alluminio la memoria e riducono Aβ1-42 e la neuroinfiammazione (donepezil 5 mg/kg come controllo). Nessun bersaglio molecolare identificato; marcatori misurati: Aβ1-42, neuroinfiammazione, memoria. Modello: animale (topo; numero non riportato; triterpenoidi).",
         "fonti": [
           "qi2024"
         ]
@@ -193,7 +193,7 @@
       },
       {
         "tipo": "animale",
-        "sintesi": "Topo con tumore 4T1 (estratto etanolico e frazione in acetato di etile) e xenotrapianto epatico (GL22): riduzione della crescita tumorale; dosi e numero non riportati.",
+        "sintesi": "Topo con tumore 4T1 (estratto etanolico e frazione in acetato di etile) e xenotrapianto epatico (GL22, composto isolato da funghi Ganoderma; attribuzione alla specie dal riassunto): riduzione della crescita tumorale; dosi e numero non riportati.",
         "fonti": [
           "li2019-31544588",
           "liu2018-29880886"
@@ -232,7 +232,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Triterpenoidi citotossici in provetta e ganoderiolo F e GL22 riducono tumori nel topo; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "sintesi": "Triterpenoidi citotossici in provetta e estratto etanolico e frazione riducono un tumore murino di mammella e GL22 (composto isolato da funghi Ganoderma; attribuzione alla specie dal riassunto) uno xenotrapianto epatico; nessun dato su pazienti; non è un'indicazione d'uso.",
         "fonti": [
           "li2019-31544588",
           "liu2018-29880886",

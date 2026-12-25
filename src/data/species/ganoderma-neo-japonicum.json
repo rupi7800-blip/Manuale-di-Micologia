@@ -11,13 +11,12 @@
   "nomiComuni": {
     "it": [],
     "en": [
-      "purple reishi",
-      "purple Lingzhi"
+      "purple reishi"
     ],
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Alcuni studi scrivono «neojaponicum» senza trattino: è una variante ortografica. Molte fonti sul genere Ganoderma riguardano soprattutto G. lucidum e non sono attribuite a questa specie. Le nanoparticelle d'argento sintetizzate con il micelio sono un preparato diverso dal fungo; i dati su estratti e frazioni, sul polisaccaride purificato (GNJP) e sul micelio non equivalgono al corpo fruttifero.",
+  "notaTassonomica": "Alcuni studi scrivono «neojaponicum» senza trattino: è una variante ortografica. Molte fonti sul genere Ganoderma riguardano soprattutto G. lucidum e non sono attribuite a questa specie. Le nanoparticelle d'argento sintetizzate con il micelio sono un preparato diverso dal fungo; i dati su estratti e frazioni, sul estratto polisaccaridico (GNJP) e sul micelio non equivalgono al corpo fruttifero.",
   "fontiNota": [
     "lau2024",
     "baby2015"
@@ -27,7 +26,7 @@
     "habitat": "Poliporo annuale su legno in decomposizione, in particolare su ceppaie di bambù, in foreste della Malesia; raro.",
     "substrato": "Ceppaie di bambù tropicale (Schizostachyum brachycladium) in decomposizione.",
     "distribuzione": "Malesia; Sud-est asiatico in generale.",
-    "coltivazione": "Domesticazione riuscita su trucioli di segatura e polvere di bambù; la segatura favorisce la colonizzazione dello spawn in 38 ± 0,5 giorni."
+    "coltivazione": "Domesticazione riuscita su trucioli di segatura e polvere di bambù; la segatura favorisce la colonizzazione del micelio da semina in 38 ± 0,5 giorni."
   },
   "partiUsate": [
     {
@@ -36,7 +35,7 @@
     },
     {
       "parte": "Micelio in coltura sommersa",
-      "nota": "Usato per studi su antiossidanti, ergotioneina e antiviralii; non equivale al corpo fruttifero."
+      "nota": "Usato per studi su antiossidanti, ergotioneina e antivirali; non equivale al corpo fruttifero."
     },
     {
       "parte": "Grano fermentato con micelio",
@@ -52,7 +51,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Fonti moderne riportano l'uso dei corpi fruttiferi da parte dei popoli indigeni Temuan e Temiar della Malesia per febbre, epilessia, miglioramento della forza del corpo e vari disturbi, tra cui il diabete; preparazione e dose non sono riportate nei riassunti. Nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto. Un decotto è stato assunto in due pazienti con pancitopenia (vedi sicurezza). Descrizione moderna, non indicazione d'uso.",
+      "sintesi": "Fonti moderne riportano l'uso dei corpi fruttiferi da parte dei popoli indigeni Temuan e Temiar della Malesia per febbre, epilessia, miglioramento della forza del corpo e vari disturbi, tra cui il diabete; preparazione e dose non sono riportate nei riassunti. Nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto. Descrizione moderna, non indicazione d'uso.",
       "usi": [
         {
           "uso": "Rimedio per il diabete (popoli indigeni della Malesia)",
@@ -86,7 +85,7 @@
   "lacune": [
     "Uso tradizionale: nessun testo classico trovato; le fonti sono moderne e di area malese; preparazione e dose non riportate.",
     "Studi sull'uomo: nessuno studio clinico di efficacia; l'unico dato è un caso clinico di due pazienti con pancitopenia.",
-    "Oncologia: solo provetta (cellule di carcinoma del colon HCT116 e HT29, effetto sulle cellule dell'alto glucosio) e nanoparticelle d'argento su MDA-MB-231; nessun dato animale o su pazienti.",
+    "Oncologia: solo provetta (cellule di carcinoma del colon HCT116 e HT29, provate anche in condizioni di glucosio alto) e nanoparticelle d'argento su MDA-MB-231; nessun dato animale o su pazienti.",
     "Sicurezza: nessuno studio di tossicità; causalità della pancitopenia non dimostrata.",
     "Interazioni con farmaci antidiabetici e chemioterapici: nessun dato.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati; sinonimia da confermare.",
@@ -96,7 +95,7 @@
     "composti": [
       {
         "slug": "beta-glucani",
-        "nome": "Beta-glucano (1,3)(1,6) GNJP, estratto con acqua calda dai corpi fruttiferi",
+        "nome": "Beta-glucano (1,3)(1,6) GNJP, estratto polisaccaridico dai corpi fruttiferi",
         "classe": "Polisaccaridi",
         "note": "Stimola la captazione del glucosio e l'adiponectina in adipociti 3T3-L1; la frazione purificata (39,26% di beta-glucano) inibisce α-amilasi e α-glucosidasi in provetta.",
         "fonti": [
@@ -118,7 +117,7 @@
         "slug": "steroli",
         "nome": "Steroidi e lanostanoidi dai corpi fruttiferi",
         "classe": "Steroli e lanostanoidi",
-        "note": "Nuovo lanostanoide 24ζ-metil-5α-lanosta-25-one con altri due lanostanoidi e cinque steroidi; stellasterolo e 1,25-diidrossivitamina D3 3-glicoside nelle frazioni esano/cloroformio.",
+        "note": "Studio su due specie (G. applanatum e G. neo-japonicum): il nuovo lanostanoide 24ζ-metil-5α-lanosta-25-one è stato isolato da G. applanatum; da G. neo-japonicum due lanostanoidi noti e cinque steroidi noti; stellasterolo e 1,25-diidrossivitamina D3 3-glicoside nelle frazioni esano/cloroformio.",
         "fonti": [
           "gan1998",
           "lau2021"
@@ -128,7 +127,7 @@
         "slug": "ergotioneina",
         "nome": "Ergotioneina",
         "classe": "Aminoacido solforato",
-        "note": "Accumulata di più nel micelio che nei corpi fruttiferi; con metionina 4 mM e estratto di lievito 1 g/L arriva a circa 1,7 mg/L nel micelio.",
+        "note": "Accumulata a livelli più alti nel micelio che nei corpi fruttiferi (studio su più specie di funghi); con metionina 4 mM ed estratto di lievito 1 g/L arriva a circa 1,7 mg/L nel micelio.",
         "fonti": [
           "lee2009-18688580",
           "lee2009b"
@@ -137,7 +136,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "Il polisaccaride GNJP aumenta in adipociti 3T3-L1 la captazione del glucosio e l'adiponectina e l'espressione di Adipoq, Akt1, PPARγ, PRKAG2 e Slc2a4; nel topo C57BL/6J con dieta grassa, 50 mg/kg per 10 settimane prevengono aumento di peso e steatosi epatica e migliorano profilo lipidico e tolleranza al glucosio (metformina come controllo). Nessun bersaglio molecolare identificato; geni la cui espressione aumenta: Adipoq, Akt1, PPARγ, PRKAG2, Slc2a4 (interazione diretta non dimostrata). Modello: provetta e animale (topo; numero non riportato; polisaccaride purificato).",
+        "testo": "L'estratto polisaccaridico GNJP aumenta in adipociti 3T3-L1 la captazione del glucosio e l'adiponectina e l'espressione di Adipoq, Akt1, PPARγ, PRKAG2 e Slc2a4; nel topo C57BL/6J con dieta grassa, 50 mg/kg per 10 settimane prevengono aumento di peso e steatosi epatica e migliorano profilo lipidico e tolleranza al glucosio (metformina come controllo). Nessun bersaglio molecolare identificato; geni la cui espressione aumenta: Adipoq, Akt1, PPARγ, PRKAG2, Slc2a4 (interazione diretta non dimostrata). Modello: provetta e animale (topo; numero non riportato; estratto polisaccaridico).",
         "fonti": [
           "subramaniam2020",
           "subramaniam2023"
@@ -150,7 +149,7 @@
         ]
       },
       {
-        "testo": "Le frazioni esaniche e cloroformiche inducono apoptosi in cellule di carcinoma del colon (HCT116, HT29), con arresto del ciclo cellulare; l'effetto apoptotico della frazione esanica dipende dal glucosio, quello della frazione cloroformica no. Una simulazione di attacco molecolare indica affinità di stellasterolo e 1,25-diidrossivitamina D3 3-glicoside per la proteina Bcl-2 (solo ipotesi al computer). Bersagli molecolari: Bcl-2 (solo simulazione). Modello: provetta (frazioni; stessi dati in condizioni di glucosio normale e alto).",
+        "testo": "Le frazioni esaniche e cloroformiche inducono apoptosi in cellule di carcinoma del colon (HCT116, HT29), con arresto del ciclo cellulare; l'effetto apoptotico della frazione esanica dipende dal glucosio, quello della frazione cloroformica no. Una simulazione di attacco molecolare indica affinità di stellasterolo e 1,25-diidrossivitamina D3 3-glicoside per la proteina Bcl-2 (solo ipotesi al computer). Bersagli molecolari: Bcl-2 (solo simulazione). Modello: provetta (frazioni; provate in glucosio normale e alto).",
         "fonti": [
           "lau2021",
           "lau2022"
@@ -158,7 +157,7 @@
         "onco": true
       },
       {
-        "testo": "L'estratto etanolico dei corpi fruttiferi selvatici protegge macrofagi RAW264.7 dal danno da H2O2 e ne consente la riparazione del DNA; estratti acquosi inibiscono α-amilasi e α-glucosidasi. Nessun bersaglio molecolare identificato; marcatori misurati: danno al DNA (test comet), attività enzimatiche. Modello: provetta (estratti).",
+        "testo": "L'estratto etanolico dei corpi fruttiferi selvatici protegge macrofagi RAW264.7 dal danno da H2O2 e ne consente la riparazione del DNA; estratti acquosi inibiscono α-amilasi e α-glucosidasi. Nessun bersaglio molecolare identificato; marcatori misurati: danno al DNA (test della cometa), attività enzimatiche. Modello: provetta (estratti).",
         "fonti": [
           "tan2018-29773007",
           "subramaniam2017"
@@ -252,7 +251,7 @@
     ],
     "limiti": [
       "Nessuno studio clinico di efficacia.",
-      "Dati su polisaccaride purificato, frazioni e micelio, non sul fungo consumato.",
+      "Dati su estratto polisaccaridico, frazioni e micelio, non sul fungo consumato.",
       "Un caso clinico di pancitopenia da decotto.",
       "Dosi e numero di animali spesso non riportati."
     ]

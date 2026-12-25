@@ -28,7 +28,7 @@
     "ghosh2022",
     "malekzadeh2025"
   ],
-  "sintesi": "Grande fungo commestibile pantropicale, consumato localmente nello Yunnan (Cina) e dalle popolazioni del Manipur (India), noto in Giappone come «niohshimeji». Gli studi sono di provetta e di topo e ratto: polisaccaridi attivi contro il sarcoma 180 nel topo, frazione con effetto apoptotico sul carcinoma ascitico di Ehrlich, estratto etanolico nel ratto con steatosi epatica, peptide inibitore dell'ACE nel ratto iperteso, proteine con inibizione della trascrittasi inversa di HIV-1 in provetta. Nessuno studio sull'uomo e nessun uso medicinale tradizionale riscontrato. Dato di sicurezza: accumula mercurio nei raccolti selvatici.",
+  "sintesi": "Grande fungo commestibile pantropicale, consumato localmente nello Yunnan (Cina) e dalle popolazioni del Manipur (India), noto in Giappone come «niohshimeji». Gli studi sono di provetta e di topo e ratto: polisaccaridi attivi contro il sarcoma 180 nel topo, frazione con effetto apoptotico sul carcinoma ascitico di Ehrlich, estratto etanolico nel ratto con steatosi epatica, peptide inibitore dell'ACE nel ratto iperteso, proteine con inibizione della trascrittasi inversa di HIV-1 in provetta. Molti dati sono pubblicati come Tricholoma giganteum (sinonimia da confermare). Nessuno studio sull'uomo e nessun uso medicinale tradizionale documentato oltre a menzioni generiche. Dato di sicurezza: accumula mercurio nei raccolti selvatici.",
   "ecologia": {
     "habitat": "Fungo pantropicale, raccolto in natura e coltivato; definito specie commestibile rara ad alta temperatura.",
     "substrato": "Descritto come saprofita; una fonte lo usa come ectomicorrizico su Quercus (contraddizione non risolta).",
@@ -49,7 +49,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Fungo alimentare consumato dalle popolazioni tribali del Manipur e importante nello Yunnan, dove si raccoglie in natura; funghi di questo tipo sono citati nel folklore della popolazione Santal (India) senza forma d'uso; uno studio lo descrive genericamente come rimedio casalingo in Asia. Nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto; nessuna preparazione né dose. Descrizione moderna, non indicazione d'uso.",
+      "sintesi": "Fungo alimentare consumato dalle popolazioni tribali del Manipur e importante nello Yunnan, dove si raccoglie in natura; funghi di questo tipo sono citati nel folklore della popolazione Santal (India) senza forma d'uso; uno studio lo descrive genericamente come rimedio casalingo in Asia. Il folklore Santal è riportato da uno studio sulla leishmaniosi (mallick2014) e il «rimedio casalingo» da uno studio sul peptide inibitore dell'ACE. Nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto; nessuna preparazione né dose. Descrizione moderna, non indicazione d'uso.",
       "usi": [],
       "fonti": [
         "khumlianlal2022",
@@ -206,12 +206,13 @@
           "wang2004-14766229",
           "khatua2016",
           "mallick2014",
-          "kumar2022"
+          "kumar2022",
+          "gaur2017"
         ]
       },
       {
         "tipo": "revisione",
-        "sintesi": "Revisione sui funghi «milky» (Calocybe indica, Macrocybe gigantea, M. crassa, M. lobayensis): valore nutrizionale e attività biologiche, con dati ancora limitati sui componenti attivi.",
+        "sintesi": "Revisione sui funghi latte (milky mushroom) (Calocybe indica, Macrocybe gigantea, M. crassa, M. lobayensis): valore nutrizionale e attività biologiche, con dati ancora limitati sui componenti attivi.",
         "fonti": [
           "ghosh2022"
         ]
@@ -275,13 +276,13 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Nessun effetto avverso umano riportato nei riassunti letti. Radioattività: 137Cs basso (mediana 4,5 Bq/kg nei cappelli e 5,4 Bq/kg nei gambi), dose annua stimata inferiore a 0,01 µSv per il consumo locale.",
+        "testo": "Nessun effetto avverso umano riportato nei riassunti letti.",
         "fonti": [
           "falandysz2015-26061207"
         ]
       }
     ],
-    "note": "Rischio di scambio: Leucopaxillus giganteus è un'altra specie e il genere Tricholoma richiede identificazione da un micologo. Scheda senza dosi consigliate."
+    "note": "Rischio di scambio: Leucopaxillus giganteus è un'altra specie e il genere Tricholoma richiede identificazione da un micologo. Scheda senza dosi consigliate. Radioattività: 137Cs basso nei raccolti dello Yunnan (mediana 4,5 Bq/kg nei cappelli e 5,4 Bq/kg nei gambi), dose annua stimata inferiore a 0,01 µSv per il consumo locale."
   },
   "termini": [
     "polisaccaridi",

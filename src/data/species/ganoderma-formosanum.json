@@ -15,7 +15,7 @@
     "da2012",
     "assatarakul2026"
   ],
-  "sintesi": "Specie endemica di Taiwan, studiata quasi solo in coltura sommersa: l'eteropolisaccaride PS-F2 e un esopolisaccaride ricco di β-glucano attivano i macrofagi tramite Dectin-1, CR3 e TLR4, riducono la crescita di tumori nel topo con meccanismo dipendente dal sistema immunitario, riducono l'iperreattività bronchiale nel topo allergico e proteggono dalla listeria. Frazioni del micelio sono inibitori della tirosinasi e antinfiammatori su macrofagi esposti al PM2.5. Nessuno studio sull'uomo; nessun uso tradizionale specifico trovato.",
+  "sintesi": "Specie endemica di Taiwan, studiata quasi solo in coltura sommersa: l'eteropolisaccaride PS-F2 e i polisaccaridi extracellulari attivano i macrofagi tramite Dectin-1, CR3 e TLR4; PS-F2 e un esopolisaccaride ricco di β-glucano riducono la crescita di tumori nel topo (PS-F2 con meccanismo dipendente dal sistema immunitario), riducono l'iperreattività bronchiale nel topo allergico e proteggono dalla listeria. Frazioni del micelio sono inibitori della tirosinasi e antinfiammatori su macrofagi esposti al PM2.5. Nessuno studio sull'uomo; nessun uso tradizionale specifico trovato.",
   "ecologia": {
     "habitat": "Non descritto nei riassunti letti.",
     "substrato": "Non descritto nei riassunti letti; coltivato in fermentazione sommersa e su micelio immobilizzato.",
@@ -126,14 +126,14 @@
         "onco": true
       },
       {
-        "testo": "PS-F2 somministrato durante la sensibilizzazione previene nel topo allergico all'ovalbumina iperreattività bronchiale, IgE e citochine Th2; riduce nel topo la listeria. Nessun bersaglio molecolare identificato; marcatori misurati: IgE, citochine Th2, reclutamento di neutrofili e monociti. Modello: animale (topo; dose e numero non riportati).",
+        "testo": "PS-F2 somministrato durante la sensibilizzazione previene nel topo allergico all'ovalbumina iperreattività bronchiale, IgE e citochine Th2; riduce nel topo l'infezione da Listeria monocytogenes. Nessun bersaglio molecolare identificato; marcatori misurati: IgE, citochine Th2, reclutamento di neutrofili e monociti. Modello: animale (topo; dose e numero non riportati).",
         "fonti": [
           "pi2014a",
           "wang2011-21744272"
         ]
       },
       {
-        "testo": "Estratti e frazioni inibiscono la tirosinasi e riducono la melanina (31% nel pesce zebra) e la frazione acquosa riduce nei macrofagi esposti al PM2.5 specie reattive dell'ossigeno (-12%) e IL-1β (-38%), IL-6 (-29%), TNF-α (-19%). Bersagli molecolari: tirosinasi. Modello: provetta e animale (pesce zebra; frazioni del micelio).",
+        "testo": "Estratti e frazioni inibiscono la tirosinasi e riducono la melanina (31% nel pesce zebra) e la frazione acquosa riduce nei macrofagi esposti al PM2.5 specie reattive dell'ossigeno (-12%) e IL-1β (-38%), IL-6 (-29%), TNF-α (-19%). Bersagli molecolari: tirosinasi (solo per l'effetto antimelanogenico); per la frazione acquosa sul PM2.5 nessun bersaglio identificato, marcatori misurati: specie reattive dell'ossigeno, IL-1β, IL-6, TNF-α. Modello: provetta e animale (pesce zebra; frazioni del micelio).",
         "fonti": [
           "hsu2016",
           "hsieh2025",
