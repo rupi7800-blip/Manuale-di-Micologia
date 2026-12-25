@@ -1,0 +1,339 @@
+{
+  "nomeScientifico": "Tricholoma mongolicum",
+  "autoreTassonomico": "Imai",
+  "famiglia": "da-verificare",
+  "sinonimi": [
+    {
+      "nome": "Leucocalocybe mongolica",
+      "nota": "Nome usato dagli studi dal 2021; uno studio sul genoma dichiara la specie distinta dal genere Tricholoma. L'equivalenza e l'autore della combinazione vanno confermati con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Gli studi fino al 2016 usano Tricholoma mongolicum Imai, quelli recenti Leucocalocybe mongolica; i due nomi indicano probabilmente la stessa specie (PubMed li riunisce), ma la relazione non è confermata da una fonte tassonomica. I nomi cinesi «Bai Mo Gu» e «Meng Gu Kou Mo» non sono confermati dalle fonti lette. Esistono le schede di Tricholoma matsutake, T. equestre e T. terreum: i loro dati e quelli di una revisione sul genere non sono attribuiti a questa specie.",
+  "fontiNota": [
+    "duan2021a-33536487",
+    "zaki2022a",
+    "pu2025",
+    "wang2022-35668763",
+    "duan2021b-33847922"
+  ],
+  "sintesi": "Fungo di pascolo (praterie dell'Altopiano mongolo e delle steppe alpine), che forma anelli delle fate nel suolo, commestibile e studiato come fungo medicinale. Gli studi sono di provetta e di animale e quasi tutti antitumorali: polisaccaridi, steroli, estratto proteico e lectine riducono un tumore murino (H22) e il sarcoma 180 nel topo; una lectina abbassa la pressione nel ratto per via endovenosa; polisaccaridi riducono lipidi e steatosi nel topo e un preparato ha effetto ipoglicemizzante nel ratto diabetico. Nessuno studio sull'uomo; l'uso tradizionale è citato solo genericamente da due revisioni.",
+  "ecologia": {
+    "habitat": "Pascoli e praterie alpine e di steppa, con anelli delle fate.",
+    "substrato": "Suolo di prateria, non legno.",
+    "distribuzione": "Altopiano mongolo e Mongolia Interna; pascolo alpino di Bayanbulak (Xinjiang, Cina); Cina settentrionale.",
+    "coltivazione": "Non documentata nei riassunti letti; descritto come fungo selvatico. Il micelio si coltiva in laboratorio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Lectine, polisaccaridi, laccasi, steroli."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Lectine TML-1 e TML-2 e un complesso polisaccaride-peptide: dati non attribuibili al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Una revisione moderna riferisce che molti anni fa il fungo, commestibile e medicinale, era usato nella medicina tradizionale cinese, senza forma, preparazione o dose; un'altra revisione riferisce l'uso del genere Tricholoma come verdura da migliaia di anni in Asia orientale e nella medicina tradizionale cinese, dato non specifico di questa specie (certezza bassa). Nessun testo classico è citato. Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "zaki2022a",
+        "pu2025"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico letto; nessun riscontro per l'uso mongolo in PubMed; da cercare in fonti di medicina mongola non indicizzate.",
+    "Uso tradizionale: l'uso per aumentare il latte è citato da una revisione come bisognoso di prova scientifica; fonte tradizionale non identificata.",
+    "Studi sull'uomo: nessuno trovato (sette ricerche con termini clinici, tutte sperimentali).",
+    "Oncologia: solo provetta e topo; nessun dato su pazienti.",
+    "Sicurezza: nessun dato di tossicità nell'uomo, nessun caso clinico.",
+    "Tassonomia: nome attuale, autore e famiglia da confermare.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto; forme e dosi di consumo non trovate."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (TMIP, LMP, TMP)",
+        "classe": "Polisaccaridi",
+        "note": "Resa e attività dipendono dal metodo di estrazione; LMP è un polisaccaride neutro di fruttosio, mannosio, glucosio, xilosio, trealosio e galattosio; attività antiossidante moderata in provetta.",
+        "fonti": [
+          "zhang2022-35990341",
+          "wang2021-33569819",
+          "wang2015-26256191",
+          "you2014",
+          "zhao2016-26858003"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectine TML-1 e TML-2 (dal micelio)",
+        "classe": "Proteine",
+        "note": "Dimeri di circa 37 kDa con attività emoagglutinante e antiproliferativa in provetta; ipotensiva e immunomodulante.",
+        "fonti": [
+          "wang1995",
+          "wang1996c",
+          "wang1996a",
+          "wang1997"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi",
+        "classe": "Enzimi",
+        "note": "Proteina monomerica di 66 kDa; inibisce la trascrittasi inversa dell'HIV-1 e la proliferazione di cellule HepG2 e MCF-7 in provetta (CI50 0,65, 1,4 e 4,2 µM nell'ordine del riassunto).",
+        "fonti": [
+          "li2010-20668399"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo e steroli ET ed ED",
+        "classe": "Steroli",
+        "note": "Ergosterolo con effetto apoptotico su cellule 4T1; ET (ergosta-4,6,8(14),22-tetraen-3-one) ed ED (ergosta-7,22-dien-3β,5α,6β-triolo) citotossici su HepG2, MCF-7 e HeLa.",
+        "fonti": [
+          "zaki2024",
+          "wang2020-32645329"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Estratto proteico idrosolubile",
+        "classe": "Proteine",
+        "note": "Ricco di proteine; aumenta IFN-γ, IL-2, IL-6 e TNF-α e riduce VEGF nel topo H22.",
+        "fonti": [
+          "wang2023-37017663"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Nel topo con carcinoma epatico H22 il polisaccaride LMP riduce il tumore e il VEGF, con riduzione di AST e BUN che indica tossicità minima nel modello; l'estratto proteico idrosolubile ha effetto dose-dipendente su BAX, caspasi-3 e Bcl-2 e aumenta IFN-γ, IL-2, IL-6 e TNF-α. Bersagli molecolari: VEGF, BAX, caspasi-3, Bcl-2 (marcatori modulati; interazione diretta non dimostrata). Modello: animale (topo H22; dosi e numero non riportati).",
+        "fonti": [
+          "wang2021-33569819",
+          "wang2023-37017663"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Gli steroli ET ed ED sono citotossici su HepG2, MCF-7 e HeLa e, a 0,025, 0,05 e 0,1 mmol/kg/die, riducono il volume del tumore H22 nel topo ICR (confronto con ciclofosfamide 25 mg/kg/die). Nessun bersaglio molecolare identificato nel riassunto; marcatore misurato: crescita tumorale. Modello: provetta e animale (composti purificati).",
+        "fonti": [
+          "wang2020-32645329"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'ergosterolo riduce la vitalità di cellule 4T1 e induce apoptosi, con modulazione di BAX, caspasi-7, PARP, Bcl-2 e STAT3. Bersagli molecolari: STAT3, Bcl-2, BAX, caspasi-7, PARP (proteine modulate; interazione diretta non dimostrata). Modello: provetta (composto purificato).",
+        "fonti": [
+          "zaki2024"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Le lectine TML-1 e TML-2 prolungano la sopravvivenza e inibiscono la crescita del sarcoma 180 nel topo, con azione su macrofagi e splenociti; il complesso polisaccaride-peptide del micelio inibisce lo stesso tumore. Nessun bersaglio molecolare identificato; marcatori misurati: sopravvivenza, crescita tumorale. Modello: animale (topo; dosi non riportate; preparati di micelio).",
+        "fonti": [
+          "wang1997",
+          "wang1996a",
+          "wang1996b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La lectina a 10 mg/kg per via endovenosa riduce nel ratto la pressione arteriosa media di 95,3 mmHg, con vasodilatazione mediata dai recettori adenosinici A2 e/o dall'ossido nitrico (indicati dagli autori). Bersagli molecolari: recettori adenosinici A2, ossido nitrico (indicati dagli autori). Modello: animale (ratto; proteina purificata, somministrazione endovenosa, non il fungo come alimento).",
+        "fonti": [
+          "wang1996c"
+        ]
+      },
+      {
+        "testo": "Nel topo con steatosi epatica (MAFLD) i polisaccaridi riducono colesterolo, trigliceridi, AST e ALT e la steatosi, con asse microbiota-metaboliti-ferroptosi indicato dagli autori. Nessun bersaglio molecolare identificato; marcatori misurati: lipidi, enzimi epatici, ferroptosi. Modello: animale (topo; dosi non riportate).",
+        "fonti": [
+          "ma2025-40570246"
+        ]
+      },
+      {
+        "testo": "Preparati polisaccaridici a 10 mg/kg e estratti grezzi a 100 mg/kg hanno effetto ipoglicemizzante nel ratto diabetico da streptozotocina, in uno studio su quattro funghi; l'effetto di T. mongolicum risulta minore di quello di Cordyceps militaris. Nessun bersaglio molecolare identificato. Modello: animale (ratto).",
+        "fonti": [
+          "zhang2006-16575562"
+        ]
+      },
+      {
+        "testo": "La laccasi inibisce la trascrittasi inversa dell'HIV-1 e la proliferazione di HepG2 e MCF-7. Bersagli molecolari: trascrittasi inversa dell'HIV-1. Modello: provetta (enzima purificato).",
+        "fonti": [
+          "li2010-20668399"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con tumore H22: polisaccaride LMP, estratto proteico, steroli ET ed ED riducono il tumore (ET ed ED a 0,025-0,1 mmol/kg/die).",
+        "fonti": [
+          "wang2021-33569819",
+          "wang2023-37017663",
+          "wang2020-32645329"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con sarcoma 180: lectine e complesso polisaccaride-peptide del micelio prolungano la sopravvivenza e inibiscono il tumore.",
+        "fonti": [
+          "wang1997",
+          "wang1996a",
+          "wang1996b"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto diabetico da streptozotocina: effetto ipoglicemizzante di polisaccaridi (10 mg/kg) e di estratti grezzi (100 mg/kg), minore di quello di C. militaris.",
+        "fonti": [
+          "zhang2006-16575562"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto: la lectina per via endovenosa (10 mg/kg) riduce la pressione arteriosa media di 95,3 mmHg.",
+        "fonti": [
+          "wang1996c"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con steatosi epatica: i polisaccaridi riducono lipidi, enzimi epatici e steatosi.",
+        "fonti": [
+          "ma2025-40570246"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule 4T1, HepG2, MCF-7, HeLa e altre linee: effetto citotossico o antiproliferativo di ergosterolo, steroli, laccasi, lectine e polisaccaridi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "zaki2024",
+          "wang2020-32645329",
+          "li2010-20668399",
+          "wang2000",
+          "wang2015-26256191"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Digestione simulata e fermentazione fecale: i polisaccaridi (cinque preparati) attraversano il tratto digestivo intatti e stimolano Lactobacillus e Bifidobacterium.",
+        "fonti": [
+          "yang2024-39431207"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione di circa 100 composti isolati da L. mongolica e delle attività antitumorale, antiproliferativa, antidiabetica e ipotensiva, quasi tutte sperimentali; la revisione dei polisaccaridi di Tricholoma riguarda il genere.",
+        "fonti": [
+          "zaki2022a",
+          "pu2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Riduzione di tumori murini (H22, sarcoma 180) con polisaccaridi, steroli, estratto proteico e lectine; citotossicità in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "wang2021-33569819",
+          "wang2020-32645329",
+          "wang2023-37017663",
+          "wang1997"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Effetto ipoglicemizzante nel ratto diabetico e riduzione di lipidi e steatosi nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2006-16575562",
+          "ma2025-40570246"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Una lectina purificata abbassa la pressione nel ratto per via endovenosa; non è un dato sul fungo come alimento; nessun dato sull'uomo.",
+        "fonti": [
+          "wang1996c"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Lectine e complesso polisaccaride-peptide modulano macrofagi e splenociti nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "wang1996a",
+          "wang1996b"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Dati sul micelio e su composti purificati non attribuibili al corpo fruttifero.",
+      "Revisione del genere Tricholoma non attribuita a questa specie."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun caso clinico. Nel topo H22 la riduzione di AST e BUN indica tossicità minima nel modello. La lectina purificata per via endovenosa provoca forte ipotensione nel ratto: dato su proteina purificata, non sul fungo come alimento.",
+    "controindicazioni": [
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato di interazione con chemioterapici o radioterapia; gli studi antitumorali sono solo preclinici.",
+        "fonti": [],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: l'effetto ipotensivo della lectina nel ratto per via endovenosa e gli effetti su glicemia e lipidi nel ratto e nel topo potrebbero sommarsi a quelli di farmaci antipertensivi, antidiabetici o ipolipemizzanti; nessuno studio sull'uomo.",
+        "fonti": [
+          "wang1996c",
+          "zhang2006-16575562",
+          "ma2025-40570246"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel ratto la lectina purificata a 10 mg/kg per via endovenosa riduce la pressione arteriosa media di 95,3 mmHg.",
+        "fonti": [
+          "wang1996c"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie del genere Tricholoma: T. equestre ha casi di rabdomiolisi (specie diversa, dati non attribuiti a questa). Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "lectine",
+    "ergosterolo"
+  ],
+  "slug": "tricholoma-mongolicum"
+}

@@ -1,0 +1,280 @@
+{
+  "nomeScientifico": "Polyozellus multiplex",
+  "autoreTassonomico": "(Underw.) Murrill (da verificare)",
+  "famiglia": "Thelephoraceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Uno studio descrive P. multiplex come complesso di specie, con quattro (o cinque) specie nuove: gli studi sperimentali non indicano quale entità abbiano usato. Gli studi sono quasi tutti sul composto purificato poliozellina, non sul fungo: sono indicati come tali. La struttura della poliozellina è stata rivista (forma isomera); il kynapcin-12, attribuito in origine al fungo, risulta secondo uno studio un terfenile di un'altra specie (Boletopsis grisea) e non è qui attribuito a P. multiplex. Il nome «termefenilina» non è riconosciuto da PubMed. L'acido telefororico è un pigmento presente anche in altri funghi (Omphalotus japonicus, Suillus granulatus).",
+  "fontiNota": [
+    "voitk2017",
+    "liu2022-35801138",
+    "takahashi2014",
+    "takahashi2018",
+    "shinohara2024"
+  ],
+  "sintesi": "Fungo selvatico commestibile della Corea e del Giappone, raccolto all'inizio dell'autunno, noto per i terfenili (poliozellina, acido telefororico, acido poliozellico) e per benzofurani che inibiscono la prolil endopeptidasi. Gli studi sono di provetta e di animale e riguardano soprattutto la poliozellina purificata (effetto antinfiammatorio, protettivo sulle cellule nervose, sulla sepsi nel topo); sul fungo stesso c'è solo la frazione acquosa, con effetto chemiopreventivo sul cancro dello stomaco nel ratto. Nessuno studio sull'uomo e nessun uso medicinale tradizionale riscontrato.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Non descritto nei riassunti letti.",
+    "distribuzione": "Corea e Giappone.",
+    "coltivazione": "Raccolta di fungo selvatico all'inizio dell'autunno; una fermentazione in stato solido su soia germinata è stata studiata in laboratorio."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti metanolici e frazione acquosa; da cui si isolano terfenili e benzofurani."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: fungo selvatico raccolto e consumato come alimento in Corea e Giappone; nessun uso medicinale tradizionale e nessun testo classico (cinese, giapponese, coreano, ayurvedico) trovato nelle fonti lette.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Oncologia: solo la frazione acquosa nel ratto con cancerogeno gastrico (esito completo non letto) e poliozellina in provetta; nessun dato su pazienti.",
+    "Sicurezza: nessuno studio clinico; nei riassunti degli studi animali non c'è una valutazione esplicita di tossicità.",
+    "Composti: struttura della poliozellina rivista; attribuzione del kynapcin-12 a questa specie non confermata; quattro prodotti di fotoreazione senza nome nel riassunto.",
+    "Due studi con simulazione di attacco molecolare indicano composti del fungo come possibili inibitori della proteasi principale di SARS-CoV-2 e dell'EGFR: ipotesi al computer, senza dati sperimentali sul fungo.",
+    "Nomi comuni in italiano, inglese, cinese, giapponese e coreano: non confermati.",
+    "Ecologia: habitat e substrato non descritti. Autore e anno da confermare.",
+    "Molti studi appartengono allo stesso gruppo coreano; dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Poliozellina (p-terfenile)",
+        "classe": "Terfenili",
+        "note": "Composto principale studiato, ottenuto dal fungo; struttura rivista da uno studio di sintesi. I dati sulle cellule e sugli animali riguardano il composto purificato, non il fungo.",
+        "fonti": [
+          "kim2004-14759131",
+          "takahashi2018"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido telefororico (p-terfenile)",
+        "classe": "Terfenili",
+        "note": "Prodotto dall'idrolisi della poliozellina. In provetta inibisce 9 enzimi del citocromo P450 umano (CI50 3,2-33,7 µM); la poliozellina li inibisce debolmente. Pigmento presente anche in Omphalotus japonicus e Suillus granulatus.",
+        "fonti": [
+          "song2014-24753822",
+          "shinohara2024"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acido poliozellico (p-terfenile)",
+        "classe": "Terfenili",
+        "note": "Isolato dal fungo; struttura da raggi X; inibisce proliferazione, formazione di tubuli e invasione di cellule endoteliali umane (HUVEC) in provetta.",
+        "fonti": [
+          "nagasawa2014"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Kynapcin-13 e kynapcin-28 (benzofurani)",
+        "classe": "Benzofurani",
+        "note": "Isolati dal fungo; inibiscono in modo non competitivo la prolil endopeptidasi (CI50 76,80 µM e 0,98 µM).",
+        "fonti": [
+          "kim2002"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Kynapcin-24 (dimero benzofuranico)",
+        "classe": "Benzofurani",
+        "note": "Isolato dal fungo; inibisce in modo non competitivo la prolil endopeptidasi (CI50 1,14 µM).",
+        "fonti": [
+          "song2002"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Frazione acquosa dell'estratto",
+        "classe": "Estratto",
+        "note": "Usata nei modelli di chemioprevenzione del cancro gastrico; non è un composto purificato.",
+        "fonti": [
+          "lee2003"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La frazione acquosa nella dieta (0,5% o 1%) ha effetto chemiopreventivo sul cancro gastrico nel ratto Wistar trattato con il cancerogeno MNNG (esito completo non letto nel riassunto). Nessun bersaglio molecolare identificato. Modello: animale (ratto Wistar; frazione acquosa del fungo).",
+        "fonti": [
+          "lee2003"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "La poliozellina purificata riduce nel topo la risposta settica mediata da HMGB1 e da TGFBIp, inibisce la fosfolipasi A2 secretoria di gruppo IIA e il distacco del recettore EPCR attraverso l'inibizione di TACE e delle MAP chinasi. Bersagli molecolari: HMGB1, TGFBIp, sPLA2-IIA, TACE, MAP chinasi. Modello: provetta e animale (topo; composto purificato, dose e numero non riportati).",
+        "fonti": [
+          "yang2015-26206236",
+          "jung2016",
+          "ku2016",
+          "lee2016-26586620"
+        ]
+      },
+      {
+        "testo": "La poliozellina riduce l'ossido nitrico nei macrofagi RAW 264.7 riducendo l'attività di NF-κB e di SAPK/JNK, blocca IL-8 e MMP-7 indotte dal TNF-α in cellule intestinali HT-29, e attenua le risposte infiammatorie e pruriginose in cheratinociti e mastociti attivati (dermatite atopica). Bersagli molecolari: NF-κB, SAPK/JNK. Modello: provetta (composto purificato).",
+        "fonti": [
+          "jin2006",
+          "lee2011-21468920",
+          "jeong2020"
+        ]
+      },
+      {
+        "testo": "La poliozellina protegge cellule nervose HT22 dalla morte da glutammato; i p-terfenili inibiscono la β-secretasi BACE1 e hanno effetto neuroprotettivo. Bersagli molecolari: BACE1. Modello: provetta (composti purificati).",
+        "fonti": [
+          "yang2015b",
+          "chon2016"
+        ]
+      },
+      {
+        "testo": "La poliozellina induce enzimi di fase 2 in cellule di epatoma di topo e la differenziazione di linee leucemiche mieloidi umane. Nessun bersaglio molecolare identificato; marcatori misurati: enzimi di fase 2, differenziazione. Modello: provetta (composto purificato).",
+        "fonti": [
+          "kim2004-14759131"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I kynapcin-13, -24 e -28 inibiscono la prolil endopeptidasi in modo non competitivo. Bersagli molecolari: prolil endopeptidasi. Modello: provetta (composti purificati).",
+        "fonti": [
+          "kim2002",
+          "song2002"
+        ]
+      },
+      {
+        "testo": "L'acido poliozellico inibisce proliferazione, formazione di tubuli e invasione di cellule endoteliali HUVEC; l'acido telefororico inibisce 9 enzimi CYP in microsomi epatici umani. Bersagli molecolari: citocromo P450 (acido telefororico). Modello: provetta (composti purificati).",
+        "fonti": [
+          "nagasawa2014",
+          "song2014-24753822"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto Wistar con cancerogeno MNNG: la frazione acquosa del fungo nella dieta allo 0,5% o 1% ha effetto chemiopreventivo sul cancro gastrico. Esito completo non letto.",
+        "fonti": [
+          "lee2003"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo: la poliozellina purificata riduce la risposta settica mediata da HMGB1 e da TGFBIp; dose e numero non riportati. Dato sul composto, non sul fungo.",
+        "fonti": [
+          "yang2015-26206236",
+          "jung2016"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Poliozellina in cellule HT-29, RAW 264.7, HT22, epatoma di topo, linee leucemiche, cheratinociti e mastociti: effetti antinfiammatori, neuroprotettivi e di induzione di enzimi. Dati sul composto purificato.",
+        "fonti": [
+          "lee2011-21468920",
+          "jin2006",
+          "yang2015b",
+          "kim2004-14759131",
+          "jeong2020"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Inibizione della prolil endopeptidasi da parte di kynapcin-13, -24 e -28 e della BACE1 da parte di p-terfenili.",
+        "fonti": [
+          "kim2002",
+          "song2002",
+          "chon2016"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Microsomi epatici umani: l'acido telefororico inibisce 9 enzimi CYP (CI50 3,2-33,7 µM), la poliozellina li inibisce debolmente.",
+        "fonti": [
+          "song2014-24753822"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Sintesi chimica di poliozellina e kynapcin-12 con revisione della struttura; composti sintetici testati su cellule tumorali (non l'estratto del fungo).",
+        "fonti": [
+          "takahashi2018",
+          "takahashi2014"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Effetto chemiopreventivo gastrico della frazione acquosa nel ratto (esito non letto per intero) e induzione di enzimi di fase 2 in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "lee2003",
+          "kim2004-14759131"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "La poliozellina purificata riduce risposte settiche e infiammatorie nel topo e in provetta; dato sul composto, non sul fungo; nessun dato sull'uomo.",
+        "fonti": [
+          "yang2015-26206236",
+          "jung2016",
+          "jin2006"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Neuroprotezione in cellule HT22 e inibizione di BACE1 e della prolil endopeptidasi in provetta con composti purificati; nessun dato animale o umano.",
+        "fonti": [
+          "yang2015b",
+          "chon2016",
+          "kim2002"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati riguardano la poliozellina purificata, non il fungo.",
+      "Struttura della poliozellina rivista; kynapcin-12 non attribuito.",
+      "Un unico studio sul fungo (frazione acquosa) con esito non letto per intero."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico. È consumato come alimento in Corea e Giappone, ma il consumo tradizionale non è uno studio di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi basata solo su dati di provetta: l'acido telefororico inibisce 9 enzimi del citocromo P450 umano (CI50 3,2-33,7 µM); la poliozellina li inibisce debolmente. Non esistono dati clinici di interazione con farmaci.",
+        "fonti": [
+          "song2014-24753822"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Rischio di scambio: l'acido telefororico è il pigmento che colora Omphalotus japonicus, fungo responsabile di intossicazioni alimentari; un test colorimetrico basato sul pigmento non identifica P. multiplex e i due funghi non vanno confusi. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "metaboliti-fungini"
+  ],
+  "slug": "polyozellus-multiplex"
+}

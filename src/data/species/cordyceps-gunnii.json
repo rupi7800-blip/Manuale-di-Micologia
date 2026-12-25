@@ -1,0 +1,305 @@
+{
+  "nomeScientifico": "Cordyceps gunnii",
+  "autoreTassonomico": "(Berk.) Berk.",
+  "famiglia": "da-verificare",
+  "sinonimi": [
+    {
+      "nome": "Paecilomyces gunnii",
+      "nota": "Indicato come forma asessuata (anamorfo) di C. gunnii da uno studio; altri lo trattano come specie a sé. Relazione da confermare."
+    },
+    {
+      "nome": "Ophiocordyceps gunnii / Hawkesiophion gunnii",
+      "nota": "Nomi più recenti proposti; non compaiono nei riassunti PubMed letti. Da verificare in una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Chinese rare caterpillar fungus"
+    ],
+    "zh": [
+      {
+        "hanzi": "da-verificare",
+        "pinyin": "Gunichongcao"
+      }
+    ],
+    "ja": []
+  },
+  "notaTassonomica": "Esistono già le schede di Ophiocordyceps sinensis, Cordyceps militaris e Cordyceps cicadae: i loro dati non sono attribuiti a questa specie. Gli studi con il nome Paecilomyces gunnii riguardano un ceppo coltivato, non necessariamente il fungo selvatico, e sono segnalati come tali. Un solo studio sul polisaccaride «Cordyceps» (ovaio policistico) lo attribuisce a C. gunnii e a Hirsutella sinensis insieme: è indicato come attribuzione incerta. Gli ideogrammi del nome cinese non sono riportati nei riassunti letti.",
+  "fontiNota": [
+    "zhu2012",
+    "zheng2017",
+    "qu2022-36713217",
+    "zhang2022-36443322",
+    "kang2021"
+  ],
+  "sintesi": "Cordyceps entomopatogeno (stroma su ospite insetto), noto soprattutto come adulterante del Dongchongxiacao (Ophiocordyceps sinensis) in Cina. Gli studi sono quasi tutti di provetta e di animale e riguardano il micelio coltivato in coltura sommersa e i suoi polisaccaridi: aumento di timo, milza, macrofagi e citochine nel topo immunosoppresso, riduzione di un tumore murino (H22), inibizione di linee tumorali in provetta; composti isolati dall'anamorfo (Paecilomyces gunnii) sono citotossici o inibiscono la tirosinasi. Nessuno studio sull'uomo e nessun dato di tossicità; nessun uso tradizionale specifico.",
+  "ecologia": {
+    "habitat": "Fungo entomopatogeno; l'habitat naturale non è descritto nei riassunti letti.",
+    "substrato": "Stroma su complessi con l'ospite insetto (ospite non specificato).",
+    "distribuzione": "Un modello di distribuzione prevede un'area idonea in aumento, con spostamento verso nord-ovest (dati non dettagliati nel riassunto).",
+    "coltivazione": "Il micelio si coltiva in sommersa (fermentazione liquida) in molti studi; coltivazione anche su mezzi solidi."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio di coltura sommersa",
+      "nota": "Fonte di polisaccaridi, esopolisaccaridi e intracellulari: dati non attribuibili allo stroma selvatico."
+    },
+    {
+      "parte": "Stroma selvatico e complessi stroma-ospite",
+      "nota": "Estratti con acetato di etile e analisi metabolomica."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso specifico di C. gunnii trovato; l'uso come tonico riguarda il genere Cordyceps ed è dato non attribuibile a questa specie. Il fungo è citato come adulterante di Ophiocordyceps sinensis.",
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico) che citi C. gunnii.",
+    "Studi sull'uomo: nessuno trovato; la ricerca va ripetuta con formule più semplici.",
+    "Oncologia: solo provetta e topo con polisaccaridi del micelio; nessun dato su pazienti.",
+    "Sicurezza: nessuno studio di tossicità né dato su metalli pesanti per C. gunnii; le ricerche dedicate vanno ripetute.",
+    "Tassonomia: nomi Ophiocordyceps gunnii e Hawkesiophion gunnii non confermati; autore e famiglia da verificare.",
+    "Nomi comuni in italiano e giapponese: non confermati; ideogrammi cinesi non riportati.",
+    "Dosi e numero di animali non riportati nella maggior parte dei riassunti; articoli cinesi letti solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi del micelio (frazione PS50 e derivato solfatato SPS50)",
+        "classe": "Polisaccaridi",
+        "note": "Estratti con acqua calda a 80 °C; il derivato solfatato inibisce del 69,92% la crescita di cellule K562 in provetta.",
+        "fonti": [
+          "zhu2012",
+          "zhu2013"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride arricchito di selenio (SeCPS-II)",
+        "classe": "Polisaccaridi",
+        "note": "Da micelio fermentato con selenio; composizione in ramnosio, mannosio, glucosio e galattosio nel rapporto 4,33 : 12,62 : 27,50 : 18,99.",
+        "fonti": [
+          "sun2018-29667669"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi intracellulari (IPS)",
+        "classe": "Polisaccaridi",
+        "note": "Resa e attività dipendono dalle condizioni di coltura sommersa e dal metodo di estrazione; gli ultrasuoni riducono peso molecolare e viscosità senza cambiare la composizione.",
+        "fonti": [
+          "liu2019-35515207",
+          "zhu2016a",
+          "zhu2014-25263858",
+          "zhu2016b"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Polichetidi e steroli (gunniilolo A e altri) dall'anamorfo",
+        "classe": "Polichetidi e steroidi",
+        "note": "Isolati da Paecilomyces gunnii YMF1.00003; citotossicità in provetta a 3,00-15,69 µM su cinque linee tumorali.",
+        "fonti": [
+          "li2024-38444802"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Gunnilattami A-C (tetralattami macrociclici) dall'anamorfo",
+        "classe": "Alcaloidi lattamici",
+        "note": "Dal brodo di Paecilomyces gunnii; il gunnilattam A è selettivo su cellule di cancro prostatico C42B (CI50 5,4 µM).",
+        "fonti": [
+          "zheng2017"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Tre inibitori della tirosinasi dall'anamorfo",
+        "classe": "Composti dell'anamorfo",
+        "note": "Da micelio liquido di Paecilomyces gunnii; CI50 0,11, 0,17 e 0,14 mM; struttura non dettagliata nel riassunto.",
+        "fonti": [
+          "lu2014-25384266"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Steroli e acidi grassi",
+        "classe": "Lipidi",
+        "note": "Ergosterolo, colesterolo, campesterolo, β-sitosterolo e acidi grassi determinati per cromatografia in C. gunnii selvatico e coltivato.",
+        "fonti": [
+          "yang2009-19339130"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I polisaccaridi del micelio somministrati per via orale a topi BALB/c immunosoppressi da ciclofosfamide migliorano il recupero delle cellule del sangue, l'attività NK e le citochine IL-2, IL-12 e IFN-γ; la via TLR4/TRAF6/NF-κB è indicata dagli autori (interazione diretta non dimostrata). Bersagli molecolari: TLR4, TRAF6, NF-κB (via indicata dagli autori). Modello: animale (topo; dose e numero non riportati); in cellule Caco-2 l'assorbimento intestinale è scarso.",
+        "fonti": [
+          "meng2019-31089650"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride del micelio in coltura sommersa aumenta nel topo normale, immunosoppresso e con tumore H22 gli indici di timo e milza, la fagocitosi dei macrofagi, IFN-γ e TNF-α, e inibisce il tumore H22. Nessun bersaglio molecolare identificato; marcatori misurati: indici di organo, fagocitosi, citochine. Modello: animale (topo; dose e numero non riportati).",
+        "fonti": [
+          "zhu2012"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un esopolisaccaride dell'anamorfo Paecilomyces gunnii ha effetto immunosoppressivo su cellule murine in provetta (attività a 10 µg/mL); gli ultrasuoni sul polisaccaride del micelio ne modificano l'effetto immunomodulante su linfociti, macrofagi e cellule CTL. Nessun bersaglio molecolare identificato. Modello: provetta e animale (articoli cinesi letti solo come riassunto).",
+        "fonti": [
+          "xiao2004b",
+          "xiao2004"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi del micelio, anche solfatati o con selenio, hanno attività antitumorale in provetta su cellule S180 e K562 secondo condizioni di coltura, estrazione e modifica chimica. Nessun bersaglio molecolare identificato; marcatore misurato: crescita cellulare. Modello: provetta (polisaccaridi del micelio).",
+        "fonti": [
+          "zhu2013",
+          "zhu2014-25263858",
+          "zhu2016b",
+          "zhu2016a",
+          "liu2019-35515207",
+          "sun2018-29667669"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Un composto isolato dall'anamorfo inibisce la proteina chinasi C α (PKCα) e ha citotossicità su cinque linee tumorali. Bersagli molecolari: PKCα. Modello: provetta (composto purificato, non il fungo).",
+        "fonti": [
+          "li2024-38444802"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Tre composti dal micelio dell'anamorfo inibiscono l'enzima tirosinasi (CI50 0,11-0,17 mM). Bersagli molecolari: tirosinasi. Modello: provetta (composti purificati).",
+        "fonti": [
+          "lu2014-25384266"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo normale, immunosoppresso e con tumore H22: il polisaccaride del micelio in coltura sommersa aumenta timo, milza, fagocitosi e citochine e inibisce il tumore. Dose e numero non letti.",
+        "fonti": [
+          "zhu2012"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo BALB/c con immunosoppressione da ciclofosfamide: i polisaccaridi del micelio per via orale migliorano recupero delle cellule del sangue, attività NK e citochine. Dose e numero non letti.",
+        "fonti": [
+          "meng2019-31089650"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto con sindrome dell'ovaio policistico: un polisaccaride «Cordyceps» migliora lesioni ovariche, resistenza insulinica e flora intestinale (via LPS/TLR4). Il riassunto attribuisce il materiale a C. gunnii e a Hirsutella sinensis insieme: attribuzione incerta.",
+        "fonti": [
+          "zhang2024-39326591"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Polisaccaridi del micelio e derivati: inibizione di cellule K562 (69,92% per il derivato solfatato) e S180. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "zhu2013",
+          "zhu2016b",
+          "liu2019-35515207"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti etanolici e acquosi di C. gunnii (nel confronto con funghi australiani): citotossici su diverse linee tumorali umane e anche su cellule sane HEK-293; estratti di micelio e stroma con attività inibitoria su cinque linee cellulari.",
+        "fonti": [
+          "beattie2011",
+          "qu2022-36713217"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Composti dell'anamorfo Paecilomyces gunnii: citotossici su cellule tumorali umane (gunnilattam A, composto 8), inibitori della tirosinasi.",
+        "fonti": [
+          "zheng2017",
+          "li2024-38444802",
+          "lu2014-25384266"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi del micelio attivano il sistema immunitario nel topo, anche immunosoppresso; un esopolisaccaride dell'anamorfo ha effetto opposto in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "zhu2012",
+          "meng2019-31089650",
+          "xiao2004b"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi del micelio inibiscono un tumore murino e cellule tumorali in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "zhu2012",
+          "zhu2013",
+          "zhu2016b"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati riguardano micelio coltivato e polisaccaridi, non lo stroma selvatico venduto.",
+      "Studi su Paecilomyces gunnii (anamorfo) tenuti separati.",
+      "Dosi e numero di animali non letti; fonti lette solo come riassunto."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun dato di tossicità, metalli pesanti o contaminazione per C. gunnii. Il dato pratico più importante è il rischio di scambio con Ophiocordyceps sinensis, di cui è un adulterante noto.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio: un prodotto venduto come Cordyceps può contenere C. gunnii al posto del fungo dichiarato.",
+        "fonti": [
+          "wong2015",
+          "kang2021"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: la stimolazione immunitaria osservata nel topo potrebbe interferire con terapie immunosoppressive; nessuno studio sull'uomo.",
+        "fonti": [
+          "meng2019-31089650"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Nessun caso clinico né dato di farmacovigilanza trovato. Gli estratti hanno mostrato citotossicità anche su cellule sane HEK-293 in provetta. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "steroli",
+    "metaboliti-fungini"
+  ],
+  "slug": "cordyceps-gunnii"
+}

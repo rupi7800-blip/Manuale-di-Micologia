@@ -1,0 +1,353 @@
+{
+  "nomeScientifico": "Astraeus hygrometricus",
+  "autoreTassonomico": "(Pers.) Morgan (da confermare)",
+  "famiglia": "Astraeaceae (da confermare; uno studio recente usa Diplocystaceae)",
+  "sinonimi": [
+    {
+      "nome": "Elaphomyces sulphureopallidus",
+      "nota": "Riferito ad A. hygrometricus in una revisione dei tartufi dei cervi; da confermare con la nomenclatura ufficiale."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "barometer earthstar",
+      "false earthstar"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Astraeus odoratus, A. asiaticus, A. pteridis e A. sirindhorniae sono specie distinte: i loro dati non sono attribuiti ad A. hygrometricus. L'autore del binomio e la famiglia (Astraeaceae nel 2002, Diplocystaceae in uno studio del 2025) non sono confermati. L'astrakurkurone è classificato come triterpene da alcuni studi e come sesquiterpenoide da altri; l'astrakurkurolo, dal nome simile, è un triterpenoide e non è chiaro se sia la stessa molecola. Studi sulla pianta ospite e sul cesio in piantine di pino con questo fungo sono ecologici e non riguardano il fungo come alimento.",
+  "fontiNota": [
+    "binder2002",
+    "kaewgrajang2025",
+    "phosri2007",
+    "paz2017",
+    "pavithra2016"
+  ],
+  "sintesi": "Fungo ectomicorrizico a forma di stella (stella di terra igrometrica, dal comportamento igroscopico), raccolto selvatico e consumato in India. Gli studi sono quasi tutti indiani, di provetta e di topo: polisaccaridi (eteroglicano AE2) attivano macrofagi e cellule NK e riducono un linfoma murino; l'astrakurkurone riduce la carica di Leishmania donovani nel topo e agisce su MRSA e su cellule di epatocarcinoma, polmone e rene in provetta; frazioni sono antiossidanti e antimicrobiche. Nessuno studio clinico. L'uso tradizionale è alimentare e tribale, senza testi classici.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico di foreste dell'India (Jharkhand, Ghati occidentali, sud-ovest) e di stagione monsonica; fruttificazione parzialmente ipogea.",
+    "substrato": "Simbionte ectomicorrizico di piante legnose; nelle prove sperimentali con Pinus densiflora.",
+    "distribuzione": "India (Jharkhand, Ghati occidentali, sud-ovest); altre specie del genere in Thailandia.",
+    "coltivazione": "Nessuna coltivazione documentata: i corpi fruttiferi sono raccolti allo stato selvatico."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (basidiocarpo)",
+      "nota": "Polisaccaridi, triterpeni, proteine; consumato crudo o cotto."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo commestibile tradizionale, consumato come prelibatezza in stagione monsonica nel sud-ovest dell'India e molto apprezzato dai gruppi etnici e tribali dei Ghati occidentali; uno studio su sei funghi selvatici usati dalle popolazioni tribali (Santal) dell'India orientale trova frazioni attive di questo fungo, senza dire esplicitamente che fosse nel folklore, e uno studio sull'astrakurkurolo lo definisce usato da lungo tempo dalle popolazioni tribali (certezza media). Nessun testo classico, preparazione o dose è citato. Riferimento storico, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "pavithra2016",
+        "mallick2014",
+        "nandi2022",
+        "karun2017"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) trovato; l'uso è alimentare e tribale e le fonti sono studi moderni; preparazione, dose, natura e sapore non riportati.",
+    "Studi sull'uomo: nessuno studio clinico; l'unico lavoro che coinvolge persone è un'indagine etnografica; un controllo su cellule di pazienti con leishmaniosi viscerale è solo di provetta.",
+    "Oncologia: solo provetta, topo (un linfoma murino) e nanoparticelle; nessun dato su pazienti o su interazioni con chemioterapici.",
+    "Sicurezza: nessun caso clinico; dati di tossicità solo di provetta e animali, senza dosi.",
+    "Composti: classificazione dell'astrakurkurone incoerente; composizione di polisaccaridi, dosi e numero di animali spesso non riportati.",
+    "Simulazioni di attacco molecolare indicano analoghi dell'astrakurkurone e un ergostano come possibili inibitori della proteasi principale di SARS-CoV-2 e della via PI3K/AKT/mTOR: ipotesi al computer, senza dati sperimentali sul fungo.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati; tassonomia (autore, famiglia, sinonimi) da confermare.",
+    "Un lavoro ha una correzione editoriale non letta; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteroglicano AE2",
+        "classe": "Polisaccaridi",
+        "note": "Attiva macrofagi, cellule NK e risposta Th1 nel topo; riduce un linfoma murino; composizione non riportata nel riassunto.",
+        "fonti": [
+          "mallick2010",
+          "mallick2010b",
+          "mallick2011"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteroglicano di mannosio, glucosio e fucosio (rapporto molare 1:2:1) e glucano idrosolubile",
+        "classe": "Polisaccaridi",
+        "note": "Struttura del ripetitore determinata per risonanza magnetica; il glucano attiva splenociti in provetta.",
+        "fonti": [
+          "maiti2008-18206864",
+          "chakraborty2004"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Frazione AQS-II",
+        "classe": "Polisaccaridi",
+        "note": "63% di polisaccaride e 35% di proteina; glucosio, galattosio e fucosio in rapporto 2:1:1.",
+        "fonti": [
+          "chakraborty2007"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Astrakurkurone",
+        "classe": "Triterpene o sesquiterpenoide (classificazione incoerente)",
+        "note": "Attivo in provetta su epatocarcinoma (HepG2, Hep3B), polmone (A549), Leishmania e MRSA; nel topo con leishmaniosi viscerale riduce il carico parassitario; sinergia in provetta con cefoxitina.",
+        "fonti": [
+          "mallick2015",
+          "mallick2016",
+          "dasgupta2019",
+          "bandyopadhyay2026",
+          "ghosh2026"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Astrakurkurolo",
+        "classe": "Triterpenoide",
+        "note": "Citotossico su Hep3B e antiproliferativo su HepG2 in provetta; da chiarire se sia la stessa molecola dell'astrakurkurone.",
+        "fonti": [
+          "nandi2019",
+          "nandi2022"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Due triterpeni lanostanici (non nominati nel riassunto)",
+        "classe": "Triterpeni",
+        "note": "Attivi in provetta contro Candida albicans e promastigoti di Leishmania donovani.",
+        "fonti": [
+          "lai2012"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Frazione proteica CBAEP e frazione carboidratica Ah_f-Car",
+        "classe": "Frazioni",
+        "note": "CBAEP: attività antiproliferativa su linee tumorali (10-100 µg/mL) e stimolazione di splenociti e macrofagi; Ah_f-Car: attività antileishmaniosi in provetta e nel topo.",
+        "fonti": [
+          "maiti2008",
+          "hussain2021"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Composizione nutrizionale del corpo fruttifero",
+        "classe": "Nutrienti",
+        "note": "Carboidrati 55,76%, proteine 16,02%, fibra 39,78%, potassio 1930 mg/100 g, ergosterolo 1,09 mg/g, 5'-GMP 2,43 mg/g, mannitolo come zucchero principale.",
+        "fonti": [
+          "singh2020"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fitocomposti del fungo crudo e cotto",
+        "classe": "Fenoli e altri",
+        "note": "Tannini, flavonoidi, vitamina C, acido fitico, licopene, β-carotene e inibitori della tripsina più alti nel crudo; fenoli totali più bassi nel crudo; L-DOPA assente.",
+        "fonti": [
+          "pavithra2016"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'eteroglicano AE2 attiva macrofagi RAW 264.7 attraverso le vie delle MAP chinasi e di NF-κB, e nel topo aumenta ossido nitrico, IL-1, fagocitosi e cellule NK con risposta Th1 senza tossicità generale; nel topo con linfoma di Dalton riduce il tumore, l'immunosoppressione e induce apoptosi. Bersagli molecolari: MAP chinasi, NF-κB (vie indicate dagli autori). Modello: provetta e animale (topo; dosi e numero non riportati).",
+        "fonti": [
+          "mallick2011",
+          "mallick2010b",
+          "mallick2010"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'astrakurkurone in cellule di epatocarcinoma modula le proteine della famiglia Bcl-2 e induce apoptosi con attivazione delle caspasi e perdita di potenziale mitocondriale, con selettività rispetto a cellule normali; l'astrakurkurolo inibisce il ciclo cellulare e la migrazione e induce apoptosi in HepG2 e Hep3B. Bersagli molecolari: proteine della famiglia Bcl-2 (modulate; interazione diretta non dimostrata). Modello: provetta (composti purificati).",
+        "fonti": [
+          "dasgupta2019",
+          "nandi2022",
+          "nandi2019"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Le nanoparticelle lipidiche solide con astrakurkurone sono circa dieci volte più efficaci del composto libero su cellule A549 e non citotossiche su HEK293. Nessun bersaglio molecolare identificato. Modello: provetta (formulazione con nanoparticelle, non il fungo).",
+        "fonti": [
+          "ghosh2026"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'astrakurkurone induce specie reattive dell'ossigeno e morte dei promastigoti di Leishmania donovani e inibisce gli amastigoti intracellulari (CI50 2,5 µg/mL); nel topo con leishmaniosi viscerale riduce il carico parassitario con induzione di IFN-γ e IL-17 e coinvolgimento del recettore TLR9 (indicato dagli autori). Bersagli molecolari: TLR9 (indicato dagli autori). Modello: provetta e animale (topo).",
+        "fonti": [
+          "mallick2015",
+          "mallick2016"
+        ]
+      },
+      {
+        "testo": "Su MRSA l'astrakurkurone (MIC 150-300 µg/mL) riduce il biofilm di circa il 94% e l'88% a metà della MIC, con danno di membrana da specie reattive dell'ossigeno e inibizione della β-lattamasi; sinergia con cefoxitina. Bersagli molecolari: β-lattamasi (indicata dagli autori). Modello: provetta (composto purificato).",
+        "fonti": [
+          "bandyopadhyay2026"
+        ]
+      },
+      {
+        "testo": "La frazione carboidratica Ah_f-Car riduce il carico di Leishmania donovani nella milza e nel fegato nel topo infetto, in modo dose-dipendente, con modulazione di citochine e cellule mieloidi; le frazioni Fa e Fb inibiscono promastigoti e amastigoti in provetta, senza tossicità sugli splenociti murini. Nessun bersaglio molecolare identificato; marcatori misurati: carico parassitario, citochine. Modello: provetta e animale (topo; numero non riportato).",
+        "fonti": [
+          "hussain2021",
+          "mallick2014"
+        ]
+      },
+      {
+        "testo": "La frazione proteica CBAEP ha attività antiproliferativa e induce apoptosi su linee tumorali (10-100 µg/mL) e stimola splenociti e macrofagi. Nessun bersaglio molecolare identificato. Modello: provetta (frazione proteica).",
+        "fonti": [
+          "maiti2008"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con linfoma di Dalton: l'eteroglicano AE2 riduce il tumore e l'immunosoppressione e induce apoptosi. Dosi e numero non riportati.",
+        "fonti": [
+          "mallick2010"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo: l'eteroglicano AE2 aumenta ossido nitrico, IL-1, fagocitosi e cellule NK con risposta Th1, senza tossicità generale. Dosi non riportate.",
+        "fonti": [
+          "mallick2010b"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con leishmaniosi viscerale: l'astrakurkurone o la frazione carboidratica riducono la carica parassitaria nella milza e nel fegato.",
+        "fonti": [
+          "mallick2016",
+          "hussain2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HepG2, Hep3B, A549 e linee tumorali varie: astrakurkurone, astrakurkurolo e frazioni proteiche inducono apoptosi o inibiscono la crescita; astrakurkurone non tossico su cellule mononucleate di pazienti con leishmaniosi viscerale. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "dasgupta2019",
+          "nandi2022",
+          "nandi2019",
+          "ghosh2026",
+          "maiti2008",
+          "mallick2016"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Antimicrobico e antiossidante: attività su Leishmania, MRSA, Candida, E. coli e Aspergillus flavus; tra nove funghi selvatici del Jharkhand, attività DPPH e potere riducente FRAP massimi.",
+        "fonti": [
+          "lai2012",
+          "bandyopadhyay2026",
+          "khan2019",
+          "mallick2014"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Due revisioni citano il fungo tra i macrofunghi con attività antimicrobiche e antitumorali, in gran parte da studi di provetta, e tra i metaboliti nutraceutici dei funghi.",
+        "fonti": [
+          "cicero2025",
+          "ishara2022"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi attivano macrofagi, cellule NK e risposta Th1 nel topo; frazioni riducono Leishmania nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "mallick2010b",
+          "mallick2011",
+          "hussain2021",
+          "mallick2016"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaride riduce un linfoma murino; astrakurkurone e astrakurkurolo sono citotossici su linee tumorali in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "mallick2010",
+          "dasgupta2019",
+          "nandi2019"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico.",
+      "Quasi tutti gli studi vengono da gruppi indiani e sono di provetta o di topo.",
+      "Dosi e numero di animali non riportati.",
+      "Dati su nanoparticelle e composti purificati non attribuibili al fungo."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessun caso clinico, nessuno studio clinico. Il fungo è consumato in India come alimento, ma il consumo tradizionale non è uno studio di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Il fungo crudo ha attività emoagglutinante verso il sangue del gruppo A+, assente dopo la cottura (dato di provetta, non clinico).",
+        "fonti": [
+          "pavithra2016"
+        ]
+      },
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato clinico di interazione.",
+        "fonti": [],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Sinergia in provetta dell'astrakurkurone con la cefoxitina contro MRSA: dato non clinico, non trasferibile a pazienti.",
+        "fonti": [
+          "bandyopadhyay2026"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nel topo l'eteroglicano AE2 non mostra tossicità generale (dosi e durata non riportate); estratti e astrakurkurone non sono tossici su splenociti murini e su cellule mononucleate di pazienti in provetta. Sono dati non clinici.",
+        "fonti": [
+          "mallick2010b",
+          "mallick2014",
+          "mallick2016"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie di Astraeus e con altre stelle di terra (Geastrum, Myriostoma): il riconoscimento automatico raggiunge un'accuratezza del 86-96% e non sostituisce l'identificazione da un micologo. Nelle prove con pino, la simbiosi con questo fungo aumenta il cesio nelle piantine: il cesio nel corpo fruttifero non è stato misurato nelle fonti lette. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "terpenoidi",
+    "ergosterolo",
+    "fenoli"
+  ],
+  "slug": "astraeus-hygrometricus"
+}

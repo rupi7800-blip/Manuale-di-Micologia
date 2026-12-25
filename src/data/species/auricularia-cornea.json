@@ -1,0 +1,264 @@
+{
+  "nomeScientifico": "Auricularia cornea",
+  "autoreTassonomico": "Ehrenb. (da verificare)",
+  "famiglia": "Auriculariaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Auricularia cornea var. Li.",
+      "nota": "Forma usata in molti studi cinesi; non è chiaro se sia sinonimo, varietà o ceppo."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "da-verificare",
+        "romaji": "aragekikurage"
+      }
+    ]
+  },
+  "notaTassonomica": "Esistono già le schede di Auricularia auricula-judae, A. polytricha e A. delicata: i loro dati non sono attribuiti a questa specie. Uno studio la descrive simile ad A. auricula-judae nell'aspetto ma geneticamente diversa, e due studi la trattano come specie distinta da A. delicata, A. auricula e A. polytricha. Auricularia heimuer non è trattata qui come specie separata: i rapporti con A. cornea non sono risolti dalle fonti lette. Nomi come «Yumuer», «Taohongyuer» e il ceppo rosa sono cultivar o ceppi commerciali, non sinonimi.",
+  "fontiNota": [
+    "onuma2025",
+    "milenge2018",
+    "drewinski2024",
+    "ye2024-39053612"
+  ],
+  "sintesi": "Orecchio di Giuda dalla polpa gelatinosa, commestibile e coltivato in grande scala (varietà bianche e rosa), noto in Giappone come «aragekikurage». Gli studi sono quasi tutti cinesi, su topi, e riguardano i polisaccaridi del corpo fruttifero: protezione del fegato dal danno da alcol e da tetracloruro di carbonio, effetto sul glucosio e sui lipidi nel topo diabetico, ripristino dell'immunità nel topo immunosoppresso, riduzione dell'infiammazione polmonare nell'asma allergica; un pigmento (aragezolone) è antiossidante in provetta. Nessuno studio sull'uomo, nessuno studio oncologico e nessun uso medicinale tradizionale riscontrato: solo l'uso alimentare.",
+  "ecologia": {
+    "habitat": "Fungo saprotrofo del legno; un ceppo selvatico è stato raccolto nella foresta atlantica brasiliana.",
+    "substrato": "Legno; in coltivazione segatura e trucioli e substrati alternativi.",
+    "distribuzione": "Coltivato in più Paesi; una cultivar rosa è coltivata a livello industriale; citato anche tra i funghi commestibili del Tshopo (Repubblica Democratica del Congo).",
+    "coltivazione": "Coltivazione industriale su substrati a base di legno; è stato descritto il genoma della prima cultivar rosa commerciale e la coltivazione di un ceppo selvatico brasiliano."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Da cui si estraggono i polisaccaridi degli studi sperimentali."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale tradizionale riscontrato nelle fonti lette; il solo dato è alimentare (Tshopo, Repubblica Democratica del Congo) e il nome giapponese «aragekikurage».",
+    "Uso tradizionale: nessun testo classico cinese, giapponese, coreano, ayurvedico o europeo che citi A. cornea.",
+    "Studi sull'uomo: nessuno trovato; la ricerca va ripetuta con termini diversi per escludere studi indicizzati in altro modo.",
+    "Oncologia: nessuno studio su tumori con A. cornea trovato.",
+    "Tassonomia: rapporti con A. heimuer, A. auricula-judae, A. polytricha e A. delicata non risolti; autore e famiglia da confermare.",
+    "Nomi comuni in italiano, cinese e coreano: non confermati.",
+    "Dosi e numero di animali riportati nel riassunto solo per un lavoro; fonti lette solo come riassunto; un articolo sul pigmento ha una correzione pubblicata.",
+    "Sicurezza: nessun dato di tossicità acuta o cronica; un solo studio sui metalli."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi AYP (A. cornea var. Li.)",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare 4,64×10^5 Da; composti da acido galatturonico, galattosio, glucosio, arabinosio, mannosio, xilosio, ramnosio, ribosio, acido glucuronico e fucosio.",
+        "fonti": [
+          "wang2023-38138493"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi ACP da A. cornea 'Yumuer'",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare 478,6 kDa, zuccheri totali 91,74%, composti da mannosio, glucosio e xilosio.",
+        "fonti": [
+          "song2026-41352215"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi ACP (var. Li.) dello studio sul diabete",
+        "classe": "Polisaccaridi",
+        "note": "Estrazione 28,18%, purezza 86,92%; composizione citata nel riassunto: glucosio 42,35%, xilosio 16,83%, mannitolo 32,41% (l'estrazione del mannitolo con i polisaccaridi va verificata).",
+        "fonti": [
+          "fu2022"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride ACTP da 'Taohongyuer'",
+        "classe": "Polisaccaridi",
+        "note": "Cultivar rosa; ottimizzazione dell'estrazione e prova sul fegato nel topo.",
+        "fonti": [
+          "li2026-43177664"
+        ]
+      },
+      {
+        "slug": "pigmenti-fungini",
+        "nome": "Aragezolone",
+        "classe": "Pigmento eterociclico (isoindolo e isossazolone)",
+        "note": "Pigmento viola-rosa; attività antiossidante, antiglicazione e anti-α-glucosidasi più forte della rutina in provetta.",
+        "fonti": [
+          "onuma2025"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride AYP nel topo con danno epatico da alcol (50, 100 e 200 mg/kg al giorno) riduce ALT, AST, trigliceridi, colesterolo, MDA e TNF-α, IL-6, IL-1β e modula il microbiota intestinale; un secondo polisaccaride idrosolubile riduce nello stesso modello danni epatici e lipidi perossidati. Nessun bersaglio molecolare identificato; marcatori misurati: enzimi epatici, lipidi, citochine, microbiota. Modello: animale (topo; numero non riportato).",
+        "fonti": [
+          "wang2023-38138493",
+          "wang2018-29765084"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride ACTP da 'Taohongyuer' nel topo con danno epatico acuto da CCl4 riduce ALT, AST e MDA e ripristina SOD, catalasi e glutatione perossidasi; le vie NF-κB e Nrf2/HO-1 sono indicate dagli autori (interazione diretta non dimostrata). Bersagli molecolari: NF-κB, Nrf2/HO-1 (vie indicate dagli autori). Modello: animale (topo; dose e numero non riportati).",
+        "fonti": [
+          "li2026-43177664"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride ACP nel topo immunosoppresso da ciclofosfamide aumenta gli indici degli organi immunitari e le immunoglobuline IgA, IgG, IgM e IgA secretoria e ripristina il microbiota. Nessun bersaglio molecolare identificato; marcatori misurati: organi immunitari, immunoglobuline, microbiota. Modello: animale (topo; dose e numero non riportati).",
+        "fonti": [
+          "zhao2022-36406390"
+        ]
+      },
+      {
+        "testo": "Nel topo diabetico di tipo 2 il polisaccaride ACP abbassa colesterolo totale, trigliceridi, colesterolo LDL e glicemia a digiuno, senza effetti avversi su organi e fegato dichiarati nel riassunto. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia e lipidi. Modello: animale (topo).",
+        "fonti": [
+          "fu2022"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride ACP da 'Yumuer' riduce nel topo con asma allergica l'infiammazione polmonare e modula il microbiota intestinale. Nessun bersaglio molecolare identificato; marcatori misurati: infiammazione polmonare e microbiota. Modello: animale (topo; dose non riportata).",
+        "fonti": [
+          "song2026-41352215"
+        ]
+      },
+      {
+        "testo": "Una simulazione di attacco molecolare (al computer) indica che l'acido ialuronico, componente del fungo, si lega alla saccarasi-isomaltasi come gli inibitori acarbosio e kotalanolo. Bersagli molecolari: saccarasi-isomaltasi (solo simulazione, nessun dato sperimentale su cellule o animali). Modello: simulazione al computer.",
+        "fonti": [
+          "li2021-34329325"
+        ]
+      },
+      {
+        "testo": "L'aragezolone ha attività antiossidante, antiglicazione e di inibizione dell'α-glucosidasi più forte della rutina. Bersagli molecolari: α-glucosidasi. Modello: provetta (composto purificato).",
+        "fonti": [
+          "onuma2025"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno epatico da alcol: i polisaccaridi (AYP a 50, 100 e 200 mg/kg al giorno; un secondo polisaccaride) riducono enzimi epatici, lipidi e infiammazione e modulano il microbiota.",
+        "fonti": [
+          "wang2023-38138493",
+          "wang2018-29765084"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con danno epatico acuto da CCl4: il polisaccaride ACTP della cultivar 'Taohongyuer' riduce ALT, AST e MDA e ripristina gli enzimi antiossidanti.",
+        "fonti": [
+          "li2026-43177664"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi immunosoppressi da ciclofosfamide: il polisaccaride ACP aumenta organi immunitari e immunoglobuline e ripristina il microbiota.",
+        "fonti": [
+          "zhao2022-36406390"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi diabetici di tipo 2: il polisaccaride ACP abbassa colesterolo, trigliceridi, LDL e glicemia a digiuno.",
+        "fonti": [
+          "fu2022"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con asma allergica: il polisaccaride ACP da 'Yumuer' riduce l'infiammazione polmonare e modula il microbiota.",
+        "fonti": [
+          "song2026-41352215"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Pigmento aragezolone: attività antiossidante, antiglicazione e anti-α-glucosidasi, più forte della rutina.",
+        "fonti": [
+          "onuma2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "I polisaccaridi riducono il danno epatico da alcol e da CCl4 nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "wang2023-38138493",
+          "wang2018-29765084",
+          "li2026-43177664"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Nel topo diabetico il polisaccaride ACP abbassa glicemia e lipidi; un pigmento inibisce l'α-glucosidasi in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "fu2022",
+          "onuma2025"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Il polisaccaride ripristina l'immunità nel topo immunosoppresso e riduce l'infiammazione nell'asma allergica; nessun dato sull'uomo.",
+        "fonti": [
+          "zhao2022-36406390",
+          "song2026-41352215"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti gli studi sono del polisaccaride di varietà o cultivar diverse (var. Li., 'Yumuer', 'Taohongyuer').",
+      "Dosi e numero di animali non riportati nella maggior parte dei riassunti.",
+      "Una simulazione al computer non è un dato sperimentale."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico e nessun dato di tossicità acuta o cronica. L'assenza di effetti avversi è dichiarata esplicitamente solo in uno studio nel topo diabetico. Un solo studio sui metalli indica contenuti bassi nei campioni di mercato.",
+    "controindicazioni": [
+      {
+        "testo": "Contaminazione microbiologica: il batterio Burkholderia gladioli pv. cocovenenans, produttore di acido bongkrekico, può contaminare Auricularia; lo studio è di laboratorio su A. cornea var. Li., non su casi clinici. Il rischio nei focolai di avvelenamento riguarda soprattutto altre specie del genere.",
+        "fonti": [
+          "niu2025"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: gli effetti su glicemia e lipidi osservati nel topo potrebbero sommarsi a quelli di farmaci antidiabetici o ipolipemizzanti; nessuno studio sull'uomo.",
+        "fonti": [
+          "fu2022"
+        ]
+      }
+    ],
+    "effettiAvversi": [],
+    "note": "Nei campioni di mercato (coltivati in Cina e Turchia) il contenuto di metalli tossici è basso e lo stelo ne contiene più del cappello; gli autori concludono che non vi sono rischi sanitari, ma i valori per A. cornea non sono stati letti nel testo completo. Rischio di scambio con altre specie del genere. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "acido-bongkrekico",
+    "pigmenti-fungini"
+  ],
+  "slug": "auricularia-cornea"
+}

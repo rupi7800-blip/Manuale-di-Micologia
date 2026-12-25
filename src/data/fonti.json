@@ -7148,7 +7148,7 @@
   {
     "tipo": "moderna",
     "categoria": "caso-clinico",
-    "citazione": "Bakaitis B. Diagnosis at a Distance: The Challenges Involved in Mushroom Identification. Top Cogn Sci. 2025 feb 27; volume e pagine da-verificare.",
+    "citazione": "Bakaitis B. Diagnosis at a Distance: The Challenges Involved in Mushroom Identification. Top Cogn Sci. 2025 feb 27 (volume e pagine non disponibili nei metadati letti).",
     "anno": "2025",
     "doi": "10.1111/tops.70000",
     "pmid": "40013857",
@@ -16285,7 +16285,7 @@
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Autori da-verificare. Evernia prunastri lichen as a source of bioactive glucans with potential for topical applications. Int J Biol Macromol. 2023; volume e pagine da-verificare.",
+    "citazione": "Autori da-verificare. Evernia prunastri lichen as a source of bioactive glucans with potential for topical applications. Int J Biol Macromol. 2023 (volume e pagine non disponibili nei metadati letti).",
     "anno": "2023",
     "doi": "10.1016/j.ijbiomac.2023.128859",
     "pmid": "38134984",
@@ -16444,7 +16444,7 @@
   {
     "tipo": "moderna",
     "categoria": "revisione",
-    "citazione": "de Groot AC. Fragrances: Contact Allergy and Other Adverse Effects. Dermatitis. 2020 gen-feb; volume e pagine da-verificare.",
+    "citazione": "de Groot AC. Fragrances: Contact Allergy and Other Adverse Effects. Dermatitis. 2020 gen-feb (volume e pagine non disponibili nei metadati letti).",
     "anno": "2020",
     "doi": "10.1097/DER.0000000000000463",
     "pmid": "31433384",
@@ -29565,7 +29565,7 @@
   {
     "tipo": "moderna",
     "categoria": "revisione",
-    "citazione": "Son NT, Van CA. The Mushroom Albatrellus confluens: A Minireview on Phytochemistry, Biosynthesis, Synthesis and Pharmacological Activities. Curr Top Med Chem. 2024; volume e pagine da-verificare.",
+    "citazione": "Son NT, Van CA. The Mushroom Albatrellus confluens: A Minireview on Phytochemistry, Biosynthesis, Synthesis and Pharmacological Activities. Curr Top Med Chem. 2024 (volume e pagine non disponibili nei metadati letti).",
     "anno": "2024",
     "doi": "10.2174/0115680266291757240124093756",
     "pmid": "38284736",
@@ -29783,7 +29783,7 @@
   {
     "tipo": "moderna",
     "categoria": "preclinico",
-    "citazione": "Hirabayashi A, Kurakado S, Sasaki H, Sugita T, Koyama K, Kinoshita K. Search for grifolin derivatives from Albatrellus yasudae and Albatrellus confluens and their inhibitory activity against Candida albicans budded-to-hyphal-form transition. J Nat Med. 2026; volume e pagine da-verificare.",
+    "citazione": "Hirabayashi A, Kurakado S, Sasaki H, Sugita T, Koyama K, Kinoshita K. Search for grifolin derivatives from Albatrellus yasudae and Albatrellus confluens and their inhibitory activity against Candida albicans budded-to-hyphal-form transition. J Nat Med. 2026 (volume e pagine non disponibili nei metadati letti).",
     "anno": "2026",
     "doi": "10.1007/s11418-026-02111-9",
     "pmid": "43137675",
@@ -31462,7 +31462,7 @@
   {
     "tipo": "moderna",
     "categoria": "tassonomia",
-    "citazione": "Sánchez-Quitian ZA, Quitian-Romero JC, et al. Isolation and characterization of wood-decomposing basidiomycetes from the Andean Forest in Boyacá, Colombia. Braz J Microbiol. 2022; volume e pagine da-verificare.",
+    "citazione": "Sánchez-Quitian ZA, Quitian-Romero JC, et al. Isolation and characterization of wood-decomposing basidiomycetes from the Andean Forest in Boyacá, Colombia. Braz J Microbiol. 2022 (volume e pagine non disponibili nei metadati letti).",
     "anno": "2022",
     "doi": "10.1007/s42770-022-00760-y",
     "pmid": "35446011",
@@ -38624,5 +38624,941 @@
     "pmid": "41575193",
     "verifica": "pubmed",
     "id": "marsh2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu ZY, Chen J, Si CL, Liu N, Lian HY, Ding LN, et al. Immunomodulatory effect of polysaccharides from submerged cultured Cordyceps gunnii. Pharm Biol. 2012;50(9):1103-10.",
+    "anno": "2012",
+    "doi": "10.3109/13880209.2012.658114",
+    "pmid": "22830391",
+    "verifica": "pubmed",
+    "id": "zhu2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zheng Y, Zhang J, Wei L, Shi M, Wang J, Huang J. Gunnilactams A-C, Macrocyclic Tetralactams from the Mycelial Culture of the Entomogenous Fungus Paecilomyces gunnii. J Nat Prod. 2017;80(6):1935-1938.",
+    "anno": "2017",
+    "doi": "10.1021/acs.jnatprod.7b00060",
+    "pmid": "28562046",
+    "verifica": "pubmed",
+    "id": "zheng2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Qu SL, Xie J, Wang JT, Li GH, Pan XR, Zhao PJ. Activities and metabolomics of Cordyceps gunnii under different culture conditions. Front Microbiol. 2022;13:1076577.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.1076577",
+    "pmid": "36713217",
+    "verifica": "pubmed",
+    "id": "qu2022-36713217"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Zhang M, Sun X, Miao Y, Li M, Huang L. Cordyceps cicadae and Cordyceps gunnii have closer species correlation with Cordyceps sinensis: from the perspective of metabonomic and MaxEnt models. Sci Rep. 2022;12(1):20469.",
+    "anno": "2022",
+    "doi": "10.1038/s41598-022-24309-z",
+    "pmid": "36443322",
+    "verifica": "pubmed",
+    "id": "zhang2022-36443322"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kang S, Nie LX, Zheng YG, Zuo TT, Wang Y, Shi J, et al. Micro-morphological identification study on Cordyceps sinensis (Berk.) Sacc. and its adulterants based on stereo microscope and desktop scanning electron microscope. Microsc Res Tech. 2021;84(9):1936-1946.",
+    "anno": "2021",
+    "doi": "10.1002/jemt.23749",
+    "pmid": "33793021",
+    "verifica": "pubmed",
+    "id": "kang2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu ZY, Liu Y, Si CL, Yuan J, Lv Q, Li YY, et al. Sulfated modification of the polysaccharide from Cordyceps_gunnii mycelia and its biological activities. Carbohydr Polym. 2013;92(1):872-6.",
+    "anno": "2013",
+    "doi": "10.1016/j.carbpol.2012.10.007",
+    "pmid": "23218378",
+    "verifica": "pubmed",
+    "id": "zhu2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun H, Zhu Z, Tang Y, Ren Y, Song Q, Tang Y, et al. Structural characterization and antitumor activity of a novel Se-polysaccharide from selenium-enriched Cordyceps gunnii. Food Funct. 2018;9(5):2744-2754.",
+    "anno": "2018",
+    "doi": "10.1039/c8fo00027a",
+    "pmid": "29667669",
+    "verifica": "pubmed",
+    "id": "sun2018-29667669"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu XC, Li H, Kang T, Zhu ZY, Liu YL, Sun HQ, et al. The effect of fermentation conditions on the structure and anti-tumor activity of polysaccharides from Cordyceps gunnii. RSC Adv. 2019;9(32):18205-18216.",
+    "anno": "2019",
+    "doi": "10.1039/c9ra01202h",
+    "pmid": "35515207",
+    "verifica": "pubmed",
+    "id": "liu2019-35515207"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu ZY, Liu XC, Tang YL, Dong FY, Sun HQ, Chen L, et al. Effects of cultural medium on the formation and antitumor activity of polysaccharides by Cordyceps gunnii. J Biosci Bioeng. 2016;122(4):494-8.",
+    "anno": "2016",
+    "doi": "10.1016/j.jbiosc.2016.03.015",
+    "pmid": "27074949",
+    "verifica": "pubmed",
+    "id": "zhu2016a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu ZY, Pang W, Li YY, Ge XR, Chen LJ, Liu XC, et al. Effect of ultrasonic treatment on structure and antitumor activity of mycelial polysaccharides from Cordyceps gunnii. Carbohydr Polym. 2014;114:12-20.",
+    "anno": "2014",
+    "doi": "10.1016/j.carbpol.2014.07.068",
+    "pmid": "25263858",
+    "verifica": "pubmed",
+    "id": "zhu2014-25263858"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu ZY, Dong F, Liu X, Lv Q, Yang Y, Liu F, et al. Effects of extraction methods on the yield, chemical structure and anti-tumor activity of polysaccharides from Cordyceps gunnii mycelia. Carbohydr Polym. 2016;140:461-71.",
+    "anno": "2016",
+    "doi": "10.1016/j.carbpol.2015.12.053",
+    "pmid": "26876874",
+    "verifica": "pubmed",
+    "id": "zhu2016b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li SS, Qu SL, Xie J, Li D, Zhao PJ. Secondary metabolites and their bioactivities from Paecilomyces gunnii YMF1.00003. Front Microbiol. 2024;15:1347601.",
+    "anno": "2024",
+    "doi": "10.3389/fmicb.2024.1347601",
+    "pmid": "38444802",
+    "verifica": "pubmed",
+    "id": "li2024-38444802"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lu R, Liu X, Gao S, Zhang W, Peng F, Hu F, et al. New tyrosinase inhibitors from Paecilomyces gunnii. J Agric Food Chem. 2014;62(49):11917-23.",
+    "anno": "2014",
+    "doi": "10.1021/jf504128c",
+    "pmid": "25384266",
+    "verifica": "pubmed",
+    "id": "lu2014-25384266"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang FQ, Feng K, Zhao J, Li SP. Analysis of sterols and fatty acids in natural and cultured Cordyceps by one-step derivatization followed with gas chromatography-mass spectrometry. J Pharm Biomed Anal. 2009;49(5):1172-8.",
+    "anno": "2009",
+    "doi": "10.1016/j.jpba.2009.02.025",
+    "pmid": "19339130",
+    "verifica": "pubmed",
+    "id": "yang2009-19339130"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Meng M, Wang H, Li Z, Guo M, Hou L. Protective effects of polysaccharides from Cordyceps gunnii mycelia against cyclophosphamide-induced immunosuppression to TLR4/TRAF6/NF-κB signalling in BALB/c mice. Food Funct. 2019;10(6):3262-3271.",
+    "anno": "2019",
+    "doi": "10.1039/c9fo00482c",
+    "pmid": "31089650",
+    "verifica": "pubmed",
+    "id": "meng2019-31089650"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xiao J, Fang N, Xiao Y, Qi Y, Liu J, Liang Z. [Immunosuppressive activity of exopolysaccharide from Paecilomyces gunnii]. Zhong Yao Cai. 2004;27(3):192-5. (articolo in cinese; Paecilomyces gunnii, anamorfo di Cordyceps gunnii secondo 28562046)",
+    "anno": "2004",
+    "pmid": "15272783",
+    "verifica": "pubmed",
+    "id": "xiao2004b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xiao J, Liang Z, Liu A, Wan W, Xiao Y, Liu J. [The effect of ultrasonication on immuno-modulating activity of mycelial polysaccharide from Cordyceps gunnii]. Zhong Yao Cai. 2004;27(10):747-50. (articolo in cinese)",
+    "anno": "2004",
+    "pmid": "15850356",
+    "verifica": "pubmed",
+    "id": "xiao2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang H, He Z, Chen Y, Chao J, Cheng X, Mao J, et al. Cordyceps polysaccharide improves polycystic ovary syndrome by inhibiting gut-derived LPS/TLR4 pathway to attenuates insulin resistance. Int J Biol Macromol. 2024;280(Pt 3):135844.",
+    "anno": "2024",
+    "doi": "10.1016/j.ijbiomac.2024.135844",
+    "pmid": "39326591",
+    "verifica": "pubmed",
+    "id": "zhang2024-39326591"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wong YL, Wong KL, Shaw PC. Rapid authentication of Cordyceps by lateral flow dipstick. J Pharm Biomed Anal. 2015;111:306-10.",
+    "anno": "2015",
+    "doi": "10.1016/j.jpba.2015.04.003",
+    "pmid": "25919051",
+    "verifica": "pubmed",
+    "id": "wong2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Onuma H, Fukuhara-Obonai K, Koshino H, Muranaka A, Uesugi S, Yuki S, et al. Aragezolone, a Novel Purple-Pink Pigment with a Unique Structure and Healthy Benefits from the Edible Mushroom Auricularia cornea. J Agric Food Chem. 2025;73(28):17663-17671.",
+    "anno": "2025",
+    "doi": "10.1021/acs.jafc.5c04488",
+    "pmid": "40586432",
+    "verifica": "pubmed",
+    "id": "onuma2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Drewinski MP, Zied DC, Gomes EPC, et al. Cultivation of a Wild Strain of Wood Ear Auricularia cornea from Brazil. Curr Microbiol. 2024;81(11):390.",
+    "anno": "2024",
+    "doi": "10.1007/s00284-024-03920-5",
+    "pmid": "39367930",
+    "verifica": "pubmed",
+    "id": "drewinski2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ye L, Zhang L, Li X, et al. De novo genome assembly and functional insights of the first commercial pink Auricularia cornea. Genomics. 2024;116(5):110902.",
+    "anno": "2024",
+    "doi": "10.1016/j.ygeno.2024.110902",
+    "pmid": "39053612",
+    "verifica": "pubmed",
+    "id": "ye2024-39053612"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang T, Jia Z, An C, Ren P, Yang Y, Wang W, et al. The Protective Effect of Auricularia cornea var. Li. Polysaccharide on Alcoholic Liver Disease and Its Effect on Intestinal Microbiota. Molecules. 2023;28(24): da-verificare (pagine non nei metadati).",
+    "anno": "2023",
+    "doi": "10.3390/molecules28248003",
+    "pmid": "38138493",
+    "verifica": "pubmed",
+    "id": "wang2023-38138493"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song L, Wang T, Han S, et al. Structural characterization of Auricularia cornea 'Yumuer' polysaccharides and their alleviation of allergic asthma in mice via gut microbiota modulation. Bioorg Chem. 2026;168:109331.",
+    "anno": "2026",
+    "doi": "10.1016/j.bioorg.2025.109331",
+    "pmid": "41352215",
+    "verifica": "pubmed",
+    "id": "song2026-41352215"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fu Y, Wang L, Jiang G, Ren L, Wang L, Liu X. Anti-Diabetic Activity of Polysaccharides from Auricularia cornea var. Li. Foods. 2022;11(10): da-verificare (pagine non nei metadati).",
+    "anno": "2022",
+    "doi": "10.3390/foods11101464",
+    "pmid": "35627036",
+    "verifica": "pubmed",
+    "id": "fu2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li B, Wen S, Ren Y, Duan X, Zhan D. Extraction Process Optimization and Protective Effect of Auricularia cornea 'Taohongyuer' Polysaccharide Against CCl4-Induced Acute Liver Injury in Mice. Foods. 2026;15(23): da-verificare (pagine non nei metadati).",
+    "anno": "2026",
+    "doi": "10.3390/foods15234379",
+    "pmid": "43177664",
+    "verifica": "pubmed",
+    "id": "li2026-43177664"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Lan Y, Zhu Y, Li S, Liu M, Song X, et al. Hepatoprotective effects of Auricularia cornea var. Li. polysaccharides against the alcoholic liver diseases through different metabolic pathways. Sci Rep. 2018;8(1):7574.",
+    "anno": "2018",
+    "doi": "10.1038/s41598-018-25830-w",
+    "pmid": "29765084",
+    "verifica": "pubmed",
+    "id": "wang2018-29765084"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao M, Shi W, Chen X, Liu Y, Yang Y, Kong X. Regulatory effects of Auricularia cornea var. Li. polysaccharides on immune system and gut microbiota in cyclophosphamide-induced mice. Front Microbiol. 2022;13:1056410.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.1056410",
+    "pmid": "36406390",
+    "verifica": "pubmed",
+    "id": "zhao2022-36406390"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li X, Qian K, Han W. Prediction of hyaluronic acid target on sucrase-isomaltase (SI) with reverse docking and molecular dynamics simulations for inhibitors binding to SI. PLoS One. 2021;16(7):e0255351.",
+    "anno": "2021",
+    "doi": "10.1371/journal.pone.0255351",
+    "pmid": "34329325",
+    "verifica": "pubmed",
+    "id": "li2021-34329325"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Niu C, Hao J, Hu Z, Song Y, Ren Y, Wu Y, et al. Bactericidal Effects of Pulsed-Light Treatment Against Burkholderia gladioli pv. cocovenenans in Auricularia: Mechanisms and Influences. Foods. 2025;14(13): da-verificare (pagine non nei metadati).",
+    "anno": "2025",
+    "doi": "10.3390/foods14132246",
+    "pmid": "40647000",
+    "verifica": "pubmed",
+    "id": "niu2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Duan M, Bao H, Bau T. Analyses of transcriptomes and the first complete genome of Leucocalocybe mongolica provide new insights into phylogenetic relationships and conservation. Sci Rep. 2021;11(1):2930.",
+    "anno": "2021",
+    "doi": "10.1038/s41598-021-81784-6",
+    "pmid": "33536487",
+    "verifica": "pubmed",
+    "id": "duan2021a-33536487"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Zaki AH, Zahid MT, Haiying B. Bioactive Compounds of the Culinary-Medicinal Mushroom Leucocalocybe mongolica (Agaricomycetes): Pharmacological and Therapeutic Applications-A Review. Int J Med Mushrooms. 2022;24(6):19-33.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022043854",
+    "pmid": "35695635",
+    "verifica": "pubmed",
+    "id": "zaki2022a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Pu Y, Yin C, Zhang L, Fang X, Zhong X, Tian Y, et al. Extraction, purification, structural characterization, pharmacological activities, and applications of Tricholoma polysaccharides: A review. J Ethnopharmacol. 2025;350:120053.",
+    "anno": "2025",
+    "doi": "10.1016/j.jep.2025.120053",
+    "pmid": "40441461",
+    "verifica": "pubmed",
+    "id": "pu2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang Q, Wang C, Wei Y, Yao W, Lei Y, Sun Y. Soil Microbes Drive the Flourishing Growth of Plants From Leucocalocybe mongolica Fairy Ring. Front Microbiol. 2022;13:893370.",
+    "anno": "2022",
+    "doi": "10.3389/fmicb.2022.893370",
+    "pmid": "35668763",
+    "verifica": "pubmed",
+    "id": "wang2022-35668763"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Duan M, Bau T. Grassland fairy rings of Leucocalocybe mongolica represent the center of a rich soil microbial community. Braz J Microbiol. 2021;52(3):1357-1369.",
+    "anno": "2021",
+    "doi": "10.1007/s42770-021-00478-3",
+    "pmid": "33847922",
+    "verifica": "pubmed",
+    "id": "duan2021b-33847922"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang N, Yang B, Mao K, Liu Y, Chitrakar B, Wang X, et al. Comparison of structural characteristics and bioactivity of Tricholoma mongolicum Imai polysaccharides from five extraction methods. Front Nutr. 2022;9:962584.",
+    "anno": "2022",
+    "doi": "10.3389/fnut.2022.962584",
+    "pmid": "35990341",
+    "verifica": "pubmed",
+    "id": "zhang2022-35990341"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Bao H, Bau T. Investigation of the possible mechanism of polysaccharides extracted from Leucocalocybe mongolica in exerting antitumor effects in H22 tumor-bearing mice. J Food Biochem. 2021;45(4):e13514.",
+    "anno": "2021",
+    "doi": "10.1111/jfbc.13514",
+    "pmid": "33569819",
+    "verifica": "pubmed",
+    "id": "wang2021-33569819"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang J, Zhao Y, Li W, Wang Z, Shen L. Optimization of polysaccharides extraction from Tricholoma mongolicum Imai and their antioxidant and antiproliferative activities. Carbohydr Polym. 2015;131:322-30.",
+    "anno": "2015",
+    "doi": "10.1016/j.carbpol.2015.06.009",
+    "pmid": "26256191",
+    "verifica": "pubmed",
+    "id": "wang2015-26256191"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "You Q, Yin X, Zhang S, Jiang Z. Extraction, purification, and antioxidant activities of polysaccharides from Tricholoma mongolicum Imai. Carbohydr Polym. 2014;99:1-10.",
+    "anno": "2014",
+    "doi": "10.1016/j.carbpol.2013.07.088",
+    "pmid": "24274473",
+    "verifica": "pubmed",
+    "id": "you2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhao YM, Song JH, Wang J, Yang JM, Wang ZB, Liu YH. Optimization of cellulase-assisted extraction process and antioxidant activities of polysaccharides from Tricholoma mongolicum Imai. J Sci Food Agric. 2016;96(13):4484-91.",
+    "anno": "2016",
+    "doi": "10.1002/jsfa.7662",
+    "pmid": "26858003",
+    "verifica": "pubmed",
+    "id": "zhao2016-26858003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang HX, Ng TB, Liu WK, Ooi VE, Chang ST. Isolation and characterization of two distinct lectins with antiproliferative activity from the cultured mycelium of the edible mushroom Tricholoma mongolicum. Int J Pept Protein Res. 1995;46(6):508-13.",
+    "anno": "1995",
+    "doi": "10.1111/j.1399-3011.1995.tb01606.x",
+    "pmid": "8748711",
+    "verifica": "pubmed",
+    "id": "wang1995"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang HX, Ooi VE, Ng TB, Chiu KW, Chang ST. Hypotensive and vasorelaxing activities of a lectin from the edible mushroom Tricholoma mongolicum. Pharmacol Toxicol. 1996;79(6):318-23.",
+    "anno": "1996",
+    "doi": "10.1111/j.1600-0773.1996.tb00016.x",
+    "pmid": "9000259",
+    "verifica": "pubmed",
+    "id": "wang1996c"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang HX, Liu WK, Ng TB, Ooi VE, Chang ST. The immunomodulatory and antitumor activities of lectins from the mushroom Tricholoma mongolicum. Immunopharmacology. 1996;31(2-3):205-11.",
+    "anno": "1996",
+    "doi": "10.1016/0162-3109(95)00049-6",
+    "pmid": "8861746",
+    "verifica": "pubmed",
+    "id": "wang1996a"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang HX, Ng TB, Ooi VE, Liu WK, Chang ST. Actions of lectins from the mushroom Tricholoma mongolicum on macrophages, splenocytes and life-span in sarcoma-bearing mice. Anticancer Res. 1997;17(1A):419-24.",
+    "anno": "1997",
+    "pmid": "9066687",
+    "verifica": "pubmed",
+    "id": "wang1997"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li M, Zhang G, Wang H, Ng T. Purification and characterization of a laccase from the edible wild mushroom Tricholoma mongolicum. J Microbiol Biotechnol. 2010;20(7):1069-76.",
+    "anno": "2010",
+    "doi": "10.4014/jmb.0912.12033",
+    "pmid": "20668399",
+    "verifica": "pubmed",
+    "id": "li2010-20668399"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zaki AH, Bao H, Mohany M, Al-Rejaie SS, Abugammie B. The effect mechanism of ergosterol from the nutritional mushroom Leucocalocybe mongolica in breast cancer cells: Protein expression modulation and metabolomic profiling using UHPLC-ESI-Q. Saudi Pharm J. 2024;32(5):102045.",
+    "anno": "2024",
+    "doi": "10.1016/j.jsps.2024.102045",
+    "pmid": "38571766",
+    "verifica": "pubmed",
+    "id": "zaki2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Bao H, Bau T. Investigation of the possible mechanism of two kinds of sterols extracted from Leucocalocybe mongolica in inducing HepG2 cell apoptosis and exerting anti-tumor effects in H22 tumor-bearing mice. Steroids. 2020;163:108692.",
+    "anno": "2020",
+    "doi": "10.1016/j.steroids.2020.108692",
+    "pmid": "32645329",
+    "verifica": "pubmed",
+    "id": "wang2020-32645329"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang X, Liu Y. Anti-Tumor Activity of the Water-Soluble Protein Extract of Tricholoma mongolicum (Agaricomycetes) in H22 Tumor-Bearing Mice and the Possible Underlying Mechanism. Int J Med Mushrooms. 2023;25(3):75-85.",
+    "anno": "2023",
+    "doi": "10.1615/IntJMedMushrooms.2023047564",
+    "pmid": "37017663",
+    "verifica": "pubmed",
+    "id": "wang2023-37017663"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang HX, Ng TB, Ooi VE, Liu WK, Chang ST. A polysaccharide-peptide complex from cultured mycelia of the mushroom Tricholoma mongolicum with immunoenhancing and antitumor activities. Biochem Cell Biol. 1996;74(1):95-100.",
+    "anno": "1996",
+    "doi": "10.1139/o96-010",
+    "pmid": "9035695",
+    "verifica": "pubmed",
+    "id": "wang1996b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ma C, Bao Y, Hereid S, Zhang H, Bai X, Bai Q, et al. Mechanistic Elucidation of Tricholoma mongolicum Polysaccharides in Treating MAFLD via Regulation of the Gut Microbiota-Metabolite-Ferroptosis Axis: A Multi-Omics Perspective. J Agric Food Chem. 2025;73(27):17040-17056.",
+    "anno": "2025",
+    "doi": "10.1021/acs.jafc.5c05877",
+    "pmid": "40570246",
+    "verifica": "pubmed",
+    "id": "ma2025-40570246"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhang G, Huang Y, Bian Y, Wong JH, Ng TB, Wang H. Hypoglycemic activity of the fungi Cordyceps militaris, Cordyceps sinensis, Tricholoma mongolicum, and Omphalia lapidescens in streptozotocin-induced diabetic rats. Appl Microbiol Biotechnol. 2006;72(6):1152-6.",
+    "anno": "2006",
+    "doi": "10.1007/s00253-006-0411-9",
+    "pmid": "16575562",
+    "verifica": "pubmed",
+    "id": "zhang2006-16575562"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang H, Ng TB, Ooi VE, Liu WK. Effects of lectins with different carbohydrate-binding specificities on hepatoma, choriocarcinoma, melanoma and osteosarcoma cell lines. Int J Biochem Cell Biol. 2000;32(3):365-72.",
+    "anno": "2000",
+    "doi": "10.1016/s1357-2725(99)00130-2",
+    "pmid": "10716633",
+    "verifica": "pubmed",
+    "id": "wang2000"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yang B, Zhang X, Zhu J, Wu Q, Yang B, Chitrakar B, et al. Effect of extraction methods of polysaccharides from Tricholoma mongolicum Imai on digestion and fecal fermentation in vitro. Food Chem X. 2024;24:101725.",
+    "anno": "2024",
+    "doi": "10.1016/j.fochx.2024.101725",
+    "pmid": "39431207",
+    "verifica": "pubmed",
+    "id": "yang2024-39431207"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Voitk A, Saar I, Trudell S, et al. Polyozellus multiplex (Thelephorales) is a species complex containing four new species. Mycologia. 2017 (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2017",
+    "doi": "10.1080/00275514.2017.1416246",
+    "pmid": "29494282",
+    "verifica": "pubmed",
+    "id": "voitk2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Liu JW, Luangharn T, Yang SM, et al. The complete mitochondrial genome of Polyozellus multiplex (Thelephorales). Mitochondrial DNA B Resour. 2022 (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2022",
+    "doi": "10.1080/23802359.2022.2086077",
+    "pmid": "35801138",
+    "verifica": "pubmed",
+    "id": "liu2022-35801138"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Takahashi S, Yoshida A, Uesugi S, et al. Structural revision of kynapcin-12 by total synthesis, and inhibitory activities against prolyl oligopeptidase and cancer cells. Bioorg Med Chem Lett. 2014 Aug 1;24(15):3373-6.",
+    "anno": "2014",
+    "doi": "10.1016/j.bmcl.2014.05.091",
+    "pmid": "24948566",
+    "verifica": "pubmed",
+    "id": "takahashi2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Takahashi S, Kawano T, Nakajima N, et al. Synthesis of polyozellin, a prolyl oligopeptidase inhibitor, and its structural revision. Bioorg Med Chem Lett. 2018 Mar 1 (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2018",
+    "doi": "10.1016/j.bmcl.2018.01.054",
+    "pmid": "29429833",
+    "verifica": "pubmed",
+    "id": "takahashi2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Shinohara H, Okawara R, Akatsuka R, et al. [Elucidation of coloring molecule using a simple identification method with a color reaction for Omphalotus japonicus]. Shokuhin Eiseigaku Zasshi. 2024;65(6):137-141. (In giapponese, riassunto in inglese.)",
+    "anno": "2024",
+    "doi": "10.3358/shokueishi.65.137",
+    "pmid": "39828361",
+    "verifica": "pubmed",
+    "id": "shinohara2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kim JH, Lee JS, Song KS, et al. Polyozellin isolated from Polyozellus multiplex induces phase 2 enzymes in mouse hepatoma cells and differentiation in human myeloid leukaemic cell lines. J Agric Food Chem. 2004 Feb 11 (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2004",
+    "doi": "10.1021/jf034748n",
+    "pmid": "14759131",
+    "verifica": "pubmed",
+    "id": "kim2004-14759131"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Song M, Do H, Kwon OK, Yang EJ, Bae JS, Jeong TC, et al. A comparison of the in vitro inhibitory effects of thelephoric acid and SKF-525A on human cytochrome P450 activity. Biomol Ther (Seoul). 2014 Feb;22(2):155-60.",
+    "anno": "2014",
+    "doi": "10.4062/biomolther.2013.107",
+    "pmid": "24753822",
+    "verifica": "pubmed",
+    "id": "song2014-24753822"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nagasawa I, Kaneko A, Suzuki T, et al. Potential anti-angiogenesis effects of p-terphenyl compounds from Polyozellus multiplex. J Nat Prod. 2014 Apr 25 (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2014",
+    "doi": "10.1021/np401046z",
+    "pmid": "24601669",
+    "verifica": "pubmed",
+    "id": "nagasawa2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Kim SI, Park IH, Song KS, et al. Kynapcin-13 and -28, new benzofuran prolyl endopeptidase inhibitors from Polyozellus multiplex. J Antibiot (Tokyo). 2002 Jul;55:623 (numero da verificare; pagina ricavata dal DOI).",
+    "anno": "2002",
+    "doi": "10.7164/antibiotics.55.623",
+    "pmid": "12243451",
+    "verifica": "pubmed",
+    "id": "kim2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Song KS, Raskin I. A prolyl endopeptidase-inhibiting benzofuran dimer from Polyozellus multiflex. J Nat Prod. 2002 Jan;65(1):76-8.",
+    "anno": "2002",
+    "doi": "10.1021/np010194b",
+    "pmid": "11809072",
+    "verifica": "pubmed",
+    "id": "song2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee IS, Nishikawa A. Polyozellus multiplex, a Korean wild mushroom, as a potent chemopreventive agent against stomach cancer. Life Sci. 2003 Nov 7 (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2003",
+    "doi": "10.1016/j.lfs.2003.06.006",
+    "pmid": "14561527",
+    "verifica": "pubmed",
+    "id": "lee2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang EJ, Ku SK, Lee W, et al. Inhibitory effects of polyozellin from Polyozellus multiplex on HMGB1-mediated septic responses. Inflamm Res. 2015 Sep (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2015",
+    "doi": "10.1007/s00011-015-0856-3",
+    "pmid": "26206236",
+    "verifica": "pubmed",
+    "id": "yang2015-26206236"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jung B, Yang EJ, Bae JS, et al. Suppressive effects of polyozellin on TGFBIp-mediated septic responses in human endothelial cells and mice. Nutr Res. 2016 Apr (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2016",
+    "doi": "10.1016/j.nutres.2015.12.009",
+    "pmid": "27001283",
+    "verifica": "pubmed",
+    "id": "jung2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ku SK, Yang EJ, Kang H, et al. Inhibitory effect of polyozellin on secretory group IIA phospholipase A2. Arch Pharm Res. 2016 Feb (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2016",
+    "doi": "10.1007/s12272-015-0694-4",
+    "pmid": "26659873",
+    "verifica": "pubmed",
+    "id": "ku2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee W, Yang EJ, Park DH, et al. Suppressive effects of polyozellin on endothelial protein C receptor shedding via inhibiting TACE activity and MAP kinases. Fitoterapia. 2016 Jan (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2016",
+    "doi": "10.1016/j.fitote.2015.11.005",
+    "pmid": "26586620",
+    "verifica": "pubmed",
+    "id": "lee2016-26586620"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jin XY, Lee SH, Kim JY, et al. Polyozellin inhibits nitric oxide production by down-regulating LPS-induced activity of NF-kappaB and SAPK/JNK in RAW 264.7 cells. Planta Med. 2006 Jul;72(9):857-9.",
+    "anno": "2006",
+    "doi": "10.1055/s-2006-946640",
+    "pmid": "16783701",
+    "verifica": "pubmed",
+    "id": "jin2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lee SH, Song KS, Sohn DH, Seo GS. Polyozellin blocks tumor necrosis factor alpha-induced interleukin 8 and matrix metalloproteinase 7 production in the human intestinal epithelial cell line HT-29. Arch Pharm Res. 2011 Jan;34(1):91-7.",
+    "anno": "2011",
+    "doi": "10.1007/s12272-011-0111-6",
+    "pmid": "21468920",
+    "verifica": "pubmed",
+    "id": "lee2011-21468920"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Jeong NH, Lee S, Choi JK, et al. Polyozellin alleviates atopic dermatitis-like inflammatory and pruritic responses in activated keratinocytes and mast cells. Biomed Pharmacother. 2020 Feb (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2020",
+    "doi": "10.1016/j.biopha.2019.109743",
+    "pmid": "31918284",
+    "verifica": "pubmed",
+    "id": "jeong2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang EJ, Song KS. Polyozellin, a key constituent of the edible mushroom Polyozellus multiplex, attenuates glutamate-induced mouse hippocampal neuronal HT22 cell death. Food Funct. 2015 Dec (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2015",
+    "doi": "10.1039/c5fo00636h",
+    "pmid": "26399743",
+    "verifica": "pubmed",
+    "id": "yang2015b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chon SH, Yang EJ, Lee T, et al. beta-Secretase (BACE1) inhibitory and neuroprotective effects of p-terphenyls from Polyozellus multiplex. Food Funct. 2016 Sep 14 (volume e pagine non disponibili nei metadati letti).",
+    "anno": "2016",
+    "doi": "10.1039/c6fo00538a",
+    "pmid": "27511641",
+    "verifica": "pubmed",
+    "id": "chon2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Binder M, Bresinsky A. Derivation of a polymorphic lineage of Gasteromycetes from boletoid ancestors. Mycologia. 2002;94(1):85-98.",
+    "anno": "2002",
+    "pmid": "21156480",
+    "verifica": "pubmed",
+    "id": "binder2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Kaewgrajang T, Nakpong L, Foongchomchoi Y, Ngernsaengsaruay C, Khunkrai R, Bunlerlerd K, et al. Efficient PCR-based Approach for Rapid Identification of Earth Star Mushrooms Employing Species-Specific Primers. Mycoscience. 2025;65(6):288-297.",
+    "anno": "2025",
+    "doi": "10.47371/mycosci.2024.09.002",
+    "pmid": "40453778",
+    "verifica": "pubmed",
+    "id": "kaewgrajang2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Phosri C, Martín MP, Sihanonth P, Whalley AJS, Watling R. Molecular study of the genus Astraeus. Mycol Res. 2007;111(Pt 3):275-86.",
+    "anno": "2007",
+    "doi": "10.1016/j.mycres.2007.01.004",
+    "pmid": "17360168",
+    "verifica": "pubmed",
+    "id": "phosri2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Pavithra M, Sridhar KR, Greeshma AA, Tomita-Yokotani K. Bioactive potential of the wild mushroom Astraeus hygrometricus in South-west India. Mycology. 2016;7(4):191-202.",
+    "anno": "2016",
+    "doi": "10.1080/21501203.2016.1260663",
+    "pmid": "30123631",
+    "verifica": "pubmed",
+    "id": "pavithra2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nandi S, Adhikary A, Acharya K. Anti-cancer effect of astrakurkurol from a folklore tribal mushroom on human hepatocellular carcinoma cells via mediating cell cycle inhibition, apoptosis, and migration. J Food Biochem. 2022;46(1):e14021.",
+    "anno": "2022",
+    "doi": "10.1111/jfbc.14021",
+    "pmid": "34811765",
+    "verifica": "pubmed",
+    "id": "nandi2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mallick SK, Maiti S, Bhutia SK, Maiti TK. Antitumor properties of a heteroglucan isolated from Astraeus hygrometricus on Dalton's lymphoma bearing mouse. Food Chem Toxicol. 2010;48(8-9):2115-21.",
+    "anno": "2010",
+    "doi": "10.1016/j.fct.2010.05.013",
+    "pmid": "20472019",
+    "verifica": "pubmed",
+    "id": "mallick2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mallick SK, Maiti S, Bhutia SK, Maiti TK. Immunostimulatory properties of a polysaccharide isolated from Astraeus hygrometricus. J Med Food. 2010;13(3):665-72.",
+    "anno": "2010",
+    "doi": "10.1089/jmf.2009.1300",
+    "pmid": "20521989",
+    "verifica": "pubmed",
+    "id": "mallick2010b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mallick SK, Maiti S, Bhutia SK, Maiti TK. Activation of RAW 264.7 cells by Astraeus hygrometricus-derived heteroglucan through MAP kinase pathway. Cell Biol Int. 2011;35(6):617-21.",
+    "anno": "2011",
+    "doi": "10.1042/CBI20100199",
+    "pmid": "21143204",
+    "verifica": "pubmed",
+    "id": "mallick2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Maiti D, Chandra K, Mondal S, Ojha AK, Das D, Roy SK, et al. Isolation and characterization of a heteroglycan from the fruits of Astraeus hygrometricus. Carbohydr Res. 2008;343(4):817-24.",
+    "anno": "2008",
+    "doi": "10.1016/j.carres.2007.12.003",
+    "pmid": "18206864",
+    "verifica": "pubmed",
+    "id": "maiti2008-18206864"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chakraborty I, Mondal S, Pramanik M, Rout D, Islam SS. Structural investigation of a water-soluble glucan from an edible mushroom, Astraeus hygrometricus. Carbohydr Res. 2004;339(13):2249-54.",
+    "anno": "2004",
+    "doi": "10.1016/j.carres.2004.07.013",
+    "pmid": "15337453",
+    "verifica": "pubmed",
+    "id": "chakraborty2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chakraborty I, Mondal S, Rout D, Chandra K, Islam SS. Structural investigation of a heteroglycan isolated from the fruit bodies of an ectomycorrhizal fungus Astraeus hygrometricus. Carbohydr Res. 2007;342(7):982-7.",
+    "anno": "2007",
+    "doi": "10.1016/j.carres.2007.02.004",
+    "pmid": "17324386",
+    "verifica": "pubmed",
+    "id": "chakraborty2007"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mallick S, Dey S, Mandal S, Dutta A, Mukherjee D, Biswas G, et al. A novel triterpene from Astraeus hygrometricus induces reactive oxygen species leading to death in Leishmania donovani. Future Microbiol. 2015;10(5):763-89.",
+    "anno": "2015",
+    "doi": "10.2217/fmb.14.149",
+    "pmid": "26000650",
+    "verifica": "pubmed",
+    "id": "mallick2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mallick S, Dutta A, Chaudhuri A, Mukherjee D, Dey S, Halder S, et al. Successful Therapy of Murine Visceral Leishmaniasis with Astrakurkurone, a Triterpene Isolated from the Mushroom Astraeus hygrometricus, Involves the Induction of Protective Cell-Mediated Immunity and TLR9. Antimicrob Agents Chemother. 2016;60(5):2696-708.",
+    "anno": "2016",
+    "doi": "10.1128/AAC.01943-15",
+    "pmid": "26883702",
+    "verifica": "pubmed",
+    "id": "mallick2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dasgupta A, Dey D, Ghosh D, Lai TK, Bhuvanesh N, Dolui S, et al. Astrakurkurone, a sesquiterpenoid from wild edible mushroom, targets liver cancer cells by modulating Bcl-2 family proteins. IUBMB Life. 2019;71(7):992-1002.",
+    "anno": "2019",
+    "doi": "10.1002/iub.2047",
+    "pmid": "30977280",
+    "verifica": "pubmed",
+    "id": "dasgupta2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Bandyopadhyay S, Mondal S, Acharya K, Mandal S. Astrakurkurone targets multidrug resistant Staphylococcus aureus biofilms through ROS-mediated cell membrane damage and β-lactamase inhibition. Microb Pathog. 2026;219:108734.",
+    "anno": "2026",
+    "doi": "10.1016/j.micpath.2026.108734",
+    "pmid": "42508705",
+    "verifica": "pubmed",
+    "id": "bandyopadhyay2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ghosh D, Dasgupta A, Dutta G, Pramanik S, Acharya K, Chakrabarti G. Development of novel solid lipid nanoparticles for delivery of astrakurkurone with increasing anti-cancer efficacy against non-small cell lung cancer cells. Colloids Surf B Biointerfaces. 2026;258:115222.",
+    "anno": "2026",
+    "doi": "10.1016/j.colsurfb.2025.115222",
+    "pmid": "41161215",
+    "verifica": "pubmed",
+    "id": "ghosh2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Nandi S, Chandra S, Sikder R, Bhattacharya S, Ahir M, Biswal D, et al. Characterization and Inception of a Triterpenoid Astrakurkurol, as a Cytotoxic Molecule on Human Hepatocellular Carcinoma Cells, Hep3B. J Agric Food Chem. 2019;67(27):7660-7673.",
+    "anno": "2019",
+    "doi": "10.1021/acs.jafc.9b01203",
+    "pmid": "31250646",
+    "verifica": "pubmed",
+    "id": "nandi2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Lai TK, Biswas G, Chatterjee S, Dutta A, Pal C, Banerji J, et al. Leishmanicidal and anticandidal activity of constituents of Indian edible mushroom Astraeus hygrometricus. Chem Biodivers. 2012;9(8):1517-24.",
+    "anno": "2012",
+    "doi": "10.1002/cbdv.201100272",
+    "pmid": "22899612",
+    "verifica": "pubmed",
+    "id": "lai2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hussain A, Ghosh S, Roy K, Nath S, Sarkar B, Dutta A, et al. A mushroom derived 'carbohydrate-fraction' reinstates host-immunity and protects from Leishmania donovani infection. Parasite Immunol. 2021;43(3):e12806.",
+    "anno": "2021",
+    "doi": "10.1111/pim.12806",
+    "pmid": "33131110",
+    "verifica": "pubmed",
+    "id": "hussain2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Singh P, Varshney VK. Nutritional Attributes and Nonvolatile Taste Components of Medicinally Important Wild False Earthstar Mushroom, Astraeus hygrometricus (Agaricomycetes), from India. Int J Med Mushrooms. 2020;22(9):909-918.",
+    "anno": "2020",
+    "doi": "10.1615/IntJMedMushrooms.2020035884",
+    "pmid": "33389856",
+    "verifica": "pubmed",
+    "id": "singh2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Ishara J, Buzera A, Mushagalusa GN, Hammam ARA, Munga J, Karanja P, Kinyuru J. Nutraceutical potential of mushroom bioactive metabolites and their food functionality. J Food Biochem. 2022;46(1):e14025.",
+    "anno": "2022",
+    "doi": "10.1111/jfbc.14025",
+    "pmid": "34888869",
+    "verifica": "pubmed",
+    "id": "ishara2022"
   }
 ]
