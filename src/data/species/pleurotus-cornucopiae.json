@@ -5,27 +5,27 @@
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
-    "en": [
-      "oyster mushroom"
-    ],
+    "en": [],
     "zh": [],
     "ja": [
       {
         "scrittura": "da-verificare",
-        "romaji": "Tamogi-take"
+        "romaji": "Tamogitake"
       }
     ]
   },
-  "notaTassonomica": "La varietà gialla citata come P. cornucopiae var. citrinopileatus o P. citrinopileatus (oltre 120 articoli) non è registrata come sinonimo: la relazione con la specie nominale va confermata con una fonte tassonomica, e gli studi che riguardano solo la varietà (ergotioneina e memoria nel topo, aminotioneina e BDNF, steroidi della varietà, β-1,6-glucano di un estratto indicato nel riassunto come di P. citrinopileatus, revisione sul fungo giallo) non sono attribuiti a questa scheda. Laccasi, peptidi, mannitolo, polisaccaridi e lectine sono composti o preparati e non equivalgono al fungo.",
+  "notaTassonomica": "La varietà gialla citata come P. cornucopiae var. citrinopileatus o P. citrinopileatus (oltre 120 articoli) non è registrata come sinonimo: la relazione con la specie nominale va confermata con una fonte tassonomica, e gli studi che riguardano solo la varietà (ergotioneina e memoria nel topo, aminotioneina e BDNF, steroidi della varietà, β-1,6-glucano di un estratto indicato nel riassunto come di P. citrinopileatus, revisione sul fungo giallo) non sono attribuiti a questa scheda. Laccasi, peptidi, mannitolo, polisaccaridi e lectine sono composti o preparati e non equivalgono al fungo. Il nome giapponese «Tamogitake» è usato in un'altra scheda per la varietà citrinopileatus: gli studi su ACE (hagiwara2005) e funzione cardiovascolare (sato2025) nominano P. cornucopiae e Tamogi-take e sono attribuiti qui, ma l'attribuzione alla specie nominale va confermata.",
   "fontiNota": [
-    "xu2018-33490488"
+    "xu2018-33490488",
+    "royse2002",
+    "royse2004"
   ],
-  "sintesi": "Fungo commestibile coltivato in Giappone («Tamogi-take»), Corea e Cina. Gli studi sono di provetta e di topo e ratto: il consumo prolungato nel topo mantiene funzione cardiaca e vascolare con l'età, un estratto acquoso riduce nel ratto il danno epatico da tetracloruro di carbonio e il diabete da alloxano, D-mannitolo e peptidi inibiscono in provetta l'enzima convertitore dell'angiotensina con effetto sulla pressione nel ratto iperteso, laccasi inibiscono la trascrittasi inversa di HIV-1 e cellule tumorali in provetta. Nessuno studio sull'uomo e nessun uso tradizionale trovato. Dato di sicurezza: un caso di asma professionale da spore.",
+  "sintesi": "Fungo commestibile coltivato in Giappone («Tamogi-take»), Corea e Cina. Gli studi sono di provetta e di topo e ratto: il consumo prolungato nel topo mantiene funzione cardiaca e vascolare con l'età, un estratto acquoso riduce nel ratto il danno epatico da tetracloruro di carbonio e il diabete da alloxano, D-mannitolo e peptidi inibiscono in provetta l'enzima convertitore dell'angiotensina con effetto sulla pressione nel ratto iperteso, laccasi inibiscono la trascrittasi inversa di HIV-1 e cellule tumorali in provetta. Nessuno studio sull'uomo attribuito alla specie e nessun uso tradizionale trovato. Dato di sicurezza: un caso di asma professionale da spore.",
   "ecologia": {
     "habitat": "Fungo commestibile coltivato; trovato in campo in Giappone; habitat selvatico e stagione non documentati nelle fonti lette.",
-    "substrato": "Coltivazione su paglia e gusci di cotone con paglia di frumento, su switchgrass e su residui di mais insilato.",
+    "substrato": "Coltivazione su paglia e gusci di cotone con paglia di frumento, su panico verga (Panicum virgatum) e su residui di mais insilato.",
     "distribuzione": "Diffuso in Corea, Cina e Giappone (indicazione generica in uno studio).",
-    "coltivazione": "Coltivazione commerciale nota; resa massima con inoculo del 3,75-5% e integrazione del substrato al 6% in uno studio; micelio in coltura liquida a 25,4 °C per 7,5 giorni."
+    "coltivazione": "Coltivazione commerciale nota; resa massima con inoculo del 3,75-5% e integrazione del substrato al 6% in uno studio."
   },
   "partiUsate": [
     {
@@ -45,7 +45,7 @@
   "tradizioni": [],
   "lacune": [
     "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) trovato; l'unico riferimento è il nome giapponese Tamogi-take di un fungo commestibile, senza uso medicinale documentato.",
-    "Studi sull'uomo: nessuno trovato.",
+    "Studi sull'uomo: nessuno attribuito alla specie; uno studio umano a doppio cieco su estratto di «Tamogitake» che non nomina la varietà non è attribuito né qui né in P. citrinopileatus.",
     "Oncologia: solo provetta (laccasi) e un lavoro in cellule sul danno renale da cisplatino; nessun dato su pazienti né su interazioni con chemioterapici nell'uomo.",
     "Sicurezza: nessuno studio di tossicità acuta o cronica; nessuna dose letale riportata.",
     "Nomi comuni in italiano e cinese: non confermati; scrittura giapponese in kana non confermata.",
@@ -109,11 +109,21 @@
         "fonti": [
           "wang2013-23294419"
         ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti dell'estratto metanolico (uridina, due ergostanoli, acido benzoico e altri)",
+        "classe": "Nucleosidi, steroli e acidi",
+        "note": "Dodici composti isolati; uridina, due ergostanoli e acido benzoico riducono al 80% del controllo (10 µM) il danno da cisplatino in cellule renali LLC-PK1 di suino.",
+        "fonti": [
+          "lee2017-28129885"
+        ],
+        "onco": true
       }
     ],
     "meccanismi": [
       {
-        "testo": "Il D-mannitolo inibisce in provetta l'enzima convertitore dell'angiotensina e abbassa la pressione nel ratto spontaneamente iperteso; un peptide purificato lo inibisce con CI50 0,46-1,14 mg/ml e un estratto acquoso a 600 mg/kg ha effetto antipertensivo nel ratto. Bersagli molecolari: enzima convertitore dell'angiotensina (ACE). Modello: provetta e animale (ratto; numero non riportato; mannitolo, peptidi ed estratto).",
+        "testo": "Il D-mannitolo inibisce in provetta l'enzima convertitore dell'angiotensina e abbassa la pressione nel ratto spontaneamente iperteso; due peptidi purificati lo inibiscono (CI50 0,46 e 1,14 mg/ml) e un estratto acquoso a 600 mg/kg ha effetto antipertensivo nel ratto. Bersagli molecolari: enzima convertitore dell'angiotensina (ACE). Modello: provetta e animale (ratto; numero non riportato; mannitolo, peptidi ed estratto).",
         "fonti": [
           "hagiwara2005",
           "jang2011-23140680"
@@ -139,7 +149,7 @@
         ]
       },
       {
-        "testo": "Quattro dei dodici composti isolati proteggono cellule renali LLC-PK1 dalla tossicità del cisplatino (80% del controllo a 10 µM) inibendo la via JNK-caspasi 3 (indicata dagli autori); non testato in vivo. Bersagli molecolari: JNK, caspasi 3 (vie indicate dagli autori; interazione diretta non dimostrata). Modello: provetta (composti isolati).",
+        "testo": "Quattro dei dodici composti isolati (uridina, due ergostanoli e acido benzoico) proteggono cellule renali LLC-PK1 dalla tossicità del cisplatino (80% del controllo a 10 µM) inibendo la via JNK-caspasi 3 (indicata dagli autori); non testato in vivo. Bersagli molecolari: JNK, caspasi 3 (vie indicate dagli autori; interazione diretta non dimostrata). Modello: provetta (composti isolati).",
         "fonti": [
           "lee2017-28129885"
         ],
@@ -233,12 +243,26 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza non documentata da studi clinici. Segnali: asma professionale da spore in un operaio, rischio di scambio con Omphalotus japonicus velenoso e, per i substrati contaminati, esposizione a cadmio; nessuna tossicità intrinseca emersa nei riassunti letti.",
+    "sintesi": "Sicurezza non documentata da studi clinici. Segnali: asma professionale da spore in un operaio e rischio di scambio con Omphalotus japonicus velenoso; nessuna tossicità intrinseca emersa nei riassunti letti.",
     "controindicazioni": [
       {
         "testo": "Chi lavora nella coltivazione o nella raccolta: rischio di asma professionale da spore.",
         "fonti": [
           "michils1991"
+        ]
+      },
+      {
+        "testo": "Rischio di scambio con Omphalotus japonicus (velenoso): uno studio ha usato la lipidomica per distinguere i due funghi; l'identificazione spetta a un micologo.",
+        "fonti": [
+          "yao2023"
+        ]
+      },
+      {
+        "testo": "Substrati contaminati da cadmio: studi di coltivazione su terreni inquinati con cadmio; il contenuto nel fungo non è riportato nei riassunti letti.",
+        "fonti": [
+          "liu2015-26139405",
+          "xu2021-33866290",
+          "wang2021-33472107"
         ]
       },
       {
@@ -279,10 +303,14 @@
       },
       {
         "testo": "Nessun effetto avverso dopo somministrazione orale riportato nei riassunti letti di topi e ratti; dosi e durata riportate solo in alcuni studi.",
-        "fonti": []
+        "fonti": [
+          "uzomba2024",
+          "elbohi2009",
+          "sato2025"
+        ]
       }
     ],
-    "note": "Rischio di scambio con Omphalotus japonicus velenoso: la lipidomica è stata studiata per distinguere i due funghi, e lo studio segnala il rischio di errore alimentare. In colture su substrati contaminati da cadmio il fungo è esposto al metallo (il contenuto nel fungo dipende dal substrato e non è riportato nei riassunti). Scheda senza dosi consigliate."
+    "note": "Rischi documentati: esposizione professionale alle spore, scambio con Omphalotus japonicus e substrati contaminati da cadmio (vedi controindicazioni). Scheda senza dosi consigliate."
   },
   "termini": [
     "metaboliti-fungini",

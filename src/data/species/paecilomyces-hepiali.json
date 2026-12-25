@@ -1,7 +1,7 @@
 {
   "nomeScientifico": "Paecilomyces hepiali",
   "autoreTassonomico": "Chen (da confermare)",
-  "famiglia": "da confermare (ordine Eurotiales secondo studi di genoma)",
+  "famiglia": "da confermare (Cordycipitaceae per Samsoniella in uno studio di genomi; per P. hepiali non confermata)",
   "sinonimi": [],
   "nomiComuni": {
     "it": [],
@@ -9,18 +9,20 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "I titoli recenti usano il nome Samsoniella hepiali: il ceppo 82-2 è l'olotipo di P. hepiali in uno studio e compare come S. hepiali nel confronto di genomi, ma nessun riassunto letto dichiara la sinonimia, quindi non è registrata come sinonimo e va confermata in una fonte tassonomica. «Cs-4» è una sigla di ceppo e di un prodotto: negli studi sul prodotto commerciale CordyMax Cs-4 il riassunto nomina solo «Cordyceps sinensis» e quei dati non sono attribuiti a questa specie. Il neotipo del 2015 è contestato in uno studio che non ho letto. Il fungo è un endoparassita dell'insetto ospite di Ophiocordyceps sinensis: i dati su O. sinensis non sono trasferiti. Il micelio di fermentazione, le spore, i polisaccaridi e gli esopolisaccaridi sono preparati diversi.",
+  "notaTassonomica": "I titoli recenti usano il nome Samsoniella hepiali: il ceppo 82-2 è l'olotipo di P. hepiali in uno studio e compare come S. hepiali nel confronto di genomi, ma nessun riassunto letto dichiara la sinonimia, quindi non è registrata come sinonimo e va confermata in una fonte tassonomica. «Cs-4» è una sigla di ceppo e di un prodotto: negli studi sul prodotto commerciale CordyMax Cs-4 il riassunto nomina solo «Cordyceps sinensis» e quei dati non sono attribuiti a questa specie. Il neotipo del 2015 è contestato in uno studio non letto (da verificare). Il fungo è un endoparassita dell'insetto ospite di Ophiocordyceps sinensis: i dati su O. sinensis non sono trasferiti. Il micelio di fermentazione, le spore, i polisaccaridi e gli esopolisaccaridi sono preparati diversi.",
   "fontiNota": [
     "dai2017",
     "lu2023-38132747",
     "yang2008-18664207",
     "yao2026",
-    "wang2010"
+    "wang2010",
+    "rao2019",
+    "tong2023"
   ],
-  "sintesi": "Fungo isolato da campioni di Ophiocordyceps sinensis (Yunnan, Qinghai, Sichuan), usato quasi sempre come micelio di fermentazione al posto del «cordyceps» naturale. È l'unica specie di questo gruppo con uno studio sull'uomo: un controllo randomizzato in doppio cieco su 79 adulti sani (1,68 g al giorno di estratto di micelio, 8 settimane) con aumento dell'attività delle cellule NK; il resto sono studi su topo e ratto (fibrosi epatica, colite, diabete, affaticamento, depressione) e di provetta (cellule tumorali). Nessuno studio clinico sul cancro. Uso tradizionale citato solo da fonti moderne.",
+  "sintesi": "Fungo isolato da campioni di Ophiocordyceps sinensis (Yunnan, Qinghai, Sichuan), usato quasi sempre come micelio di fermentazione al posto del «cordyceps» naturale. Ha un controllo randomizzato in doppio cieco su 79 adulti sani (1,68 g al giorno di estratto di micelio, 8 settimane) con aumento dell'attività delle cellule NK (esito di laboratorio, nessun esito clinico); il resto sono studi su topo e ratto (fibrosi epatica, colite, diabete, affaticamento, depressione) e di provetta (cellule tumorali). Nessuno studio clinico sul cancro. Uso tradizionale citato solo da fonti moderne.",
   "ecologia": {
     "habitat": "Isolato da campioni di Ophiocordyceps sinensis dell'altopiano tibetano e delle regioni di Yunnan, Qinghai e Sichuan; descritto come endoparassita della forma anamorfica del cordyceps in natura.",
-    "substrato": "Larve dell'insetto ospite Thitarodes armoricanus, che muoiono entro 4 giorni dall'infezione; rilevato anche in un ambiente di allevamento a terra.",
+    "substrato": "Larve dell'insetto ospite Thitarodes armoricanus, che muoiono entro 4 giorni dall'infezione secondo uno studio sul trascrittoma dell'ospite; il fungo è stato rilevato anche in un ambiente di allevamento a terra dell'insetto.",
     "distribuzione": "Altopiano tibetano, Yunnan, Qinghai, Sichuan.",
     "coltivazione": "Coltivato in fermentazione sommersa per produrre micelio, esopolisaccaridi e spore; le quantità di composti dipendono da ceppo e coltura."
   },
@@ -48,7 +50,7 @@
   "tradizioni": [
     {
       "tradizione": "mtc",
-      "sintesi": "Uno studio moderno presenta il ceppo Cs-4 come specie medicinale tonificante della medicina cinese, principale e più preziosa di O. sinensis, e un altro studio lo descrive come ampiamente usato al posto del cordyceps naturale; il riferimento a rinforzare il qi, tonificare lo yin e i reni è riportato per O. sinensis e la sua estensione a P. hepiali non è dimostrata. Nessun testo classico letto. Descrizione moderna, non indicazione d'uso.",
+      "sintesi": "Uno studio moderno presenta il ceppo Cs-4 (una sigla di ceppo, non una specie) come medicinale tonificante della medicina cinese, con la formula ambigua «la specie medicinale principale e più preziosa» di O. sinensis, e un altro studio lo descrive come ampiamente usato al posto del cordyceps naturale; il riferimento a rinforzare il qi, tonificare lo yin e i reni è riportato per O. sinensis e la sua estensione a P. hepiali non è dimostrata. Nessun testo classico letto. Descrizione moderna, non indicazione d'uso.",
       "usi": [],
       "fonti": [
         "yao2026",
@@ -112,7 +114,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "I polisaccaridi CSP-W riducono nel topo con fibrosi epatica da tetracloruro di carbonio e da dieta priva di metionina e colina le transaminasi e il collagene, abbassando TGF-β1, la fosforilazione di Smad2/3 e NLRP3, Caspase-1 e IL-1β; in cellule stellate LX2 stimolate con TGF-β1 le stesse vie sono ridotte. Bersagli molecolari: vie TGF-β1/Smad e NLRP3/Caspase-1 (indicate dagli autori; interazione diretta non dimostrata). Modello: provetta e animale (topo; dose e numero non riportati; polisaccaridi purificati).",
+        "testo": "I polisaccaridi CSP-W riducono nel topo con fibrosi epatica da tetracloruro di carbonio e da dieta priva di metionina e colina le transaminasi e il collagene, abbassando TGF-β1, la fosforilazione di Smad2/3 e NLRP3, caspasi-1 e IL-1β; in cellule stellate LX2 stimolate con TGF-β1 le stesse vie sono ridotte. Bersagli molecolari: vie TGF-β1/Smad e NLRP3/caspasi-1 (indicate dagli autori; interazione diretta non dimostrata). Modello: provetta e animale (topo; dose e numero non riportati; polisaccaridi purificati).",
         "fonti": [
           "yao2026"
         ]
@@ -132,16 +134,21 @@
         ]
       },
       {
-        "testo": "L'estratto acquoso e il micelio riducono nel ratto e nel topo diabetico (da dieta e streptozotocina) glicemia e danno renale e proteggono le cellule beta nel topo con diabete di tipo 1; nel ratto con stress cronico lieve imprevedibile migliorano il comportamento depressivo con variazioni di dopamina e serotonina. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia, indici renali, dopamina, serotonina. Modello: animale (topo e ratto; dose e numero non riportati; estratti).",
+        "testo": "L'estratto acquoso riduce nel ratto con diabete da dieta e streptozotocina glicemia e danno renale e il micelio protegge le cellule beta nel topo con diabete di tipo 1; nel ratto con stress cronico lieve imprevedibile migliora il comportamento depressivo con variazioni di dopamina e serotonina. Nessun bersaglio molecolare identificato; marcatori misurati: glicemia, indici renali, dopamina, serotonina. Modello: animale (topo e ratto; dose e numero non riportati; estratti).",
         "fonti": [
           "wang2016a",
-          "hu2020-31952583",
           "xiang2009",
           "wang2017-28849191"
         ]
       },
       {
-        "testo": "Estratti ed esopolisaccaridi riducono la vitalità di cellule A549 con apoptosi e di cellule HepG2, MCF-7 e HeLa; l'attività antitumorale in provetta varia molto tra quattro prodotti a base di cordyceps. Nessun bersaglio molecolare identificato; marcatori misurati: apoptosi, vitalità cellulare. Modello: provetta (estratti ed esopolisaccaridi).",
+        "testo": "Il polisaccaride purificato PHEA dal micelio di fermentazione, dato per 8 settimane al topo db/db, conferma attività ipoglicemizzante, ipolipemizzante e contro la nefropatia diabetica, regolando secondo gli autori il segnale NF-κB mediato da Nrf2. Bersagli molecolari: Nrf2, NF-κB (vie indicate dagli autori; interazione diretta non dimostrata). Modello: animale (topo db/db geneticamente diabetico; dose e numero non riportati; polisaccaride purificato).",
+        "fonti": [
+          "hu2020-31952583"
+        ]
+      },
+      {
+        "testo": "Estratti ed esopolisaccaridi riducono la vitalità di cellule A549 con apoptosi e di cellule HepG2, MCF-7 e HeLa; l'attività antitumorale in provetta varia molto tra quattro prodotti a base di cordyceps, e il prodotto C2 (di P. hepiali) ha attività più bassa. Nessun bersaglio molecolare identificato; marcatori misurati: apoptosi, vitalità cellulare. Modello: provetta (estratti ed esopolisaccaridi).",
         "fonti": [
           "thakur2011",
           "wu2014-24274500",
@@ -216,7 +223,7 @@
       {
         "area": "metabolico",
         "livello": "preclinica",
-        "sintesi": "Estratti riducono glicemia e danno renale nel ratto e nel topo diabetico e stimolano la lipolisi in provetta; nessun dato sull'uomo.",
+        "sintesi": "Estratti e polisaccaridi riducono glicemia e danno renale nel ratto e nel topo diabetico e stimolano la lipolisi in provetta; nessun dato sull'uomo.",
         "fonti": [
           "wang2016a",
           "hu2020-31952583",
@@ -255,16 +262,17 @@
       "Un solo controllo randomizzato, su adulti sani e con esito di laboratorio.",
       "Quasi tutti i dati su micelio di fermentazione, estratti o polisaccaridi, non sul fungo naturale.",
       "Dosi e numero di animali spesso non riportati.",
-      "Taxonomia e sigla Cs-4 da chiarire."
+      "Tassonomia e sigla Cs-4 da chiarire."
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza per l'uomo documentata solo da un controllo di 8 settimane su 79 adulti sani, che conclude che l'estratto è sicuro ma non dettaglia gli eventi avversi; nessuno studio di tossicità e nessun caso clinico.",
+    "sintesi": "Sicurezza per l'uomo non documentata: l'unico controllo (8 settimane, 79 adulti sani) dichiara il prodotto sicuro senza riportare gli eventi avversi nel riassunto; nessuno studio di tossicità e nessun caso clinico.",
     "controindicazioni": [
       {
-        "testo": "Persone con malattie autoimmuni o in terapia immunosoppressiva: nessun dato; gli effetti immunostimolanti osservati (cellule NK nell'uomo, macrofagi e cellule dendritiche in provetta) rendono prudente l'uso, ma non è documentato un danno.",
+        "testo": "Persone con malattie autoimmuni o in terapia immunosoppressiva: nessun dato; l'estratto ha aumentato l'attività delle cellule NK nell'uomo e i polisaccaridi extracellulari hanno aumentato indici immunitari nel topo, quindi l'uso è prudente; in provetta gli effetti riportati sono invece antinfiammatori (macrofagi) e tollerogeni (cellule dendritiche); un danno non è documentato.",
         "fonti": [
           "jung2019",
+          "tian2024",
           "park2015",
           "zhang2008"
         ]
@@ -292,7 +300,7 @@
         ]
       }
     ],
-    "note": "Rischio di confusione con Ophiocordyceps sinensis, di cui è endoparassita (la ITS differisce di circa il 72% da quella di Hirsutella sinensis) e con prodotti «Cs-4» che riportano solo «Cordyceps sinensis». Scheda senza dosi consigliate."
+    "note": "Rischio di confusione con Ophiocordyceps sinensis, di cui è endoparassita (la sequenza ITS di Hirsutella sinensis ha solo circa il 72% di identità con quella di P. hepiali) e con prodotti «Cs-4» che riportano solo «Cordyceps sinensis». Scheda senza dosi consigliate."
   },
   "termini": [
     "polisaccaridi",

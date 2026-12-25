@@ -41669,5 +41669,85 @@
     "pmid": "1756849",
     "verifica": "pubmed",
     "id": "michils1991"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Rao Z, Cao L, Wu H, Qiu X, Liu G, Han R. Comparative Transcriptome Analysis of Thitarodes Armoricanus in Response to the Entomopathogenic Fungi Paecilomyces Hepiali and Ophiocordyceps Sinensis. Insects. 2019;11(1).",
+    "anno": "2019",
+    "doi": "10.3390/insects11010004",
+    "pmid": "31861642",
+    "verifica": "pubmed",
+    "id": "rao2019"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Tong C, Li T, Luo S, Chen R, Chen S, Wei J, et al. Detection of the pathogenic fungus Cordyceps farinosa in the Thitarodes armoricanus soil-rearing environment based on nucleic acid targets. Can J Microbiol. 2023;69(3):136-145.",
+    "anno": "2023",
+    "doi": "10.1139/cjm-2022-0165",
+    "pmid": "36638365",
+    "verifica": "pubmed",
+    "id": "tong2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Yao J, Zhou L, Hu Y, et al. Combining Untargeted Lipidomics Analysis and Chemometrics to Identify the Edible and Poisonous Mushrooms (Pleurotus cornucopiae vs Omphalotus japonicus). J Agric Food Chem. 2023;71:8220-8229.",
+    "anno": "2023",
+    "doi": "10.1021/acs.jafc.3c01530",
+    "pmid": "37199443",
+    "verifica": "pubmed",
+    "id": "yao2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Liu H, Guo S, Jia Z, et al. Alleviating the toxicity of heavy metals by combined amendments in cultivated bag of Pleurotus cornucopiae. Environ Sci Pollut Res Int. 2015;22:17182-91.",
+    "anno": "2015",
+    "doi": "10.1007/s11356-015-4941-5",
+    "pmid": "26139405",
+    "verifica": "pubmed",
+    "id": "liu2015-26139405"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Xu F, Chen P, Li H, et al. Comparative transcriptome analysis reveals the differential response to cadmium stress of two Pleurotus fungi: Pleurotus cornucopiae and Pleurotus ostreatus. J Hazard Mater. 2021;416:125814.",
+    "anno": "2021",
+    "doi": "10.1016/j.jhazmat.2021.125814",
+    "pmid": "33866290",
+    "verifica": "pubmed",
+    "id": "xu2021-33866290"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Wang Y, Wang X, Lan W, et al. Impacts and tolerance responses of Coprinus comatus and Pleurotus cornucopiae on cadmium contaminated soil. Ecotoxicol Environ Saf. 2021;211:111929.",
+    "anno": "2021",
+    "doi": "10.1016/j.ecoenv.2021.111929",
+    "pmid": "33472107",
+    "verifica": "pubmed",
+    "id": "wang2021-33472107"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Royse DJ. Influence of spawn rate and commercial delayed release nutrient levels on Pleurotus cornucopiae (oyster mushroom) yield, size, and time to production. Appl Microbiol Biotechnol. 2002;58:527-31.",
+    "anno": "2002",
+    "doi": "10.1007/s00253-001-0915-2",
+    "pmid": "11954801",
+    "verifica": "pubmed",
+    "id": "royse2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Royse DJ, Rhodes TW, Ohga S, Sanchez JE. Yield, mushroom size and time to production of Pleurotus cornucopiae (oyster mushroom) grown on switch grass substrate spawned and supplemented at various rates. Bioresour Technol. 2004;91:85-91.",
+    "anno": "2004",
+    "doi": "10.1016/s0960-8524(03)00151-2",
+    "pmid": "14585625",
+    "verifica": "pubmed",
+    "id": "royse2004"
   }
 ]

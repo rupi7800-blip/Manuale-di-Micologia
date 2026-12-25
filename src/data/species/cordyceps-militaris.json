@@ -161,13 +161,6 @@
       },
       {
         "tipo": "umano",
-        "sintesi": "Studio randomizzato in doppio cieco su 79 adulti sani: 1,68 g/die di estratto di micelio (nominato Paecilomyces hepiali) per 8 settimane; attività citotossica NK aumentata del 38,8% rispetto al placebo.",
-        "fonti": [
-          "jung2019"
-        ]
-      },
-      {
-        "tipo": "umano",
         "sintesi": "Studio crossover su 12 giovani uomini: 1 g di estratto standardizzato 30 minuti prima di un test a esaurimento. Tempo di reazione più rapido e consumo di ossigeno a riposo più alto; nessun effetto sul picco. Campione piccolo.",
         "fonti": [
           "farzan2026"
@@ -207,10 +200,9 @@
       {
         "area": "immunita",
         "livello": "clinica-preliminare",
-        "sintesi": "Due piccoli studi randomizzati su volontari sani mostrano maggiore attività NK dopo 8 settimane; gli effetti clinici sul rischio di infezioni non sono stati misurati.",
+        "sintesi": "Un piccolo studio randomizzato su volontari sani mostra maggiore attività NK dopo 8 settimane; gli effetti clinici sul rischio di infezioni non sono stati misurati.",
         "fonti": [
-          "ontawong2024",
-          "jung2019"
+          "ontawong2024"
         ]
       },
       {

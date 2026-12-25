@@ -1,6 +1,6 @@
 {
   "nomeScientifico": "Phellinus rimosus",
-  "autoreTassonomico": "(Berk.) Pilat (dai titoli degli studi; da confermare)",
+  "autoreTassonomico": "(Berk.) Pilát (dai titoli degli studi; da confermare)",
   "famiglia": "da confermare (Hymenochaetaceae per il genere Fulvifomes in uno studio; per P. rimosus non confermata)",
   "sinonimi": [],
   "nomiComuni": {
@@ -15,9 +15,9 @@
   "fontiNota": [
     "hattori2022"
   ],
-  "sintesi": "Poliporo lignicolo dell'India meridionale (Kerala), studiato soprattutto da un solo gruppo di ricerca indiano. Gli studi sono di provetta, topo e ratto: estratti e un complesso polisaccaride-proteina (PPC-Pr) con effetti antiossidante, antinfiammatorio, ipoglicemizzante e ipolipemizzante, tumori sperimentali, radioprotezione e protezione dal danno renale da cisplatino. Nessuno studio sull'uomo. L'unico riferimento tradizionale è un impiego tribale per gli orecchioni nel Kerala citato da uno studio moderno. L'identità della specie negli studi è da verificare.",
+  "sintesi": "Poliporo lignicolo raccolto in Kerala (India) negli studi, studiato soprattutto da un solo gruppo di ricerca indiano. Gli studi sono di provetta, topo e ratto: estratti e un complesso polisaccaride-proteina (PPC-Pr) con effetti antiossidante, antinfiammatorio, ipoglicemizzante e ipolipemizzante, tumori sperimentali, radioprotezione e protezione dal danno renale da cisplatino. Nessuno studio sull'uomo. L'unico riferimento tradizionale è un impiego tribale per gli orecchioni nel Kerala citato da uno studio moderno. L'identità della specie negli studi è da verificare.",
   "ecologia": {
-    "habitat": "Poliporo lignicolo; descritto come specie ospite-specifica e parassita; la pianta ospite non è indicata nei riassunti letti.",
+    "habitat": "Poliporo lignicolo; la pianta ospite non è indicata nei riassunti letti.",
     "substrato": "Legno.",
     "distribuzione": "Raccolte citate in India meridionale (Kerala); studi in altri paesi non attribuiti con certezza alla specie.",
     "coltivazione": "Non documentata nelle fonti lette."
@@ -140,7 +140,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Ratto diabetico (streptozotocina, alloxano) e iperlipidemico: estratto a 50 e 250 mg/kg che migliora glicemia, lipidi e danno renale; numero di animali non riportato.",
+        "sintesi": "Ratto diabetico (streptozotocina, alloxano) e iperlipidemico: estratto (50 e 250 mg/kg negli studi sul diabete; dose non riportata in quello sull'iperlipidemia) che migliora glicemia, lipidi e danno renale; numero di animali non riportato.",
         "fonti": [
           "rony2015",
           "rony2017",
@@ -253,12 +253,14 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico, nessun caso clinico. Dati solo da provetta, topo e ratto con dosi di 1-250 mg/kg; nel test di Ames l'estratto non è tossico per i batteri.",
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico, nessun caso clinico. Dati solo da provetta, topo e ratto con dosi di 5-250 mg/kg; nel test di Ames l'estratto non è tossico per i batteri.",
     "controindicazioni": [
       {
-        "testo": "Chi è in terapia oncologica (cisplatino o radioterapia): nessun dato nell'uomo; nel topo l'estratto non interferisce con l'efficacia del cisplatino secondo il riassunto, ma non basta per escludere interazioni.",
+        "testo": "Chi è in terapia oncologica (cisplatino o radioterapia): nessun dato nell'uomo; nel topo l'estratto non interferisce con l'efficacia antitumorale del cisplatino secondo il riassunto e il PPC-Pr protegge i tessuti dalla radiazione, ma non è stato studiato se questa protezione cambi la risposta del tumore alle radiazioni.",
         "fonti": [
-          "ajith2002"
+          "ajith2002",
+          "joseph2011",
+          "joseph2012"
         ],
         "onco": true
       },
