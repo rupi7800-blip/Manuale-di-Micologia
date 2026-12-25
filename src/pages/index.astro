@@ -9,6 +9,9 @@ const usati = {
   forme: new Set(tutteLeSpecie.flatMap((s) => s.forme)),
   evidenze: new Set(tutteLeSpecie.map(evidenzaMassima)),
 };
+// Specie con almeno uno studio sull'uomo nella scheda (tipo «umano»).
+const haStudiUomo = (s: (typeof tutteLeSpecie)[number]) => s.ricerca.studi.some((x) => x.tipo === 'umano');
+const conUomo = tutteLeSpecie.filter(haStudiUomo).length;
 const opzioni = <T extends Record<string, unknown>>(oggetto: T, usate: Set<string>, nome: (k: string) => string) =>
   Object.keys(oggetto).filter((k) => usate.has(k)).map((k) => ({ valore: k, nome: nome(k) }));
 
@@ -35,9 +38,12 @@ const documenti = tutteLeSpecie.map((s) => ({
   <p class="sottotitolo">Schede su specie riconosciute o storicamente documentate. Per ogni uso e proprietà sono indicate le fonti: i testi classici da una parte, la letteratura scientifica moderna dall'altra.</p>
   <div class="avviso" role="note"><strong>Uso informativo.</strong> Questo manuale non è un consiglio medico e non sostituisce il parere di un professionista sanitario. Non sospendere né sostituire terapie prescritte.</div>
 
-  <form class="ricerca" role="search" onsubmit="return false">
+  <form class="ricerca" role="search" id="modulo-ricerca">
     <label class="sr" for="q">Cerca nel manuale</label>
-    <input id="q" class="campo-ricerca" type="search" placeholder="Cerca: reishi, ganoderma, erinacine, tosse, 灵芝, beta-glucani…" autocomplete="off" />
+    <div class="riga-cerca">
+      <input id="q" class="campo-ricerca" type="search" placeholder="Cerca: reishi, ganoderma, erinacine, tosse, 灵芝, beta-glucani…" autocomplete="off" />
+      <button type="submit" class="btn-cerca">Cerca</button>
+    </div>
     <div class="filtri">
       {filtri.map((f) => (
         <label>{f.etichetta}
@@ -47,7 +53,15 @@ const documenti = tutteLeSpecie.map((s) => ({
           </select>
         </label>
       ))}
+      <label>Studi sull'uomo
+        <select data-filtro="umano">
+          <option value="">Tutte</option>
+          <option value="si">Con studi sull'uomo ({conUomo})</option>
+          <option value="no">Senza studi sull'uomo</option>
+        </select>
+      </label>
     </div>
+    <p class="nota-cerca">Il risultato compare solo dopo aver premuto «Cerca» (o Invio): vale per il testo e per i filtri.</p>
     <div class="conteggio">
       <span id="conteggio" aria-live="polite">{tutteLeSpecie.length} specie</span>
       <button type="button" class="btn-reset" id="reset" hidden>Azzera ricerca e filtri</button>
@@ -61,7 +75,8 @@ const documenti = tutteLeSpecie.map((s) => ({
         data-tradizione={s.tradizioni.map((t) => t.tradizione).join(' ')}
         data-area={areeDi(s).join(' ')}
         data-forma={s.forme.join(' ')}
-        data-evidenza={evidenzaMassima(s)}>
+        data-evidenza={evidenzaMassima(s)}
+        data-umano={haStudiUomo(s) ? 'si' : 'no'}>
         <h2><a href={base(`specie/${s.slug}/`)}><i class="nome-sci">{s.nomeScientifico}</i></a></h2>
         <div class="nome-comune">{s.nomiComuni.it.slice(0, 3).join(' · ')}{s.nomiComuni.zh[0] ? ` · ${s.nomiComuni.zh[0].hanzi}` : ''}</div>
         <p>{s.sintesi.split('. ')[0]}.</p>
@@ -96,14 +111,19 @@ const documenti = tutteLeSpecie.map((s) => ({
     const reset = document.getElementById('reset')!;
     const totale = schede.length;
 
+    function leggiStato() {
+      return { q: campo.value.trim(), filtri: Object.fromEntries(selezioni.map((s) => [s.dataset.filtro!, s.value])) };
+    }
+
     function aggiorna() {
-      const q = campo.value.trim();
+      const { q, filtri } = leggiStato();
       const trovati = q ? new Set(ms.search(q).map((r) => String(r.id))) : null;
       let visibili = 0;
       for (const s of schede) {
         let ok = !trovati || trovati.has(s.dataset.slug!);
         for (const sel of selezioni) {
-          if (sel.value && !(s.dataset[sel.dataset.filtro!] ?? '').split(' ').includes(sel.value)) ok = false;
+          const v = filtri[sel.dataset.filtro!];
+          if (v && !(s.dataset[sel.dataset.filtro!] ?? '').split(' ').includes(v)) ok = false;
         }
         s.hidden = !ok;
         if (ok) visibili++;
@@ -112,14 +132,40 @@ const documenti = tutteLeSpecie.map((s) => ({
       vuoto.hidden = visibili !== 0;
       reset.hidden = !q && selezioni.every((s) => !s.value);
     }
-    campo.addEventListener('input', aggiorna);
-    selezioni.forEach((s) => s.addEventListener('change', aggiorna));
-    reset.addEventListener('click', () => { campo.value = ''; selezioni.forEach((s) => (s.value = '')); aggiorna(); campo.focus(); });
 
-    // Permette link come /?q=erinacine dal glossario.
-    const p = new URLSearchParams(location.search);
-    if (p.get('q')) campo.value = p.get('q')!;
-    for (const sel of selezioni) { const val = p.get(sel.dataset.filtro!); if (val) sel.value = val; }
-    aggiorna();
+    // Lo stato della ricerca vive nell'indirizzo della pagina: con «indietro» si torna al risultato.
+    function salvaStato() {
+      const { q, filtri } = leggiStato();
+      const p = new URLSearchParams();
+      if (q) p.set('q', q);
+      for (const [k, v] of Object.entries(filtri)) if (v) p.set(k, v);
+      const url = location.pathname + (p.toString() ? `?${p}` : '');
+      history.replaceState({ y: window.scrollY }, '', url);
+    }
+
+    function cerca() { aggiorna(); salvaStato(); }
+
+    document.getElementById('modulo-ricerca')!.addEventListener('submit', (e) => { e.preventDefault(); cerca(); });
+    reset.addEventListener('click', () => { campo.value = ''; selezioni.forEach((s) => (s.value = '')); cerca(); campo.focus(); });
+
+    // Ricorda la posizione di scorrimento nella voce di cronologia corrente.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    let attesa: number | undefined;
+    window.addEventListener('scroll', () => {
+      window.clearTimeout(attesa);
+      attesa = window.setTimeout(() => history.replaceState({ y: window.scrollY }, '', location.href), 150);
+    }, { passive: true });
+
+    // Ripristino all'apertura (anche con «indietro») e link come /?q=erinacine dal glossario.
+    function ripristina() {
+      const p = new URLSearchParams(location.search);
+      campo.value = p.get('q') ?? '';
+      for (const sel of selezioni) sel.value = p.get(sel.dataset.filtro!) ?? '';
+      aggiorna();
+      const y = history.state && typeof history.state.y === 'number' ? history.state.y : 0;
+      if (y) requestAnimationFrame(() => window.scrollTo(0, y));
+    }
+    ripristina();
+    window.addEventListener('pageshow', (e) => { if (e.persisted) ripristina(); });
   </script>
 </Base>

@@ -70,6 +70,11 @@ footer.piede { border-top: 1px solid var(--linea); color: var(--tenue); font-siz
 .filtri label { font-size: .8rem; color: var(--tenue); display: grid; gap: .2rem; }
 select { font: inherit; padding: .5rem .6rem; border-radius: 10px; border: 1.5px solid var(--linea); background: var(--scheda); color: inherit; }
 .conteggio { color: var(--tenue); font-size: .9rem; display: flex; justify-content: space-between; align-items: center; }
+.riga-cerca { display: flex; gap: .5rem; }
+.riga-cerca .campo-ricerca { flex: 1; min-width: 0; }
+.btn-cerca { font: inherit; font-weight: 600; padding: .75rem 1.4rem; border-radius: 999px; border: 0; background: var(--foresta); color: #fff; cursor: pointer; }
+.btn-cerca:hover { filter: brightness(1.1); }
+.nota-cerca { margin: 0; font-size: .8rem; color: var(--tenue); }
 .btn-reset { font: inherit; background: none; border: 0; color: var(--foresta); text-decoration: underline; cursor: pointer; }
 .griglia { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); padding: 0; list-style: none; margin: 1rem 0; }
 .scheda {
