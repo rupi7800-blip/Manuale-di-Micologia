@@ -1,0 +1,293 @@
+{
+  "nomeScientifico": "Macrocybe gigantea",
+  "autoreTassonomico": "(Massee) Pegler & Lodge",
+  "famiglia": "da confermare",
+  "sinonimi": [
+    {
+      "nome": "Tricholoma giganteum",
+      "nota": "Nome usato in molti studi cinesi, indiani e coreani (e in giapponese «niohshimeji»); la sinonimia va confermata: un genoma che considera Macrocybe un genere distinto da Tricholoma è stato ritirato."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "giant mushroom",
+      "pantropical mushroom"
+    ],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "da-verificare",
+        "romaji": "niohshimeji"
+      }
+    ]
+  },
+  "notaTassonomica": "Gli studi sono pubblicati sia come Tricholoma giganteum sia come Macrocybe gigantea: i dati sono attribuiti a questa scheda dove il nome compare nel titolo o nel riassunto. Leucopaxillus giganteus è un'altra specie, non un sinonimo. Il genoma assemblato nel 2021 è stato ritirato (avviso di ritiro del 2024) e non è usato come base tassonomica. Una fonte la definisce saprofita e un'altra la usa come ectomicorrizica su Quercus: la contraddizione non è risolta. Peptidi, proteine, laccasi ed estratti sono preparati e non equivalgono al fungo.",
+  "fontiNota": [
+    "kui2021",
+    "ghosh2022",
+    "malekzadeh2025"
+  ],
+  "sintesi": "Grande fungo commestibile pantropicale, consumato localmente nello Yunnan (Cina) e dalle popolazioni del Manipur (India), noto in Giappone come «niohshimeji». Gli studi sono di provetta e di topo e ratto: polisaccaridi attivi contro il sarcoma 180 nel topo, frazione con effetto apoptotico sul carcinoma ascitico di Ehrlich, estratto etanolico nel ratto con steatosi epatica, peptide inibitore dell'ACE nel ratto iperteso, proteine con inibizione della trascrittasi inversa di HIV-1 in provetta. Nessuno studio sull'uomo e nessun uso medicinale tradizionale riscontrato. Dato di sicurezza: accumula mercurio nei raccolti selvatici.",
+  "ecologia": {
+    "habitat": "Fungo pantropicale, raccolto in natura e coltivato; definito specie commestibile rara ad alta temperatura.",
+    "substrato": "Descritto come saprofita; una fonte lo usa come ectomicorrizico su Quercus (contraddizione non risolta).",
+    "distribuzione": "Pantropicale; negli studi letti: Yunnan (Cina), India (Manipur, Gange occidentale), Pakistan.",
+    "coltivazione": "Coltivabile; ceppi studiati e coltivazione con luce controllata."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Estratti etanolici, polisaccaridi, peptidi e proteine."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo alimentare consumato dalle popolazioni tribali del Manipur e importante nello Yunnan, dove si raccoglie in natura; funghi di questo tipo sono citati nel folklore della popolazione Santal (India) senza forma d'uso; uno studio lo descrive genericamente come rimedio casalingo in Asia. Nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto; nessuna preparazione né dose. Descrizione moderna, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "khumlianlal2022",
+        "wiejak2014",
+        "mallick2014",
+        "lee2004-15165718"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico trovato; l'uso è alimentare locale e le fonti sono moderne.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Oncologia: solo topo (sarcoma 180 e carcinoma ascitico di Ehrlich) con dosi e numero non riportati; nessun dato su pazienti né su interazioni con chemioterapici.",
+    "Sicurezza: nessuno studio di tossicità; la valutazione del rischio da mercurio non ha il risultato nel riassunto.",
+    "Nomi comuni in italiano e cinese; scrittura giapponese e famiglia: non confermati.",
+    "Dosi e numero di animali non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteroglicani antitumorali (frazioni FIo-a, FA-1, FII-1, FIII-1-b, FIII-2)",
+        "classe": "Polisaccaridi",
+        "note": "Dalle fruttificazioni; 24 frazioni testate contro il sarcoma 180 nel topo, alcune attive; alcuni prodotti di degradazione di Smith più attivi degli originali.",
+        "fonti": [
+          "mizuno1995",
+          "mizuno1996"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi idrosolubili (HWP, CAP, HAP)",
+        "classe": "Polisaccaridi",
+        "note": "Glucosio, galattosio, mannosio, xilosio; HWP con la migliore attività antiossidante in provetta.",
+        "fonti": [
+          "khatua2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Tripeptide Gly-Glu-Pro",
+        "classe": "Peptide",
+        "note": "Inibitore dell'enzima convertitore dell'angiotensina; effetto antipertensivo nel ratto spontaneamente iperteso a 1 mg/kg.",
+        "fonti": [
+          "lee2004-15165718"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Trichogin",
+        "classe": "Proteina antifungina",
+        "note": "Dai corpi fruttiferi freschi; inibisce la trascrittasi inversa di HIV-1 (CI50 83 nM) e funghi fitopatogeni.",
+        "fonti": [
+          "guo2005"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Laccasi (circa 43 kDa)",
+        "classe": "Enzima",
+        "note": "Inibisce la trascrittasi inversa di HIV-1 (CI50 2,2 µM) in provetta.",
+        "fonti": [
+          "wang2004-14766229"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Ergosterolo e acido linoleico",
+        "classe": "Steroli e acidi grassi",
+        "note": "Isolati dall'estratto; l'ergosterolo riduce i trigliceridi in cellule HepG2 con steatosi, l'acido linoleico no.",
+        "fonti": [
+          "kumar2022"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acidi fenolici (acido gallico 847,9 µg/g nel ceppo MA2)",
+        "classe": "Fenoli",
+        "note": "Fenoli totali 915,8 µg/g; dato analitico.",
+        "fonti": [
+          "gaur2017"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Polisaccaridi dalle fruttificazioni sono attivi nel topo contro il sarcoma 180 solido; la frazione Fa su carcinoma ascitico di Ehrlich induce apoptosi con coinvolgimento di p53 e Bax (indicati dagli autori). Bersagli molecolari: p53, Bax (indicati dagli autori; interazione diretta non dimostrata). Modello: animale (topo; dosi e numero non riportati; polisaccaridi e frazione).",
+        "fonti": [
+          "mizuno1995",
+          "mizuno1996",
+          "chatterjee2013-22684905"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il tripeptide Gly-Glu-Pro inibisce l'enzima convertitore dell'angiotensina e riduce la pressione nel ratto spontaneamente iperteso (1 mg/kg). Bersagli molecolari: enzima convertitore dell'angiotensina (ACE). Modello: provetta e animale (ratto; numero non riportato; peptide purificato).",
+        "fonti": [
+          "lee2004-15165718"
+        ]
+      },
+      {
+        "testo": "Trichogin (CI50 83 nM) e una laccasi (CI50 2,2 µM) inibiscono la trascrittasi inversa di HIV-1 in provetta. Bersagli molecolari: trascrittasi inversa di HIV-1. Modello: provetta (proteine purificate).",
+        "fonti": [
+          "guo2005",
+          "wang2004-14766229"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico standardizzato a 200 mg/kg normalizza nel ratto con steatosi epatica non alcolica (dieta grassa e fruttosio) peso epatico, lipidi sierici e biochimica; l'ergosterolo riduce i trigliceridi in cellule HepG2 con steatosi. Nessun bersaglio molecolare identificato; marcatori misurati: lipidi sierici, trigliceridi intracellulari. Modello: provetta e animale (ratto; numero non riportato).",
+        "fonti": [
+          "govindaraj2016",
+          "kumar2022"
+        ]
+      },
+      {
+        "testo": "Estratti attivi contro promastigoti e amastigoti di Leishmania donovani con apoptosi e rilascio di NO e IL-12 in macrofagi murini; estratto etanolico antiossidante e stabilizzante dell'olio di girasole. Nessun bersaglio molecolare identificato; marcatori misurati: NO, IL-12, perossidazione. Modello: provetta (estratti).",
+        "fonti": [
+          "mallick2014",
+          "ghafoor2023-37585319"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo: polisaccaridi dalle fruttificazioni attivi contro il sarcoma 180 solido; frazione Fa su carcinoma ascitico di Ehrlich con apoptosi; dosi e numero non riportati.",
+        "fonti": [
+          "mizuno1995",
+          "mizuno1996",
+          "chatterjee2013-22684905"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto con steatosi epatica non alcolica: estratto etanolico a 200 mg/kg normalizza peso epatico e lipidi sierici; numero non riportato.",
+        "fonti": [
+          "govindaraj2016"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto spontaneamente iperteso: il tripeptide Gly-Glu-Pro a 1 mg/kg ha effetto antipertensivo.",
+        "fonti": [
+          "lee2004-15165718"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Proteine e laccasi con inibizione della trascrittasi inversa di HIV-1; estratti con attività antiossidante, antibatterica e antileishmaniosi; ergosterolo su cellule HepG2.",
+        "fonti": [
+          "guo2005",
+          "wang2004-14766229",
+          "khatua2016",
+          "mallick2014",
+          "kumar2022"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sui funghi «milky» (Calocybe indica, Macrocybe gigantea, M. crassa, M. lobayensis): valore nutrizionale e attività biologiche, con dati ancora limitati sui componenti attivi.",
+        "fonti": [
+          "ghosh2022"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi riducono il sarcoma 180 e una frazione induce apoptosi su carcinoma di Ehrlich nel topo; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "mizuno1995",
+          "mizuno1996",
+          "chatterjee2013-22684905"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "L'estratto etanolico migliora il quadro nel ratto con steatosi epatica; nessun dato sull'uomo.",
+        "fonti": [
+          "govindaraj2016",
+          "kumar2022"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Il tripeptide riduce la pressione nel ratto iperteso; è un peptide purificato, non il fungo; nessun dato sull'uomo.",
+        "fonti": [
+          "lee2004-15165718"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati su polisaccaridi, peptidi, proteine o estratti, non sul fungo consumato.",
+      "Dosi e numero di animali non riportati.",
+      "Sinonimia con Tricholoma giganteum da confermare."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico né di tossicità. È un alimento locale, ma il consumo non è uno studio di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Accumulo di mercurio: la specie bioconcentra il mercurio (fattore di bioconcentrazione 4,8-24 nei cappelli); nei raccolti selvatici 0,48-1,78 mg/kg di sostanza secca nei cappelli, 0,37 e 0,25 mg/kg negli esemplari coltivati; gli autori valutano il rischio per i consumatori, ma il risultato non è nel riassunto.",
+        "fonti": [
+          "wiejak2014"
+        ]
+      },
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie.",
+        "fonti": [],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso umano riportato nei riassunti letti. Radioattività: 137Cs basso (mediana 4,5 Bq/kg nei cappelli e 5,4 Bq/kg nei gambi), dose annua stimata inferiore a 0,01 µSv per il consumo locale.",
+        "fonti": [
+          "falandysz2015-26061207"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio: Leucopaxillus giganteus è un'altra specie e il genere Tricholoma richiede identificazione da un micologo. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "metaboliti-fungini",
+    "steroli",
+    "fenoli"
+  ],
+  "slug": "macrocybe-gigantea"
+}

@@ -1,0 +1,325 @@
+{
+  "nomeScientifico": "Ganoderma leucocontextum",
+  "autoreTassonomico": "T.H. Li, W.Q. Deng, M. Wang & H.P. Hu (da confermare con la descrizione originale)",
+  "famiglia": "Ganodermataceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "white Ganoderma"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "La grafia «leucocontexum» in uno studio è un errore di scrittura. «Lingzhi» in uno studio sul genere indica il genere Ganoderma e non questa specie. Triterpenoidi, polisaccaridi, proteine ricombinanti (FIP-gle2) e il composto GL22 (isolato da funghi Ganoderma) sono preparati o composti purificati e non equivalgono al fungo; per un riassunto sui reni l'uso per il «qi renale» è attribuito a G. lucidum e non è trasferito a questa specie.",
+  "fontiNota": [
+    "liu2021-34586388",
+    "weiye2024",
+    "peng2024-38397591"
+  ],
+  "sintesi": "Fungo dell'altopiano tibetano (Tibet, Qinghai, Yunnan), detto «white Ganoderma», incluso nella farmacopea tibetana secondo studi moderni. Gli studi sono di provetta e di topo: triterpenoidi lanostanici che inibiscono HMG-CoA reduttasi e α-glucosidasi e hanno citotossicità su linee tumorali, ganoderiolo F che blocca CDK4/CDK6 e riduce un tumore di mammella nel topo, estratti che riducono lesioni polmonari da silice e renali da cadmio, triterpenoidi che migliorano un modello murino di Alzheimer, polisaccaridi immunomodulanti. Unico dato di sicurezza: tossicità acuta e subacuta dell'estratto alcolico in roditori senza effetti significativi. Nessuno studio sull'uomo.",
+  "ecologia": {
+    "habitat": "Altopiano tibetano e zone ad alta quota; le popolazioni selvatiche sono prevalentemente in alta quota.",
+    "substrato": "In coltura: miscele di legno di alberi da frutto, bagassa, legno di quercia e gusci di semi di cotone; coltivazione con terra di copertura.",
+    "distribuzione": "Tibet e altopiano Qinghai-Tibet; Yunnan e Kangding (origine dei ceppi studiati).",
+    "coltivazione": "Coltivata in sacchetti con substrato di legno; la composizione dei corpi fruttiferi varia con il substrato."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di triterpenoidi e polisaccaridi; estratti etanolici o alcolici."
+    },
+    {
+      "parte": "Spore",
+      "nota": "Fonte di un polisaccaride (GLSP-A1)."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico",
+    "spore"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "tibetana",
+      "sintesi": "Studi moderni riportano che il fungo è incluso nella farmacopea tibetana per ridurre l'infiammazione e proteggere il polmone, e che la medicina tradizionale della Regione Autonoma del Tibet lo usa come antiipossia e per la tosse, l'asma e il rafforzamento del corpo, descrivendolo come erba d'altopiano che «nutre i nervi» e allunga la vita; il testo della farmacopea non è stato letto e preparazione, dose, natura e sapore non sono riportati. Descrizione moderna, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "qian2026-41109535",
+        "qi2024",
+        "deng2023"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto; il riferimento tibetano è citato da fonti moderne e va confermato sulla fonte primaria.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Oncologia: solo provetta e topo (tumori 4T1 e xenotrapianto di fegato con composti purificati); nessun dato su pazienti; nessun dato su interazioni con chemioterapici.",
+    "Sicurezza: unico dato la tossicità acuta e subacuta dell'estratto alcolico nei roditori; nessun dato sull'uomo o su interazioni con farmaci.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati. Autore e anno di descrizione da confermare.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi lanostanici (leucocontextine A-R, ganoleucoine, ganoleucocontine)",
+        "classe": "Triterpenoidi",
+        "note": "Classe più studiata, dal corpo fruttifero; inibiscono in provetta HMG-CoA reduttasi (CI50 8,68-10,2 µM per tre composti) e α-glucosidasi; citotossicità su linee tumorali con CI50 da circa 10 a 47 µM.",
+        "fonti": [
+          "zhao2016b",
+          "zhao2016-26687559",
+          "wang2015-26287401",
+          "zhang2018-30145334",
+          "dong2025-40547656",
+          "fu2026-42381594"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Ganoderiolo F",
+        "classe": "Triterpenoide",
+        "note": "Purificato dal fungo; blocca il ciclo cellulare tramite CDK4/CDK6 in cellule di mammella MDA-MB-231 e riduce la crescita del tumore 4T1 nel topo.",
+        "fonti": [
+          "li2019-31544588"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "GL22 (triterpene isolato da funghi Ganoderma)",
+        "classe": "Triterpene",
+        "note": "Induce morte cellulare in Huh7.5 e riduce lo xenotrapianto di tumore epatico nel topo; attribuzione alla specie dal riassunto.",
+        "fonti": [
+          "liu2018-29880886"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Ganomicina I e meroterpenoidi",
+        "classe": "Meroterpenoidi",
+        "note": "Ganomicina I ipoglicemizzante e ipolipemizzante nel topo KK-Ay; due meroterpenoidi e triterpeni proteggono cellule PC12 dal danno da H2O2.",
+        "fonti": [
+          "wang2017-27839787",
+          "chen2018-29603608"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi (GLP-1, GLP-2, GLP-3 e GLSP-A1 dalle spore)",
+        "classe": "Polisaccaridi",
+        "note": "GLP-3: 92,7% di glucosio, 159,7 kDa, immunomodulante in macrofagi RAW264.7; GLP-1 e GLP-2 a basso peso molecolare, antiossidanti; GLSP-A1 antinfiammatorio in provetta.",
+        "fonti": [
+          "gao2020",
+          "gao2021",
+          "gao2022-35571333",
+          "peng2025-40006054"
+        ]
+      },
+      {
+        "slug": "fip-fve",
+        "nome": "Proteina immunomodulante FIP-gle2 (ricombinante)",
+        "classe": "Proteine",
+        "note": "111 amminoacidi, 12,60 kDa, prodotta in Pichia pastoris (184,18 mg/L); riduce proliferazione e melanina in cellule B16-F10. Dato sulla proteina ricombinante, non sul fungo.",
+        "fonti": [
+          "yang2025-40507874"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il ganoderiolo F blocca la progressione del ciclo cellulare inibendo CDK4 e CDK6 in cellule di mammella MDA-MB-231 e l'estratto etanolico e la frazione in acetato di etile inibiscono la crescita del tumore 4T1 nel topo (dose e numero non riportati). Bersagli molecolari: CDK4, CDK6. Modello: provetta e animale (topo; composto purificato).",
+        "fonti": [
+          "li2019-31544588"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I triterpenoidi lanostanici inibiscono in provetta HMG-CoA reduttasi (CI50 8,68-10,2 µM) e α-glucosidasi, e ganomicina I è ipoglicemizzante, ipolipemizzante e sensibilizzante all'insulina nel topo KK-Ay (dose non riportata). Bersagli molecolari: HMG-CoA reduttasi, α-glucosidasi. Modello: provetta e animale (composti purificati).",
+        "fonti": [
+          "wang2015-26287401",
+          "zhang2018-30145334",
+          "wang2017-27839787"
+        ]
+      },
+      {
+        "testo": "L'estratto etanolico riduce nel modello sperimentale di silicosi infiammazione e fibrosi attraverso la via TGF-β1/RUNX3/SMADs (indicata dagli autori), e nel topo con danno renale da cadmio riduce creatinina, BUN e stress ossidativo tramite la via AMPK/SIRT1/PGC-1α/PPARα (indicata dagli autori); dosi e numero non riportati. Bersagli molecolari: vie TGF-β1/RUNX3/SMAD e AMPK/SIRT1/PGC-1α/PPARα (vie indicate dagli autori; interazione diretta non dimostrata). Modello: provetta e animale (estratto etanolico).",
+        "fonti": [
+          "qian2026-41109535",
+          "zhang2026-41453550"
+        ]
+      },
+      {
+        "testo": "I triterpenoidi (0,4, 0,8 e 1,6 g/kg per 35 giorni) migliorano nel topo con pseudo-Alzheimer da D-galattosio e cloruro di alluminio la memoria e riducono Aβ1-42 e la neuroinfiammazione (donepezil 5 mg/kg come controllo). Nessun bersaglio molecolare identificato; marcatori misurati: Aβ1-42, neuroinfiammazione, memoria. Modello: animale (topo; numero non riportato; triterpenoidi).",
+        "fonti": [
+          "qi2024"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride GLP-3 attiva macrofagi RAW264.7 tramite TLR2, MAP chinasi, PI3K/Akt e NF-κB (indicati dagli autori); il polisaccaride GLP-1 aumenta nel topo trattato con ciclofosfamide indice timico, immunoglobuline e linfociti CD3+. Bersagli molecolari: TLR2, MAP chinasi, PI3K/Akt, NF-κB (vie indicate dagli autori). Modello: provetta e animale (topo; polisaccaridi purificati).",
+        "fonti": [
+          "gao2020",
+          "gao2022-35571333"
+        ]
+      },
+      {
+        "testo": "Il composto GL22 altera il metabolismo lipidico e induce disfunzione mitocondriale e morte cellulare in cellule epatiche Huh7.5 e riduce la crescita di xenotrapianti nel topo. Nessun bersaglio molecolare identificato; marcatori misurati: lipidi, funzione mitocondriale. Modello: provetta e animale (topo; composto isolato).",
+        "fonti": [
+          "liu2018-29880886"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Roditori: tossicità acuta (topi ICR, 16 g/kg per via orale, 14 giorni) e subacuta (ratti, 2, 4 e 8 g/kg per 28 giorni) dell'estratto alcolico: nessun effetto tossico significativo.",
+        "fonti": [
+          "deng2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo: i triterpenoidi migliorano un modello di Alzheimer; l'estratto etanolico riduce il danno renale da cadmio; ganomicina I riduce glicemia e lipidi nel topo diabetico; il polisaccaride GLP-1 aumenta indici immunitari nel topo trattato con ciclofosfamide.",
+        "fonti": [
+          "qi2024",
+          "zhang2026-41453550",
+          "wang2017-27839787",
+          "gao2022-35571333"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con tumore 4T1 (estratto etanolico e frazione in acetato di etile) e xenotrapianto epatico (GL22): riduzione della crescita tumorale; dosi e numero non riportati.",
+        "fonti": [
+          "li2019-31544588",
+          "liu2018-29880886"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Citotossicità su cellule Huh7, HepG2, K562, MCF-7 e PC-3 per triterpenoidi nuovi (CI50 da circa 10 a 47 µM), contro paclitaxel 0,9 µM come controllo. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "dong2025-40547656",
+          "fu2026-42381594",
+          "zhao2016-26687559",
+          "wang2015-26287401"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratto etanolico su cellule epiteliali polmonari e fibroblasti (silicosi); neuroprotezione di cellule PC12 dal danno da H2O2; proteina ricombinante su melanoma B16-F10.",
+        "fonti": [
+          "qian2026-41109535",
+          "chen2018-29603608",
+          "yang2025-40507874"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione 2025 sui composti attivi dei Ganoderma riguarda il genere; non usata per attribuire effetti a questa specie.",
+        "fonti": [
+          "sharma2025"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Triterpenoidi citotossici in provetta e ganoderiolo F e GL22 riducono tumori nel topo; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "li2019-31544588",
+          "liu2018-29880886",
+          "wang2015-26287401"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Inibizione di HMG-CoA reduttasi e α-glucosidasi in provetta e ganomicina I nel topo diabetico; nessun dato sull'uomo.",
+        "fonti": [
+          "wang2015-26287401",
+          "wang2017-27839787"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Triterpenoidi migliorano la memoria nel topo con pseudo-Alzheimer; nessun dato sull'uomo.",
+        "fonti": [
+          "qi2024"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "L'estratto etanolico riduce infiammazione e fibrosi nel modello di silicosi; nessun dato sull'uomo.",
+        "fonti": [
+          "qian2026-41109535"
+        ]
+      },
+      {
+        "area": "renale",
+        "livello": "preclinica",
+        "sintesi": "L'estratto etanolico riduce il danno renale da cadmio nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "zhang2026-41453550"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi immunomodulanti in macrofagi e nel topo trattato con ciclofosfamide; nessun dato sull'uomo.",
+        "fonti": [
+          "gao2020",
+          "gao2022-35571333"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati su composti purificati, frazioni o estratti, con dosi non confrontabili con l'uso tradizionale.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Tradizione citata solo da fonti moderne."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico. L'unico dato di tossicità è animale (acuta e subacuta dell'estratto alcolico nei roditori, senza effetti tossici significativi).",
+    "controindicazioni": [
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie (un polisaccaride aumenta indici immunitari nel topo trattato con ciclofosfamide, dato non clinico).",
+        "fonti": [
+          "gao2022-35571333"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto tossico significativo nei roditori con l'estratto alcolico (acuto 16 g/kg nel topo; 2-8 g/kg per 28 giorni nel ratto); dato non clinico.",
+        "fonti": [
+          "deng2023"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie di Ganoderma non valutato. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "triterpenoidi",
+    "metaboliti-fungini",
+    "polisaccaridi",
+    "fip-fve"
+  ],
+  "slug": "ganoderma-leucocontextum"
+}

@@ -1,0 +1,306 @@
+{
+  "nomeScientifico": "Ganoderma neo-japonicum",
+  "autoreTassonomico": "Imazeki (da confermare)",
+  "famiglia": "Ganodermataceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Ganoderma bambusicola",
+      "nota": "Indicato come sinonimo in una mini-revisione del 2024; da confermare con una fonte tassonomica."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "purple reishi",
+      "purple Lingzhi"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Alcuni studi scrivono «neojaponicum» senza trattino: è una variante ortografica. Molte fonti sul genere Ganoderma riguardano soprattutto G. lucidum e non sono attribuite a questa specie. Le nanoparticelle d'argento sintetizzate con il micelio sono un preparato diverso dal fungo; i dati su estratti e frazioni, sul polisaccaride purificato (GNJP) e sul micelio non equivalgono al corpo fruttifero.",
+  "fontiNota": [
+    "lau2024",
+    "baby2015"
+  ],
+  "sintesi": "Fungo poliporo raro che cresce su ceppaie di bambù in Malesia, usato da popoli indigeni (Temuan e Temiar) per febbre, epilessia, forza del corpo e diabete. Gli studi sono di provetta e di topo: il polisaccaride GNJP riduce nel topo con dieta grassa l'aumento di peso e la steatosi epatica e potenzia l'effetto simile all'insulina in adipociti; frazioni di triterpenoidi hanno effetto antinfiammatorio in macrofagi e frazioni esaniche e cloroformiche inducono apoptosi in cellule di carcinoma del colon. Importante dato di sicurezza: un caso clinico di due pazienti con pancitopenia reversibile dopo un decotto del fungo. Nessuno studio clinico di efficacia.",
+  "ecologia": {
+    "habitat": "Poliporo annuale su legno in decomposizione, in particolare su ceppaie di bambù, in foreste della Malesia; raro.",
+    "substrato": "Ceppaie di bambù tropicale (Schizostachyum brachycladium) in decomposizione.",
+    "distribuzione": "Malesia; Sud-est asiatico in generale.",
+    "coltivazione": "Domesticazione riuscita su trucioli di segatura e polvere di bambù; la segatura favorisce la colonizzazione dello spawn in 38 ± 0,5 giorni."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Parte usata dai popoli indigeni; fonte di polisaccaridi, triterpenoidi, steroli."
+    },
+    {
+      "parte": "Micelio in coltura sommersa",
+      "nota": "Usato per studi su antiossidanti, ergotioneina e antiviralii; non equivale al corpo fruttifero."
+    },
+    {
+      "parte": "Grano fermentato con micelio",
+      "nota": "Substrato solido fermentato con attività antiossidante."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fonti moderne riportano l'uso dei corpi fruttiferi da parte dei popoli indigeni Temuan e Temiar della Malesia per febbre, epilessia, miglioramento della forza del corpo e vari disturbi, tra cui il diabete; preparazione e dose non sono riportate nei riassunti. Nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto. Un decotto è stato assunto in due pazienti con pancitopenia (vedi sicurezza). Descrizione moderna, non indicazione d'uso.",
+      "usi": [
+        {
+          "uso": "Rimedio per il diabete (popoli indigeni della Malesia)",
+          "aree": [
+            "metabolico"
+          ],
+          "fonti": [
+            "tan2015",
+            "subramaniam2023"
+          ]
+        },
+        {
+          "uso": "Febbre ed epilessia; miglioramento della forza del corpo (popolo Temuan)",
+          "aree": [
+            "neurocognitivo",
+            "vitalita"
+          ],
+          "fonti": [
+            "tan2018-29773007"
+          ]
+        }
+      ],
+      "fonti": [
+        "tan2018-29773007",
+        "tan2015",
+        "subramaniam2023",
+        "sabaratnam2013"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico trovato; le fonti sono moderne e di area malese; preparazione e dose non riportate.",
+    "Studi sull'uomo: nessuno studio clinico di efficacia; l'unico dato è un caso clinico di due pazienti con pancitopenia.",
+    "Oncologia: solo provetta (cellule di carcinoma del colon HCT116 e HT29, effetto sulle cellule dell'alto glucosio) e nanoparticelle d'argento su MDA-MB-231; nessun dato animale o su pazienti.",
+    "Sicurezza: nessuno studio di tossicità; causalità della pancitopenia non dimostrata.",
+    "Interazioni con farmaci antidiabetici e chemioterapici: nessun dato.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati; sinonimia da confermare.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "beta-glucani",
+        "nome": "Beta-glucano (1,3)(1,6) GNJP, estratto con acqua calda dai corpi fruttiferi",
+        "classe": "Polisaccaridi",
+        "note": "Stimola la captazione del glucosio e l'adiponectina in adipociti 3T3-L1; la frazione purificata (39,26% di beta-glucano) inibisce α-amilasi e α-glucosidasi in provetta.",
+        "fonti": [
+          "subramaniam2020",
+          "subramaniam2017",
+          "subramaniam2023"
+        ]
+      },
+      {
+        "slug": "triterpenoidi",
+        "nome": "Triterpenoidi (47 identificati con UHPLC-Triple TOF-MS/MS)",
+        "classe": "Triterpenoidi",
+        "note": "Otto determinati nella frazione più attiva (antinfiammatoria e antiossidante in macrofagi).",
+        "fonti": [
+          "zhang2023-36756001"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Steroidi e lanostanoidi dai corpi fruttiferi",
+        "classe": "Steroli e lanostanoidi",
+        "note": "Nuovo lanostanoide 24ζ-metil-5α-lanosta-25-one con altri due lanostanoidi e cinque steroidi; stellasterolo e 1,25-diidrossivitamina D3 3-glicoside nelle frazioni esano/cloroformio.",
+        "fonti": [
+          "gan1998",
+          "lau2021"
+        ]
+      },
+      {
+        "slug": "ergotioneina",
+        "nome": "Ergotioneina",
+        "classe": "Aminoacido solforato",
+        "note": "Accumulata di più nel micelio che nei corpi fruttiferi; con metionina 4 mM e estratto di lievito 1 g/L arriva a circa 1,7 mg/L nel micelio.",
+        "fonti": [
+          "lee2009-18688580",
+          "lee2009b"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Il polisaccaride GNJP aumenta in adipociti 3T3-L1 la captazione del glucosio e l'adiponectina e l'espressione di Adipoq, Akt1, PPARγ, PRKAG2 e Slc2a4; nel topo C57BL/6J con dieta grassa, 50 mg/kg per 10 settimane prevengono aumento di peso e steatosi epatica e migliorano profilo lipidico e tolleranza al glucosio (metformina come controllo). Nessun bersaglio molecolare identificato; geni la cui espressione aumenta: Adipoq, Akt1, PPARγ, PRKAG2, Slc2a4 (interazione diretta non dimostrata). Modello: provetta e animale (topo; numero non riportato; polisaccaride purificato).",
+        "fonti": [
+          "subramaniam2020",
+          "subramaniam2023"
+        ]
+      },
+      {
+        "testo": "La frazione ricca di triterpenoidi riduce citochine infiammatorie e specie reattive dell'ossigeno in macrofagi RAW264.7 stimolati con LPS, con inibizione della via NF-κB e attivazione di Nrf2/HO-1 (indicate dagli autori). Bersagli molecolari: NF-κB, Nrf2/HO-1 (vie indicate dagli autori). Modello: provetta (frazione).",
+        "fonti": [
+          "zhang2023-36756001"
+        ]
+      },
+      {
+        "testo": "Le frazioni esaniche e cloroformiche inducono apoptosi in cellule di carcinoma del colon (HCT116, HT29), con arresto del ciclo cellulare; l'effetto apoptotico della frazione esanica dipende dal glucosio, quello della frazione cloroformica no. Una simulazione di attacco molecolare indica affinità di stellasterolo e 1,25-diidrossivitamina D3 3-glicoside per la proteina Bcl-2 (solo ipotesi al computer). Bersagli molecolari: Bcl-2 (solo simulazione). Modello: provetta (frazioni; stessi dati in condizioni di glucosio normale e alto).",
+        "fonti": [
+          "lau2021",
+          "lau2022"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "L'estratto etanolico dei corpi fruttiferi selvatici protegge macrofagi RAW264.7 dal danno da H2O2 e ne consente la riparazione del DNA; estratti acquosi inibiscono α-amilasi e α-glucosidasi. Nessun bersaglio molecolare identificato; marcatori misurati: danno al DNA (test comet), attività enzimatiche. Modello: provetta (estratti).",
+        "fonti": [
+          "tan2018-29773007",
+          "subramaniam2017"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "umano",
+        "sintesi": "Caso clinico: due pazienti con pancitopenia reversibile contemporanea dopo il consumo di un decotto del fungo; nessun'altra causa identificata; guarigione completa con terapia conservativa; dose e composizione del decotto non riportate. Segnale di sicurezza; la causalità non è dimostrata.",
+        "fonti": [
+          "yoon2011"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo C57BL/6J con dieta grassa: GNJP a 50, 100 e 200 mg/kg per 10 settimane; a 50 mg/kg prevenzione di peso e steatosi, miglior profilo lipidico e tolleranza al glucosio; numero non riportato.",
+        "fonti": [
+          "subramaniam2023"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto con danno epatico da CCl4: estratti acquosi di G. lucidum, G. formosanum e G. neo-japonicum riducono GOT e LDH; G. formosanum è il più attivo; dati numerici di G. neo-japonicum non nel riassunto.",
+        "fonti": [
+          "lin1995"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Adipociti, macrofagi, enzimi digestivi: effetti sull'insulina, antinfiammatori, antiossidanti e inibitori di α-amilasi e α-glucosidasi.",
+        "fonti": [
+          "subramaniam2020",
+          "zhang2023-36756001",
+          "tan2018-29773007",
+          "subramaniam2017"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule di carcinoma del colon: frazioni esaniche e cloroformiche inducono apoptosi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "lau2021",
+          "lau2022"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Nanoparticelle d'argento sintetizzate con il micelio, testate su MDA-MB-231 (1-10 µg/mL, 24 h): riducono la vitalità e inducono apoptosi. È il preparato con nanoparticelle, non l'estratto del fungo.",
+        "fonti": [
+          "gurunathan2013"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti di micelio con attività antivirale su enterovirus della malattia mano-piede-bocca in provetta.",
+        "fonti": [
+          "ang2021"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Il polisaccaride GNJP riduce peso e steatosi nel topo con dieta grassa e potenzia l'effetto simile all'insulina in adipociti; nessun dato sull'uomo.",
+        "fonti": [
+          "subramaniam2023",
+          "subramaniam2020"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Frazioni inducono apoptosi in cellule di carcinoma del colon in provetta; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "lau2021",
+          "lau2022"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Frazione antinfiammatoria in macrofagi in provetta; nessun dato animale o umano.",
+        "fonti": [
+          "zhang2023-36756001"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico di efficacia.",
+      "Dati su polisaccaride purificato, frazioni e micelio, non sul fungo consumato.",
+      "Un caso clinico di pancitopenia da decotto.",
+      "Dosi e numero di animali spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata da studi clinici; esiste un segnale di sicurezza: un caso clinico di due pazienti con pancitopenia reversibile dopo un decotto del fungo.",
+    "controindicazioni": [
+      {
+        "testo": "Un caso clinico descrive due pazienti con pancitopenia reversibile contemporanea dopo un decotto di questo fungo, senza altra causa identificata e con guarigione completa con terapia conservativa; la causalità non è dimostrata, ma suggerisce cautela e controlli del sangue.",
+        "fonti": [
+          "yoon2011"
+        ]
+      },
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie.",
+        "fonti": [],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Ipotesi non verificata: l'effetto sulla glicemia e sull'insulina osservato in topo e in provetta suggerisce cautela in chi assume farmaci per il diabete; non esistono studi sulle interazioni.",
+        "fonti": [
+          "subramaniam2023",
+          "subramaniam2017"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Pancitopenia reversibile in due pazienti dopo un decotto (caso clinico); dose e composizione non riportate.",
+        "fonti": [
+          "yoon2011"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie di Ganoderma non valutato. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "beta-glucani",
+    "triterpenoidi",
+    "steroli",
+    "ergotioneina"
+  ],
+  "slug": "ganoderma-neo-japonicum"
+}

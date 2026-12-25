@@ -1,0 +1,183 @@
+{
+  "nomeScientifico": "Russula lepida",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Russulaceae (da confermare)",
+  "sinonimi": [
+    {
+      "nome": "Russula rosea",
+      "nota": "Indicato come sinonimo solo nelle parole chiave di uno studio; non confermato da una fonte tassonomica, e uno studio la tratta come specie vicina: i dati su R. rosea non sono attribuiti a questa specie."
+    }
+  ],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": [
+      {
+        "scrittura": "ヤブレベニタケ",
+        "romaji": "yaburebenitake"
+      }
+    ]
+  },
+  "notaTassonomica": "Il nome giapponese è riportato in un unico studio enzimatico del 1988 e non è confermato altrove. Russula amarissima è una specie distinta studiata insieme a R. lepida. La lectina, i triterpenoidi e i sesquiterpenoidi sono composti purificati e non equivalgono al fungo. Il caso di intossicazione mista in Cina e i dati su mercurio e attività antiossidante riguardano R. rosea e non sono attribuiti a questa specie.",
+  "fontiNota": [
+    "lee2016-27066716",
+    "yu2022-35756434",
+    "clericuzio2012"
+  ],
+  "sintesi": "Russula ectomicorrizica di Europa, Cina e Giappone, con letteratura molto scarsa (nove articoli specifici). Gli studi riguardano composti purificati dai corpi fruttiferi: acidi seco-cucurbitanici che inibiscono la tirosina fosfatasi PTP1B in provetta, sesquiterpeni aristolanici e una lectina (RLL) antiproliferativa in provetta che riduce il sarcoma 180 nel topo. Nessuno studio sull'uomo, nessun uso tradizionale, nessun dato di tossicità della specie.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico; in un castagneto di Castanea sativa in Italia centrale compare sia in un sito sano sia in uno infetto da Phytophthora cambivora.",
+    "substrato": "Ectomicorrizico, legato alle radici di alberi ospiti; l'ospite specifico non è documentato.",
+    "distribuzione": "Europa, Cina e Giappone.",
+    "coltivazione": "Nessun dato nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di terpenoidi e di una lectina."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun riscontro; le revisioni etnomicologiche lette non citano R. lepida e non c'è alcun testo classico.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Oncologia: solo provetta e un tumore murino con la lectina purificata; nessun dato su pazienti.",
+    "Sicurezza: tossicità della specie non documentata; nessuna interazione con farmaci trovata.",
+    "Nomi comuni in italiano, inglese e cinese: non confermati; autore e famiglia da confermare.",
+    "Numero di fonti molto basso (12); dosi e numero di animali non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "terpenoidi",
+        "nome": "Acidi seco-cucurbitanici (triacido e diacido)",
+        "classe": "Triterpenoidi",
+        "note": "Il composto triacido inibisce PTP1B con CI50 0,4 µM, il diacido con 20,3 µM; il triacido inibisce anche TC-PTP in modo simile; nessuna citotossicità a 50 µM su cellule Huh-7 e EJ-1. Dati di provetta.",
+        "fonti": [
+          "lee2016-27066716",
+          "maarisit2017"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Lepidolide e sesquiterpeni aristolanici (rulepidolo e altri)",
+        "classe": "Triterpenoidi e sesquiterpenoidi",
+        "note": "Isolati dai corpi fruttiferi; uno dei composti seco-cucurbitanici mostra attività moderata di inibizione della crescita cellulare, senza valori nel riassunto; per la lepidolide nessun dato biologico nel riassunto.",
+        "fonti": [
+          "tan2002",
+          "clericuzio2012"
+        ]
+      },
+      {
+        "slug": "lectine",
+        "nome": "Lectina RLL (32 kDa)",
+        "classe": "Proteine",
+        "note": "Prima lectina isolata da Russula; stabile fino a 70 °C, inibita da inulina; antiproliferativa su HepG2 (CI50 1,6 µM) e MCF-7 (0,9 µM); senza attività antifungina, ribonucleasica o anti-HIV-1 RT.",
+        "fonti": [
+          "zhang2010"
+        ],
+        "onco": true
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Gli acidi seco-cucurbitanici inibiscono la tirosina fosfatasi PTP1B (CI50 0,4 e 20,3 µM) e il triacido anche la TC-PTP, senza migliorare la fosforilazione di Akt stimolata dall'insulina a concentrazioni non citotossiche. Bersagli molecolari: PTP1B, TC-PTP. Modello: provetta (composti purificati).",
+        "fonti": [
+          "lee2016-27066716",
+          "maarisit2017"
+        ]
+      },
+      {
+        "testo": "La lectina RLL inibisce la crescita di cellule HepG2 e MCF-7 e, a 5,0 mg/kg al giorno per via intraperitoneale per 20 giorni, riduce del 67,6% il peso del tumore sarcoma 180 nel topo (numero di animali e gruppo di controllo non riportati). Nessun bersaglio molecolare identificato; marcatori misurati: crescita cellulare, peso del tumore. Modello: provetta e animale (topo; lectina purificata, via intraperitoneale).",
+        "fonti": [
+          "zhang2010"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con sarcoma 180: la lectina RLL a 5,0 mg/kg al giorno per via intraperitoneale per 20 giorni riduce del 67,6% il peso del tumore; numero di animali e controllo non riportati.",
+        "fonti": [
+          "zhang2010"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "PTP1B e TC-PTP inibite da acidi seco-cucurbitanici; nessuna citotossicità a 50 µM su cinque linee tumorali; composti aristolanici e seco-cucurbitanici con attività moderata su linee cellulari.",
+        "fonti": [
+          "lee2016-27066716",
+          "maarisit2017",
+          "clericuzio2012"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HepG2 e MCF-7: la lectina RLL inibisce la crescita. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "zhang2010"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "R. lepida compare nell'elenco dei funghi superiori cinesi studiati per i metaboliti bioattivi; il riassunto non specifica i composti.",
+        "fonti": [
+          "liu2007"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "La lectina purificata riduce un tumore murino e inibisce cellule tumorali in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "zhang2010"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Inibizione di PTP1B in provetta da parte di acidi seco-cucurbitanici, senza effetto sull'insulina nelle cellule; nessun dato animale o umano.",
+        "fonti": [
+          "lee2016-27066716",
+          "maarisit2017"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Tutti i dati su composti purificati, non sul fungo.",
+      "Letteratura molto scarsa."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata: nessun dato di tossicità della specie e nessuno studio clinico.",
+    "controindicazioni": [
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie.",
+        "fonti": [],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Rischio di scambio con specie vicine (in particolare R. rosea) e con altre Russula: l'identificazione spetta a un micologo; un caso di intossicazione mista in Cina ha coinvolto R. rosea, con causa attribuita a un altro fungo, e non è attribuito a questa specie. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "terpenoidi",
+    "lectine"
+  ],
+  "slug": "russula-lepida"
+}

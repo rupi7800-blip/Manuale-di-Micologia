@@ -1,0 +1,282 @@
+{
+  "nomeScientifico": "Ganoderma formosanum",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Ganodermataceae (da confermare)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Uno studio del 2024 definisce G. formosanum «sottospecie indigena» di G. sinense, presente a Taiwan; altre fonti lo trattano come specie a sé. Lo stato tassonomico non è confermato e il nome G. sinense non è usato qui come sinonimo. Il nome cinese «zizhi» riguarda G. sinense e non è attribuito a questa specie. I dati sono in gran parte sull'esopolisaccaride (EPS) e sulle frazioni del micelio coltivato in fermentazione sommersa, non sul corpo fruttifero; la maggior parte degli studi viene dallo stesso gruppo di Taiwan.",
+  "fontiNota": [
+    "cheng2024-38458343",
+    "da2012",
+    "assatarakul2026"
+  ],
+  "sintesi": "Specie endemica di Taiwan, studiata quasi solo in coltura sommersa: l'eteropolisaccaride PS-F2 e un esopolisaccaride ricco di β-glucano attivano i macrofagi tramite Dectin-1, CR3 e TLR4, riducono la crescita di tumori nel topo con meccanismo dipendente dal sistema immunitario, riducono l'iperreattività bronchiale nel topo allergico e proteggono dalla listeria. Frazioni del micelio sono inibitori della tirosinasi e antinfiammatori su macrofagi esposti al PM2.5. Nessuno studio sull'uomo; nessun uso tradizionale specifico trovato.",
+  "ecologia": {
+    "habitat": "Non descritto nei riassunti letti.",
+    "substrato": "Non descritto nei riassunti letti; coltivato in fermentazione sommersa e su micelio immobilizzato.",
+    "distribuzione": "Endemico di Taiwan.",
+    "coltivazione": "Fermentazione sommersa ottimizzata: biomassa micelica fino a 11,5 g/L e β-glucano fino al 53% nell'esopolisaccaride; resa di EPS fino a 830,2 mg/L; fermentazione ripetuta in bioreattore da 5 L con micelio immobilizzato."
+  },
+  "partiUsate": [
+    {
+      "parte": "Micelio e brodo di coltura sommersa",
+      "nota": "Fonte dell'esopolisaccaride e di frazioni con attività antimelanogenica e antinfiammatoria."
+    },
+    {
+      "parte": "Estratti senza parte specificata",
+      "nota": "Per gli studi sul cancro alla prostata e sulla fibrosi la parte non è indicata."
+    }
+  ],
+  "forme": [
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "mtc",
+      "sintesi": "Uno studio del 2024 riporta che testi classici cinesi (Compendium of Materia Medica e Classic of Materia Medica) attribuirebbero effetti sul polmone a G. sinense e che G. formosanum, indigeno di Taiwan, avrebbe le stesse proprietà; il testo originale non è stato letto e l'attribuzione è dell'autore moderno. Un altro studio cita genericamente un uso da lungo tempo nella medicina tradizionale cinese. Nessuna preparazione né dose. Descrizione moderna, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "cheng2024-38458343",
+        "hou2024"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso tradizionale specifico di G. formosanum trovato; il collegamento ai testi classici passa da una sola fonte moderna e riguarda G. sinense.",
+    "Studi sull'uomo: nessuno; una revisione del 2026 lo dichiara esplicitamente.",
+    "Oncologia: solo provetta e topo; nessun dato su pazienti; il dato di riduzione di circa il 40% del tumore citato dalla revisione non è verificato sul testo originale.",
+    "Sicurezza: nessun dato clinico; in una prova nel pesce zebra nessuna differenza di mortalità o morfologia con l'estratto in acetato di etile.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese: non confermati. Autore e famiglia da confermare.",
+    "Dosi e numero di animali spesso non riportati; gran parte degli studi dallo stesso gruppo; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Eteropolisaccaride PS-F2 (mannosio, galattosio, glucosio)",
+        "classe": "Polisaccaridi",
+        "note": "Frazione purificata dalla coltura sommersa; attiva Dectin-1, CR3 e TLR4 sui macrofagi, con NF-κB e MAPK, e produzione di TNF-α e ossido nitrico (provetta).",
+        "fonti": [
+          "wang2011-21744272",
+          "wang2012-22883599"
+        ]
+      },
+      {
+        "slug": "beta-glucani",
+        "nome": "Esopolisaccaride (GF-EPS) ricco di β-glucano (fino al 53%)",
+        "classe": "Polisaccaridi",
+        "note": "Glucosio come monosaccaride principale; dalla coltura sommersa.",
+        "fonti": [
+          "hsu2017",
+          "kuo2021-34681911"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Frazione in acetato di etile del micelio (acido gluconico, mesalazina, acido L-piroglutamico, esculetina, 5-idrossiindolo, acido salicilico)",
+        "classe": "Composti aromatici e acidi organici",
+        "note": "Effetto antimelanogenico sinergico; estratto del micelio con CI50 sulla tirosinasi libera di 118,26 ppm.",
+        "fonti": [
+          "hsieh2024",
+          "hsu2016"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Frazione acquosa del micelio (tiamina, AMP, acido pipecolico, acetil-L-carnitina, D-mannitolo, acido L-malico)",
+        "classe": "Piccole molecole idrosolubili",
+        "note": "Identificate con UHPLC-MS/MS; antinfiammatoria su macrofagi alveolari esposti al PM2.5.",
+        "fonti": [
+          "hou2024"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Frazione in acetato di etile con acidi grassi (stearico, palmitico, pentadecanoico)",
+        "classe": "Acidi grassi",
+        "note": "Effetto antifibrotico e proapoptotico in modelli cellulari con TGF-β1; nessuna citotossicità evidente della frazione.",
+        "fonti": [
+          "cheng2024-38458343"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "PS-F2 attiva i macrofagi attraverso Dectin-1, CR3 e TLR4, con fosforilazione di JNK, p38 ed ERK e traslocazione di NF-κB, e induce TNF-α e ossido nitrico. Bersagli molecolari: Dectin-1, CR3, TLR4, NF-κB, MAP chinasi (JNK, p38, ERK). Modello: provetta (frazione purificata di coltura sommersa).",
+        "fonti": [
+          "wang2012-22883599",
+          "wang2011-21744272"
+        ]
+      },
+      {
+        "testo": "PS-F2 nel topo con tumori C26, B16 e S180 ha effetto antitumorale che scompare nel topo SCID (effetto dipendente dal sistema immunitario); l'esopolisaccaride a 80 mg/kg per via orale riduce la crescita del tumore LLC1 e aumenta le cellule NK nella milza; come adiuvante di un vaccino induce risposta Th1 e linfociti T citotossici. Nessun bersaglio molecolare identificato; marcatori misurati: cellule NK, risposta Th1, linfociti T citotossici. Modello: animale (topo; numero non riportato; polisaccaridi della coltura sommersa).",
+        "fonti": [
+          "wang2014-25176445",
+          "kuo2021-34681911",
+          "pi2014b"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "PS-F2 somministrato durante la sensibilizzazione previene nel topo allergico all'ovalbumina iperreattività bronchiale, IgE e citochine Th2; riduce nel topo la listeria. Nessun bersaglio molecolare identificato; marcatori misurati: IgE, citochine Th2, reclutamento di neutrofili e monociti. Modello: animale (topo; dose e numero non riportati).",
+        "fonti": [
+          "pi2014a",
+          "wang2011-21744272"
+        ]
+      },
+      {
+        "testo": "Estratti e frazioni inibiscono la tirosinasi e riducono la melanina (31% nel pesce zebra) e la frazione acquosa riduce nei macrofagi esposti al PM2.5 specie reattive dell'ossigeno (-12%) e IL-1β (-38%), IL-6 (-29%), TNF-α (-19%). Bersagli molecolari: tirosinasi. Modello: provetta e animale (pesce zebra; frazioni del micelio).",
+        "fonti": [
+          "hsu2016",
+          "hsieh2025",
+          "hou2024"
+        ]
+      },
+      {
+        "testo": "Le frazioni esano e butanolo riducono la vitalità di cellule di prostata DU145 con arresto in G1 e apoptosi per via estrinseca, con minore tossicità su fibroblasti normali; la frazione in acetato di etile ha effetto antifibrotico e proapoptotico su fibroblasti con TGF-β1, con una simulazione di attacco molecolare sul recettore 1 del TGF-β (solo ipotesi al computer). Bersagli molecolari: recettore 1 del TGF-β (solo simulazione). Modello: provetta (estratti e frazioni; parte del fungo non indicata).",
+        "fonti": [
+          "chiang2020",
+          "cheng2024-38458343"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con tumori LLC1, C26, B16 e S180: esopolisaccaride (80 mg/kg per via orale) e PS-F2 riducono la crescita tumorale con meccanismo immunitario; n non riportato.",
+        "fonti": [
+          "kuo2021-34681911",
+          "wang2014-25176445"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Topo: PS-F2 previene iperreattività bronchiale e risposta Th2 nell'asma allergica sperimentale, fa da adiuvante di vaccino e protegge dalla listeria.",
+        "fonti": [
+          "pi2014a",
+          "pi2014b",
+          "wang2011-21744272"
+        ]
+      },
+      {
+        "tipo": "animale",
+        "sintesi": "Ratto con danno epatico da CCl4: l'estratto acquoso riduce GOT e LDH; fra le tre specie di Ganoderma confrontate G. formosanum è il più attivo (dosi non riportate).",
+        "fonti": [
+          "lin1995"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule DU145: frazioni riducono la vitalità con apoptosi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "chiang2020"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Macrofagi, tirosinasi, melanoma B16-F10 e fibroblasti: attività antinfiammatoria, antimelanogenica e antifibrotica di frazioni del micelio.",
+        "fonti": [
+          "hou2024",
+          "hsu2016",
+          "hsieh2024",
+          "cheng2024-38458343"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione critica 2017-2025: dichiara l'assenza di studi sull'uomo e riporta una riduzione di circa il 40% del volume tumorale nel carcinoma polmonare di Lewis nel topo (dato non verificato sul testo originale).",
+        "fonti": [
+          "assatarakul2026"
+        ],
+        "onco": true
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi riducono tumori nel topo con meccanismo immunitario e frazioni inducono apoptosi su cellule di prostata in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "kuo2021-34681911",
+          "wang2014-25176445",
+          "chiang2020"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "PS-F2 attiva i macrofagi, fa da adiuvante e protegge dalla listeria nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "wang2012-22883599",
+          "pi2014b",
+          "wang2011-21744272"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "PS-F2 riduce l'iperreattività bronchiale nel topo allergico e una frazione riduce l'infiammazione in macrofagi alveolari esposti al PM2.5; nessun dato sull'uomo.",
+        "fonti": [
+          "pi2014a",
+          "hou2024"
+        ]
+      },
+      {
+        "area": "cutaneo",
+        "livello": "preclinica",
+        "sintesi": "Estratti del micelio inibiscono la tirosinasi e riducono la melanina in cellule e nel pesce zebra; nessun dato sull'uomo.",
+        "fonti": [
+          "hsu2016",
+          "hsieh2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Quasi tutti i dati su esopolisaccaride e frazioni di micelio di coltura sommersa.",
+      "Gran parte degli studi dallo stesso gruppo di Taiwan, non indipendenti.",
+      "Dosi e numero di animali spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico né di tossicità.",
+    "controindicazioni": [
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie.",
+        "fonti": [],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nel pesce zebra nessuna differenza di mortalità o morfologia con l'estratto in acetato di etile del micelio (dato non clinico).",
+        "fonti": [
+          "hsu2016"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie di Ganoderma, in particolare G. sinense, non valutato. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "beta-glucani",
+    "metaboliti-fungini"
+  ],
+  "slug": "ganoderma-formosanum"
+}
