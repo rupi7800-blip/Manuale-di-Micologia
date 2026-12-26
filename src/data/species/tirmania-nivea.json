@@ -16,7 +16,7 @@
     "zitouni2023",
     "diez2002"
   ],
-  "sintesi": "Tartufo del deserto bianco (ascomicete ipogeo) dell'Africa settentrionale e del Medio Oriente, in simbiosi con piante del genere Helianthemum, apprezzato come alimento in Libia, Bahrein e Sahara algerino. Nessuno studio clinico sull'uomo: i dati umani sono due indagini etnomicologiche, secondo cui il fungo (o i tartufi del deserto nel complesso) è usato anche per debolezza e infezioni oculari. Gli studi sono su topo e ratto con estratti (analgesia e sedazione, danno gastrico, epatico e renale da aspirina, memoria con scopolamina) e di provetta (antiossidanti, antimicrobici, anticoccidici). Nessuno studio sul cancro e nessun dato di sicurezza.",
+  "sintesi": "Tartufo del deserto bianco (ascomicete ipogeo) dell'Africa settentrionale e del Medio Oriente, in simbiosi con piante del genere Helianthemum, apprezzato come alimento in Libia, Bahrein e Sahara algerino. Nessuno studio clinico sull'uomo: i dati umani sono indagini etnomicologiche; in un'indagine algerina i tartufi del deserto nel complesso, non la sola T. nivea, sono usati per infezioni oculari, debolezza e fertilità maschile, mentre i raccoglitori del Bahrein dichiarano di non cercarli a scopo medicinale. Gli studi sono su topo e ratto con estratti (analgesia e sedazione, danno gastrico, epatico e renale da aspirina, memoria con scopolamina) e di provetta (antiossidanti, antimicrobici, anticoccidici). Nessuno studio sul cancro e nessun dato di sicurezza.",
   "ecologia": {
     "habitat": "Deserti e zone aride e semiaride del Mediterraneo, Medio Oriente e Nord Africa; confermato nel Sahara algerino iperarido e nel Negev.",
     "substrato": "Simbionte micorrizico (ectendomicorrizico) con piante di Cistaceae, in particolare Helianthemum; suoli alcalini.",
@@ -64,7 +64,7 @@
   "lacune": [
     "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto; i dati sono da indagini etnomicologiche moderne, riferite ai tartufi del deserto nel complesso.",
     "Studi sull'uomo: nessuno clinico; solo due indagini etnomicologiche.",
-    "Oncologia: nessuno studio su T. nivea; quelli trovati riguardano Terfezia boudieri e T. claveryi.",
+    "Oncologia: nessuno studio su T. nivea; quelli trovati riguardano Terfezia boudieri e Terfezia claveryi.",
     "Sicurezza: nessuno studio di tossicità; un estratto in cloroformio di T. pinoyi (altra specie) è mutageno nel test di Ames, dato non attribuito a T. nivea.",
     "Nomi comuni in italiano, cinese e giapponese: non confermati.",
     "Molti studi trattano insieme più specie; dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
@@ -92,7 +92,7 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Composti volatili (1-ottene-3-olo, esanale e altri)",
+        "nome": "Composti volatili (1-octen-3-olo, esanale e altri)",
         "classe": "Volatili",
         "note": "Profilo confrontato con Terfezia boudieri e Picoa lefebvrei; T. nivea ha più derivati di amminoacidi.",
         "fonti": [
@@ -128,14 +128,14 @@
         ]
       },
       {
-        "testo": "L'estratto acquoso a 25, 50 e 100 mg/kg per 14 giorni migliora nel ratto trattato con aspirina (10 mg/kg) i danni gastrici, epatici e renali; l'estratto a 400 mg/kg per 21 giorni migliora nel topo con amnesia da scopolamina (1 mg/kg) la memoria nel labirinto di Morris e riduce lo stress ossidativo, con una simulazione di attacco molecolare di acido gallico e miricetina sull'acetilcolinesterasi (solo ipotesi al computer). Bersagli molecolari: acetilcolinesterasi (solo simulazione). Modello: animale (ratto e topo; numero non riportato; estratti).",
+        "testo": "L'estratto acquoso a 25, 50 e 100 mg/kg per 14 giorni migliora nel ratto trattato con aspirina (10 mg/kg) i danni gastrici, epatici e renali; l'estratto a 400 mg/kg per 21 giorni migliora nel topo con amnesia da scopolamina (1 mg/kg) la memoria nel labirinto di Morris e riduce lo stress ossidativo, con una simulazione di attacco molecolare di acido gallico e miricetina sull'acetilcolinesterasi (solo ipotesi al computer). Bersagli molecolari: acetilcolinesterasi (solo simulazione). Modello: animale (ratto e topo; numero non riportato; estratti). Lo studio sulla scopolamina riguarda due specie (T. nivea e Terfezia boudieri) e gli stessi composti sono riferiti a entrambe; da verificare se il risultato a 400 mg/kg è separato per specie.",
         "fonti": [
           "said2025",
           "smach2025"
         ]
       },
       {
-        "testo": "Le frazioni fenoliche e proteiche, dopo ultrasuoni, inibiscono in provetta l'α-amilasi (fino a 99,2%) e l'enzima convertitore dell'angiotensina (fino a 71,1%) e sono antiossidanti; l'estratto inibisce in provetta la sporulazione degli oociti di Eimeria. Bersagli molecolari: α-amilasi, enzima convertitore dell'angiotensina (ACE). Modello: provetta (estratti e frazioni).",
+        "testo": "Le frazioni fenoliche e proteiche, dopo ultrasuoni, inibiscono in provetta l'α-amilasi (fino a 99,2%) e l'enzima convertitore dell'angiotensina (fino a 71,1%) e sono antiossidanti; l'estratto inibisce in provetta la sporulazione degli oocisti di Eimeria. Bersagli molecolari: α-amilasi, enzima convertitore dell'angiotensina (ACE). Modello: provetta (estratti e frazioni).",
         "fonti": [
           "aludatt2023",
           "abdelgaber2026"
@@ -145,7 +145,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topo e ratto con estratti (100 e 300 mg/kg per l'analgesia; 25-100 mg/kg per 14 giorni nel ratto trattato con aspirina; 400 mg/kg per 21 giorni nell'amnesia da scopolamina); numero di animali non riportato.",
+        "sintesi": "Topo e ratto con estratti (lo studio sulla scopolamina riguarda due specie, T. nivea e Terfezia boudieri; 100 e 300 mg/kg per l'analgesia; 25-100 mg/kg per 14 giorni nel ratto trattato con aspirina; 400 mg/kg per 21 giorni nell'amnesia da scopolamina); numero di animali non riportato.",
         "fonti": [
           "aboutabl2022",
           "said2025",
@@ -175,7 +175,7 @@
       {
         "area": "neurocognitivo",
         "livello": "preclinica",
-        "sintesi": "Analgesia e sedazione nel topo con aumento del GABA; miglioramento della memoria nel topo con scopolamina; nessun dato sull'uomo.",
+        "sintesi": "Analgesia e sedazione nel topo con aumento del GABA; miglioramento della memoria nel topo con scopolamina (studio con due specie, T. nivea e Terfezia boudieri; risultato a 400 mg/kg da verificare se separato per specie); nessun dato sull'uomo.",
         "fonti": [
           "aboutabl2022",
           "smach2025"

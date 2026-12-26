@@ -16,7 +16,7 @@
     "wang2024-38528625",
     "liu2025-40083417"
   ],
-  "sintesi": "Fungo «amaro» (bitter mushroom) cinese e giapponese studiato quasi solo dal punto di vista chimico: dai corpi fruttiferi sono stati isolati diterpenoidi ciatanici (sarcodonine, scabronine, neosarcodonine) con effetto antinfiammatorio applicati sulla pelle dell'orecchio di topo, antiproliferativo su cellule tumorali in provetta (sarcodonina G, CI50 circa 20 µM) e sulla crescita dei neuriti e sulla secrezione di NGF in cellule in coltura. Nessuno studio sull'uomo, nessun dato su somministrazione orale e nessun uso tradizionale documentato; la commestibilità non è confermata.",
+  "sintesi": "Fungo «amaro» cinese e giapponese studiato quasi solo dal punto di vista chimico: dai corpi fruttiferi sono stati isolati diterpenoidi ciatanici (sarcodonine, scabronine, neosarcodonine) con effetto antinfiammatorio quando applicati sulla pelle dell'orecchio del topo, antiproliferativo su cellule tumorali in provetta (sarcodonina G, CI50 circa 20 µM) e sulla crescita dei neuriti e sulla secrezione di NGF in cellule in coltura. Nessuno studio sull'uomo, nessun dato su somministrazione orale e nessun uso tradizionale documentato; la commestibilità non è confermata.",
   "ecologia": {
     "habitat": "Non riportato nei riassunti letti.",
     "substrato": "Non riportato nei riassunti letti.",
@@ -194,7 +194,7 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Sicurezza non documentata: nessuno studio clinico, nessuno studio di tossicità e nessun dato di somministrazione orale; la commestibilità non è confermata (il nome «bitter mushroom» indica sapore amaro).",
+    "sintesi": "Sicurezza non documentata: nessuno studio clinico, nessuno studio di tossicità e nessun dato di somministrazione orale; la commestibilità non è confermata .",
     "controindicazioni": [
       {
         "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie; gli studi sul cancro sono solo di provetta.",

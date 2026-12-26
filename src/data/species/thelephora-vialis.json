@@ -16,7 +16,7 @@
     "quang2003",
     "norikura2011"
   ],
-  "sintesi": "Fungo ectomicorrizico commestibile e apprezzato dello Yunnan (Cina) dal quale sono stati isolati i p-terfenili vialinina A, B e C, potenti inibitori in provetta della produzione di TNF-α in cellule RBL-2H3 (CI50 nell'ordine dei nanomolari per vialinina A e B) e antiossidanti. La vialinina A purificata è poi studiata come inibitore delle deubiquitinasi USP4 e USP5 e della proteasi SENP1, con effetti nel topo (ictus, epatite autoimmune, asma, trauma cerebrale, cardiotossicità da doxorubicina, neovascolarizzazione). Nessuno studio sull'uomo; non esiste un uso medicinale tradizionale documentato, solo l'uso alimentare locale. Nessun dato di sicurezza nell'uomo.",
+  "sintesi": "Fungo ectomicorrizico commestibile e apprezzato dello Yunnan (Cina) dal quale sono stati isolati i p-terfenili vialinina A, B e C, potenti inibitori in provetta della produzione di TNF-α in cellule RBL-2H3 (CI50 inferiori al nanomolare per la vialinina A) e antiossidanti. La vialinina A purificata è poi studiata come inibitore delle deubiquitinasi USP4 e USP5 e della proteasi SENP1, con effetti nel topo (ictus, epatite autoimmune, asma, trauma cerebrale, cardiotossicità da doxorubicina, neovascolarizzazione). Nessuno studio sull'uomo; non esiste un uso medicinale tradizionale documentato, solo l'uso alimentare locale. Nessun dato di sicurezza nell'uomo.",
   "ecologia": {
     "habitat": "Fungo ectomicorrizico con pini nello Yunnan (Cina).",
     "substrato": "Micorriza con pini.",
@@ -35,7 +35,7 @@
   "tradizioni": [
     {
       "tradizione": "locale",
-      "sintesi": "Fungo commestibile molto apprezzato per il sapore, tra i funghi commestibili più apprezzati dello Yunnan secondo il riassunto dello studio di isolamento della vialinina A. Nessun uso medicinale tradizionale documentato per questa specie; un altro studio cita la vialinina A come composto di origine della medicina tradizionale cinese senza indicare fungo né uso. Descrizione moderna, non indicazione d'uso.",
+      "sintesi": "Fungo commestibile molto apprezzato per il sapore, tra i funghi commestibili più apprezzati per il sapore secondo il riassunto dello studio sul TNF-α (Onose 2008). Nessun uso medicinale tradizionale documentato per questa specie; un altro studio cita la vialinina A come composto di origine della medicina tradizionale cinese senza indicare fungo né uso. Descrizione moderna, non indicazione d'uso.",
       "usi": [],
       "fonti": [
         "onose2008",
@@ -46,7 +46,7 @@
   "lacune": [
     "Uso tradizionale: nessun uso medicinale e nessun testo classico (cinese, giapponese, coreano, ayurvedico, tibetano, europeo) trovato; solo l'uso alimentare nello Yunnan.",
     "Studi sull'uomo: nessuno; due studi usano cellule di pazienti ex vivo senza trattamento clinico.",
-    "Oncologia: nessun dato su T. vialis né su pazienti; gli effetti citotossici riguardano T. aurantiotincta; l'effetto del composto sulla cardiotossicità da doxorubicina è solo nel topo.",
+    "Oncologia: nessun dato su T. vialis né su pazienti; gli effetti citotossici riguardano T. aurantiotincta; l'effetto del composto sulla cardiotossicità da doxorubicina è nel topo e in cardiomiociti umani da cellule staminali in provetta.",
     "Sicurezza: nessuno studio di tossicità acuta o cronica e nessun dato nell'uomo; cadmio e arsenico di T. vialis non riportati nel riassunto.",
     "Nomi comuni in italiano, inglese, cinese e giapponese e autore: non confermati.",
     "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto; la fonte del composto negli studi su animali è spesso non indicata."
@@ -140,7 +140,7 @@
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Cellule RBL-2H3, cellule endoteliali umane e cellule T o fibroblasti di pazienti prelevati senza trattamento clinico (oftalmopatia tiroidea, cardiopatia reumatica) con vialinina A o studi su USP4: dati di provetta, non indicano efficacia nell'uomo.",
+        "sintesi": "Cellule RBL-2H3, cellule endoteliali umane e cellule T o fibroblasti di pazienti prelevati senza trattamento clinico (oftalmopatia tiroidea, cardiopatia reumatica) trattati con vialinina A (oftalmopatia tiroidea nello studio di Fang 2016; cardiopatia reumatica nello studio di Yang 2015): dati di provetta, non indicano efficacia nell'uomo.",
         "fonti": [
           "onose2008",
           "xie2006-16901696",
