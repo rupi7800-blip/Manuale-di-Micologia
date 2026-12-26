@@ -1,0 +1,226 @@
+{
+  "nomeScientifico": "Sarcodon scabrosus",
+  "autoreTassonomico": "(Fr.) Karst. (come riportato negli studi; da confermare)",
+  "famiglia": "da confermare",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "bitter mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Uno studio attribuisce al fungo la famiglia «Boraginaceae», che è una famiglia di piante: l'attribuzione è considerata errata e la famiglia è da confermare. Le specie di Sarcodon con ampia letteratura (S. imbricatus, S. aspratus, S. scabripes, S. leucopus, S. calvatus) hanno schede proprie o non sono attribuite qui. Tutti i dati su cellule e animali riguardano diterpenoidi ciatanici purificati dal corpo fruttifero (sarcodonine, scabronine) e non il fungo intero.",
+  "fontiNota": [
+    "wang2024-38528625",
+    "liu2025-40083417"
+  ],
+  "sintesi": "Fungo «amaro» (bitter mushroom) cinese e giapponese studiato quasi solo dal punto di vista chimico: dai corpi fruttiferi sono stati isolati diterpenoidi ciatanici (sarcodonine, scabronine, neosarcodonine) con effetto antinfiammatorio applicati sulla pelle dell'orecchio di topo, antiproliferativo su cellule tumorali in provetta (sarcodonina G, CI50 circa 20 µM) e sulla crescita dei neuriti e sulla secrezione di NGF in cellule in coltura. Nessuno studio sull'uomo, nessun dato su somministrazione orale e nessun uso tradizionale documentato; la commestibilità non è confermata.",
+  "ecologia": {
+    "habitat": "Non riportato nei riassunti letti.",
+    "substrato": "Non riportato nei riassunti letti.",
+    "distribuzione": "Raccolto in Cina e Giappone secondo gli studi di isolamento.",
+    "coltivazione": "Non documentata nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte dei diterpenoidi; estratto metanolico negli studi antinfiammatori; i dati su cellule e animali riguardano composti purificati."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) trovato per la specie; una revisione sul genere Sarcodon cita antichi testi medici non identificati e senza specie.",
+    "Studi sull'uomo: nessuno trovato.",
+    "Oncologia: solo provetta (sarcodonina G su cellule HeLa e altre cinque linee); nessun dato animale o su pazienti.",
+    "Sicurezza: nessuno studio di tossicità e nessun dato su via orale; commestibilità non confermata; metalli pesanti non riportati.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati. Famiglia da confermare.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto; nessuna fonte su polisaccaridi o antiossidanti della specie."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "terpenoidi",
+        "nome": "Sarcodonina A e derivati 19-O-acilici",
+        "classe": "Diterpenoidi ciatanici",
+        "note": "Antinfiammatori applicati sulla pelle dell'orecchio di topo contro l'edema da TPA; derivati della sarcodonina A riducono in provetta la polarizzazione M1 della microglia; attività antibatterica in provetta di diterpenoidi.",
+        "fonti": [
+          "kamo2004",
+          "hirota2002",
+          "cao2022-35597110",
+          "shibata1998"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Sarcodonina G",
+        "classe": "Diterpenoide ciatanico",
+        "note": "Antiproliferativa su cellule HeLa (CI50 circa 20 µM a 2 giorni) e su altre cinque linee tumorali (CI50 20-40 µM), con apoptosi; promuove la crescita dei neuriti in cellule PC12 in presenza di NGF.",
+        "fonti": [
+          "dong2009",
+          "shi2011",
+          "cao2018"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Scabronine A, G e metilestere della scabronina G",
+        "classe": "Diterpenoidi ciatanici",
+        "note": "Stimolano la secrezione di fattori neurotrofici (NGF) e IL-6 da cellule di astrocitoma 1321N1 in provetta.",
+        "fonti": [
+          "obara1999",
+          "obara2001"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Scabronina M e secoscabronina M",
+        "classe": "Diterpenoidi ciatanici",
+        "note": "La scabronina M inibisce la crescita dei neuriti indotta da NGF in cellule PC12 senza citotossicità alle dosi provate.",
+        "fonti": [
+          "liu2012-22401866",
+          "shi2012"
+        ]
+      },
+      {
+        "slug": "terpenoidi",
+        "nome": "Altri diterpenoidi (scabronina J, neosarcodonine A-C e O, sarcodonina ε e altri)",
+        "classe": "Diterpenoidi ciatanici",
+        "note": "Strutture caratterizzate; la struttura della sarcodonina ε è confermata ai raggi X.",
+        "fonti": [
+          "ma2008",
+          "ma2005",
+          "masubuti2013"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "Le neosarcodonine e i derivati della sarcodonina A applicati sull'orecchio del topo (200 µg) riducono l'edema indotto da TPA (neosarcodonina C fino all'87%); i derivati 19-O-acilici riducono l'infiammazione allo stesso modo; in microglia attivata con LPS i derivati riducono la polarizzazione M1 inibendo la via MAPK e la traslocazione di NF-κB, con una simulazione di attacco molecolare su iNOS (solo ipotesi al computer). Bersagli molecolari: MAP chinasi, NF-κB (vie indicate dagli autori), iNOS (solo simulazione). Modello: provetta e animale (topo; applicazione topica; numero non riportato; diterpenoidi purificati).",
+        "fonti": [
+          "hirota2002",
+          "kamo2004",
+          "cao2022-35597110"
+        ]
+      },
+      {
+        "testo": "La sarcodonina G inibisce la crescita di cellule HeLa (CI50 circa 20 µM) con apoptosi dose-dipendente, attivazione di caspasi-3 e -9 e aumento del rapporto Bax/Bcl-2; effetto antiproliferativo anche su altre cinque linee tumorali (CI50 20-40 µM). Bersagli molecolari: caspasi-3, caspasi-9 (marcatori di apoptosi indicati dagli autori), rapporto Bax/Bcl-2. Modello: provetta (composto purificato).",
+        "fonti": [
+          "dong2009"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Scabronine A e G e il metilestere stimolano la secrezione di NGF e IL-6 da cellule 1321N1, con attivazione della proteina chinasi C-ζ; i derivati della sarcodonina G e le scabronine promuovono o inibiscono la crescita dei neuriti in cellule PC12 e neuroni corticali di ratto modulando il segnale dell'NGF. Bersagli molecolari: PKC-ζ, segnale NGF. Modello: provetta (composti purificati).",
+        "fonti": [
+          "obara1999",
+          "obara2001",
+          "shi2011",
+          "liu2012-22401866",
+          "cao2018"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo, applicazione topica sull'orecchio: diterpenoidi purificati riducono l'edema da TPA (neosarcodonina C fino all'87% a 200 µg); numero di animali non riportato; nessun dato per via orale.",
+        "fonti": [
+          "hirota2002",
+          "kamo2004"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HeLa e altre cinque linee tumorali (sarcodonina G, CI50 20-40 µM); microglia attivata con LPS; cellule PC12, 1321N1 e neuroni corticali di ratto (crescita dei neuriti, NGF); batteri Gram-positivi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "dong2009",
+          "cao2022-35597110",
+          "shi2011",
+          "cao2018",
+          "obara2001",
+          "shibata1998"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sui metaboliti secondari del genere Sarcodon (100 composti, attività antitumorale, neurotrofica, antinfiammatoria e altre, da studi in provetta e su animali); non separa i dati per specie e non è usata per attribuire effetti a questa specie.",
+        "fonti": [
+          "liu2025-40083417"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "cutaneo",
+        "livello": "preclinica",
+        "sintesi": "Diterpenoidi purificati riducono l'edema da TPA sull'orecchio del topo; applicazione topica, nessun dato sull'uomo.",
+        "fonti": [
+          "hirota2002",
+          "kamo2004"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Scabronine e sarcodonine modulano la crescita dei neuriti e la secrezione di NGF in cellule in coltura; nessun dato animale o sull'uomo.",
+        "fonti": [
+          "obara1999",
+          "shi2011",
+          "cao2018"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "La sarcodonina G inibisce cellule tumorali in provetta; nessun dato animale o su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "dong2009"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo; nessun dato per via orale.",
+      "Tutti i dati su composti purificati, non sul fungo.",
+      "Concentrazioni micromolari in provetta che non permettono di stimare dosi orali.",
+      "Dosi e numero di animali non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata: nessuno studio clinico, nessuno studio di tossicità e nessun dato di somministrazione orale; la commestibilità non è confermata (il nome «bitter mushroom» indica sapore amaro).",
+    "controindicazioni": [
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni con le terapie; gli studi sul cancro sono solo di provetta.",
+        "fonti": [
+          "dong2009"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso riportato nei riassunti letti per la specie, per assenza di studi di tossicità; gli effetti biologici in provetta sono a concentrazioni micromolari.",
+        "fonti": [
+          "dong2009"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie di Sarcodon, Hydnellum e generi vicini: dati di tossicità e metalli di altre specie non sono attribuibili a questa. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "terpenoidi"
+  ],
+  "slug": "sarcodon-scabrosus"
+}

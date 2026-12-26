@@ -41749,5 +41749,603 @@
     "pmid": "14585625",
     "verifica": "pubmed",
     "id": "royse2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Radulović N, Quang DN, Hashimoto T, Nukada M, Asakawa Y. Terrestrins A-G: p-terphenyl derivatives from the inedible mushroom Thelephora terrestris. Phytochemistry. 2005;66(9):1052-9.",
+    "anno": "2005",
+    "doi": "10.1016/j.phytochem.2005.03.008",
+    "pmid": "15896375",
+    "verifica": "pubmed",
+    "id": "radulovic2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Quang DN, et al. Thelephantins D-H: five p-terphenyl derivatives from the inedible mushroom Thelephora aurantiotincta. Phytochemistry. 2003;63(8):919-24.",
+    "anno": "2003",
+    "doi": "10.1016/s0031-9422(03)00220-6",
+    "pmid": "12895540",
+    "verifica": "pubmed",
+    "id": "quang2003"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Norikura T, et al. Anticancer activities of thelephantin O and vialinin A isolated from Thelephora aurantiotincta. J Agric Food Chem. 2011;59(13):6974-9.",
+    "anno": "2011",
+    "doi": "10.1021/jf200461j",
+    "pmid": "21630659",
+    "verifica": "pubmed",
+    "id": "norikura2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Onose JI, et al. Vialinin A, a novel potent inhibitor of TNF-alpha production from RBL-2H3 cells. Biol Pharm Bull. 2008;31(5):831-3.",
+    "anno": "2008",
+    "doi": "10.1248/bpb.31.831",
+    "pmid": "18451502",
+    "verifica": "pubmed",
+    "id": "onose2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yang J, et al. Cutting edge: Ubiquitin-specific protease 4 promotes Th17 cell function under inflammation by deubiquitinating and stabilizing RORγt. J Immunol. 2015;194(9):4094-7.",
+    "anno": "2015",
+    "doi": "10.4049/jimmunol.1401451",
+    "pmid": "25821221",
+    "verifica": "pubmed",
+    "id": "yang2015-25821221"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xie C, Koshino H, Esumi Y, Takahashi S, Yoshikawa K, Abe N. Vialinin A, a novel 2,2-diphenyl-1-picrylhydrazyl (DPPH) radical scavenger from an edible mushroom in China. Biosci Biotechnol Biochem. 2005;69(12):2326-32.",
+    "anno": "2005",
+    "doi": "10.1271/bbb.69.2326",
+    "pmid": "16377890",
+    "verifica": "pubmed",
+    "id": "xie2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Okada K, et al. Vialinin A is a ubiquitin-specific peptidase inhibitor. Bioorg Med Chem Lett. 2013;23(15):4328-31.",
+    "anno": "2013",
+    "doi": "10.1016/j.bmcl.2013.05.093",
+    "pmid": "23791076",
+    "verifica": "pubmed",
+    "id": "okada2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yoshioka Y, et al. Ubiquitin-specific peptidase 5, a target molecule of vialinin A, is a key molecule of TNF-α production in RBL-2H3 cells. PLoS One. 2013;8(12):e80931.",
+    "anno": "2013",
+    "doi": "10.1371/journal.pone.0080931",
+    "pmid": "24349023",
+    "verifica": "pubmed",
+    "id": "yoshioka2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Yoshioka Y, et al. Vialinin A and thelephantin G, potent inhibitors of tumor necrosis factor-α production, inhibit sentrin/SUMO-specific protease 1 enzymatic activity. Bioorg Med Chem Lett. 2016;26(17):4237-40.",
+    "anno": "2016",
+    "doi": "10.1016/j.bmcl.2016.07.051",
+    "pmid": "27491710",
+    "verifica": "pubmed",
+    "id": "yoshioka2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xie C, Koshino H, Esumi Y, Onose JI, Yoshikawa K, Abe N. Vialinin B, a novel potent inhibitor of TNF-alpha production, isolated from an edible mushroom, Thelephora vialis. Bioorg Med Chem Lett. 2006;16(20):5424-6.",
+    "anno": "2006",
+    "doi": "10.1016/j.bmcl.2006.07.068",
+    "pmid": "16901696",
+    "verifica": "pubmed",
+    "id": "xie2006-16901696"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ye YQ, Negishi C, Hongo Y, Koshino H, Onose JI, Abe N, Takahashi S. Structural elucidation and synthesis of vialinin C, a new inhibitor of TNF-α production. Bioorg Med Chem. 2014;22(8):2442-6.",
+    "anno": "2014",
+    "doi": "10.1016/j.bmc.2014.02.058",
+    "pmid": "24679673",
+    "verifica": "pubmed",
+    "id": "ye2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tagne AMD, et al. Effect of Syk Inhibitory Activity of Vialinin A on Degranulation from Antigen-Stimulated RBL-2H3 Cells. Biol Pharm Bull. 2025;48(6):878-881.",
+    "anno": "2025",
+    "doi": "10.1248/bpb.b25-00121",
+    "pmid": "40545360",
+    "verifica": "pubmed",
+    "id": "tagne2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Tagne AMD, Ishii K, Yoshioka Y, Sugaya K, Onose JI, Yajima S, Abe N. Vialinin A Inhibits Microtubule-Mediated Secretory Granule Transport for Degranulation in RBL-2H3 Cells by Targeting the PI3K/Akt Axis. Molecules. 2026;31(16). Pagine non estratte dai metadati.",
+    "anno": "2026",
+    "doi": "10.3390/molecules31162825",
+    "pmid": "42653907",
+    "verifica": "pubmed",
+    "id": "tagne2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Onose J, et al. Inhibitory effects of vialinin A and its analog on tumor necrosis factor-α release and production from RBL-2H3 cells. Cell Immunol. 2012;279(2):140-4.",
+    "anno": "2012",
+    "doi": "10.1016/j.cellimm.2012.10.008",
+    "pmid": "23246504",
+    "verifica": "pubmed",
+    "id": "onose2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Mao M, et al. Vialinin A alleviates oxidative stress and neuronal injuries after ischaemic stroke by accelerating Keap1 degradation through inhibiting USP4-mediated deubiquitination. Phytomedicine. 2024;124:155304.",
+    "anno": "2024",
+    "doi": "10.1016/j.phymed.2023.155304",
+    "pmid": "38176274",
+    "verifica": "pubmed",
+    "id": "mao2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu J, et al. Ubiquitously specific protease 4 inhibitor-Vialinin A attenuates inflammation and fibrosis in S100-induced hepatitis mice through Rheb/mTOR signalling. J Cell Mol Med. 2021;25(2):1140-1150.",
+    "anno": "2021",
+    "doi": "10.1111/jcmm.16180",
+    "pmid": "33295107",
+    "verifica": "pubmed",
+    "id": "xu2021-33295107"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hou X, et al. USP4 is pathogenic in allergic airway inflammation by inhibiting regulatory T cell response. Life Sci. 2021;281:119720.",
+    "anno": "2021",
+    "doi": "10.1016/j.lfs.2021.119720",
+    "pmid": "34144056",
+    "verifica": "pubmed",
+    "id": "hou2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shuang F, et al. USP4 modulates ZBP1 ubiquitination to regulate microglial PANoptosis and functional outcomes following traumatic brain injury. Cell Death Differ. 2026;33(12):2385-2402.",
+    "anno": "2026",
+    "doi": "10.1038/s41418-026-01749-y",
+    "pmid": "42091674",
+    "verifica": "pubmed",
+    "id": "shuang2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wang Y, et al. A mushroom-derived bioactive compound, Vialinin A, attenuates doxorubicin-induced cardiotoxicity via SUCLG2-associated mitochondrial protection. Chem Biol Interact. 2026;440:112350.",
+    "anno": "2026",
+    "doi": "10.1016/j.cbi.2026.112350",
+    "pmid": "42815872",
+    "verifica": "pubmed",
+    "id": "wang2026-42815872"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sonowal H, et al. Vialinin A, an Edible Mushroom-Derived p-Terphenyl Antioxidant, Prevents VEGF-Induced Neovascularization In Vitro and In Vivo. Oxid Med Cell Longev. 2018;2018:1052102.",
+    "anno": "2018",
+    "doi": "10.1155/2018/1052102",
+    "pmid": "29541344",
+    "verifica": "pubmed",
+    "id": "sonowal2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang C, et al. Kawasaki disease: ubiquitin-specific protease 5 promotes endothelial inflammation via TNFα-mediated signaling. Pediatr Res. 2023;93(7):1883-1890.",
+    "anno": "2023",
+    "doi": "10.1038/s41390-022-02341-z",
+    "pmid": "36329225",
+    "verifica": "pubmed",
+    "id": "huang2023-36329225"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Chen ZG, et al. Inhibition of viability of human retinal microvascular endothelial cells by vialinin A under high glucose condition. Int J Ophthalmol. 2024;17(10):1809-1815.",
+    "anno": "2024",
+    "doi": "10.18240/ijo.2024.10.06",
+    "pmid": "39430017",
+    "verifica": "pubmed",
+    "id": "chen2024-39430017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Fang S, et al. IL-17A Exacerbates Fibrosis by Promoting the Proinflammatory and Profibrotic Function of Orbital Fibroblasts in TAO. J Clin Endocrinol Metab. 2016;101(8):2955-65.",
+    "anno": "2016",
+    "doi": "10.1210/jc.2016-1882",
+    "pmid": "27224264",
+    "verifica": "pubmed",
+    "id": "fang2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Borovička J, et al. A new mushroom hyperaccumulator: Cadmium and arsenic in the ectomycorrhizal basidiomycete Thelephora penicillata. Sci Total Environ. 2022;826:154227.",
+    "anno": "2022",
+    "doi": "10.1016/j.scitotenv.2022.154227",
+    "pmid": "35240185",
+    "verifica": "pubmed",
+    "id": "borovicka2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Wang D, Feng H, Zhou J, Liu TH, Zhang ZY, Xu YY, et al. New insights into the stipitate hydnoid fungi Sarcodon, Hydnellum, and the formerly informally defined Neosarcodon, with emphasis on the edible species marketed in Southwest China. IMA Fungus. 2024;15(1):8.",
+    "anno": "2024",
+    "doi": "10.1186/s43008-023-00138-1",
+    "pmid": "38528625",
+    "verifica": "pubmed",
+    "id": "wang2024-38528625"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kamo T, Imura Y, Hagio T, Makabe H, Shibata H, Hirota M. Anti-inflammatory cyathane diterpenoids from Sarcodon scabrosus. Biosci Biotechnol Biochem. 2004;68(6):1362-5.",
+    "anno": "2004",
+    "doi": "10.1271/bbb.68.1362",
+    "pmid": "15215604",
+    "verifica": "pubmed",
+    "id": "kamo2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hirota M, Morimura K, Shibata H. Anti-inflammatory compounds from the bitter mushroom, Sarcodon scabrosus. Biosci Biotechnol Biochem. 2002;66(1):179-84.",
+    "anno": "2002",
+    "doi": "10.1271/bbb.66.179",
+    "pmid": "11866103",
+    "verifica": "pubmed",
+    "id": "hirota2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cao CY, Yang YX, Xie Z, Chen X, Shi XW, Yin X, Gao JM. Derivatives of sarcodonin A isolated from Sarcodon scabrosus reversed LPS-induced M1 polarization in microglia through MAPK/NF-κB pathway. Bioorg Chem. 2022;125:105854.",
+    "anno": "2022",
+    "doi": "10.1016/j.bioorg.2022.105854",
+    "pmid": "35597110",
+    "verifica": "pubmed",
+    "id": "cao2022-35597110"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shibata H, Irie A, Morita Y. New antibacterial diterpenoids from the Sarcodon scabrosus fungus. Biosci Biotechnol Biochem. 1998;62(12):2450-2.",
+    "anno": "1998",
+    "doi": "10.1271/bbb.62.2450",
+    "pmid": "9972274",
+    "verifica": "pubmed",
+    "id": "shibata1998"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Dong M, Chen SP, Kita K, Ichimura Y, Guo WZ, Lu S, et al. Anti-proliferative and apoptosis-inducible activity of Sarcodonin G from Sarcodon scabrosus in HeLa cells. Int J Oncol. 2009;34(1):201-7.",
+    "anno": "2009",
+    "pmid": "19082491",
+    "verifica": "pubmed",
+    "id": "dong2009"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Shi XW, Liu L, Gao JM, Zhang AL. Cyathane diterpenes from Chinese mushroom Sarcodon scabrosus and their neurite outgrowth-promoting activity. Eur J Med Chem. 2011;46(7):3112-7.",
+    "anno": "2011",
+    "doi": "10.1016/j.ejmech.2011.04.006",
+    "pmid": "21530015",
+    "verifica": "pubmed",
+    "id": "shi2011"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Cao CY, Zhang CC, Shi XW, Li D, Cao W, Yin X, Gao JM. Sarcodonin G Derivatives Exhibit Distinctive Effects on Neurite Outgrowth by Modulating NGF Signaling in PC12 Cells. ACS Chem Neurosci. 2018;9(7):1607-15.",
+    "anno": "2018",
+    "doi": "10.1021/acschemneuro.7b00488",
+    "pmid": "29653489",
+    "verifica": "pubmed",
+    "id": "cao2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Obara Y, Nakahata N, Kita T, Takaya Y, Kobayashi H, Hosoi S, et al. Stimulation of neurotrophic factor secretion from 1321N1 human astrocytoma cells by novel diterpenoids, scabronines A and G. Eur J Pharmacol. 1999;370(1):79-84.",
+    "anno": "1999",
+    "doi": "10.1016/s0014-2999(99)00077-1",
+    "pmid": "10323283",
+    "verifica": "pubmed",
+    "id": "obara1999"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Obara Y, Kobayashi H, Ohta T, Ohizumi Y, Nakahata N. Scabronine G-methylester enhances secretion of neurotrophic factors mediated by an activation of protein kinase C-zeta. Mol Pharmacol. 2001;59(5):1287-97.",
+    "anno": "2001",
+    "doi": "10.1124/mol.59.5.1287",
+    "pmid": "11306714",
+    "verifica": "pubmed",
+    "id": "obara2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Liu L, Shi XW, Zong SC, Tang JJ, Gao JM. Scabronine M, a novel inhibitor of NGF-induced neurite outgrowth from PC12 cells from the fungus Sarcodon scabrosus. Bioorg Med Chem Lett. 2012;22(7):2401-6.",
+    "anno": "2012",
+    "doi": "10.1016/j.bmcl.2012.02.031",
+    "pmid": "22401866",
+    "verifica": "pubmed",
+    "id": "liu2012-22401866"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shi XW, Zhang AL, Pescitelli G, Gao JM. Secoscabronine M, a novel diterpenoid from the Chinese bitter mushroom Sarcodon scabrosus. Chirality. 2012;24(5):386-90.",
+    "anno": "2012",
+    "doi": "10.1002/chir.22031",
+    "pmid": "22517406",
+    "verifica": "pubmed",
+    "id": "shi2012"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ma BJ, Ruan Y. Scabronine J, a new cyathane-type diterpenoid from the basidiomycete Sarcodon scabrosus. J Antibiot (Tokyo). 2008;61(2):86-8.",
+    "anno": "2008",
+    "doi": "10.1038/ja.2008.115",
+    "pmid": "18408328",
+    "verifica": "pubmed",
+    "id": "ma2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Ma BJ, Liu JK. A new bitter diterpenoid from Sarcodon scabrosus. J Basic Microbiol. 2005;45(4):328-30.",
+    "anno": "2005",
+    "doi": "10.1002/jobm.200410531",
+    "pmid": "16028205",
+    "verifica": "pubmed",
+    "id": "ma2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Masubuti H, Endo Y, Araya H, Uekusa H, Fujimoto Y. Establishment of benzodioxazine core structure for sarcodonin class of natural products by X-ray analysis. Org Lett. 2013;15(9):2076-9.",
+    "anno": "2013",
+    "doi": "10.1021/ol400595k",
+    "pmid": "23586893",
+    "verifica": "pubmed",
+    "id": "masubuti2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Zitouni-Haouar FE, Bidartondo MI, Moreno G, Carlavilla JR, Manjón JL, Neggaz S, et al. Bioclimatic Origin Shapes Phylogenetic Structure of Tirmania (Pezizaceae): New Species and New Record from North Africa. J Fungi (Basel). 2023;9(5):532.",
+    "anno": "2023",
+    "doi": "10.3390/jof9050532",
+    "pmid": "37233244",
+    "verifica": "pubmed",
+    "id": "zitouni2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Díez J, Manjón JL, Martin F. Molecular phylogeny of the mycorrhizal desert truffles (Terfezia and Tirmania), host specificity and edaphic tolerance. Mycologia. 2002;94(2):247-259.",
+    "anno": "2002",
+    "doi": "10.1080/15572536.2003.11833230",
+    "pmid": "21156494",
+    "verifica": "pubmed",
+    "id": "diez2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Bouzadi M, Grebenc T, Turunen O, Kraigher H, Taib H, Alafai A, et al. Characterization of natural habitats and diversity of Libyan desert truffles. 3 Biotech. 2017;7(5):328.",
+    "anno": "2017",
+    "doi": "10.1007/s13205-017-0949-5",
+    "pmid": "28955625",
+    "verifica": "pubmed",
+    "id": "bouzadi2017"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Alu'datt MH, Tranchant CC, Alhamad MN, Rababah T, Al-U'datt D, Gammoh S, et al. Impact of ultrasonication on the contents, profiles and biofunctional properties of free and bound phenolics from white desert truffle (Tirmania nivea) and its protein fractions. Food Res Int. 2023;174(Pt 1):113453.",
+    "anno": "2023",
+    "doi": "10.1016/j.foodres.2023.113453",
+    "pmid": "37986408",
+    "verifica": "pubmed",
+    "id": "aludatt2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Said DB, Ali RB, Nouiri E, Hammami MB, Elmay MV, El Aidli S. Therapeutic Effects of Edible Desert Truffle Specie (Tirmania nivea) on Hepatogastric Toxicity Induced by Aspirin Treatment in Rats. J Med Food. 2025;28(6):595-602.",
+    "anno": "2025",
+    "doi": "10.1089/jmf.2023.0202",
+    "pmid": "40333605",
+    "verifica": "pubmed",
+    "id": "said2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Omer EA, Smith DL, Wood KV, el-Menshawi BS. The volatiles of desert truffle: Tirmania nivea. Plant Foods Hum Nutr. 1994;45(3):247-249.",
+    "anno": "1994",
+    "doi": "10.1007/BF01094093",
+    "pmid": "8052580",
+    "verifica": "pubmed",
+    "id": "omer1994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shah NN, Hokkanen S, Pastinen O, Eljamil A, Shamekh S. A study on the fatty acid composition of lipids in truffles selected from Europe and Africa. 3 Biotech. 2020;10(10):415.",
+    "anno": "2020",
+    "doi": "10.1007/s13205-020-02414-y",
+    "pmid": "32953378",
+    "verifica": "pubmed",
+    "id": "shah2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Aboutabl ME, Elkhateeb WA, Masoud MA, Daba GM, Afifi AH, Hussein RA. HPLC and GC-MS-based metabolic profiles and in vivo anticonvulsant, sedative, and antinociceptive potentials of truffles Tirmania nivea and Tirmania pinoyi hydromethanolic extracts in mice. Biomed Chromatogr. 2022;36(12):e5481.",
+    "anno": "2022",
+    "doi": "10.1002/bmc.5481",
+    "pmid": "35971328",
+    "verifica": "pubmed",
+    "id": "aboutabl2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Abdel-Gaber R, Dkhil MA, Elabed S, Santourlidis S, Alharbi HM, Al-Quraishy S, et al. Anticoccidial Effects of Tirmania nivea Extract and In Silico Evaluation of Its Phytochemicals Against Eimeria spp. Biomed Chromatogr. 2026;40(4):e70387.",
+    "anno": "2026",
+    "doi": "10.1002/bmc.70387",
+    "pmid": "41705653",
+    "verifica": "pubmed",
+    "id": "abdelgaber2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Richard F, Bellanger JM, Clowez P, Hansen K, O'Donnell K, Urban A, Sauve M, Courtecuisse R, Moreau PA. True morels (Morchella, Pezizales) of Europe and North America: evolutionary relationships inferred from multilocus data and a unified taxonomy. Mycologia. 2015;107(2):359-82.",
+    "anno": "2015",
+    "doi": "10.3852/14-166",
+    "pmid": "25550303",
+    "verifica": "pubmed",
+    "id": "richard2015"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Vieira V, Fernandes Â, Barros L, Glamočlija J, Ćirić A, Stojković D, Martins A, Soković M, Ferreira ICFR. Wild Morchella conica Pers. from different origins: a comparative study of nutritional and bioactive properties. J Sci Food Agric. 2016;96(1):90-98.",
+    "anno": "2016",
+    "doi": "10.1002/jsfa.7063",
+    "pmid": "25546397",
+    "verifica": "pubmed",
+    "id": "vieira2016"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu N, Lu Y, Hou J, Liu C, Sun Y. A Polysaccharide Purified from Morchella conica Pers. Prevents Oxidative Stress Induced by H2O2 in Human Embryonic Kidney (HEK) 293T Cells. Int J Mol Sci. 2018;19(12):4027.",
+    "anno": "2018",
+    "doi": "10.3390/ijms19124027",
+    "pmid": "30551572",
+    "verifica": "pubmed",
+    "id": "xu2018-30551572"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Xu N, Lu Y, Yao X, Zhao R, Li Z, Li J, Zhang Y, Li B, Zhou Y, Shen H, Wang L, Chen K, Yang L, Lu S. NMCP-2 polysaccharide purified from Morchella conica effectively prevents doxorubicin-induced cardiotoxicity by decreasing cardiomyocyte apoptosis and myocardial oxidative stress. Food Sci Nutr. 2021;9(11):6262-6273.",
+    "anno": "2021",
+    "doi": "10.1002/fsn3.2586",
+    "pmid": "34760256",
+    "verifica": "pubmed",
+    "id": "xu2021-34760256"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Su CA, Xu XY, Liu DY, Wu M, Zeng FQ, Zeng MY, Wei W, Jiang N, Luo X. Isolation and characterization of exopolysaccharide with immunomodulatory activity from fermentation broth of Morchella conica. Daru. 2013;21(1):5.",
+    "anno": "2013",
+    "doi": "10.1186/2008-2231-21-5",
+    "pmid": "23351529",
+    "verifica": "pubmed",
+    "id": "su2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Huang M, Zhang S, Zhang M, Ou S, Pan Z. Effects of polysaccharides from Morchella conica on nitric oxide production in lipopolysaccharide-treated macrophages. Appl Microbiol Biotechnol. 2012;94(3):763-71.",
+    "anno": "2012",
+    "doi": "10.1007/s00253-011-3711-7",
+    "pmid": "22159604",
+    "verifica": "pubmed",
+    "id": "huang2012-22159604"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Wu G, Sun Y, Deng T, Song L, Li P, Zeng H, Tang X. Identification and Functional Characterization of a Novel Immunomodulatory Protein From Morchella conica SH. Front Immunol. 2020;11:559770.",
+    "anno": "2020",
+    "doi": "10.3389/fimmu.2020.559770",
+    "pmid": "33193329",
+    "verifica": "pubmed",
+    "id": "wu2020-33193329"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Begum N, Nasir A, Parveen Z, Muhammad T, Ahmed A, Farman S, Jamila N, Shah M, Bibi NS, Khurshid A, Huma Z, Khalil AAK, Albrakati A, Batiha GE-S. Evaluation of the Hypoglycemic Activity of Morchella conica by Targeting Protein Tyrosine Phosphatase 1B. Front Pharmacol. 2021;12:661803.",
+    "anno": "2021",
+    "doi": "10.3389/fphar.2021.661803",
+    "pmid": "34093192",
+    "verifica": "pubmed",
+    "id": "begum2021"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Haq FU, Imran M, Saleem S, Aftab U, Ghazal A. Investigation of Morchella esculenta and Morchella conica for their antibacterial potential against methicillin-susceptible Staphylococcus aureus, methicillin-resistant Staphylococcus aureus and Streptococcus pyogenes. Arch Microbiol. 2022;204(7):391.",
+    "anno": "2022",
+    "doi": "10.1007/s00203-022-03003-8",
+    "pmid": "35699800",
+    "verifica": "pubmed",
+    "id": "haq2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Haq FU, Imran M, Saleem S, Waheed Y. Antibacterial Activity of Different Extracts of Ascomata of Morchella conica and M. esculenta (Ascomycota) against Salmonella Species. Int J Med Mushrooms. 2022;24(9):85-95.",
+    "anno": "2022",
+    "doi": "10.1615/IntJMedMushrooms.2022044572",
+    "pmid": "36004712",
+    "verifica": "pubmed",
+    "id": "haq2022b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Tesfai A, Hinnenkamp R, Weed B, Carpenter B, Klontz K, Gebru S, Williams L, Hughes S, Skinner G, Jackson T, Yeh M, Viazis S. Understanding the Potential Risks of Consuming Raw Morel Mushrooms: Challenges and Lessons Learned from a Recent Outbreak Linked to Raw Morel Mushrooms. Food Prot Trends. 2025;45(3):222-227.",
+    "anno": "2025",
+    "pmid": "41574286",
+    "verifica": "pubmed",
+    "id": "tesfai2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "farmacovigilanza",
+    "citazione": "Bruneau C, Poilane M, Lecot J, French PCC research group, Landreau A, Le Roux G. Emerging mycotoxic syndromes in France: Epidemiological trends and public health implications (2015-2022). Toxicon. 2025;268:108623.",
+    "anno": "2025",
+    "doi": "10.1016/j.toxicon.2025.108623",
+    "pmid": "41083025",
+    "verifica": "pubmed",
+    "id": "bruneau2025"
   }
 ]

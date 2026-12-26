@@ -1,0 +1,256 @@
+{
+  "nomeScientifico": "Morchella conica",
+  "autoreTassonomico": "Pers.",
+  "famiglia": "Morchellaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "black morel"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Tassonomia instabile: uno studio dichiara illegittimo il nome Morchella conica e chiede di chiarire l'identità del gruppo dei morel neri (M. elata e specie affini) in Europa e Nord America. M. conica var. rigida e M. elata non sono registrate come sinonimi. Molti studi testano più specie di Morchella insieme (M. conica con M. esculenta o altre): i dati sono attribuiti qui solo dove la specie è nominata e la scheda dichiara quando i risultati sono congiunti; i dati di intossicazione riguardano il genere Morchella. Polisaccaridi, proteine ed estratti sono preparati e non equivalgono al fungo.",
+  "fontiNota": [
+    "richard2015",
+    "vieira2016"
+  ],
+  "sintesi": "Morel nero europeo, fungo commestibile apprezzato ma che va cotto bene: i morel (genere Morchella) causano, se crudi o poco cotti, disturbi gastrointestinali e neurologici con segni cerebellari. Gli studi su M. conica sono di provetta e di topo: polisaccaridi antiossidanti e che proteggono dalla cardiotossicità da doxorubicina, un mannano immunomodulante, una proteina immunomodulante, un estratto metanolico che riduce la glicemia nel topo diabetico con inibizione di PTP1B, e estratti con attività antibatterica insieme a M. esculenta. Nessuno studio clinico controllato e nessun uso tradizionale specifico; tassonomia instabile.",
+  "ecologia": {
+    "habitat": "Esemplari selvatici raccolti in boschi di frassino e, per il gruppo dei morel neri, nei giardini su corteccia di pacciamatura.",
+    "substrato": "Non documentato in modo specifico nei riassunti letti.",
+    "distribuzione": "Europa e Nord America, con specie distinte nei due continenti secondo uno studio; raccolte selvatiche in Portogallo e Serbia.",
+    "coltivazione": "Micelio coltivato su vari terreni agarizzati e formazione di sclerozi studiata in laboratorio; ceppo cinese SH con genoma e trascrittoma."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (ascoma)",
+      "nota": "Estratti metanolici ed etanolici; dati nutrizionali e bioattivi."
+    },
+    {
+      "parte": "Micelio e brodo di coltura sommersa",
+      "nota": "Polisaccaridi intracellulari ed extracellulari e proteina immunomodulante del ceppo SH; non equivalgono al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) trovato per M. conica; le uniche menzioni sono affermazioni generiche degli studi moderni (commestibile e medicinale) e usi di altre specie di Morchella non attribuiti.",
+    "Studi sull'uomo: nessuno clinico controllato; una serie di sei persone con effetti cerebellari dopo il consumo di morel (M. conica e M. esculenta insieme).",
+    "Oncologia: solo provetta e un modello murino di cardiotossicità da doxorubicina con un polisaccaride; nessun dato su pazienti.",
+    "Sicurezza: i dati di intossicazione riguardano il genere Morchella e non la sola M. conica; nessuna interazione con farmaci studiata.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride neutro NMCP-2",
+        "classe": "Polisaccaridi",
+        "note": "Peso molecolare medio 48,3 kDa; protegge cellule HEK 293T dall'H2O2 e il topo dalla cardiotossicità da doxorubicina.",
+        "fonti": [
+          "xu2018-30551572",
+          "xu2021-34760256"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Mannano MCP (esopolisaccaride della coltura sommersa)",
+        "classe": "Polisaccaridi",
+        "note": "Omopolimero di mannosio di circa 81,2 kDa, legame (→6)-α-D-mannosio; modula la produzione di ossido nitrico nei macrofagi e la proliferazione dei splenociti.",
+        "fonti": [
+          "su2013"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi intracellulari ed extracellulari (IPMC, EPMC)",
+        "classe": "Polisaccaridi",
+        "note": "Inibiscono la produzione di ossido nitrico nei macrofagi trattati con LPS.",
+        "fonti": [
+          "huang2012-22159604"
+        ]
+      },
+      {
+        "slug": "fip-fve",
+        "nome": "Proteina immunomodulante FIP-mco (ceppo SH)",
+        "classe": "Proteine",
+        "note": "Della famiglia FIP; sopprime la proliferazione di cellule A549 e HepG2 e riduce TNF-α, IL-1β e IL-6 in cellule THP1; origine della proteina (naturale o ricombinante) da verificare.",
+        "fonti": [
+          "wu2020-33193329"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Composti fenolici, tocoferoli, acidi grassi e zuccheri",
+        "classe": "Nutrienti e fitochimici",
+        "note": "Caratterizzati in esemplari selvatici di origine portoghese e serba, con composizione diversa tra le due origini.",
+        "fonti": [
+          "vieira2016"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto metanolico a 100 mg/kg riduce nel topo diabetico da streptozotocina la glicemia da 346 a 132 mg/dl e inibisce in provetta la tirosina fosfatasi PTP1B (CI50 26,5 µg/ml contro 36,2 µg/ml dell'acido oleanolico). Bersagli molecolari: PTP1B. Modello: provetta e animale (topo; numero non riportato; estratto metanolico).",
+        "fonti": [
+          "begum2021"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride NMCP-2 riduce nel topo con cardiotossicità cronica da doxorubicina l'indice cardiaco, gli enzimi cardiaci sierici e lo stress ossidativo e inibisce l'apoptosi mitocondriale (dose e numero non riportati); in cellule HEK 293T protegge dall'H2O2 e recupera il potenziale di membrana mitocondriale. Nessun bersaglio molecolare identificato; marcatori misurati: indice cardiaco, enzimi cardiaci, ROS, potenziale mitocondriale. Modello: provetta e animale (topo; polisaccaride purificato).",
+        "fonti": [
+          "xu2021-34760256",
+          "xu2018-30551572"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I polisaccaridi EPMC e IPMC inibiscono nei macrofagi trattati con LPS la produzione di ossido nitrico (EPMC a 50-200 µg/ml, IPMC a 25-200 µg/ml) e EPMC a 100 µg/ml riduce iNOS e NF-κB, con via HO-1 indicata dagli autori; il mannano MCP modula l'ossido nitrico e la proliferazione dei splenociti. Bersagli molecolari: iNOS, NF-κB, HO-1 (via indicata dagli autori; interazione diretta non dimostrata). Modello: provetta (polisaccaridi purificati).",
+        "fonti": [
+          "huang2012-22159604",
+          "su2013"
+        ]
+      },
+      {
+        "testo": "La proteina FIP-mco sopprime la proliferazione di cellule A549 (15 µg/ml) e HepG2 (5 µg/ml), inibisce migrazione e invasione (15 e 30 µg/ml) con arresto del ciclo e apoptosi, e riduce TNF-α, IL-1β e IL-6 in cellule THP1. Nessun bersaglio molecolare identificato; marcatori misurati: proliferazione, migrazione, citochine. Modello: provetta (proteina del ceppo SH).",
+        "fonti": [
+          "wu2020-33193329"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo con diabete da streptozotocina (estratto metanolico 100 mg/kg) e con cardiotossicità da doxorubicina (polisaccaride NMCP-2); numero di animali non riportato.",
+        "fonti": [
+          "begum2021",
+          "xu2021-34760256"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Macrofagi, cellule HEK 293T, cellule tumorali A549 e HepG2 con polisaccaridi e proteina; estratti di M. conica e M. esculenta contro Staphylococcus aureus, MRSA e Salmonella (risultati congiunti), e su cellule MCF-7 e SW-480 insieme a altre specie di Morchella; nessuna attività antivirale contro HSV-1 negli estratti di M. conica in uno studio su più funghi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "huang2012-22159604",
+          "xu2018-30551572",
+          "wu2020-33193329",
+          "haq2022",
+          "haq2022b",
+          "ulhaq2025",
+          "dogan2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Esemplari selvatici di M. conica di due origini: potere antiossidante e assenza di epatotossicità su cellule epatiche primarie di suino.",
+        "fonti": [
+          "vieira2016"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Estratto metanolico che riduce la glicemia nel topo diabetico e inibisce PTP1B in provetta; nessun dato sull'uomo.",
+        "fonti": [
+          "begum2021"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "Il polisaccaride NMCP-2 riduce nel topo la cardiotossicità da doxorubicina; nessun dato sull'uomo.",
+        "fonti": [
+          "xu2021-34760256"
+        ]
+      },
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Polisaccaridi e proteina immunomodulanti in provetta; nessun dato animale o sull'uomo.",
+        "fonti": [
+          "huang2012-22159604",
+          "su2013",
+          "wu2020-33193329"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Proteina e estratti con attività antiproliferativa in provetta; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "wu2020-33193329",
+          "ulhaq2025"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico controllato sull'uomo.",
+      "Molti studi testano più specie di Morchella insieme.",
+      "Dati su polisaccaridi, proteina ed estratti, non sul fungo cotto consumato.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Tassonomia instabile."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "I morel (genere Morchella) richiedono una cottura completa: se crudi o poco cotti causano sintomi gastrointestinali e neurologici; i dati di intossicazione riguardano il genere e non permettono di separare M. conica.",
+    "controindicazioni": [
+      {
+        "testo": "Consumo di morel crudi o poco cotti: sindrome gastrointestinale e sindrome neurologica con segni cerebellari documentate per il genere Morchella; un focolaio negli Stati Uniti nel 2023 con morel importati ha causato 2 decessi.",
+        "fonti": [
+          "lagrange2020",
+          "vodovar2024",
+          "tesfai2025"
+        ]
+      },
+      {
+        "testo": "Chi è in terapia oncologica: nessun dato su interazioni; il polisaccaride protegge il cuore nel topo trattato con doxorubicina senza che sia noto se interferisca con l'effetto antitumorale.",
+        "fonti": [
+          "xu2021-34760256"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Sei persone con effetti cerebellari (vertigini, atassia) 6-12 ore dopo il consumo di morel (M. conica e M. esculenta insieme), risolti in un giorno.",
+        "fonti": [
+          "pfab2008"
+        ]
+      },
+      {
+        "testo": "Nel genere Morchella (specie non separate): sintomi neurologici nel 65,4% di 52 ingestioni in una revisione con letalità 7,7%; in Francia nel 2010-2020 446 casi con soli morel (83,6% con sintomi gastrointestinali, 53,3% neurologici, 8 con shock, 2 decessi); nel 2015-2022 il 57,8% dei 275 casi di sindromi micotossiche emergenti era una sindrome neurotossica da morel.",
+        "fonti": [
+          "simon2025",
+          "vodovar2024",
+          "bruneau2025"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con i falsi morel (Gyromitra) e con altri morel: l'identificazione spetta a un micologo. Nei riassunti letti non emerge una tossicità intrinseca specifica di M. conica. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fip-fve",
+    "fenoli"
+  ],
+  "slug": "morchella-conica"
+}

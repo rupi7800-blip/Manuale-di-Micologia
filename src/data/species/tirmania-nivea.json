@@ -1,0 +1,218 @@
+{
+  "nomeScientifico": "Tirmania nivea",
+  "autoreTassonomico": "(Desf.) Trappe",
+  "famiglia": "Pezizaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "white desert truffle"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Tirmania pinoyi e Tirmania sahariensis sono specie distinte; Terfezia nivea non è confermato come sinonimo. Molti studi trattano T. nivea insieme a T. pinoyi o a Terfezia boudieri: i dati sono attribuiti qui solo dove la specie è nominata e la scheda dichiara quando i risultati sono congiunti. I nomi arabi «Zubaidi» (Bahrein) e «Al-Kamah» (Arabia Saudita) indicano i tartufi del deserto in generale e non sono attribuiti alla sola specie.",
+  "fontiNota": [
+    "zitouni2023",
+    "diez2002"
+  ],
+  "sintesi": "Tartufo del deserto bianco (ascomicete ipogeo) dell'Africa settentrionale e del Medio Oriente, in simbiosi con piante del genere Helianthemum, apprezzato come alimento in Libia, Bahrein e Sahara algerino. Nessuno studio clinico sull'uomo: i dati umani sono due indagini etnomicologiche, secondo cui il fungo (o i tartufi del deserto nel complesso) è usato anche per debolezza e infezioni oculari. Gli studi sono su topo e ratto con estratti (analgesia e sedazione, danno gastrico, epatico e renale da aspirina, memoria con scopolamina) e di provetta (antiossidanti, antimicrobici, anticoccidici). Nessuno studio sul cancro e nessun dato di sicurezza.",
+  "ecologia": {
+    "habitat": "Deserti e zone aride e semiaride del Mediterraneo, Medio Oriente e Nord Africa; confermato nel Sahara algerino iperarido e nel Negev.",
+    "substrato": "Simbionte micorrizico (ectendomicorrizico) con piante di Cistaceae, in particolare Helianthemum; suoli alcalini.",
+    "distribuzione": "Algeria, Tunisia, Libia, Arabia Saudita, Bahrein, Negev, Marocco.",
+    "coltivazione": "Micelio e biomassa ottenuti in laboratorio da ascospore; micorrizazione con Argania spinosa in serra; nessuna coltivazione commerciale documentata. Le piogge autunnali sono il fattore più legato alla produttività."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (ascocarpo)",
+      "nota": "Estratti acquosi, idroalcolici e metanolici."
+    },
+    {
+      "parte": "Biomassa miceliale da ascospore",
+      "nota": "Usata in laboratorio e come inoculo; non equivale al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-acquoso",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Alimento tradizionale in Libia, in Bahrein (bollito con sale e spezie o fritto nel burro chiarificato di agnello) e nel Sahara algerino (con cuscus, carne o in zuppa). In un'indagine su 60 raccoglitori algerini i tartufi del deserto nel complesso, e non la sola T. nivea (la specie meno apprezzata), sono usati per le infezioni oculari (22%), la debolezza (19%) e la fertilità maschile (19%); in Bahrein il consumo per motivi sessuali è una credenza riferita in un questionario, e i raccoglitori dichiarano di non cercarli a scopo medicinale. Descrizione moderna, non indicazione d'uso.",
+      "usi": [
+        {
+          "uso": "Debolezza (tartufi del deserto nel complesso, indagine su 60 raccoglitori algerini)",
+          "aree": [
+            "vitalita"
+          ],
+          "fonti": [
+            "bradai2015"
+          ]
+        }
+      ],
+      "fonti": [
+        "bouzadi2017",
+        "mandeel2007",
+        "bradai2015"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo) letto; i dati sono da indagini etnomicologiche moderne, riferite ai tartufi del deserto nel complesso.",
+    "Studi sull'uomo: nessuno clinico; solo due indagini etnomicologiche.",
+    "Oncologia: nessuno studio su T. nivea; quelli trovati riguardano Terfezia boudieri e T. claveryi.",
+    "Sicurezza: nessuno studio di tossicità; un estratto in cloroformio di T. pinoyi (altra specie) è mutageno nel test di Ames, dato non attribuito a T. nivea.",
+    "Nomi comuni in italiano, cinese e giapponese: non confermati.",
+    "Molti studi trattano insieme più specie; dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli (acido gallico, miricetina, epicatechina, catechina, acido clorogenico)",
+        "classe": "Polifenoli",
+        "note": "Più rappresentati negli estratti di T. nivea; in un altro studio gallico e miricetina sono riferiti alle due specie insieme (T. nivea e Terfezia boudieri).",
+        "fonti": [
+          "aludatt2023",
+          "hammami2023"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Acidi fenolici e vitamina C dell'estratto acquoso",
+        "classe": "Polifenoli e vitamine",
+        "note": "Acido chinico, siringico, o-cumarico, clorogenico, caffeico, luteolina-7-O-glucoside, vitamina C, 4-O-caffeoilchinico.",
+        "fonti": [
+          "said2025"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Composti volatili (1-ottene-3-olo, esanale e altri)",
+        "classe": "Volatili",
+        "note": "Profilo confrontato con Terfezia boudieri e Picoa lefebvrei; T. nivea ha più derivati di amminoacidi.",
+        "fonti": [
+          "kamle2017"
+        ]
+      },
+      {
+        "slug": "steroli",
+        "nome": "Acidi grassi (palmitico, stearico, oleico, linoleico)",
+        "classe": "Lipidi",
+        "note": "Dati per le specie complessive in confronti con specie europee e africane; per T. nivea non sempre separati.",
+        "fonti": [
+          "omer1994",
+          "shah2020"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Proteine",
+        "classe": "Proteine",
+        "note": "Albumine 16,8% in una frazione proteica; il dato sul contenuto proteico libico riguarda il genere.",
+        "fonti": [
+          "aludatt2023",
+          "bouzadi2017"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto idroalcolico a 100 e 300 mg/kg riduce nel topo le contorsioni del 50% e dell'87%, ha effetto sedativo e anticonvulsivante meno forte di quello di T. pinoyi e aumenta il GABA cerebrale. Bersagli molecolari: GABA (marcatore misurato); nessun recettore identificato. Modello: animale (topo; numero non riportato; estratto idroalcolico; studio con due specie).",
+        "fonti": [
+          "aboutabl2022"
+        ]
+      },
+      {
+        "testo": "L'estratto acquoso a 25, 50 e 100 mg/kg per 14 giorni migliora nel ratto trattato con aspirina (10 mg/kg) i danni gastrici, epatici e renali; l'estratto a 400 mg/kg per 21 giorni migliora nel topo con amnesia da scopolamina (1 mg/kg) la memoria nel labirinto di Morris e riduce lo stress ossidativo, con una simulazione di attacco molecolare di acido gallico e miricetina sull'acetilcolinesterasi (solo ipotesi al computer). Bersagli molecolari: acetilcolinesterasi (solo simulazione). Modello: animale (ratto e topo; numero non riportato; estratti).",
+        "fonti": [
+          "said2025",
+          "smach2025"
+        ]
+      },
+      {
+        "testo": "Le frazioni fenoliche e proteiche, dopo ultrasuoni, inibiscono in provetta l'α-amilasi (fino a 99,2%) e l'enzima convertitore dell'angiotensina (fino a 71,1%) e sono antiossidanti; l'estratto inibisce in provetta la sporulazione degli oociti di Eimeria. Bersagli molecolari: α-amilasi, enzima convertitore dell'angiotensina (ACE). Modello: provetta (estratti e frazioni).",
+        "fonti": [
+          "aludatt2023",
+          "abdelgaber2026"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo e ratto con estratti (100 e 300 mg/kg per l'analgesia; 25-100 mg/kg per 14 giorni nel ratto trattato con aspirina; 400 mg/kg per 21 giorni nell'amnesia da scopolamina); numero di animali non riportato.",
+        "fonti": [
+          "aboutabl2022",
+          "said2025",
+          "smach2025"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Attività antiossidante, antibatterica, antidiabetica (α-amilasi), anti-ACE e anticoccidica di estratti; alcuni studi insieme a Terfezia boudieri. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "hammami2023",
+          "aludatt2023",
+          "abdelgaber2026",
+          "gouzi2011"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "digestivo",
+        "livello": "preclinica",
+        "sintesi": "L'estratto acquoso riduce nel ratto il danno gastrico, epatico e renale da aspirina; nessun dato sull'uomo.",
+        "fonti": [
+          "said2025"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Analgesia e sedazione nel topo con aumento del GABA; miglioramento della memoria nel topo con scopolamina; nessun dato sull'uomo.",
+        "fonti": [
+          "aboutabl2022",
+          "smach2025"
+        ]
+      },
+      {
+        "area": "metabolico",
+        "livello": "preclinica",
+        "sintesi": "Inibizione dell'α-amilasi in provetta da frazioni fenoliche e proteiche; nessun dato animale o sull'uomo.",
+        "fonti": [
+          "aludatt2023"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio clinico sull'uomo.",
+      "Diversi studi trattano insieme T. nivea con T. pinoyi o Terfezia boudieri.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Nessun dato di sicurezza."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza non documentata: nessuno studio clinico né di tossicità. È un alimento tradizionale nelle regioni d'origine, ma il consumo non è uno studio di sicurezza.",
+    "controindicazioni": [
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [],
+    "note": "Dati di sicurezza di altre specie (T. pinoyi) non sono attribuiti a T. nivea. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "fenoli",
+    "metaboliti-fungini",
+    "steroli"
+  ],
+  "slug": "tirmania-nivea"
+}

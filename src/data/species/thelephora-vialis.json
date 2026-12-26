@@ -1,0 +1,263 @@
+{
+  "nomeScientifico": "Thelephora vialis",
+  "autoreTassonomico": "da confermare",
+  "famiglia": "Thelephoraceae (confermata solo per il genere Thelephora)",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "«Thelephora vialinina» non esiste in PubMed (probabile confusione con il composto vialinina): non è registrato come sinonimo. La vialinina A è stata isolata anche da T. terrestris e T. aurantiotincta, descritte come non commestibili, quindi non è un marcatore esclusivo della specie; gli studi sul cancro con T. aurantiotincta, quelli su T. ganbajun e quelli sulle sue teleganbanine non sono attribuiti a questa scheda. Quasi tutti gli studi su animali e cellule riguardano la vialinina A purificata e non il fungo; per molti la fonte del composto non è indicata.",
+  "fontiNota": [
+    "bailly2022",
+    "radulovic2005",
+    "quang2003",
+    "norikura2011"
+  ],
+  "sintesi": "Fungo ectomicorrizico commestibile e apprezzato dello Yunnan (Cina) dal quale sono stati isolati i p-terfenili vialinina A, B e C, potenti inibitori in provetta della produzione di TNF-α in cellule RBL-2H3 (CI50 nell'ordine dei nanomolari per vialinina A e B) e antiossidanti. La vialinina A purificata è poi studiata come inibitore delle deubiquitinasi USP4 e USP5 e della proteasi SENP1, con effetti nel topo (ictus, epatite autoimmune, asma, trauma cerebrale, cardiotossicità da doxorubicina, neovascolarizzazione). Nessuno studio sull'uomo; non esiste un uso medicinale tradizionale documentato, solo l'uso alimentare locale. Nessun dato di sicurezza nell'uomo.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico con pini nello Yunnan (Cina).",
+    "substrato": "Micorriza con pini.",
+    "distribuzione": "Yunnan (Cina), secondo lo studio di isolamento della vialinina A.",
+    "coltivazione": "Non documentata nelle fonti lette."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero essiccato",
+      "nota": "Da cui sono stati isolati vialinina A, B e C; i dati su animali e cellule riguardano composti purificati e non equivalgono al fungo."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo commestibile molto apprezzato per il sapore, tra i funghi commestibili più apprezzati dello Yunnan secondo il riassunto dello studio di isolamento della vialinina A. Nessun uso medicinale tradizionale documentato per questa specie; un altro studio cita la vialinina A come composto di origine della medicina tradizionale cinese senza indicare fungo né uso. Descrizione moderna, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "onose2008",
+        "yang2015-25821221"
+      ]
+    }
+  ],
+  "lacune": [
+    "Uso tradizionale: nessun uso medicinale e nessun testo classico (cinese, giapponese, coreano, ayurvedico, tibetano, europeo) trovato; solo l'uso alimentare nello Yunnan.",
+    "Studi sull'uomo: nessuno; due studi usano cellule di pazienti ex vivo senza trattamento clinico.",
+    "Oncologia: nessun dato su T. vialis né su pazienti; gli effetti citotossici riguardano T. aurantiotincta; l'effetto del composto sulla cardiotossicità da doxorubicina è solo nel topo.",
+    "Sicurezza: nessuno studio di tossicità acuta o cronica e nessun dato nell'uomo; cadmio e arsenico di T. vialis non riportati nel riassunto.",
+    "Nomi comuni in italiano, inglese, cinese e giapponese e autore: non confermati.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto; la fonte del composto negli studi su animali è spesso non indicata."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Vialinina A",
+        "classe": "p-terfenile catecolico",
+        "note": "Isolata da T. vialis; inibisce il TNF-α in cellule RBL-2H3 (CI50 0,09 nM), è antiossidante (DPPH, EC50 14,0 µM, vicina al BHT con 10,0 µM) e inibisce USP4, USP5 e SENP1 (CI50 1,64 µM per SENP1). Descritta anche in altre specie di Thelephora.",
+        "fonti": [
+          "onose2008",
+          "xie2005",
+          "okada2013",
+          "yoshioka2013",
+          "yoshioka2016",
+          "bailly2022"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Vialinina B",
+        "classe": "Dibenzofurano",
+        "note": "Isolata da T. vialis; inibisce il TNF-α in cellule RBL-2H3 con CI50 0,02 nM.",
+        "fonti": [
+          "xie2006-16901696"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Vialinina C",
+        "classe": "p-terfenile",
+        "note": "Isolata da T. vialis; inibisce la produzione di TNF-α con CI50 0,89 µM.",
+        "fonti": [
+          "ye2014"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "La vialinina A inibisce in cellule RBL-2H3 la produzione di TNF-α e la degranulazione (CI50 0,09 nM per il TNF-α); inibisce la deubiquitinasi USP5, la proteasi SENP1 e la chinasi Syk, e blocca il trasporto dei granuli sull'asse PI3K/Akt. Bersagli molecolari: USP5, USP4, SENP1, Syk, asse PI3K/Akt (asse indicato dagli autori). Modello: provetta (composto purificato).",
+        "fonti": [
+          "onose2008",
+          "yoshioka2013",
+          "okada2013",
+          "yoshioka2016",
+          "tagne2025",
+          "tagne2026",
+          "onose2012"
+        ]
+      },
+      {
+        "testo": "La vialinina A (2 mg/kg per via intraventricolare dopo riperfusione) riduce nel topo con ictus ischemico lo stress ossidativo e il danno neuronale accelerando la degradazione di Keap1 per inibizione della deubiquitinazione da parte di USP4; nel topo con epatite autoimmune da S100 riduce infiammazione e fibrosi e la via Rheb/mTOR; nel topo con asma allergica da ovalbumina riduce l'infiltrato polmonare; nel topo con trauma cerebrale riduce la PANoptosi microgliale (USP4 e ubiquitinazione di ZBP1). Bersagli molecolari: USP4, Keap1, Rheb/mTOR, ZBP1 (vie indicate dagli autori; interazione diretta non sempre dimostrata). Modello: animale (topo; dose e numero non sempre riportati; vialinina A purificata).",
+        "fonti": [
+          "mao2024",
+          "xu2021-33295107",
+          "hou2021",
+          "shuang2026"
+        ]
+      },
+      {
+        "testo": "La vialinina A riduce nel topo con cardiotossicità da doxorubicina il danno cardiaco e lo stress ossidativo mitocondriale, con legame a SUCLG2, e protegge cardiomiociti derivati da cellule staminali umane; riduce in cellule HUVEC e nel topo la neovascolarizzazione indotta da VEGF (migrazione, tubulogenesi, NF-κB), e in cellule endoteliali coronariche umane l'infiammazione da TNF-α o da siero di malattia di Kawasaki via USP5. Bersagli molecolari: SUCLG2, NF-κB, USP5. Modello: provetta e animale (topo; dose e numero non riportati; vialinina A purificata).",
+        "fonti": [
+          "wang2026-42815872",
+          "sonowal2018",
+          "huang2023-36329225"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "In cellule endoteliali retiniche umane in alto glucosio la vialinina A (5 µmol/L) riduce proliferazione, migrazione e VEGF. Nessun bersaglio molecolare identificato; marcatori misurati: vitalità cellulare, migrazione, VEGF. Modello: provetta (composto purificato).",
+        "fonti": [
+          "chen2024-39430017"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topo: ictus ischemico, epatite autoimmune, asma allergica, trauma cerebrale, cardiotossicità da doxorubicina e neovascolarizzazione con vialinina A purificata (non il fungo); dosi e numero non sempre riportati.",
+        "fonti": [
+          "mao2024",
+          "xu2021-33295107",
+          "hou2021",
+          "shuang2026",
+          "wang2026-42815872",
+          "sonowal2018"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule RBL-2H3, cellule endoteliali umane e cellule T o fibroblasti di pazienti prelevati senza trattamento clinico (oftalmopatia tiroidea, cardiopatia reumatica) con vialinina A o studi su USP4: dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "onose2008",
+          "xie2006-16901696",
+          "ye2014",
+          "chen2024-39430017",
+          "huang2023-36329225",
+          "fang2016",
+          "yang2015-25821221"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Revisione sui derivati p-terfenili del genere Thelephora con attività antinfiammatoria e antitumorale; non usata per attribuire a T. vialis effetti sul cancro.",
+        "fonti": [
+          "bailly2022"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "La vialinina A purificata inibisce TNF-α e degranulazione in provetta e riduce infiammazione e fibrosi nel topo; nessun dato sull'uomo.",
+        "fonti": [
+          "onose2008",
+          "xu2021-33295107",
+          "hou2021"
+        ]
+      },
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "La vialinina A purificata protegge il neurone nel topo con ictus e riduce la PANoptosi microgliale nel topo con trauma cerebrale; nessun dato sull'uomo.",
+        "fonti": [
+          "mao2024",
+          "shuang2026"
+        ]
+      },
+      {
+        "area": "cardiovascolare",
+        "livello": "preclinica",
+        "sintesi": "La vialinina A purificata riduce la cardiotossicità da doxorubicina nel topo e la neovascolarizzazione; nessun dato sull'uomo.",
+        "fonti": [
+          "wang2026-42815872",
+          "sonowal2018",
+          "huang2023-36329225"
+        ]
+      },
+      {
+        "area": "epatico",
+        "livello": "preclinica",
+        "sintesi": "La vialinina A purificata riduce infiammazione e fibrosi nel topo con epatite autoimmune; nessun dato sull'uomo.",
+        "fonti": [
+          "xu2021-33295107"
+        ]
+      },
+      {
+        "area": "respiratorio",
+        "livello": "preclinica",
+        "sintesi": "Riduzione dell'infiltrato polmonare nel topo con asma allergica; nessun dato sull'uomo.",
+        "fonti": [
+          "hou2021"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Tutti i dati su animali e cellule riguardano composti purificati, non il fungo; la fonte del composto spesso non è indicata.",
+      "Nessun dato di sicurezza nell'uomo.",
+      "Dosi e numero di animali spesso non riportati."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Sicurezza per l'uomo non documentata: nessuno studio clinico né di tossicità. È descritto come commestibile nello Yunnan, ma i dati sono su composti purificati; il rischio documentato è lo scambio con specie non commestibili dello stesso genere.",
+    "controindicazioni": [
+      {
+        "testo": "Rischio di scambio con altre specie di Thelephora non commestibili (T. terrestris, T. aurantiotincta): la vialinina A è stata isolata anche da loro, quindi la presenza del composto non garantisce che il fungo sia T. vialis; l'identificazione spetta a un micologo.",
+        "fonti": [
+          "radulovic2005",
+          "quang2003",
+          "norikura2011"
+        ]
+      },
+      {
+        "testo": "Chi assume immunosoppressori, farmaci anti-TNF o chemioterapici: nessun dato; la vialinina A è un potente inibitore del TNF-α in provetta e nel topo protegge il cuore dalla doxorubicina, ma l'effetto sul tumore in terapia non è studiato.",
+        "fonti": [
+          "onose2008",
+          "wang2026-42815872"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Immunosoppressori e farmaci anti-TNF: la vialinina A inibisce il TNF-α in provetta più del tacrolimus (CI50 0,09 contro 0,25 nM); un effetto additivo è ipotizzabile, non studiato nell'uomo e non riferito al fungo intero.",
+        "fonti": [
+          "onose2008"
+        ]
+      }
+    ],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso umano segnalato, per assenza di studi clinici. Un solo campione di T. vialis ha mostrato 923 mg/kg di selenio in uno studio sui metalli del genere Thelephora.",
+        "fonti": [
+          "borovicka2022"
+        ]
+      }
+    ],
+    "note": "Dati su metalli, selenio e dosi sul fungo intero scarsi: non è possibile stabilire un consumo sicuro. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "metaboliti-fungini"
+  ],
+  "slug": "thelephora-vialis"
+}
