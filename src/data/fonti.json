@@ -42347,5 +42347,175 @@
     "pmid": "41083025",
     "verifica": "pubmed",
     "id": "bruneau2025"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Stadler M, Wollweber H, Jäger W, Briegert M, Venturella G, Castro JM, Tichy HV. Cryptic species related to Daldinia concentrica and D. eschscholzii, with notes on D. bakeri. Mycol Res. 2004;108(Pt 3):257-73.",
+    "anno": "2004",
+    "doi": "10.1017/s0953756204009335",
+    "pmid": "15185977",
+    "verifica": "pubmed",
+    "id": "stadler2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Stadler M, Læssøe T, Fournier J, Decock C, Schmieschek B, Tichy HV, Peršoh D. A polyphasic taxonomy of Daldinia (Xylariaceae). Stud Mycol. 2014;77(1):1-143.",
+    "anno": "2014",
+    "doi": "10.3114/sim0016",
+    "pmid": "24790283",
+    "verifica": "pubmed",
+    "id": "stadler2014"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Benie T, Kouakou K, Thieulant ML. Estrogen effects of Daldinia concentrica and Psathyrella efflorescens extracts in vitro. J Ethnopharmacol. 2008;116(1):152-60.",
+    "anno": "2008",
+    "doi": "10.1016/j.jep.2007.11.018",
+    "pmid": "18164884",
+    "verifica": "pubmed",
+    "id": "benie2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "tassonomia",
+    "citazione": "Stadler M, Baumgartner M, Grothe T, Mühlbauer A, Seip S, Wollweber H. Concentricol, a taxonomically significant triterpenoid from Daldinia concentrica. Phytochemistry. 2001;56(8):787-93.",
+    "anno": "2001",
+    "doi": "10.1016/s0031-9422(01)00032-2",
+    "pmid": "11324905",
+    "verifica": "pubmed",
+    "id": "stadler2001"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Quang DN, Hashimoto T, Tanaka M, Baumgartner M, Stadler M, Asakawa Y. Concentriols B, C and D, three squalene-type triterpenoids from the ascomycete Daldinia concentrica. Phytochemistry. 2002;61(3):345-53.",
+    "anno": "2002",
+    "doi": "10.1016/s0031-9422(02)00264-9",
+    "pmid": "12359521",
+    "verifica": "pubmed",
+    "id": "quang2002b"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Gong D, Xie B, Sun Y, Cheng Y, Tian X, Zhou Z, Tian LW. Daldiconoids A-G: 3,4-Secolanostane triterpenoids from the fruiting bodies of Daldinia concentrica and their anti-inflammatory activity. Phytochemistry. 2024;225:114201.",
+    "anno": "2024",
+    "doi": "10.1016/j.phytochem.2024.114201",
+    "pmid": "38942106",
+    "verifica": "pubmed",
+    "id": "gong2024-38942106"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Ki DW, Kim SE, Kim JY, Song JG, Hwang BS, Lee IK, Yun BS. Daldinans D-G, new isoindolinone antioxidants isolated from the ascomycete Daldinia concentrica. J Nat Med. 2022;76(2):476-481.",
+    "anno": "2022",
+    "doi": "10.1007/s11418-021-01592-0",
+    "pmid": "35034277",
+    "verifica": "pubmed",
+    "id": "ki2022"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Kamauchi H, Shiraishi Y, Kojima A, Kawazoe N, Kinoshita K, Koyama K. Isoindolinones, Phthalides, and a Naphthoquinone from the Fruiting Body of Daldinia concentrica. J Nat Prod. 2018;81(5):1290-1294.",
+    "anno": "2018",
+    "doi": "10.1021/acs.jnatprod.7b00976",
+    "pmid": "29715021",
+    "verifica": "pubmed",
+    "id": "kamauchi2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Shao HJ, Qin XD, Dong ZJ, Zhang HB, Liu JK. Induced daldinin A, B, C with a new skeleton from cultures of the ascomycete Daldinia concentrica. J Antibiot (Tokyo). 2008;61(3):115-9.",
+    "anno": "2008",
+    "doi": "10.1038/ja.2008.119",
+    "pmid": "18503188",
+    "verifica": "pubmed",
+    "id": "shao2008"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chang CW, Chein RJ. Absolute configuration of anti-HIV-1 agent (-)-concentricolide: total synthesis of (+)-(R)-concentricolide. J Org Chem. 2011;76(10):4154-7.",
+    "anno": "2011",
+    "doi": "10.1021/jo2004132",
+    "pmid": "21462994",
+    "verifica": "pubmed",
+    "id": "chang2011-21462994"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Quang DN, Lam DM, Hanh NTH, Que DD. Cytotoxic constituents from the fungus Daldinia concentrica (Xylariaceae). Nat Prod Res. 2013;27(4-5):486-90.",
+    "anno": "2013",
+    "doi": "10.1080/14786419.2012.698411",
+    "pmid": "22724545",
+    "verifica": "pubmed",
+    "id": "quang2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Quang DN, Hashimoto T, Tanaka M, Baumgartner M, Stadler M, Asakawa Y. Chemical constituents of the ascomycete Daldinia concentrica. J Nat Prod. 2002;65(12):1869-74.",
+    "anno": "2002",
+    "doi": "10.1021/np020301h",
+    "pmid": "12502330",
+    "verifica": "pubmed",
+    "id": "quang2002"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Qin XD, Liu JK. Natural aromatic steroids as potential molecular fossils from the fruiting bodies of the ascomycete Daldinia concentrica. J Nat Prod. 2004;67(12):2133-5.",
+    "anno": "2004",
+    "doi": "10.1021/np049793j",
+    "pmid": "15620272",
+    "verifica": "pubmed",
+    "id": "qin2004"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lee IK, Seok SJ, Kim WG, Yun BS. Diaporthin and Orthosporin from the Fruiting Body of Daldinia concentrica. Mycobiology. 2006;34(1):38-40.",
+    "anno": "2006",
+    "doi": "10.4489/MYCO.2006.34.1.038",
+    "pmid": "24039468",
+    "verifica": "pubmed",
+    "id": "lee2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sun Q, Hu S, Song Y, Zhu R, Li L, Li J, Zhang T, Gao Q, Wang Y, Fang L. Total Synthesis, Discovery and Biological Evaluation of Daldinin A Derivatives for Improving Hyperglycemia-Induced Endothelial Cell Death. Chem Pharm Bull. 2021;69(8):760-767.",
+    "anno": "2021",
+    "doi": "10.1248/cpb.c21-00211",
+    "pmid": "34334519",
+    "verifica": "pubmed",
+    "id": "sun2021-34334519"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hammerle F, Quirós-Guerrero L, Wolfender JL, Peintner U, Siewert B. Highlighting the Phototherapeutical Potential of Fungal Pigments in Various Fruiting Body Extracts with Informed Feature-Based Molecular Networking. Microb Ecol. 2023;86(3):1972-1992.",
+    "anno": "2023",
+    "doi": "10.1007/s00248-023-02200-2",
+    "pmid": "36947169",
+    "verifica": "pubmed",
+    "id": "hammerle2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Yu M, Chen S, Shi J, Chen W, Qiu Y, Lan J, Qu S, Feng J, Wang R, Lin F, Huang G, Zheng C. Structures and Biological Activities of Secondary Metabolites from Daldinia spp. J Fungi (Basel). 2024;10(12):833.",
+    "anno": "2024",
+    "doi": "10.3390/jof10120833",
+    "pmid": "39728329",
+    "verifica": "pubmed",
+    "id": "yu2024"
   }
 ]

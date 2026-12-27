@@ -1,0 +1,246 @@
+{
+  "nomeScientifico": "Daldinia concentrica",
+  "famiglia": "Hypoxylaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "La famiglia è Hypoxylaceae nella letteratura recente; studi più vecchi usano Xylariaceae. D. concentrica è distinta da D. eschscholzii, D. childiae, D. caldariorum e D. cf. concentrica, trattate come specie diverse dalle fonti: nessun dato di queste è attribuito qui. Nomi comuni e autore del binomio non confermati.",
+  "fontiNota": [
+    "stadler2004",
+    "stadler2014"
+  ],
+  "sintesi": "Fungo lignicolo duro e nero (ascomicete) noto in Europa, senza uso tradizionale documentato oltre a un cenno di medicina tradizionale africana e a un'indagine etnomicologica in Camerun. Ha una chimica studiata: concentricolo (marcatore della specie), daldiconoidi antinfiammatori in provetta, daldinani antiossidanti, daldiquinone antiangiogenico. Un dato di cautela: estratti attivano il recettore degli estrogeni in cellule di tumore mammario in provetta. Nessuno studio sull'uomo; commestibilità non confermata.",
+  "ecologia": {
+    "habitat": "Fungo che decompone il legno; raccolte in Europa, in Corea (isole del Mar Giallo), in Vietnam e in Camerun.",
+    "substrato": "Legno; degrada la lignina anche nei substrati non fenolici.",
+    "distribuzione": "Raccolte in Europa, Corea, Vietnam e Camerun; distribuzione completa non confermata.",
+    "coltivazione": "Cresce in coltura su legno e in coltura liquida, con metaboliti indotti (daldinine)."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero (stroma)",
+      "nota": "Fonte della maggior parte dei composti isolati."
+    },
+    {
+      "parte": "Micelio in coltura",
+      "nota": "Daldinine indotte in coltura; non equivale al corpo fruttifero."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "micelio",
+    "estratto-alcolico"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Il riassunto di uno studio in provetta riferisce l'uso del fungo (con Psathyrella efflorescens) nella medicina tradizionale africana, senza paese, parte usata, preparazione o dose; un'indagine etnomicologica in Camerun (foresta di Kilum-Ijim) lo include tra i funghi medicinali locali senza altri dettagli. Descrizione moderna, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "benie2008",
+        "teke2018"
+      ]
+    }
+  ],
+  "lacune": [
+    "Studi sull'uomo: nessuno, nemmeno casi clinici; l'unico dato umano è l'indagine etnomicologica in Camerun, che non valuta efficacia o sicurezza.",
+    "Oncologia: solo provetta; un estratto stimola in provetta cellule di tumore mammario sensibili agli estrogeni (rischio da considerare, non beneficio).",
+    "Uso tradizionale: nessun testo classico cinese, giapponese, coreano, ayurvedico o europeo trovato.",
+    "Commestibilità, nomi comuni, autore del binomio: non confermati dalle fonti.",
+    "Interazioni con farmaci e dati su metalli pesanti o micotossine: non ricercati.",
+    "Fonti lette solo come riassunto; molti articoli «Daldinia» riguardano altre specie e non sono usati."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "triterpenoidi",
+        "nome": "Concentricoli (A-D) e daldiconoidi A-G",
+        "classe": "Triterpenoidi",
+        "note": "Il concentricolo è un marcatore chemiotassonomico della specie; i daldiconoidi (3,4-secolanostani) riducono IL-1β, IL-6 e TNF-α a 10 µM in macrofagi RAW264.7 stimolati con LPS.",
+        "fonti": [
+          "stadler2001",
+          "quang2002b",
+          "gong2024-38942106"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Daldinani, daldinine e daldiquinone",
+        "classe": "Isoindolinoni e naftochinone",
+        "note": "Daldinani D-G antiossidanti nel saggio ABTS (CI50 3,21-39,67 µM); daldiquinone antiangiogenico su cellule HUVEC (CI50 7,5 µM); le daldinine A-C sono indotte in coltura.",
+        "fonti": [
+          "ki2022",
+          "kamauchi2018",
+          "shao2008"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Concentricolide",
+        "classe": "Furanoftalide",
+        "note": "Descritto come agente anti-HIV nel riassunto di uno studio di sintesi chimica; attività non verificata sullo studio originale.",
+        "fonti": [
+          "chang2011-21462994"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Isocumarina, daldinoni, daldiniapirone, daldinialanone",
+        "classe": "Polichetidi",
+        "note": "Citotossicità moderata su linee KB, MCF7, SK-LU-1 e HepG2; l'isocumarina è antibatterica su Staphylococcus aureus (CI50 87,81 µg/ml).",
+        "fonti": [
+          "quang2013",
+          "quang2002"
+        ],
+        "onco": true
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo e steroidi aromatici",
+        "classe": "Steroli",
+        "note": "Ergosterolo tra i composti isolati; steroidi aromatici 19-norergostani senza dati biologici nei riassunti.",
+        "fonti": [
+          "quang2002",
+          "qin2004"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Diaportina e orthosporina",
+        "classe": "Fitotossine polichetidiche",
+        "note": "Fitotossine già note in Aspergillus ochraceus, isolate dal corpo fruttifero.",
+        "fonti": [
+          "lee2006"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "I daldiconoidi 1, 2, 4, 5 e 6 riducono a 10 µM l'espressione di IL-1β, IL-6 e TNF-α in macrofagi RAW264.7 stimolati con LPS; i composti 1 e 2 bloccano la via JAK2/STAT3. Bersagli molecolari: via JAK2/STAT3 (indicata dagli autori). Modello: provetta (composti purificati).",
+        "fonti": [
+          "gong2024-38942106"
+        ]
+      },
+      {
+        "testo": "Gli estratti di D. concentrica e di Psathyrella efflorescens (15 o 30 µg/ml) attivano il recettore degli estrogeni in cellule MCF-7 e Ishikawa, con proliferazione di circa il 100% rispetto alla risposta all'estradiolo; l'effetto è bloccato dall'antagonista ICI 182,780; nessun effetto androgeno in cellule MDA-MB-231. Bersagli molecolari: recettore degli estrogeni. Modello: provetta (estratti; studio con due specie, risultati non separati per specie nel riassunto).",
+        "fonti": [
+          "benie2008"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Il daldiquinone inibisce in provetta l'angiogenesi su cellule endoteliali HUVEC (CI50 7,5 µM). Nessun bersaglio molecolare identificato; marcatore misurato: proliferazione/angiogenesi di cellule endoteliali. Modello: provetta (composto purificato).",
+        "fonti": [
+          "kamauchi2018"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "I daldinani D-G sono antiossidanti nel saggio ABTS (CI50 3,21-39,67 µM). Nessun bersaglio molecolare identificato; marcatore misurato: capacità antiossidante. Modello: provetta (composti purificati).",
+        "fonti": [
+          "ki2022"
+        ]
+      },
+      {
+        "testo": "Tre composti isolati hanno citotossicità moderata su KB, MCF7, SK-LU-1 e HepG2. Nessun bersaglio molecolare identificato; marcatore misurato: vitalità cellulare. Modello: provetta (composti purificati).",
+        "fonti": [
+          "quang2013"
+        ],
+        "onco": true
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Un estratto metanolico, in uno studio su più funghi selvatici, riduce le contorsioni da acido acetico (effetto analgesico) e ha citotossicità su Artemia salina (LC50 0,63 µg/ml); specie animale, numero e dose non riportati nel riassunto letto; i risultati non vanno estesi oltre l'estratto studiato.",
+        "fonti": [
+          "hossen2021"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Estratti e composti isolati: attivazione del recettore degli estrogeni (estratti, due specie), attività antinfiammatoria (daldiconoidi), antiossidante (daldinani), antiangiogenica (daldiquinone), citotossica moderata e antibatterica; derivati sintetici della daldinina A proteggono cellule endoteliali dal glucosio alto (non sono presenti nel fungo). Estratti di corpi fruttiferi con attività fotocitotossica su tre linee tumorali in uno studio su più funghi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "benie2008",
+          "gong2024-38942106",
+          "ki2022",
+          "kamauchi2018",
+          "quang2013",
+          "sun2021-34334519",
+          "hammerle2023"
+        ],
+        "onco": true
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione del genere Daldinia (280 composti) e una revisione di funghi superiori cinesi citano la specie con dati di gruppo, non specifici per D. concentrica.",
+        "fonti": [
+          "yu2024",
+          "liu2007"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "immunita",
+        "livello": "preclinica",
+        "sintesi": "Daldiconoidi antinfiammatori in macrofagi in provetta; nessun dato animale o sull'uomo.",
+        "fonti": [
+          "gong2024-38942106"
+        ]
+      },
+      {
+        "area": "oncologico",
+        "livello": "preclinica",
+        "sintesi": "Citotossicità moderata e antiangiogenesi in provetta; in provetta un estratto attiva anche il recettore degli estrogeni in cellule di tumore mammario; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "fonti": [
+          "quang2013",
+          "kamauchi2018",
+          "benie2008"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dati quasi solo di provetta e di composti purificati.",
+      "Studi con più specie (estrogenico, analgesico) non separati.",
+      "Molti articoli su «Daldinia» riguardano altre specie."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di sicurezza sull'uomo. Cautela teorica nei tumori sensibili agli ormoni: un estratto stimola in provetta cellule MCF-7.",
+    "controindicazioni": [
+      {
+        "testo": "Tumori mammari o dell'utero sensibili agli estrogeni: gli estratti attivano il recettore degli estrogeni e stimolano la proliferazione di cellule MCF-7 e Ishikawa in provetta; dato solo di provetta, riferito a un estratto di due specie, non esteso all'uomo.",
+        "fonti": [
+          "benie2008"
+        ],
+        "onco": true
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Nessun effetto avverso sull'uomo riportato. Un estratto metanolico ha citotossicità su Artemia salina (LC50 0,63 µg/ml) in uno studio su più funghi; non è un dato di tossicità umana.",
+        "fonti": [
+          "hossen2021"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre specie di Daldinia e con altri funghi legnosi neri. Scheda senza dosi consigliate; commestibilità non confermata."
+  },
+  "termini": [
+    "triterpenoidi",
+    "ergosterolo",
+    "metaboliti-fungini"
+  ],
+  "slug": "daldinia-concentrica"
+}
