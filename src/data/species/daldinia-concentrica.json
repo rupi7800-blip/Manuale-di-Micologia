@@ -13,12 +13,12 @@
     "stadler2004",
     "stadler2014"
   ],
-  "sintesi": "Fungo lignicolo duro e nero (ascomicete) noto in Europa, senza uso tradizionale documentato oltre a un cenno di medicina tradizionale africana e a un'indagine etnomicologica in Camerun. Ha una chimica studiata: concentricolo (marcatore della specie), daldiconoidi antinfiammatori in provetta, daldinani antiossidanti, daldiquinone antiangiogenico. Un dato di cautela: estratti attivano il recettore degli estrogeni in cellule di tumore mammario in provetta. Nessuno studio sull'uomo; commestibilità non confermata.",
+  "sintesi": "Fungo lignicolo duro e nero (ascomicete) noto in Europa, senza uso tradizionale documentato oltre a un cenno di medicina tradizionale africana e a un'indagine etnomicologica in Camerun. Ha una chimica studiata: concentricolo (marcatore della specie), daldiconoidi antinfiammatori in provetta, daldinani antiossidanti, daldichinone antiangiogenico. Un dato di cautela: estratti di D. concentrica e di Psathyrella efflorescens attivano il recettore degli estrogeni in cellule di tumore mammario in provetta. Nessuno studio sull'uomo; commestibilità non confermata.",
   "ecologia": {
-    "habitat": "Fungo che decompone il legno; raccolte in Europa, in Corea (isole del Mar Giallo), in Vietnam e in Camerun.",
-    "substrato": "Legno; degrada la lignina anche nei substrati non fenolici.",
+    "habitat": "Fungo che decompone il legno; raccolte in Europa, in Corea, in Vietnam e in Camerun.",
+    "substrato": "Legno.",
     "distribuzione": "Raccolte in Europa, Corea, Vietnam e Camerun; distribuzione completa non confermata.",
-    "coltivazione": "Cresce in coltura su legno e in coltura liquida, con metaboliti indotti (daldinine)."
+    "coltivazione": "Cresce in coltura, con produzione indotta di daldinine."
   },
   "partiUsate": [
     {
@@ -48,7 +48,7 @@
   ],
   "lacune": [
     "Studi sull'uomo: nessuno, nemmeno casi clinici; l'unico dato umano è l'indagine etnomicologica in Camerun, che non valuta efficacia o sicurezza.",
-    "Oncologia: solo provetta; un estratto stimola in provetta cellule di tumore mammario sensibili agli estrogeni (rischio da considerare, non beneficio).",
+    "Oncologia: solo provetta; gli estratti di D. concentrica e di P. efflorescens stimolano in provetta cellule di tumore mammario sensibili agli estrogeni (rischio da considerare, non beneficio).",
     "Uso tradizionale: nessun testo classico cinese, giapponese, coreano, ayurvedico o europeo trovato.",
     "Commestibilità, nomi comuni, autore del binomio: non confermati dalle fonti.",
     "Interazioni con farmaci e dati su metalli pesanti o micotossine: non ricercati.",
@@ -58,9 +58,9 @@
     "composti": [
       {
         "slug": "triterpenoidi",
-        "nome": "Concentricoli (A-D) e daldiconoidi A-G",
+        "nome": "Concentricolo, concentrioli B-D e daldiconoidi A-G",
         "classe": "Triterpenoidi",
-        "note": "Il concentricolo è un marcatore chemiotassonomico della specie; i daldiconoidi (3,4-secolanostani) riducono IL-1β, IL-6 e TNF-α a 10 µM in macrofagi RAW264.7 stimolati con LPS.",
+        "note": "Il concentricolo è un marcatore chemiotassonomico della specie; cinque dei sette daldiconoidi (1, 2, 4, 5, 6; 3,4-secolanostani) riducono IL-1β, IL-6 e TNF-α a 10 µM in macrofagi murini RAW264.7 stimolati con LPS.",
         "fonti": [
           "stadler2001",
           "quang2002b",
@@ -69,9 +69,9 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Daldinani, daldinine e daldiquinone",
+        "nome": "Daldinani, daldinine e daldichinone",
         "classe": "Isoindolinoni e naftochinone",
-        "note": "Daldinani D-G antiossidanti nel saggio ABTS (CI50 3,21-39,67 µM); daldiquinone antiangiogenico su cellule HUVEC (CI50 7,5 µM); le daldinine A-C sono indotte in coltura.",
+        "note": "Daldinani D-G antiossidanti nel saggio ABTS (CI50 3,21-39,67 µM); daldichinone antiangiogenico su cellule HUVEC (CI50 7,5 µM); le daldinine A-C sono indotte in coltura.",
         "fonti": [
           "ki2022",
           "kamauchi2018",
@@ -82,16 +82,16 @@
         "slug": "metaboliti-fungini",
         "nome": "Concentricolide",
         "classe": "Furanoftalide",
-        "note": "Descritto come agente anti-HIV nel riassunto di uno studio di sintesi chimica; attività non verificata sullo studio originale.",
+        "note": "Il riassunto di uno studio di sintesi totale (dell'enantiomero (+)-(R), non del composto naturale) lo descrive come agente anti-HIV; lo studio di isolamento e quello di attività non sono registrati né verificati.",
         "fonti": [
           "chang2011-21462994"
         ]
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Isocumarina, daldinoni, daldiniapirone, daldinialanone",
+        "nome": "Isocumarina, lanostatrienone ed ergosterolo (citotossici) e altri polichetidi",
         "classe": "Polichetidi",
-        "note": "Citotossicità moderata su linee KB, MCF7, SK-LU-1 e HepG2; l'isocumarina è antibatterica su Staphylococcus aureus (CI50 87,81 µg/ml).",
+        "note": "I tre composti isolati dal corpo fruttifero vietnamita (6,8-diidrossi-3-metil-3,4-diidroisocumarina, (22R)-idrossilanosta-7,9(11),24-trien-3-one ed ergosterolo) hanno citotossicità moderata su linee KB, MCF7, SK-LU-1 e HepG2; l'isocumarina inibisce la crescita di Staphylococcus aureus (CI50 87,81 µg/ml). Altri polichetidi da un secondo studio senza dati biologici.",
         "fonti": [
           "quang2013",
           "quang2002"
@@ -110,7 +110,7 @@
       },
       {
         "slug": "metaboliti-fungini",
-        "nome": "Diaportina e orthosporina",
+        "nome": "Diaportina e ortosporina",
         "classe": "Fitotossine polichetidiche",
         "note": "Fitotossine già note in Aspergillus ochraceus, isolate dal corpo fruttifero.",
         "fonti": [
@@ -126,14 +126,14 @@
         ]
       },
       {
-        "testo": "Gli estratti di D. concentrica e di Psathyrella efflorescens (15 o 30 µg/ml) attivano il recettore degli estrogeni in cellule MCF-7 e Ishikawa, con proliferazione di circa il 100% rispetto alla risposta all'estradiolo; l'effetto è bloccato dall'antagonista ICI 182,780; nessun effetto androgeno in cellule MDA-MB-231. Bersagli molecolari: recettore degli estrogeni. Modello: provetta (estratti; studio con due specie, risultati non separati per specie nel riassunto).",
+        "testo": "Gli estratti di D. concentrica e di Psathyrella efflorescens (15 o 30 µg/ml) attivano il recettore degli estrogeni in cellule MCF-7 e Ishikawa, con proliferazione di circa il 100% rispetto alla risposta all'estradiolo; l'effetto è bloccato dall'antagonista ICI 182,780; nessun effetto simile all'androgeno in cellule MDA-MB-231 (negative al recettore degli estrogeni). Bersagli molecolari: recettore degli estrogeni. Modello: provetta (estratti di D. concentrica e di Psathyrella efflorescens, entrambi attivi nello studio; gli effetti sono descritti insieme nel riassunto). L'assenza di effetto androgeno riguarda cellule MDA-MB-231, positive al recettore degli androgeni e negative a quello degli estrogeni.",
         "fonti": [
           "benie2008"
         ],
         "onco": true
       },
       {
-        "testo": "Il daldiquinone inibisce in provetta l'angiogenesi su cellule endoteliali HUVEC (CI50 7,5 µM). Nessun bersaglio molecolare identificato; marcatore misurato: proliferazione/angiogenesi di cellule endoteliali. Modello: provetta (composto purificato).",
+        "testo": "Il daldichinone inibisce in provetta l'angiogenesi su cellule endoteliali HUVEC (CI50 7,5 µM). Nessun bersaglio molecolare identificato; marcatore misurato: proliferazione/angiogenesi di cellule endoteliali. Modello: provetta (composto purificato).",
         "fonti": [
           "kamauchi2018"
         ],
@@ -146,24 +146,30 @@
         ]
       },
       {
-        "testo": "Tre composti isolati hanno citotossicità moderata su KB, MCF7, SK-LU-1 e HepG2. Nessun bersaglio molecolare identificato; marcatore misurato: vitalità cellulare. Modello: provetta (composti purificati).",
+        "testo": "Tre composti isolati (un'isocumarina, un lanostano e l'ergosterolo) hanno citotossicità moderata su KB, MCF7, SK-LU-1 e HepG2. Nessun bersaglio molecolare identificato; marcatore misurato: vitalità cellulare. Modello: provetta (composti purificati).",
         "fonti": [
           "quang2013"
         ],
         "onco": true
+      },
+      {
+        "testo": "In uno studio su cinque funghi selvatici, una simulazione al calcolatore ha indicato daldinano A (e fomlattone A di un'altra specie) come i composti più promettenti per il legame con COX-1, COX-2 e citocromo P450 2C9; i composti non sono stati isolati né verificati e il dato è solo predetto. Bersagli molecolari: COX-1, COX-2, CYP2C9 (solo simulazione). Modello: al calcolatore.",
+        "fonti": [
+          "hossen2021"
+        ]
       }
     ],
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Un estratto metanolico, in uno studio su più funghi selvatici, riduce le contorsioni da acido acetico (effetto analgesico) e ha citotossicità su Artemia salina (LC50 0,63 µg/ml); specie animale, numero e dose non riportati nel riassunto letto; i risultati non vanno estesi oltre l'estratto studiato.",
+        "sintesi": "Un estratto metanolico, in uno studio su più funghi selvatici, riduce le contorsioni da acido acetico (effetto analgesico) e ha citotossicità su Artemia salina (CL50 0,63 µg/ml); specie animale, numero e dose non riportati nel riassunto letto; i risultati non vanno estesi oltre l'estratto studiato.",
         "fonti": [
           "hossen2021"
         ]
       },
       {
         "tipo": "in-vitro",
-        "sintesi": "Estratti e composti isolati: attivazione del recettore degli estrogeni (estratti, due specie), attività antinfiammatoria (daldiconoidi), antiossidante (daldinani), antiangiogenica (daldiquinone), citotossica moderata e antibatterica; derivati sintetici della daldinina A proteggono cellule endoteliali dal glucosio alto (non sono presenti nel fungo). Estratti di corpi fruttiferi con attività fotocitotossica su tre linee tumorali in uno studio su più funghi. Dati di provetta, non indicano efficacia nell'uomo.",
+        "sintesi": "Estratti e composti isolati: attivazione del recettore degli estrogeni (estratti, due specie), attività antinfiammatoria (daldiconoidi), antiossidante (daldinani), antiangiogenica (daldichinone), citotossica moderata e antibatterica. Estratti di corpi fruttiferi con attività fotocitotossica su tre linee tumorali in uno studio su più funghi. Dati di provetta, non indicano efficacia nell'uomo.",
         "fonti": [
           "benie2008",
           "gong2024-38942106",
@@ -182,6 +188,13 @@
           "yu2024",
           "liu2007"
         ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Derivati sintetici della daldinina A (composto naturale delle colture indotte), ottenuti per sintesi totale, proteggono in provetta cellule endoteliali dalla morte da glucosio alto; non sono presenti nel fungo e il dato non vale per la specie.",
+        "fonti": [
+          "sun2021-34127216"
+        ]
       }
     ],
     "evidenzePerArea": [
@@ -196,7 +209,7 @@
       {
         "area": "oncologico",
         "livello": "preclinica",
-        "sintesi": "Citotossicità moderata e antiangiogenesi in provetta; in provetta un estratto attiva anche il recettore degli estrogeni in cellule di tumore mammario; nessun dato su pazienti; non è un'indicazione d'uso.",
+        "sintesi": "Citotossicità moderata e antiangiogenesi in provetta; in provetta estratti di D. concentrica e di P. efflorescens attivano anche il recettore degli estrogeni in cellule di tumore mammario; nessun dato su pazienti; non è un'indicazione d'uso.",
         "fonti": [
           "quang2013",
           "kamauchi2018",
@@ -207,15 +220,15 @@
     "limiti": [
       "Nessuno studio sull'uomo.",
       "Dati quasi solo di provetta e di composti purificati.",
-      "Studi con più specie (estrogenico, analgesico) non separati.",
+      "Studio estrogenico con due specie (entrambe attive, descritte insieme); studio analgesico su cinque funghi, con estratti distinti, letto solo come riassunto.",
       "Molti articoli su «Daldinia» riguardano altre specie."
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessun dato di sicurezza sull'uomo. Cautela teorica nei tumori sensibili agli ormoni: un estratto stimola in provetta cellule MCF-7.",
+    "sintesi": "Nessun dato di sicurezza sull'uomo. Cautela teorica nei tumori sensibili agli ormoni: estratti di D. concentrica e di P. efflorescens stimolano in provetta cellule MCF-7 e Ishikawa.",
     "controindicazioni": [
       {
-        "testo": "Tumori mammari o dell'utero sensibili agli estrogeni: gli estratti attivano il recettore degli estrogeni e stimolano la proliferazione di cellule MCF-7 e Ishikawa in provetta; dato solo di provetta, riferito a un estratto di due specie, non esteso all'uomo.",
+        "testo": "Tumori mammari o dell'utero sensibili agli estrogeni: gli estratti attivano il recettore degli estrogeni e stimolano la proliferazione di cellule MCF-7 e Ishikawa in provetta; dato solo di provetta, da uno studio in cui entrambi gli estratti (D. concentrica e Psathyrella efflorescens) hanno dato l'effetto; non esteso all'uomo.",
         "fonti": [
           "benie2008"
         ],
@@ -226,10 +239,18 @@
         "fonti": []
       }
     ],
-    "interazioni": [],
+    "interazioni": [
+      {
+        "tipo": "teorica",
+        "testo": "Possibile interazione con CYP2C9 solo predetta al calcolatore (composto non isolato, studio su più funghi); nessun dato sperimentale.",
+        "fonti": [
+          "hossen2021"
+        ]
+      }
+    ],
     "effettiAvversi": [
       {
-        "testo": "Nessun effetto avverso sull'uomo riportato. Un estratto metanolico ha citotossicità su Artemia salina (LC50 0,63 µg/ml) in uno studio su più funghi; non è un dato di tossicità umana.",
+        "testo": "Nessun effetto avverso sull'uomo riportato. Un estratto metanolico ha citotossicità su Artemia salina (CL50 0,63 µg/ml) in uno studio su più funghi; non è un dato di tossicità umana.",
         "fonti": [
           "hossen2021"
         ]
