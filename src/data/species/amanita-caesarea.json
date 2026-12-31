@@ -11,17 +11,17 @@
     "zh": [],
     "ja": []
   },
-  "notaTassonomica": "Amanita caesareoides e le altre specie del gruppo di A. caesarea sono trattate come specie diverse; i dati di queste non sono attribuiti qui. Il complesso di specie non è chiarito dai riassunti letti. Nomi italiani («ovolo buono», «ovolo reale»), cinesi e giapponesi non confermati dalle fonti. Polisaccaridi ed estratti non equivalgono al fungo mangiato.",
+  "notaTassonomica": "Amanita caesareoides e le altre specie del gruppo di A. caesarea sono trattate come specie diverse; i dati di queste non sono attribuiti qui. Il complesso di specie non è chiarito dai riassunti letti: le fonti messicane e cinesi usano il nome A. caesarea in senso lato e l'identità del materiale non è verificata nei riassunti; potrebbe riguardare altre specie del gruppo. Nomi italiani («ovolo buono», «ovolo reale»), cinesi e giapponesi non confermati dalle fonti. Polisaccaridi ed estratti non equivalgono al fungo mangiato.",
   "fontiNota": [
     "endo2013",
     "daza2006"
   ],
-  "sintesi": "Fungo commestibile molto apprezzato, simbionte di querce e castagni nell'area mediterranea e consumato da tempi antichi in Turchia e in comunità del Messico. Non ha un uso medicinale tradizionale documentato. Gli studi sono di provetta e sul topo: polisaccaridi e un estratto acquoso proteggono dal danno ossidativo nel modello murino di Alzheimer, con riduzione della beta-amiloide e via Nrf2 indicata dagli autori. Nessuno studio sull'uomo. Come tutte le Amanita, richiede identificazione sicura da parte di un esperto per il rischio di scambio con specie mortali; le fonti lette non ne trattano. Metalli pesanti e cadmio sono un tema di sicurezza.",
+  "sintesi": "Fungo commestibile molto apprezzato (commestibilità riportata dagli studi turchi), simbionte di querce e castagni nell'area mediterranea, molto consumato in Turchia; le fonti messicane e cinesi usano il nome in senso lato. Non ha un uso medicinale tradizionale documentato. Gli studi sono di provetta e sul topo: polisaccaridi e un estratto acquoso proteggono dal danno ossidativo nel modello murino di Alzheimer, con riduzione della beta-amiloide; per l'estratto sono indicate le vie Akt/mTOR e PTEN, per i polisaccaridi la via Nrf2 (indicate dagli autori). Nessuno studio sull'uomo. Come tutte le Amanita, richiede identificazione sicura da parte di un esperto: è documentato uno scambio con Amanita muscaria (un caso con psicosi di 5 giorni); per lo scambio con specie mortali non sono state trovate fonti. Metalli pesanti, in particolare cadmio, sono un tema di sicurezza nei campioni.",
   "ecologia": {
-    "habitat": "Fungo ectomicorrizico: fruttifica con sughera (Quercus suber) e castagno (Castanea sativa) nel sud-ovest della Spagna; raccolto anche in Turchia, Portogallo, Marocco e Messico.",
+    "habitat": "Fungo ectomicorrizico: in uno studio spagnolo (Daza 2006) fruttifica con sughera (Quercus suber) e castagno (Castanea sativa) nel sud-ovest della Spagna; raccolto anche in Turchia, Portogallo, Marocco e Messico.",
     "substrato": "Radici di piante legnose in simbiosi; non è un fungo saprofita.",
-    "distribuzione": "Soprattutto Asia e Europa meridionale secondo uno studio; raccolte documentate in Spagna, Turchia, Portogallo e Messico.",
-    "coltivazione": "La coltivazione dei funghi del gruppo non è riuscita per la difficoltà di ottenere colture pure; micorrize in provetta ottenute con altre specie del gruppo, non con A. caesarea."
+    "distribuzione": "Soprattutto Asia e Europa meridionale secondo uno studio cinese (Li 2017); raccolte documentate in Spagna, Turchia, Portogallo e Messico.",
+    "coltivazione": "Colture pure del micelio di diversi isolati di A. caesarea ottenute in provetta; micorrize in provetta ottenute solo con altre specie del gruppo; nessuna coltivazione di corpi fruttiferi documentata."
   },
   "partiUsate": [
     {
@@ -49,7 +49,7 @@
     "Studi sull'uomo: nessuno (né controllati né osservazionali né casi clinici).",
     "Oncologia: due studi recenti riportano attività antiproliferativa e citotossica ma il riassunto non indica con chiarezza le linee cellulari attribuibili a A. caesarea; la citotossicità su linee tumorali è attribuita ad altre specie: nessun dato oncologico registrato.",
     "Uso tradizionale medicinale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo antico) trovato; non cercati Dioscoride, Plinio o erbari.",
-    "Rischio di scambio con Amanita phalloides o A. muscaria: nessuna fonte trovata; l'identificazione spetta a un micologo.",
+    "Scambio con Amanita phalloides (per esempio allo stadio di ovolo chiuso): nessuna fonte trovata; l'identificazione spetta a un micologo.",
     "Allergia alimentare, avvelenamenti, interazioni con farmaci: nessun dato trovato.",
     "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
   ],
@@ -59,7 +59,7 @@
         "slug": "polisaccaridi",
         "nome": "Polisaccaride AC-1",
         "classe": "Polisaccaridi",
-        "note": "Massa molecolare 19.329 Da; glucosio alfa-D e lyxosio alfa-D; antiossidante nei saggi ABTS e DPPH.",
+        "note": "Massa molecolare 19.329 Da; glucosio alfa-D e lixosio alfa-D; antiossidante nei saggi ABTS e DPPH.",
         "fonti": [
           "zhu2016-27600603"
         ]
@@ -98,16 +98,16 @@
         "slug": "metaboliti-fungini",
         "nome": "Eritadenina",
         "classe": "Composto azotato",
-        "note": "Circa 0,6 mg/g di peso secco; composto ipocolesterolemizzante; il dato sicurezza del ratto è su eritadenina, non su estratto del fungo.",
+        "note": "Circa 0,6 mg/g di peso secco; composto ipocolesterolemizzante; studio su più specie (A. caesarea 0,6 mg/g, insieme a Lentinula edodes e Marasmius oreades); il dato di sicurezza nel ratto riguarda il composto puro, non il fungo.",
         "fonti": [
           "morales2018"
         ]
       },
       {
         "slug": "ergosterolo",
-        "nome": "Ergosterolo, perossido di ergosterolo, berberina e altri composti",
+        "nome": "Ergosterolo, perossido di ergosterolo e altri composti (berberina riportata dagli autori)",
         "classe": "Steroli e altri",
-        "note": "Otto composti isolati dai corpi fruttiferi; articolo in cinese letto solo nel riassunto.",
+        "note": "Otto composti isolati dai corpi fruttiferi (ergosterolo, perossido di ergosterolo, derivato deidro, monooleato di glicerolo, oleato di etile, un cerebroside, tetradecilammina e berberina); la berberina è riportata dagli autori ma è un dato insolito per un fungo, non confermato da altre fonti; articolo in cinese letto solo nel riassunto.",
         "fonti": [
           "luo2016-30080010"
         ]
@@ -115,7 +115,7 @@
     ],
     "meccanismi": [
       {
-        "testo": "L'estratto acquoso (250, 500 e 1000 mg/kg/die per 28 giorni) migliora nel topo con modello di Alzheimer (D-galattosio e AlCl3) il comportamento e riduce beta-amiloide e stress ossidativo cerebrale; su cellule HT22 danneggiate dal glutammato protegge dall'apoptosi e dallo stress ossidativo. Bersagli molecolari: via Nrf2 (indicata dagli autori; interazione diretta non dimostrata). Modello: provetta e animale (topo; numero non riportato; estratto acquoso).",
+        "testo": "L'estratto acquoso (250, 500 e 1000 mg/kg/die per 28 giorni) migliora nel topo con modello di Alzheimer (D-galattosio e AlCl3) il comportamento, riduce beta-amiloide e stress ossidativo cerebrale e migliora la funzione colinergica (più acetilcolina e colina acetiltransferasi, meno acetilcolinesterasi); su cellule HT22 danneggiate dal glutammato protegge dall'apoptosi e aumenta la fosforilazione di Akt e mTOR e riduce quella di PTEN. Bersagli molecolari: Akt, mTOR, PTEN (vie indicate dagli autori; interazione diretta non dimostrata); marcatori misurati: caspasi-3, calpaina 1, AIF, Bax, acetilcolinesterasi. Modello: provetta e animale (topo; numero non riportato; estratto acquoso).",
         "fonti": [
           "li2017-28749416"
         ]
@@ -142,7 +142,7 @@
     "studi": [
       {
         "tipo": "animale",
-        "sintesi": "Topi con modello di Alzheimer trattati con estratto acquoso (250-1000 mg/kg/die, 28 giorni), con polisaccaridi ACPS (42 giorni) o ACPS2 (6 settimane, topo APP/PS1): miglioramento del comportamento e riduzione della beta-amiloide; numero di animali e in parte le dosi non riportati. Inoltre ratti con eritadenina (21 e 10 mg/kg/die): composto ritenuto sicuro a queste dosi, non è un estratto del fungo.",
+        "sintesi": "Topi con modello di Alzheimer trattati con estratto acquoso (250-1000 mg/kg/die, 28 giorni), con polisaccaridi ACPS (42 giorni) o ACPS2 (6 settimane, topo APP/PS1): miglioramento del comportamento e riduzione della beta-amiloide; numero di animali e in parte le dosi non riportati.",
         "fonti": [
           "li2017-28749416",
           "li2019-30290256",
@@ -190,14 +190,8 @@
     ]
   },
   "sicurezza": {
-    "sintesi": "Nessun dato di tossicità da consumo né di interazioni. Temi di sicurezza documentati: metalli pesanti (cadmio) nei campioni; ammine biogeniche nei campioni non freschi. Come per ogni Amanita, l'identificazione sicura spetta a un esperto.",
+    "sintesi": "Nessun dato di tossicità da consumo né di interazioni. Temi di sicurezza: metalli pesanti, in particolare cadmio, nei campioni; ammine biogeniche nei funghi non freschi in generale (dato non specifico per la specie). Come per ogni Amanita, l'identificazione sicura spetta a un esperto.",
     "controindicazioni": [
-      {
-        "testo": "Campioni secchi: in alcuni campioni di A. caesarea il cadmio supera i limiti di legge.",
-        "fonti": [
-          "chiocchetti2020"
-        ]
-      },
       {
         "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
         "fonti": []
@@ -206,7 +200,13 @@
     "interazioni": [],
     "effettiAvversi": [
       {
-        "testo": "Metalli: in studi turchi la specie mostra concentrazioni alte di cromo e nichel e un alto indice di rischio per cadmio, cobalto e piombo; in Spagna e Marocco l'indice di rischio per il mercurio è segnalato per l'insieme delle specie consumate, A. caesarea inclusa (dato non specifico). Tra le specie analizzate A. caesarea ha invece tra i più bassi fattori di bioconcentrazione.",
+        "testo": "Scambio documentato: un uomo ha mangiato funghi che credeva A. caesarea ed erano A. muscaria (identificata dal micologo): coma, convulsioni e psicosi paranoide di 5 giorni. Il caso riguarda la specie scambiata, non A. caesarea.",
+        "fonti": [
+          "brvar2006"
+        ]
+      },
+      {
+        "testo": "Metalli: in studi turchi la specie mostra concentrazioni alte di cromo e nichel e un alto indice di rischio per cadmio, cobalto e piombo; in Spagna e Marocco l'indice di rischio per il mercurio è segnalato per l'insieme delle specie consumate, A. caesarea inclusa (dato non specifico). In uno studio separato sul suolo (fattori di bioconcentrazione, grandezza diversa dalla concentrazione) A. caesarea ha tra i valori più bassi.",
         "fonti": [
           "sarikurkcu2010",
           "sarikurkcu2020-32363460",
@@ -219,9 +219,15 @@
         "fonti": [
           "lorini2011"
         ]
+      },
+      {
+        "testo": "Cadmio: in alcuni campioni secchi (dati su più specie di funghi) il cadmio supera i limiti di legge.",
+        "fonti": [
+          "chiocchetti2020"
+        ]
       }
     ],
-    "note": "Rischio di scambio con altre Amanita, tra cui specie mortali: le fonti lette non lo trattano. Scheda senza dosi consigliate."
+    "note": "Scambio documentato con A. muscaria (un caso clinico); scambio con specie mortali non trattato nelle fonti lette. Scheda senza dosi consigliate."
   },
   "termini": [
     "polisaccaridi",
