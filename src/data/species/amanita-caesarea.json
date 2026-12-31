@@ -1,0 +1,233 @@
+{
+  "nomeScientifico": "Amanita caesarea",
+  "autoreTassonomico": "(Scop.) Pers.",
+  "famiglia": "Amanitaceae",
+  "sinonimi": [],
+  "nomiComuni": {
+    "it": [],
+    "en": [
+      "Caesar's mushroom"
+    ],
+    "zh": [],
+    "ja": []
+  },
+  "notaTassonomica": "Amanita caesareoides e le altre specie del gruppo di A. caesarea sono trattate come specie diverse; i dati di queste non sono attribuiti qui. Il complesso di specie non è chiarito dai riassunti letti. Nomi italiani («ovolo buono», «ovolo reale»), cinesi e giapponesi non confermati dalle fonti. Polisaccaridi ed estratti non equivalgono al fungo mangiato.",
+  "fontiNota": [
+    "endo2013",
+    "daza2006"
+  ],
+  "sintesi": "Fungo commestibile molto apprezzato, simbionte di querce e castagni nell'area mediterranea e consumato da tempi antichi in Turchia e in comunità del Messico. Non ha un uso medicinale tradizionale documentato. Gli studi sono di provetta e sul topo: polisaccaridi e un estratto acquoso proteggono dal danno ossidativo nel modello murino di Alzheimer, con riduzione della beta-amiloide e via Nrf2 indicata dagli autori. Nessuno studio sull'uomo. Come tutte le Amanita, richiede identificazione sicura da parte di un esperto per il rischio di scambio con specie mortali; le fonti lette non ne trattano. Metalli pesanti e cadmio sono un tema di sicurezza.",
+  "ecologia": {
+    "habitat": "Fungo ectomicorrizico: fruttifica con sughera (Quercus suber) e castagno (Castanea sativa) nel sud-ovest della Spagna; raccolto anche in Turchia, Portogallo, Marocco e Messico.",
+    "substrato": "Radici di piante legnose in simbiosi; non è un fungo saprofita.",
+    "distribuzione": "Soprattutto Asia e Europa meridionale secondo uno studio; raccolte documentate in Spagna, Turchia, Portogallo e Messico.",
+    "coltivazione": "La coltivazione dei funghi del gruppo non è riuscita per la difficoltà di ottenere colture pure; micorrize in provetta ottenute con altre specie del gruppo, non con A. caesarea."
+  },
+  "partiUsate": [
+    {
+      "parte": "Corpo fruttifero",
+      "nota": "Fonte di polisaccaridi, fenoli, acidi organici e acidi grassi; consumato come alimento."
+    }
+  ],
+  "forme": [
+    "corpo-fruttifero",
+    "estratto-acquoso"
+  ],
+  "tradizioni": [
+    {
+      "tradizione": "locale",
+      "sintesi": "Fungo alimentare consumato «da tempi antichi» e molto in Turchia; di alto significato culturale per la comunità zapoteca di Oaxaca e tra i più apprezzati nella Sierra Tarahumara (Messico), con modi di preparazione e riconoscimento tramandati in famiglia. Nessun uso medicinale riportato per questa specie. Descrizione moderna, non indicazione d'uso.",
+      "usi": [],
+      "fonti": [
+        "dogan2013",
+        "garibay2007",
+        "quinonez2014"
+      ]
+    }
+  ],
+  "lacune": [
+    "Studi sull'uomo: nessuno (né controllati né osservazionali né casi clinici).",
+    "Oncologia: due studi recenti riportano attività antiproliferativa e citotossica ma il riassunto non indica con chiarezza le linee cellulari attribuibili a A. caesarea; la citotossicità su linee tumorali è attribuita ad altre specie: nessun dato oncologico registrato.",
+    "Uso tradizionale medicinale: nessun testo classico (cinese, giapponese, coreano, ayurvedico, europeo antico) trovato; non cercati Dioscoride, Plinio o erbari.",
+    "Rischio di scambio con Amanita phalloides o A. muscaria: nessuna fonte trovata; l'identificazione spetta a un micologo.",
+    "Allergia alimentare, avvelenamenti, interazioni con farmaci: nessun dato trovato.",
+    "Dosi e numero di animali spesso non riportati; fonti lette solo come riassunto."
+  ],
+  "ricerca": {
+    "composti": [
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaride AC-1",
+        "classe": "Polisaccaridi",
+        "note": "Massa molecolare 19.329 Da; glucosio alfa-D e lyxosio alfa-D; antiossidante nei saggi ABTS e DPPH.",
+        "fonti": [
+          "zhu2016-27600603"
+        ]
+      },
+      {
+        "slug": "polisaccaridi",
+        "nome": "Polisaccaridi ACPS e ACPS2",
+        "classe": "Polisaccaridi",
+        "note": "ACPS purificato per cromatografia DEAE-52; ACPS2 con massa media di 16,6 kDa e struttura ramificata.",
+        "fonti": [
+          "li2019-30290256",
+          "hu2021-34657936"
+        ]
+      },
+      {
+        "slug": "fenoli",
+        "nome": "Fenoli e flavonoidi",
+        "classe": "Fenoli",
+        "note": "Catechina 32,5 mg/g, acido ferulico 7 mg/g, acido p-cumarico 6 mg/g, acido cinnamico 6,2 mg/g; in un confronto tra sei funghi A. caesarea ha il valore più alto di fenoli totali (205,0 equivalenti di acido gallico per g, unità come nel riassunto).",
+        "fonti": [
+          "dogan2013",
+          "malacara2026"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Acidi organici e acidi grassi",
+        "classe": "Nutrienti",
+        "note": "Acido malico e ascorbico prevalenti tra nove acidi organici; 37 acidi grassi con acido oleico al 58%.",
+        "fonti": [
+          "valentao2005",
+          "dogan2013"
+        ]
+      },
+      {
+        "slug": "metaboliti-fungini",
+        "nome": "Eritadenina",
+        "classe": "Composto azotato",
+        "note": "Circa 0,6 mg/g di peso secco; composto ipocolesterolemizzante; il dato sicurezza del ratto è su eritadenina, non su estratto del fungo.",
+        "fonti": [
+          "morales2018"
+        ]
+      },
+      {
+        "slug": "ergosterolo",
+        "nome": "Ergosterolo, perossido di ergosterolo, berberina e altri composti",
+        "classe": "Steroli e altri",
+        "note": "Otto composti isolati dai corpi fruttiferi; articolo in cinese letto solo nel riassunto.",
+        "fonti": [
+          "luo2016-30080010"
+        ]
+      }
+    ],
+    "meccanismi": [
+      {
+        "testo": "L'estratto acquoso (250, 500 e 1000 mg/kg/die per 28 giorni) migliora nel topo con modello di Alzheimer (D-galattosio e AlCl3) il comportamento e riduce beta-amiloide e stress ossidativo cerebrale; su cellule HT22 danneggiate dal glutammato protegge dall'apoptosi e dallo stress ossidativo. Bersagli molecolari: via Nrf2 (indicata dagli autori; interazione diretta non dimostrata). Modello: provetta e animale (topo; numero non riportato; estratto acquoso).",
+        "fonti": [
+          "li2017-28749416"
+        ]
+      },
+      {
+        "testo": "I polisaccaridi ACPS (42 giorni) migliorano nel topo con modello di Alzheimer i comportamenti anomali e riducono i depositi di beta-amiloide; in cellule HT22 la protezione passa dalla via Nrf2 secondo gli autori. Bersagli molecolari: via Nrf2 (indicata dagli autori; interazione diretta non dimostrata). Modello: provetta e animale (topo; dose e numero non riportati; polisaccaridi).",
+        "fonti": [
+          "li2019-30290256"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride ACPS2, per via orale per 6 settimane nel topo APP/PS1, migliora memoria e ansia e riduce lesioni cerebrali, beta-amiloide e iperfosforilazione della proteina tau; il titolo indica come base farmacologica lo stress del reticolo endoplasmatico. Bersagli molecolari: stress del reticolo endoplasmatico (via indicata dagli autori; interazione diretta non dimostrata). Modello: animale (topo; dose e numero non riportati; polisaccaride purificato).",
+        "fonti": [
+          "hu2021-34657936"
+        ]
+      },
+      {
+        "testo": "Il polisaccaride AC-1 ha attività antiossidante nei saggi ABTS e DPPH. Nessun bersaglio molecolare identificato; marcatore misurato: capacità antiossidante. Modello: provetta (polisaccaride purificato).",
+        "fonti": [
+          "zhu2016-27600603"
+        ]
+      }
+    ],
+    "studi": [
+      {
+        "tipo": "animale",
+        "sintesi": "Topi con modello di Alzheimer trattati con estratto acquoso (250-1000 mg/kg/die, 28 giorni), con polisaccaridi ACPS (42 giorni) o ACPS2 (6 settimane, topo APP/PS1): miglioramento del comportamento e riduzione della beta-amiloide; numero di animali e in parte le dosi non riportati. Inoltre ratti con eritadenina (21 e 10 mg/kg/die): composto ritenuto sicuro a queste dosi, non è un estratto del fungo.",
+        "fonti": [
+          "li2017-28749416",
+          "li2019-30290256",
+          "hu2021-34657936",
+          "morales2018"
+        ]
+      },
+      {
+        "tipo": "in-vitro",
+        "sintesi": "Cellule HT22 protette dal glutammato; estratti con attività antiossidante e antimicrobica (valore minimo inibente più basso 4,8 µg/ml per l'estratto di acetone contro Candida albicans; zone di inibizione di 8,1-27,1 mm contro Bacillus cereus); estratti ottimizzati con rete neurale con attività anticolinesterasica; effetto su batteri del latte (Streptococcus thermophilus e Lactobacillus bulgaricus). Dati di provetta, non indicano efficacia nell'uomo.",
+        "fonti": [
+          "li2017-28749416",
+          "li2019-30290256",
+          "dogan2013",
+          "ozen2019",
+          "sevindik2026",
+          "castro2023"
+        ]
+      },
+      {
+        "tipo": "revisione",
+        "sintesi": "Una revisione sui prodotti naturali nell'Alzheimer elenca A. caesarea tra i funghi con possibile effetto su beta-amiloide, tau e stress ossidativo; i dati sono prevalentemente animali e di provetta.",
+        "fonti": [
+          "yang2023-34613845"
+        ]
+      }
+    ],
+    "evidenzePerArea": [
+      {
+        "area": "neurocognitivo",
+        "livello": "preclinica",
+        "sintesi": "Estratto acquoso e polisaccaridi riducono nel topo con modello di Alzheimer la beta-amiloide e migliorano il comportamento; nessun dato sull'uomo.",
+        "fonti": [
+          "li2017-28749416",
+          "li2019-30290256",
+          "hu2021-34657936"
+        ]
+      }
+    ],
+    "limiti": [
+      "Nessuno studio sull'uomo.",
+      "Dosi e numero di animali spesso non riportati.",
+      "Polisaccaridi ed estratti, non il fungo cotto.",
+      "Oncologia non attribuibile con chiarezza alla specie."
+    ]
+  },
+  "sicurezza": {
+    "sintesi": "Nessun dato di tossicità da consumo né di interazioni. Temi di sicurezza documentati: metalli pesanti (cadmio) nei campioni; ammine biogeniche nei campioni non freschi. Come per ogni Amanita, l'identificazione sicura spetta a un esperto.",
+    "controindicazioni": [
+      {
+        "testo": "Campioni secchi: in alcuni campioni di A. caesarea il cadmio supera i limiti di legge.",
+        "fonti": [
+          "chiocchetti2020"
+        ]
+      },
+      {
+        "testo": "Dati su gravidanza, allattamento, bambini, insufficienza renale o epatica: non trovati.",
+        "fonti": []
+      }
+    ],
+    "interazioni": [],
+    "effettiAvversi": [
+      {
+        "testo": "Metalli: in studi turchi la specie mostra concentrazioni alte di cromo e nichel e un alto indice di rischio per cadmio, cobalto e piombo; in Spagna e Marocco l'indice di rischio per il mercurio è segnalato per l'insieme delle specie consumate, A. caesarea inclusa (dato non specifico). Tra le specie analizzate A. caesarea ha invece tra i più bassi fattori di bioconcentrazione.",
+        "fonti": [
+          "sarikurkcu2010",
+          "sarikurkcu2020-32363460",
+          "barea2022",
+          "campos2011"
+        ]
+      },
+      {
+        "testo": "Ammine biogeniche (tiramina e putrescina) aumentano nei funghi di qualità organolettica scadente; dato non separato per specie.",
+        "fonti": [
+          "lorini2011"
+        ]
+      }
+    ],
+    "note": "Rischio di scambio con altre Amanita, tra cui specie mortali: le fonti lette non lo trattano. Scheda senza dosi consigliate."
+  },
+  "termini": [
+    "polisaccaridi",
+    "fenoli",
+    "ergosterolo",
+    "metaboliti-fungini"
+  ],
+  "slug": "amanita-caesarea"
+}

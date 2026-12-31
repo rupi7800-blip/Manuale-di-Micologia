@@ -42517,5 +42517,163 @@
     "pmid": "39728329",
     "verifica": "pubmed",
     "id": "yu2024"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Endo N, Gisusi S, Fukuda M, Yamada A. In vitro mycorrhization and acclimatization of Amanita caesareoides and its relatives on Pinus densiflora. Mycorrhiza. 2013;23(4):303-15.",
+    "anno": "2013",
+    "doi": "10.1007/s00572-012-0471-x",
+    "pmid": "23242587",
+    "verifica": "pubmed",
+    "id": "endo2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Daza A, Manjón JL, Camacho M, Romero de la Osa L, Aguilar A, Santamaría C. Effect of carbon and nitrogen sources, pH and temperature on in vitro culture of several isolates of Amanita caesarea (Scop.:Fr.) Pers. Mycorrhiza. 2006;16(2):133-136.",
+    "anno": "2006",
+    "doi": "10.1007/s00572-005-0025-6",
+    "pmid": "16292570",
+    "verifica": "pubmed",
+    "id": "daza2006"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Doğan HH, Akbaş G. Biological activity and fatty acid composition of Caesar's mushroom. Pharm Biol. 2013;51(7):863-871.",
+    "anno": "2013",
+    "doi": "10.3109/13880209.2013.768272",
+    "pmid": "23527891",
+    "verifica": "pubmed",
+    "id": "dogan2013"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Zhu Y, Ding X, Wang M, Hou Y, Hou W, Yue C. Structure and antioxidant activity of a novel polysaccharide derived from Amanita caesarea. Mol Med Rep. 2016;14(4):3947-3954.",
+    "anno": "2016",
+    "doi": "10.3892/mmr.2016.5693",
+    "pmid": "27600603",
+    "verifica": "pubmed",
+    "id": "zhu2016-27600603"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Z, Chen X, Zhang Y, Liu X, Wang C, Teng L, et al. Protective roles of Amanita caesarea polysaccharides against Alzheimer's disease via Nrf2 pathway. Int J Biol Macromol. 2019;121:29-37.",
+    "anno": "2019",
+    "doi": "10.1016/j.ijbiomac.2018.09.216",
+    "pmid": "30290256",
+    "verifica": "pubmed",
+    "id": "li2019-30290256"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Hu W, Li Z, Wang W, Song M, Dong R, Zhou Y, et al. Structural characterization of polysaccharide purified from Amanita caesarea and its pharmacological basis for application in Alzheimer's disease: endoplasmic reticulum stress. Food Funct. 2021;12(21):11009-11023.",
+    "anno": "2021",
+    "doi": "10.1039/d1fo01963e",
+    "pmid": "34657936",
+    "verifica": "pubmed",
+    "id": "hu2021-34657936"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Valentão P, Lopes G, Valente M, Barbosa P, Andrade PB, Silva BM, et al. Quantitation of nine organic acids in wild mushrooms. J Agric Food Chem. 2005;53(9):3626-3630.",
+    "anno": "2005",
+    "doi": "10.1021/jf040465z",
+    "pmid": "15853411",
+    "verifica": "pubmed",
+    "id": "valentao2005"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Morales D, Tabernero M, Largo C, Polo G, Piris AJ, Soler-Rivas C. Effect of traditional and modern culinary processing, bioaccessibility, biosafety and bioavailability of eritadenine, a hypocholesterolemic compound from edible mushrooms. Food Funct. 2018;9(12):6360-6368.",
+    "anno": "2018",
+    "doi": "10.1039/c8fo01704b",
+    "pmid": "30456394",
+    "verifica": "pubmed",
+    "id": "morales2018"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Luo Y, Yuan XH, Gao P. [Chemical constituents from fruiting bodies of Amanita caesarea] (in cinese). Zhong Yao Cai. 2016;39(1):107-9.",
+    "anno": "2016",
+    "pmid": "30080010",
+    "verifica": "pubmed",
+    "id": "luo2016-30080010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Li Z, Chen X, Lu W, Zhang S, Guan X, Li Z, et al. Anti-Oxidative Stress Activity Is Essential for Amanita caesarea Mediated Neuroprotection on Glutamate-Induced Apoptotic HT22 Cells and an Alzheimer's Disease Mouse Model. Int J Mol Sci. 2017;18(8):1623.",
+    "anno": "2017",
+    "doi": "10.3390/ijms18081623",
+    "pmid": "28749416",
+    "verifica": "pubmed",
+    "id": "li2017-28749416"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Sevindik M, Karaltı İ, Korkmaz AF, Krupodorova T, Gürgen A, Akata I. Artificial Intelligence-Assisted Optimization of Amanita caesarea Extracts for Bioactive Compounds and Functional Food Applications. Foods. 2026;15(11).",
+    "anno": "2026",
+    "doi": "10.3390/foods15111896",
+    "pmid": "42279683",
+    "verifica": "pubmed",
+    "id": "sevindik2026"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "preclinico",
+    "citazione": "Castro A, Aleman RS, Tabora M, Kazemzadeh S, Pournaki LK, Cedillos R, et al. Probiotic Characteristics of Streptococcus thermophilus and Lactobacillus bulgaricus as Influenced by New Food Sources. Microorganisms. 2023;11(9).",
+    "anno": "2023",
+    "doi": "10.3390/microorganisms11092291",
+    "pmid": "37764135",
+    "verifica": "pubmed",
+    "id": "castro2023"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "revisione",
+    "citazione": "Yang Z, Zhou DD, Huang SY, Fang AP, Li HB, Zhu HL. Effects and mechanisms of natural products on Alzheimer's disease. Crit Rev Food Sci Nutr. 2023;63(18):3168-3188.",
+    "anno": "2023",
+    "doi": "10.1080/10408398.2021.1985428",
+    "pmid": "34613845",
+    "verifica": "pubmed",
+    "id": "yang2023-34613845"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Chiocchetti GM, Latorre T, Clemente MJ, Jadán-Piedra C, Devesa V, Vélez D. Toxic trace elements in dried mushrooms: Effects of cooking and gastrointestinal digestion on food safety. Food Chem. 2020;306:125478.",
+    "anno": "2020",
+    "doi": "10.1016/j.foodchem.2019.125478",
+    "pmid": "31610326",
+    "verifica": "pubmed",
+    "id": "chiocchetti2020"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Sarikurkcu C, Tepe B, Semiz DK, Solak MH. Evaluation of metal concentration and antioxidant activity of three edible mushrooms from Mugla, Turkey. Food Chem Toxicol. 2010;48(5):1230-1233.",
+    "anno": "2010",
+    "doi": "10.1016/j.fct.2009.12.033",
+    "pmid": "20167240",
+    "verifica": "pubmed",
+    "id": "sarikurkcu2010"
+  },
+  {
+    "tipo": "moderna",
+    "categoria": "altro",
+    "citazione": "Lorini C, Palazzoni S, Reggioli L, Giorgi A, Perico A, Bavazzano P, et al. Biogenic amines in epigeal spontaneous mushrooms: indicators of quality and freshness? [Ammine biogeniche nei funghi epigei spontanei: indicatori di qualità e freschezza?]. Ann Ig. 2011;23(6):483-90.",
+    "anno": "2011",
+    "pmid": "22509618",
+    "verifica": "pubmed",
+    "id": "lorini2011"
   }
 ]
